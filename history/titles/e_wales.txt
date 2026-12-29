@@ -1,0 +1,480 @@
+
+### KINGDOM of SYDNEY
+
+k_sydney = {
+	2666.1.1 = { change_development_level = 15 }
+	2665.8.4 = {
+		government = high_republic_government
+		holder = dannylim
+		succession_laws = { paternalism_elective_succession_law }
+	}
+}
+d_sydney = {
+	2666.1.1 = { change_development_level = 17 }
+	2665.8.4 = {
+		government = high_republic_government
+		holder = dannylim
+		succession_laws = { paternalism_elective_succession_law }
+	}
+}
+c_sydney = {
+    2666.1.1 = { change_development_level = 25 }
+	2665.8.4 = {
+		holder = dannylim
+	}
+}
+c_north_sydney = {
+	2665.8.5  = {
+		government = high_republic_government
+		holder = joshtaylors
+		liege = k_sydney
+	}
+}
+c_campbelltown = {
+	2665.8.5 = {
+		government = high_republic_government
+		holder = cheika1
+		liege = k_sydney
+	}
+}
+c_paramatta = {
+	2665.8.5 = {
+		government = high_republic_government
+		holder = jessejangadish
+		liege = k_sydney
+	}
+}
+c_penrith = {
+	2665.8.5 = {
+		government = high_republic_government
+		holder = davidjones
+		liege = k_sydney
+	}
+}
+b_bondi = {
+	2665.8.5 = {
+		holder = lucindawestfield
+	}
+}
+
+b_liverpool = {
+	2665.8.5 = {
+		holder = mandean0
+	}
+}
+
+b_botany_bay = {
+	2665.8.4 = {
+		holder = westfield2
+	}
+}
+
+d_blue_mountains = {
+	2666.1.1 = { change_development_level = 12 }
+	2649.9.23 = {
+		government = high_republic_government
+		holder = davis11
+	}
+	2665.8.4 = {
+		liege = k_sydney
+	}
+}
+c_katoomba = {
+	2665.8.5 = {
+		government = high_republic_government
+		holder = brethren2
+		liege = k_sydney
+	}
+}
+c_blackheath = {
+	2629.4.22 = {
+		holder = davis3
+	}
+	2649.9.23 = {
+		holder = davis11
+	}
+}
+c_kurrajong = {
+	2629.4.22 = {
+		holder = davis3
+	}
+	2649.9.23 = {
+		holder = davis11
+	}
+}
+c_lithgow = {
+	2580.3.7 = {
+		holder = davis1
+	}
+	2629.4.22 = {
+		holder = davis3
+	}
+	2649.9.23 = {
+		holder = davis11
+	}
+}
+
+d_central_coast = {
+	2666.1.1 = { change_development_level = 12 }
+	2665.8.4 = {
+		#government = mandala_government #TODO ?
+		holder = horus1
+	}
+}
+c_gosford = {
+	2666.1.1 = { change_development_level = 15 }
+	2665.8.4 = {
+		holder = horus1
+	}
+}
+c_hawkesbury_river = {
+	2665.8.4 = {
+		holder = horus1
+	}
+}
+c_lake_macquarie = {
+	2665.8.4 = {
+		holder = horus1
+	}
+}
+c_st_albans = {
+	2665.8.4 = {
+		holder = horus1
+	}
+}
+c_wisemans_ferry = {
+	2665.8.5 = {
+		holder = wisemans_ferry1
+		liege = k_sydney
+		government = theocracy_government
+	}
+}
+
+d_hawkesbury = {
+	2629.4.22 = {
+		holder = davis3
+	}
+	2649.9.23 = {
+		holder = davis5
+	}
+}
+c_wollemi = {
+	2629.4.22 = {
+		holder = davis3
+	}
+	2649.9.23 = {
+		holder = davis5
+	}
+}
+c_wollemi_creek = {
+	2629.4.22 = {
+		holder = davis3
+	}
+	2649.9.23 = {
+		holder = davis5
+	}
+}
+c_wollangambe = {
+	2629.4.22 = {
+		holder = davis3
+	}
+	2649.9.23 = {
+		holder = davis5
+	}
+}
+c_gardens_of_stone = {
+	2629.4.22 = {
+		holder = davis3
+	}
+	2649.9.23 = {
+		holder = davis5
+	}
+}
+
+
+k_illawarra = {
+	2666.1.1 = { change_development_level = 10 }
+}
+
+d_illawarra = {
+	2666.1.1 = { change_development_level = 12 }
+	2625.1.1 = {
+		holder = branson6
+	}	
+	2657.8.15 = {
+		holder = branson8
+	}
+	2665.1.1 = {
+		holder = moona3
+		government = high_republic_government
+	}
+}
+c_huskisson = {
+	2625.1.1 = {
+		holder = branson6
+	}	
+	2657.8.15 = {
+		holder = branson10
+	}
+	2662.1.1 = {
+		holder = moona3
+	}
+}
+c_ulladulla = {
+	2625.1.1 = {
+		holder = branson6
+	}	
+	2657.8.15 = {
+		holder = branson9
+	}
+	2665.1.1 = {
+		holder = moona3
+	}
+}
+c_nowra = {
+	2625.1.1 = {
+		holder = branson6
+	}	
+	2657.8.15 = {
+		holder = branson8
+	}
+	2665.1.1 = {
+		holder = moona3
+	}
+}
+
+c_kangaroo_valley = {
+	2625.1.1 = {
+		holder = branson6
+	}	
+	2657.8.15 = {
+		holder = branson8
+	}
+}
+c_wollongong = {
+	2666.1.1 = { change_development_level = 15}
+	2666.1.1 = {
+		holder = ehri_nan_tien
+		liege = k_sydney
+		government = theocracy_government
+	}
+}
+
+d_clyde_river = {
+	2643.1.1 = {
+		holder = CONJOLA_crest2
+	}
+	2665.8.20 = {
+		holder = CONJOLA_crest3
+	}
+}
+c_batemans_bay = {
+	2643.1.1 = {
+		holder = CONJOLA_crest2
+	}
+	2665.8.20 = {
+		holder = CONJOLA_crest3
+	}
+}
+c_clyde_river = {
+	2643.1.1 = {
+		holder = CONJOLA_crest2
+		liege = d_clyde_river
+	}
+	2665.8.20 = {
+		holder = CONJOLA_crest4
+		liege = d_clyde_river
+	}
+}
+
+
+d_wingecarribee = {
+	2666.1.1 = { change_development_level = 10 }
+	2665.8.5 = {
+		holder = davidjones
+		government = high_republic_government
+		liege = k_sydney
+	}
+}
+c_picton = {
+	2665.8.5 = {
+		holder = davidjones
+		liege = k_sydney
+	}
+}
+c_moss_vale = {
+	2665.8.5 = {
+		holder = davidjones
+	}
+}
+c_nattai = {
+	2665.8.5 = {
+		holder = davidjones
+	}
+}
+c_bowral = {
+	2665.8.5 = {
+		holder = davidjones
+	}
+}
+
+### KINGDOM of HUNTER
+k_hunter = {
+	2666.1.1 = { change_development_level = 10 }
+	2549.1.1 = {
+		holder = red0
+	}	
+	2599.8.15 = {
+		holder = red1
+	}
+	2630.2.25 = {
+		holder = red4
+	}
+	2640.2.25 = {
+		holder = red5
+	}
+}
+
+d_hunter = {
+	2666.1.1 = { change_development_level = 12 }
+	2549.1.1 = {
+		holder = red0
+	}	
+	2599.8.15 = {
+		holder = red1
+	}
+	2629.2.25 = {
+		holder = red4
+	}
+}
+c_newcastle = {
+	2666.1.1 = { change_development_level = 18 }
+	2630.2.25 = {
+		holder = red4
+	}
+}
+c_karuah = {
+	2630.2.25 = {
+		holder = red4
+	}
+}
+c_maitland = {
+	2630.2.25 = {
+		holder = red4
+	}
+}
+c_cessnock = {
+	2630.2.25 = {
+		holder = red4
+	}
+}
+c_karuah_river = {
+	2630.2.25 = {
+		holder = red4
+	}
+}
+c_dungog = {
+	2630.2.25 = {
+		holder = red4
+	}
+}
+
+d_singleton = {
+	2666.1.1 = { change_development_level = 10 }
+	2640.2.25 = {
+		holder = red5
+	}
+}
+c_singleton = {
+	2640.2.25 = {
+		holder = red5
+	}
+}
+c_north_singleton = {
+	2640.2.25 = {
+		holder = red5
+	}
+}
+c_bulga = {
+	2640.2.25 = {
+		holder = red5
+	}
+}
+
+d_muswellbrook = {
+	2666.1.1 = { change_development_level = 10 }
+}
+c_muswellbrook = {
+	2650.1.1 = {
+		holder = muswellbrook0
+		liege = k_hunter
+	}
+}
+c_woolooma = {
+	2650.1.1 = {
+		holder = muswellbrook0
+	}
+}
+c_isis_river = {
+	2650.1.1 = {
+		holder = muswellbrook0
+	}
+}
+c_wybong_creek = {
+	2650.1.1 = {
+		holder = muswellbrook0
+	}
+}
+c_denman = {
+	2650.1.1 = {
+		holder = muswellbrook0
+	}
+}
+
+c_scone = {
+	2599.8.15 = {
+		holder = red2
+		liege = k_hunter
+	}
+}
+
+
+d_upper_hunter = {
+	2549.1.1 = {
+		holder = red0
+	}	
+	2599.8.15 = {
+		holder = red2
+		liege = k_hunter
+	}
+}
+c_merriwa = {
+	2599.8.15 = {
+		holder = red2
+	}
+}
+c_widden = {
+	2599.8.15 = {
+		holder = red2
+	}
+}
+c_bylong_valley = {
+	2599.8.15 = {
+		holder = red2
+	}
+}
+c_wollar = {
+	2599.8.15 = {
+		holder = red2
+	}
+}
+c_tongo = {
+	2599.8.15 = {
+		holder = red2
+	}
+}
+c_coolah_tops = {
+	2599.8.15 = {
+		holder = red2
+	}
+}

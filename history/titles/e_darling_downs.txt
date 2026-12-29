@@ -1,0 +1,615 @@
+
+### KINGDOM of the DARLING DOWNS
+k_darling_downs = {
+	2666.1.1 = { change_development_level = 5 }
+	2645.6.8 = {
+		holder = darling0
+	}
+}
+d_toowoomba = {
+	2666.1.1 = { change_development_level = 7 }
+	2666.1.1 = {
+		holder = darling0
+	}
+}
+c_toowoomba = {
+	2666.1.1 = { change_development_level = 11 }
+	2666.1.1 = {
+		holder = darling0
+	}
+}
+c_clifton = {
+	2666.1.1 = {
+		holder = darling0
+	}
+}
+c_pittsworth = {
+	2666.1.1 = {
+		holder = darling0
+	}
+}
+c_brookstead = {
+	2666.1.1 = {
+		holder = darling0
+	}
+}
+c_bongeen = {
+	2666.1.1 = {
+		holder = darling0
+	}
+}
+
+d_bringalily = {
+	2666.1.1 = {
+		holder = darling1B
+		liege = k_darling_downs
+	}
+}
+c_bringalily = {
+	2666.1.1 = {
+		holder = darling1B
+	}
+}
+c_wyaga = {
+	2666.1.1 = {
+		holder = darling1B
+	}
+}
+c_dunmore = {
+	2666.1.1 = {
+		holder = darling1B
+	}
+}
+c_gore = {
+	2666.1.1 = {
+		holder = darling1B
+	}
+}
+c_kooroongarra = {
+	2666.1.1 = {
+		holder = darling1B
+	}
+}
+
+d_southern_downs = {
+	2666.1.1 = {
+		holder = darling1A
+		liege = k_darling_downs
+	}
+}
+c_warwick = {
+	2666.1.1 = {
+		holder = darling1A
+	}
+}
+c_allora = {
+	2666.1.1 = {
+		holder = darling1A
+	}
+}
+c_karara = {
+	2666.1.1 = {
+		holder = darling1A
+	}
+}
+
+d_stanthorpe = {
+	2666.1.1 = {
+		holder = border0
+	}
+}
+c_bonalbo = {
+	2666.1.1 = {
+		holder = border0
+	}
+}
+c_undercliffe = {
+	2666.1.1 = {
+		holder = border0
+	}
+}
+c_tooloom = {
+	2666.1.1 = {
+		holder = border0
+	}
+}
+
+c_stanthorpe = {
+	2666.1.1 = {
+		holder = darling1C
+	}
+}
+
+d_star = {
+	2666.1.1 = {
+		holder = darling1C
+		liege = k_darling_downs
+	}
+}
+c_texas = {
+	2666.1.1 = {
+		holder = darling1C
+	}
+}
+c_inglewood_qld = {
+	2666.1.1 = {
+		holder = darling1C
+	}
+}
+c_pikedale = {
+	2666.1.1 = {
+		holder = darling1C
+	}
+}
+c_riverton = {
+	2666.1.1 = {
+		holder = darling1C
+	}
+}
+
+#KINGDOM of the WESTERN DOWNS
+k_western_downs = {
+	2666.1.1 = { change_development_level = 3 }
+	# 2666.1.1 = {
+	# 	holder = western0
+	# }
+}
+d_wambo = {
+	2666.1.1 = { change_development_level = 5 }
+	2666.1.1 = {
+		holder = western0
+	}
+}
+c_dalby = {
+	2666.1.1 = {
+		holder = western0
+	}
+}
+c_bell = {
+	2666.1.1 = {
+		holder = western0
+	}
+}
+c_kaimkillenbun = {
+	2666.1.1 = {
+		holder = western0
+	}
+}
+c_crows_nest = {
+	2666.1.1 = {
+		holder = western0
+	}
+}
+c_jimbour = {
+	2666.1.1 = {
+		holder = western0
+	}
+}
+
+d_waggamba = {
+	2666.1.1 = {
+		holder = moonie0
+		liege = k_western_downs
+	}
+}
+c_moonie = {
+	2666.1.1 = {
+		holder = moonie0
+	}
+}
+c_westmar = {
+	2666.1.1 = {
+		holder = moonie0
+	}
+}
+c_meandarra = {
+	2666.1.1 = {
+		holder = moonie0
+	}
+}
+c_uranilla = {
+	2666.1.1 = {
+		holder = moonie0
+	}
+}
+c_boondandilla = {
+	2666.1.1 = {
+		holder = moonie0
+	}
+}
+
+d_chinchilla = {
+	2666.1.1 = {
+		holder = western1
+		liege = k_western_downs
+	}
+}
+c_chinchilla = {
+	2666.1.1 = {
+		holder = western1
+	}
+}
+c_tara = {
+	2666.1.1 = {
+		holder = western1
+	}
+}
+c_coondamine = {
+	2666.1.1 = {
+		holder = western1
+	}
+}
+c_miles = {
+	2666.1.1 = {
+		holder = western1
+	}
+}
+c_rosehall = {
+	2666.1.1 = {
+		holder = western1
+	}
+}
+c_jandowae = {
+	2666.1.1 = {
+		holder = western1
+	}
+}
+
+
+# K balonne 
+
+k_balonne = {
+	2666.1.1 = { change_development_level = 1 }
+	2640.1.1 = {
+		holder = balonne0
+	}
+}
+d_goondiwindi = {
+	2666.1.1 = { change_development_level = 3 }
+	2665.8.4 = {
+		holder = ferrier1
+	}
+}
+c_goondiwindi = {
+	2665.8.4 = {
+		holder = ferrier1
+	}
+}
+c_billa_billa = {
+	2665.8.4 = {
+		holder = ferrier1
+	}
+}
+c_yelarbon = {
+	2665.8.4 = {
+		holder = ferrier1
+	}
+}
+c_toobeah = {
+	2665.8.4 = {
+		holder = ferrier1
+	}
+}
+c_kioma = {
+	2665.8.4 = {
+		holder = ferrier1
+	}
+}
+d_paroo = {
+	2665.8.4 = {
+		holder = paroo0
+		liege = k_murrawarri_republic
+	}
+}
+c_cunnamulla = {
+	2665.8.4 = {
+		holder = paroo0
+	}
+}
+c_enngonia = {
+	2665.8.4 = {
+		holder = muruwari1
+	}
+}
+c_hungerford = {
+	2665.8.4 = {
+		holder = paroo0
+	}
+}
+c_jobs_gate = {
+	2665.8.4 = {
+		holder = muruwari1
+	}
+}
+c_passabilla = {
+	2665.8.4 = {
+		holder = paroo0
+	}
+}
+c_widgeegoara = {
+	2665.8.4 = {
+		holder = paroo0
+	}
+}
+
+d_belmore = {
+	2666.1.1 = { change_development_level = 3 }
+	2666.1.1 = {
+		holder = balonne0
+	}
+}
+c_st_george = {
+	2666.1.1 = {
+		holder = balonne0
+	}
+}
+c_fairymount = {
+	2666.1.1 = {
+		holder = balonne0
+	}
+}
+c_flinton = {
+	2666.1.1 = {
+		holder = balonne0
+	}
+}
+
+d_west_balonne = {
+	2666.1.1 = { change_development_level = 2 }
+	2666.1.1 = {
+		holder = balonne_w0
+		liege = k_balonne
+	}
+}
+c_bollon = {
+	2666.1.1 = {
+		holder = balonne_w0
+	}
+}
+c_narkoola = {
+	2666.1.1 = {
+		holder = balonne_w0
+	}
+}
+c_bargunyah = {
+	2666.1.1 = {
+		holder = balonne_w0
+	}
+}
+c_wycombe = {
+	2666.1.1 = {
+		holder = balonne_w0
+	}
+}
+c_balonne_branches = {
+	2666.1.1 = {
+		holder = balonne_w0
+	}
+}
+c_west_st_george = {
+	2666.1.1 = {
+		holder = balonne0
+	}
+}
+
+d_east_balonne = {
+	2666.1.1 = { change_development_level = 3 }
+	2666.1.1 = {
+		holder = balonne_e0
+		liege = k_balonne
+	}
+}
+c_mungindi = {
+	2666.1.1 = {
+		holder = balonne0
+	}
+}
+c_dirranbandi = {
+	2666.1.1 = {
+		holder = balonne_e0
+	}
+}
+c_malanga = {
+	2666.1.1 = {
+		holder = balonne_e0
+	}
+}
+c_thallon = {
+	2666.1.1 = {
+		holder = balonne_e0
+	}
+}
+
+
+# K maranoa
+k_maranoa = {
+	2666.1.1 = { change_development_level = 1 }
+}
+
+d_bungil = {
+	2666.1.1 = { change_development_level = 3 }
+}
+c_roma = {
+	2666.1.1 = { change_development_level = 5 }
+	2666.1.1 = {
+		holder = maranoa0
+	}
+}
+c_euthulla = {
+	2666.1.1 = {
+		holder = maranoa0
+	}
+}
+c_eurombah = {
+	2666.1.1 = {
+		holder = taroom0
+	}
+}
+c_wallumbilla = {
+	2666.1.1 = {
+		holder = warrilla0
+	}
+}
+
+d_dawson = {
+	2666.1.1 = { change_development_level = 3 }
+	2666.1.1 = {
+		holder = dawson0
+		liege = e_capricornia
+	}
+}
+c_injune = {
+	2666.1.1 = {
+		holder = dawson0
+	}
+}
+c_arcadia_valley = {
+	2666.1.1 = {
+		holder = dawson0
+	}
+}
+c_baroondah = {
+	2666.1.1 = {
+		holder = dawson0
+	}
+}
+c_beilba = {
+	2666.1.1 = {
+		holder = dawson0
+	}
+}
+
+d_booringa = {
+	2666.1.1 = {
+		holder = maranoa0
+		liege = k_balonne
+	}
+}
+c_mitchell = {
+	2666.1.1 = {
+		holder = maranoa0
+	}
+}
+c_eurella = {
+	2666.1.1 = {
+		holder = maranoa0
+	}
+}
+c_augathella = {
+	2666.1.1 = {
+		holder = maranoa0
+	}
+}
+c_maranoa_river = {
+	2666.1.1 = {
+		holder = maranoa0
+	}
+}
+c_donnybrook = {
+	2666.1.1 = {
+		holder = maranoa0
+	}
+}
+c_morven = {
+	2666.1.1 = {
+		holder = maranoa0
+	}
+}
+
+
+d_taroom = {
+	2666.1.1 = { change_development_level = 3 }
+	2666.1.1 = {
+		holder = taroom0
+		liege = k_western_downs
+	}
+}
+c_taroom = {
+	2666.1.1 = {
+		holder = taroom0
+	}
+}
+c_cracow = {
+	2666.1.1 = {
+		holder = taroom0
+	}
+}
+c_wandoan = {
+	2666.1.1 = {
+		holder = taroom0
+	}
+}
+c_cockatoo = {
+	2666.1.1 = {
+		holder = taroom0
+	}
+}
+c_kinnoul = {
+	2666.1.1 = {
+		holder = taroom0
+	}
+}
+
+d_warrilla = {
+	2666.1.1 = { change_development_level = 4 }
+	2666.1.1 = {
+		holder = warrilla0
+		liege = k_western_downs
+	}
+}
+c_surat = {
+	2666.1.1 = {
+		holder = warrilla0
+	}
+}
+c_glenmorgan = {
+	2666.1.1 = {
+		holder = warrilla0
+	}
+}
+c_dulacca = {
+	2666.1.1 = {
+		holder = warrilla0
+	}
+}
+c_glenearn = {
+	2666.1.1 = {
+		holder = warrilla0
+	}
+}
+
+d_murweh = {
+	2666.1.1 = {
+		holder = murweh0
+	}
+}
+c_charleville = {
+	2666.1.1 = {
+		holder = murweh0
+	}
+}
+c_nebine = {
+	2666.1.1 = {
+		holder = murweh0
+	}
+}
+c_humeburn = {
+	2666.1.1 = {
+		holder = murweh0
+	}
+}
+c_cooladdi = {
+	2666.1.1 = {
+		holder = murweh0
+	}
+}
+c_murweh = {
+	2666.1.1 = {
+		holder = murweh0
+	}
+}
+c_boatman = {
+	2666.1.1 = {
+		holder = murweh0
+	}
+}

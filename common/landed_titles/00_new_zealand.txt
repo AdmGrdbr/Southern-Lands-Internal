@@ -1,0 +1,3597 @@
+@correct_culture_primary_score = 100
+@better_than_the_alternatives_score = 50
+@always_primary_score = 1000
+@never_primary_score = -1000
+
+e_zealandia = {
+	color = { 153 147 140 }
+	capital = c_nz_wellington
+	cultural_names = { name_list_maori = cn_aotearoa }
+
+	k_united_tribes = { #Formable Title
+		capital = c_nz_bay_of_islands
+		color = { 20 18 40 }
+		definite_form = yes
+		de_jure_drift_disabled = yes
+
+		ai_primary_priority = {
+			if = {
+				limit = { culture = { has_cultural_pillar = heritage_maori }}
+				add = @always_primary_score
+			}
+		}
+	}
+}
+
+e_north_zealand = {
+	color = { 153 147 140 }
+	capital = c_nz_auckland
+	cultural_names = { name_list_maori = cn_Ika_a_Maui }
+
+	k_auckland = {
+		color = { 126 105 122 }
+		capital = c_nz_auckland
+		cultural_names = { name_list_maori = cn_Tamaki_Makaurau }
+		
+		can_be_named_after_dynasty = no # aus todo remove after recording trailer!
+		
+		d_rodney_ward = {
+			color = { 55 20 23 }
+			cultural_names = { name_list_maori = cn_Mahurangi }
+
+			c_nz_kumeu = {
+				color = { 73 8 17 }
+				
+				b_nz_kumeu = {
+					province = 5470
+					color = { 129 182 242 }
+				}
+				b_nz_muriwai = {
+					province = 5471
+					color = { 113 183 180 }
+				}
+				b_nz_helensville = {
+					province = 5472
+					color = { 120 201 188 }
+				}
+				b_nz_south_head = {
+					province = 5473
+					color = { 129 195 187 }
+				}
+			}
+			c_nz_warkworth = {
+				color = { 70 19 29 }
+				
+				b_nz_warkworth = {
+					province = 5474
+					color = { 115 183 170 }
+				}
+				b_nz_mahurangi = {
+					province = 5475
+					color = { 123 193 182 }
+				}
+				b_nz_omaha = {
+					province = 5476
+					color = { 126 188 180 }
+				}
+			}
+			c_nz_wellsford = {
+				color = { 81 26 30 }
+				
+				b_nz_wellsford = {
+					province = 5477
+					color = { 121 200 185 }
+				}
+				b_nz_tomarata = {
+					province = 5478
+					color = { 130 191 182 }
+				}
+				b_nz_tapora = {
+					province = 5479
+					color = { 125 208 194 }
+				}
+			}
+			c_nz_riverhead = {
+				color = { 58 18 34 }
+				
+				b_nz_kaukapakapa = {
+					province = 5480
+					color = { 147 195 188 }
+				}
+				b_nz_riverhead = {
+					province = 5481
+					color = { 127 183 178 }
+				}
+			}
+			c_nz_barrier_islands = {
+				color = { 39 1 1 }
+				
+				b_nz_great_barrier = {
+					province = 5502
+					color = { 113 162 180 }
+				}
+				b_nz_little_barrier = {
+					province = 5503
+					color = { 123 168 186 }
+				}
+			}
+		}
+		d_auckland_isthmus = {
+			color = { 48 38 42 }
+			cultural_names = { name_list_maori = cn_TAmakinui }
+
+			c_nz_auckland = {
+				color = { 41 23 27 }
+				cultural_names = { name_list_maori = cn_Akarana }
+
+				b_nz_auckland = {
+					province = 5482
+					color = { 132 199 187 }
+				}
+				b_nz_one_tree_hill = {
+					province = 5483
+					color = { 137 206 159 }
+				}
+			}
+			c_nz_north_shore = {
+				color = { 55 47 47 }
+				
+				b_nz_north_shore = {
+					province = 5484
+					color = { 139 210 190 }
+				}
+				b_nz_albany = {
+					province = 5485
+					color = { 128 202 165 }
+				}
+				b_nz_hibiscus = {
+					province = 5486
+					color = { 121 185 190 }
+				}
+			}
+			c_nz_waitakere = {
+				color = { 57 40 38 }
+				
+				b_nz_waitakere = {
+					province = 5487
+					color = { 135 175 190 }
+				}
+				b_nz_henderson = {
+					province = 5488
+					color = { 115 211 175 }
+				}
+				b_nz_massey = {
+					province = 5500
+					color = { 115 196 171 }
+				}
+			}
+			c_nz_manukau = {
+				color = { 60 53 61 }
+				
+				b_nz_manukau = {
+					province = 5489
+					color = { 135 187 182 }
+				}
+				b_nz_howick = {
+					province = 5490
+					color = { 139 184 163 }
+				}
+				b_nz_pahurehure = {
+					province = 5491
+					color = { 124 201 162 }
+				}
+			}
+		}
+		d_franklin_ward = {
+			color = { 39 1 11 }
+			cultural_names = { name_list_maori = cn_Kohukohunui }
+
+			c_nz_franklin = {
+				color = { 39 1 15 }
+				
+				b_nz_beachlands = {
+					province = 5492
+					color = { 104 175 172 }
+				}
+				b_nz_orere = {
+					province = 5493
+					color = { 123 180 179 }
+				}
+				b_nz_clevedon = {
+					province = 5494
+					color = { 132 188 170 }
+				}
+			}
+			c_nz_pukekohe = {
+				color = { 47 1 1 }
+				
+				b_nz_pukekohe = {
+					province = 5495
+					color = { 111 196 174 }
+				}
+				b_nz_kingseat = {
+					province = 5496
+					color = { 119 206 180 }
+				}
+				b_nz_drury = {
+					province = 5497
+					color = { 125 200 162 }
+				}
+			}
+			c_nz_waiuku = {
+				color = { 40 1 1 }
+				
+				b_nz_glenbrook = {
+					province = 5498
+					color = { 107 182 172 }
+				}
+				b_nz_waiuku = {
+					province = 5499
+					color = { 128 205 197 }
+				}
+				b_nz_orua_bay = {
+					province = 5501
+					color = { 102 211 188 }
+				}
+			}
+		}
+	}
+
+	k_northland = {
+		color = { 100 109 100 }
+		capital = c_nz_whangarei
+		cultural_names = { name_list_maori = cn_Tai_Tokarau }
+		
+		d_whangarei = {
+			color = { 58 57 51 }
+			cultural_names = { name_list_maori = cn_WhangArei }
+			
+			c_nz_whangarei = {
+				color = { 38 32 28 }
+				cultural_names = { name_list_maori = cn_WhangArei }
+				
+				b_nz_whangarei = {
+					province = 5504
+					color = { 182 220 203 }
+				}
+					
+				b_nz_waiotira = { # c_nz_bream_bay = { # color = { 1 13 9 }
+					province = 5507
+					color = { 163 235 211 }
+				}
+				b_nz_ruakaka = {
+					province = 5508
+					color = { 174 239 198 }
+				}
+				b_nz_mangawhai_heads = {
+					province = 5509
+					color = { 177 225 209 }
+				}
+			}
+			c_nz_hikurangi = {
+				color = { 6 6 1 }
+				
+				b_nz_hikurangi = {
+					province = 5511
+					color = { 186 209 226 }
+				}
+				b_nz_whangaruru = {
+					province = 5512
+					color = { 160 219 195 }
+				}
+				b_nz_whananaki = {
+					province = 5513
+					color = { 187 215 229 }
+				}
+				b_nz_ruatangata = {
+					province = 5514
+					color = { 172 218 205 }
+				}
+			}
+			c_nz_mangakahia = {
+				color = { 22 13 7 }
+				
+				b_nz_maungatapere = {
+					province = 5515
+					color = { 156 206 196 }
+				}
+				b_nz_titoki = {
+					province = 5516
+					color = { 161 240 222 }
+				}
+				b_nz_pakotai = {
+					province = 5510
+					color = { 186 210 226 }
+				}
+			}
+		}
+		d_far_north = {
+			color = { 9 33 41 }
+			cultural_names = { name_list_maori = cn_Hiku_o_te_Ika }
+
+			c_nz_te_hiku = {
+				color = { 1 29 45 }
+				
+				b_nz_kaitaia = {
+					province = 5517
+					color = { 177 234 211 }
+				}
+				b_nz_doubtless_bay = {
+					province = 5518
+					color = { 185 220 214 }
+				}
+				b_nz_whatuwhiwhi = {
+					province = 5519
+					color = { 173 227 219 }
+				}
+				b_nz_aupori = {
+					province = 5520
+					color = { 160 218 217 }
+				}
+				b_nz_te_hapua = {
+					province = 5521
+					color = { 169 225 210 }
+				}
+			}
+			c_nz_bay_of_islands = {
+				color = { 1 39 45 }
+				
+				b_nz_kerikeri = {
+					province = 5522
+					color = { 167 212 212 }
+				}
+				b_nz_kawakawa = {
+					province = 5523
+					color = { 176 231 220 }
+				}
+				b_nz_russell = {
+					province = 5524
+					color = { 182 235 217 }
+				}
+				b_nz_whangaroa = {
+					province = 5525
+					color = { 177 211 204 }
+				}
+			}
+			c_nz_hokianga = {
+				color = { 100 150 170 }
+				
+				b_nz_kaikohe = {
+					province = 5526
+					color = { 180 222 204 }
+				}
+				b_nz_mangamuka = {
+					province = 5527
+					color = { 163 225 224 }
+				}
+				b_nz_north_hokianga = {
+					province = 5528
+					color = { 160 210 216 }
+				}
+				b_nz_south_hokianga = {
+					province = 5529
+					color = { 185 235 220 }
+				}
+			}
+		}
+		d_kaipara = {
+			color = { 41 35 31 }
+			#cultural_names
+
+			c_nz_kaipara = {
+				color = { 65 53 47 }
+				
+				b_nz_dargaville = {
+					province = 5530
+					color = { 160 214 221 }
+				}
+				b_nz_waipoua = {
+					province = 5531
+					color = { 179 233 202 }
+				}
+				b_nz_omamari = {
+					province = 5532
+					color = { 183 224 219 }
+				}
+				b_nz_te_kopuru = {
+					province = 5533
+					color = { 174 229 212 }
+				}
+				b_nz_pouto = {
+					province = 5534
+					color = { 181 212 204 }
+				}
+			}
+			c_nz_otamatea = {
+				color = { 43 41 27 }
+				
+				b_nz_ruawai = {
+					province = 5535
+					color = { 165 225 206 }
+				}
+				b_nz_paparoa = {
+					province = 5536
+					color = { 181 226 216 }
+				}
+				b_nz_maungaturoto = {
+					province = 5537
+					color = { 177 214 211 }
+				}
+			}
+			c_nz_kaiwaka = {
+				color = { 28 25 19 }
+				
+				b_nz_mangawhai = {
+					province = 5538
+					color = { 183 214 222 }
+				}
+				b_nz_kaiwaka = {
+					province = 5539
+					color = { 183 234 207 }
+				}
+				b_nz_tinopai = {
+					province = 5540
+					color = { 167 230 225 }
+				}
+			}
+		}
+		d_norfolk = {
+			color = { 173 240 202 }
+
+			c_norfolk_island = {
+				color = { 173 240 202 }
+
+				b_nz_norfolk_island = {
+					province = 5505
+					color = { 173 240 202 }
+				}
+			}
+		}
+		d_lord_howe = {
+			color = { 173 240 202 }
+
+			c_lord_howe_island = {
+				color = { 173 240 202 }
+
+				b_lord_howe_island = {
+					province = 5506
+					color = { 173 240 202 }
+				}
+			}
+		}
+	}
+
+	k_waikato = {
+		color = { 100 121 104 }
+		capital = c_nz_hamilton
+		#cultural_names
+
+		d_waikato = {
+			color = { 1 31 14 }
+			#cultural_names
+
+			c_nz_hamilton = {
+				color = { 1 45 23 }
+				cultural_names = { name_list_maori = cn_Kirikiriroa }
+
+				b_nz_hamilton = {
+					province = 5541
+					color = { 29 52 107 }
+				}
+				b_nz_tamahere = {
+					province = 5543
+					color = { 30 42 113 }
+				}
+				b_nz_waerenga = {
+					province = 5550
+					color = { 46 31 118 }
+				}
+				b_nz_hukanui = {
+					province = 5551
+					color = { 38 32 117 }
+				}
+			}
+			c_nz_raglan = {
+				color = { 28 48 25 }
+				
+				b_nz_raglan = {
+					province = 5544
+					color = { 31 49 111 }
+				}
+				b_nz_ruawaro = {
+					province = 5545
+					color = { 37 37 116 }
+				}
+				b_nz_kaketu_range = {
+					province = 5546
+					color = { 32 55 120 }
+				}
+			}
+			c_nz_port_waikato = {
+				color = { 28 44 24 }
+				
+				b_nz_port_waikato = {
+					province = 5547
+					color = { 39 55 103 }
+				}
+				b_nz_tuakau = {
+					province = 5548
+					color = { 34 57 120 }
+				}
+				b_nz_onewhero = {
+					province = 5549
+					color = { 49 40 120 }
+				}
+			}
+			c_nz_te_kauwhata = {
+				color = { 1 20 1 }
+				
+				b_nz_huntly = {
+					province = 5552
+					color = { 36 48 112 }
+				}
+				b_nz_pokeno = {
+					province = 5553
+					color = { 47 41 99 }
+				}
+				b_nz_te_kauwhata = {
+					province = 5554
+					color = { 30 44 117 }
+				}
+			}
+			c_nz_mangatangi = {
+				color = { 1 26 1 }
+				
+				b_nz_mangatangi = {
+					province = 5555
+					color = { 49 44 102 }
+				}
+				b_nz_maramarua = {
+					province = 5556
+					color = { 43 54 115 }
+				}
+				b_nz_hunua = {
+					province = 5591
+					color = { 42 52 114 }
+				}
+				b_nz_pukorokoro = {
+					province = 5592
+					color = { 44 33 116 }
+				}
+			
+			}
+		}
+		d_waipa = {
+			color = { 1 28 1 }
+			cultural_names = { name_list_maori = cn_WaipA }
+
+			c_nz_maungatautari = {
+				color = { 1 24 1 }
+				
+				b_nz_cambridge = {
+					province = 5557
+					color = { 29 36 116 }
+				}
+				b_nz_maungatautari = {
+					province = 5558
+					color = { 29 37 102 }
+				}
+				b_nz_te_miro = {
+					province = 5559
+					color = { 32 48 102 }
+				}
+			}
+			c_nz_pirongia = {
+				color = { 1 13 1 }
+				
+				b_nz_pirongia = {
+					province = 5560
+					color = { 34 42 103 }
+				}
+				b_nz_ohaupo = {
+					province = 5561
+					color = { 32 50 98 }
+				}
+				b_nz_kakepuku = {
+					province = 5562
+					color = { 48 41 119 }
+				}
+			}
+			c_nz_te_awamutu = {
+				color = { 1 34 18 }
+				
+				b_nz_te_awamutu = {
+					province = 5563
+					color = { 33 41 108 }
+				}
+				b_nz_pukeatua = {
+					province = 5564
+					color = { 46 54 114 }
+				}
+			}
+		}
+		d_otorohanga = {
+			color = { 43 47 31 }
+			cultural_names = { name_list_maori = cn_O_torohanga }
+
+			c_nz_otorohanga = {
+				color = { 59 63 40 }
+				
+				b_nz_otorohanga = {
+					province = 5565
+					color = { 29 55 116 }
+				}
+				b_nz_kio_kio = {
+					province = 5566
+					color = { 40 49 98 }
+				}
+				b_nz_korakonui = {
+					province = 5567
+					color = { 33 31 102 }
+				}
+			}
+			c_nz_kawhia_tihiroa = {
+				color = { 19 28 7 }
+				
+				b_nz_kawhia = {
+					province = 5568
+					color = { 25 53 107 }
+				}
+				b_nz_tihiroa = {
+					province = 5569
+					color = { 36 37 119 }
+				}
+			}
+			c_nz_wharepuhunga = {
+				color = { 48 47 15 }
+				
+				b_nz_wharepuhunga = {
+					province = 5570
+					color = { 42 40 103 }
+				}
+				b_nz_waipa_valley = {
+					province = 5571
+					color = { 42 36 115 }
+				}
+				b_nz_waimahora = {
+					province = 5572
+					color = { 34 46 105 }
+				}
+			}
+		}
+		d_waitomo = {
+			color = { 1 19 1 }
+			#cultural_names
+
+			c_nz_te_kuiti = {
+				color = { 19 37 25 }
+				
+				b_nz_te_kuiti = {
+					province = 5573
+					color = { 44 43 99 }
+				}
+				b_nz_rangitoto = {
+					province = 5574
+					color = { 26 41 118 }
+				}
+				b_nz_benneydale = {
+					province = 5575
+					color = { 39 55 101 }
+				}
+				b_nz_tiroa = {
+					province = 5857
+					color = { 68 133 21 }
+				}
+				b_nz_pureora = {
+					province = 5858
+					color = { 43 106 23 }
+				}
+			}
+			c_nz_piopio = {
+				color = { 19 30 12 }
+				
+				b_nz_piopio = {
+					province = 5576
+					color = { 29 36 104 }
+				}
+				b_nz_aria = {
+					province = 5577
+					color = { 31 42 99 }
+				}
+				b_nz_te_mapara = {
+					province = 5578
+					color = { 47 39 108 }
+				}
+			}
+			c_nz_mokau = {
+				color = { 1 22 1 }
+				
+				b_nz_mokau = {
+					province = 5579
+					color = { 30 43 120 }
+				}
+				b_nz_mahoenui = {
+					province = 5580
+					color = { 37 36 119 }
+				}
+				b_nz_awakino = {
+					province = 5581
+					color = { 32 36 101 }
+				}
+			}
+			c_nz_taharoa = {
+				color = { 53 44 116 }
+			
+				b_nz_taharoa = {
+					province = 5631
+					color = { 53 44 116 }
+				}
+				b_nz_marokopa = {
+					province = 5635
+					color = { 50 53 119 }
+				}
+				b_nz_te_anga = {
+					province = 5650
+					color = { 39 59 139 }
+				}
+			}
+		}
+		d_thames_coromandel = {
+			color = { 30 45 12 }
+			cultural_names = { name_list_maori = c_nz_hauraki }
+
+			c_nz_thames_valley = {
+				color = { 33 52 38 }
+				
+				b_nz_thames = {
+					province = 5582
+					color = { 48 35 96 }
+				}
+				b_nz_tairua = {
+					province = 5583
+					color = { 47 50 101 }
+				}
+				b_nz_whangamata = {
+					province = 5584
+					color = { 34 32 107 }
+				}
+			}
+			c_nz_coromandel = {
+				color = { 35 53 1 }
+				
+				b_nz_coromandel = {
+					province = 5585
+					color = { 27 36 120 }
+				}
+				b_nz_whitianga = {
+					province = 5586
+					color = { 38 36 104 }
+				}
+				b_nz_colville = {
+					province = 5587
+					color = { 45 33 99 }
+				}
+			}
+			c_nz_waihi_paeroa = {
+				color = { 31 39 1 }
+				
+				b_nz_waihi = {
+					province = 5588
+					color = { 38 48 111 }
+				}
+				b_nz_paeroa = {
+					province = 5589
+					color = { 36 41 102 }
+				}
+				b_nz_golden_valley = {
+					province = 5590
+					color = { 45 42 108 }
+				}
+			}
+			c_nz_hauraki = {
+				color = { 36 52 1 }
+				
+				b_nz_ngatea = {
+					province = 5593
+					color = { 28 44 106 }
+				}
+				b_nz_kopuatai = {
+					province = 5594
+					color = { 49 41 120 }
+				}
+				b_nz_waitakaruru = {
+					province = 5595
+					color = { 41 55 99 }
+				}
+			}
+		}
+		d_matamata_piako = {
+			color = { 13 43 30 }
+			#cultural_names
+
+			c_nz_matamata = {
+				color = { 1 51 34 }
+				
+				b_nz_matamata = {
+					province = 5596
+					color = { 45 41 102 }
+				}
+				b_nz_waharoa = {
+					province = 5597
+					color = { 30 35 120 }
+				}
+				b_nz_walton = {
+					province = 5598
+					color = { 31 42 107 }
+				}
+			}
+			c_nz_piako = {
+				color = { 6 53 41 }
+				
+				b_nz_morrinsville = {
+					province = 5599
+					color = { 36 54 109 }
+				}
+				b_nz_tahuna = {
+					province = 5600
+					color = { 49 48 102 }
+				}
+				b_nz_te_aroha = {
+					province = 5602
+					color = { 48 40 119 }
+				}
+				b_nz_waihou = {
+					province = 5603
+					color = { 37 36 120 }
+				}
+			}
+			c_nz_tokoroa = {
+				color = { 1 30 28 }
+				
+				b_nz_tokoroa = {
+					province = 5605
+					color = { 39 49 106 }
+				}
+				b_nz_wiltsdown = {
+					province = 5606
+					color = { 27 34 98 }
+				}
+				b_nz_mamaku_ranges = {
+					province = 5607
+					color = { 37 41 98 }
+				}
+			}
+			c_nz_putaruru = {
+				color = { 28 45 37 }
+				
+				b_nz_putaruru = {
+					province = 5608
+					color = { 50 52 101 }
+				}
+				b_nz_tirau = {
+					province = 5609
+					color = { 28 48 114 }
+				}
+				b_nz_arapuni = {
+					province = 5610
+					color = { 36 55 108 }
+				}
+			}
+		}
+		d_taupo = {
+			color = { 18 34 1 }
+			cultural_names = { name_list_maori = cn_TaupO }
+
+			c_nz_taupo = {
+				color = { 31 44 24 }
+				
+				b_nz_taupo = {
+					province = 5614
+					color = { 37 33 105 }
+				}
+				b_nz_broadlands = {
+					province = 5615
+					color = { 28 40 95 }
+				}
+				b_nz_iwitahi = {
+					province = 5616
+					color = { 45 39 91 }
+				}
+			}
+			c_nz_mangakino = {
+				color = { 26 32 1 }
+				
+				b_nz_mangakino = {
+					province = 5617
+					color = { 37 30 109 }
+				}
+				b_nz_pouakani = {
+					province = 5618
+					color = { 29 25 106 }
+				}
+				b_nz_tihoi = {
+					province = 5619
+					color = { 37 29 110 }
+				}
+				b_nz_kuratau = {
+					province = 5620
+					color = { 21 30 110 }
+				}
+				b_nz_kinloch = {
+					province = 5621
+					color = { 23 27 108 }
+				}
+			}
+			c_nz_turangi = {
+				color = { 18 36 1 }
+				
+				b_nz_turangi = {
+					province = 5622
+					color = { 26 38 91 }
+				}
+				b_nz_tongariro = {
+					province = 5623
+					color = { 28 48 115 }
+				}
+				b_nz_motutere = {
+					province = 5624
+					color = { 34 46 106 }
+				}
+				b_nz_hatepe = {
+					province = 5625
+					color = { 49 42 109 }
+				}
+				b_nz_rangipo = {
+					province = 5626
+					color = { 35 44 96 }
+				}
+			}
+			c_nz_taharua_valley = {
+				color = { 47 1 42 }
+				
+				b_nz_poronui = {
+					province = 5773
+					color = { 10 46 56 }
+				}
+				b_nz_ripia = {
+					province = 5774
+					color = { 28 48 71 }
+				}
+			}
+			c_nz_rangitaiki = {
+				color = { 38 29 36 }
+				
+				b_nz_rangitaiki = {
+					province = 5672
+					color = { 35 57 139 }
+				}
+				b_nz_lake_pouarua = {
+					province = 5673
+					color = { 47 57 134 }
+				}
+			}
+		}
+	}
+
+	k_bay_of_plenty = {
+		color = { 100 120 120 }
+		capital = c_nz_whakatane
+		cultural_names = { name_list_maori = cn_Moana_a_Toi }
+
+		d_tauranga = {
+			color = { 41 53 58 }
+			#cultural_names
+
+			c_nz_tauranga = {
+				color = { 39 61 75 }
+				
+				b_nz_tauranga = {
+					province = 5627
+					color = { 48 41 123 }
+				}
+				b_nz_omokoroa = {
+					province = 5633
+					color = { 46 61 120 }
+				}
+				b_nz_waihi_beach = {
+					province = 5634
+					color = { 38 62 138 }
+				}
+			}
+			c_nz_kaimai = {
+				color = { 13 41 46 }
+
+				b_nz_pyes_pa = {
+					province = 5628
+					color = { 52 46 130 }
+				}
+				b_nz_omanawa = {
+					province = 5629
+					color = { 60 44 120 }
+				}
+				b_nz_te_puke = {
+					province = 5630
+					color = { 36 60 117 }
+				}
+				b_nz_papamoa = {
+					province = 5632
+					color = { 54 56 137 }
+				}
+			}
+			c_nz_maketu = {
+				color = { 46 53 118 }
+
+				b_nz_maketu = {
+					province = 5542
+					color = { 46 53 118 }
+				}
+				b_nz_pukehina = {
+					province = 5601
+					color = { 36 33 115 }
+				}
+				b_nz_matata = {
+					province = 5604
+					color = { 25 54 105 }
+				}
+			}
+		}
+		d_rotorua = {
+			color = { 1 18 37 }
+			#cultural_names
+
+			c_nz_rotorua = {
+				color = { 1 18 65 }
+				
+				b_nz_rotorua = {
+					province = 5636
+					color = { 51 55 140 }
+				}
+				b_nz_mamaku = {
+					province = 5637
+					color = { 52 41 138 }
+				}
+				b_nz_ngongotaha = {
+					province = 5638
+					color = { 47 61 138 }
+				}
+			}
+			c_nz_mourea = {
+				color = { 17 34 67 }
+				
+				b_nz_mourea = {
+					province = 5639
+					color = { 42 44 115 }
+				}
+				b_nz_rotoiti = {
+					province = 5640
+					color = { 48 51 137 }
+				}
+				b_nz_lake_rotoma = {
+					province = 5641
+					color = { 47 62 132 }
+				}
+			}
+			c_nz_te_ipu_wai = {
+				color = { 21 41 61 }
+				
+				b_nz_tarawera = {
+					province = 5642
+					color = { 49 44 137 }
+				}
+				b_nz_rerewhakaaitu = {
+					province = 5643
+					color = { 49 52 124 }
+				}
+				b_nz_waimangu = {
+					province = 5644
+					color = { 54 62 127 }
+				}
+			}
+			c_nz_reporoa = {
+				color = { 12 42 29 }
+				
+				b_nz_reporoa = {
+					province = 5611
+					color = { 40 53 113 }
+				}
+				b_nz_atiamuri = {
+					province = 5612
+					color = { 48 43 110 }
+				}
+				b_nz_waikite_valley = {
+					province = 5613
+					color = { 31 31 119 }
+				}
+			}
+		}
+		d_whakatane = {
+			color = { 23 19 19 }
+			cultural_names = { name_list_maori = cn_WhakatAne }
+
+			c_nz_whakatane = {
+				color = { 37 24 18 }
+				
+				b_nz_whakatane = {
+					province = 5645
+					color = { 36 65 136 }
+				}
+				b_nz_ohope = {
+					province = 5646
+					color = { 55 43 138 }
+				}
+				b_nz_awakeri = {
+					province = 5647
+					color = { 54 61 138 }
+				}
+				b_nz_edgecumbe = {
+					province = 5648
+					color = { 50 59 115 }
+				}
+			}
+			c_nz_te_urewa = {
+				color = { 15 1 1 }
+				
+				b_nz_matahi = {
+					province = 5652
+					color = { 51 47 132 }
+				}
+				b_nz_ruatoki = {
+					province = 5653
+					color = { 38 45 126 }
+				}
+				b_nz_taneatua = {
+					province = 5654
+					color = { 52 40 128 }
+				}
+				b_nz_waimana = {
+					province = 5655
+					color = { 46 58 130 }
+				}
+			}
+			c_nz_galatea = {
+				color = { 23 19 1 }
+				
+				b_nz_galatea = {
+					province = 5656
+					color = { 48 40 137 }
+				}
+				b_nz_waiohau = {
+					province = 5657
+					color = { 45 55 140 }
+				}
+				b_nz_matahina = {
+					province = 5658
+					color = { 57 56 117 }
+				}
+				b_nz_kawerau = {
+					province = 5649
+					color = { 50 43 124 }
+				}
+				b_nz_te_teko = {
+					province = 5651
+					color = { 35 45 121 }
+				}
+			}
+			c_nz_murupara = {
+				color = { 38 30 28 }
+				
+				b_nz_murupara = {
+					province = 5659
+					color = { 44 42 137 }
+				}
+				b_nz_minginui = {
+					province = 5660
+					color = { 60 63 129 }
+				}
+				b_nz_kaingaroa_forest = {
+					province = 5661
+					color = { 49 56 127 }
+				}
+				b_nz_ruatahuna = {
+					province = 5662
+					color = { 42 61 131 }
+				}
+			}
+		}
+		d_opotiki = {
+			color = { 26 29 40 }
+			cultural_names = { name_list_maori = cn_OpOtiki }
+
+			c_nz_opotiki = {
+				color = { 49 48 56 }
+				
+				b_nz_opotiki = {
+					province = 5663
+					color = { 55 40 126 }
+				}
+				b_nz_otara = {
+					province = 5664
+					color = { 40 51 130 }
+				}
+				b_nz_waioeka = {
+					province = 5665
+					color = { 35 40 140 }
+				}
+				b_nz_waiotahe = {
+					province = 5666
+					color = { 52 55 129 }
+				}
+			}
+			c_nz_cape_runaway = {
+				color = { 47 43 49 }
+				
+				b_nz_cape_runaway = {
+					province = 5667
+					color = { 42 50 120 }
+				}
+				b_nz_hawai = {
+					province = 5668
+					color = { 41 46 137 }
+				}
+				b_nz_omaio = {
+					province = 5669
+					color = { 49 43 117 }
+				}
+				b_nz_te_kaha = {
+					province = 5670
+					color = { 43 58 134 }
+				}
+				b_nz_raukokore = {
+					province = 5671
+					color = { 35 42 133 }
+				}
+			}
+			c_nz_motu = {
+				color = { 26 40 48 }
+				
+				b_nz_motu = {
+					province = 5674
+					color = { 44 56 137 }
+				}
+				b_nz_oponae = {
+					province = 5675
+					color = { 52 64 117 }
+				}
+				b_nz_whitikau = {
+					province = 5676
+					color = { 59 48 135 }
+				}
+				b_nz_takaputahi = {
+					province = 5677
+					color = { 57 52 133 }
+				}
+			}
+		}
+	}
+
+	k_gisborne = {
+		color = { 100 100 119 }
+		capital = c_nz_gisborne
+		cultural_names = { name_list_maori = cn_Tairawhiti }
+
+		d_poverty_bay = {
+			color = { 27 5 30 }
+			cultural_names = { name_list_maori = cn_TUranganui_a_Kiwa }
+
+			c_nz_gisborne = {
+				color = { 36 21 50 }
+				
+				b_nz_gisborne = {
+					province = 5678
+					color = { 27 150 192 }
+				}
+				b_nz_bartletts = {
+					province = 5679
+					color = { 17 156 183 }
+				}
+				b_nz_whangara = {
+					province = 5680
+					color = { 29 144 177 }
+				}
+			}
+			c_nz_waipaoa = {
+				color = { 38 4 23 }
+				
+				b_nz_waipaoa = {
+					province = 5681
+					color = { 24 138 198 }
+				}
+				b_nz_wharekopae = {
+					province = 5682
+					color = { 3 151 173 }
+				}
+				b_nz_matawai = {
+					province = 5683
+					color = { 30 161 189 }
+				}
+				b_nz_whatatutu = {
+					province = 5684
+					color = { 8 152 174 }
+				}
+			}
+		}
+		d_east_cape = {
+			color = { 1 18 41 }
+			cultural_names = { name_list_maori = cn_Waiapu }
+
+			c_nz_matakaoa = {
+				color = { 1 21 81 }
+				
+				b_nz_matakaoa = {
+					province = 5685
+					color = { 27 143 191 }
+				}
+				b_nz_tikitiki = {
+					province = 5686
+					color = { 16 140 172 }
+				}
+				b_nz_te_araroa = {
+					province = 5687
+					color = { 13 148 202 }
+				}
+				b_nz_hicks_bay = {
+					province = 5688
+					color = { 20 165 190 }
+				}
+				b_nz_east_cape = {
+					province = 5689
+					color = { 3 159 185 }
+				}
+			}
+			c_nz_waiapu_valley = {
+				color = { 1 22 72 }
+				
+				b_nz_waiapu = {
+					province = 5690
+					color = { 35 161 200 }
+				}
+				b_nz_ruatoria = {
+					province = 5691
+					color = { 19 150 189 }
+				}
+				b_nz_pakihiroa = {
+					province = 5692
+					color = { 18 142 183 }
+				}
+				b_nz_raukumara = {
+					province = 5693
+					color = { 2 156 185 }
+				}
+				b_nz_mangatu = {
+					province = 5694
+					color = { 6 169 185 }
+				}
+			}
+			c_nz_tawhiti = {
+				color = { 1 28 81 }
+				
+				b_nz_tokomaru_bay = {
+					province = 5695
+					color = { 6 156 170 }
+				}
+				b_nz_te_puia_springs = {
+					province = 5696
+					color = { 31 143 178 }
+				}
+				b_nz_uawa_river = {
+					province = 5697
+					color = { 5 147 194 }
+				}
+				b_nz_tauwhareparae = {
+					province = 5698
+					color = { 4 157 188 }
+				}
+			}
+		}
+	}
+
+	k_hawkes_bay = {
+		color = { 134 120 100 }
+		capital = c_nz_napier
+		cultural_names = { name_list_maori = cn_Matau_a_Maui }
+			
+		d_nz_hastings = {
+			color = { 42 1 1 }
+			cultural_names = { name_list_maori = cn_Heretaunga }
+
+			c_nz_napier = {
+				color = { 45 4 1 }
+				cultural_names = { name_list_maori = cn_Ahuriri }
+
+				b_nz_napier = {
+					province = 5731
+					color = { 10 46 74 }
+				}
+				b_nz_havelock_north = {
+					province = 5732
+					color = { 0 37 57 }
+				}
+				b_nz_clive = {
+					province = 5733
+					color = { 12 66 66 }
+				}
+				b_nz_flaxmere = {
+					province = 5734
+					color = { 32 40 87 }
+				}
+			}
+			c_nz_tutira = {
+				color = { 43 5 1 }
+				
+				b_nz_tutira = {
+					province = 5735
+					color = { 19 64 64 }
+				}
+				b_nz_eskdale = {
+					province = 5736
+					color = { 7 60 64 }
+				}
+				b_nz_putorino = {
+					province = 5737
+					color = { 24 44 70 }
+				}
+				b_nz_tangoio = {
+					province = 5738
+					color = { 3 47 69 }
+				}
+				b_nz_te_pohue = {
+					province = 5739
+					color = { 25 45 83 }
+				}
+				b_nz_whirinaki = {
+					province = 5740
+					color = { 2 64 78 }
+				}
+			}
+			c_nz_kaweka = {
+				color = { 45 1 1 }
+				
+				b_nz_dartmoor = {
+					province = 5741
+					color = { 25 56 69 }
+				}
+				b_nz_kuripapango = {
+					province = 5742
+					color = { 27 47 58 }
+				}
+				b_nz_patoka = {
+					province = 5743
+					color = { 15 37 83 }
+				}
+				b_nz_puketapu = {
+					province = 5744
+					color = { 4 61 77 }
+				}
+				b_nz_crownthorpe = {
+					province = 5745
+					color = { 3 41 77 }
+				}
+				b_nz_te_haroto = {
+					province = 5746
+					color = { 7 67 76 }
+				}
+			}
+			c_nz_maraekakaho = {
+				color = { 58 1 1 }
+				
+				b_nz_maraekakaho = {
+					province = 5747
+					color = { 19 42 68 }
+				}
+				b_nz_kereru = {
+					province = 5748
+					color = { 18 55 67 }
+				}
+				b_nz_te_otepu = {
+					province = 5749
+					color = { 4 47 84 }
+				}
+			}
+			c_nz_poukawa = {
+				color = { 39 1 1 }
+				
+				b_nz_poukawa = {
+					province = 5750
+					color = { 8 69 64 }
+				}
+				b_nz_ocean_beach = {
+					province = 5751
+					color = { 18 54 88 }
+				}
+				b_nz_elsthorpe = {
+					province = 5752
+					color = { 7 49 56 }
+				}
+				b_nz_te_hauke = {
+					province = 5753
+					color = { 13 58 83 }
+				}
+			}
+		}
+		d_wairoa = {
+			color = { 59 1 1 }
+			cultural_names = { name_list_maori = cn_Te_Wairoa }
+
+			c_nz_wairoa = {
+				color = { 69 14 28 }
+				
+				b_nz_wairoa = {
+					province = 5754
+					color = { 6 41 66 }
+				}
+				b_nz_frasertown = {
+					province = 5755
+					color = { 35 68 58 }
+				}
+				b_nz_nuhaka = {
+					province = 5756
+					color = { 30 41 67 }
+				}
+			}
+			c_nz_mohaka = {
+				color = { 30 65 76 }
+		
+				b_nz_mohaka = {
+					province = 5757
+					color = { 30 65 76 }
+				}
+				b_nz_kotemaori = {
+					province = 5758
+					color = { 17 43 80 }
+				}
+				b_nz_kaweka = {
+					province = 5759
+					color = { 22 54 59 }
+				}
+				b_nz_waikaremoana = {
+					province = 5760
+					color = { 21 40 67 }
+				}
+			}
+		}
+		d_tukituki = {
+			color = { 38 1 26 }
+			#cultural_names
+
+			c_nz_ruataniwha = {
+				color = { 52 1 26 }
+				
+				b_nz_waipawa = {
+					province = 5761
+					color = { 30 46 84 }
+				}
+				b_nz_argyll = {
+					province = 5762
+					color = { 4 35 84 }
+				}
+				b_nz_patangata = {
+					province = 5763
+					color = { 9 56 84 }
+				}
+				b_nz_pukehou = {
+					province = 5764
+					color = { 23 47 80 }
+				}
+			}
+			c_nz_atangata = {
+				color = { 58 2 48 }
+								
+				b_nz_wallingford = {
+					province = 5765
+					color = { 28 41 68 }
+				}
+				b_nz_blackhead = {
+					province = 5766
+					color = { 22 42 73 }
+				}
+				b_nz_omakere = {
+					province = 5767
+					color = { 5 43 79 }
+				}
+				b_nz_taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu = {
+					province = 5768
+					color = { 15 44 90 }
+				}
+			}
+			c_nz_ruahine = {
+				color = { 38 8 44 }
+				
+				b_nz_ashley_clinton = {
+					province = 5769
+					color = { 7 55 81 }
+				}
+				b_nz_flemington = {
+					province = 5770
+					color = { 35 70 89 }
+				}
+				b_nz_tikokino = {
+					province = 5771
+					color = { 21 70 81 }
+				}
+				b_nz_mount_maropea = {
+					province = 5772
+					color = { 16 40 85 }
+				}
+			}
+
+		}
+	}
+
+	k_taranaki = {
+		color = { 127 100 100 }
+		capital = c_nz_stratford
+		
+		d_new_plymouth = {
+			color = { 45 18 1 }
+			cultural_names = { name_list_maori = cn_NgAmotu }
+
+			c_nz_new_plymouth = {
+				color = { 26 1 1 }
+				
+				b_nz_new_plymouth = {
+					province = 5777
+					color = { 15 15 70 }
+				}
+				b_nz_waitara = {
+					province = 5778
+					color = { 19 22 60 }
+				}
+				b_nz_inglewood = {
+					province = 5779
+					color = { 13 13 57 }
+				}
+				b_nz_oakura = {
+					province = 5780
+					color = { 32 43 66 }
+				}
+			}
+			c_nz_urenui = {
+				color = { 53 14 1 }
+				
+				b_nz_urenui = {
+					province = 5781
+					color = { 28 41 77 }
+				}
+				b_nz_uruti = {
+					province = 5782
+					color = { 10 14 67 }
+				}
+				b_nz_tongaporutu = {
+					province = 5783
+					color = { 23 45 60 }
+				}
+			}
+		}
+		d_stratford = {
+			color = { 48 34 41 }
+			cultural_names = { name_list_maori = cn_Whakaahurangi }
+
+			c_nz_stratford = {
+				color = { 64 38 38 }
+				
+				b_nz_stratford = {
+					province = 5784
+					color = { 30 19 84 }
+				}
+				b_nz_midhirst = {
+					province = 5785
+					color = { 27 27 63 }
+				}
+				b_nz_eltham = {
+					province = 5786
+					color = { 23 24 70 }
+				}
+			}
+			c_nz_strathmore = {
+				color = { 63 38 55 }
+				
+				b_nz_strathmore = {
+					province = 5787
+					color = { 29 12 59 }
+				}
+				b_nz_toko = {
+					province = 5788
+					color = { 26 31 82 }
+				}
+				b_nz_ratapiko = {
+					province = 5789
+					color = { 30 16 76 }
+				}
+			}
+		}
+		d_south_taranaki = {
+			color = { 59 29 40 }
+			cultural_names = { name_list_maori = cn_Te_Kurae }
+
+			c_nz_opunake = {
+				color = { 57 20 35 }
+				
+				b_nz_opunake = {
+					province = 5790
+					color = { 6 13 73 }
+				}
+				b_nz_rahotu = {
+					province = 5791
+					color = { 17 15 65 }
+				}
+				b_nz_okato = {
+					province = 5792
+					color = { 7 11 57 }
+				}
+			}
+			c_nz_hawera = {
+				color = { 54 21 20 }
+				
+				b_nz_hawera = {
+					province = 5793
+					color = { 20 17 69 }
+				}
+				b_nz_okaiawa = {
+					province = 5794
+					color = { 6 22 75 }
+				}
+				b_nz_manaia = {
+					province = 5795
+					color = { 21 32 73 }
+				}
+				b_nz_kaponga = {
+					province = 5796
+					color = { 37 28 76 }
+				}
+			}
+			c_nz_ohangai = {
+				color = { 82 23 41 }
+				
+				b_nz_ohangai = {
+					province = 5797
+					color = { 33 41 65 }
+				}
+				b_nz_alton = {
+					province = 5798
+					color = { 12 37 77 }
+				}
+				b_nz_kakaramea = {
+					province = 5799
+					color = { 30 22 65 }
+				}
+			}
+			c_nz_patea = {
+				color = { 43 1 17 }
+				
+				b_nz_patea = {
+					province = 5800
+					color = { 16 40 58 }
+				}
+				b_nz_waverly = {
+					province = 5801
+					color = { 26 34 61 }
+				}
+				b_nz_waiinu_beach = {
+					province = 5802
+					color = { 29 43 64 }
+				}
+				b_nz_ngamatapouri = {
+					province = 5803
+					color = { 29 42 58 }
+				}
+			}
+		}
+	}
+
+	k_manawatu_whanganui = {
+		color = { 107 112 141 }
+		capital = c_nz_palmerston
+		cultural_names = { name_list_maori = cn_ManawatU_Whanganui }
+
+		d_manawatu = {
+			color = { 18 30 92 }
+			cultural_names = { name_list_maori = cn_ManawatU }
+
+			c_nz_palmerston = {
+				color = { 1 29 81 }
+				
+				b_nz_palmerston_north = {
+					province = 5804
+					color = { 52 104 37 }
+				}
+				b_nz_ashhurst = {
+					province = 5805
+					color = { 69 108 31 }
+				}
+			}
+			c_nz_feilding = {
+				color = { 36 37 73 }
+				
+				b_nz_feilding = {
+					province = 5806
+					color = { 57 118 55 }
+				}
+				b_nz_rongotea = {
+					province = 5807
+					color = { 67 128 26 }
+				}
+			}
+			c_nz_upper_manawatu = {
+				color = { 13 16 87 }
+				
+
+				b_nz_pohangina = {
+					province = 5808
+					color = { 49 127 38 }
+				}
+				b_nz_waituna_west = {
+					province = 5809
+					color = { 66 102 23 }
+				}
+				b_nz_rangiwahia = {
+					province = 5810
+					color = { 67 113 25 }
+				}
+			}
+		}
+		d_tararua = {
+			color = { 26 48 85 }
+			#cultural_names
+
+			c_nz_dannelaw = {
+				color = { 98 116 135 }
+				
+				b_nz_dannevirke = {
+					province = 5811
+					color = { 54 110 36 }
+				}
+				b_nz_woodville = {
+					province = 5818
+					color = { 68 100 24 }
+				}
+
+			}
+			c_nz_north_tararua = {
+				color = { 35 66 99 }
+				
+				b_nz_pongaroa = {
+					province = 5813
+					color = { 67 120 25 }
+				}
+				b_nz_akitio = {
+					province = 5814
+					color = { 53 133 38 }
+				}
+				b_nz_herbertville = {
+					province = 5812
+					color = { 65 115 38 }
+				}
+				b_nz_waitahora = {
+					province = 5815
+					color = { 40 105 52 }
+				}
+			}
+			c_nz_south_tararua = {
+				color = { 1 36 78 }
+				
+				b_nz_eketahuna = {
+					province = 5816
+					color = { 47 112 46 }
+				}
+				b_nz_pahiatua = {
+					province = 5817
+					color = { 55 128 26 }
+				}
+				b_nz_makuri = {
+					province = 5819
+					color = { 37 100 42 }
+				}
+				b_nz_alfredton = {
+					province = 5820
+					color = { 51 124 40 }
+				}
+			}
+		}
+		d_horowhenua = {
+			color = { 42 31 69 }
+			#cultural_names
+
+			c_nz_waiopehu = {
+				color = { 41 20 53 }
+				
+				b_nz_levin = {
+					province = 5821
+					color = { 52 123 22 }
+				}
+				b_nz_ohau = {
+					province = 5822
+					color = { 60 106 48 }
+				}
+				b_nz_manakau = {
+					province = 5823
+					color = { 58 128 28 }
+				}
+				b_nz_hokio = {
+					province = 5824
+					color = { 40 103 30 }
+				}
+			}
+			c_nz_kere_kere = {
+				color = { 45 25 89 }
+				
+				b_nz_foxton = {
+					province = 5825
+					color = { 58 103 46 }
+				}
+				b_nz_foxton_beach = {
+					province = 5826
+					color = { 38 107 54 }
+				}
+				b_nz_himatangi = {
+					province = 5827
+					color = { 46 101 45 }
+				}
+			}
+			c_nz_miranui = {
+				color = { 53 34 96 }
+				
+				b_nz_shannon = {
+					province = 5828
+					color = { 35 113 33 }
+				}
+				b_nz_mangaore = {
+					province = 5829
+					color = { 49 132 42 }
+				}
+				b_nz_tokomaru = {
+					province = 5830
+					color = { 65 120 36 }
+				}
+			}
+		}
+		d_whanganui = {
+			color = { 36 23 98 }
+			#cultural_names
+
+			c_nz_wanganui = {
+				color = { 9 2 72 }
+				
+				b_nz_wanganui = {
+					province = 5831
+					color = { 49 121 28 }
+				}
+				b_nz_kai_iwi = {
+					province = 5832
+					color = { 61 126 35 }
+				}
+				b_nz_fordell = {
+					province = 5833
+					color = { 56 130 42 }
+				}
+			}
+			c_nz_jerusalem = {
+				color = { 1 20 111 }
+				
+				b_nz_jerusalem = {
+					province = 5834
+					color = { 55 125 50 }
+				}
+				b_nz_ranana = {
+					province = 5835
+					color = { 60 112 23 }
+				}
+				b_nz_koriniti = {
+					province = 5836
+					color = { 41 114 53 }
+				}
+			}
+			c_nz_mangamahu = {
+				color = { 56 27 106 }
+				
+				b_nz_mangamahu = {
+					province = 5837
+					color = { 55 108 40 }
+				}
+				b_nz_kakatahi = {
+					province = 5838
+					color = { 35 122 48 }
+				}
+				b_nz_parikino = {
+					province = 5839
+					color = { 42 131 55 }
+				}
+			}
+		}
+		d_rangitikei = {
+			color = { 43 40 78 }
+			#cultural_names
+
+			c_nz_tiikeitia_ki_tai = {
+				color = { 29 31 78 }
+				
+				b_nz_ratana = {
+					province = 5840
+					color = { 43 116 30 }
+				}
+				b_nz_bulls = {
+					province = 5841
+					color = { 67 124 54 }
+				}
+				b_nz_marton = {
+					province = 5842
+					color = { 46 103 28 }
+				}
+				b_nz_hunterville = {
+					province = 5843
+					color = { 58 109 38 }
+				}
+			}
+			c_nz_tiikeitia_ki_uta = {
+				color = { 62 43 112 }
+				
+				b_nz_taihape = {
+					province = 5844
+					color = { 60 117 55 }
+				}
+				b_nz_kaimanawa = {
+					province = 5845
+					color = { 62 101 37 }
+				}
+				b_nz_ruahine = {
+					province = 5846
+					color = { 53 107 50 }
+				}
+			}
+			c_nz_ngamatea = {
+				color = { 36 1 31 }
+				
+				b_nz_ngamahanga = {
+					province = 5775
+					color = { 35 30 50 }
+				}
+				b_nz_taruarau = {
+					province = 5776
+					color = { 30 33 59 }
+				}
+			}
+		}
+		d_ruapehu = {
+			color = { 27 9 95 }
+			#cultural_names = { name_list_northrenkiwi = cn_whangamomona }	# Isn't working. Why?
+			
+			c_nz_taumaranui = {
+				color = { 1 1 106 }
+				
+				b_nz_taumarunui = {
+					province = 5847
+					color = { 59 115 38 }
+				}
+				b_nz_owhango = {
+					province = 5848
+					color = { 51 134 27 }
+				}
+				b_nz_national_park = {
+					province = 5849
+					color = { 37 124 22 }
+				}
+				b_nz_ohura = {
+					province = 5850
+					color = { 69 105 38 }
+				}
+			}
+			c_nz_waimarino = {
+				color = { 1 1 106 }
+				
+				b_nz_waioru = {
+					province = 5851
+					color = { 46 130 40 }
+				}
+				b_nz_ohakune = {
+					province = 5852
+					color = { 52 124 53 }
+				}
+				b_nz_raetihi = {
+					province = 5853
+					color = { 35 110 43 }
+				}
+			}
+			c_nz_whangamomona = {
+				color = { 10 5 72 }
+				
+				b_nz_whangamomona = {
+					province = 5854
+					color = { 70 123 31 }
+				}
+				b_nz_marco = {
+					province = 5855
+					color = { 39 113 20 }
+				}
+				b_nz_tahora = {
+					province = 5856
+					color = { 47 126 26 }
+				}
+			}
+		}
+	}
+
+	k_wellington = {
+		color = { 150 144 169 }
+		capital = c_nz_wellington
+		cultural_names = { name_list_maori = cn_Upoko_o_te_Ika }
+		
+		can_be_named_after_dynasty = no # aus todo remove after recording trailer!
+		
+		personal_relation_entry = {
+			first_valid = {
+				triggered_desc = {
+					trigger = {
+						exists = scope:target
+						scope:vassal ?= scope:target
+					}
+					desc = japan_personal_relation_ceremonial_regent_same
+				}
+				triggered_desc = {
+					trigger = { exists = scope:vassal }
+					desc = japan_personal_relation_ceremonial_regent_other
+				}
+			}
+		}
+		personal_relation_vassal = {
+			has_title = title:d_governor_general_nz
+		}
+
+		d_governor_general_nz = {
+			color = { 1 11 29 }
+			
+			capital = c_nz_wellington
+			cultural_names = { name_list_maori = cn_governor_general_maori }
+			landless = yes
+			figurehead = yes
+			allow_domicile = no
+			always_follows_primary_heir = yes
+			definite_form = yes
+			de_jure_drift_disabled = yes
+			can_be_named_after_dynasty = no
+			can_use_nomadic_naming = no
+
+			ai_primary_priority = { add = @always_primary_score}
+			can_create = { always = no }
+
+			personal_relation_entry = {
+				first_valid = {
+					triggered_desc = {
+						trigger = {
+							exists = scope:target
+							scope:liege ?= scope:target
+						}
+						desc = japan_personal_relation_ceremonial_liege_same
+					}
+					triggered_desc = {
+						trigger = { exists = scope:liege }
+						desc = japan_personal_relation_ceremonial_liege_other
+					}
+				}
+			}
+		}
+
+		d_wellington = {
+			color = { 62 41 99 }
+			capital = c_nz_wellington
+			cultural_names = { name_list_maori = cn_Whanganui_a_Tara }
+
+			c_nz_wellington = {
+				color = { 53 22 100 }
+				cultural_names = { name_list_maori = cn_Whanganui_a_Tara }
+
+				b_nz_wellington = {
+					province = 5699
+					color = { 255 208 4 }
+				}
+				b_nz_wharangi = {
+					province = 5700
+					color = { 255 228 0 }
+				}
+				b_nz_takapu = {
+					province = 5701
+					color = { 241 215 0 }
+				}
+			}
+			c_nz_porirua = {
+				color = { 50 49 108 }
+				cultural_names = { name_list_maori = cn_Pari_A_Rua }
+
+				b_nz_pauatahanui = {
+					province = 5702
+					color = { 242 233 0 }
+				}
+				b_nz_onepoto = {
+					province = 5703
+					color = { 235 220 16 }
+				}
+			}
+			c_nz_upper_hutt = {
+				color = { 58 38 89 }
+				
+				b_nz_upper_hutt = {
+					province = 5704
+					color = { 253 209 0 }
+				}
+				b_nz_remutaka = {
+					province = 5705
+					color = { 250 227 3 }
+				}
+				b_nz_akatarawa = {
+					province = 5706
+					color = { 247 235 16 }
+				}
+			}
+			c_nz_lower_hutt = {
+				color = { 76 29 66 }
+				
+				b_nz_lower_hutt = {
+					province = 5707
+					color = { 230 202 14 }
+				}
+				b_nz_pencarow_head = {
+					province = 5708
+					color = { 255 226 7 }
+				}
+				b_nz_wainuiomata = {
+					province = 5709
+					color = { 252 210 18 }
+				}
+			}
+			c_nz_kapiti_coast = {
+				color = { 93 53 87 }
+				
+				b_nz_waikanae = {
+					province = 5711
+					color = { 245 224 2 }
+				}
+				b_nz_paraparaumu = {
+					province = 5712
+					color = { 255 202 13 }
+				}
+			}
+		}
+		d_wairarapa = {
+			color = { 56 44 98 }
+			#cultural_names
+
+			c_nz_carterton = {
+				color = { 60 32 92 }
+				
+				b_nz_carterton = {
+					province = 5714
+					color = { 245 224 23 }
+				}
+				b_nz_greytown = {
+					province = 5715
+					color = { 250 201 27 }
+				}
+				b_nz_carrington = {
+					province = 5716
+					color = { 255 233 34 }
+				}
+				b_nz_flatpoint = {
+					province = 5717
+					color = { 249 224 2 }
+				}
+				b_nz_te_wharau = {
+					province = 5718
+					color = { 255 235 21 }
+				}
+				b_nz_admiral_hill = {
+					province = 5719
+					color = { 254 218 34 }
+				}
+			}
+			c_nz_masterton = {
+				color = { 85 50 120 }
+				
+				b_nz_masterton = {
+					province = 5720
+					color = { 233 203 20 }
+				}
+				b_nz_castlepoint = {
+					province = 5721
+					color = { 255 220 12 }
+				}
+				b_nz_mauriceville = {
+					province = 5722
+					color = { 231 219 4 }
+				}
+				b_nz_riversdale_beach = {
+					province = 5723
+					color = { 238 214 21 }
+				}
+				b_nz_whareama = {
+					province = 5724
+					color = { 251 230 3 }
+				}
+				b_nz_mitre = {
+					province = 5725
+					color = { 247 210 8 }
+				}
+			}
+			c_nz_featherston = {
+				color = { 53 48 79 }
+				
+				b_nz_featherston = {
+					province = 5726
+					color = { 253 216 6 }
+				}
+				b_nz_martinborough = {
+					province = 5727
+					color = { 244 217 8 }
+				}
+				b_nz_wairarapa_lake = {
+					province = 5728
+					color = { 255 222 0 }
+				}
+				b_nz_aorangi = {
+					province = 5729
+					color = { 251 206 17 }
+				}
+				b_nz_te_awaiti = {
+					province = 5730
+					color = { 255 201 2 }
+				}
+			}
+		}
+
+		d_chatham_islands = {
+			cultural_names = { 
+				name_list_moriori = cn_REkohu 
+				name_list_maori = cn_Wharekauri			
+			}
+
+			c_rekohu = {
+				cultural_names = { name_list_moriori = cn_REkohu }
+
+				b_nz_waiteki = {
+					province = 5710
+					color = { 243 202 19 }
+				}
+				b_nz_kaingaroa = {
+					province = 5713
+					color = { 234 200 8 }
+				}
+			}
+		}
+	}
+}
+
+e_south_zealand = {
+	color = { 53 47 40 }
+	capital = c_nz_christchurch
+	cultural_names = { name_list_maori = cn_Waipounamu }
+	
+	k_marlborough = { #Formable Title
+		color = { 20 18 40 }
+		cultural_names = { name_list_maori = cn_Tauihu-o-te-waka }
+	}
+	
+	k_nelson = {
+		color = { 100 134 172 }
+		capital = c_nz_nelson
+		cultural_names = { name_list_maori = cn_Moana-o-Raukawa }
+
+		d_nz_nelson = {
+			color = { 50 22 69 }
+			cultural_names = { name_list_maori = cn_WhakatU }
+			
+			c_nz_nelson = {
+				color = { 50 22 69 }
+				cultural_names = { name_list_maori = cn_WhakatU }
+
+				b_nz_nelson = {
+					province = 5879
+					color = { 26 133 172 }
+				}
+				b_nz_whangamoa = {
+					province = 5880
+					color = { 34 122 167 }
+				}
+			}
+		}
+
+		d_tasman = {
+			color = { 49 33 87 }
+			cultural_names = { name_list_maori = cn_Tai-o-Aorere }
+
+			c_nz_richmond = {
+				color = { 64 25 118 }
+				
+				b_nz_richmond = {
+					province = 5867
+					color = { 24 119 177 }
+				}
+				b_nz_moutere = {
+					province = 5868
+					color = { 20 122 160 }
+				}
+				b_nz_waimea = {
+					province = 5869
+					color = { 4 110 166 }
+				}
+				b_nz_brightwater = {
+					province = 5870
+					color = { 11 128 175 }
+				}
+			}
+			c_nz_golden_bay = {
+				color = { 36 39 78 }
+				
+				b_nz_takaka = {
+					province = 5871
+					color = { 10 117 170 }
+				}
+				b_nz_motueka = {
+					province = 5872
+					color = { 14 113 171 }
+				}
+				b_nz_collingwood = {
+					province = 5873
+					color = { 14 123 165 }
+				}
+				b_nz_farewell_spit = {
+					province = 5874
+					color = { 18 115 189 }
+				}
+			}
+			c_nz_lakes_murchinson = {
+				color = { 40 15 91 }
+				
+				b_nz_tapawera = {
+					province = 5875
+					color = { 10 132 160 }
+				}
+				b_nz_saint_arnaud = {
+					province = 5876
+					color = { 27 116 189 }
+				}
+				b_nz_murchison = {
+					province = 5877
+					color = { 6 127 186 }
+				}
+				b_nz_shenandoah = {
+					province = 5878
+					color = { 30 121 168 }
+				}
+			}
+		}
+		d_marlborough = {
+			color = { 20 18 40 }
+			cultural_names = { name_list_maori = cn_Tauihu-o-te-waka }
+
+			c_nz_wairau = {
+				color = { 25 4 34 }
+				
+				b_nz_blenheim = {
+					province = 5881
+					color = { 31 112 169 }
+				}
+				b_nz_renwick = {
+					province = 5882
+					color = { 33 119 162 }
+				}
+				b_nz_wairau_valley = {
+					province = 5883
+					color = { 18 117 160 }
+				}
+			}
+			c_nz_awatere = {
+				color = { 28 27 69 }
+				
+				b_nz_dashwood = {
+					province = 5884
+					color = { 1 114 194 }
+				}
+				b_nz_taimate = {
+					province = 5885
+					color = { 5 112 167 }
+				}
+				b_nz_awatere_valley = {
+					province = 5886
+					color = { 29 135 176 }
+				}
+			}
+			c_nz_marlborough_sounds = {
+				color = { 37 22 51 }
+				
+				b_nz_picton = {
+					province = 5887
+					color = { 19 121 173 }
+				}
+				b_nz_havelock = {
+					province = 5888
+					color = { 2 132 165 }
+				}
+				b_nz_rai_valley = {
+					province = 5889
+					color = { 1 129 174 }
+				}
+				b_nz_kenepuru_head = {
+					province = 5890
+					color = { 0 118 183 }
+				}
+				b_nz_admiralty_bay = {
+					province = 5891
+					color = { 21 117 186 }
+				}
+			}
+		}
+	}
+
+	k_westland = {
+		color = { 100 126 100 }
+		capital = c_nz_greymouth
+		cultural_names = { name_list_maori = cn_Tai_Poutini }
+
+		d_westland = {
+			color = { 1 10 1 }
+			cultural_names = { name_list_maori = cn_Tai_Poutini }
+
+			c_nz_northwestland = {
+				color = { 1 14 2 }
+				
+				b_nz_hokitika = {
+					province = 5896
+					color = { 239 51 26 }
+				}
+				b_nz_ross = {
+					province = 5897
+					color = { 234 28 19 }
+				}
+				b_nz_otira = {
+					province = 5898
+					color = { 232 45 5 }
+				}
+				b_nz_harihari = {
+					province = 5899
+					color = { 237 58 1 }
+				}
+			}
+			c_nz_midwestland = {
+				color = { 23 34 19 }
+				
+				b_nz_whataroa = {
+					province = 5900
+					color = { 249 27 15 }
+				}
+				b_nz_franz_josef = {
+					province = 5901
+					color = { 251 64 31 }
+				}
+				b_nz_fox_glacier = {
+					province = 5902
+					color = { 247 47 1 }
+				}
+			}
+			c_nz_southwestland = {
+				color = { 23 24 9 }
+				
+				b_nz_haast = {
+					province = 5903
+					color = { 254 59 27 }
+				}
+				b_nz_jackson_bay = {
+					province = 5904
+					color = { 250 32 26 }
+				}
+			}
+		}
+		d_grey = {
+			color = { 39 39 39 }
+			cultural_names = { name_list_maori = cn_MAwhera }
+
+			c_nz_greymouth = {
+				color = { 49 49 49 }
+				
+				b_nz_greymouth = {
+					province = 5905
+					color = { 233 56 13 }
+				}
+				b_nz_runanga = {
+					province = 5906
+					color = { 255 39 4 }
+				}
+				b_nz_kumara = {
+					province = 5907
+					color = { 254 41 34 }
+				}
+			}
+			c_nz_blackball = {
+				color = { 1 36 1 }
+				
+				b_nz_blackball = {
+					province = 5908
+					color = { 244 59 22 }
+				}
+				b_nz_ahaura = {
+					province = 5909
+					color = { 236 34 20 }
+				}
+				b_nz_moana = {
+					province = 5910
+					color = { 240 55 33 }
+				}
+			}
+		}
+		d_buller = {
+			color = { 28 38 31 }
+			cultural_names = { name_list_maori = cn_Kawatiri }
+
+			c_nz_westport = {
+				color = { 38 46 33 }
+				
+				b_nz_westport = {
+					province = 5911
+					color = { 228 27 22 }
+				}
+				b_nz_charleston = {
+					province = 5912
+					color = { 251 28 23 }
+				}
+				b_nz_punakaiki = {
+					province = 5913
+					color = { 237 45 21 }
+				}
+			}
+			c_nz_seddon = {
+				color = { 22 31 20 }
+				
+				b_nz_karamea = {
+					province = 5914
+					color = { 237 43 10 }
+				}
+				b_nz_seddonville = {
+					province = 5915
+					color = { 227 38 12 }
+				}
+				b_nz_granity = {
+					province = 5916
+					color = { 255 55 15 }
+				}
+			}
+			c_nz_inangahua = {
+				color = { 36 36 21 }
+				
+				b_nz_reefton = {
+					province = 5917
+					color = { 255 46 6 }
+				}
+				b_nz_inangahua = {
+					province = 5918
+					color = { 237 44 24 }
+				}
+				b_nz_springs_junction = {
+					province = 5919
+					color = { 239 55 14 }
+				}
+			}
+		}
+	}
+
+	k_canterbury = {
+		color = { 119 135 132 }
+		capital = c_nz_christchurch
+		cultural_names = { name_list_maori = cn_Waitaha }
+		
+		can_be_named_after_dynasty = no # aus todo remove after recording trailer!
+		
+		d_kaikoura = {
+			color = { 3 18 49 }
+			cultural_names = { name_list_maori = cn_KaikOura }
+			
+			c_nz_kaikoura = {
+				color = { 3 18 49 }
+				
+				b_nz_kekerengu = {
+					province = 5892
+					color = { 0 114 183 }
+				}
+				b_nz_clarence = {
+					province = 5893
+					color = { 24 118 171 }
+				}
+				b_nz_kaikoura = {
+					province = 5894
+					color = { 17 133 165 }
+				}
+				b_nz_oaro = {
+					province = 5895
+					color = { 12 115 194 }
+				}
+			}
+		}
+		d_hurunui = {
+			color = { 27 58 41 }
+			#cultural_names
+
+			c_nz_east_hurunui = {
+				color = { 26 40 20 }
+				
+				b_nz_cheviot = {
+					province = 5920
+					color = { 248 63 15 }
+				}
+				b_nz_hawkswood = {
+					province = 5921
+					color = { 255 72 23 }
+				}
+				b_nz_lowry_hills = {
+					province = 5922
+					color = { 240 72 18 }
+				}
+				b_nz_greta_valley = {
+					province = 5923
+					color = { 251 73 16 }
+				}
+			}
+			c_nz_west_hurunui = {
+				color = { 21 64 28 }
+				
+				b_nz_culverden = {
+					province = 5924
+					color = { 255 83 6 }
+				}
+				b_nz_hurunui = {
+					province = 5925
+					color = { 230 71 12 }
+				}
+				b_nz_hanmer_springs = {
+					province = 5926
+					color = { 253 76 20 }
+				}
+				b_nz_lewis_pass = {
+					province = 5927
+					color = { 233 60 35 }
+				}
+			}
+			c_nz_south_hurunui = {
+				color = { 22 46 15 }
+				
+				b_nz_amberley = {
+					province = 5928
+					color = { 240 55 12 }
+				}
+				b_nz_waipara = {
+					province = 5929
+					color = { 234 57 34 }
+				}
+				b_nz_hawarden = {
+					province = 5930
+					color = { 255 57 23 }
+				}
+			}
+		}
+		d_waimakariri = {
+			color = { 40 57 37 }
+			#cultural_names
+
+			c_nz_kaiapoi = {
+				color = { 24 48 13 }
+				
+				b_nz_kaiapoi = {
+					province = 5931
+					color = { 255 64 27 }
+				}
+				b_nz_pegasus = {
+					province = 5932
+					color = { 255 72 28 }
+				}
+				b_nz_woodend = {
+					province = 5933
+					color = { 250 58 31 }
+				}
+				b_nz_sefton = {
+					province = 5934
+					color = { 246 80 26 }
+				}
+			}
+			c_nz_rangiora = {
+				color = { 27 40 15 }
+				
+				b_nz_rangiora = {
+					province = 5935
+					color = { 238 60 16 }
+				}
+				b_nz_ashley = {
+					province = 5936
+					color = { 255 78 18 }
+				}
+				b_nz_okuku = {
+					province = 5937
+					color = { 255 69 3 }
+				}
+				b_nz_cust = {
+					province = 5938
+					color = { 255 81 3 }
+				}
+			}
+			c_nz_oxford = {
+				color = { 13 55 26 }
+				
+				b_nz_oxford = {
+					province = 5939
+					color = { 247 86 10 }
+				}
+				b_nz_ohoka = {
+					province = 5940
+					color = { 225 73 6 }
+				}
+				b_nz_swannanoa = {
+					province = 5941
+					color = { 231 87 13 }
+				}
+				b_nz_lees_valley = {
+					province = 5942
+					color = { 244 64 7 }
+				}
+			}
+		}
+		d_christchurch = {
+			color = { 8 62 65 }
+			cultural_names = { name_list_maori = cn_Otautahi }
+			
+			c_nz_christchurch = {
+				color = { 6 44 48 }
+
+				b_nz_christchurch = {
+					province = 5943
+					color = { 247 90 14 }
+				}
+				b_nz_heathcote = {
+					province = 5944
+					color = { 255 60 17 }
+				}
+				b_nz_harewood = {
+					province = 5945
+					color = { 255 77 15 }
+				}
+			}
+			c_nz_banks_peninsula = {
+				color = { 1 45 47 }
+				
+				b_nz_lyttelton = {
+					province = 5946
+					color = { 225 72 34 }
+				}
+				b_nz_akaroa = {
+					province = 5947
+					color = { 242 89 11 }
+				}
+			}
+		}
+		d_selwyn = {
+			color = { 47 49 54 }
+			cultural_names = { name_list_maori = cn_Waikirikiri }
+
+			c_nz_malvern = {
+				color = { 1 130 123 }
+				
+				b_nz_springfield = {
+					province = 5948
+					color = { 255 61 34 }
+				}
+				b_nz_darfield = {
+					province = 5949
+					color = { 242 55 16 }
+				}
+				b_nz_arthurs_pass = {
+					province = 5950
+					color = { 235 85 31 }
+				}
+				b_nz_lake_coleridge = {
+					province = 5951
+					color = { 245 89 23 }
+				}
+			}
+			c_nz_ellesmere = {
+				color = { 53 47 54 }
+				
+				b_nz_ellesmere = {
+					province = 5952
+					color = { 252 56 10 }
+				}
+				b_nz_burnham = {
+					province = 5953
+					color = { 235 87 8 }
+				}
+				b_nz_leeston = {
+					province = 5954
+					color = { 237 72 31 }
+				}
+			}
+			c_nz_east_selwyn = {
+				color = { 42 60 72 }
+				
+				b_nz_rolleston = {
+					province = 5955
+					color = { 246 79 1 }
+				}
+				b_nz_lincoln = {
+					province = 5956
+					color = { 255 89 31 }
+				}
+				b_nz_prebbleton = {
+					province = 5957
+					color = { 244 59 14 }
+				}
+			}
+		}
+		d_nz_ashburton = {
+			color = { 1 30 1 }
+			cultural_names = { name_list_maori = cn_Hakatere }
+
+			c_nz_ashburton = {
+				color = { 1 27 1 }
+				
+				b_nz_ashburton = {
+					province = 5958
+					color = { 241 64 27 }
+				}
+				b_nz_rakaia = {
+					province = 5959
+					color = { 255 83 21 }
+				}
+				b_nz_hinds = {
+					province = 5960
+					color = { 255 61 2 }
+				}
+			}
+			c_nz_hakatere = {
+				color = { 1 34 1 }
+				
+				b_nz_methven = {
+					province = 5961
+					color = { 228 89 25 }
+				}
+				b_nz_mt_somers = {
+					province = 5962
+					color = { 255 74 11 }
+				}
+				b_nz_mt_hutt = {
+					province = 5963
+					color = { 232 56 15 }
+				}
+				b_nz_lake_heron = {
+					province = 5964
+					color = { 245 57 7 }
+				}
+			}
+		}
+		d_timaru = {
+			color = { 46 51 45 }
+			cultural_names = { name_list_maori = cn_Tihi_o_Maru }
+
+			c_nz_geraldine = {
+				color = { 48 42 36 }
+				
+				b_nz_geraldine = {
+					province = 5965
+					color = { 233 72 18 }
+				}
+				b_nz_woodbury = {
+					province = 5966
+					color = { 244 82 15 }
+				}
+				b_nz_rangitata = {
+					province = 5967
+					color = { 228 84 18 }
+				}
+				b_nz_rangitata_gorge = {
+					province = 5968
+					color = { 241 85 28 }
+				}
+			}
+			c_nz_timaru = {
+				color = { 32 44 47 }
+				
+				b_nz_timaru = {
+					province = 5969
+					color = { 235 89 13 }
+				}
+				b_nz_pleasant_point = {
+					province = 5970
+					color = { 252 71 20 }
+				}
+				b_nz_temuka = {
+					province = 5971
+					color = { 254 87 9 }
+				}
+			}
+		}
+		d_waimate = {
+			color = { 1 31 10 }
+			#cultural_names
+
+			c_nz_waimate = {
+				color = { 10 32 28 }
+				
+				b_nz_waimate = {
+					province = 5972
+					color = { 255 89 1 }
+				}
+				b_nz_lower_waihao = {
+					province = 5973
+					color = { 255 62 1 }
+				}
+			}
+			c_nz_pareora = {
+				color = { 20 39 1 }
+				
+				b_nz_pareora = {
+					province = 5974
+					color = { 228 56 8 }
+				}
+				b_nz_otaio = {
+					province = 5975
+					color = { 245 82 5 }
+				}
+				b_nz_makikihi = {
+					province = 5976
+					color = { 236 78 13 }
+				}
+			}
+			c_nz_hakataramea = {
+				color = { 1 42 35 }
+				
+				b_nz_hakataramea = {
+					province = 5977
+					color = { 250 73 17 }
+				}
+				b_nz_waihaorunga = {
+					province = 5978
+					color = { 234 58 34 }
+				}
+			}
+		}
+		d_mackenzie = {
+			color = { 3 52 67 }
+			cultural_names = { name_list_maori = cn_Manahuna }
+
+			c_nz_pukaki = {
+				color = { 1 50 72 }
+				
+				b_nz_twizel = {
+					province = 5979
+					color = { 255 72 35 }
+				}
+				b_nz_mount_cook = {
+					province = 5980
+					color = { 237 82 31 }
+				}
+			}
+			c_nz_tekapo = {
+				color = { 1 52 74 }
+				
+				b_nz_lake_tekapo = {
+					province = 5981
+					color = { 242 56 15 }
+				}
+				b_nz_burkes_pass = {
+					province = 5982
+					color = { 225 73 0 }
+				}
+			}
+			c_nz_opuha = {
+				color = { 1 50 79 }
+				
+				b_nz_fairlie = {
+					province = 5983
+					color = { 251 58 6 }
+				}
+				b_nz_albury = {
+					province = 5984
+					color = { 238 70 4 }
+				}
+			}
+		}
+	}
+
+	k_otago = {
+		color = { 100 103 151 }
+		capital = c_nz_dunedin
+		cultural_names = { name_list_maori = cn_OtAkou }
+
+		d_waitaki = {
+			color = { 1 20 81 }
+			#cultural_names
+
+			c_nz_ahuriri = {
+				color = { 1 5 37 }
+				
+				b_nz_otematamata = {
+					province = 5987
+					color = { 8 103 133 }
+				}
+				b_nz_omarama = {
+					province = 5988
+					color = { 11 92 129 }
+				}
+				b_nz_aviemore = {
+					province = 5989
+					color = { 13 91 127 }
+				}
+			}
+			c_nz_oamaru = {
+				color = { 16 106 141 }
+
+				b_nz_oamaru = {
+					province = 5990
+					color = { 16 106 141 }
+				}
+				b_nz_kakanui = {
+					province = 5991
+					color = { 11 100 130 }
+				}
+				b_nz_pukeuri = {
+					province = 5993
+					color = { 0 118 150 }
+				}
+				b_nz_five_forks = {
+					province = 5994
+					color = { 24 102 154 }
+				}
+			}
+			c_nz_corriedale = {
+				color = { 29 6 79 }
+				
+
+				b_nz_ngapara = {
+					province = 5992
+					color = { 15 86 125 }
+				}
+				b_nz_duntroon = {
+					province = 5985
+					color = { 30 107 147 }
+				}
+				b_nz_kurow = {
+					province = 5986
+					color = { 31 91 152 }
+				}
+
+			}
+			c_nz_waihemo = {
+				color = { 1 29 122 }
+				
+				b_nz_hampden = {
+					province = 5995
+					color = { 21 113 149 }
+				}
+				b_nz_moeraki = {
+					province = 5996
+					color = { 16 102 144 }
+				}
+				b_nz_palmerston = {
+					province = 5997
+					color = { 16 96 122 }
+				}
+				b_nz_dunback = {
+					province = 5998
+					color = { 34 100 160 }
+				}
+			}
+		}
+		d_central_otago = {
+			color = { 1 1 102 }
+			cultural_names = {
+				name_list_maori = cn_MAniatoto
+				name_list_scorse = cn_Upcentral
+			}
+
+			c_nz_cromwell = {
+				color = { 1 1 73 }
+				
+				b_nz_cromwell = {
+					province = 5999
+					color = { 19 109 127 }
+				}
+				b_nz_queensberry = {
+					province = 6000
+					color = { 27 86 147 }
+				}
+				b_nz_bendigo = {
+					province = 6001
+					color = { 2 118 130 }
+				}
+				b_nz_lindis_pass = {
+					province = 6002
+					color = { 15 108 133 }
+				}
+			}
+			c_nz_vincent = {
+				color = { 14 1 88 }
+				
+				b_nz_alexandra = {
+					province = 6003
+					color = { 4 97 135 }
+				}
+				b_nz_clyde = {
+					province = 6004
+					color = { 35 109 156 }
+				}
+				b_nz_manuherikia = {
+					province = 6005
+					color = { 30 115 147 }
+				}
+			}
+			c_nz_maniototo = {
+				color = { 1 2 147 }
+				
+				b_nz_ranfurly = {
+					province = 6006
+					color = { 30 95 143 }
+				}
+				b_nz_naseby = {
+					province = 6007
+					color = { 16 103 149 }
+				}
+				b_nz_danseys_pass = {
+					province = 6008
+					color = { 4 101 126 }
+				}
+			}
+			c_nz_teviot_valley = {
+				color = { 49 1 126 }
+				
+				b_nz_roxburgh = {
+					province = 6009
+					color = { 3 113 129 }
+				}
+				b_nz_millers_flat = {
+					province = 6010
+					color = { 1 97 129 }
+				}
+				b_nz_lake_onslow = {
+					province = 6011
+					color = { 23 104 155 }
+				}
+			}
+		}
+		d_dunedin = {
+			color = { 28 1 52 }
+			cultural_names = { name_list_maori = cn_Otepoti }
+
+			c_nz_dunedin = {
+				color = { 12 1 37 }
+				
+				b_nz_dunedin = {
+					province = 6012
+					color = { 4 114 140 }
+				}
+				b_nz_mosgiel = {
+					province = 6013
+					color = { 10 87 133 }
+				}
+				b_nz_waikouaiti = {
+					province = 6014
+					color = { 15 104 129 }
+				}
+				b_nz_port_chalmers = {
+					province = 6015
+					color = { 1 96 126 }
+				}
+			}
+			c_nz_strath_taieri = {
+				color = { 11 1 48 }
+				
+				b_nz_middlemarch = {
+					province = 6016
+					color = { 3 88 138 }
+				}
+				b_nz_hyde = {
+					province = 6017
+					color = { 22 119 135 }
+				}
+				b_nz_lee_stream = {
+					province = 6018
+					color = { 17 107 141 }
+				}
+				b_nz_pukerangi = {
+					province = 6019
+					color = { 28 117 152 }
+				}
+			}
+		}
+		d_queenstown_lakes = {
+			color = { 35 6 52 }
+			cultural_names = { name_list_maori = cn_TAhuna }
+
+			c_nz_queenstown = {
+				color = { 43 1 42 }
+				
+				b_nz_queenstown = {
+					province = 6020
+					color = { 22 91 130 }
+				}
+				b_nz_kingston = {
+					province = 6021
+					color = { 16 95 158 }
+				}
+				b_nz_glenorchy = {
+					province = 6022
+					color = { 1 101 136 }
+				}
+				b_nz_wakatipu = {
+					province = 6023
+					color = { 19 113 125 }
+				}
+			}
+			c_nz_kawarau = {
+				color = { 49 18 74 }
+				
+				b_nz_arrowstown = {
+					province = 6024
+					color = { 15 103 140 }
+				}
+				b_nz_gibbston = {
+					province = 6025
+					color = { 5 94 153 }
+				}
+				b_nz_cardrona = {
+					province = 6026
+					color = { 18 100 142 }
+				}
+			}
+			c_nz_wanaka = {
+				color = { 36 1 43 }
+				
+				b_nz_wanaka = {
+					province = 6027
+					color = { 1 113 127 }
+				}
+				b_nz_lake_hawea = {
+					province = 6028
+					color = { 3 99 129 }
+				}
+				b_nz_the_neck = {
+					province = 6029
+					color = { 33 106 153 }
+				}
+				b_nz_makarora = {
+					province = 6030
+					color = { 31 107 132 }
+				}
+			}
+		}
+		d_clutha = {
+			color = { 1 1 82 }
+			cultural_names = { name_list_maori = cn_Mata_Au }
+
+			c_nz_clutha = {
+				color = { 27 1 79 }
+				
+				b_nz_balclutha = {
+					province = 6031
+					color = { 29 108 151 }
+				}
+				b_nz_clinton = {
+					province = 6032
+					color = { 14 102 148 }
+				}
+				b_nz_clydevale = {
+					province = 6033
+					color = { 14 93 137 }
+				}
+				b_nz_catlins = {
+					province = 6034
+					color = { 5 91 141 }
+				}
+			}
+			c_nz_bruce = {
+				color = { 1 5 122 }
+				
+				b_nz_waihola = {
+					province = 6035
+					color = { 34 87 148 }
+				}
+				b_nz_milton = {
+					province = 6036
+					color = { 19 118 157 }
+				}
+				b_nz_kaitangata = {
+					province = 6037
+					color = { 30 85 131 }
+				}
+			}
+			c_nz_tuapeka = {
+				color = { 1 1 113 }
+				
+				b_nz_lawrence = {
+					province = 6038
+					color = { 34 103 157 }
+				}
+				b_nz_tapanui = {
+					province = 6039
+					color = { 35 117 139 }
+				}
+				b_nz_heriot = {
+					province = 6040
+					color = { 10 85 130 }
+				}
+			}
+		}
+	}
+	
+	k_southland = {
+		color = { 142 154 153 }
+		capital = c_nz_invercargill
+		cultural_names = { name_list_maori = cn_Murihiku }
+
+		d_gore = {
+			color = { 11 43 56 }
+			cultural_names = { name_list_maori = cn_Maruawai }
+
+			c_nz_gore = {
+				color = { 24 53 65 }
+				
+				b_nz_gore = {
+					province = 6041
+					color = { 136 27 10 }
+				}
+				b_nz_waikaka = {
+					province = 6042
+					color = { 142 32 2 }
+				}
+			}
+			c_nz_mataura = {
+				color = { 20 34 37 }
+				
+				b_nz_mataura = {
+					province = 6043
+					color = { 139 18 20 }
+				}
+				b_nz_kaiwera = {
+					province = 6044
+					color = { 118 22 31 }
+				}
+				b_nz_waimumu = {
+					province = 6045
+					color = { 122 13 5 }
+				}
+			}
+			c_nz_waimea = {
+				color = { 1 53 61 }
+				
+				b_nz_waikaia = {
+					province = 6046
+					color = { 127 26 8 }
+				}
+				b_nz_riversdale = {
+					province = 6047
+					color = { 119 20 28 }
+				}
+				b_nz_balfour = {
+					province = 6048
+					color = { 146 30 26 }
+				}
+			}
+		}
+		d_invercargill = {
+			color = { 15 62 83 }
+			cultural_names = { name_list_maori = cn_WaihOpai }
+
+			c_nz_invercargill = {
+				color = { 1 61 107 }
+				
+				b_nz_invercargill = {
+					province = 6049
+					color = { 134 8 1 }
+				}
+				b_nz_bluff = {
+					province = 6050
+					color = { 125 34 11 }
+				}
+			}
+			c_nz_oreti = {
+				color = { 49 71 93 }
+				
+				b_nz_winton = {
+					province = 6051
+					color = { 135 24 2 }
+				}
+				b_nz_wallacetown = {
+					province = 6052
+					color = { 141 34 24 }
+				}
+				b_nz_te_tipua = {
+					province = 6053
+					color = { 139 5 20 }
+				}
+			}
+			c_nz_waihopai = {
+				color = { 1 64 102 }
+				
+				b_nz_toetoes = {
+					province = 6054
+					color = { 136 9 12 }
+				}
+				b_nz_waihopai = {
+					province = 6055
+					color = { 143 18 16 }
+				}
+				b_nz_waikawa = {
+					province = 6056
+					color = { 145 28 22 }
+				}
+			}
+		}
+		d_fiordland = {
+			color = { 78 81 73 }
+			cultural_names = { name_list_maori = cn_WAhipounamu }
+
+			c_nz_mararoa = {
+				color = { 70 80 65 }
+				
+				b_nz_te_anau = {
+					province = 6057
+					color = { 146 25 25 }
+				}
+				b_nz_the_key = {
+					province = 6058
+					color = { 139 22 25 }
+				}
+				b_nz_milton_sound = {
+					province = 6059
+					color = { 130 4 13 }
+				}
+			}
+			c_nz_waiau_aparima = {
+				color = { 75 89 84 }
+				
+				b_nz_riverton = {
+					province = 6060
+					color = { 115 17 33 }
+				}
+				b_nz_tuatapere = {
+					province = 6061
+					color = { 149 0 18 }
+				}
+				b_nz_otautau = {
+					province = 6062
+					color = { 142 12 24 }
+				}
+			}
+			c_nz_five_rivers = {
+				color = { 68 65 60 }
+				
+				b_nz_athol = {
+					province = 6063
+					color = { 143 17 1 }
+				}
+				b_nz_mossburn = {
+					province = 6064
+					color = { 143 28 6 }
+				}
+				b_nz_lumsden = {
+					province = 6065
+					color = { 125 7 10 }
+				}
+			}
+		}
+		d_stewart_island = {
+			color = { 1 32 44 }
+			cultural_names = { name_list_maori = cn_Punga_o_te_Waka }
+
+			c_nz_rakiura = {
+				color = { 2 41 42 }
+				
+				b_nz_oban = {
+					province = 6066
+					color = { 132 19 19 }
+				}
+				b_nz_mason_bay = {
+					province = 6067
+					color = { 125 18 7 }
+				}
+				b_nz_port_pegasus = {
+					province = 6068
+					color = { 135 8 25 }
+				}
+				b_nz_ruapuke_island = {
+					province = 6069
+					color = { 123 31 31 }
+				}
+			}
+		}
+	}
+}

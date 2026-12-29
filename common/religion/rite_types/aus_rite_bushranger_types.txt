@@ -1,0 +1,100 @@
+﻿
+thunderbolter = {
+	name = thunderbolter
+	desc = thunderbolter_desc
+	color = { 255 168 71 }
+	icon = thunderbolter
+	faith = thunderbolter
+
+	tenets = {
+		tenet_ritual_hospitality
+		tenet_religious_legal_pronouncements
+		tenet_wild_colonial_boys
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+jandamarran = {
+	name = jandamarran
+	desc = jandamarran_desc
+	color = { 186 51 82 }
+	icon = jandamarran
+	faith = jandamarran
+
+	tenets = {
+		tenet_heroic_stand
+		tenet_dreamtime_syncretism
+		tenet_bone_pointing
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+kellyan = {
+	name = kellyan
+	desc = kellyan_desc
+	color = { 79 79 79 }
+	icon = kellyan
+	faith = kellyan
+
+	tenets = {
+		tenet_wild_colonial_boys
+		tenet_warmonger
+		tenet_religious_legal_pronouncements
+	}
+}
+
+moondyne = {
+	name = moondyne
+	desc = moondyne_desc
+	color = { 203 142 49 }
+	icon = moondyne
+	faith = moondyne
+
+	tenets = {
+		tenet_wild_colonial_boys
+		tenet_struggle_submission
+		tenet_gnosticism
+	}
+
+	doctrine = {
+		unreformed_faith_doctrine
+	}
+}
+
+ballader = {
+	name = ballader
+	desc = ballader_desc
+	color = { 204 187 57 }
+	icon = ballader
+	faith = ballader
+
+	tenets = {
+		tenet_melodic_transmission
+		tenet_mendicant_preachers
+		tenet_adaptive
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+southman = {
+    name = southman
+    desc = southman_desc
+    color = { 79 79 79 }
+    icon = southernman
+    faith = southman
+
+    tenets = {
+        tenet_wild_colonial_boys
+        tenet_warmonger
+        tenet_religious_legal_pronouncements
+    }
+}

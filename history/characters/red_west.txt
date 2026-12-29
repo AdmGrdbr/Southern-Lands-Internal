@@ -1,0 +1,307 @@
+﻿### Bookmark Characterinos
+joe_smith = {
+    name = "Joe" 
+
+    dynasty = smith_red
+    rite = roadtrain
+    culture = sandgroper
+
+    martial = 10
+	diplomacy = 8
+	intrigue = 10
+	stewardship = 8
+	learning = 4
+    prowess = 10
+
+    trait = vengeful
+	trait = ambitious
+	trait = wrathful
+
+	trait = adventurer
+	trait = desert_warrior
+
+    trait = education_martial_4
+
+    2636.1.1 = { 
+        birth = yes
+    	effect = {
+			add_character_flag = is_temujin
+			set_global_variable = {
+				name =  temujin_was_born
+				value = this
+			}
+		}
+    }
+    2666.1.1 = {
+        # Make temporarily immune to disease
+        effect = {
+            add_character_flag = {
+                flag = immune_to_disease
+                years = 15
+            }
+            add_trait_xp = {
+				trait = desert_warrior
+				value = {
+					integer_range = {
+						min = small_lifestyle_random_xp_low
+						max = small_lifestyle_random_xp_high
+					}
+				}
+			}
+        }
+
+    }
+}
+
+rob_steel = {
+    name = "Rob"
+    dynasty = steel
+    rite = ironband
+    culture = coralline
+
+    trait = patient
+    trait = lustful
+    trait = content
+    trait = education_diplomacy_3
+
+    trait = albino
+
+    2605.1.1 = {birth = yes}
+}
+
+###
+
+goldsworthy0 = {
+    name = "Maxillian" 
+
+    dynasty = goldsworthy
+    rite = ironband
+    culture = sandgroper
+
+    trait = greedy
+    trait = lustful
+	trait = cynical
+
+    trait = education_stewardship_3
+
+    2628.1.12 = { birth = yes }
+}
+
+mervyn0 = {
+    name = "Bobbie" 
+
+    dynasty = mervyn
+    rite = ironband
+    culture = sandgroper
+
+    trait = just
+    trait = gluttonous
+	trait = stubborn
+
+    trait = education_martial_2
+
+    2622.1.8 = { birth = yes }
+}
+
+whaleback0 = {
+    name = "Bruce" 
+
+    dynasty = whaleback
+    rite = ironband
+    culture = sandgroper
+
+    trait = arrogant
+    trait = content
+	trait = stubborn
+
+    trait = education_martial_3
+
+    2626.5.1 = { birth = yes }
+}
+
+pathfinder0 = {
+    name = "Penny" 
+	female = yes
+
+    dynasty = pathfinder
+    rite = spirit_proof
+    culture = watjarri
+
+    trait = honest
+    trait = compassionate
+	trait = stubborn
+
+    trait = education_diplomacy_1
+
+    2650.3.3 = { birth = yes }
+}
+
+gascoyne0 = {
+	name = "Archie"
+    dynasty = bamber
+	rite = ironband
+    culture = coralline
+    2631.1.1 = { birth = yes }
+}
+
+murchison0 = {
+	name = "Beauford"
+    dynasty = roderick
+	rite = spirit_proof
+    culture = coralline
+    2631.1.1 = { birth = yes }
+}
+southmurc0 = {
+	name = "Oliver"
+    dynasty = roderick
+	rite = spirit_proof
+    culture = saltlaker
+    2631.1.1 = { birth = yes }
+}
+
+# kalbarri0 = {
+# 	name = "Zuytdorp"
+# 	rite = spirit_proof
+#     culture = sandgroper
+#     2631.1.1 = { birth = yes }
+# }
+
+watjarri0 = {
+	name = "River"
+    dynasty = askap
+	rite = spirit_proof
+    culture = watjarri
+    2631.1.1 = { birth = yes }
+}
+
+martu0 = {
+	name = "Sonny"
+    dynasty = garimara
+	rite = tjukurpa
+    culture = martu
+    2631.1.1 = { birth = yes }
+}
+
+roebourne0 = {
+	name = "Delilah"
+    female = yes
+    dynasty = surveyor
+	rite = ironband
+    culture = sandgroper
+    2631.1.1 = { birth = yes }
+}
+# hedland0 = {
+# 	name = "Lisa"
+#     female = yes
+#     dynasty = cossack
+# 	rite = ironband
+#     culture = sandgroper
+#     2610.1.1 = { birth = yes }
+# }
+# ashburton0 = {
+# 	name = "Kaiser"
+#     female = yes
+#     dynasty = mauritius
+# 	rite = ironband
+#     culture = sandgroper
+#     2630.1.1 = { birth = yes }
+# }
+# newman0 = {
+#     name = "Edward"
+# 	rite = ironband
+#     culture = sandgroper
+#     2630.1.1 = { birth = yes }
+# }
+exmouth0 = {
+    name = "Janszoon"
+    dynasty = mauritius
+	rite = ironband
+    culture = sandgroper
+    2630.1.1 = { birth = yes }
+}
+shark_bay0 = {
+    name = "Duyfken"
+    dynasty = mauritius
+	rite = ironband
+    culture = sandgroper
+    2630.1.1 = { birth = yes }   
+}
+upper_gascoyne0 = {
+    name = "Nicolas"
+    dynasty = cossack
+	rite = ironband
+    culture = sandgroper
+    2630.1.1 = { birth = yes }   
+}   
+
+east_pilbara = {
+	name = "Indiana"
+    female = yes
+    dynasty = dunn
+	rite = tjukurpa
+    culture = martu
+    2631.1.1 = { birth = yes }
+}
+laverton0 = {
+	name = "Lyla"
+    female = yes
+    dynasty = canning
+	rite = tjukurpa
+    culture = wangkatha
+    2631.1.1 = { birth = yes }
+}
+
+kalaamaya0 = {
+	name = "Imogen"
+    female = yes
+    dynasty = giles
+	rite = spirit_proof
+    culture = saltlaker
+    2631.1.1 = { birth = yes }
+}
+
+boulder0 = {
+	name = "Spencer"
+    dynasty = stone
+	rite = lasseterite
+    culture = saltlaker
+    2631.1.1 = { birth = yes }
+}
+kalgoorlie0 = {
+	name = "Ruby"
+    dynasty = stone
+    female = yes
+	rite = lasseterite
+    culture = saltlaker
+    2631.1.1 = { birth = yes }
+}
+leonora0 = {
+	name = "Eden"
+    dynasty = stone
+    female = yes
+	rite = lasseterite
+    culture = saltlaker
+    2631.1.1 = { birth = yes }
+}
+pini0 = {
+	name = "Lara"
+    female = yes
+    dynasty = dunn
+	rite = tjukurpa
+    culture = nana
+    2631.1.1 = { birth = yes }
+}
+carnegie0 = {
+	name = "Gunbarrel"
+    dynasty = windidda
+	rite = tjukurpa
+    culture = martu
+    2636.1.1 = { birth = yes }
+}
+nyamal0 = {
+    name = "Karriwarna"
+    rite = walker
+    culture = nyamal
+    dynasty = coppin
+    2620.7.17 = { birth = yes }
+}

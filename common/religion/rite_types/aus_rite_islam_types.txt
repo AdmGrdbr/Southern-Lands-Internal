@@ -1,0 +1,176 @@
+﻿
+ummah = {
+	name = ummah
+	desc = ummah_desc
+	color = { 0 153 0 }
+	icon = ummah
+	faith = ummah
+
+	tenets = {
+		tenet_pacifism
+		tenet_adaptive
+		tenet_literalism
+	}
+
+	doctrines = {
+		doctrine_pluralism_pluralistic
+		doctrine_spiritual_head
+		muhammad_succession_salaf_doctrine
+	}
+}
+
+ghanziyya = {
+	name = ghanziyya
+	desc = ghanziyya_desc
+	color = { 119 153 0 }
+	icon = ghanziyya
+	faith = ghanziyya
+
+	tenets = {
+		tenet_mendicant_preachers
+		tenet_ancestor_worship
+		tenet_adaptive
+	}
+
+	doctrines = {
+		muhammad_succession_salaf_doctrine
+		doctrine_pluralism_pluralistic
+		doctrine_witchcraft_shunned
+		doctrine_no_head
+	}
+}
+
+alawite = {
+	name = alawite
+	desc = alawite_desc
+	color = { 0.2 0.4 0.1 }
+	icon = alawite
+	faith = alawite
+
+	tenets = {
+		tenet_esotericism
+		tenet_reincarnation
+		tenet_false_conversion_sanction
+	}
+
+	doctrine = {
+		muhammad_succession_shia_doctrine
+		doctrine_monogamy
+		doctrine_divorce_allowed
+		doctrine_adultery_men_crime
+		doctrine_no_head
+		doctrine_adultery_women_crime
+		doctrine_clerical_gender_either
+		doctrine_pilgrimage_forbidden
+	}
+}
+
+hussainiyya = {
+	name = hussainiyya
+	desc = hussainiyya_desc
+	color = { 226 51 54 }
+	icon = hussainiyya
+	faith = hussainiyya
+
+	tenets = {
+		tenet_fair_go
+		tenet_struggle_submission
+		tenet_unionist_syncretism
+	}
+
+	doctrines = {
+		muhammad_succession_shia_doctrine
+		doctrine_pluralism_fundamentalist
+		doctrine_witchcraft_shunned
+		doctrine_temporal_head
+		doctrine_pilgrimage_encouraged
+	}
+}
+
+akhirahtiyya = {
+	name = akhirahtiyya
+	desc = akhirahtiyya_desc
+	color = { 255 255 255 }
+	icon = akhirahtiyya
+	faith = akhirahtiyya
+
+	tenets = {
+		tenet_legalism
+		tenet_pastoral_isolation
+		tenet_religious_legal_pronouncements
+	}
+
+	doctrines = {
+		doctrine_no_head
+		doctrine_pilgrimage_forbidden
+		doctrine_pluralism_fundamentalist
+	}
+}
+
+johnniyya = {
+	name = johnniyya
+	desc = johnniyya_desc
+	color = { 148 166 23 }
+	icon = johnniyya
+	faith = johnniyya
+
+	tenets = {
+		tenet_memorial_syncretism
+		tenet_struggle_submission
+		tenet_lest_we_forget
+	}
+
+	doctrines = {
+		muhammad_succession_ustrali_doctrine
+		doctrine_monogamy
+		doctrine_temporal_head
+		doctrine_pilgrimage_mandatory
+		doctrine_clerical_function_recruitment
+		doctrine_kinslaying_any_dynasty_member_crime
+	}
+}
+
+rubaiyatti = {
+	name = rubaiyatti
+	desc = rubaiyatti_desc
+	color = { 0.2 0.7 0.1 }
+	icon = nizari
+	faith = rubaiyatti
+
+	tenets = {
+		tenet_religious_legal_pronouncements
+		tenet_false_conversion_sanction
+		tenet_religious_legal_pronouncements
+	}
+
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_fp3_fedayeen
+		fallback_tenet = tenet_struggle_submission
+	}
+}
+
+fianziyya = {
+	name = fianziyya
+	desc = fianziyya_desc
+	color = { 0 167 154 }
+	icon = fianziyya
+	faith = fianziyya
+
+	tenets = {
+		tenet_adaptive
+		tenet_alexandrian_catechism
+		tenet_pacifism
+	}
+
+	doctrines = {
+		doctrine_gender_equal
+		doctrine_pluralism_pluralistic
+		doctrine_spiritual_head
+		doctrine_pilgrimage_encouraged
+		doctrine_homosexuality_accepted
+		special_doctrine_treaty_of_waitangi
+	}
+}
+
+

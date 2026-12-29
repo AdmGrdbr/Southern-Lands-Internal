@@ -1,0 +1,169 @@
+﻿
+high_republic_appointment_succession_law = {
+	law_group_type = succession_order_laws
+	index = 38
+	
+	can_keep = {
+		government_has_flag = government_is_high_republic
+		#is_independent_ruler = no
+	}
+	can_have = {
+		government_has_mechanic = administrative
+		government_has_flag = government_is_high_republic
+	}
+	can_pass = {
+		government_has_mechanic = administrative
+	}
+	should_start_with = {
+		has_tgp_dlc_trigger = yes
+		government_has_mechanic = administrative
+		government_has_flag = government_is_high_republic
+		is_independent_ruler = no
+		custom_tooltip = {
+			text = high_republic_appointment_allowed_desc
+			NOT = { vassal_contract_has_flag = high_republic_military_appointment }
+		}
+	}
+	succession = {
+		order_of_succession = appointment
+		appointment_type = high_republic_governor
+	}
+	flag = advanced_succession_law
+	flag = appointment_type_succession
+	modifier = {
+		glory_hound_opinion = -10
+		parochial_opinion = -5
+		player_heir_opinion = 20
+		eligible_child_except_player_heir_opinion = -5
+	}
+	pass_cost = {
+		prestige = change_succession_law_prestige_cost
+	}
+	revoke_cost = {
+		prestige = change_succession_law_prestige_cost
+	}
+
+	ai_will_do = {
+		if = {
+			limit = {
+				OR = {
+					has_realm_law = confederate_partition_succession_law
+					has_realm_law = partition_succession_law
+					has_realm_law = high_partition_succession_law
+				}
+			}
+			value = 3
+		}
+	}
+
+	potential = {
+		government_has_flag = government_is_high_republic
+	}
+}
+
+high_republic_military_appointment_succession_law = {
+	law_group_type = succession_order_laws
+	index = 39
+	
+	can_keep = {
+		government_has_mechanic = administrative
+		is_independent_ruler = no
+		custom_tooltip = {
+			text =high_republic_military_appointment_allowed_desc
+			vassal_contract_has_flag = high_republic_military_appointment
+		}
+		# Vassal Contract allows it
+		custom_description = {
+			NAND = {
+				is_independent_ruler = no
+				vassal_contract_has_flag = locked_to_partition
+			}
+		}
+	}
+	can_have = {
+		government_has_mechanic = administrative
+		is_independent_ruler = no
+		government_has_flag = government_is_high_republic
+	}
+	can_pass = {
+		government_has_mechanic = administrative
+		is_independent_ruler = no
+	}
+	should_start_with = {
+		has_tgp_dlc_trigger = yes
+		government_has_mechanic = administrative
+		government_has_flag = government_is_high_republic
+		is_independent_ruler = no
+		custom_tooltip = {
+			text = high_republic_military_appointment_allowed_desc
+			vassal_contract_has_flag = high_republic_military_appointment
+		}
+	}
+	succession = {
+		order_of_succession = appointment
+		appointment_type = high_republic_military_governor
+	}
+	flag = advanced_succession_law
+	flag = appointment_type_succession
+	modifier = {
+		glory_hound_opinion = 5
+		courtly_opinion = -10
+		player_heir_opinion = 20
+		eligible_child_except_player_heir_opinion = -5
+	}
+	pass_cost = {
+		prestige = change_succession_law_prestige_cost
+	}
+	revoke_cost = {
+		prestige = change_succession_law_prestige_cost
+	}
+
+	ai_will_do = {
+		if = {
+			limit = {
+				OR = {
+					has_realm_law = confederate_partition_succession_law
+					has_realm_law = partition_succession_law
+					has_realm_law = high_partition_succession_law
+				}
+			}
+			value = 3
+		}
+	}
+
+	potential = {
+		government_has_flag = government_is_high_republic
+		is_independent_ruler = no
+	}
+}
+same_faith_succession_law = {
+	law_group_type = succession_rel_head
+	index = 1
+
+	shown_in_encyclopedia = no
+	can_keep = {
+		faith = {
+			religious_head = root
+			has_doctrine = doctrine_temporal_head
+		}
+	}
+	succession = {
+		faith = same_faith
+	}
+	same_faith_appointment_succession_law = {
+		shown_in_encyclopedia = no
+		can_keep = {
+			faith = {
+				religious_head = root
+				has_doctrine = doctrine_temporal_head
+			}
+			 government_has_flag = government_is_high_republic 
+			
+		}
+		succession = {
+			faith = same_faith
+			order_of_succession = appointment
+			appointment_type = hof_succession
+		}
+	}
+}

@@ -1,0 +1,54 @@
+﻿##########
+###silk
+##########
+produces_commodity_silk = {
+	OR = {
+		any_sub_realm_barony = {
+			title_province = {
+				has_building_or_higher = silk_farm_01
+			}
+		}
+		domicile ?= {
+			has_domicile_building_or_higher = silk_02
+		}
+	}
+	
+}
+
+imports_commodity_silk = {
+	#TODO we might want to keep this on the title instead
+	has_variable = imports_commodity_silk
+}
+
+exports_commodity_silk = {
+	#TODO we might want to keep this on the title instead
+	has_variable = exports_commodity_silk
+}
+
+can_export_commodity_silk = {
+	OR = {
+		produces_commodity_silk = yes
+		AND = {
+			imports_commodity_silk = yes
+			government_has_mechanic = administrative
+			#highest_held_title_tier >= tier_duchy
+			
+			#let's see what happens if hops are limited to 5
+			NOT = {
+				has_character_modifier = import_commodity_silk_modifier_distance_5
+			}
+		}
+	}
+	#check this later
+	#NOT = {
+	#	exports_commodity_silk = yes
+	#}
+}
+
+can_import_commodity_silk = {
+	produces_commodity_silk = no
+	
+	#check this later
+	#imports_commodity_silk = no
+}
+

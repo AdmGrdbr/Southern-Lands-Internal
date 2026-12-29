@@ -1,0 +1,375 @@
+﻿namespace = shunned
+
+#Shunning Trait Assignment
+
+shunned.0001 = {
+	type = character_event
+	title = shunned.0001.t
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					has_trait = ill
+				}
+				desc = shunned.0001.desc.ill
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = pneumonic
+				}
+				desc = shunned.0001.desc.ill
+			}
+			desc = shunned.0001.desc
+		}
+	}
+	theme = faith
+	left_portrait = {
+		character = root
+		animation = worry
+	}
+	right_portrait = {
+		character = scope:realm_priest
+		animation = personality_zealous
+	}
+	override_background = { reference = courtyard }
+	
+	trigger = {
+		NOT = {
+			has_trait = taboo
+		}
+		NOT = {
+			has_character_flag = flag_taboo_cooldown
+		}
+		NOT = {
+			has_character_flag = flag_forgiven_taboo_cooldown
+		}
+		faith = {
+			has_doctrine_parameter = taboo_active
+		}
+		OR = {
+			AND = {
+				has_trait = kinslayer_1
+				faith = { has_doctrine_parameter = kinslaying_any_dynasty_member_crime }
+			}
+			AND = {
+				has_trait = kinslayer_2
+				faith = { has_doctrine_parameter = kinslaying_extended_family_crime }
+			}
+			AND = {
+				has_trait = kinslayer_3
+				faith = { 
+					has_doctrine_parameter = kinslaying_close_kin_crime 
+				}
+			}
+			## Deviant.
+			AND = {
+				has_trait = deviant
+				faith = { has_doctrine_parameter = deviancy_illegal }
+			}
+			## Cannibal.
+			AND = {
+				has_trait = cannibal
+				NOT = {
+					faith = { has_doctrine_parameter = cannibalism_legal }
+				}
+			}
+			## Sodomite.
+			AND = {
+				has_trait = sodomite
+				faith = { has_doctrine_parameter = homosexuality_illegal }
+			}
+			## Incestuous.
+			AND = {
+				has_trait = incestuous
+				NOT = {
+					faith = { has_doctrine_parameter = consanguinity_unrestricted_incest }
+				}
+			}
+			## Adulterer.
+			AND = {
+				has_trait = adulterer
+				is_male = yes
+				faith = { has_doctrine_parameter = adultery_male_crime }
+			}
+			AND = {
+				has_trait = adulterer
+				is_female = yes
+				faith = { has_doctrine_parameter = adultery_female_crime }
+			}
+			## Fornicator.
+			AND = {
+				has_trait = fornicator
+				is_male = yes
+				faith = { has_doctrine_parameter = adultery_male_crime }
+			}
+			AND = {
+				has_trait = fornicator
+				is_female = yes
+				faith = { has_doctrine_parameter = adultery_female_crime }
+			}
+			## Murderer.
+			has_trait = murderer
+			## Witch.
+			AND = {
+				has_trait = witch
+				faith = { has_doctrine_parameter = witchcraft_illegal }
+			}
+			AND = {
+				has_trait = deviant
+				faith = { has_doctrine_parameter = deviancy_shunned }
+			}
+			## Sodomite.
+			AND = {
+				has_trait = sodomite
+				faith = { has_doctrine_parameter = homosexuality_shunned }
+			}
+			## Adulterer.
+			AND = {
+				has_trait = adulterer
+				is_male = yes
+				faith = { has_doctrine_parameter = adultery_male_shunned }
+			}
+			AND = {
+				has_trait = adulterer
+				is_female = yes
+				faith = { has_doctrine_parameter = adultery_female_shunned }
+			}
+			## Fornicator.
+			AND = {
+				has_trait = fornicator
+				is_male = yes
+				faith = { has_doctrine_parameter = adultery_male_shunned }
+			}
+			AND = {
+				has_trait = fornicator
+				is_female = yes
+				faith = { has_doctrine_parameter = adultery_female_shunned }
+			}
+			## Witch.
+			AND = {
+				has_trait = witch
+				faith = { has_doctrine = doctrine_witchcraft_shunned }
+			}
+			has_trait = ill
+			has_trait = pneumonic
+			piety_level = low_piety_level
+		}
+	}
+	
+	immediate = {
+		add_character_flag = {
+			flag = flag_taboo_cooldown
+			days = 500
+		}
+		if = {
+			limit = { exists = cp:councillor_court_chaplain }
+			cp:councillor_court_chaplain = { save_scope_as = realm_priest }
+		}
+		else = {
+			ordered_courtier_or_guest = {
+				limit = {
+					faith = root.faith
+					is_clergy = yes
+				}
+				order_by = ai_zeal
+				save_scope_as = realm_priest
+			}
+		}
+	}
+
+	option = {
+		name = shunned.0001.a
+		add_trait = taboo
+		stress_impact = {
+			zealous = medium_stress_gain
+		}
+	}
+	
+	option = {
+		name = shunned.0001.b
+		trigger = {
+			OR = {
+				prestige_level >= 3
+			}
+		}
+		flavor = shunned_high_prestige
+		add_prestige = major_prestige_loss
+		stress_impact = {
+			zealous = medium_stress_gain
+		}
+		add_character_flag = {
+			flag = flag_forgiven_taboo_cooldown
+			days = 1825
+		}
+	}
+	option = {
+		name = shunned.0001.c
+		trigger = {
+			OR = {
+				piety_level >= 3
+			}
+		}
+		flavor = shunned_high_piety
+		add_piety = major_piety_loss
+		stress_impact = {
+			zealous = medium_stress_loss
+		}
+		add_character_flag = {
+			flag = flag_forgiven_taboo_cooldown
+			days = 1825
+		}
+	}
+	
+	option = {
+		name = shunned.0001.d
+
+		trigger = {
+			OR = {
+				has_trait = consecrated_blood
+				has_trait = paragon
+				has_trait = savior
+				has_trait = divine_blood
+			}
+		}
+		add_piety = medium_piety_gain
+		stress_impact = {
+			zealous = medium_stress_loss
+			cynical = medium_stress_gain
+		}
+		add_character_flag = {
+			flag = flag_forgiven_taboo_cooldown
+			days = 1825
+		}
+	}
+}
+
+shunned.0002 = {
+	type = character_event
+	title = shunned.0002.t
+	desc = shunned.0002.desc
+	theme = faith
+	left_portrait = {
+		character = root
+		animation = delirium
+	}
+	right_portrait = {
+		character = scope:realm_priest
+		animation = personality_zealous
+	}
+	override_background = { reference = temple }
+	
+	immediate = {
+		if = {
+			limit = { exists = cp:councillor_court_chaplain }
+			cp:councillor_court_chaplain = { save_scope_as = realm_priest }
+		}
+		else = {
+			ordered_courtier_or_guest = {
+				limit = {
+					faith = root.faith
+					is_clergy = yes
+				}
+				order_by = ai_zeal
+				save_scope_as = realm_priest
+			}
+		}
+	}
+	
+	option = {
+		name = shunned.0002.a
+		add_piety = major_piety_loss
+		remove_trait = taboo
+		add_character_modifier = {
+			modifier = lifted_taboo
+			years = 1
+		}	
+	}
+	
+	option = {
+		name = shunned.0002.b
+		trigger = {
+			has_trait = deviant
+			faith = { has_doctrine_parameter = deviancy_shunned }
+		}
+		add_piety = massive_piety_loss
+		remove_trait = taboo
+		remove_trait = deviant
+		add_character_modifier = {
+			modifier = exhausting_taboo_ritual
+			months = 6
+		}	
+	}
+	
+	option = {
+		name = shunned.0002.b
+		trigger = {
+			has_trait = sodomite
+			faith = { has_doctrine_parameter = homosexuality_shunned }
+		}
+		add_piety = massive_piety_loss
+		remove_trait = sodomite
+		remove_trait = taboo
+		add_character_modifier = {
+			modifier = exhausting_taboo_ritual
+			months = 6
+		}	
+	}
+	
+	option = {
+		name = shunned.0002.b
+		trigger = {
+			OR = {
+				has_trait = adulterer
+				has_trait = fornicator
+			}
+			is_male = yes
+			faith = { 
+				OR = {
+					has_doctrine_parameter = adultery_male_shunned
+					has_doctrine_parameter = adultery_female_shunned
+				}
+			}
+		}
+		add_piety = massive_piety_loss
+		remove_trait = adulterer
+		remove_trait = fornicator
+		remove_trait = taboo
+		add_character_modifier = {
+			modifier = exhausting_taboo_ritual
+			months = 6
+		}	
+	}
+	
+	option = {
+		name = shunned.0002.b
+		trigger = {
+			has_trait = witch
+			faith = { has_doctrine = doctrine_witchcraft_shunned }
+		}
+		add_piety = massive_piety_loss
+		remove_trait = taboo
+		remove_trait = witch
+		add_character_modifier = {
+			modifier = exhausting_taboo_ritual
+			months = 6
+		}	
+	}
+	
+	option = {
+		name = shunned.0002.ill
+		trigger = {
+			OR = {
+				has_trait = ill
+				has_trait = pneumonic
+			}	
+		}
+		add_piety = massive_piety_loss
+		remove_trait = taboo
+		remove_trait = ill
+		remove_trait = pneumonic
+		add_character_modifier = {
+			modifier = exhausting_taboo_ritual
+			months = 6
+		}	
+	}
+}

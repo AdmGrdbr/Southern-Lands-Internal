@@ -1,0 +1,669 @@
+﻿sikhism_faith = {
+	main_rite = sikhism_rite
+    faith_details = {
+		religion = nanakpanthi_religion
+		color = { 177 58 1 }
+        icon = sikh
+	}
+			
+	holy_sites = {		
+		griffith
+		hume
+		sydney
+		melbourne
+		canberra
+    }
+
+    tenets = {
+		tenet_unrelenting_faith
+		tenet_reincarnation
+    }
+    tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_philanthropia
+		fallback_tenet = tenet_communal_possessions
+	}
+    doctrines = {
+		special_doctrine_ik_onkar
+	}
+}
+
+## BUDDHISM
+
+worldly_buddhism = {
+	main_rite = humanistic_buddhism
+	faith_details = {
+		religion = buddhism_religion
+		color = { 180 95 2 }
+		icon = humanistic_buddhism
+	}
+
+	holy_sites = {
+		wisemans_ferry
+		sydney
+		wollongong
+		serpentine
+		logan
+	}
+
+	tenets = {
+		tenet_monasticism
+		tenet_alexandrian_catechism
+		tenet_dharmic_pacifism
+	}
+    
+    doctrine = doctrine_temporal_head
+    doctrine = doctrine_theocracy_temporal
+    doctrine = doctrine_consanguinity_cousins
+
+    doctrine = doctrine_homosexuality_shunned
+    doctrine = doctrine_adultery_men_shunned
+    doctrine = doctrine_adultery_women_shunned
+    doctrine = doctrine_kinslaying_any_dynasty_member_crime
+    doctrine = doctrine_deviancy_shunned
+    doctrine = doctrine_witchcraft_crime
+    
+    
+    doctrine = doctrine_clerical_function_alms_and_pacification
+    doctrine = doctrine_clerical_gender_either
+    doctrine = doctrine_clerical_marriage_disallowed
+    doctrine = doctrine_clerical_succession_spiritual_fixed_appointment	
+    
+    holy_order_names = {
+        { name = "holy_order_shaolin_warriors" }
+    }
+
+    localization = {
+        #HighGod
+        HighGodName = humanistic_buddhism_high_god_name
+        HighGodNamePossessive = humanistic_buddhism_high_god_name_possessive
+        HighGodNameSheHe = CHARACTER_SHEHE_HE
+        HighGodHerselfHimself = CHARACTER_THEMSELF
+        HighGodHerHis = CHARACTER_HERHIS_THEIR
+        HighGodNameAlternate = humanistic_buddhism_creator_god_name
+        HighGodNameAlternatePossessive = humanistic_buddhism_creator_god_name_possessive
+
+        #Creator
+        CreatorName = humanistic_buddhism_creator_god_name
+        CreatorNamePossessive = humanistic_buddhism_creator_god_name_possessive
+        CreatorSheHe = CHARACTER_SHEHE_IT
+        CreatorHerHis = CHARACTER_HERHIS_ITS
+        CreatorHerHim = CHARACTER_HERHIM_IT
+
+        #HealthGod
+        HealthGodName = humanistic_buddhism_health_god_name
+        HealthGodNamePossessive = humanistic_buddhism_health_god_name_possessive
+        HealthGodSheHe = CHARACTER_SHEHE_HE
+        HealthGodHerHis = CHARACTER_HERHIS_HIS
+        HealthGodHerHim = CHARACTER_HERHIM_HIM
+
+        #FertilityGod
+        FertilityGodName = humanistic_buddhism_fertility_god_name
+        FertilityGodNamePossessive = humanistic_buddhism_fertility_god_name_possessive
+        FertilityGodSheHe = CHARACTER_SHEHE_SHE
+        FertilityGodHerHis = CHARACTER_HERHIS_HER
+        FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+        #WealthGod
+        WealthGodName = humanistic_buddhism_wealth_god_name
+        WealthGodNamePossessive = humanistic_buddhism_wealth_god_name_possessive
+        WealthGodSheHe = CHARACTER_SHEHE_HE
+        WealthGodHerHis = CHARACTER_HERHIS_HIS
+        WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+        #HouseholdGod
+        HouseholdGodName = humanistic_buddhism_household_god_name
+        HouseholdGodNamePossessive = humanistic_buddhism_household_god_name_possessive
+        HouseholdGodSheHe = CHARACTER_SHEHE_HE
+        HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+        HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+        #FateGod
+        FateGodName = humanistic_buddhism_fate_god_name
+        FateGodNamePossessive = humanistic_buddhism_fate_god_name_possessive
+        FateGodSheHe = CHARACTER_SHEHE_HE
+        FateGodHerHis = CHARACTER_HERHIS_HIS
+        FateGodHerHim = CHARACTER_HERHIM_HIM
+
+        #KnowledgeGod
+        KnowledgeGodName = humanistic_buddhism_knowledge_god_name
+        KnowledgeGodNamePossessive = humanistic_buddhism_knowledge_god_name_possessive
+        KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+        KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+        KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+        #WarGod
+        WarGodName = humanistic_buddhism_war_god_name
+        WarGodNamePossessive = humanistic_buddhism_war_god_name_possessive
+        WarGodSheHe = CHARACTER_SHEHE_THEY
+        WarGodHerHis = CHARACTER_HERHIS_THEIR
+        WarGodHerHim = CHARACTER_HERHIM_THEM
+
+        #TricksterGod
+        TricksterGodName = humanistic_buddhism_trickster_god_name
+        TricksterGodNamePossessive = humanistic_buddhism_trickster_god_name_possessive
+        TricksterGodSheHe = CHARACTER_SHEHE_HE
+        TricksterGodHerHis = CHARACTER_HERHIS_HIS
+        TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+        #NightGod
+        NightGodName = humanistic_buddhism_night_god_name
+        NightGodNamePossessive = humanistic_buddhism_night_god_name_possessive
+        NightGodSheHe = CHARACTER_SHEHE_HE
+        NightGodHerHis = CHARACTER_HERHIS_THEIR
+        NightGodHerHim = CHARACTER_HERHIM_THEM
+
+        #WaterGod
+        WaterGodName = humanistic_buddhism_water_god_name
+        WaterGodNamePossessive = humanistic_buddhism_water_god_name_possessive
+        WaterGodSheHe = CHARACTER_SHEHE_HE
+        WaterGodHerHis = CHARACTER_HERHIS_HIS
+        WaterGodHerHim = CHARACTER_HERHIM_HIM
+
+        PantheonTerm = religion_the_buddhas
+        PantheonTerm2 = religion_the_buddhas
+        PantheonTerm3 = religion_the_buddhas
+        PantheonTermHasHave = pantheon_term_have
+        GoodGodNames = {
+            humanistic_buddhism_high_god_name
+            humanistic_buddhism_creator_god_name
+            humanistic_buddhism_night_god_name
+            humanistic_buddhism_trickster_god_name
+            humanistic_buddhism_war_god_name
+            humanistic_buddhism_fate_god_name
+            humanistic_buddhism_household_god_name
+            humanistic_buddhism_health_god_name
+            humanistic_buddhism_knowledge_god_name
+            humanistic_buddhism_death_deity_name
+            }
+        DevilName = buddhism_devil_name
+        DevilNamePossessive = buddhism_devil_name_possessive
+        DevilSheHe = CHARACTER_SHEHE_HE
+        DevilHerHis = CHARACTER_HERHIS_HIS
+        DevilHerselfHimself = CHARACTER_HIMSELF
+        EvilGodNames = {
+            humanistic_buddhism_devil_name
+            humanistic_buddhism_witch_god_name
+            }
+        HouseOfWorship = humanistic_buddhism_house_of_worship
+        HouseOfWorship2 = humanistic_buddhism_house_of_worship
+        HouseOfWorship3 = humanistic_buddhism_house_of_worship
+        HouseOfWorshipPlural = humanistic_buddhism_house_of_worship_plural
+        ReligiousSymbol  = humanistic_buddhism_religious_symbol
+        ReligiousSymbol2 = humanistic_buddhism_religious_symbol
+        ReligiousSymbol3 = humanistic_buddhism_religious_symbol
+        ReligiousText = humanistic_buddhism_religious_text
+        ReligiousText2 = humanistic_buddhism_religious_text
+        ReligiousText3 = humanistic_buddhism_religious_text
+        ReligiousHeadName = humanistic_buddhism_religious_head_title
+        ReligiousHeadTitleName = humanistic_buddhism_religious_head_title_name
+        DevoteeMale = humanistic_buddhism_devotee_male
+        DevoteeMalePlural = humanistic_buddhism_devotee_male_plural
+        DevoteeFemale = humanistic_buddhism_devotee_female
+        DevoteeFemalePlural = humanistic_buddhism_devotee_female_plural
+        DevoteeNeuter = humanistic_buddhism_devotee_neuter
+        DevoteeNeuterPlural = humanistic_buddhism_devotee_neuter_plural
+        PriestMale = humanistic_buddhism_priest
+        PriestMalePlural = humanistic_buddhism_priest_plural
+        PriestFemale = humanistic_buddhism_priest
+        PriestFemalePlural = humanistic_buddhism_priest_plural
+        PriestNeuter = humanistic_buddhism_priest
+        PriestNeuterPlural = humanistic_buddhism_priest_plural
+        AltPriestTermPlural = humanistic_buddhism_priest_term_plural
+        BishopMale = humanistic_buddhism_bishop_male
+        BishopMalePlural = humanistic_buddhism_bishop_male_plural
+        BishopFemale = humanistic_buddhism_bishop_female
+        BishopFemalePlural = humanistic_buddhism_bishop_female_plural
+        BishopNeuter = humanistic_buddhism_bishop_male
+        BishopNeuterPlural = humanistic_buddhism_bishop_male_plural
+        DivineRealm = humanistic_buddhism_divine_realm
+        DivineRealm2 = humanistic_buddhism_divine_realm
+        DivineRealm3 = humanistic_buddhism_divine_realm
+        PositiveAfterLife = humanistic_buddhism_positive_afterlife
+        PositiveAfterLife2 = humanistic_buddhism_positive_afterlife
+        PositiveAfterLife3 = humanistic_buddhism_positive_afterlife
+        NegativeAfterLife = humanistic_buddhism_negative_afterlife
+        NegativeAfterLife2 = humanistic_buddhism_negative_afterlife
+        NegativeAfterLife3 = humanistic_buddhism_negative_afterlife
+        DeathDeityName = humanistic_buddhism_death_deity_name
+        DeathDeityNamePossessive = humanistic_buddhism_death_deity_name_possessive
+        DeathDeitySheHe = CHARACTER_SHEHE_HE
+        DeathDeityHerHis = CHARACTER_HERHIS_HIS
+        WitchGodName = humanistic_buddhism_witch_god_name
+        WitchGodNamePossessive = humanistic_buddhism_witch_god_name_possessive
+        WitchGodSheHe = CHARACTER_SHEHE_THEY
+        WitchGodHerHis = CHARACTER_HERHIS_THEIR
+        WitchGodHerHim = CHARACTER_HERHIM_THEM
+        WitchGodMistressMaster = mistress
+        WitchGodMotherFather = mother
+
+        GHWName = ghw_dharma_war
+        GHWNamePlural = ghw_dharma_wars
+    }
+
+}
+
+## HINDUISM
+
+vaishnava_faith = {
+	# Scripted main Rite: vaishnavism (all start dates). Its core tenets and Rite-specific doctrines are defined on the Rite; faith-intrinsic doctrines remain inline.
+	main_rite = vaishnavism
+    faith_details = {
+		religion = hinduism_religion
+        color = { 1.0 0.3 0.3 }
+        icon = hinduism
+	}
+
+	holy_sites = {
+		paramatta
+		melbourne
+		broken_hill
+		brisbane
+		canberra
+	}
+    #holy_site = fiji
+
+	tenets = {
+		tenet_reincarnation
+		tenet_bhakti
+		tenet_esotericism
+	}
+
+    localization = {
+        HighGodName = vaishnavism_high_god_name
+        HighGodName2 = vaishnavism_high_god_name_2
+        HighGodNamePossessive = vaishnavism_high_god_name_possessive
+        HighGodNameSheHe = CHARACTER_SHEHE_HE
+        HighGodHerselfHimself = CHARACTER_HIMSELF
+        HighGodHerHis = CHARACTER_HERHIS_HIS
+
+        #WealthGod
+        WealthGodName = vaishnavism_wealth_god_name
+        WealthGodNamePossessive = vaishnavism_wealth_god_name_possessive
+        WealthGodSheHe = CHARACTER_SHEHE_SHE
+        WealthGodHerHis = CHARACTER_HERHIS_HER
+        WealthGodHerHim = CHARACTER_HERHIM_HER
+
+        #KnowledgeGod
+        KnowledgeGodName = vaishnavism_knowledge_god_name
+        KnowledgeGodNamePossessive = vaishnavism_knowledge_god_name_possessive
+        KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+        KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+        KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+        #WarGod
+        WarGodName = vaishnavism_war_god_name
+        WarGodNamePossessive = vaishnavism_war_god_name_possessive
+        WarGodSheHe = CHARACTER_SHEHE_HE
+        WarGodHerHis = CHARACTER_HERHIS_HIS
+        WarGodHerHim = CHARACTER_HERHIM_HIM
+
+        #TricksterGod
+        TricksterGodName = vaishnavism_trickster_god_name
+        TricksterGodNamePossessive = vaishnavism_trickster_god_name_possessive
+        TricksterGodSheHe = CHARACTER_SHEHE_HE
+        TricksterGodHerHis = CHARACTER_HERHIS_HIS
+        TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+        GoodGodNames = {
+            vaishnavism_high_god_name
+            hinduism_high_god_name_alternate
+            hinduism_good_god_brahma
+            hinduism_good_god_shiva
+            hinduism_good_god_krishna
+            hinduism_good_god_shakti
+            hinduism_good_god_narayana
+        }
+    }
+}
+
+shaiva_faith = {
+    main_rite = shaivism
+    faith_details = {
+		religion = hinduism_religion
+        color = { 0.9 0.2 0.3 }
+        icon = shaivism
+	}
+    
+	holy_sites = {
+		paramatta
+		melbourne
+		broken_hill
+		brisbane
+		canberra
+	}
+    #holy_site = fiji
+
+	tenets = {
+		tenet_reincarnation
+		tenet_monasticism
+		tenet_ritual_hospitality
+	}
+
+    localization = {
+        HighGodName = shaivism_high_god_name
+        HighGodName2 = shaivism_high_god_name_2
+        HighGodNamePossessive = shaivism_high_god_name_possessive
+        HighGodNameSheHe = CHARACTER_SHEHE_HE
+        HighGodHerselfHimself = CHARACTER_HIMSELF
+        HighGodHerHis = CHARACTER_HERHIS_HIS
+
+        #HealthGod
+        HealthGodName = shaivism_health_god_name
+        HealthGodNamePossessive = shaivism_health_god_name_possessive
+        HealthGodSheHe = CHARACTER_SHEHE_SHE
+        HealthGodHerHis = CHARACTER_HERHIS_HER
+        HealthGodHerHim = CHARACTER_HERHIM_HER
+        
+        #FertilityGod
+        FertilityGodName = shaivism_fertility_god_name
+        FertilityGodNamePossessive = shaivism_fertility_god_name_possessive
+        FertilityGodSheHe = CHARACTER_SHEHE_SHE
+        FertilityGodHerHis = CHARACTER_HERHIS_HER
+        FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+        #WealthGod
+        WealthGodName = shaivism_wealth_god_name
+        WealthGodNamePossessive = shaivism_wealth_god_name_possessive
+        WealthGodSheHe = CHARACTER_SHEHE_HE
+        WealthGodHerHis = CHARACTER_HERHIS_HIS
+        WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+        #HouseholdGod
+        HouseholdGodName = shaivism_household_god_name
+        HouseholdGodNamePossessive = shaivism_household_god_name_possessive
+        HouseholdGodSheHe = CHARACTER_SHEHE_HE
+        HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+        HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+        #KnowledgeGod
+        KnowledgeGodName = shaivism_knowledge_god_name
+        KnowledgeGodNamePossessive = shaivism_knowledge_god_name_possessive
+        KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+        KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+        KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+        #WarGod
+        WarGodName = shaivism_war_god_name
+        WarGodNamePossessive = shaivism_war_god_name_possessive
+        WarGodSheHe = CHARACTER_SHEHE_HE
+        WarGodHerHis = CHARACTER_HERHIS_HIS
+        WarGodHerHim = CHARACTER_HERHIM_HIM
+
+        GoodGodNames = {
+            shaivism_high_god_name
+            hinduism_high_god_name_alternate
+            hinduism_good_god_brahma
+            hinduism_good_god_vishnu
+            hinduism_good_god_shakti
+        }
+    }
+}
+
+hare_krishna_faith = {
+    main_rite = hare_krishna
+    faith_details = {
+		religion = hinduism_religion
+        color = { 102 204 255 }
+        icon = hare_krishna
+	}
+    
+	holy_sites = {
+		paramatta
+		melbourne
+		broken_hill
+		brisbane
+		canberra
+	}
+    #holy_site = fiji
+      
+	tenets = {
+		tenet_melodic_transmission
+		tenet_reincarnation
+		tenet_ritual_celebrations
+	}
+
+    #Main Group
+    doctrine = doctrine_spiritual_head
+    doctrine = doctrine_gender_equal
+    doctrine = doctrine_pluralism_righteous
+
+    #Marriage
+    doctrine = doctrine_divorce_approval
+    doctrine = doctrine_bastardry_legitimization
+    doctrine = doctrine_consanguinity_aunt_nephew_and_uncle_niece
+
+    #Crimes
+    doctrine = doctrine_homosexuality_crime
+    doctrine = doctrine_kinslaying_any_dynasty_member_crime
+    doctrine = doctrine_witchcraft_crime
+
+    #Clerical Functions
+    doctrine = doctrine_clerical_gender_either
+    doctrine = doctrine_clerical_marriage_disallowed
+    doctrine = doctrine_clerical_succession_spiritual_appointment
+    
+    localization = {
+        HighGodName = hare_krishna_high_god_name
+        HighGodNamePossessive = hare_krishna_high_god_name_possessive
+        HighGodNameSheHe = CHARACTER_SHEHE_HE
+        HighGodHerselfHimself = CHARACTER_HIMSELF
+        HighGodHerHis = CHARACTER_HERHIS_HIS
+        HighGodNameAlternate = hare_krishna_high_god_name_alternate
+        HighGodNameAlternatePossessive = hare_krishna_high_god_name_alternate_possessive
+
+        #Creator
+        CreatorName = hare_krishna_creator_god_name
+        CreatorNamePossessive = hare_krishna_creator_god_name_possessive
+        CreatorSheHe = CHARACTER_SHEHE_HE
+        CreatorHerHis = CHARACTER_HERHIS_HIS
+        CreatorHerHim = CHARACTER_HERHIM_HIM
+
+        #HealthGod
+        HealthGodName = hare_krishna_health_god_name
+        HealthGodNamePossessive = hare_krishna_health_god_name_possessive
+        HealthGodSheHe = CHARACTER_SHEHE_HE
+        HealthGodHerHis = CHARACTER_HERHIS_HIS
+        HealthGodHerHim = CHARACTER_HERHIM_HIM
+        
+        #FertilityGod
+        FertilityGodName = hare_krishna_fertility_god_name
+        FertilityGodNamePossessive = hare_krishna_fertility_god_name_possessive
+        FertilityGodSheHe = CHARACTER_SHEHE_SHE
+        FertilityGodHerHis = CHARACTER_HERHIS_HER
+        FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+        #WealthGod
+        WealthGodName = hare_krishna_wealth_god_name
+        WealthGodNamePossessive = hare_krishna_wealth_god_name_possessive
+        WealthGodSheHe = CHARACTER_SHEHE_HE
+        WealthGodHerHis = CHARACTER_HERHIS_HIS
+        WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+        #HouseholdGod
+        HouseholdGodName = hare_krishna_household_god_name
+        HouseholdGodNamePossessive = hare_krishna_household_god_name_possessive
+        HouseholdGodSheHe = CHARACTER_SHEHE_HE
+        HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+        HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+        
+        #FateGod
+        FateGodName = hare_krishna_fate_god_name
+        FateGodNamePossessive = hare_krishna_fate_god_name_possessive
+        FateGodSheHe = CHARACTER_SHEHE_HE
+        FateGodHerHis = CHARACTER_HERHIS_HIS
+        FateGodHerHim = CHARACTER_SHEHE_HE
+        
+        #KnowledgeGod
+        KnowledgeGodName = hare_krishna_knowledge_god_name
+        KnowledgeGodNamePossessive = hare_krishna_knowledge_god_name_possessive
+        KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+        KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+        KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+        #WarGod
+        WarGodName = hare_krishna_war_god_name
+        WarGodNamePossessive = hare_krishna_war_god_name_possessive
+        WarGodSheHe = CHARACTER_SHEHE_HE
+        WarGodHerHis = CHARACTER_HERHIS_HIS
+        WarGodHerHim = CHARACTER_HERHIM_HIM
+
+        #TricksterGod
+        TricksterGodName = hare_krishna_trickster_god_name
+        TricksterGodNamePossessive = hare_krishna_trickster_god_name_possessive
+        TricksterGodSheHe = CHARACTER_SHEHE_HE
+        TricksterGodHerHis = CHARACTER_HERHIS_HIS
+        TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+        #NightGod
+        NightGodName = hare_krishna_night_god_name
+        NightGodNamePossessive = hare_krishna_night_god_name_possessive
+        NightGodSheHe = CHARACTER_SHEHE_HE
+        NightGodHerHis = CHARACTER_HERHIS_HIS
+        NightGodHerHim = CHARACTER_HERHIM_HIM
+        
+        #WaterGod
+        WaterGodName = hare_krishna_water_god_name
+        WaterGodNamePossessive = hare_krishna_water_god_name_possessive
+        WaterGodSheHe = CHARACTER_SHEHE_HE
+        WaterGodHerHis = CHARACTER_HERHIS_HIS
+        WaterGodHerHim = CHARACTER_HERHIM_HIM
+
+        PantheonTerm = religion_the_dashavatara
+        PantheonTerm2 = religion_the_dashavatara
+        PantheonTerm3 = religion_the_dashavatara
+        PantheonTermHasHave = pantheon_term_have
+        GoodGodNames = {
+            hare_krishna_high_god_name
+            hare_krishna_water_god_name
+            hare_krishna_creator_god_name
+            hare_krishna_trickster_god_name
+            hare_krishna_war_god_name
+            hare_krishna_fate_god_name
+            hare_krishna_household_god_name
+            hare_krishna_fertility_god_name
+        }
+        DevilName = hare_krishna_devil_name
+        DevilNamePossessive = hare_krishna_devil_name_possessive
+        DevilSheHe = CHARACTER_SHEHE_HE
+        DevilHerHis = CHARACTER_HERHIS_HIS
+        DevilHerselfHimself = CHARACTER_HIMSELF
+        EvilGodNames = {
+            witchgodname_hare_krishna
+            hare_krishna_devil_name
+        }
+        HouseOfWorship = hare_krishna_house_of_worship
+        HouseOfWorship2 = hare_krishna_house_of_worship
+        HouseOfWorship3 = hare_krishna_house_of_worship
+        HouseOfWorshipPlural = hare_krishna_house_of_worship_plural
+        ReligiousSymbol  = hare_krishna_religious_symbol
+        ReligiousSymbol2 = hare_krishna_religious_symbol
+        ReligiousSymbol3 = hare_krishna_religious_symbol
+        ReligiousText = hare_krishna_religious_text
+        ReligiousText2 = hare_krishna_religious_text
+        ReligiousText3 = hare_krishna_religious_text
+        ReligiousHeadName = hare_krishna_religious_head_title
+        ReligiousHeadTitleName = hare_krishna_religious_head_title_name
+        DevoteeMale = hare_krishna_devotee
+        DevoteeMalePlural = hare_krishna_devotee_plural
+        DevoteeFemale = hare_krishna_devotee
+        DevoteeFemalePlural = hare_krishna_devotee_plural
+        DevoteeNeuter = hare_krishna_devotee
+        DevoteeNeuterPlural = hare_krishna_devotee_plural
+        PriestMale = hare_krishna_priest
+        PriestMalePlural = hare_krishna_priest_plural
+        PriestFemale = hare_krishna_priest
+        PriestFemalePlural = hare_krishna_priest_plural
+        PriestNeuter = hare_krishna_priest
+        PriestNeuterPlural = hare_krishna_priest_plural
+        BishopMale = hare_krishna_bishop
+        BishopMalePlural = hare_krishna_bishop_plural
+        BishopFemale = hare_krishna_bishop
+        BishopFemalePlural = hare_krishna_bishop_plural
+        BishopNeuter = hare_krishna_bishop
+        BishopNeuterPlural = hare_krishna_bishop_plural
+        DivineRealm = hare_krishna_divine_realm
+        DivineRealm2 = hare_krishna_divine_realm
+        DivineRealm3 = hare_krishna_divine_realm
+        PositiveAfterLife = hare_krishna_positive_afterlife
+        PositiveAfterLife2 = hare_krishna_positive_afterlife
+        PositiveAfterLife3 = hare_krishna_positive_afterlife
+        NegativeAfterLife = hare_krishna_negative_afterlife
+        NegativeAfterLife2 = hare_krishna_negative_afterlife
+        NegativeAfterLife3 = hare_krishna_negative_afterlife
+        DeathDeityName = hare_krishna_death_deity_name
+        DeathDeityNamePossessive = hare_krishna_death_deity_name_possessive
+        DeathDeitySheHe = CHARACTER_SHEHE_HE
+        DeathDeityHerHis = CHARACTER_HERHIS_HIS
+        WitchGodName = witchgodname_hare_krishna
+        WitchGodNamePossessive = witchgodname_hare_krishna_possessive
+        WitchGodHerHis = CHARACTER_HERHIS_THEIR
+        WitchGodSheHe = CHARACTER_SHEHE_THEY
+        WitchGodHerHim = CHARACTER_HERHIM_THEM
+        WitchGodMistressMaster = master
+        WitchGodMotherFather = father
+        
+        GHWName = ghw_dharma_yuddha
+        GHWNamePlural = ghw_dharma_yuddhas
+    }
+}
+
+## TAOISM
+
+shangqing_faith = {
+	# Scripted main Rite: shangqing (all start dates). Its core tenets and Rite-specific doctrines are defined on the Rite; faith-intrinsic doctrines remain inline.
+	main_rite = shangqing
+	faith_details = {
+		religion = taoism_religion
+		color = { 78 173 167 }
+		icon = shangqing
+	}
+
+	holy_sites = {
+		sydney
+		melbourne
+		brisbane
+		perth
+		adelaide
+	}
+
+    tenets = {
+        tenet_monasticism
+        tenet_asceticism
+        tenet_pacifism
+    }
+}
+
+xinyang_faith = {
+    main_rite = xinyang
+    faith_details = {
+		religion = taoism_religion
+        color = { 177 58 1 }
+        icon = chinese_folk
+	}
+ 
+	holy_sites = {
+		sydney
+		melbourne
+		brisbane
+		perth
+		adelaide
+	}
+
+    tenets = {
+        tenet_ancestor_worship
+        tenet_esotericism
+        tenet_unreformed_syncretism
+    }
+
+    localization = {
+        HighGodName = xinyang_high_god_name
+        HighGodName2 = xinyang_high_god_name_2
+        HighGodNamePossessive = xinyang_high_god_name_possessive
+        HighGodNameSheHe = CHARACTER_SHEHE_IT
+        HighGodHerselfHimself = CHARACTER_ITSELF
+        HighGodHerHis = CHARACTER_HERHIS_ITS
+        HighGodNameAlternate = xinyang_high_god_name_alternate
+        HighGodNameAlternatePossessive = xinyang_high_god_name_alternate_possessive
+    }
+}

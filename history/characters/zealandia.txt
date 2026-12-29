@@ -1,0 +1,1193 @@
+
+##############
+## AUCKLAND ##
+##############
+
+# LWC bookmark: Josiah Fidde
+auckland_00 = {
+    name = "Josiah"
+    dynasty = fidde
+    rite = zealandic_governance
+    culture = jaffa
+	dna = dna_josiah_fidde
+
+	# Personality
+	trait = zealous
+	trait = brave
+	trait = arrogant
+	
+	# Education
+	trait = education_learning_4
+	
+	# Other
+	trait = physique_bad_1
+	
+	disallow_random_traits = yes
+	
+	mother = auckland_01
+
+    2650.1.2 = { birth = yes }
+}
+# Auckland previous rulers
+auckland_01 = {
+	name = "Hosannah"
+	dynasty = fidde
+	rite = zealandic_governance
+	culture = jaffa
+	female = yes
+	
+	father = auckland_02
+	
+	2618.7.29 = { birth = yes }
+	2666.2.6 = { death = yes }
+}
+auckland_02 = {
+	name = "Gideon"
+	dynasty = fidde
+	rite = zealandic_governance
+	culture = jaffa
+	
+	mother = auckland_03 
+	
+	2581.5.10 = { birth = yes }
+	2633.1.17 = { death = yes }
+}
+auckland_03 = {
+	name = "Lotan"
+	dynasty = fidde
+	rite = zealandic_governance
+	culture = jaffa
+	female = yes
+	
+	trait = august
+	
+	2543.6.4 = { birth = yes }
+	2613.4.4 = { death = yes }
+}
+franklin_ward_00 = {
+	name = "Edward"
+	rite = english_church
+	culture = jaffa
+	
+	2629.7.7 = { birth = yes }
+}
+rodney_ward_00 = {
+	name = "George"
+	#dynasty = brydges
+	rite = english_church
+	culture = jaffa
+	
+	2400.1.1 = { birth = yes }
+}
+pukekohe_00 = {
+	name = "Henry"
+	rite = zealandic_governance
+	culture = jaffa
+	
+	2650.2.6 = { birth = yes }
+}
+waiuku_00 = {
+	name = "Hector"
+	rite = zealandic_governance
+	culture = jaffa
+	
+	2641.3.19 = { birth = yes }
+}
+
+###################
+## BAY OF PLENTY ##
+###################
+
+opotiki_00 = {
+	name = "Tama"
+	rite = ringatu
+	culture = te_arawa
+	
+	2633.7.28 = { birth = yes } 
+}
+whakatane_00 = {
+	name = "Nikora"
+	rite = te_ao_maori
+	culture = te_arawa
+	
+	2645.11.6 = { birth = yes }
+}
+rotorua_00 = {
+	name = "Petera"
+	rite = te_ao_maori
+	culture = te_arawa
+	
+	2629.3.6 = { birth = yes }
+}
+matamata_piako_00 = {
+	name = "Kaitoa"
+	rite = patupaiarehe
+	culture = te_arawa
+	
+	2639.9.3 = { birth = yes }
+}
+
+tauranga_00 = {
+	name = "Hōri Tūpaea"
+	rite = te_ao_maori
+	culture = te_arawa
+
+	2640.1.1 = { birth = yes }
+}
+
+te_urewa_00 = {
+	name = "Makurata"
+	rite = te_ao_maori
+	culture = te_arawa
+	female = yes 
+	
+	2640.1.1 = { birth = yes }
+}
+
+################
+## CANTERBURY ##
+################
+
+# LWC bookmark: Sigmund Rumble
+canterbury_00 = {
+    name = "Sigmund"
+    dynasty = rumble
+    rite = english_church
+    culture = cantabrian
+	dna = dna_sigmund_rumble
+	
+	# Personality
+	trait = ambitious
+	trait = vengeful
+	trait = cynical
+	
+	# Education
+	trait = education_martial_4
+	
+	# Other
+	trait = depressed_1
+	trait = scarred
+	trait = comfort_eater
+	trait = rough_terrain_expert
+	
+	disallow_random_traits = yes
+
+    2617.7.27 = { birth = yes }
+}
+# LWC bookmark: Sigmund's dead son
+canterbury_01 = {
+	name = "Heimir"
+	dynasty = rumble
+	rite = english_church
+	culture = cantabrian
+	
+	# Personality
+	trait = gregarious
+	trait = eccentric
+	trait = lazy
+	
+	# Education
+	trait = education_stewardship_3
+	
+	# Other
+	trait = depressed_1
+	trait = drunkard
+	
+	disallow_random_traits = yes
+	
+	father = canterbury_00
+	
+	2631.1.15 = { birth = yes }
+	2666.3.1 = { death = { death_reason = death_drinking_passive } }
+	
+}
+# LWC bookmark: Sigmund's slow son
+canterbury_02 = {
+	name = "Alvis"
+	dynasty = rumble
+	rite = english_church
+	culture = cantabrian
+	
+	# Personality
+	trait = gregarious
+	trait = glutton
+	trait = eccentric
+	
+	# Education
+	trait = education_learning_1
+	
+	# Other
+	trait = dull
+	trait = lifestyle_reveler
+	
+	disallow_random_traits = yes
+	
+	father = canterbury_00
+	
+	2636.3.16 = { birth = yes }
+}
+
+kaikoura_00 = {
+	name = "Māui"
+	rite = te_ao_maori
+	culture = ngai_tahu
+	
+	2625.5.26 = { birth = yes }
+}
+
+hurunui_00 = {
+	name = "Amuri"
+	female = yes
+	dynasty = cheviot
+	rite = english_church
+	culture = cantabrian
+	
+	2640.1.1 = { birth = yes } #TODORANDOM
+}
+
+selwyn_00 = {
+	name = "George"
+	dynasty = norwester
+	rite = english_church
+	culture = cantabrian
+	
+	2640.1.1 = { birth = yes } #TODORANDOM
+}
+
+ashburton_00 = {
+	name = "Bingham"
+	dynasty = ashvegas
+	rite = english_church
+	culture = cantabrian
+	
+	2640.1.1 = { birth = yes } #TODORANDOM
+}
+
+timaru_00 = {
+	name = "Caroline"
+	female = yes
+	dynasty = wellerman
+	rite = english_church
+	culture = cantabrian
+	
+	2640.1.1 = { birth = yes } #TODORANDOM
+}
+
+waimate_00 = {
+	name = "Bennett"
+	dynasty = wallaby
+	rite = english_church
+	culture = cantabrian
+	
+	2640.1.1 = { birth = yes } #TODORANDOM	
+}
+
+mackenzie_00 = {
+	name = "James"
+	dynasty = wilderman
+	rite = english_church
+	culture = cantabrian
+	
+	2640.1.1 = { birth = yes } #TODORANDOM	
+}
+
+waitaki_00 = {
+	name = "Angus"
+	dynasty = molesworth
+	rite = english_church
+	culture = cantabrian
+	
+	2640.1.1 = { birth = yes } #TODORANDOM	
+}
+
+waimakariri_00 = {
+	name = "Alpin"
+	dynasty = eyre
+	rite = english_church
+	culture = cantabrian
+	
+	2640.1.1 = { birth = yes } #TODORANDOM
+}
+
+
+###############
+## GISBOURNE ##
+###############
+
+# LWC bookmark: Kauri Pewhairangi
+gisbourne_00 = {
+    name = "Kauri"
+	dna = dna_kauri_pewhairangi
+    dynasty = pewhairangi
+    rite = ratana
+    culture = takitimu
+	
+	# Personality
+	trait = calm
+	trait = gregarious
+	
+	# Education
+	trait = education_diplomacy_3
+	
+	# Other
+	trait = shrewd
+	
+	disallow_random_traits = yes
+
+    2627.6.7 = { birth = yes }
+}
+# LWC bookmark: Māia, Kauri's son
+gisbourne_01 = {
+	name = "Māia"
+	dynasty = pewhairangi
+	rite = ringatu
+	culture = takitimu
+	
+	# Personality
+	trait = wrathful
+	trait = ambitious
+	trait = diligent
+	
+	# Education
+	trait = education_martial_3
+	
+	# Other
+	trait = strong
+	trait = twin
+	trait = aggressive_attacker
+	
+	disallow_random_traits = yes
+	
+	father = gisbourne_00
+	
+	2649.6.23 = { birth = yes }
+	2664.10.7 = { 
+		effect = { set_relation_rival = { target = character:gisbourne_02 reason = rival_historical } } 
+		effect = { set_relation_rival = { target = character:gisbourne_00 reason = rival_historical } } 
+	}
+}
+# LWC bookmark: Maanaki, Kauri's son
+gisbourne_02 = {
+	name = "Maanaki"
+	dynasty = pewhairangi
+	rite = ratana
+	culture = takitimu
+	
+	# Personality
+	trait = ambitious
+	trait = diligent
+	trait = greedy
+	
+	# Education
+	trait = education_stewardship_2
+	
+	# Other
+	trait = shrewd
+	trait = twin
+	
+	disallow_random_traits = yes
+	
+	father = gisbourne_00
+	
+	2649.6.23 = { birth = yes }
+	2664.10.7 = { 
+		effect = { set_relation_rival = { target = character:gisbourne_01 reason = rival_historical } } 
+		effect = { set_relation_rival = { target = character:gisbourne_00 reason = rival_historical } } 
+	}
+}
+
+#################
+## HAWKE'S BAY ##
+#################
+
+hastings_00 = {
+	name = "Joseph"
+	rite = meriner
+	culture = hawkish
+	
+	2625.5.26 = { birth = yes }
+}
+
+taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu_00 = {
+    name = "Kahurangi"
+	dna = dna_kahurangi_taua
+    dynasty = taua
+    rite = te_ao_maori
+    culture = takitimu
+	
+	# Personality
+	trait = callous
+	trait = ambitious
+	trait = patient
+	
+	# Education
+	trait = education_martial_3
+	
+	# Other
+	trait = maimed
+	trait = rough_terrain_expert
+
+    2644.2.28 = { birth = yes }
+}
+ruataniwha_00 = {
+    name = "Lusing"
+    rite = english_church
+    culture = takitimu
+
+    2635.8.22 = { birth = yes }
+}
+ruahine_00 = {
+    name = "Babat"
+    rite = te_ao_maori
+    culture = takitimu
+
+    2636.11.7 = { birth = yes }
+}
+poukawa_00 = {
+	name = "John"
+	rite = english_church
+	culture = hawkish
+	
+	2635.10.8 = { birth = yes }
+}
+tutira_00 = {
+	name = "Hugh"
+	rite = english_church
+	culture = hawkish
+	
+	2649.6.10 = { birth = yes }
+}
+kaweka_00 = {
+	name = "Richard"
+	rite = english_church
+	culture = hawkish
+	
+	2637.5.19 = { birth = yes }
+}
+maraekakaho_00 = {
+	name = "Ninian"
+	rite = english_church
+	culture = hawkish
+	
+	2639.12.25 = { birth = yes }
+}
+
+########################
+## MANAWATU-WHANGANUI ##
+########################
+
+ruapehu_00 = {
+	name = "Victoria"
+	dynasty = pratt
+	rite = ratana
+	culture = nakian
+	dna = dna_victoria_pratt
+	female = yes
+	
+	# Personality
+	trait = diligent
+	trait = patient
+	trait = arrogant
+	
+	# Education
+	trait = education_stewardship_3
+	
+	# Other
+	trait = shrewd
+	
+	2641.8.4 = { birth = yes }
+}
+
+tararua_00 = {
+	name = "Gintaelangi"
+	rite = te_ao_maori
+	culture = takitimu
+	
+	2634.3.13 = { birth = yes }
+}
+horowhenua_00 = {
+	name = "Brian"
+	rite = english_church
+	culture = wellingtonian
+	
+	2633.7.25 = { birth = yes }
+}
+manawatu_00 = {
+	name = "John"
+	rite = english_church
+	culture = wellingtonian
+	
+	2649.1.20 = { birth = yes }
+}
+kere_kere_00 = {
+	name = "Sweeny"
+	rite = english_church
+	culture = wellingtonian
+	
+	2638.8.20 = { birth = yes }
+}
+miranui_00 = {
+	name = "Laurence"
+	rite = english_church
+	culture = wellingtonian
+	
+	2634.8.8 = { birth = yes }
+}
+feilding_00 = {
+	name = "Ewan"
+	rite = english_church
+	culture = wellingtonian
+	
+	2646.1.6 = { birth = yes }
+}
+upper_manawatu_00 = {
+	name = "Thomas"
+	rite = english_church
+	culture = wellingtonian
+	
+	2639.3.29 = { birth = yes }
+}
+upper_hutt_00 = {
+	name = "Malmure"
+	rite = carillon_bells
+	culture = wellingtonian
+	
+	2650.4.13 = { birth = yes }
+}
+ngamatea_00 = {
+ 	name = "Torquil"
+	rite = english_church
+	culture = hawkish
+	
+	2637.8.26 = { birth = yes }
+}
+whanganui_00 = {
+	name = "Bodhi"
+	rite = ringoffire
+	culture = nakian
+	
+	2644.8.17 = { birth = yes }
+}
+
+dannevirke_00 = {
+    name = "Ditlev"
+    #dynasty = monrad
+    rite = patupaiarehe
+    culture = skandi
+    female = no
+    2650.1.1 = { birth = yes }
+}
+
+## NELSON
+############
+## NELSON ##
+############
+
+nelson_00 = {
+    name = "Marjorie"
+    #dynasty = stirrest
+    rite = isolated_rite
+    culture = tasmannic
+    female = yes
+
+    2650.1.1 = { birth = yes }
+}
+
+tasman_00 = {
+	name = "Cain"
+    #dynasty = rutheford
+    rite = isolated_rite
+    culture = tasmannic
+
+    2650.1.1 = { birth = yes }
+}
+
+marlborough_00 = {
+	name = "Churchill"
+	#dynasty = beaverton
+	rite = isolated_rite
+    culture = tasmannic
+
+    2650.1.1 = { birth = yes }
+}
+
+###############
+## NORTHLAND ##
+###############
+
+# LWC bookmark: Huriata Mahuta
+whangarei_00 = {
+	name = "Huritata"
+	dynasty = mahuta
+	rite = te_ao_maori
+	culture = ngapuhi
+	dna = dna_huriata_mahuta
+	
+	# Personality
+	trait = ambitious
+	trait = generous
+	trait = zealous
+	
+	# Education
+	trait = education_learning_2
+	
+	# Other 
+	trait = peasant_leader
+	trait = mystic
+	
+	disallow_random_traits = yes
+	
+	2625.5.7 = { birth = yes }
+}
+# LWC bookmark; Whangarei previous ruler
+whangarei_01 = {
+	name = "Ngahuia"
+	dynasty = whaea
+	rite = te_ao_maori
+	culture = ngapuhi
+	female = yes
+	
+	trait = ambitious
+	trait = sadistic
+	trait = kinslayer_3
+	trait = drunkard
+	
+	mother = whangarei_03
+	
+	2629.11.22 = { birth = yes }
+	2650.7.14 = { effect = { set_relation_rival = { target = character:whangarei_00 reason = rival_historical } } }
+}
+# LWC bookmark: Ngahuia's murdered sister
+whangarei_02 = {
+	name = "Anahera"
+	dynasty = whaea
+	rite = te_ao_maori
+	culture = ngapuhi
+	female = yes
+	
+	mother = whangarei_03
+	
+	2625.5.7 = { birth = yes }
+	2641.4.12 = { 
+		death = {
+			death_reason = death_murder
+			killer = whangarei_01
+		}
+	}
+}
+# LWC bookmark: Whaea dynasty matriarch
+whangarei_03 = {
+	name = "Whetu"
+	dynasty = whaea
+	rite = te_ao_maori
+	culture = ngapuhi
+	female = yes
+	
+	2599.12.21 = { birth = yes }
+	2629.11.12 = { death = { death_reason = death_childbirth } }
+}
+
+far_north_00 = {
+	name = "Ata"
+	rite = te_ao_maori
+	culture = ngapuhi
+	
+	2647.4.10 = { birth = yes }
+}
+kaipara_00 = {
+	name = "Timoti"
+	rite = te_ao_maori
+	culture = ngapuhi
+	
+	2635.8.18 = { birth = yes }
+}
+
+###########
+## OTAGO ##
+###########
+
+clutha_00 = {
+	name = "Jesse"
+	rite = presbyterian
+	culture = scorse
+	
+	2648.9.12 = { birth = yes }
+}
+dunedin_00 = {
+	name = "Brent"
+	rite = presbyterian
+	culture = scorse
+	
+	2649.6.29 = { birth = yes }
+}
+cromwell_00 = {
+	name = "Lindsay"
+	rite = southman
+	culture = scorse
+	
+	2637.3.6 = { birth = yes }
+}
+queenstown_lakes_00 = {
+	name = "Victoria"
+	rite = southman
+	culture = scorse
+	female = yes
+	
+	2641.8.4 = { birth = yes }
+}
+
+central_otago_00 = {
+	name = "Theoden"
+	rite = southman
+	culture = scorse
+	
+	2640.1.1 = { birth = yes }
+}
+
+###############
+## SOUTHLAND ##
+###############
+
+# LWC bookmark: Brenda Wilburn
+invercargill_00 = {
+	name = "Brenda"
+	dynasty = wilburn
+	rite = presbyterian
+	culture = scorse
+	dna = dna_brenda_wilburn
+	female = yes
+	
+	# Personality
+	trait = vengeful
+	trait = diligent
+	trait = sadistic
+	
+	# Education
+	trait = education_diplomacy_3
+	
+	# Other
+	trait = intellect_good_1
+	
+	disallow_random_traits = yes
+	
+	father = invercargill_01
+	
+	2634.8.30 = { birth = yes }
+}
+# LWC bookmark: Brenda's dad
+invercargill_01 = {
+	name = "Brendan"
+	dynasty = wilburn
+	rite = presbyterian
+	culture = scorse
+	
+	trait = craven
+	trait = calm
+	trait = education_diplomacy_2
+	trait = intellect_good_1
+	
+	2605.12.6 = { birth = yes }
+	2644.5.15 = { 
+		death = { 
+			death_reason = death_battle
+			killer = rakiura_00
+		} 
+	}
+
+}
+# Invercargill past rulers
+invercargill_02 = {
+	name = "James"
+	dynasty = seawolf
+	rite = presbyterian
+	culture = scorse
+	
+	mother = invercargill_03
+	
+	2625.1.6 = { birth = yes }
+}
+invercargill_03 = {
+	name = "Adela"
+	dynasty = seawolf
+	rite = presbyterian
+	culture = scorse
+	female = yes
+	
+	2608.11.30 = { birth = yes }
+}
+# Rakiura past rulers
+rakiura_00 = {
+	name = "William"
+	rite = presbyterian
+	culture = scorse
+	
+	trait = wrathful
+	
+	2621.7.4 = { birth = yes }
+	2666.4.12 = { 
+		death = { 
+			death_reason = death_execution
+			killer = invercargill_00
+		}
+	}
+}
+gore_00 = {
+	name = "Al"
+	rite = presbyterian
+	culture = scorse
+	
+	2648.2.8 = { birth = yes }
+}
+
+## TARANAKI
+
+taranaki_00 = {
+    name = "Richard"
+    #dynasty = stirrest
+    rite = ringoffire
+    culture = nakian
+
+    2650.1.1 = { birth = yes }
+}
+
+south_taranaki_00 = {
+    name = "Gildroy"
+    dynasty = grant
+    rite = ringoffire
+    culture = nakian
+
+    2650.1.1 = { birth = yes }
+}
+
+#############
+## WAIKATO ##
+#############
+
+taharua_valley_00 = {
+ 	name = "Arthur"
+	rite = english_church
+	culture = hawkish
+	
+	2634.5.24 = { birth = yes }
+}
+hunua_00 = {
+	name = "Gilbert"
+	rite = zealandic_governance
+	culture = jaffa
+	
+	2630.2.17 = { birth = yes }
+}
+mangatangi_00 = {
+	name = "Malsnectan"
+	rite = isolated_rite
+	culture = jaffa
+	
+	2631.10.13 = { birth = yes }
+}
+te_kauwhata_00 = {
+	name = "Gilpatrick"
+	rite = isolated_rite
+	culture = jaffa
+	
+	2629.11.12 = { birth = yes }
+}
+port_waikato_00 = {
+	name = "Macbeth"
+	rite = anglo_catholic_rite
+	culture = jaffa
+	
+	2647.10.28 = { birth = yes }
+}
+taupo_00 = {
+	name = "Aroha"
+	rite = te_ao_maori
+	culture = tainui
+	
+	2639.5.4 = { birth = yes }
+}
+thames_valley_00 = {
+	name = "Archer"
+	rite = patupaiarehe
+	culture = jaffa
+	
+	2634.7.17 = { birth = yes }
+}
+thames_coromandel_00 = {
+	name = "Bilbo"
+	rite = patupaiarehe
+	culture = jaffa
+	
+	2641.8.18 = { birth = yes }
+}
+otorohanga_00 = {
+	name = "Maia"
+	rite = te_ao_maori
+	culture = tainui
+	
+	2635.10.7 = { birth = yes }
+}
+waikato_00 = {
+	name = "Anaru"
+	rite = patupaiarehe
+	culture = tainui
+	
+	2638.8.30 = { birth = yes }
+}
+
+waitomo_00 = {
+	name = "Kiniwē"
+	#dynasty = Ngāti Raukawa?
+	rite = patupaiarehe
+	culture = tainui
+
+	2640.1.1 = { birth = yes }
+}
+
+################
+## WELLINGTON ##
+################
+
+# LWC bookmark: Gloria Braddock
+wellington_00 = {
+    name = "Gloria"
+	dna = dna_gloria_braddock
+    dynasty = braddock
+    rite = carillon_bells
+    culture = wellingtonian
+	female = yes
+	
+	# Personality
+	trait = shy
+	trait = stubborn
+	trait = trusting
+	
+	# Education
+	trait = education_learning_3
+	
+	# Other
+	trait = lifestyle_poet
+	
+	disallow_random_traits = yes
+
+    2645.11.28 = { birth = yes }
+	father = wellington_01
+}
+wellington_01 = {
+	name = "Hector"
+	dynasty = braddock
+	rite = carillon_bells
+	culture = wellingtonian
+	
+	2595.4.24 = { birth = yes }
+    2665.12.25 = { death = { death_reason = death_old_age } }
+}
+wellington_02 = {
+	name = "Arthur"
+	dynasty = braddock
+	rite = carillon_bells
+	culture = wellingtonian
+	
+	2631.3.3 = { birth = yes}
+	father = wellington_01
+	2665.6.14 = { death = { death_reason = death_battle 
+	killer = taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu_00 } }
+}
+
+wairarapa_00 = {
+	name = "Alan"
+	rite = carillon_bells
+	culture = wellingtonian
+	
+	2647.1.25 = { birth = yes }
+}
+
+chatham_00 = {
+    name = "Tame"
+    dynasty = Horomona_Rehe
+    rite = te_ture_a_nunuku
+    culture = moriori
+
+    2650.1.1 = { birth = yes }
+}
+
+##############
+## WESTLAND ##
+##############
+
+grey_00 = {
+	name = "Ashley"
+	dynasty = nz_gray
+	rite = antipodal
+	culture = tasmannic
+	female = yes
+	
+	2612.11.22 = { birth = yes }
+}
+northwestland_00 = {
+	name = "Preston"
+	dynasty = nz_northwest
+	rite = antipodal
+	culture = tasmannic
+	
+	2625.6.18 = { birth = yes }
+}
+buller_00 = {
+	name = "Lachlan"
+	rite = isolated_rite
+	culture = tasmannic
+	
+	2634.10.14 = { birth = yes }
+}
+
+#############
+## TITULAR ##
+#############
+
+# Ratana church leaders
+
+ratana_00 = {
+ name = "Tahupotiki Wiremu"
+ dynasty = dynn_ratana
+ rite = ratana
+ culture = tainui	# AUS TODO replace tainui in every one of these entries if/when we change maori cultures to whatever the whanganuian is
+ 
+ 1873.1.25 = { birth = yes }
+ 1918.11.8 = { give_nickname = nick_mangai }
+ 1939.9.18 = { death = { death_reason = death_mysterious } }
+}
+ratana_01 = {
+	name = "Haami Tokouru"
+	dynasty = dynn_ratana
+	rite = ratana
+	culture = tainui
+	
+	father = ratana_00
+	
+	1894.7.21 = { birth = yes }
+	1944.8.30 = { death = { death_reason = death_ill } }
+}
+ratana_02 = {
+	name = "Matiu"
+	dynasty = dynn_ratana
+	rite = ratana
+	culture = tainui
+	
+	father = ratana_00
+	
+	1912.12.16 = { birth = yes }
+	1949.8.7 = { death = { death_reason = death_accident } }
+}
+ratana_03 = {
+	name = "Puhi o Aotea"
+	dynasty = ratahi
+	rite = ratana
+	culture = tainui
+	female = yes
+	
+	1899.1.1 = { birth = yes }
+	1966.4.17 = { death = { death_reason = death_mysterious } }
+}
+ratana_04 = {
+	name = "Maata"
+	dynasty = hura
+	rite = ratana
+	culture = tainui
+	female = yes
+	
+	father = ratana_00
+	
+	1904.1.16 = { birth = yes }
+	1918.11.8 = { give_nickname = nick_te_reo }
+	1991.9.25 = { death = { death_reason = death_old_age } }
+}
+ratana_05 = {
+	name = "Raniaera Te Aohou"
+	dynasty = dynn_ratana
+	faith = ratana
+	culture = tainui
+	
+	father = ratana_00
+	
+	1937.6.30 = { birth = yes }
+	1998.8.12 = { death = { death_reason = death_mysterious } }
+}
+ratana_06 = {
+	name = "Rehimana Harerangi"
+	dynasty = meihana
+	rite = ratana
+	culture = tainui
+	
+	1934.5.31 = { birth = yes }
+	2022.3.11 = { death = { death_reason = death_old_age } }
+}
+ratana_07 = {
+	name = "Andre"
+	dynasty = meihana
+	rite = ratana
+	culture = tainui
+	
+	father = ratana_06
+	
+	1961.1.1 = { birth = yes }
+	2024.5.1 = { death = { death_reason = death_attempted_treatment } }
+}
+ratana_08 = {
+	name = "Huia"
+	dynasty = kawiti
+	rite = ratana
+	culture = tainui
+	
+	2594.7.21 = { birth = yes }
+	2630.12.15 = { death = yes }
+}
+ratana_09 = {
+	name = "Ngaire Huia"
+	dynasty = kawiti
+	rite = ratana
+	culture = tainui
+	female = yes
+	
+	father = ratana_08
+	
+	2626.6.18 = { birth = yes }
+}
+# Ringatu leaders
+ringatu_00 = {
+	name = "Te Kooti Arikirangi"
+	dynasty = te_turuki
+	rite = ringatu
+	culture = tainui
+	
+	1814.1.1 = { birth = yes }
+	1893.4.17 = { death = { death_reason = death_mysterious } }
+}
+ringatu_01 = {
+	name = "Ahikā"
+	rite = ringatu
+	culture = tainui
+	
+	2626.5.15 = { birth = yes  }
+}
+# Fianz leader
+fianz_00 = {
+	name = "Abdallah"
+	rite = fianziyya
+	culture = jaffa
+	
+	2622.8.22 = { birth = yes }
+}
+
+### LAAMPS
+wellerman_0 = {
+	name = "Billy"
+	dynasty = wellerman
+	rite = tongue_law
+	culture = scorse
+	
+	# trait = ambitious
+	# trait = sadistic
+	# trait = kinslayer_3
+	# trait = drunkard
+		
+	2615.1.12 = { birth = yes }
+}

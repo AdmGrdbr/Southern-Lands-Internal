@@ -1,0 +1,660 @@
+﻿# ##########
+# ###coffee
+# ##########
+# export_commodity_coffee_interaction = {
+# 	common_interaction = yes
+# 	category = interaction_category_mercantile
+# 	#interface = blackmail
+# 	icon = icon_gold
+# 	use_diplomatic_range = no
+
+# 	cooldown = { months = commodity_trade_months_cooldown_value }
+
+# 	desc = export_commodity_coffee_interaction_desc
+	
+# 	is_shown = {
+# 		scope:actor = { is_ai = no } 
+# 		has_game_rule = commodity_trade_routes_enabled
+		
+# 		NOT = {
+# 			scope:recipient = scope:actor
+# 		}
+# 		scope:recipient = {
+# 			can_import_commodity_coffee = yes
+# 			is_ruler = yes
+# 			is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+# 			is_in_range_for_trade_interaction = yes
+# 		}
+# 		scope:actor = {
+# 			can_export_commodity_coffee = yes
+# 			exports_commodity_coffee = no
+# 			is_ruler = yes
+# 			is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+# 		}
+		
+# 		OR = {
+# 			scope:actor = {
+# 				OR = {
+# 					government_has_mechanic = administrative
+# 					government_has_flag = government_is_high_republic
+# 				}
+# 			}
+# 			scope:recipient = {
+# 				OR = {
+# 					government_has_mechanic = administrative
+# 					government_has_flag = government_is_high_republic
+# 				}
+# 			}
+# 		}
+# 	}
+	
+
+
+# 	is_valid_showing_failures_only = {
+# 		always = yes
+# 	}
+	
+# 	send_option = {
+# 		flag = gold_cost
+# 		localization = TRADE_GOLD_FOR_BETTER_AI_ACCEPTANCE
+# 	}
+# 	send_option = {
+# 		flag = hook
+# 		is_valid = {
+# 			scope:actor = {
+# 				has_usable_hook = scope:recipient
+# 			}
+# 		}
+# 		localization = GENERIC_SPEND_A_HOOK
+# 	}
+# 	#The AI uses a decision so it's ok if they can't use this
+# 	send_option = {
+# 		flag = travel_to_target
+# 		localization = TRAVEL_TO_TARGET
+# 	}
+# 	send_options_exclusive = no
+
+# 	on_accept = {
+	
+# 		scope:actor = {
+# 			save_scope_as = exporter
+# 			if = {
+# 				limit = { always = scope:hook }
+# 				scope:actor = {
+# 					use_hook = scope:recipient
+# 				}
+# 			}
+# 			if = {
+# 				limit = { always = scope:gold_cost }
+# 				scope:actor = {
+# 					pay_short_term_gold = {
+# 						target = scope:recipient
+# 						gold = medium_gold_value
+# 					}
+# 				}
+# 			}
+# 		}
+# 		scope:recipient = {
+# 			save_scope_as = importer
+# 		}
+		
+# 		if = {
+# 			limit = {
+# 				scope:travel_to_target ?= yes
+# 			}
+# 			#TODO add the logic to replace contract to the commodity events!
+# 			scope:actor = {
+# 				start_travel_plan = {
+# 					destination = scope:recipient.capital_province
+# 					on_start_on_action = export_commodity_travel_start
+# 					on_travel_planner_cancel_on_action = export_commodity_coffee_travel_planner_exit
+# 					on_arrival_event = commodity_coffee.001
+# 					on_arrival_destinations = all_but_last
+# 				}
+# 			}
+# 		}
+# 		#TODO replace with event!
+# 		else = {
+# 			#scope:recipient = {
+# 			#	
+# 			#	
+# 			#	if = {
+# 			#		limit = {
+# 			#			has_variable = imports_commodity_coffee
+# 			#		}
+# 			#		remove_all_import_commodity_coffee_modifier_effect = yes
+# 			#		var:imports_commodity_coffee = {
+# 			#			remove_relation_importer = scope:recipient
+# 			#		}
+# 			#		remove_relation_exporter = var:imports_commodity_coffee
+# 			#		remove_variable = imports_commodity_coffee
+# 			#	}
+# 			#	
+# 			#	import_commodity_coffee_effect = yes
+# 			#}
+# 			#
+# 			#scope:actor = {
+# 			#	export_commodity_coffee_effect = yes
+# 			#}
+# 			scope:recipient = {
+# 				trigger_event = commodity_coffee.002
+# 			}
+# 		}
+
+		
+
+# 	}
+	
+# 	ai_min_reply_days = 5
+# 	ai_max_reply_days = 10
+
+# 	ai_accept = {
+# 		base = 50
+# 		# Are you using a hook?
+# 		modifier = {
+# 			trigger = {
+# 				scope:hook ?= yes
+# 			}
+# 			add = 100
+# 			desc = SCHEME_WEAK_HOOK_USED
+# 		}
+# 		# Are you using Gold?
+# 		modifier = {
+# 			trigger = {
+# 				scope:gold_cost ?= yes
+# 			}
+# 			add = 40
+# 			desc = TRADE_GOLD_FOR_BETTER_AI_ACCEPTANCE_TT
+# 		}
+# 		## Opinion
+# 		# Do they like you?
+# 		opinion_modifier = {
+# 			who = scope:recipient
+# 			opinion_target = scope:actor
+# 			multiplier = 1
+# 			desc = AI_OPINION_REASON
+# 		}
+# 		ai_value_modifier = {
+# 			ai_greed = -0.75
+# 			#min = 0
+# 			# desc = AI_VALUE_MODIFIER_GREED
+# 		}
+# 		modifier = {
+# 			trigger = {
+# 				monthly_character_balance < 0
+# 			}
+# 			add = -100
+# 		}
+		
+# 		modifier = {
+# 			trigger = {
+# 				imports_commodity_coffee = yes
+# 			}
+# 			add = -75
+# 			desc = ALREADY_IMPORTS
+# 		}
+		
+# 		modifier = {
+# 			trigger = {
+# 				scope:actor = {
+# 					government_has_mechanic = administrative
+# 				}
+# 			}
+# 			add = 25
+# 			desc = ADMINISTRATIVE_EXPORTER
+# 		}
+		
+# 		modifier = {
+# 			trigger = {
+# 				NOT = {
+# 					scope:travel_to_target ?= yes
+# 				}
+# 				scope:recipient = {
+# 					is_in_range_for_local_trade_interaction = no
+# 				}
+				
+# 			}
+# 			add = -9999
+# 			desc = TOO_FAR_WITHOUT_TRAVEL
+# 		}
+		
+# 	}
+# }
+
+# import_commodity_coffee_interaction = {
+# 	interface_priority = 120
+# 	common_interaction = no
+# 	category = interaction_category_mercantile
+# 	#interface = blackmail
+# 	icon = icon_gold
+# 	use_diplomatic_range = no
+
+# 	cooldown = { months = commodity_trade_months_cooldown_value }
+
+# 	desc = import_commodity_coffee_interaction_desc
+	
+# 	is_shown = {
+# 		scope:actor = { is_ai = no } 
+# 		has_game_rule = commodity_trade_routes_enabled
+		
+# 		scope:recipient = {
+# 			can_export_commodity_coffee = yes
+# 			is_ruler = yes
+# 			is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+# 			is_in_range_for_trade_interaction = yes
+# 		}
+# 		scope:actor = {
+# 			can_import_commodity_coffee = yes
+# 			imports_commodity_coffee = no
+# 			is_ruler = yes
+# 			is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+# 		}
+		
+# 		OR = {
+# 			scope:actor = {
+# 				OR = {
+# 					government_has_mechanic = administrative
+# 					government_has_flag = government_is_high_republic
+# 				}
+# 			}
+# 			scope:recipient = {
+# 				OR = {
+# 					government_has_mechanic = administrative
+# 					government_has_flag = government_is_high_republic
+# 				}
+# 			}
+# 		}
+# 	}
+	
+# 	send_option = {
+# 		flag = gold_cost
+# 		localization = TRADE_GOLD_FOR_BETTER_AI_ACCEPTANCE
+# 	}
+# 	send_option = {
+# 		flag = hook
+# 		is_valid = {
+# 			scope:actor = {
+# 				has_usable_hook = scope:recipient
+# 			}
+# 		}
+# 		localization = GENERIC_SPEND_A_HOOK
+# 	}
+# 	#The AI uses a decision so it's ok if they can't use this
+# 	send_option = {
+# 		flag = travel_to_target
+# 		localization = TRAVEL_TO_TARGET
+# 	}
+# 	send_options_exclusive = no
+
+# 	is_valid_showing_failures_only = {
+# 		always = yes
+# 	}
+
+# 	on_accept = {
+	
+# 		scope:actor = {
+# 			save_scope_as = importer
+# 			if = {
+# 				limit = { always = scope:hook }
+# 				scope:actor = {
+# 					use_hook = scope:recipient
+# 				}
+# 			}
+# 			if = {
+# 				limit = { always = scope:gold_cost }
+# 				scope:actor = {
+# 					pay_short_term_gold = {
+# 						target = scope:recipient
+# 						gold = medium_gold_value
+# 					}
+# 				}
+# 			}
+# 		}
+# 		scope:recipient = {
+# 			save_scope_as = exporter
+# 		}
+		
+# 		if = {
+# 			limit = {
+# 				scope:travel_to_target ?= yes
+# 			}
+# 			#TODO add the logic to replace contract to the commodity events!
+# 			scope:actor = {
+# 				start_travel_plan = {
+# 					destination = scope:recipient.capital_province
+# 					on_start_on_action = import_commodity_coffee_start
+# 					on_travel_planner_cancel_on_action = import_commodity_coffee_travel_planner_exit
+# 					on_arrival_event = commodity_coffee.011
+# 					on_arrival_destinations = all_but_last
+# 				}
+# 			}
+# 		}
+# 		#TODO replace with event!
+# 		else = {
+# 			#scope:recipient = {
+# 			#
+# 			#	if = {
+# 			#		limit = {
+# 			#			has_variable = exports_commodity_coffee
+# 			#		}
+# 			#		var:exports_commodity_coffee = {
+# 			#			remove_relation_exporter = scope:recipient
+# 			#		}
+# 			#		remove_relation_importer = var:exports_commodity_coffee
+# 			#	}
+# 			#
+# 			#	export_commodity_coffee_effect = yes
+# 			#}
+# 			#
+# 			#scope:actor = {
+# 			#	import_commodity_coffee_effect = yes
+# 			#}
+# 			scope:recipient = {
+# 				trigger_event = commodity_coffee.012
+# 			}
+# 		}
+
+		
+
+# 	}
+	
+# 	ai_min_reply_days = 5
+# 	ai_max_reply_days = 10
+
+# 	ai_accept = {
+# 		base = 50
+# 		# Are you using a hook?
+# 		modifier = {
+# 			trigger = {
+# 				scope:hook ?= yes
+# 			}
+# 			add = 100
+# 			desc = SCHEME_WEAK_HOOK_USED
+# 		}
+# 		# Are you using Gold?
+# 		modifier = {
+# 			trigger = {
+# 				scope:gold_cost ?= yes
+# 			}
+# 			add = 40
+# 			desc = TRADE_GOLD_FOR_BETTER_AI_ACCEPTANCE_TT
+# 		}
+# 		## Opinion
+# 		# Do they like you?
+# 		opinion_modifier = {
+# 			who = scope:recipient
+# 			opinion_target = scope:actor
+# 			multiplier = 1
+# 			desc = AI_OPINION_REASON
+# 		}
+# 		ai_value_modifier = {
+# 			ai_greed = 0.75
+# 			#min = 0
+# 			# desc = AI_VALUE_MODIFIER_GREED
+# 		}
+		
+# 		modifier = {
+# 			trigger = {
+# 				exports_commodity_coffee = yes
+# 			}
+# 			add = -75
+# 			desc = ALREADY_EXPORTS
+# 		}
+# 		modifier = {
+# 			trigger = {
+# 				has_character_modifier = export_commodity_coffee_modifier_tier_1
+# 			}
+# 			add = 75
+# 			desc = EXPORT_TIER_1
+# 		}
+# 		modifier = {
+# 			trigger = {
+# 				has_character_modifier = export_commodity_coffee_modifier_tier_2
+# 			}
+# 			add = 50
+# 			desc = EXPORT_TIER_2
+# 		}
+# 		modifier = {
+# 			trigger = {
+# 				has_character_modifier = export_commodity_coffee_modifier_tier_3
+# 			}
+# 			add = 25
+# 			desc = EXPORT_TIER_3
+# 		}
+# 		modifier = {
+# 			trigger = {
+# 				has_character_modifier = export_commodity_coffee_modifier_tier_5
+# 			}
+# 			add = -25
+# 			desc = EXPORT_TIER_5
+# 		}
+		
+# 		modifier = {
+# 			trigger = {
+# 				scope:actor = {
+# 					highest_held_title_tier = tier_duchy
+# 				}
+# 			}
+# 			add = 25
+# 			desc = IMPORTER_IS_DUKE
+# 		}
+# 		modifier = {
+# 			trigger = {
+# 				scope:actor = {
+# 					highest_held_title_tier = tier_kingdom
+# 				}
+# 			}
+# 			add = 50
+# 			desc = IMPORTER_IS_KING
+# 		}
+# 		modifier = {
+# 			trigger = {
+# 				scope:actor = {
+# 					highest_held_title_tier = tier_empire
+# 				}
+# 			}
+# 			add = 75
+# 			desc = IMPORTER_IS_EMPEROR
+# 		}
+		
+# 		modifier = {
+# 			trigger = {
+# 				scope:actor = {
+# 					government_has_flag = government_is_high_republic
+# 				}
+# 			}
+# 			add = 25
+# 			desc = IMPORTER_IS_HIGH_REPUBLIC
+# 		}
+		
+# 		modifier = {
+# 			trigger = {
+# 				NOT = {
+# 					scope:travel_to_target ?= yes
+# 				}
+# 				scope:recipient = {
+# 					is_in_range_for_local_trade_interaction = no
+# 				}
+				
+# 			}
+# 			add = -9999
+# 			desc = TOO_FAR_WITHOUT_TRAVEL
+# 		}
+# 	}
+# }
+
+# cancel_import_commodity_coffee_interaction = {
+# 	interface_priority = 120
+# 	common_interaction = no
+# 	category = interaction_category_mercantile
+# 	#interface = blackmail
+# 	icon = icon_gold
+# 	use_diplomatic_range = no
+
+# 	desc = cancel_import_commodity_coffee_interaction_desc
+	
+# 	#AI only cancels if it becomes a producer for now
+# 	ai_potential = {
+# 		produces_commodity_coffee = yes
+# 	}
+
+# 	is_shown = {
+# 		scope:actor = {
+# 			has_relation_exporter = scope:recipient
+# 			has_variable = imports_commodity_coffee
+# 			var:imports_commodity_coffee = scope:recipient
+			
+# 			#either you don't export it, or you produce it now
+# 			OR = {
+# 				NOT = {
+# 					has_variable = exports_commodity_coffee
+# 				}
+# 				produces_commodity_coffee = yes
+# 			}
+# 		}
+# 		scope:recipient = {
+# 			has_relation_importer = scope:actor
+# 		}
+		
+# 	}
+
+# 	is_valid_showing_failures_only = {
+# 		always = yes
+# 	}
+	
+# 	#send_option = {
+# 	#	flag = coffee
+# 	#	localization = COMMODITY_COFFEE
+# 	#}
+# 	#send_options_exclusive = no
+
+# 	on_accept = {
+	
+# 		scope:actor = {
+# 			save_scope_as = importer
+# 		}
+# 		scope:recipient = {
+# 			save_scope_as = exporter
+# 		}
+		
+# 		scope:importer = {
+# 			remove_all_import_commodity_coffee_modifier_effect = yes
+# 			remove_relation_exporter = scope:exporter
+# 			remove_variable = imports_commodity_coffee
+# 		}
+
+# 		scope:exporter = {
+# 			remove_all_export_commodity_coffee_modifier_effect = yes
+# 			remove_relation_importer = scope:importer
+# 			remove_variable = exports_commodity_coffee
+# 		}
+
+# 	}
+
+# 	auto_accept = yes
+	
+# 	# AI
+# 	ai_targets = {
+# 		ai_recipients = scripted_relations
+# 		chance = 1.0
+# 	}
+# 	ai_frequency = 36
+
+# 	ai_will_do = {
+# 		base = 0
+		
+# 		modifier = {
+# 			trigger = {
+# 				produces_commodity_coffee = yes
+# 			}
+# 			add = 100
+# 		}
+# 	}
+	
+# 	cost = {
+# 		prestige = medium_prestige_value
+# 	}
+# }
+
+# cancel_export_commodity_coffee_interaction = {
+# 	interface_priority = 120
+# 	common_interaction = no
+# 	category = interaction_category_mercantile
+# 	#interface = blackmail
+# 	icon = icon_gold
+# 	use_diplomatic_range = no
+
+# 	desc = cancel_export_commodity_coffee_interaction_desc
+	
+# 	#AI only cancels if it becomes a producer for now
+# 	is_shown = {
+# 		scope:actor = {
+# 			is_ai = no 
+# 			has_relation_importer = scope:recipient
+# 			has_variable = exports_commodity_coffee
+# 			var:exports_commodity_coffee = scope:recipient
+# 		}
+# 		scope:recipient = {
+# 			has_relation_exporter = scope:actor
+# 		}
+		
+# 	}
+
+# 	is_valid_showing_failures_only = {
+# 		always = yes
+# 	}
+	
+# 	#send_option = {
+# 	#	flag = coffee
+# 	#	localization = COMMODITY_COFFEE
+# 	#}
+# 	#send_options_exclusive = no
+
+# 	on_accept = {
+	
+# 		scope:actor = {
+# 			save_scope_as = exporter
+# 		}
+# 		scope:recipient = {
+# 			save_scope_as = importer
+# 		}
+		
+# 		scope:importer = {
+# 			remove_all_import_commodity_coffee_modifier_effect = yes
+# 			remove_relation_exporter = scope:exporter
+# 			remove_variable = imports_commodity_coffee
+# 		}
+
+# 		scope:exporter = {
+# 			remove_all_export_commodity_coffee_modifier_effect = yes
+# 			remove_relation_importer = scope:importer
+# 			remove_variable = exports_commodity_coffee
+# 		}
+
+# 	}
+
+# 	auto_accept = yes
+	
+# 	# AI
+# 	ai_targets = {
+# 		ai_recipients = scripted_relations
+# 		chance = 1.0
+# 	}
+# 	ai_frequency = 10
+
+# 	ai_will_do = {
+# 		base = 0
+# 		modifier = {
+# 			trigger = {
+# 				scope:recipient = {
+# 					is_ruler = no
+# 				}
+# 			}
+# 			add = 100
+# 		}
+# 	}
+	
+# 	cost = {
+# 		prestige = medium_prestige_value
+# 	}
+# }

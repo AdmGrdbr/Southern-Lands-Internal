@@ -1,0 +1,51 @@
+﻿
+offroader = {
+	name = offroader
+	desc = offroader_desc
+	icon = offroader
+	color = { 73 64 48 }
+	faith = offroader
+
+	tenets = {
+		tenet_pursuit_of_power
+		tenet_armed_pilgrimages
+		tenet_great_musters
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+hooner = {
+	name = hooner
+	desc = hooner_desc
+	icon = hooner
+	color = { 104 98 89 }
+	faith = hooner
+
+	tenets = {
+		tenet_search_for_paradise
+		tenet_wild_colonial_boys
+		tenet_inner_journey
+	}
+
+	doctrines = {
+		doctrine_pilgrimage_forbidden
+	}
+}
+
+roadtrain = {
+	name = roadtrain
+	desc = roadtrain_desc
+	icon = roadtrain
+	color = { 73 64 48 }
+	faith = roadtrain
+
+	tenets = {
+		tenet_pursuit_of_power
+		tenet_armed_pilgrimages
+		tenet_great_musters
+	}
+
+}

@@ -1,0 +1,78 @@
+﻿# UNIVERSAL
+
+bahai = {
+	name = bahai
+	desc = bahai_desc
+	color = { 198 59 136 }
+	icon = bahai
+	faith = bahai
+
+	tenets = {
+		tenet_communion
+		tenet_pacifism
+		tenet_inter_faith_services
+	}
+
+	doctrine = {
+		special_doctrine_progressive_revelation
+		ifs_override_doctrine
+	}
+}
+
+masonic = {
+	name = masonic
+	desc = masonic_desc
+	color = { 167 242 242 }
+	icon = masonic
+	faith = masonic
+
+	tenets = {
+		tenet_sacred_shadows
+		tenet_esotericism
+		tenet_religious_legal_pronouncements
+	}
+
+	doctrines = {
+		special_doctrine_progressive_revelation
+	}
+}
+
+buffalo = {
+	name = buffalo
+	desc = buffalo_desc
+	color = { 167 242 242 }
+	icon = buffalo
+	faith = buffalo_faith
+
+	create = yes
+
+	tenets = {
+		tenet_sacred_shadows
+		tenet_commonwealth_syncretism
+	}
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_philanthropia
+		fallback_tenet = tenet_communion
+	}
+
+	doctrine = {
+		special_doctrine_progressive_revelation
+	}
+}
+
+theosophist = {
+	name = theosophist
+	desc = theosophist_desc
+	faith = theosophist_faith
+	icon = theosophy
+	color = { 137 38 112 }
+
+	create = yes
+
+	tenets = {
+		tenet_esotericism
+		tenet_reincarnation
+		tenet_bhakti
+	}
+}

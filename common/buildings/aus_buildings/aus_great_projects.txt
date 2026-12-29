@@ -1,0 +1,440 @@
+﻿aus_project_great_ocean_road = {
+	icon = {
+		reference = @ate_project_highway_icon
+	}
+	illustration = {
+		reference = @ate_highway_illustration
+	}
+
+	name = {
+		desc = ate_great_project_type_highway
+	}
+
+	is_shown = {
+		has_tgp_dlc_trigger = yes
+		government_has_mechanic = administrative
+		highest_held_title_tier >= tier_kingdom
+		any_realm_province = {
+			geographical_region = ate_highway_region
+		}
+	}
+
+	province_filter = geographical_region
+	province_filter_target = ate_highway_region
+
+	can_start_planning = {
+		NOT = {
+			custom_tooltip = {
+				text = only_single_great_project_type_allowed
+				is_planning_great_project = ate_project_highway
+			}
+		}
+	}
+
+	is_location_valid = {
+		scope:province = {
+			NOT = {
+				has_province_modifier = ate_highway_maintained
+			}
+			geographical_region = ate_highway_region
+			root.top_liege = {
+				completely_controls = scope:province.duchy
+			}
+			custom_tooltip = {
+				text = GREAT_PROJECT_CAN_PLAN
+				NOT = {
+					duchy = {
+						any_in_de_jure_hierarchy = {
+							tier = tier_barony
+							title_province = {
+								any_great_project_in_province = {
+									great_project_type = ate_project_highway
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	is_valid = {
+	
+	}
+	
+	cost = {
+		treasury_or_gold = {
+			value = great_project_base_starting_cost
+			multiply = 0.2
+		}
+	}
+
+	construction_time = {
+		value = great_project_base_construction_time
+		multiply = common_great_project_construction_time_multiplier_value
+	}
+
+	contributor_cooldown = standard_contributor_cooldown_value
+
+	invite_interaction = request_great_project_contribution_interaction
+
+	allowed_contributor_filter = {
+		owner = yes
+		liege = yes
+		top_liege = yes
+		vassals = yes
+		tributaries = yes
+	}
+
+	on_complete = {
+		ate_great_project_complete_catalyst_effect = yes
+		if = {
+			limit = {
+				NOT = { exists = scope:province }
+			}
+			custom_tooltip = ate_project_highway_effect_desc
+		}
+		scope:province ?= {
+			duchy = {
+				custom_tooltip = ate_project_highway_effect_desc
+				hidden_effect = {
+					every_de_jure_county = {
+						every_county_province = {
+							limit = {
+								geographical_region = ate_highway_region
+							}
+							add_province_modifier = ate_highway_maintained
+						}
+					}
+				}
+			}
+		}
+	}
+
+	project_contributions = {
+		cobblestones = {
+			cost = {
+				treasury_or_gold = {
+					value = great_project_base_contribution_cost
+					scope:province.duchy ?= {
+						every_de_jure_county = {
+							every_county_province = {
+								limit = {
+									geographical_region = ate_highway_region
+								}
+								add = {
+									value = great_project_base_contribution_cost
+									multiply = 0.1
+								}
+							}
+						}
+					}
+				}
+			}
+			contributor_cooldown = 7
+			
+			is_required = yes
+
+			on_complete = {
+				if = {
+					limit = {
+						is_alive = yes
+					}
+					send_interface_toast = {
+						type = event_toast_effect_good
+						title = great_project_contribution_msg_t
+						left_icon = root
+						right_icon = scope:great_project.great_project_location.duchy
+						
+						if = {
+							limit = {
+								government_allows = merit
+							}
+							change_merit = {
+								value = monumental_merit_gain
+							}
+						}
+						else = {
+							change_influence = major_influence_gain
+						}
+					}
+				}
+			}
+			on_contribution_funded = {
+				great_project_notify_contribution = yes
+				#great_project_contribution_catalyst_effect = yes #Todo for Dynastic Cycle
+			}
+			ai_will_do = {
+				value = ate_great_projects_contribution_ai_will_do_base_value
+			}
+			
+			ai_check_interval_by_tier = {
+				barony = 0
+				county = 18
+				duchy = 12
+				kingdom = 6
+				empire = 3
+				hegemony = 3
+			}
+		}
+		personnel = {
+			cost = {
+				treasury_or_gold = great_project_base_contribution_cost
+			}
+			contributor_cooldown = 7
+			
+			is_required = yes
+
+			on_complete = {
+				if = {
+					limit = {
+						is_alive = yes
+					}
+					send_interface_toast = {
+						type = event_toast_effect_good
+						title = great_project_contribution_msg_t
+						left_icon = root
+						right_icon = scope:great_project.great_project_location.duchy
+						
+						if = {
+							limit = {
+								government_allows = merit
+							}
+							change_merit = {
+								value = monumental_merit_gain
+							}
+						}
+						else = {
+							change_influence = major_influence_gain
+						}
+					}
+				}
+			}
+			on_contribution_funded = {
+				great_project_notify_contribution = yes
+				#great_project_contribution_catalyst_effect = yes #Todo for Dynastic Cycle
+			}
+			ai_will_do = {
+				value = ate_great_projects_contribution_ai_will_do_base_value
+			}
+			
+			ai_check_interval_by_tier = {
+				barony = 0
+				county = 18
+				duchy = 12
+				kingdom = 6
+				empire = 3
+				hegemony = 3
+			}
+		}
+		trained_surveyors = {
+			cost = {
+				treasury_or_gold = {
+					value = great_project_base_contribution_cost
+					multiply = 3
+				}
+			}
+			contributor_cooldown = 7
+			
+			is_required = yes
+
+			on_complete = {
+				if = {
+					limit = {
+						is_alive = yes
+					}
+					send_interface_toast = {
+						type = event_toast_effect_good
+						title = great_project_contribution_msg_t
+						left_icon = root
+						right_icon = scope:great_project.great_project_location.duchy
+						
+						if = {
+							limit = {
+								government_allows = merit
+							}
+							change_merit = {
+								value = monumental_merit_gain
+							}
+						}
+						else = {
+							change_influence = major_influence_gain
+						}
+					}
+				}
+				add_learning_lifestyle_xp = medium_lifestyle_experience
+			}
+			on_contribution_funded = {
+				great_project_notify_contribution = yes
+				#great_project_contribution_catalyst_effect = yes #Todo for Dynastic Cycle
+			}
+			ai_will_do = {
+				value = ate_great_projects_contribution_ai_will_do_base_value
+			}
+			
+			ai_check_interval_by_tier = {
+				barony = 0
+				county = 18
+				duchy = 12
+				kingdom = 6
+				empire = 3
+				hegemony = 3
+			}
+		}
+		highway_patrol = {
+			cost = {
+				treasury_or_gold = {
+					value = great_project_base_contribution_cost
+					multiply = 3
+				}
+			}
+			
+			contributor_cooldown = 7
+			
+			is_required = no
+
+			on_complete = {
+				if = {
+					limit = {
+						is_alive = yes
+					}
+					send_interface_toast = {
+						type = event_toast_effect_good
+						title = great_project_contribution_msg_t
+						left_icon = root
+						right_icon = scope:great_project.great_project_location.duchy
+						
+						if = {
+							limit = {
+								government_allows = merit
+							}
+							change_merit = {
+								value = monumental_merit_gain
+							}
+						}
+						else = {
+							change_influence = major_influence_gain
+						}
+					}
+				}
+				add_learning_lifestyle_xp = medium_lifestyle_experience
+			}
+			on_contribution_funded = {
+				great_project_notify_contribution = yes
+				#great_project_contribution_catalyst_effect = yes #Todo for Dynastic Cycle
+			}
+			ai_will_do = {
+				value = ate_great_projects_contribution_ai_will_do_base_value
+			}
+			
+			ai_check_interval_by_tier = {
+				barony = 0
+				county = 18
+				duchy = 12
+				kingdom = 6
+				empire = 3
+				hegemony = 3
+			}
+		}
+		waystations = {
+			cost = {
+				treasury_or_gold = great_project_base_contribution_cost
+			}
+			contributor_cooldown = 7
+			
+			is_required = no
+
+			on_complete = {
+				if = {
+					limit = {
+						is_alive = yes
+					}
+					send_interface_toast = {
+						type = event_toast_effect_good
+						title = great_project_contribution_msg_t
+						left_icon = root
+						right_icon = scope:great_project.great_project_location.duchy
+						
+						change_influence = medium_influence_gain
+					}
+				}
+				add_gold = medium_gold_value
+			}
+			on_contribution_funded = {
+				great_project_notify_contribution = yes
+				#great_project_contribution_catalyst_effect = yes #Todo for Dynastic Cycle
+			}
+			ai_will_do = {
+				value = ate_great_projects_contribution_ai_will_do_base_value
+			}
+			
+			ai_check_interval_by_tier = {
+				barony = 0
+				county = 18
+				duchy = 12
+				kingdom = 6
+				empire = 3
+				hegemony = 3
+			}
+		}
+		toll_stations = {
+			cost = {
+				treasury_or_gold = great_project_base_contribution_cost
+			}
+			contributor_cooldown = 7
+			
+			is_required = no
+
+			on_complete = {
+				if = {
+					limit = {
+						is_alive = yes
+					}
+					send_interface_toast = {
+						type = event_toast_effect_good
+						title = great_project_contribution_msg_t
+						left_icon = root
+						right_icon = scope:great_project.great_project_location.duchy
+						
+						change_influence = medium_influence_gain
+					}
+				}
+				add_gold = medium_gold_value
+			}
+			on_contribution_funded = {
+				great_project_notify_contribution = yes
+				#great_project_contribution_catalyst_effect = yes #Todo for Dynastic Cycle
+			}
+			ai_will_do = {
+				value = ate_great_projects_contribution_ai_will_do_base_value
+			}
+			
+			ai_check_interval_by_tier = {
+				barony = 0
+				county = 18
+				duchy = 12
+				kingdom = 6
+				empire = 3
+				hegemony = 3
+			}
+		}
+	}
+
+	
+
+	ai_target_quick_trigger = {
+		adult = yes
+		rank = kingdom
+	}
+	
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 10
+		empire = 0
+		hegemony = 12
+	}
+
+	completion_sound_effect = @msg_completion_effect_generic
+}

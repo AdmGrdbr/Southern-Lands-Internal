@@ -1,0 +1,476 @@
+﻿bm_2666_qld = {
+	start_date = 2666.4.25
+	is_playable = yes
+	group = bm_group_2666
+	weight = { value = 100 }
+	
+	character = {
+		name = "bookmark_qld_amber_clermont"
+		dynasty = clermont
+		dynasty_splendor_level = 2
+		type = female
+		birth = 2636.1.1
+		title = e_capricornia
+		government = feudal_government
+		culture = fitzroyne
+		religion = pyroclast
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		history_id = clermont1
+		animation = grief
+		position = { 595 430 }
+	}
+	
+	character = {
+	 	name = "bookmark_qld_margritte_alexandrine"
+	 	dynasty = alexandrine
+	 	dynasty_splendor_level = 2
+	 	type = female
+	 	birth = 2643.3.7
+	 	title = k_towers
+	 	government = feudal_government
+	 	culture = burdekin
+	 	religion = pyroclast
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+	 	history_id = hightower1
+	 	animation = disapproval
+	 	position = { 380 271 }
+	}
+	
+	character = {
+	 	name = "bookmark_qld_calypso_alexandrine"
+	 	dynasty = alexandrine
+	 	dynasty_splendor_level = 2
+	 	type = female
+	 	birth = 2647.1.1
+		title = d_pioneer
+	 	government = feudal_government
+	 	culture = fitzroyne
+	 	religion = speewah
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		history_id = alexandrine1
+		animation = personality_cynical
+	 	position = { 1220 370 }
+	}
+	
+	character = {
+	 	name = "bookmark_qld_murralina_basin"
+	 	dynasty = gray
+	 	dynasty_splendor_level = 2
+	 	type = female
+	 	birth = 2633.6.10
+	 	title = k_western_downs
+	 	government = feudal_government
+	 	culture = darling
+	 	religion = bush_brotherhood
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+	 	history_id = western0
+	 	animation = personality_greedy
+	 	position = { 750 640 }
+	}
+
+	character = {
+	 	name = "bookmark_qld_fortitude_bridger"
+		dynasty = bridger
+	 	dynasty_splendor_level = 2
+	 	type = male
+	 	birth = 2635.4.30
+	 	title = k_moreton_bay
+	 	government = high_republic_government
+	 	culture = brissie
+	 	religion = masonic
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+	 	history_id = bridger0
+	 	animation = personality_rational
+	 	position = { 890 820 }
+	}
+	
+	character = {
+	 	name = "bookmark_qld_geia_walubara"
+	 	dynasty = walubara
+	 	dynasty_splendor_level = 1
+	 	type = female
+	 	birth = 2605.6.29
+	 	title = d_cairns
+	 	government = feudal_government
+	 	culture = yidinji
+	 	religion = anthozoan
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+	 	history_id = yidinji1
+	 	animation = marshal
+	 	position = { 650 150 }
+	}
+	
+	character = {
+	 	name = "bookmark_qld_frank_butcher"
+	 	dynasty = butcher
+	 	dynasty_splendor_level = 1
+	 	type = male
+	 	birth = 2646.1.16
+	 	title = d_rockhampton
+	 	government = feudal_government
+	 	culture = rockie
+	 	religion = victorian
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_HARD"
+	 	history_id = butcher1
+	 	animation = personality_zealous
+		position = { 1250 600 }
+	}
+	
+}
+
+bm_2666_mdb = {
+	start_date = 2666.4.25
+	is_playable = yes
+	group = bm_group_2666
+	weight = { value = 100 }
+
+	character = {
+		name = "bookmark_mdb_harrison_hardy"
+		dynasty = hardy
+		dynasty_splendor_level = 2
+		type = male
+		birth = 2618.12.27
+		title = e_riverina
+		government = feudal_government
+		culture = murrayan
+		religion = episcopalian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_HARD"
+		history_id = hardy17
+		animation = disapproval
+		position = { 850 139 }
+	}
+	
+	character = {
+		name = "bookmark_mdb_shay_greenheart"
+		dynasty = greenheart
+		dynasty_splendor_level = 1
+		type = female
+		birth = 2606.2.12
+		title = k_kelly_revolt
+		government = feudal_government
+		culture = murrayan
+		religion = kellyan
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		history_id = greenheart1
+		animation = aggressive_spear
+		position = { 1000 570 }
+	}
+	
+	character = {
+		name = "bookmark_mdb_anastasia_morano"
+		dynasty = morano_vic
+		dynasty_splendor_level = 1
+		type = female
+		birth = 2635.10.16
+		title = c_port_campbell
+		government = feudal_government
+		culture = groady
+		religion = fleet_blessed
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_HARD"
+		history_id = morano4
+		animation = boredom
+		position = { 475 820 }
+	}
+	
+	character = {
+		name = "bookmark_mdb_enfield_crown"
+		dynasty = vic_crown
+		dynasty_splendor_level = 2
+		type = male
+		birth = 2630.10.14
+		title = k_wimmera
+		government = feudal_government
+		culture = grampian
+		religion = sunraised
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_EASY"
+		history_id = crown1
+		animation = personality_rational
+		position = { 200 400 }
+	}
+	
+	character = {
+		name = "bookmark_mdb_evelyn_eaglehawk"
+		dynasty = eaglehawk
+		dynasty_splendor_level = 1
+		type = female
+		birth = 2632.10.15
+		title = d_wattle_range
+		government = feudal_government
+		culture = portman
+		religion = uniting_church
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_EASY"
+		history_id = eaglehawk0
+		animation = frontend_left_idle
+		tutorial = yes
+		position = { 150 700 }
+	}
+	
+	character = {
+		name = "bookmark_mdb_farida_stormchaser"
+		dynasty = stormchaser
+		dynasty_splendor_level = 1
+		type = female
+		birth = 2632.10.15
+		title = k_gippsland
+		government = feudal_government
+		culture = gippslander
+		religion = uniting_church
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		history_id = JINDABYNE_honeyeater13
+		animation = personality_rational
+		position = { 1350 800 }
+	}
+	
+	character = {
+		name = "bookmark_mdb_konstantinos_chiu"
+		dynasty = chiu
+		dynasty_splendor_level = 1
+		type = male
+		birth = 2623.3.24
+		title = k_melbourne
+		government = high_republic_government
+		culture = melburnian
+		religion = battler
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		history_id = chiu3
+		animation = personality_greedy
+		position = { 660 610 }
+	}
+
+}
+
+bm_2666_nt = {
+ 	start_date = 2666.4.25
+ 	is_playable = yes
+ 	group = bm_group_2666
+ 	weight = { value = 100 }
+
+ 	character = {
+	 	name = "bookmark_nt_charles_beagle"
+	 	dynasty = beagle
+	 	dynasty_splendor_level = 2
+	 	type = male
+	 	birth = 2636.1.1
+	 	title = d_palmerston
+	 	government = feudal_government
+	 	culture = topender
+	 	religion = nackeroo
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_HARD"
+	 	history_id = darwin0
+	 	animation = delirium
+		position = { 1150 150 }
+	}
+	
+	character = {
+	 	name = "bookmark_nt_maxim_beagle"
+	 	dynasty = beagle
+	 	dynasty_splendor_level = 2
+	 	type = male
+	 	birth = 2597.4.12
+	 	title = d_katherine
+	 	government = feudal_government
+	 	culture = topender
+	 	religion = nackeroo
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+	 	history_id = beagle4
+	 	animation = hunting_knife_start
+		position = { 1000 450 }
+	}
+	
+	character = {
+	 	name = "bookmark_nt_djalu"
+	 	dynasty = yunupingu
+	 	dynasty_splendor_level = 1
+	 	type = male
+	 	birth = 2604.12.14
+	 	title = k_rom_watangu
+	 	government = clan_government
+	 	culture = yolngu
+	 	religion = magaya
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+	 	history_id = yunupingu1
+	 	animation = personality_honorable
+		position = { 1200 700 }
+	}
+	
+	character = {
+	 	name = "bookmark_nt_robb_tjarurru"
+	 	dynasty = tjarurru
+	 	dynasty_splendor_level = 1
+	 	type = male
+	 	birth = 2645.7.1
+	 	title = d_pitjantjatjara
+	 	government = feudal_government
+	 	culture = tjarra
+	 	religion = tjukurpa
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+	 	history_id = tjarurru3
+	 	animation = scheme
+		position = { 800 200 }
+	}
+	
+	character = {
+	 	name = "bookmark_nt_flynn_garden"
+	 	dynasty = garden
+	 	dynasty_splendor_level = 2
+	 	type = male
+	 	birth = 2637.3.9
+	 	title = e_south_australia
+	 	government = administrative_government
+	 	culture = croweater
+	 	religion = episcopalian
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+	 	history_id = garden19
+	 	animation = acknowledging
+		position = { 300 650 }
+	}
+	
+	character = {
+	 	name = "bookmark_nt_bobbie_nonga"
+	 	dynasty = nonga
+	 	dynasty_splendor_level = 1
+	 	type = male
+	 	birth = 2640.1.1
+	 	title = d_wirangu
+	 	government = feudal_government
+	 	culture = wirangu
+	 	religion = tjukur
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+	 	history_id = wirangu0
+	 	animation = manic
+		position = { 300 200 }
+	}
+}
+
+bm_2666_wa = {
+	start_date = 2666.4.25
+ 	is_playable = yes
+ 	group = bm_group_2666
+ 	weight = { value = 100 }
+
+ 	character = {
+	 	name = "bookmark_wa_stirrest"
+	 	dynasty = stirrest
+	 	dynasty_splendor_level = 2
+	 	type = male
+	 	birth = 2650.1.1
+	 	title = k_swan_river
+	 	government = feudal_government
+	 	culture = perthling
+	 	religion = dominionist
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+	 	history_id = river_stirrest
+	 	animation = fear
+		position = { 750 700 }
+	}
+	character = {
+	 	name = "bookmark_wa_marginata"
+	 	dynasty = marginata
+	 	dynasty_splendor_level = 2
+	 	type = female
+	 	birth = 2632.1.1
+	 	title = d_great_south
+	 	government = high_republic_government
+	 	culture = warrenine
+	 	religion = greatwalk
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+	 	history_id = eucalypia_marginata
+	 	animation = eavesdrop
+		position = { 1050 820 }
+	}
+	character = {
+	 	name = "bookmark_wa_warda"
+	 	dynasty = warda
+	 	dynasty_splendor_level = 2
+	 	type = male
+	 	birth = 2602.1.1
+	 	title = d_leeuwin_naturaliste
+	 	government = clan_government
+	 	culture = noongar
+	 	religion = kundaam
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+	 	history_id = yabringer_warda
+	 	animation = aggressive_unarmed
+		position = { 350 820 }
+	}
+	character = {
+	 	name = "bookmark_wa_keller"
+	 	dynasty = keller
+	 	dynasty_splendor_level = 2
+	 	type = male
+	 	birth = 2628.1.1
+	 	title = c_northam
+	 	government = feudal_government
+		religion = moondyne
+		culture = scarper
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_HARD"
+	 	history_id = kim_keller
+	 	animation = delirium
+		position = { 530 490 }
+	}
+	character = {
+	 	name = "bookmark_wa_castellan"
+	 	dynasty = castellan
+	 	dynasty_splendor_level = 2
+	 	type = male
+	 	birth = 2624.1.1
+	 	title = d_peel
+	 	government = feudal_government
+		religion = dominionist
+		culture = perthling
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_HARD"
+	 	history_id = swan_river0
+	 	animation = eyeroll
+		position = { 150 650 }
+	}
+	character = {
+	 	name = "bookmark_wa_smith"
+	 	dynasty = smith_red
+	 	dynasty_splendor_level = 2
+	 	type = male
+	 	birth = 2636.1.1
+	 	title = c_tom_price
+	 	government = nomad_government
+		fallback_government = tribal_government
+	 	culture = sandgroper
+	 	religion = roadtrain
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+	 	history_id = joe_smith
+	 	animation = map_rage
+		position = { 950 120 }
+	}
+	character = {
+	 	name = "bookmark_wa_steel"
+	 	dynasty = steel
+	 	dynasty_splendor_level = 2
+	 	type = male
+	 	birth = 2605.1.1
+	 	title = k_gascoyne
+	 	government = tribal_government
+		religion = ironband
+		culture = coralline
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_EASY"
+	 	history_id = rob_steel
+	 	animation = disapproval
+		position = { 430 220 }
+	}
+	character = {
+	 	name = "bookmark_wa_opal"
+	 	dynasty = opal
+	 	dynasty_splendor_level = 2
+	 	type = male
+	 	birth = 2629.1.1
+	 	title = d_roe
+	 	government = tribal_government
+		culture = esperant
+		religion = lasseterite
+	 	difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_EASY"
+	 	history_id = pat_opal
+	 	animation = personality_greedy
+		position = { 1200 560 }
+	}
+}
+
+## bm_2666_sa
+## bm_2666_nsw
+## bm_2666_tas

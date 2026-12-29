@@ -1,0 +1,772 @@
+﻿##### e_westralia #####
+	#k_wheatfield
+		##d_avon-midlands
+			###c_dalwallinu
+
+			5314 = {		# b_north_moore
+				culture = avonian
+				rite = dominionist
+				holding = none
+			}
+			5315 = {		# b_lake_moore
+				culture = avonian
+				rite = dominionist
+				holding = none
+			}
+			5321 = {		# b_mongers
+				culture = avonian
+				rite = dominionist
+				holding = none
+			}
+			5322 = {		# b_wubin
+				culture = avonian
+				rite = dominionist
+				holding = tribal_holding
+			}
+
+			###c_goomalling
+
+			5316 = {		# b_south_moore
+				culture = avonian
+				rite = moondyne
+				holding = none
+			}
+			5317 = {		# b_mollerin
+				culture = avonian
+				rite = moondyne
+				holding = none
+			}
+			5323 = {		# b_kalannie
+				culture = avonian
+				rite = moondyne
+				holding = none
+			}
+			5324 = {		# b_koorda
+				culture = avonian
+				rite = moondyne
+				holding = tribal_holding
+			}
+			5326 = {		# b_wongan_hills
+				culture = avonian
+				rite = moondyne
+				holding = none
+			}
+
+			###c_northam
+
+			5303 = {		# b_northam
+				culture = scarper
+				rite = dominionist
+				holding = castle_holding
+			}
+			5304 = {		# b_toodyay
+				culture = scarper
+				rite = dominionist
+				holding = none
+			}
+			5305 = {		# b_meckering
+				culture = scarper
+				rite = dominionist
+				holding = none
+			}
+			5325 = {		# b_calingiri
+				culture = scarper
+				rite = dominionist
+				holding = none
+			}
+
+			###c_york
+
+			5301 = {		# b_york
+				culture = scarper
+				rite = dominionist
+				holding = castle_holding
+			}
+			5302 = {		# b_wandoo
+				culture = scarper
+				rite = dominionist
+				holding = none
+			}
+			5363 = {		# b_yenyening
+				culture = scarper
+				rite = dominionist
+				holding = none
+			}
+			5364 = {		# b_beverly
+				culture = scarper
+				rite = dominionist
+				holding = none
+			}
+
+		##d_central_coast_wa
+			###c_carnamah
+
+			5266 = {		# b_carnamah
+				culture = scarper
+				rite = dominionist
+				holding = none
+			}
+			5267 = {		# b_watheroo
+				culture = scarper
+				rite = dominionist
+				holding = none
+			}
+			5327 = {		# b_plawaning
+				culture = scarper
+				rite = dominionist
+				holding = none
+			}
+			5328 = {		# b_miling
+				culture = scarper
+				rite = dominionist
+				holding = none
+			}
+
+			###c_cervantes
+
+			5269 = {		# b_cervantes
+				culture = coralline
+				rite = dominionist
+				holding = tribal_holding
+				1.1.1 = {
+					special_building = wa_pinnacles
+				}
+			}
+			5270 = {		# b_jurien_bay
+				holding = none
+			}
+			5272 = {		# b_badgingarra
+				holding = none
+			}
+
+			###c_guilderton
+
+			5268 = {		# b_moora
+				culture = scarper
+				rite = dominionist
+				holding = none
+			}
+			5273 = {		# b_regans_ford
+				culture = perthling
+				rite = dominionist
+				holding = none
+			}
+			5274 = {		# b_guilderton
+				culture = perthling
+				rite = dominionist
+				holding = castle_holding
+			}
+			5276 = {		# b_mogumber
+				culture = perthling
+				rite = dominionist
+				holding = none
+			}
+
+		##d_great_east
+			###c_jilbadji
+
+			5348 = {		# b_south_jilbadji
+				culture = avonian
+				rite = lasseterite
+				holding = none
+			}
+			5349 = {		# b_north_jilbadji
+				culture = avonian
+				rite = lasseterite
+				holding = tribal_holding
+			}
+			5350 = {		# b_marvel_loch
+				culture = avonian
+				rite = lasseterite
+				holding = none
+			}
+
+			###c_merredin
+
+			5306 = {		# b_cunnderdin
+				culture = avonian
+				rite = moondyne
+				holding = none
+			}
+			5307 = {		# b_derdibin
+				culture = avonian
+				rite = moondyne
+				holding = none
+			}
+			5308 = {		# b_merredin
+				culture = avonian
+				rite = moondyne
+				holding = tribal_holding
+			}
+			5309 = {		# b_nungarin
+				culture = avonian
+				rite = moondyne
+				holding = none
+			}
+			5361 = {		# b_quairading
+				culture = avonian
+				rite = moondyne
+				holding = none
+			}
+
+			###c_narembeen
+
+			5354 = {		# b_neendojer
+				culture = avonian
+				rite = moondyne
+				holding = none
+			}
+			5356 = {		# b_bruce_rock
+				culture = avonian
+				rite = moondyne
+				holding = none
+			}
+			5357 = {		# b_narembeen
+				culture = avonian
+				rite = moondyne
+				holding = tribal_holding
+			}
+
+			###c_westonia
+
+			5310 = {		# b_mukinbudin
+				culture = avonian
+				rite = moondyne
+				holding = none
+			}
+			5311 = {		# b_westonia
+				culture = avonian
+				rite = moondyne
+				holding = tribal_holding
+			}
+			5312 = {		# b_hammersly
+				culture = avonian
+				rite = moondyne
+				holding = none
+			}
+			5353 = {		# b_southern_cross_wa
+				culture = avonian
+				rite = moondyne
+				holding = none
+			}
+
+		##d_northern_country
+			###c_geraldton
+
+			5163 = {		# b_geraldton
+				culture = coralline
+				rite = mariners
+				holding = tribal_holding
+			}
+			5164 = {		# b_walkaway
+				culture = coralline
+				rite = mariners
+				holding = none
+			}
+			5166 = {		# b_yuna
+				culture = coralline
+				rite = mariners
+				holding = none
+			}
+			5254 = {		# b_dongara
+				culture = coralline
+				rite = mariners
+				holding = none
+			}
+			5256 = {		# b_nangetty
+				culture = coralline
+				rite = mariners
+				holding = none
+			}
+
+			###c_green_head
+
+			5255 = {		# b_port_denison
+				culture = coralline
+				rite = mariners
+				holding = none
+			}
+			5257 = {		# b_mingenew
+				culture = coralline
+				rite = mariners
+				holding = none
+			}
+			5271 = {		# b_yardanogo
+				culture = coralline
+				rite = mariners
+				holding = tribal_holding
+			}
+
+			###c_mullewa
+
+			5160 = {		# b_yuin
+				culture = coralline
+				rite = dominionist
+				holding = none
+			}
+			5165 = {		# b_mullewa
+				culture = coralline
+				rite = dominionist
+				holding = tribal_holding
+			}
+			5170 = {		# b_greenough
+				culture = coralline
+				rite = dominionist
+				holding = none
+			}
+			5261 = {		# b_barnong
+				culture = coralline
+				rite = dominionist
+				holding = none
+			}
+
+			###c_perenjori
+
+			5258 = {		# b_morawa
+				culture = coralline
+				rite = dominionist
+				holding = none
+			}
+			5259 = {		# b_perenjori
+				culture = coralline
+				rite = dominionist
+				holding = tribal_holding
+			}
+			5260 = {		# b_three_springs
+				culture = coralline
+				rite = dominionist
+				holding = none
+			}
+
+	#k_swan_river
+		##d_peel
+			###c_pinjarra_wa
+
+			5286 = {		# b_pinjara
+				culture = noongar
+				rite = greatwalk
+				holding = castle_holding
+			}
+			5288 = {		# b_brunswick_junction
+				culture = noongar
+				rite = greatwalk
+				holding = castle_holding
+			}
+			5298 = {		# b_collie_perth
+				culture = noongar
+				rite = greatwalk
+				holding = none
+			}
+			5300 = {		# b_lane_poole
+				culture = noongar
+				rite = greatwalk
+				holding = none
+			}
+			4753 = {		# b_aldridge
+				culture = noongar
+				rite = greatwalk
+				holding = none
+			}
+		##d_perth
+			###c_fremantle
+
+			5279 = {		# b_fremantle
+				culture = perthling
+				rite = greatwalk
+				holding = castle_holding
+				1855.1.1 = {
+					special_building = fremantle_gaol_01
+				}
+			}
+			5280 = {		# b_rockingham_perth
+				culture = perthling
+				rite = greatwalk
+				holding = city_holding
+			}
+			4563 = {		# b_andado
+				culture = perthling
+				rite = greatwalk
+				holding = none
+			}
+			5281 = {		# b_mandurah
+				culture = perthling
+				rite = dominionist
+				holding = castle_holding
+			}
+			5284 = {		# b_armadale
+				culture = scarper
+				rite = greatwalk
+				holding = none
+			}
+			5285 = {		# b_serpentine_perth
+				culture = perthling
+				rite = greatwalk
+				holding = none
+			}
+
+			###c_perth
+
+			5275 = {		# b_gingin
+				culture = perthling
+				rite = dominionist
+				holding = none
+			}
+			5277 = {		# b_joondalup
+				culture = perthling
+				rite = dominionist
+				holding = none
+
+				1911.1.1 = {
+					special_building_slot = university_of_westralia
+				}
+			}
+			5278 = {		# b_perth
+				culture = perthling
+				rite = dominionist
+				holding = castle_holding
+				# 1829.1.1 = {
+				# 	duchy_capital_building = perth_cbd_01
+				# }
+			}
+			5282 = {		# b_midland
+				culture = perthling
+				rite = dominionist
+				holding = none
+			}
+			5283 = {		# b_mundaring
+				culture = perthling
+				rite = dominionist
+				holding = none
+				1940.1.1 = {
+					special_building_slot = canning_dam
+				}
+			}
+			4543 = {		# b_perth_north
+				culture = perthling
+				rite = dominionist
+				holding = none
+			}
+			4544 = {		# b_perth_south
+				culture = perthling
+				rite = dominionist
+				holding = none
+			}
+
+
+	#k_greatsouthwest
+		##d_great_south
+			###c_albany
+
+			5335 = {		# b_albany
+				culture = warrenine
+				rite = greatwalk
+				holding = castle_holding
+				1.1.1 = {
+					special_building = natural_harbour
+				}
+			}
+			5337 = {		# b_cheynes
+				culture = warrenine
+				rite = greatwalk
+				holding = none
+			}
+			5338 = {		# b_wellstead
+				culture = warrenine
+				rite = greatwalk
+				holding = none
+			}
+			5378 = {		# b_mount_barker_wa
+				culture = warrenine
+				rite = greatwalk
+				holding = none
+			}
+
+			###c_broomehill
+
+			5379 = {		# b_tambleup
+				culture = warrenine
+				rite = moondyne
+				holding = none
+			}
+			5380 = {		# b_broomehill
+				culture = warrenine
+				rite = moondyne
+				holding = castle_holding
+			}
+			5381 = {		# b_gnowangerup
+				culture = warrenine
+				rite = moondyne
+				holding = none
+			}
+			5382 = {		# b_katanning
+				culture = warrenine
+				rite = moondyne
+				holding = none
+			}
+
+			###c_denmark
+
+			5333 = {		# b_nornalup
+				culture = warrenine
+				rite = greatwalk
+				holding = none
+			}
+			5334 = {		# b_denmark
+				culture = warrenine
+				rite = greatwalk
+				holding = castle_holding
+			}
+			5336 = {		# b_cape_howe
+				culture = warrenine
+				rite = greatwalk
+				holding = none
+			}
+			5377 = {		# b_kwornicup
+				culture = warrenine
+				rite = greatwalk
+				holding = none
+			}
+
+			###c_jerramungup
+
+			5339 = {		# b_bremer_bay
+				culture = warrenine
+				rite = moondyne
+				holding = none
+			}
+			5340 = {		# b_gairdner
+				culture = warrenine
+				rite = moondyne
+				holding = none
+			}
+			5341 = {		# b_fitzgerald_river
+				culture = warrenine
+				rite = moondyne
+				holding = none
+			}
+			5383 = {		# b_jerramungup
+				culture = warrenine
+				rite = moondyne
+				holding = castle_holding
+			}
+			5384 = {		# b_magenta_wa
+				culture = warrenine
+				rite = moondyne
+				holding = none
+			}
+
+			###c_walpole
+
+			5331 = {		# b_booraro
+				culture = warrenine
+				rite = greatwalk
+				holding = none
+			}
+			5332 = {		# b_walpole
+				culture = warrenine
+				rite = greatwalk
+				holding = castle_holding
+			}
+			5375 = {		# b_greater_kingston
+				culture = warrenine
+				rite = greatwalk
+				holding = none
+			}
+			5376 = {		# b_rocky_gully
+				culture = warrenine
+				rite = greatwalk
+				holding = none
+			}
+
+		##d_leeuwin-naturaliste
+			###c_augusta
+
+			5289 = {		# b_dunsborough
+				culture = warrenine
+				rite = greatwalk
+				holding = none
+			}
+			5291 = {		# b_margaret_river
+				culture = warrenine
+				rite = greatwalk
+				holding = none
+			}
+			5292 = {		# b_augusta
+				culture = warrenine
+				rite = greatwalk
+				holding = castle_holding
+			}
+			5296 = {		# b_storry_forest
+				culture = warrenine
+				rite = greatwalk
+				holding = none
+			}
+
+			###c_bridgetown
+
+			5299 = {		# b_muja
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+			5372 = {		# b_darkan
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+			5373 = {		# b_muradup
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+			5374 = {		# b_bridgetown
+				culture = noongar
+				rite = kundaam
+				holding = castle_holding
+			}
+
+			###c_bunbury
+
+			5287 = {		# b_bunbury
+				culture = noongar
+				rite = greatwalk
+				holding = castle_holding
+			}
+			5290 = {		# b_busselton
+				culture = noongar
+				rite = greatwalk
+				holding = none
+			}
+			5293 = {		# b_blackwood_river
+				culture = noongar
+				rite = greatwalk
+				holding = none
+			}
+			5295 = {		# b_mullalyup
+				culture = noongar
+				rite = greatwalk
+				holding = none
+			}
+
+			###c_manjimup
+
+			5294 = {		# b_nannup
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+			5297 = {		# b_manjimup
+				culture = noongar
+				rite = kundaam
+				holding = castle_holding
+			}
+			5330 = {		# b_northcliffe
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+
+		##d_wheatbelt
+			###c_lake_grace
+
+			5355 = {		# b_kondinin
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+			5358 = {		# b_hyden
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+			5385 = {		# b_lake_grace
+				culture = noongar
+				rite = kundaam
+				holding = tribal_holding
+			}
+			5386 = {		# b_chinocup
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+			5387 = {		# b_newdegate
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+
+			###c_narrogin
+
+			5362 = {		# b_yealering
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+			5367 = {		# b_narrogin
+				culture = noongar
+				rite = kundaam
+				holding = castle_holding
+			}
+			5368 = {		# b_wagin
+				culture = noongar
+				rite = kundaam
+				holding = city_holding
+				1985.1.1 = {
+					special_building = big_merino
+				}
+			}
+			5369 = {		# b_dumbleyung
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+
+			###c_williams
+
+			5365 = {		# b_wandering
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+			5366 = {		# b_popanyinning
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+			5370 = {		# b_williams_river
+				culture = noongar
+				rite = kundaam
+				holding = none
+			}
+			5371 = {		# b_williams
+				culture = noongar
+				rite = kundaam
+				holding = castle_holding
+			}
+
+			##broken
+
+			###c_aramac
+
+			4249 = {		# b_tuaburra
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4250 = {		# b_bowen_downs
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+
+			4254 = {		# b_parade
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4253 = {		# b_aramac
+				culture = cooper
+				rite = striker
+				holding = tribal_holding
+			}
+

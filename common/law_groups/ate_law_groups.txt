@@ -1,0 +1,91 @@
+﻿# bureaucratic_authority_laws = {
+# 	required_government_flag = { government_is_eurekan }
+# 	default = bureaucracy_authority_1
+# 	cumulative = yes
+# 	flag = realm_law
+# }
+# court_authority_laws = {
+# 	required_government_flag = { government_is_imperial }
+# 	default = court_authority_1
+# 	cumulative = yes
+# 	flag = realm_law
+# }
+metropolitan_authority_laws = {
+	required_government_flag = { government_is_high_republic }
+	default = metropolitan_authority_1
+	cumulative = yes
+	flag = realm_law
+}
+# inca_imperial_policy_laws = {
+# 	required_government_flag = { government_is_inca_administrative government_is_inca_feudal }
+# 	default = inca_manor_reform_law
+# 	cumulative = no
+# 	flag = imperial_policy
+# }
+# corruption_law = {
+# 	required_government_flag = { government_is_imperial }
+# 	default = corruption_law_1
+# 	cumulative = yes
+# 	flag = admin_law
+# }
+# imperial_tolerance_indigenous_law = {
+# 	required_government_flag = { government_is_imperial }
+# 	default = imperial_tolerance_indigenous_law_none
+# 	cumulative = no
+# 	flag = tolerance_law
+# 	flag = admin_law
+# }
+# imperial_tolerance_hinterlands_law = {
+# 	required_government_flag = { government_is_imperial }
+# 	default = imperial_tolerance_hinterlands_law_none
+# 	cumulative = no
+# 	flag = tolerance_law
+# 	flag = admin_law
+# }
+# imperial_tolerance_judaism_law = {
+# 	required_government_flag = { government_is_imperial }
+# 	default = imperial_tolerance_judaism_law_none
+# 	cumulative = no
+# 	flag = tolerance_law
+# 	flag = admin_law
+# }
+# imperial_tolerance_modernism_law = {
+# 	required_government_flag = { government_is_imperial }
+# 	default = imperial_tolerance_modernism_law_none
+# 	cumulative = no
+# 	flag = tolerance_law
+# 	flag = admin_law
+# }
+# imperial_tolerance_neoniponic_law_law = {
+# 	required_government_flag = { government_is_imperial }
+# 	default = imperial_tolerance_neoniponic_law_none
+# 	cumulative = no
+# 	flag = tolerance_law
+# 	flag = admin_law
+# }
+# imperial_tolerance_saints_law = {
+# 	required_government_flag = { government_is_imperial }
+# 	default = imperial_tolerance_saints_law_none
+# 	cumulative = no
+# 	flag = tolerance_law
+# 	flag = admin_law
+# }
+# imperial_tolerance_spirits_law = {
+# 	required_government_flag = { government_is_imperial }
+# 	default = imperial_tolerance_spirits_law_none
+# 	cumulative = no
+# 	flag = tolerance_law
+# 	flag = admin_law
+# }
+# imperial_army_liege_law = {
+# 	required_government_flag = { government_is_imperial }
+# 	default = imperial_army_liege_law_0
+# 	cumulative = no
+# 	flag = admin_law
+# }
+# imperial_army_vassal_law = {
+# 	required_government_flag = { government_is_imperial }
+# 	default = imperial_army_vassal_law_0
+# 	cumulative = yes
+# 	flag = admin_law
+# }

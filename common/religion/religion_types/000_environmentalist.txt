@@ -1,0 +1,219 @@
+environmentalist_religion = {
+    religion_details = {
+        family = rf_pagan
+        graphical_faith = pagan_gfx
+        pagan_roots = yes
+    }
+
+	doctrine = pagan_hostility_doctrine
+	doctrine = special_doctrine_is_environmentalist_faith
+
+	#Main Group
+	doctrine = doctrine_polytheist
+	doctrine = doctrine_no_head
+	doctrine = doctrine_gender_equal
+	doctrine = doctrine_pluralism_pluralistic
+	doctrine = doctrine_theocracy_temporal
+
+	#Marriage
+	doctrine = doctrine_monogamy
+	doctrine = doctrine_divorce_allowed
+	doctrine = doctrine_bastardry_none
+	doctrine = doctrine_consanguinity_cousins
+
+	#Crimes
+	doctrine = doctrine_homosexuality_accepted
+	doctrine = doctrine_adultery_men_shunned
+	doctrine = doctrine_adultery_women_shunned
+	doctrine = doctrine_kinslaying_shunned
+	doctrine = doctrine_deviancy_accepted
+	doctrine = doctrine_witchcraft_virtuous
+
+	#Clerical Functions
+	doctrine = doctrine_clerical_function_taxation
+	doctrine = doctrine_clerical_gender_either
+	doctrine = doctrine_clerical_marriage_allowed
+	doctrine = doctrine_clerical_succession_spiritual_fixed_appointment
+	doctrine = doctrine_pilgrimage_local_rites
+	doctrine = doctrine_funeral_nature_burial
+	#Coronation tradition
+	doctrine = doctrine_no_anointment
+
+	doctrine = doctrine_building_temple_pagan
+
+	traits = {
+		virtues = { content humble compassionate }
+		sins = { callous greedy gluttonous }
+	}
+
+	custom_faith_icons = { }
+
+	holy_order_names = {
+		{ name = "holy_order_green_society" }
+	}
+	holy_order_maa = { mountaineer }
+
+	localization = {
+		#HighGodName
+		HighGodName = environmentalist_high_god_name
+		HighGodName2 = environmentalist_high_god_name
+		HighGodName3 = environmentalist_high_god_name
+
+		HighGodNamePossessive = environmentalist_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_IT
+		HighGodHerselfHimself = CHARACTER_ITSELF
+		HighGodHerHis = CHARACTER_HERHIS_ITS
+		HighGodNameAlternate = environmentalist_high_god_name_alternate
+		HighGodNameAlternatePossessive = environmentalist_high_god_name_possessive
+
+		#Creator
+		CreatorName = environmentalist_creator_god_name
+		CreatorNamePossessive = environmentalist_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_IT
+		CreatorHerHis = CHARACTER_HERHIS_ITS
+		CreatorHerHim = CHARACTER_HERHIM_IT
+
+		#HealthGod
+		HealthGodName = environmentalist_health_god_name
+		HealthGodNamePossessive = environmentalist_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_HE
+		HealthGodHerHis = CHARACTER_HERHIS_HIS
+		HealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FertilityGod
+		FertilityGodName = environmentalist_fertility_god_name
+		FertilityGodNamePossessive = environmentalist_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_THEY
+		FertilityGodHerHis = CHARACTER_HERHIS_THEIR
+		FertilityGodHerHim = CHARACTER_HERHIM_THEM
+
+		#WealthGod
+		WealthGodName = environmentalist_wealth_god_name
+		WealthGodNamePossessive = environmentalist_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_HE
+		WealthGodHerHis = CHARACTER_HERHIS_HIS
+		WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#HouseholdGod
+		HouseholdGodName = environmentalist_household_god_name
+		HouseholdGodNamePossessive = environmentalist_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_HE
+		HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+		HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FateGod
+		FateGodName = environmentalist_fate_god_name
+		FateGodNamePossessive = environmentalist_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_HE
+		FateGodHerHis = CHARACTER_HERHIS_HIS
+		FateGodHerHim = CHARACTER_HERHIM_HIM
+
+		#KnowledgeGod
+		KnowledgeGodName = environmentalist_knowledge_god_name
+		KnowledgeGodNamePossessive = environmentalist_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_SHE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HER
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HER
+
+		#WarGod
+		WarGodName = environmentalist_war_god_name
+		WarGodNamePossessive = environmentalist_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_SHE
+		WarGodHerHis = CHARACTER_HERHIS_HER
+		WarGodHerHim = CHARACTER_HERHIM_HER
+
+		#TricksterGod
+		TricksterGodName = environmentalist_trickster_god_name
+		TricksterGodNamePossessive = environmentalist_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_HE
+		TricksterGodHerHis = CHARACTER_HERHIS_HIS
+		TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+		#NightGod
+		NightGodName = environmentalist_night_god_name
+		NightGodNamePossessive = environmentalist_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_SHE
+		NightGodHerHis = CHARACTER_HERHIS_HER
+		NightGodHerHim = CHARACTER_HERHIM_HER
+
+		#WaterGod
+		WaterGodName = environmentalist_water_god_name
+		WaterGodNamePossessive = environmentalist_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_THEY
+		WaterGodHerHis = CHARACTER_HERHIS_THEIR
+		WaterGodHerHim = CHARACTER_HERHIM_THEM
+
+
+		PantheonTerm = environmentalist_pantheon
+		PantheonTerm2 = environmentalist_pantheon
+		PantheonTerm3 = environmentalist_pantheon
+		PantheonTermHasHave = pantheon_term_have
+		GoodGodNames = {
+			environmentalist_high_god_name
+		}
+		DevilName = environmentalist_devil_name
+		DevilNamePossessive = environmentalist_devil_name_possessive
+		DevilSheHe = CHARACTER_SHEHE_HE
+		DevilHerHis = CHARACTER_HERHIS_HIS
+		DevilHerselfHimself = CHARACTER_HIMSELF
+		EvilGodNames = {
+			environmentalist_devil_name
+			environmentalist_trickster_god_name
+		}
+		HouseOfWorship = environmentalist_house_of_worship
+		HouseOfWorship2 = environmentalist_house_of_worship
+		HouseOfWorship3 = environmentalist_house_of_worship
+		HouseOfWorshipPlural = environmentalist_house_of_worship_plural
+		ReligiousSymbol = environmentalist_religious_symbol
+		ReligiousSymbol2 = environmentalist_religious_symbol
+		ReligiousSymbol3 = environmentalist_religious_symbol
+		ReligiousText = environmentalist_religious_text
+		ReligiousText2 = environmentalist_religious_text
+		ReligiousText3 = environmentalist_religious_text
+		ReligiousHeadName = environmentalist_religious_head_title
+		ReligiousHeadTitleName = environmentalist_religious_head_title_name
+		DevoteeMale = environmentalist_devotee
+		DevoteeMalePlural = environmentalist_devotee_plural
+		DevoteeFemale = environmentalist_devotee
+		DevoteeFemalePlural = environmentalist_devotee_plural
+		DevoteeNeuter = environmentalist_devotee
+		DevoteeNeuterPlural = environmentalist_devotee_plural
+		PriestMale = environmentalist_priest
+		PriestMalePlural = environmentalist_priest_plural
+		PriestFemale = environmentalist_priest
+		PriestFemalePlural = environmentalist_priest_plural
+		PriestNeuter = environmentalist_priest
+		PriestNeuterPlural = environmentalist_priest_plural
+		AltPriestTermPlural = paganism_priest_plural
+		BishopMale = environmentalist_bishop
+		BishopMalePlural = environmentalist_bishop_plural
+		BishopFemale = environmentalist_bishop
+		BishopFemalePlural = environmentalist_bishop_plural
+		BishopNeuter = environmentalist_bishop
+		BishopNeuterPlural = environmentalist_bishop_plural
+		DivineRealm = environmentalist_divine_realm
+		DivineRealm2 = environmentalist_divine_realm
+		DivineRealm3 = environmentalist_divine_realm
+		PositiveAfterLife = environmentalist_divine_realm
+		PositiveAfterLife2 = environmentalist_divine_realm
+		PositiveAfterLife3 = environmentalist_divine_realm
+		NegativeAfterLife = environmentalist_death_deity_name
+		NegativeAfterLife2 = environmentalist_death_deity_name
+		NegativeAfterLife3 = environmentalist_death_deity_name
+		DeathDeityName = environmentalist_death_deity_name
+		DeathDeityNamePossessive = environmentalist_death_deity_name_possessive
+		DeathDeitySheHe = CHARACTER_SHEHE_SHE
+		DeathDeityHerHis = CHARACTER_HERHIS_HER
+		DeathDeityHerHim = CHARACTER_HERHIM_HER
+		WitchGodName = environmentalist_evil_god_scylla
+		WitchGodHerHis = CHARACTER_HERHIS_HIS
+		WitchGodSheHe = CHARACTER_SHEHE_SHE
+		WitchGodHerHim = CHARACTER_HERHIM_HIM
+		WitchGodMistressMaster = mistress
+		WitchGodMotherFather = mother
+		WitchGodNamePossessive = environmentalist_evil_god_scylla_possessive
+
+		GHWName = ghw_great_holy_war
+		GHWNamePlural = ghw_great_holy_wars
+	}
+}

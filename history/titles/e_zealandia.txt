@@ -1,0 +1,1126 @@
+
+#K_AUCKLAND
+	k_auckland = {
+		2553.9.14 = { holder = auckland_03 }
+		2613.4.4 = { holder = auckland_02 }
+		2633.1.17 = { holder = auckland_01 }
+		2666.1.1 = { change_development_level = 8 }
+		2650.1.1 = { 
+			government = high_republic_government
+			holder = auckland_00
+		}
+	}
+
+  ##D_RODNEY_WARD
+
+	d_rodney_ward = {
+		2650.1.1 = { 
+			holder = rodney_ward_00
+			liege = k_auckland
+		}
+	}
+	c_nz_kumeu = {
+		2650.1.1 = { 
+			holder = rodney_ward_00
+		}
+	}
+	c_nz_warkworth = {
+		2650.1.1 = { 
+			holder = rodney_ward_00
+		}
+	}
+	c_nz_wellsford = {
+		2650.1.1 = { 
+			holder = rodney_ward_00
+		}
+	}
+	c_nz_riverhead = {
+		2650.1.1 = { 
+			holder = rodney_ward_00
+		}
+	}
+
+	c_nz_barrier_islands = {
+		2650.1.1 = { holder = thames_valley_00 }
+	}
+
+  ##D_AUCKLAND_ISTHMUS
+
+	d_auckland_isthmus = {
+    	2666.1.1 = { change_development_level = 12 }
+		2650.1.1 = { 
+			holder = auckland_00
+		}
+    }
+	c_nz_auckland = {
+    	2666.1.1 = { change_development_level = 20 }
+		2650.1.1 = { 
+			holder = auckland_00
+		}
+	}
+	#c_nz_north_shore = {
+	#}
+	#c_nz_waitakere = {
+	#}
+	#c_nz_manukau = {
+	#}
+
+  ##D_FRANKLIN_WARD
+
+	d_franklin_ward = {
+		2666.1.1 = { holder = franklin_ward_00 }
+		2666.1.1 = { liege = k_auckland }
+	}
+	c_nz_pukekohe = {
+		2666.1.1 = { holder = pukekohe_00 }
+		2666.1.1 = { liege = d_franklin_ward }
+	}
+	c_nz_waiuku = {
+		2666.1.1 = { holder = waiuku_00 }
+		2666.1.1 = { liege = d_franklin_ward }
+	}
+	c_nz_franklin = {
+		2666.1.1 = { holder = franklin_ward_00 }
+	}
+
+#K_NORTHLAND
+	k_northland = {
+		2666.1.1 = { change_development_level = 5 }
+	}
+
+  ##D_WHANGAREI
+
+	d_whangarei = {
+		2650.1.1 = { government = wanua_government }
+		2620.1.17 = { holder = whangarei_03 }
+		2629.11.22 = { holder = whangarei_02 }
+		2641.4.12 = { holder = whangarei_01 }
+		2650.7.14 = { holder = whangarei_00 }
+	}
+	c_nz_whangarei = {
+		2650.7.14 = { holder = whangarei_00 }
+	}
+	c_nz_hikurangi = {
+		2650.7.14 = { holder = whangarei_00 }
+	}
+	c_nz_mangakahia = {
+		2650.7.14 = { holder = whangarei_00 }
+	}
+
+  ##D_FAR_NORTH
+
+	d_far_north = {
+		2650.1.1 = { holder = far_north_00 }
+		2650.1.1 = { government = wanua_government }
+	}
+	#c_nz_te_hiku = {
+	#}
+	#c_nz_bay_of_islands = {
+	#}
+	#c_nz_hokianga = {
+	#}
+
+  ##D_KAIPARA
+
+	d_kaipara = {
+		2650.1.1 = { holder = kaipara_00 }
+		2650.1.1 = { government = wanua_government }
+	}
+	#c_nz_otamatea = {
+	#}
+	#c_nz_kaipara = {
+	#}
+
+#K_WAIKATO
+	k_waikato = {
+		2666.1.1 = { change_development_level = 5 }
+	}
+
+  ##D_WAIKATO
+
+	d_waikato = {
+		2650.1.1 = { holder = waikato_00 }
+		2650.1.1 = { government = clan_government }
+		2666.1.1 = { change_development_level = 8 }
+	}
+	c_nz_hamilton = {
+		2666.1.1 = { change_development_level = 12 }
+	}
+	#c_nz_raglan = {
+	#}
+	c_nz_port_waikato = {
+		2666.1.1 = { holder = port_waikato_00 }
+		2666.1.1 = { liege = d_franklin_ward }
+	}
+	#c_nz_waikato = {
+	#}
+	c_nz_te_kauwhata = {
+		2666.1.1 = { holder = te_kauwhata_00 }
+		2666.1.1 = { liege = d_franklin_ward }
+	}
+	c_nz_mangatangi = {
+		2666.1.1 = { holder = mangatangi_00 }
+		2666.1.1 = { liege = d_franklin_ward }
+	}
+
+  ##D_WAIPA
+
+	d_waipa = {
+		2666.1.1 = { change_development_level = 7 }
+		2650.1.1 = { holder = waikato_00 }
+	}
+	#c_nz_maungatautari = {
+	#}
+	#c_nz_pirongia = {
+	#}
+	#c_nz_te_awamutu = {
+	#}
+
+  ##D_OTOROHANGA
+
+	d_otorohanga = {
+		2666.1.1 = { change_development_level = 7 }
+		2650.1.1 = { holder = otorohanga_00 }
+	}
+	c_nz_otorohanga = {
+		2650.1.1 = { holder = otorohanga_00 }
+	}
+	c_nz_kawhia_tihiroa = {
+		2650.1.1 = { holder = otorohanga_00 }
+	}
+	c_nz_wharepuhunga = {
+		2650.1.1 = { holder = otorohanga_00 }
+	}
+
+  ##D_WAITOMO
+
+	d_waitomo = {
+		2666.1.1 = { change_development_level = 6 }
+	}
+	c_nz_te_kuiti = {
+		2650.1.1 = { 
+			holder = waitomo_00
+			liege = d_otorohanga 
+		}
+	}
+	c_nz_piopio = {
+		2650.1.1 = { 
+			holder = waitomo_00
+		}
+	}
+	c_nz_mokau = {
+		2650.1.1 = { 
+			holder = waitomo_00
+		}
+	}
+	c_nz_taharoa = {
+		2650.1.1 = { 
+			holder = waitomo_00
+		}
+	}
+  ##D_THAMES_COROMANDEL
+
+	d_thames_coromandel = {
+		2650.1.1 = { holder = thames_coromandel_00 }
+	}
+	c_nz_thames_valley = {
+		2649.12.31 = { holder = thames_valley_00 }
+	}
+	c_nz_coromandel = {
+		2650.1.1 = { holder = thames_valley_00 }
+	}
+	#c_nz_waihi_paeroa = {
+	#}
+	#c_nz_hauraki = {
+	#}
+
+  ##D_MATAMATA_PIAKO
+
+	d_matamata_piako = {
+		2666.1.1 = { change_development_level = 7 }
+		2650.1.1 = { holder = matamata_piako_00 }
+		2650.1.1 = { government = clan_government }
+	}
+	c_nz_tokoroa = {
+		2650.1.1 = { holder = matamata_piako_00 }
+	}
+	c_nz_putaruru = {
+		2650.1.1 = { holder = matamata_piako_00 }
+	}
+	c_nz_matamata = {
+		2650.1.1 = { holder = matamata_piako_00 }
+	}
+	c_nz_piako = {
+		2650.1.1 = { holder = thames_coromandel_00 }
+	}
+
+
+
+
+  ##D_TAUPO
+
+	d_taupo = {
+		2650.1.1 = { holder = taupo_00 }
+	}
+	#c_nz_taupo = {
+	#}
+	#c_nz_mangakino = {
+	#}
+	#c_nz_turangi = {
+	#}
+
+#K_BAY_OF_PLENTY
+	k_bay_of_plenty = {
+		2666.1.1 = { change_development_level = 5 }
+	}
+
+  ##D_TAURANGA
+
+	d_tauranga = {
+		2650.1.1 = { holder = tauranga_00 }
+		2666.1.1 = { change_development_level = 8 }
+	}
+	c_nz_tauranga = {
+		2666.1.1 = { change_development_level = 12 }
+		2650.1.1 = { holder = tauranga_00 }
+	}
+	c_nz_kaimai = {
+		#2666.1.1 = { change_development_level = 12 }
+		2650.1.1 = { holder = tauranga_00 }
+	}
+	c_nz_maketu = {
+		2650.1.1 = { holder = tauranga_00 }
+	}
+
+  ##D_ROTORUA
+
+	d_rotorua = {
+		2650.1.1 = { holder = rotorua_00 }
+	}
+	c_nz_rotorua = {
+		2650.1.1 = { holder = rotorua_00 }
+	}
+	c_nz_mourea = {
+		2650.1.1 = { holder = rotorua_00 }
+	}
+	c_nz_te_ipu_wai = {
+		2650.1.1 = { holder = rotorua_00 }
+	}
+	c_nz_reporoa = {
+		2650.1.1 = { holder = rotorua_00 }
+	}
+
+  ##D_WHAKATANE
+
+	d_whakatane = {
+		2650.1.1 = { holder = whakatane_00 }
+	}
+	c_nz_whakatane = {
+		2650.1.1 = { holder = whakatane_00 }
+	}
+	c_nz_galatea = {
+		2650.1.1 = { holder = whakatane_00 }
+	}
+	c_nz_te_urewa = {
+		2650.1.1 = {
+			holder = te_urewa_00
+			liege = d_whakatane
+		}
+	}
+	c_nz_murupara = {
+		2650.1.1 = {
+			holder = te_urewa_00
+		}
+	}
+
+  ##D_OPOTIKI
+
+	d_opotiki = {
+		2650.1.1 = { holder = opotiki_00 }
+		2650.1.1 = { government = wanua_government }
+	}
+	#c_nz_opotiki = {
+	#}
+	#c_nz_cape_runaway = {
+	#}
+	#c_nz_rangitaiki = {
+	#}
+	#c_nz_motu = {
+	#}
+
+#K_GISBORNE
+	k_gisborne = {
+		2666.1.1 = { change_development_level = 6 }
+		2650.1.1 = { 
+			holder = gisbourne_00
+			government = clan_government
+		}
+	}
+
+  ##D_POVERTY_BAY
+
+	#d_poverty_bay = {
+	#}
+	c_nz_gisborne = {
+		2666.1.1 = { change_development_level = 8 }
+		2650.1.1 = { 
+			holder = gisbourne_00
+		}
+	}
+	
+	#c_nz_waipaoa = {
+	#}
+
+  ##d_east_cape
+
+	#d_east_cape = {
+	#}
+	#c_nz_matakaoa = {
+	#}
+	#c_nz_waiapu_valley = {
+	#}
+	#c_nz_tawhiti = {
+	#}
+
+#K_WELLINGTON
+	k_wellington = {
+		2650.1.1 = {
+			government = administrative_government
+			# succession_laws = {
+			# 	acclamation_succession_law
+			# }
+			effect = {
+				# if = {
+				# 	limit = {
+				# 		exists = holder
+				# 		holder = { has_government = administrative_government }
+				# 	}
+				# 	set_state_faith = faith:parliament_house
+				# }
+				if = {
+					limit = {
+						exists = holder
+						has_dlc_feature = royal_court
+					}
+					holder = {
+						set_court_type = court_intrigue
+					}
+				}
+				if = {
+					limit = {
+						exists = holder
+						NOT = { has_dlc_feature = roads_to_power }
+					}
+					holder = {
+						change_government = feudal_government
+						add_realm_law_skip_effects = single_heir_succession_law
+					}
+				}
+			}
+		} ## Manual Setting
+
+		2610.8.5 = {
+			holder = wellington_01
+		}
+		2665.12.25 = { 
+			holder = wellington_00
+		}
+		2666.1.1 = { change_development_level = 8 }
+	}
+
+  ##D_WELLINGTON
+
+	d_wellington = {
+		2666.1.1 = { change_development_level = 10 }
+		2666.1.1 = { government = administrative_government }
+	}
+	c_nz_wellington = {
+    	2666.1.1 = { change_development_level = 15 }
+	}
+	#c_nz_porirua = {
+	#}
+
+  ##D_CHATHAM_ISLANDS
+	d_chatham_islands = {
+		2666.1.1 = { change_development_level = 2 }
+		2650.1.1 = { 
+			#government = high_republic_government
+			holder = chatham_00
+		}
+	c_rekohu = {
+    	2666.1.1 = { change_development_level = 3 }
+		}
+	}
+
+  ##D_HUTT_VALLEY
+
+	#d_hutt_valley = {
+	#}
+	c_nz_upper_hutt = {
+		2610.1.1 = { liege = "k_wellington" } # aus todo replace with d_horowhenua and make it work somehow
+		2650.1.1 = { 
+			holder = upper_hutt_00 
+		}
+	}
+	c_nz_lower_hutt = {
+    	2666.1.1 = { change_development_level = 12 }
+	}
+	c_nz_kapiti_coast = {
+		2650.1.1 = { 
+			holder = upper_hutt_00 
+		}
+	}
+
+  ##D_WAIRARAPA
+
+	d_wairarapa = {
+		2666.1.1 = { change_development_level = 9 }
+		2666.1.1 = { holder = wairarapa_00 }
+		2666.1.1 = { government = administrative_government }
+		2666.1.1 = { liege = k_wellington }
+	}
+	#c_nz_carterton = {
+	#}
+	#c_nz_masterton = {
+	#}
+	#c_nz_featherston = {
+	#}
+
+  ##D_CHATHAM_ISLANDS
+	d_chatham_islands = {
+		2666.1.1 = { change_development_level = 2 }
+		2650.1.1 = { holder = chatham_00 }
+		2650.1.1 = { government = wanua_government }
+	}
+	c_rekohu = {
+		2666.1.1 = { change_development_level = 3 }
+		2650.1.1 = { holder = chatham_00 }
+	}
+
+#K_HAWKES_BAY
+	k_hawkes_bay = {
+		2666.1.1 = { change_development_level = 5 }
+	}
+
+  ##D_HASTINGS
+
+	d_nz_hastings = {
+		2666.1.1 = { change_development_level = 7 }
+		2665.11.12 = { holder = hastings_00 }
+	}
+	#c_nz_napier = {
+	#}
+	c_nz_tutira = {
+		2666.1.1 = { holder = tutira_00 }
+		2666.1.1 = { liege = d_nz_hastings }
+	}
+	c_nz_kaweka = {
+		2666.1.1 = { holder = kaweka_00 }
+		2666.1.1 = { liege = d_nz_hastings }
+	}
+	c_nz_maraekakaho = {
+		2666.1.1 = { holder = maraekakaho_00 }
+		2666.1.1 = { liege = d_nz_hastings }
+	}
+	c_nz_poukawa = {
+		2666.1.1 = { holder = poukawa_00 }
+		2666.1.1 = { liege = d_nz_hastings }
+	}
+
+  ##D_WAIROA
+
+	#d_wairoa = {
+	#}
+	c_nz_wairoa = {
+		2666.1.1 = { holder = tutira_00 }
+	}
+	c_nz_mohaka = {
+		2666.1.1 = { holder = tutira_00 }
+	}
+
+
+  ##D_TUKITUKI
+
+	#d_tukituki = {
+	#}
+	c_nz_ruataniwha = {
+		2666.1.1 = { holder = ruataniwha_00 }
+		2666.1.1 = { government = clan_government }
+		2666.1.1 = { liege = d_nz_hastings }
+	}
+	c_nz_atangata = {
+		2665.11.12 = { holder = taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu_00 }
+		2666.1.1 = { government = clan_government }
+		2665.11.12 = { liege = d_nz_hastings }
+	}
+	# b_nz_taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu = {
+	# 	2665.11.12 = { 
+	# 		effect = { set_capital_barony = yes }
+	# 	}
+	# }
+	c_nz_ruahine = {
+		2666.1.1 = { change_development_level = 7 }
+		2666.1.1 = { holder = ruahine_00 }
+		2666.1.1 = { liege = d_nz_hastings }
+	}
+	c_nz_taharua_valley = {
+		2666.1.1 = { holder = taharua_valley_00 }
+		2666.1.1 = { liege = d_nz_hastings }
+	}
+	c_nz_ngamatea = {
+		2666.1.1 = { holder = ngamatea_00 }
+		2666.1.1 = { liege = d_nz_hastings }
+	}
+
+#K_TARANAKI
+	k_taranaki = {
+		2666.1.1 = { change_development_level = 6 }
+		2650.1.1 = { 
+			holder = taranaki_00
+		}
+	}
+
+  ##D_NEW_PLYMOUTH
+
+	#d_new_plymouth = {
+	#}
+	c_nz_new_plymouth = {
+		2666.1.1 = { change_development_level = 7 }
+		2650.1.1 = { 
+			holder = taranaki_00
+		}
+	}
+	#c_nz_urenui = {
+	#}
+
+  ##D_STRATFORD
+
+	#d_stratford = {
+	#}
+	#c_nz_stratford = {
+	#}
+	#c_nz_strathmore = {
+	#}
+
+  ##D_SOUTH_TARANAKI
+
+	d_south_taranaki = {
+		2650.1.1 = { 
+			holder = south_taranaki_00
+			liege = k_taranaki
+		}
+	}
+	#c_nz_opunake = {
+	#}
+	#c_nz_hawera = {
+	#}
+	#c_nz_ohangai = {
+	#}
+	#c_nz_patea = {
+	#}
+
+#K_MANAWATU_WHANGANUI
+	k_manawatu_whanganui = {
+		2666.1.1 = { change_development_level = 5 }
+	}
+
+  ##D_MANAWATU
+
+	d_manawatu = {
+		2666.1.1 = { change_development_level = 6 }
+		2666.1.1 = { holder = manawatu_00 }
+		2666.1.1 = { government = administrative_government }
+		2666.1.1 = { liege = "k_wellington" }  
+	}
+	c_nz_palmerston = {
+		2666.1.1 = { change_development_level = 10 }
+		2666.1.1 = { holder = manawatu_00 }
+	}
+	c_nz_feilding = {
+		2666.1.1 = { holder = feilding_00 }
+		2666.1.1 = { liege = d_manawatu }
+	}
+	c_nz_upper_manawatu = {
+		2666.1.1 = { holder = upper_manawatu_00 }
+		2666.1.1 = { liege = d_manawatu }
+	}
+
+  ##D_TARARUA
+
+	d_tararua = {
+		2666.1.1 = { holder = tararua_00 }
+		2666.1.1 = { government = administrative_government }
+		2666.1.1 = { liege = "k_wellington" }
+	}
+	c_nz_north_tararua = {
+		2666.1.1 = { holder = tararua_00 }
+	}
+	c_nz_south_tararua = {
+		2666.1.1 = { holder = tararua_00 }
+		2666.1.1 = { change_development_level = 7 }
+	}
+	c_nz_dannelaw = {
+		2666.1.1 = { change_development_level = 7 }
+		2666.1.1 = { change_development_level = 6 }
+			holder = dannevirke_00
+	}
+  ##D_HOROWHENUA
+
+	d_horowhenua = {
+		2666.1.1 = { change_development_level = 7 }
+		2666.1.1 = {
+			holder = horowhenua_00 
+		}
+		2666.1.1 = { liege = "k_wellington" }
+	}
+	c_nz_waiopehu = {
+		2666.1.1 = { holder = horowhenua_00 }
+	}
+	c_nz_kere_kere = {
+		2666.1.1 = { liege = "d_manawatu" }
+		2666.1.1 = { holder = kere_kere_00 }
+	}
+	c_nz_miranui = {
+		2666.1.1 = { liege = "d_manawatu" }
+		2666.1.1 = { holder = miranui_00 }
+	}
+
+  ##D_WHANGANUI
+
+	d_whanganui = {
+		2650.1.1 = { holder = whanganui_00 }
+	}
+	#c_nz_wanganui = {
+	#}
+	#c_nz_jerusalem = {
+	#}
+	#c_nz_mangamahu = {
+	#}
+
+  ##D_RANGITIKEI
+
+	#d_rangitikei = {
+	#}
+	c_nz_tiikeitia_ki_tai = {
+		1925.5.31 = { holder = ratana_00 }
+		1939.9.18 = { holder = ratana_01 }
+		1944.8.30 = { holder = ratana_02 }
+		1949.8.7 = { holder = ratana_03 }
+		1966.4.17 = { holder = ratana_04 }
+		1991.9.25 = { holder = ratana_05 }
+		1998.8.12 = { holder = ratana_06 }
+		2022.3.11 = { holder = ratana_07 }
+		
+		2629.1.1 = { holder = ratana_08 }
+		2630.12.15 = { holder = ratana_09 }
+	}
+	c_nz_tiikeitia_ki_uta = {
+		2630.12.15 = { holder = ratana_09 }
+	}
+
+  ##D_RUAPEHU
+
+	d_ruapehu = {
+		2661.3.12 = { holder = ruapehu_00 }
+		2666.1.1 = { 
+			effect = { set_capital_county = title:c_nz_whangamomona }
+			government = high_republic_government			
+		}
+	}
+	#c_nz_taumaranui = {
+	#}
+	#c_nz_waimarino = {
+	#}
+	#c_nz_whangamomona = {
+	#}
+	#c_nz_pureora = {
+	#}
+
+#K_NELSON
+	k_nelson = {
+		2666.1.1 = { change_development_level = 7 }
+		2650.1.1 = { 
+			holder = nelson_00
+		}
+	}
+	d_nz_nelson = {
+		2650.1.1 = { 
+			holder = nelson_00
+		}
+	}
+	c_nz_nelson = {
+		2666.1.1 = { change_development_level = 10 }
+		2650.1.1 = { 
+			holder = nelson_00
+		}
+	}
+  ##D_TASMAN
+
+	d_tasman = {
+		2650.1.1 = { 
+			holder = tasman_00
+			liege = k_nelson
+		}
+	}
+	#c_nz_richmond = {
+	#}
+	#c_nz_golden_bay = {
+	#}
+	#c_nz_lakes_murchinson = {
+	#}
+
+  ##D_MARLBOROUGH
+
+	d_marlborough = {
+		2650.1.1 = { 
+			holder = marlborough_00
+			liege = k_nelson
+		}
+	}
+	#c_nz_wairau = {
+	#}
+	#c_nz_awatere = {
+	#}
+	#c_nz_marlborough_sounds = {
+	#}
+
+#K_WESTLAND
+	k_westland = {
+		2666.1.1 = { change_development_level = 3 }
+	}
+
+  ##D_WESTLAND
+
+	#d_westland = {
+	#}
+	c_nz_northwestland = {
+		2650.1.1 = { holder = northwestland_00 }
+		2666.1.1 = { liege = d_grey }
+	}
+	#c_nz_southwestland = {
+	#}
+
+  ##D_GREY
+
+	d_grey = {
+		2650.1.1 = { holder = grey_00 }
+		2666.1.1 = { change_development_level = 4 }
+	}
+	#c_nz_greymouth = {
+	#}
+	#c_nz_blackball = {
+	#}
+
+  ##D_BULLER
+
+	d_buller = {
+		2650.1.1 = { holder = buller_00 }
+	}
+	#c_nz_westport = {
+	#}
+	#c_nz_seddon = {
+	#}
+	#c_nz_inangahua = {
+	#}
+
+#K_CANTERBURY
+	k_canterbury = {
+		2666.1.1 = { change_development_level = 5 }	
+		2650.1.1 = { holder = canterbury_00 }
+	}
+
+  ##D_KAIKOURA
+	d_kaikoura = {
+		2650.1.1 = { holder = kaikoura_00 }
+		2650.1.1 = { government = clan_government }
+	}
+	c_nz_kaikoura = {
+		2650.1.1 = { holder = kaikoura_00 }
+	}
+
+  ##D_HURUNUI
+
+	d_hurunui = {
+		2650.1.1 = {
+			holder = hurunui_00
+			liege = k_canterbury
+		}
+	}
+	c_nz_east_hurunui = {
+		2650.1.1 = { holder = hurunui_00 }
+	}
+	c_nz_west_hurunui = {
+		2650.1.1 = { holder = hurunui_00 }
+	}
+	c_nz_south_hurunui = {
+		2666.1.1 = { change_development_level = 7 }
+		2650.1.1 = { holder = hurunui_00 }
+	}
+
+  ##D_WAIMAKARIRI
+
+	d_waimakariri = {
+		2666.1.1 = { change_development_level = 9 }
+		2650.1.1 = { holder = canterbury_00 }
+	}
+	c_nz_kaiapoi = {
+		2650.1.1 = { 
+			holder = waimakariri_00
+			liege = k_canterbury
+		}
+	}
+	c_nz_rangiora = {
+		2650.1.1 = { holder = waimakariri_00 }
+	}
+	c_nz_oxford = {
+		2650.1.1 = { holder = waimakariri_00 }
+	}
+
+  ##D_CHRISTCHURCH
+
+	d_christchurch = {
+		2666.1.1 = { change_development_level = 10 }
+		2650.1.1 = { holder = canterbury_00 }
+	}
+	c_nz_christchurch = {
+		2666.1.1 = { change_development_level = 15 }
+		2650.1.1 = { holder = canterbury_00 }
+	}
+	c_nz_banks_peninsula = {
+		2650.1.1 = { holder = canterbury_00 }
+	}
+
+  ##D_SELWYN
+
+	d_selwyn = {
+		2666.1.1 = { change_development_level = 8 }
+		2650.1.1 = {
+			holder = selwyn_00
+			liege = k_canterbury
+		}
+	}
+	c_nz_malvern = {
+		2650.1.1 = { holder = selwyn_00 }
+	}
+	c_nz_ellesmere = {
+		2650.1.1 = { holder = selwyn_00 }
+	}
+	c_nz_east_selwyn = {
+		2650.1.1 = { holder = selwyn_00 }
+	}
+
+  ##D_ASHBURTON
+
+	d_nz_ashburton = {
+		2666.1.1 = { change_development_level = 7 }
+		2650.1.1 = {
+			holder = ashburton_00
+			liege = k_canterbury
+		}
+	}
+	c_nz_ashburton = {
+		2650.1.1 = { holder = ashburton_00 }
+	}
+	c_nz_hakatere = {
+		2650.1.1 = { holder = ashburton_00 }
+	}
+
+  ##D_TIMARU
+
+	d_timaru = {
+		2666.1.1 = { change_development_level = 7 }
+		2650.1.1 = {
+			holder = timaru_00
+			liege = k_canterbury
+		}
+	}
+	c_nz_geraldine = {
+		2650.1.1 = { holder = timaru_00 }
+	}
+	c_nz_timaru = {
+		2650.1.1 = { holder = timaru_00 }
+	}
+
+  ##D_WAIMATE
+
+	d_waimate = {
+		2666.1.1 = { change_development_level = 6 }
+		2650.1.1 = {
+			holder = waimate_00
+			liege = k_canterbury
+		}
+	}
+	c_nz_waimate = {
+		2650.1.1 = { holder = waimate_00 }
+	}
+	c_nz_pareora = {
+		2650.1.1 = { holder = waimate_00 }
+	}
+	c_nz_hakataramea = {
+		2650.1.1 = { holder = waimate_00 }
+	}
+
+  ##D_MACKENZIE
+
+	d_mackenzie = {
+		2650.1.1 = {
+			holder = mackenzie_00
+			liege = k_canterbury
+		}
+	}
+	c_nz_pukaki = {
+		2650.1.1 = { holder = mackenzie_00 }
+	}
+	c_nz_tekapo = {
+		2650.1.1 = { holder = mackenzie_00 }
+	}
+	c_nz_opuha = {
+		2650.1.1 = { holder = mackenzie_00 }
+	}
+
+#K_OTAGO
+	k_otago = {
+		2666.1.1 = { change_development_level = 5 }
+	}
+
+  ##D_WAITAKI
+
+	d_waitaki = {
+		2666.1.1 = { change_development_level = 6 }
+	}
+	c_nz_ahuriri = {
+		2650.1.1 = { 
+			holder = waitaki_00
+		}
+		2666.1.1 = { liege = d_dunedin }
+	}
+	c_nz_corriedale = {
+		2650.1.1 = { holder = waitaki_00 }
+	}
+	c_nz_oamaru = {
+		2650.1.1 = { holder = waitaki_00 }
+	}
+	c_nz_waihemo = {
+		2650.1.1 = { holder = waitaki_00 }
+	}
+
+  ##D_CENTRAL_OTAGO
+
+	# d_central_otago = {
+	# }
+	c_nz_cromwell = {
+		2650.1.1 = { holder = cromwell_00 }
+	}
+	c_nz_vincent = {
+		2650.1.1 = { 
+			holder = central_otago_00
+		}
+		2666.1.1 = { liege = d_dunedin }
+	}
+	c_nz_maniototo = {
+		2650.1.1 = { holder = central_otago_00 }
+	}
+	c_nz_teviot_valley = {
+		2650.1.1 = { holder = central_otago_00 }
+	}
+
+  ##D_DUNEDIN
+
+	d_dunedin = {
+		2650.1.1 = { holder = dunedin_00 }
+		2666.1.1 = { change_development_level = 7 }
+	}
+	c_nz_dunedin = {
+		2650.1.1 = { holder = dunedin_00 }
+		2666.1.1 = { change_development_level = 12 }
+	}
+	c_nz_strath_taieri = {
+		2650.1.1 = { holder = dunedin_00 }
+	}
+
+  ##D_QUEENSTOWN_LAKES
+
+	d_queenstown_lakes = {
+		2650.1.1 = { holder = queenstown_lakes_00 }
+	}
+	#c_nz_queenstown = {
+	#}
+	#c_nz_kawarau = {
+	#}
+	c_nz_wanaka = {
+		2650.1.1 = { holder = cromwell_00 }
+	}
+
+  ##D_CLUTHA
+
+	d_clutha = {
+		2650.1.1 = { holder = clutha_00 }
+	}
+	#c_nz_clutha = {
+	#}
+	c_nz_bruce = {
+		2650.1.1 = { holder = bruce_00 }
+		2666.1.1 = { liege = d_clutha }
+	}
+	#c_nz_tuapeka = {
+	#}
+
+#K_SOUTHLAND
+	k_southland = {
+		2666.1.1 = { change_development_level = 3 }
+	}
+
+  ##D_GORE
+
+	d_gore = {
+		2650.1.1 = { holder = gore_00 }
+	}
+	#c_nz_gore = {
+	#}
+	#c_nz_mataura = {
+	#}
+	#c_nz_waimea = {
+	#}
+
+  ##D_INVERCARGILL
+
+	d_invercargill = {
+		2640.1.1 = { government = high_republic_government }
+		2640.1.1 = { holder = invercargill_01 }
+		2644.5.15 = { holder = invercargill_03 }
+		2657.1.1 = { holder = invercargill_02 }
+		2665.1.1 = { holder = invercargill_00 }
+		2666.1.1 = { change_development_level = 4 }
+	}
+	c_nz_invercargill = {
+		2666.1.1 = { change_development_level = 7 }
+	}
+	#c_nz_oreti = {
+	#}
+	#c_nz_waihopai = {
+	#}
+
+  ##D_FIORDLAND
+
+	#d_fiordland = {
+	#}
+	#c_nz_mararoa = {
+	#}
+	#c_nz_waiau_aparima = {
+	#}
+	c_nz_five_rivers = {
+		2650.1.1 = { holder = gore_00 }
+	}
+
+  ##D_STEWART_ISLAND
+
+	#d_stewart_island = {
+	#}
+	c_nz_rakiura = {
+		2639.4.13 = { holder = rakiura_00 }
+		2665.10.31 = { holder = invercargill_00 }
+		2666.4.12 = { 
+			holder = invercargill_02 
+			liege = d_invercargill
+		}
+	}

@@ -1,0 +1,416 @@
+﻿
+tenet_universal_syncretism = {
+    icon = tenet_pacifism
+
+    piety_cost = {
+        value = faith_tenet_cost_high
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_universal_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    can_pick = {
+        NOT = { religion_tag = universal_religion }
+        unique_syncretism_trigger = yes
+		# trigger_if = { ##TODO AUS
+		# 	limit = { scope:actor ?= { is_ai = yes } }
+		# 	scope:actor = { pam_ai_meaningful_christian_presence_trigger = yes }
+		# }
+    }
+    can_pick_as_personal_tenet = {
+		NOT = {
+			faith = { religion = religion:universal_religion }
+		}
+		# trigger_if = {
+		# 	limit = { is_ai = yes }
+		# 	pam_ai_meaningful_christian_presence_trigger = yes
+		# }
+	}
+    parameters = {
+        hostility_override_special_doctrine_is_universal_faith = 0
+        universal_syncretic_actor_opinion_active = yes
+        opinion_of_universal_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+    }
+    traits = {
+        virtues = { compassionate }
+        sins = { callous }
+    }
+}
+## Indigenous Syncretic
+tenet_dreamtime_syncretism = {
+    icon = tenet_dreamtime_syncretism 
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_dreamtime_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    can_pick = {
+        NOT = { religion_tag = dreamtime_religion }
+        unique_syncretism_trigger = yes
+		# trigger_if = { ##TODO AUS
+		# 	limit = { scope:actor ?= { is_ai = yes } }
+		# 	scope:actor = { pam_ai_meaningful_christian_presence_trigger = yes }
+		# }
+    }
+    can_pick_as_personal_tenet = {
+		NOT = {
+			faith = { religion = religion:dreamtime_religion }
+		}
+		# trigger_if = {
+		# 	limit = { is_ai = yes }
+		# 	pam_ai_meaningful_christian_presence_trigger = yes
+		# }
+	}
+
+    parameters = {
+        hostility_override_special_doctrine_is_dreamtime_faith = 1
+        unreformed_syncretic_actor_opinion_active = yes
+        doctrine_parameter_dreamtime_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        dreamtime_syncretic_conversion_malus_active = yes
+        can_use_dreamtime_artefacts = yes
+    }
+    traits = {
+        virtues = { temperate }
+        sins = { arbitrary }
+    }
+}
+## Folkloric Syncretic
+tenet_stockmen_syncretism = {
+    icon = tenet_stockmen_syncretism 
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_stockmen_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    
+    can_pick = {
+        NOT = { religion_tag = stockmen_religion }
+        unique_syncretism_trigger = yes
+		# trigger_if = { ##TODO AUS
+		# 	limit = { scope:actor ?= { is_ai = yes } }
+		# 	scope:actor = { pam_ai_meaningful_christian_presence_trigger = yes }
+		# }
+    }
+    can_pick_as_personal_tenet = {
+		NOT = {
+			faith = { religion = religion:stockmen_religion }
+		}
+		# trigger_if = {
+		# 	limit = { is_ai = yes }
+		# 	pam_ai_meaningful_christian_presence_trigger = yes
+		# }
+	}
+
+    parameters = {
+        hostility_override_special_doctrine_is_stockmen_faith = 1
+        opinion_of_stockmen_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        stockmen_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { brave }
+        sins = { craven }
+    }
+}
+    
+tenet_automotive_syncretism = {
+    icon = tenet_stockmen_syncretism 
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_automotive_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    can_pick = {
+        NOT = { religion_tag = automotive_religion }
+        unique_syncretism_trigger = yes
+		# trigger_if = { ##TODO AUS
+		# 	limit = { scope:actor ?= { is_ai = yes } }
+		# 	scope:actor = { pam_ai_meaningful_christian_presence_trigger = yes }
+		# }
+    }
+    can_pick_as_personal_tenet = {
+		NOT = {
+			faith = { religion = religion:automotive_religion }
+		}
+		# trigger_if = {
+		# 	limit = { is_ai = yes }
+		# 	pam_ai_meaningful_christian_presence_trigger = yes
+		# }
+	}
+    parameters = {
+        hostility_override_special_doctrine_is_automotive_faith = 1
+        opinion_of_automotive_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        automotive_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { impatient }
+        sins = { content }
+    }
+}
+
+tenet_excavator_syncretism = {
+    icon = tenet_stockmen_syncretism 
+    
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_excavator_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    can_pick = {
+        NOT = { religion_tag = excavator_religion }
+        unique_syncretism_trigger = yes
+		# trigger_if = { ##TODO AUS
+		# 	limit = { scope:actor ?= { is_ai = yes } }
+		# 	scope:actor = { pam_ai_meaningful_christian_presence_trigger = yes }
+		# }
+    }
+    can_pick_as_personal_tenet = {
+		NOT = {
+			faith = { religion = religion:excavator_religion }
+		}
+		# trigger_if = {
+		# 	limit = { is_ai = yes }
+		# 	pam_ai_meaningful_christian_presence_trigger = yes
+		# }
+	}
+    parameters = {
+        hostility_override_special_doctrine_is_excavator_faith = 1
+        opinion_of_excavator_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        excavator_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { stubborn }
+        sins = { fickle }
+    }
+}
+
+tenet_bushranger_syncretism = {
+    icon = tenet_stockmen_syncretism 
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_bushranger_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    can_pick = {
+        NOT = { religion_tag = bushranger_religion }
+        unique_syncretism_trigger = yes
+		# trigger_if = { ##TODO AUS
+		# 	limit = { scope:actor ?= { is_ai = yes } }
+		# 	scope:actor = { pam_ai_meaningful_christian_presence_trigger = yes }
+		# }
+    }
+    can_pick_as_personal_tenet = {
+		NOT = {
+			faith = { religion = religion:bushranger_religion }
+		}
+		# trigger_if = {
+		# 	limit = { is_ai = yes }
+		# 	pam_ai_meaningful_christian_presence_trigger = yes
+		# }
+	}
+    parameters = {
+        hostility_override_special_doctrine_is_bushranger_faith = 1
+        opinion_of_bushranger_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        bushranger_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { ambitious }
+        sins = { honest }
+    }
+}
+
+tenet_environmentalist_syncretism = {
+    icon = tenet_stockmen_syncretism 
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_environmentalist_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    can_pick = {
+        NOT = { religion_tag = environmentalist_religion }
+        unique_syncretism_trigger = yes
+		# trigger_if = { ##TODO AUS
+		# 	limit = { scope:actor ?= { is_ai = yes } }
+		# 	scope:actor = { pam_ai_meaningful_christian_presence_trigger = yes }
+		# }
+    }
+    can_pick_as_personal_tenet = {
+		NOT = {
+			faith = { religion = religion:environmentalist_religion }
+		}
+		# trigger_if = {
+		# 	limit = { is_ai = yes }
+		# 	pam_ai_meaningful_christian_presence_trigger = yes
+		# }
+	}
+
+    parameters = {
+        hostility_override_special_doctrine_is_environmentalist_faith = 1
+        opinion_of_environmentalist_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        environmentalist_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { content }
+        sins = { gluttonous }
+    }
+}
+## Anachronous Syncretic	
+tenet_commonwealth_syncretism = {
+    icon = tenet_stockmen_syncretism 
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_commonwealth_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    can_pick = {
+        NOT = { religion_tag = commonwealth_religion }
+        unique_syncretism_trigger = yes
+		# trigger_if = { ##TODO AUS
+		# 	limit = { scope:actor ?= { is_ai = yes } }
+		# 	scope:actor = { pam_ai_meaningful_christian_presence_trigger = yes }
+		# }
+    }
+    can_pick_as_personal_tenet = {
+		NOT = {
+			faith = { religion = religion:commonwealth_religion }
+		}
+		# trigger_if = {
+		# 	limit = { is_ai = yes }
+		# 	pam_ai_meaningful_christian_presence_trigger = yes
+		# }
+	}
+    
+    parameters = {
+        hostility_override_special_doctrine_is_commonwealth_faith = 1
+        opinion_of_commonwealth_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        commonwealth_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { calm }
+        sins = { fickle }
+    }
+}
+
+tenet_memorial_syncretism = {
+    icon = tenet_stockmen_syncretism 
+    piety_cost = {
+        if = {
+            limit = { doctrine:doctrine_pluralism_pluralistic = {is_in_list = selected_doctrines} }
+            value = faith_tenet_cost_low
+        }
+        else_if = {
+            limit = { doctrine:doctrine_pluralism_fundamentalist = {is_in_list = selected_doctrines} }
+            value = faith_tenet_cost_high
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_memorial_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    can_pick = {
+        NOT = { religion_tag = memorial_religion }
+        unique_syncretism_trigger = yes
+		# trigger_if = { ##TODO AUS
+		# 	limit = { scope:actor ?= { is_ai = yes } }
+		# 	scope:actor = { pam_ai_meaningful_christian_presence_trigger = yes }
+		# }
+    }
+    can_pick_as_personal_tenet = {
+		NOT = {
+			faith = { religion = religion:memorial_religion }
+		}
+		# trigger_if = {
+		# 	limit = { is_ai = yes }
+		# 	pam_ai_meaningful_christian_presence_trigger = yes
+		# }
+	}
+
+    parameters = {
+        hostility_override_special_doctrine_is_memorial_faith = 1
+        opinion_of_memorial_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        memorial_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { stubborn }
+        sins = { craven }
+    }
+}
+
+tenet_unionist_syncretism = {
+    icon = tenet_communal_identity
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_unionist_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    can_pick = {
+        NOT = { religion_tag = unionist_religion }
+        unique_syncretism_trigger = yes
+		# trigger_if = { ##TODO AUS
+		# 	limit = { scope:actor ?= { is_ai = yes } }
+		# 	scope:actor = { pam_ai_meaningful_christian_presence_trigger = yes }
+		# }
+    }
+    can_pick_as_personal_tenet = {
+		NOT = {
+			faith = { religion = religion:unionist_religion }
+		}
+		# trigger_if = {
+		# 	limit = { is_ai = yes }
+		# 	pam_ai_meaningful_christian_presence_trigger = yes
+		# }
+	}
+
+    parameters = {
+        hostility_override_special_doctrine_is_unionist_faith = 1
+        opinion_of_unionist_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        unionist_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { diligent }
+        sins = { lazy }
+    }
+}

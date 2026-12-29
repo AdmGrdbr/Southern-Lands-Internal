@@ -1,0 +1,1260 @@
+##### e_centralia #####
+	#k_northern_saltflats
+		##d_arabana
+			###c_anna_creek
+
+			4554 = {		# b_the_neales
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			4555 = {		# b_beresford
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			4778 = {		# b_boorthanna
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			4784 = {		# b_anna_creek
+				culture = eyrese
+				rite = ghanziyya
+				holding = tribal_holding
+			}
+
+			###c_coober_pedy
+
+			4782 = {		# b_coober_pedy
+				culture = centralian
+				rite = lapidarian
+				holding = tribal_holding
+				1915.1.1 = {
+					special_building_slot = coober_pedy_mine_01
+				}
+			}
+			4783 = {		# b_nilpinna
+				culture = centralian
+				rite = lapidarian
+				holding = none
+			}
+			4785 = {		# b_cadibarrawirracanna
+				culture = centralian
+				rite = lapidarian
+				holding = none
+			}
+			4796 = {		# b_mcdouall_peak
+				culture = centralian
+				rite = lapidarian
+				holding = none
+			}
+			4797 = {		# b_phillipson
+				culture = centralian
+				rite = lapidarian
+				holding = none
+			}
+
+			###c_north_wangganguru
+
+			3944 = {		# b_goyders_lagoon
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			3946 = {		# b_mundy
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			4545 = {		# b_adria_downs
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			4548 = {		# b_poolowanna_north
+				culture = eyrese
+				rite = ghanziyya
+				holding = tribal_holding
+			}
+
+			###c_oodnadatta
+
+			4549 = {		# b_oodnadatta
+				culture = eyrese
+				rite = ghanziyya
+				holding = tribal_holding
+			}
+			4552 = {		# b_allandale
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			4777 = {		# b_minyalcooroo
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+
+			###c_south_wangganguru
+
+			4546 = {		# b_macumba_mouth
+				culture = eyrese
+				rite = ghanziyya
+				holding = tribal_holding
+			}
+			4547 = {		# b_poolowanna_south
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			4551 = {		# b_ayera
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			4553 = {		# b_peake
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+
+		##d_dhirari
+			###c_dieri
+
+			3947 = {		# b_poonarunna
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			3948 = {		# b_cowarie
+				culture = eyrese
+				rite = ghanziyya
+				holding = tribal_holding
+			}
+			3949 = {		# b_killalpaninna
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			3952 = {		# b_mungarinie
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+
+			###c_north_dhirari
+
+			3545 = {		# b_cooryanna
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			3950 = {		# b_peachawarinna
+				culture = eyrese
+				rite = ghanziyya
+				holding = tribal_holding
+			}
+			3951 = {		# b_tidnacoordaobiana
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+
+			###c_south_dhirari
+
+			3536 = {		# b_mulgaria
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			3537 = {		# b_callanna
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			3538 = {		# b_muloorina
+				culture = eyrese
+				rite = ghanziyya
+				holding = tribal_holding
+			}
+			3539 = {		# b_marree
+				culture = eyrese
+				rite = ghanziyya
+				holding = church_holding
+				1861.3.13 = {
+					special_building = marree_mosque_01
+				}
+				2320.5.22 = {
+					special_building = marree_mosque_02
+				}
+			}
+			3540 = {		# b_wangianria
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+
+		##d_southern_arrernte
+			###c_antakarinja
+
+			4776 = {		# b_arckaringa
+				culture = centralian
+				rite = lapidarian
+				holding = none
+			}
+			4779 = {		# b_sandford
+				culture = centralian
+				rite = lapidarian
+				holding = none
+			}
+			4780 = {		# b_todmorden
+				culture = centralian
+				rite = lapidarian
+				holding = none
+			}
+			4781 = {		# b_marla
+				culture = centralian
+				rite = lapidarian
+				holding = tribal_holding
+			}
+
+			###c_charlotte_waters
+
+			4559 = {		# b_charlotte_waters
+				culture = arrente
+				rite = altyerre
+				holding = tribal_holding
+			}
+			4562 = {		# b_west_eringa
+				culture = arrente
+				rite = altyerre
+				holding = none
+			}
+			4752 = {		# b_angoordina
+				culture = arrente
+				rite = altyerre
+				holding = none
+			}
+			4754 = {		# b_hopetoun_newland
+				culture = arrente
+				rite = altyerre
+				holding = none
+			}
+
+			###c_macumba
+
+			4550 = {		# b_macumba
+				culture = arrente
+				rite = altyerre
+				holding = tribal_holding
+			}
+			# 4557 = {		# b_dalhousie
+			# 	culture = arrente
+			# 	rite = altyerre
+			# 	holding = none
+			# }
+			# 4558 = {		# b_mt_dare
+			# 	culture = arrente
+			# 	rite = altyerre
+			# 	holding = none
+			# }
+			4560 = {		# b_bloods_creek
+				culture = arrente
+				rite = altyerre
+				holding = none
+			}
+			4561 = {		# b_east_eringa
+				culture = arrente
+				rite = altyerre
+				holding = none
+			}
+
+	#k_channel_country
+		##d_barcoo
+			###c_cooper_creek
+
+			4191 = {		# b_stoneleigh
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4192 = {		# b_bulgroo
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4193 = {		# b_wallinderry
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4194 = {		# b_eulbertie
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4195 = {		# b_wombunderry
+				culture = cooper
+				rite = striker
+				holding = tribal_holding
+			}
+
+			###c_hell_hole
+
+			4196 = {		# b_nangwarry
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4197 = {		# b_thunda
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4200 = {		# b_barcoo_junction
+				culture = cooper
+				rite = striker
+				holding = tribal_holding
+			}
+
+			###c_jundah
+
+			4212 = {		# b_fraserburgh
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4213 = {		# b_arno
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4214 = {		# b_yarawa_downs
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4219 = {		# b_notus_park
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4220 = {		# b_jundah
+				culture = cooper
+				rite = striker
+				holding = tribal_holding
+			}
+
+			###c_windorah
+
+			4210 = {		# b_weelban
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4221 = {		# b_carella
+				culture = cooper
+				rite = striker
+				holding = tribal_holding
+			}
+			4222 = {		# b_berrimka
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4227 = {		# b_tonkoro
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+			4228 = {		# b_warbreccan
+				culture = cooper
+				rite = striker
+				holding = none
+			}
+
+			###c_yamma_yamma
+
+			3998 = {		# b_saggitary
+				culture = cooper
+				rite = min_min
+				holding = none
+			}
+			4209 = {		# b_ellenburnie
+				culture = cooper
+				rite = min_min
+				holding = tribal_holding
+			}
+			4211 = {		# b_canterbury
+				culture = cooper
+				rite = min_min
+				holding = none
+			}
+
+		##d_boulia
+			###c_boulia
+
+			4234 = {		# b_boulia
+				culture = artesian
+				rite = min_min
+				holding = tribal_holding
+			}
+			4235 = {		# b_goodwood
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			4236 = {		# b_warenda
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+
+			###c_middleton
+
+			4238 = {		# b_hyderabad
+				culture = artesian
+				rite = striker
+				holding = none
+			}
+			4239 = {		# b_caulfield_qld
+				culture = artesian
+				rite = striker
+				holding = none
+			}
+			4240 = {		# b_bexhill
+				culture = artesian
+				rite = striker
+				holding = none
+			}
+			4241 = {		# b_cork
+				culture = artesian
+				rite = striker
+				holding = none
+			}
+			4245 = {		# b_adell
+				culture = artesian
+				rite = striker
+				holding = none
+			}
+			4247 = {		# b_middleton
+				culture = artesian
+				rite = striker
+				holding = tribal_holding
+			}
+
+			###c_warburton_qld
+
+			4237 = {		# b_lucknow
+				culture = artesian
+				rite = striker
+				holding = none
+			}
+			4246 = {		# b_warburton_qld
+				culture = artesian
+				rite = striker
+				holding = tribal_holding
+			}
+			4409 = {		# b_mount_merlin
+				culture = artesian
+				rite = striker
+				holding = none
+			}
+			4412 = {		# b_clarendon
+				culture = artesian
+				rite = striker
+				holding = none
+			}
+			4413 = {		# b_hillingdon
+				culture = artesian
+				rite = striker
+				holding = none
+			}
+
+		##d_diamantina
+			###c_bedourie
+
+			4203 = {		# b_cooyeana
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			4204 = {		# b_bedourie_qld
+				culture = artesian
+				rite = min_min
+				holding = tribal_holding
+			}
+			4206 = {		# b_lake_machattie
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			4231 = {		# b_bittoorong
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			4233 = {		# b_marion_downs
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+
+			###c_birdsville
+			3942 = {		# b_birdsville
+				culture = eyrese
+				rite = ghanziyya
+				holding = nomad_holding
+			}
+			1 = {		# b_annandale
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			3943 = {		# b_alton_downs_sa
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			3945 = {		# b_clifton_hills
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			4201 = {		# b_glengyle
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+			4202 = {		# b_baigombo
+				culture = eyrese
+				rite = ghanziyya
+				holding = none
+			}
+
+			###c_diamantina_lakes
+
+			4224 = {		# b_coorabulka
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			4225 = {		# b_davenport_downs
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			4226 = {		# b_diamantina_lakes
+				culture = artesian
+				rite = min_min
+				holding = tribal_holding
+			}
+			4232 = {		# b_springvale_qld
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+
+			###c_farrars_creek
+
+			4205 = {		# b_durri
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			# 4207 = {		# b_haddon
+			# 	culture = artesian
+			# 	rite = min_min
+			# 	holding = none
+			# }
+			4208 = {		# b_monkira
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			4223 = {		# b_farrar
+				culture = artesian
+				rite = min_min
+				holding = tribal_holding
+			}
+
+	#k_red_centre
+		##d_alyawarra
+			###c_alyawarre
+
+			4762 = {		# b_huckitta
+				culture = alyawarre
+				rite = altjira
+				holding = none
+			}
+			4763 = {		# b_delny
+				culture = alyawarre
+				rite = altjira
+				holding = none
+			}
+			4773 = {		# b_arthur_creek
+				culture = alyawarre
+				rite = altjira
+				holding = none
+			}
+			4775 = {		# b_alyawarre
+				culture = alyawarre
+				rite = altjira
+				holding = tribal_holding
+			}
+
+			###c_kaytej
+
+			4758 = {		# b_barrow_creek
+				culture = alyawarre
+				rite = altjira
+				holding = tribal_holding
+			}
+			4764 = {		# b_woodgreen
+				culture = alyawarre
+				rite = altjira
+				holding = none
+			}
+			4766 = {		# b_singleton_nt
+				culture = alyawarre
+				rite = altjira
+				holding = none
+			}
+			4774 = {		# b_kaytej
+				culture = alyawarre
+				rite = altjira
+				holding = none
+			}
+
+			###c_ti_tree
+
+			4759 = {		# b_ti_tree
+				culture = anmatyerr
+				rite = altjira
+				holding = tribal_holding
+			}
+			4760 = {		# b_stirling
+				culture = anmatyerr
+				rite = altjira
+				holding = none
+			}
+			4761 = {		# b_ryan_well
+				culture = anmatyerr
+				rite = altjira
+				holding = none
+				2005.1.1 = {
+					special_building = big_anmatjere
+				}
+			}
+			4765 = {		# b_bushy_park
+				culture = anmatyerr
+				rite = altjira
+				holding = none
+			}
+
+		##d_central_arrernte
+			###c_alice_springs
+
+			4740 = {		# b_alice_springs
+				culture = centralian
+				rite = anzus
+				holding = castle_holding
+			}
+			4743 = {		# b_burtwell
+				culture = centralian
+				rite = anzus
+				holding = none
+			}
+			4744 = {		# b_burt_plain
+				culture = centralian
+				rite = anzus
+				holding = none
+			}
+			4745 = {		# b_waterhouse
+				culture = centralian
+				rite = anzus
+				holding = none
+			}
+			4746 = {		# b_hermannsburg
+				culture = centralian
+				rite = anzus
+				holding = none
+			}
+
+			###c_hart
+
+			4741 = {		# b_loves_creek
+				culture = arrente
+				rite = altyerre
+				holding = none
+			}
+			4742 = {		# b_ambalindum
+				culture = arrente
+				rite = altyerre
+				holding = none
+			}
+			4755 = {		# b_plenty
+				culture = arrente
+				rite = altyerre
+				holding = tribal_holding
+			}
+			4756 = {		# b_turret_range
+				culture = arrente
+				rite = altyerre
+				holding = none
+			}
+			4757 = {		# b_the_soakages
+				culture = arrente
+				rite = altyerre
+				holding = none
+			}
+
+			###c_santa_teresa
+
+			4747 = {		# b_henbury
+				culture = arrente
+				rite = altjira
+				holding = none
+			}
+			4748 = {		# b_hugh_river
+				culture = arrente
+				rite = altjira
+				holding = none
+			}
+			4749 = {		# b_urramunna
+				culture = arrente
+				rite = altjira
+				holding = castle_holding
+			}
+			4750 = {		# b_idracowra
+				culture = arrente
+				rite = altjira
+				holding = none
+			}
+			4751 = {		# b_maryvale
+				culture = arrente
+				rite = altjira
+				holding = none
+			}
+
+		##d_wanggamala
+			###c_andegerebenha
+
+			4532 = {		# b_wolga
+				culture = alyawarre
+				rite = altyerre
+				holding = none
+			}
+			4533 = {		# b_pituri
+				culture = alyawarre
+				rite = altyerre
+				holding = none
+			}
+			4536 = {		# b_cravens_peak
+				culture = alyawarre
+				rite = altyerre
+				holding = none
+			}
+			4537 = {		# b_malvina
+				culture = alyawarre
+				rite = altyerre
+				holding = tribal_holding
+			}
+			4564 = {		# b_dickens_downs
+				culture = alyawarre
+				rite = altyerre
+				holding = none
+			}
+			4565 = {		# b_manners_creek
+				culture = alyawarre
+				rite = altyerre
+				holding = none
+			}
+
+			###c_sturt
+
+			4538 = {		# b_amaru
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			4539 = {		# b_longchamps
+				culture = artesian
+				rite = min_min
+				holding = tribal_holding
+			}
+			4540 = {		# b_sandringham
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			4541 = {		# b_terebari
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			4542 = {		# b_mulligan
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+
+			###c_toko
+
+			4528 = {		# b_alderley
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			4529 = {		# b_herbert_downs
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			4530 = {		# b_mungerebar
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+			4534 = {		# b_north_glenormiston
+				culture = artesian
+				rite = min_min
+				holding = tribal_holding
+			}
+			4535 = {		# b_south_glenormiston
+				culture = artesian
+				rite = min_min
+				holding = none
+			}
+
+	#k_the_deserts
+		##d_luritja
+			###c_amadeus
+
+			4826 = {		# b_eastern_amadeus
+				culture = luritja
+				rite = tingarri
+				holding = tribal_holding
+			}
+			4827 = {		# b_western_amadeus
+				culture = luritja
+				rite = tingarri
+				holding = none
+			}
+			4830 = {		# b_worrill
+				culture = luritja
+				rite = tingarri
+				holding = none
+			}
+
+			###c_erldunda
+
+			4833 = {		# b_erldunda
+				culture = luritja
+				rite = altyerre
+				holding = tribal_holding
+			}
+			4834 = {		# b_ebenezer
+				culture = luritja
+				rite = altyerre
+				holding = none
+			}
+			4839 = {		# b_yunyarinyi
+				culture = luritja
+				rite = altyerre
+				holding = none
+			}
+			4840 = {		# b_de_rose_hill
+				culture = luritja
+				rite = altyerre
+				holding = none
+			}
+
+			###c_imanpa
+
+			4829 = {		# b_levi
+				culture = luritja
+				rite = tingarri
+				holding = none
+			}
+			4835 = {		# b_ghan
+				culture = luritja
+				rite = tingarri
+				holding = none
+			}
+			4836 = {		# b_imanpa
+				culture = luritja
+				rite = tingarri
+				holding = tribal_holding
+			}
+
+			###c_papunya
+
+			4828 = {		# b_tempe_downs
+				culture = luritja
+				rite = tingarri
+				holding = none
+			}
+			4831 = {		# b_glen_helen
+				culture = luritja
+				rite = tingarri
+				holding = none
+			}
+			4832 = {		# b_solitary
+				culture = luritja
+				rite = tingarri
+				holding = tribal_holding
+			}
+
+		##d_gibson_desert
+
+			#c_mangkili
+
+			8 = {
+				culture = nana
+				rite = tjukurpa
+				holding = tribal_holding
+			}
+
+			381 = {
+				culture = nana
+				rite = tjukurpa
+				holding = none
+			}
+
+			543 = {
+				culture = nana
+				rite = tjukurpa
+				holding = none
+			}
+
+			#birrililburu
+
+			550 = {
+				culture = martu
+				rite = tjukurpa
+				holding = none
+			}
+
+			551 = {
+				culture = martu
+				rite = tjukurpa
+				holding = tribal_holding
+			}
+
+			553 = {
+				culture = martu
+				rite = tjukurpa
+				holding = none
+			}
+
+			556 = {
+				culture = martu
+				rite = tjukurpa
+				holding = none
+			}
+
+			#gibson_reserve
+
+			3 = {
+				culture = tjarra
+				rite = tjukurpa
+				holding = tribal_holding
+			}
+
+			558 = {
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+
+			560 = {
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+
+			#c_burnside
+
+			548 = {
+				culture = martu
+				rite = tjukurpa
+				holding = none
+			}
+
+			549 = {
+				culture = martu
+				rite = tjukurpa
+				holding = tribal_holding
+			}
+
+		##d_ngaatjatjarra
+			###c_kanpa
+
+			5398 = {		# b_kanpa
+				culture = tjarra
+				rite = tjukurpa
+				holding = tribal_holding
+			}
+			5399 = {		# b_tjirrlari
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+			5410 = {		# b_tjukayirla
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+
+			###c_papulankutja
+
+			5405 = {		# b_papulankutja
+				culture = tjarra
+				rite = tjukurpa
+				holding = tribal_holding
+			}
+			5406 = {		# b_irrunytju
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+
+			###c_patjarr
+
+			5401 = {		# b_patjarr
+				culture = pintupi
+				rite = tingarri
+				holding = tribal_holding
+			}
+			5407 = {		# b_warakurna
+				culture = pintupi
+				rite = tingarri
+				holding = none
+			}
+			5408 = {		# b_kiwirrkurra
+				culture = pintupi
+				rite = tingarri
+				holding = none
+			}
+			5409 = {		# b_ngatatjara
+				culture = pintupi
+				rite = tingarri
+				holding = none
+			}
+
+			###c_warburton_wa
+
+			5400 = {		# b_warburton_wa
+				culture = tjarra
+				rite = tjukurpa
+				holding = tribal_holding
+			}
+			5402 = {		# b_gunbarrel
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+			5403 = {		# b_wanarn
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+			5404 = {		# b_mantamaru
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+
+		##d_pitjantjatjara
+			###c_amata
+
+			4837 = {		# b_amata
+				culture = tjarra
+				rite = tjukurpa
+				holding = tribal_holding
+			}
+			4838 = {		# b_pukatja
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+			4841 = {		# b_umuwa
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+			4895 = {		# b_lungleys_gully
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+
+			###c_fregon
+
+			4842 = {		# b_mimili
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+			4843 = {		# b_kaltjiti
+				culture = tjarra
+				rite = tjukurpa
+				holding = tribal_holding
+			}
+			4844 = {		# b_mintabie
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+
+			###c_mutitjulu
+
+			4824 = {		# b_mutitjulu
+				culture = tjarra
+				rite = tjukurpa
+				holding = tribal_holding
+				1.1.1 = {
+					special_building = uluru
+				}
+			}
+			4825 = {		# b_yulara
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+			4896 = {		# b_benda_hill
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+			4897 = {		# b_olia_chain
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+			4898 = {		# b_etundo
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+			4899 = {		# b_kulipurra
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+
+		##d_western_desert
+			###c_kaltukatjara
+
+			4886 = {		# b_kaltukatjara
+				culture = pintupi
+				rite = tjukurpa
+				holding = tribal_holding
+			}
+			4887 = {		# b_neale
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+			4888 = {		# b_davenport
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+			4890 = {		# b_unapproachable
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+			4892 = {		# b_east_hopkins
+				culture = tjarra
+				rite = tjukurpa
+				holding = none
+			}
+
+			###c_kintore
+
+			4885 = {		# b_petermann
+				culture = pintupi
+				rite = tingarri
+				holding = none
+			}
+			4889 = {		# b_kintore
+				culture = pintupi
+				rite = tingarri
+				holding = tribal_holding
+			}
+			4891 = {		# b_ilbilba
+				culture = pintupi
+				rite = tingarri
+				holding = none
+			}
+			4900 = {		# b_east_mackay
+				culture = pintupi
+				rite = tingarri
+				holding = none
+			}
+
+			###c_nyirripi
+
+			4881 = {		# b_nyirripi
+				culture = warlpiri
+				rite = tingarri
+				holding = nomad_holding
+			}
+			4882 = {		# b_yuendumu
+				culture = warlpiri
+				rite = tingarri
+				holding = none
+			}
+			4884 = {		# b_mount_liebig
+				culture = warlpiri
+				rite = tingarri
+				holding = none
+			}
+			4901 = {		# b_farewell
+				culture = warlpiri
+				rite = tingarri
+				holding = none
+			}
+
+			###c_willowra
+
+			4875 = {		# b_willowra
+				culture = anmatyerr
+				rite = altyerre
+				holding = tribal_holding
+			}
+			4876 = {		# b_conistan
+				culture = anmatyerr
+				rite = altyerre
+				holding = none
+			}
+			4877 = {		# b_treachery
+				culture = anmatyerr
+				rite = altyerre
+				holding = none
+			}
+			4878 = {		# b_napperby
+				culture = anmatyerr
+				rite = altyerre
+				holding = none
+			}
+			4879 = {		# b_pine_hann
+				culture = anmatyerr
+				rite = altyerre
+				holding = none
+			}
+			4880 = {		# b_gidgea
+				culture = anmatyerr
+				rite = altyerre
+				holding = none
+			}
+			4883 = {		# b_lewis
+				culture = anmatyerr
+				rite = altyerre
+				holding = none
+			}
+

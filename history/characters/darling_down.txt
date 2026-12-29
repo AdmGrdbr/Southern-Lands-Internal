@@ -1,0 +1,209 @@
+﻿# Baskin Dynasty
+basin0 = {
+    name = "Murray"
+    rite = bush_brotherhood
+    culture = darling
+    dynasty = basin
+    2542.1.1 = { birth = yes }
+    2618.1.1 = { death = yes }
+}
+basin1 = {
+    name = "James"
+    rite = bush_brotherhood
+    culture = darling
+    dynasty = basin
+    2578.1.1 = { birth = yes }
+    2640.1.1 = { death = yes }
+}
+basin2 = {
+    name = "Jackson"
+    rite = bush_brotherhood
+    culture = darling
+    dynasty = basin
+    father = basin1
+    2596.1.1 = { birth = yes }
+    2655.1.1 = { death = yes }
+}
+
+balonne0 = { #k_balonne
+    name = "Isabel"
+    rite = bush_brotherhood
+    culture = darling
+    dynasty_house = eulo_gray
+	
+	female = yes
+	
+    #mother = alexandra_lover_hester
+    2633.1.1 = { 
+		birth = yes
+		add_unpressed_claim = title:e_capricornia
+	}
+}
+balonne_e0 = {
+    name = "Grant"
+    culture = darling
+	rite = bush_brotherhood
+    mother = balonne0
+    dynasty_house = eulo_gray
+    2649.1.1 = {
+        birth = yes
+    }
+}
+balonne_w0 = {
+    name = "George"
+    culture = darling
+	rite = bush_brotherhood
+    mother = balonne0
+    dynasty_house = eulo_gray
+    2649.1.1 = {
+        birth = yes
+    }
+}
+
+maranoa0 = { #k_maranoa
+    name = "Jackson"
+    rite = bush_brotherhood
+    culture = darling
+    dynasty = basin
+    father = basin2
+    2625.1.1 = { birth = yes }
+    2675.1.1 = { death = yes }
+
+}
+
+darling0 = { #k_darling_downs
+    name = "James"
+    rite = salvationist
+    culture = darling
+    dynasty_house = mainside
+    2612.1.1 = { birth = yes }
+}
+
+darling1A = {
+    name = "Mitchell"
+    rite = salvationist
+    culture = darling
+    dynasty_house = mainside
+    father = darling0
+    2630.1.1 = { birth = yes }
+}
+darling1B = {
+    name = "James"
+    rite = salvationist
+    culture = darling
+    dynasty_house = mainside
+    father = darling0
+    2635.1.1 = { birth = yes }
+}
+darling1C = {
+    name = "Murray"
+    rite = oxleyite
+    culture = darling
+    dynasty_house = mainside
+    father = darling0
+    2639.1.1 = { birth = yes }
+}
+
+border0 = {
+    name = "Jamie"
+    dynasty_house = border
+    female = yes
+    rite = salvationist
+    culture = darling
+    father = basin2
+    2650.1.1 = { birth = yes }
+}
+
+western0 = {
+    name = "Murralina"
+    rite = bush_brotherhood
+    culture = darling
+    dynasty_house = eulo_gray
+
+	female = yes
+	
+	trait = education_martial_3
+	
+	trait = arbitrary
+	trait = cynical 
+	trait = patient
+
+	
+    #mother = alexandra_lover_hester
+    2633.6.10 = { 
+		birth = yes
+		#add_unpressed_claim = title:e_capricornia
+	}
+}
+
+western1 = {
+    name = "Wester"
+    rite = bush_brotherhood
+    culture = darling
+    dynasty_house = eulo_gray
+	mother = western0
+    2662.4.11 = { birth = yes }
+}
+
+chincilla0 = {
+    name = "Ramsey"
+    rite = bush_brotherhood
+    culture = darling
+    dynasty = duhig
+
+    2662.4.11 = { birth = yes }
+}
+
+dawson0 = {
+    name = "Samuel"
+    dynasty = boggomoss
+    rite = bush_brotherhood
+    culture = fitzroyne
+    2650.1.1 = { birth = yes }
+}
+taroom0 = {
+    name = "Owen"
+    dynasty = boggomoss
+    rite = bush_brotherhood
+    culture = fitzroyne
+    2650.1.1 = { birth = yes }
+}
+
+moonie0 = {
+    name = "Lincoln"
+    dynasty = oyler
+    rite = bush_brotherhood
+    culture = darling
+    2650.1.1 = { birth = yes }
+}
+
+murweh0 = {
+    name = "Hudson"
+    dynasty = wragg
+    rite = hooner
+    culture = darling
+    2650.1.1 = { birth = yes }
+}
+warrilla0 = {
+    name = "Edward"
+    dynasty = cobblegum
+    rite = bush_brotherhood
+    culture = darling
+    2650.1.1 = { birth = yes }
+}
+
+paroo0 = {
+    name = "Slim"
+    dynasty = fella
+    rite = bush_brotherhood
+    culture = mulga
+    2644.11.21 = { birth = yes }
+}
+
+cowper0 = {
+    name = "Percy"
+    dynasty = parkes
+    rite = drover
+    culture = darling
+    2637.2.17 = { birth = yes }
+}

@@ -1,0 +1,1221 @@
+﻿# #####################
+# # ADMINISTRATIVE LAWS
+# #####################
+
+# @admin_law_cooldown_value = 5
+# @term_limit_cooldown_years = 50
+
+# election_span = {
+# 	default = election_span_1
+# 	cumulative = yes
+# 	flag = admin_law
+# 	flag = election_law
+	
+# 	election_span_0 = {
+# 		modifier = {
+# 			vassal_opinion = 15
+# 		}
+# 		flag = uses_election_span
+# 		#flag = can_change_succession_laws
+		
+# 		flag = has_election_span_0
+		
+# 		can_keep = {
+# 			government_has_flag = government_is_high_republic
+# 			trigger_if = {
+# 				limit = {
+# 					is_independent_ruler = no
+# 				}
+# 				top_liege = { has_realm_law = election_span_0 }
+# 			}
+# 		}
+		
+# 		can_pass = {
+# 			trigger_if = {
+# 				limit = {
+# 					is_independent_ruler = no
+# 					top_liege = { has_realm_law = election_span_0 }
+# 				}
+# 				always = no
+# 			}
+# 			trigger_if = {
+# 				limit = { 
+# 					is_independent_ruler = yes
+# 				}
+# 				custom_description = {
+# 					subject = root
+# 					text = "has_term_limit_cooldown"
+# 					NAND = {
+# 						has_variable = term_limit_cooldown
+# 						#NOT = {
+# 						#	culture = { has_innovation = innovation_all_things }
+# 						#}
+# 					}
+# 				}
+# 			}
+# 			trigger_if = {
+# 				limit = { 
+# 					is_independent_ruler = yes
+# 				}
+# 				custom_description = {
+# 					text = "no_powerful_vassal_with_negative_opinion_elective"
+# 					NOT = {
+# 						any_vassal = {
+# 							is_powerful_vassal = yes
+# 							opposes_elective_term_law_change_trigger = yes
+# 						}
+# 					}
+# 				}
+# 			}
+# 		}
+
+# 		pass_cost = {
+# 			influence = 100
+# 		}
+
+# 		on_pass = {
+# 			# Remove modifiers.
+# 			remove_law_related_modifiers_effect = yes
+# 			set_variable = {
+# 				name = term_limit_cooldown
+# 				years = @term_limit_cooldown_years
+# 			}
+
+# 			set_variable = {
+# 				name = election_date_year
+# 				value = var:last_election_date_year
+# 			}
+# 			change_variable = {
+# 				name = election_date_year
+# 				add = 5
+# 			}
+
+# 		}
+		
+# 		ai_will_do = {
+# 			value = 0
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = populism_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = 5
+# 			}
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = plutocracy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = theodemocracy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = technocracy_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = 1
+# 			}
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = oligarchy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = stratocracy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = kleptocracy_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = -1
+# 			}
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = paternalism_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = -5
+# 			}
+# 		}
+	
+# 	}
+# 	election_span_1 = {
+# 		modifier = {
+# 			vassal_opinion = -15
+# 		}
+# 		flag = uses_election_span
+# 		#flag = can_change_succession_laws
+		
+# 		flag = has_election_span_1
+		
+# 		can_keep = {
+# 			government_has_flag = government_is_high_republic
+# 			trigger_if = {
+# 				limit = {
+# 					is_independent_ruler = no
+# 				}
+# 				top_liege = { has_realm_law = election_span_1 }
+# 			}
+# 		}
+		
+# 		can_pass = {
+# 			trigger_if = {
+# 				limit = {
+# 					is_independent_ruler = no
+# 					top_liege = { has_realm_law = election_span_1 }
+# 				}
+# 				always = no
+# 			}
+# 			trigger_if = {
+# 				limit = { 
+# 					is_independent_ruler = yes
+# 				}
+# 				custom_description = {
+# 					subject = root
+# 					text = "has_term_limit_cooldown"
+# 					NAND = {
+# 						has_variable = term_limit_cooldown
+# 						#NOT = {
+# 						#	culture = { has_innovation = innovation_all_things }
+# 						#}
+# 					}
+# 				}
+# 			}
+# 			trigger_if = {
+# 				limit = { 
+# 					is_independent_ruler = yes
+# 				}
+# 				custom_description = {
+# 					text = "no_powerful_vassal_with_negative_opinion_elective"
+# 					NOT = {
+# 						any_vassal = {
+# 							is_powerful_vassal = yes
+# 							opposes_elective_term_law_change_trigger = yes
+# 						}
+# 					}
+# 				}
+# 			}
+# 		}
+
+# 		pass_cost = {
+# 			influence = 250
+# 		}
+
+# 		on_pass = {
+# 			# Remove modifiers.
+# 			remove_law_related_modifiers_effect = yes
+# 			set_variable = {
+# 				name = term_limit_cooldown
+# 				years = @term_limit_cooldown_years
+# 			}
+		
+# 			set_variable = {
+# 				name = election_date_year
+# 				value = var:last_election_date_year
+# 			}
+# 			change_variable = {
+# 				name = election_date_year
+# 				add = 10
+# 			}
+			
+# 		}
+# 		ai_will_do = {
+# 			value = 0
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = populism_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = -1
+# 			}
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = plutocracy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = theodemocracy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = technocracy_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = 5
+# 			}
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = oligarchy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = stratocracy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = kleptocracy_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = 1
+# 			}
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = paternalism_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = -5
+# 			}
+# 			if = {
+# 				limit = {
+# 					ai_has_cautious_personality = yes
+# 				}
+# 				add = 5
+# 			}
+			
+# 		}
+	
+# 	}
+# 	election_span_2 = {
+# 		modifier = {
+# 			vassal_opinion = -15
+# 		}
+# 		flag = uses_election_span
+# 		#flag = can_change_succession_laws
+		
+# 		flag = has_election_span_2
+		
+# 		can_keep = {
+# 			government_has_flag = government_is_high_republic
+# 			trigger_if = {
+# 				limit = {
+# 					is_independent_ruler = no
+# 				}
+# 				top_liege = { has_realm_law = election_span_2 }
+# 			}
+# 		}
+		
+# 		can_pass = {
+# 			trigger_if = {
+# 				limit = {
+# 					is_independent_ruler = no
+# 					top_liege = { has_realm_law = election_span_2 }
+# 				}
+# 				always = no
+# 			}
+# 			trigger_if = {
+# 				limit = { 
+# 					is_independent_ruler = yes
+# 				}
+# 				custom_description = {
+# 					subject = root
+# 					text = "has_term_limit_cooldown"
+# 					NAND = {
+# 						has_variable = term_limit_cooldown
+# 						#NOT = {
+# 						#	culture = { has_innovation = innovation_all_things }
+# 						#}
+# 					}
+# 				}
+# 			}
+# 			trigger_if = {
+# 				limit = { 
+# 					is_independent_ruler = yes
+# 				}
+# 				custom_description = {
+# 					text = "no_powerful_vassal_with_negative_opinion_elective"
+# 					NOT = {
+# 						any_vassal = {
+# 							is_powerful_vassal = yes
+# 							opposes_elective_term_law_change_trigger = yes
+# 						}
+# 					}
+# 				}
+# 			}
+			
+# 			trigger_if = {
+# 				limit = { 
+# 					is_independent_ruler = yes
+# 					has_realm_law = executive_authority_1
+# 				}
+# 			}
+# 		}
+
+# 		pass_cost = {
+# 			influence = 500
+# 		}
+
+# 		on_pass = {
+# 			# Remove modifiers.
+# 			remove_law_related_modifiers_effect = yes
+# 			set_variable = {
+# 				name = term_limit_cooldown
+# 				years = @term_limit_cooldown_years
+# 			}
+
+# 			set_variable = {
+# 				name = election_date_year
+# 				value = var:last_election_date_year
+# 			}
+# 			change_variable = {
+# 				name = election_date_year
+# 				add = 20
+# 			}
+
+# 		}
+		
+# 		ai_will_do = {
+# 			value = 1
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = populism_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = -5
+# 			}
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = plutocracy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = theodemocracy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = technocracy_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = 1
+# 			}
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = oligarchy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = stratocracy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = kleptocracy_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = 5
+# 			}
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = paternalism_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = -1
+# 			}
+# 			if = {
+# 				limit = {
+# 					ai_has_economical_boom_personality = yes
+# 				}
+# 				add = 5
+# 			}
+# 		}
+# 	}
+# 	election_span_3 = {
+# 		modifier = {
+# 			vassal_opinion = -15
+# 		}
+# 		flag = uses_election_span
+# 		#flag = can_change_succession_laws
+		
+# 		flag = has_election_span_3
+		
+# 		can_keep = {
+# 			government_has_flag = government_is_high_republic
+# 			trigger_if = {
+# 				limit = {
+# 					is_independent_ruler = no
+# 				}
+# 				top_liege = { has_realm_law = election_span_3 }
+# 			}
+# 		}
+		
+# 		can_pass = {
+# 			trigger_if = {
+# 				limit = {
+# 					is_independent_ruler = no
+# 					top_liege = { has_realm_law = election_span_3 }
+# 				}
+# 				always = no
+# 			}
+# 			trigger_if = {
+# 				limit = { 
+# 					is_independent_ruler = yes
+# 				}
+# 				custom_description = {
+# 					subject = root
+# 					text = "has_term_limit_cooldown"
+# 					NAND = {
+# 						has_variable = term_limit_cooldown
+# 						#NOT = {
+# 						#	culture = { has_innovation = innovation_all_things }
+# 						#}
+# 					}
+# 				}
+# 			}
+# 			trigger_if = {
+# 				limit = { 
+# 					is_independent_ruler = yes
+# 				}
+# 				custom_description = {
+# 					text = "no_powerful_vassal_with_negative_opinion_elective"
+# 					NOT = {
+# 						any_vassal = {
+# 							is_powerful_vassal = yes
+# 							opposes_elective_term_law_change_trigger = yes
+# 						}
+# 					}
+# 				}
+# 			}
+			
+# 			trigger_if = {
+# 				limit = { 
+# 					is_independent_ruler = yes
+# 					has_realm_law = executive_authority_3
+# 				}
+# 			}
+# 		}
+
+# 		pass_cost = {
+# 			influence = 1000
+# 		}
+
+# 		on_pass = {
+# 			# Remove modifiers.
+# 			remove_law_related_modifiers_effect = yes
+# 			set_variable = {
+# 				name = term_limit_cooldown
+# 				years = @term_limit_cooldown_years
+# 			}
+# 		}
+		
+# 		ai_will_do = {
+# 			value = 0
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = populism_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = -5
+# 			}
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = plutocracy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = theodemocracy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = technocracy_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = -1
+# 			}
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = oligarchy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = stratocracy_succession_law
+# 						}
+# 						primary_title = {
+# 							has_title_law_flag = kleptocracy_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = 1
+# 			}
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						primary_title = {
+# 							has_title_law_flag = paternalism_succession_law
+# 						}
+# 					}	
+# 				}
+# 				add = 5
+# 			}
+# 			if = {
+# 				limit = {
+# 					OR = {
+# 						ai_has_warlike_personality = yes
+# 						ai_has_conqueror_personality = yes
+# 					}
+# 				}
+# 				add = 2
+# 			}
+# 		}
+# 	}
+	
+# }
+
+# # succession_election_laws = {
+# # 	flag = succession_election_laws
+# # 	flag = succession_order_laws
+# # 	#High Republics
+# # 	oligarchy_succession_election_law = {
+# # 		can_keep = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		can_have = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		can_pass = {
+# # 			can_change_succession_law_trigger = yes
+# # 		}
+# # 		should_start_with = {
+# # 			government_has_flag = government_is_high_republic
+			
+# # 			trigger_if = {
+# # 				limit = {
+# # 					is_independent_ruler = no
+# # 					liege = {
+# # 						government_has_flag = government_is_high_republic
+# # 					}
+# # 				}
+# # 				liege = {
+# # 					has_realm_law_flag = oligarchy_elective_succession_law
+# # 				}
+# # 			}
+# # 			trigger_else = {
+# # 				NOR = {
+# # 					historical_succession_access_plutocracy_succession_law_trigger = yes
+# # 					historical_succession_access_populism_succession_law_trigger = yes
+# # 					historical_succession_access_stratocracy_succession_law_trigger = yes
+# # 					historical_succession_access_theodemocracy_succession_law_trigger = yes
+# # 					historical_succession_access_technocracy_succession_law_trigger = yes
+# # 					historical_succession_access_kleptocracy_succession_law_trigger = yes
+# # 				}
+# # 			}
+
+# # 		}
+# # 		on_pass = {
+# # 			every_held_title = {
+# # 				limit = {
+# # 					OR = {
+# # 						has_title_law_flag = republican_succession_law
+# # 						this = prev.primary_title
+# # 					}
+# # 					prev = {
+# # 						OR = {
+# # 							is_independent_ruler = yes
+# # 							liege ?= {
+# # 								NOT = {
+# # 									government_has_flag = government_is_high_republic
+# # 								}
+# # 							}
+# # 						}
+# # 					}
+# # 				}
+# # 				add_title_law = oligarchy_elective_succession_law
+# # 			}
+# # 		}
+# # 		flag = elective_succession_law
+# # 		flag = oligarchy_elective_succession_law
+		
+# # 		flag = standard_elective_succesion_law
+# # 		title_allegiance_opinion = 10
+# # 		revoke_cost = {
+# # 			prestige = 100000
+# # 		}
+# # 		pass_cost = {
+# # 			prestige = change_succession_law_prestige_cost
+# # 		}
+
+# # 		potential = {
+# # 			government_has_flag = government_is_high_republic
+# # 		}
+# # 		ai_will_do = {
+# # 			if = {
+# # 				limit = {
+# # 					OR = {
+# # 						NOT = {
+# # 							primary_heir.dynasty = this.dynasty
+# # 						}
+# # 					}
+# # 					ai_boldness >= medium_positive_boldness
+# # 				}
+# # 				value = 10
+# # 			}
+# # 		}
+		
+# # 	}
+# # 	populism_succession_election_law = {
+# # 		can_keep = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		can_have = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		should_start_with = {
+# # 			government_has_flag = government_is_high_republic
+			
+# # 			trigger_if = {
+# # 				limit = {
+# # 					is_independent_ruler = no
+# # 					liege = {
+# # 						government_has_flag = government_is_high_republic
+# # 					}
+# # 				}
+# # 				liege = {
+# # 					has_realm_law_flag = populism_elective_succession_law
+# # 				}
+# # 			}
+			
+# # 		}
+# # 		can_pass = {
+# # 			can_change_succession_law_trigger = yes
+# # 		}
+# # 		on_pass = {
+# # 			every_held_title = {
+# # 				limit = {
+# # 					OR = {
+# # 						has_title_law_flag = republican_succession_law
+# # 						this = prev.primary_title
+# # 					}
+# # 					prev = {
+# # 						OR = {
+# # 							is_independent_ruler = yes
+# # 							liege ?= {
+# # 								NOT = {
+# # 									government_has_flag = government_is_high_republic
+# # 								}
+# # 							}
+# # 						}
+# # 					}
+# # 				}
+# # 				add_title_law = populism_elective_succession_law
+# # 			}
+# # 		}
+# # 		flag = elective_succession_law
+# # 		flag = populism_elective_succession_law
+		
+# # 		flag = standard_elective_succesion_law
+# # 		title_allegiance_opinion = 10
+# # 		revoke_cost = {
+# # 			prestige = 100000
+# # 		}
+# # 		pass_cost = {
+# # 			prestige = change_succession_law_prestige_cost
+# # 		}
+
+# # 		potential = {
+# # 			government_has_flag = government_is_high_republic
+# # 		}
+		
+# # 		ai_will_do = {
+# # 			if = {
+# # 				limit = {
+# # 					OR = {
+# # 						diplomacy >= high_skill_rating
+# # 						has_education_diplomacy_trigger = yes
+# # 					}
+# # 					ai_boldness >= medium_positive_ai_value
+# # 				}
+# # 				value = 10
+# # 			}
+# # 		}
+# # 	}
+# # 	plutocracy_succession_election_law = {
+# # 		can_keep = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		can_have = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		can_pass = {
+# # 			can_change_succession_law_trigger = yes
+# # 		}
+# # 		should_start_with = {
+# # 			government_has_flag = government_is_high_republic
+# # 			trigger_if = {
+# # 				limit = {
+# # 					is_independent_ruler = no
+# # 					liege = {
+# # 						government_has_flag = government_is_high_republic
+# # 					}
+# # 				}
+# # 				liege = {
+# # 					has_realm_law_flag = plutocracy_elective_succession_law
+# # 				}
+# # 			}
+# # 			trigger_else = {
+# # 				historical_succession_access_plutocracy_succession_law_trigger = yes
+# # 			}
+# # 		}
+# # 		on_pass = {
+# # 			every_held_title = {
+# # 				limit = {
+# # 					OR = {
+# # 						has_title_law_flag = republican_succession_law
+# # 						this = prev.primary_title
+# # 					}
+# # 					prev = {
+# # 						OR = {
+# # 							is_independent_ruler = yes
+# # 							liege ?= {
+# # 								NOT = {
+# # 									government_has_flag = government_is_high_republic
+# # 								}
+# # 							}
+# # 						}
+# # 					}
+# # 				}
+# # 				add_title_law = plutocracy_elective_succession_law
+# # 			}
+# # 		}
+# # 		flag = elective_succession_law
+# # 		flag = plutocracy_elective_succession_law
+# # 		flag = standard_elective_succesion_law
+# # 		title_allegiance_opinion = 10
+# # 		revoke_cost = {
+# # 			prestige = 100000
+# # 		}
+# # 		pass_cost = {
+# # 			prestige = change_succession_law_prestige_cost
+# # 		}
+
+# # 		potential = {
+# # 			government_has_flag = government_is_high_republic
+# # 		}
+		
+# # 		ai_will_do = {
+# # 			if = {
+# # 				limit = {
+# # 					OR = {
+# # 						stewardship >= high_skill_rating
+# # 						has_education_stewardship_trigger = yes
+# # 					}
+# # 				ai_boldness >= medium_positive_ai_value
+# # 				}
+# # 				value = 10
+# # 			}
+# # 		}
+# # 	}
+# # 	paternalism_succession_election_law = {
+# # 		can_keep = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		can_have = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		can_pass = {
+# # 			can_change_succession_law_trigger = yes
+# # 			has_realm_law = crown_authority_3 #todo replace when we create authority for republics
+# # 		}
+# # 		on_pass = {
+# # 			every_held_title = {
+# # 				limit = {
+# # 					OR = {
+# # 						has_title_law_flag = republican_succession_law
+# # 						this = prev.primary_title
+# # 					}
+# # 					prev = {
+# # 						OR = {
+# # 							is_independent_ruler = yes
+# # 							liege ?= {
+# # 								NOT = {
+# # 									government_has_flag = government_is_high_republic
+# # 								}
+# # 							}
+# # 						}
+# # 					}
+# # 				}
+# # 				add_title_law = paternalism_elective_succession_law
+# # 			}
+# # 		}
+# # 		flag = elective_succession_law
+# # 		flag = paternalism_elective_succession_law
+		
+# # 		flag = standard_elective_succesion_law
+# # 		title_allegiance_opinion = -25
+# # 		revoke_cost = {
+# # 			prestige = 100000
+# # 		}
+# # 		pass_cost = {
+# # 			prestige = change_succession_law_prestige_cost
+# # 		}
+
+# # 		potential = {
+# # 			government_has_flag = government_is_high_republic
+# # 		}
+		
+# # 		ai_will_do = {
+# # 			if = {
+# # 				limit = {
+# # 					OR = {
+# # 						NOT = {
+# # 							primary_heir.dynasty = this.dynasty
+# # 						}
+# # 					}
+# # 				ai_boldness >= medium_positive_ai_value
+# # 				}
+# # 				value = 10
+# # 			}
+# # 		}
+# # 	}
+# # 	stratocracy_succession_election_law = {
+# # 		can_keep = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		can_have = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		can_pass = {
+# # 			can_change_succession_law_trigger = yes
+# # 		}
+# # 		should_start_with = {
+# # 			government_has_flag = government_is_high_republic
+# # 			trigger_if = {
+# # 				limit = {
+# # 					is_independent_ruler = no
+# # 					liege = {
+# # 						government_has_flag = government_is_high_republic
+# # 					}
+# # 				}
+# # 				liege = {
+# # 					has_realm_law_flag = stratocracy_elective_succession_law
+# # 				}
+# # 			}
+# # 			trigger_else = {
+# # 				historical_succession_access_stratocracy_succession_law_trigger = yes
+# # 			}
+			
+# # 		}
+# # 		on_pass = {
+# # 			every_held_title = {
+# # 				limit = {
+# # 					OR = {
+# # 						has_title_law_flag = republican_succession_law
+# # 						this = prev.primary_title
+# # 					}
+# # 					prev = {
+# # 						OR = {
+# # 							is_independent_ruler = yes
+# # 							liege ?= {
+# # 								NOT = {
+# # 									government_has_flag = government_is_high_republic
+# # 								}
+# # 							}
+# # 						}
+# # 					}
+# # 				}
+# # 				add_title_law = stratocracy_elective_succession_law
+# # 			}
+# # 		}
+# # 		flag = elective_succession_law
+# # 		flag = stratocracy_elective_succession_law
+		
+# # 		flag = special_elective_succesion_law
+# # 		title_allegiance_opinion = 10
+# # 		revoke_cost = {
+# # 			prestige = 100000
+# # 		}
+# # 		pass_cost = {
+# # 			prestige = change_succession_law_prestige_cost
+# # 		}
+
+# # 		potential = {
+# # 			government_has_flag = government_is_high_republic
+# # 		}
+		
+# # 		ai_will_do = {
+# # 			if = {
+# # 				limit = {
+# # 					OR = {
+# # 						martial >= high_skill_rating
+# # 						has_education_martial_trigger = yes
+# # 					}
+# # 				ai_boldness >= medium_positive_ai_value
+# # 				}
+# # 				value = 10
+# # 			}
+# # 		}
+# # 	}
+# # 	kleptocracy_succession_election_law = {
+# # 		can_keep = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		 can_have = {
+# # 			 government_has_flag = government_is_high_republic
+# # 			 highest_held_title_tier >= tier_duchy
+# # 		 }
+# # 		 can_pass = {
+# # 			 can_change_succession_law_trigger = yes
+# # 		 }
+# # 		should_start_with = {
+# # 			government_has_flag = government_is_high_republic
+# # 			trigger_if = {
+# # 				limit = {
+# # 					is_independent_ruler = no
+# # 					liege = {
+# # 						government_has_flag = government_is_high_republic
+# # 					}
+# # 				}
+# # 				liege = {
+# # 					has_realm_law_flag = kleptocracy_elective_succession_law
+# # 				}
+# # 			}
+# # 			trigger_else = {
+# # 				historical_succession_access_kleptocracy_succession_law_trigger = yes
+# # 			}
+# # 		}
+# # 		 on_pass = {
+# # 			every_held_title = {
+# # 				limit = {
+# # 					OR = {
+# # 						has_title_law_flag = republican_succession_law
+# # 						this = prev.primary_title
+# # 					}
+# # 					prev = {
+# # 						OR = {
+# # 							is_independent_ruler = yes
+# # 							liege ?= {
+# # 								NOT = {
+# # 									government_has_flag = government_is_high_republic
+# # 								}
+# # 							}
+# # 						}
+# # 					}
+# # 				}
+# # 				add_title_law = kleptocracy_elective_succession_law
+# # 			}
+# # 		 }
+# # 		 flag = elective_succession_law
+# # 		 flag = kleptocracy_elective_succession_law
+# # 		 flag = special_elective_succesion_law
+# # 		 title_allegiance_opinion = 10
+# # 		 revoke_cost = {
+# # 			 prestige = 100000
+# # 		 }
+# # 		 pass_cost = {
+# # 			 prestige = change_succession_law_prestige_cost
+# # 		 }
+
+# # 		 potential = {
+# # 			 government_has_flag = government_is_high_republic
+# # 		 }
+		 
+# # 		ai_will_do = {
+# # 			if = {
+# # 				limit = {
+# # 					OR = {
+# # 						intrigue >= high_skill_rating
+# # 						has_education_intrigue_trigger = yes
+# # 					}
+# # 				ai_boldness >= medium_positive_ai_value
+# # 				}
+# # 				value = 10
+# # 			}
+# # 		}
+# # 	}
+# # 	theodemocracy_succession_election_law = {
+# # 		can_keep = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		can_have = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		can_pass = {
+# # 			can_change_succession_law_trigger = yes
+# # 		}
+# # 		should_start_with = {
+# # 			government_has_flag = government_is_high_republic
+# # 			trigger_if = {
+# # 				limit = {
+# # 					is_independent_ruler = no
+# # 					liege = {
+# # 						government_has_flag = government_is_high_republic
+# # 					}
+# # 				}
+# # 				liege = {
+# # 					has_realm_law_flag = theodemocracy_elective_succession_law
+# # 				}
+# # 			}
+# # 			trigger_else = {
+# # 				historical_succession_access_theodemocracy_succession_law_trigger = yes
+# # 			}			
+# # 		}
+# # 		on_pass = {
+# # 			every_held_title = {
+# # 				limit = {
+# # 					OR = {
+# # 						has_title_law_flag = republican_succession_law
+# # 						this = prev.primary_title
+# # 					}
+# # 					prev = {
+# # 						OR = {
+# # 							is_independent_ruler = yes
+# # 							liege ?= {
+# # 								NOT = {
+# # 									government_has_flag = government_is_high_republic
+# # 								}
+# # 							}
+# # 						}
+# # 					}
+# # 				}
+# # 				add_title_law = theodemocracy_elective_succession_law
+# # 			}
+# # 		}
+# # 		flag = elective_succession_law
+# # 		flag = theodemocracy_elective_succession_law
+# # 		flag = special_elective_succesion_law
+# # 		title_allegiance_opinion = 10
+# # 		revoke_cost = {
+# # 			prestige = 100000
+# # 		}
+# # 		pass_cost = {
+# # 			prestige = change_succession_law_prestige_cost
+# # 		}
+
+# # 		potential = {
+# # 			government_has_flag = government_is_high_republic
+# # 		}
+		
+# # 		ai_will_do = {
+# # 			if = {
+# # 				limit = {
+# # 					OR = {
+# # 						learning >= high_skill_rating
+# # 						has_education_learning_trigger = yes
+# # 					}
+# # 				ai_boldness >= medium_positive_ai_value
+# # 				}
+# # 				value = 10
+# # 			}
+# # 		}
+# # 	}
+# # 	technocracy_succession_election_law = {
+# # 		can_keep = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+# # 		can_have = {
+# # 			government_has_flag = government_is_high_republic
+# # 			highest_held_title_tier >= tier_duchy
+# # 		}
+		
+# # 		can_pass = {
+# # 			can_change_succession_law_trigger = yes
+# # 		}
+# # 		should_start_with = {
+# # 			government_has_flag = government_is_high_republic
+# # 			trigger_if = {
+# # 				limit = {
+# # 					is_independent_ruler = no
+# # 					liege = {
+# # 						government_has_flag = government_is_high_republic
+# # 					}
+# # 				}
+# # 				liege = {
+# # 					has_realm_law_flag = technocracy_elective_succession_law
+# # 				}
+# # 			}
+# # 			trigger_else = {
+# # 				historical_succession_access_technocracy_succession_law_trigger = yes
+# # 			}	
+			
+# # 		}
+# # 		on_pass = {
+# # 			every_held_title = {
+# # 				limit = {
+# # 					OR = {
+# # 						has_title_law_flag = republican_succession_law
+# # 						this = prev.primary_title
+# # 					}
+# # 					prev = {
+# # 						OR = {
+# # 							is_independent_ruler = yes
+# # 							liege ?= {
+# # 								NOT = {
+# # 									government_has_flag = government_is_high_republic
+# # 								}
+# # 							}
+# # 						}
+# # 					}
+# # 				}
+# # 				add_title_law = technocracy_elective_succession_law
+# # 			}
+# # 		}
+# # 		flag = elective_succession_law
+# # 		flag = technocracy_elective_succession_law
+# # 		flag = special_elective_succesion_law
+# # 		title_allegiance_opinion = 10
+# # 		revoke_cost = {
+# # 			prestige = 100000
+# # 		}
+# # 		pass_cost = {
+# # 			prestige = change_succession_law_prestige_cost
+# # 		}
+
+# # 		potential = {
+# # 			government_has_flag = government_is_high_republic
+# # 		}
+		
+# # 		ai_will_do = {
+# # 			if = {
+# # 				limit = {
+# # 					OR = {
+# # 						learning >= high_skill_rating
+# # 						has_education_learning_trigger = yes
+# # 					}
+# # 				ai_boldness >= medium_positive_ai_value
+# # 				}
+# # 				value = 10
+# # 			}
+# # 		}
+# # 	}
+# # }

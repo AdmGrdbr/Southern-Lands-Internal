@@ -1,0 +1,66 @@
+﻿
+
+drover = {
+	name = drover
+	desc = drover_desc
+	color = { 204 152 57 }
+	icon = drover
+	faith = drover
+
+	tenets = {
+		tenet_aniconism
+		tenet_pastoral_isolation
+		tenet_great_musters
+	}
+}
+
+speewah = {
+	name = speewah
+	desc = speewah_desc
+	color = { 204 152 57 }
+	icon = speewah
+	faith = speewah
+
+	tenets = {
+		tenet_inner_journey
+		tenet_pastoral_isolation
+		tenet_search_for_paradise
+	}
+}
+
+songliner = {
+	name = songliner
+	desc = songliner_desc
+	color = { 204 152 156 }
+	icon = songliner
+	faith = songliner
+
+	tenets = {
+		tenet_dreamtime_syncretism
+		tenet_communal_identity
+		tenet_great_musters
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+meriner = {
+	name = meriner
+	desc = meriner_desc
+	color = { 239 213 196 }
+	icon = meriner
+	faith = meriner
+
+	tenets = {
+		tenet_ritual_hospitality
+		tenet_pastoral_isolation
+		tenet_land_of_plenty
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+		special_doctrine_treaty_of_waitangi
+	}
+}

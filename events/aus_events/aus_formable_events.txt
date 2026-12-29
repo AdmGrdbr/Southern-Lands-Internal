@@ -1,0 +1,761 @@
+﻿namespace = aus_form
+
+### Form Mega Empires ###
+
+# The Big one
+
+aus_form.0001 = {
+    type = character_event
+	title = aus_form.0001.t
+	desc = {
+		desc = aus_form.0001.intro
+		first_valid = {
+			# Doing it as Commonwealth
+			triggered_desc = {
+				trigger = {
+						has_religion = religion:commonwealth_religion
+                }
+                desc = aus_form.0001.commonwealth
+            }
+			# Doing it as Other	
+            desc = aus_form.0001.culture
+        }
+			
+    }
+	theme = realm
+	left_portrait = {
+		character = scope:scoped_emperor
+		animation = personality_honorable
+	}
+	immediate = {
+		play_music_cue = "mx_cue_epic_sacral_moment"
+		save_scope_as = scoped_emperor
+		form_aus_decision_effects = yes
+	}
+	option = {
+		name = aus_form.0001.a
+	}
+}
+
+# New South Wales
+
+
+
+aus_form.0002 = {
+	type = character_event
+	title = aus_form.0002.t
+	desc = {
+		desc = aus_form.0002.intro
+		first_valid = {
+			# Doing it as Commonwealth
+			triggered_desc = {
+				trigger = {
+						has_religion = religion:commonwealth_religion
+                }
+                desc = aus_form.0002.commonwealth
+            }
+			# Doing it as Other	
+            desc = aus_form.0002.culture
+        }
+		desc = aus_form.0002.outro
+    }
+	theme = realm
+	left_portrait = {
+		character = scope:scoped_emperor
+		animation = personality_honorable
+	}
+	immediate = {
+		play_music_cue = "mx_cue_epic_sacral_moment"
+		save_scope_as = scoped_emperor
+		hidden_effect = {
+			form_nsw_decision_effects = yes
+		}
+	}
+	option = {
+		name = aus_form.0002.a
+		custom_tooltip = form_coa_union_tooltip
+		title:e_wales = { #todo
+			set_coa = e_new_south_wales
+		}
+	}
+	option = {
+		name = aus_form.0002.b
+		custom_tooltip = form_coa_cross_tooltip
+		title:e_wales = { #todo
+			set_coa = e_new_south_wales_alt
+		}
+	}
+	option = {
+		name = aus_form.0002.c
+		custom_tooltip = form_coa_old_tooltip
+	}
+}
+
+#Victoria
+
+scripted_effect form_vic_decision_effects = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	
+	#title:e_wales = {
+	#	every_in_de_jure_hierarchy = {
+	#		limit = { tier = tier_kingdom }
+	#		set_de_jure_liege_title = title:e_wales
+	#	}
+	#}
+	title:k_high_country = {
+		set_de_jure_liege_title = title:e_victoria
+	}
+	title:k_central_murray = {
+		set_de_jure_liege_title = title:e_victoria
+	}
+	title:k_loddon_murray = {
+		set_de_jure_liege_title = title:e_victoria
+	}
+	title:k_wimmera = {
+		set_de_jure_liege_title = title:e_victoria
+	}
+	title:k_limestone_coast = {
+		set_de_jure_liege_title = title:e_victoria
+	}
+	title:k_glenelg = {
+		set_de_jure_liege_title = title:e_victoria
+	}	
+}
+
+aus_form.0003 = {
+	type = character_event
+	title = aus_form.0003.t
+	desc = {
+		desc = aus_form.0003.intro
+		first_valid = {
+			# Doing it as Commonwealth
+			triggered_desc = {
+				trigger = {
+						has_religion = religion:commonwealth_religion
+                }
+                desc = aus_form.0002.commonwealth
+            }
+			# Doing it as Other	
+            desc = aus_form.0002.culture
+        }
+			
+    }
+	theme = realm
+	left_portrait = {
+		character = scope:scoped_emperor
+		animation = personality_honorable
+	}
+	immediate = {
+		play_music_cue = "mx_cue_epic_sacral_moment"
+		save_scope_as = scoped_emperor
+		form_vic_decision_effects = yes
+	}
+	option = {
+		name = aus_form.0003.a
+	}
+}
+
+# Queensland
+
+scripted_effect form_qld_decision_effects = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	
+	# destroy_title = title:e_coral_north
+	
+	title:e_capricornia = {
+		every_in_de_jure_hierarchy = {
+			limit = { tier = tier_kingdom }
+			set_de_jure_liege_title = title:e_queensland
+		}
+	}
+	title:e_darling_downs = {
+		every_in_de_jure_hierarchy = {
+			limit = { tier = tier_kingdom }
+			set_de_jure_liege_title = title:e_queensland
+		}
+	}
+	title:e_carpentaria = {
+		every_in_de_jure_hierarchy = {
+			limit = { tier = tier_kingdom }
+			set_de_jure_liege_title = title:e_queensland
+		}
+	}
+	destroy_title = title:e_darling_downs
+	destroy_title = title:e_capricornia
+	destroy_title = title:e_carpentaria
+}
+
+aus_form.0004 = {
+	type = character_event
+	title = aus_form.0004.t
+	desc = {
+		desc = aus_form.0004.intro
+		first_valid = {
+			# Doing it as Commonwealth
+			triggered_desc = {
+				trigger = {
+						has_religion = religion:commonwealth_religion
+                }
+                desc = aus_form.0004.commonwealth
+            }
+			# Doing it as Other	
+            desc = aus_form.0004.culture
+        }
+			
+    }
+	theme = realm
+	left_portrait = {
+		character = scope:scoped_emperor
+		animation = personality_honorable
+	}
+	immediate = {
+		play_music_cue = "mx_cue_epic_sacral_moment"
+		save_scope_as = scoped_emperor
+		form_qld_decision_effects = yes
+	}
+	option = {
+		name = aus_form.0004.a
+	}
+}
+
+# Western Australia
+
+scripted_effect form_wa_decision_effects = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	
+	destroy_title = title:e_red_west
+	
+	title:e_red_west = {
+		every_in_de_jure_hierarchy = {
+			limit = { tier = tier_kingdom }
+			set_de_jure_liege_title = title:e_westralia
+		}
+	}
+	title:k_kimberley = {
+		set_de_jure_liege_title = title:e_westralia
+	}
+	title:k_oconnor = {
+		set_de_jure_liege_title = title:e_westralia
+	}
+}
+
+aus_form.0005 = {
+	type = character_event
+	title = aus_form.0005.t
+	desc = {
+		desc = aus_form.0005.intro
+		first_valid = {
+			# Doing it as Commonwealth
+			triggered_desc = {
+				trigger = {
+						has_religion = religion:commonwealth_religion
+                }
+                desc = aus_form.0005.commonwealth
+            }
+			# Doing it as Other	
+            desc = aus_form.0005.culture
+        }
+		desc = aus_form.0005.outro
+    }
+	theme = realm
+	left_portrait = {
+		character = scope:scoped_emperor
+		animation = personality_honorable
+	}
+	immediate = {
+		play_music_cue = "mx_cue_epic_sacral_moment"
+		save_scope_as = scoped_emperor
+		hidden_effect = {
+			form_wa_decision_effects = yes
+		}
+	}
+	option = {
+		name = aus_form.0005.a
+		custom_tooltip = form_coa_union_tooltip
+		title:e_westralia = { 
+			set_title_name = e_western_australia
+			set_coa = e_western_australia
+		}
+	}
+	option = {
+		name = aus_form.0005.b
+		custom_tooltip = form_coa_cross_tooltip
+		title:e_westralia = { 
+			set_title_name = e_western_australia
+			set_coa = e_western_australia_alt
+		}
+	}
+	option = {
+		name = aus_form.0005.c
+		custom_tooltip = form_coa_new_tooltip
+		custom_tooltip = form_rename_new_holland_tt
+		title:e_westralia = { 
+			set_title_name = e_new_holland
+			set_coa = e_new_holland
+		}
+	}
+	option = {
+		name = aus_form.0005.d
+		custom_tooltip = form_coa_old_tooltip
+		title:e_westralia = { set_title_name = e_western_australia }
+	}
+}
+
+# South Australia
+
+scripted_effect form_sa_decision_effects = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	
+	title:k_alexandrina = {
+		set_de_jure_liege_title = title:e_south_australia
+	}
+	title:k_saltflats = {
+		set_de_jure_liege_title = title:e_south_australia
+	}
+	title:k_eyre = {
+		set_de_jure_liege_title = title:e_south_australia
+	}
+	title:k_murraylands = {
+		set_de_jure_liege_title = title:e_south_australia
+	}
+}
+
+aus_form.0006 = {
+	type = character_event
+	title = aus_form.0006.t
+	desc = {
+		desc = aus_form.0006.intro
+		first_valid = {
+			# Doing it as Commonwealth
+			triggered_desc = {
+				trigger = {
+						has_religion = religion:commonwealth_religion
+                }
+                desc = aus_form.0006.commonwealth
+            }
+			# Doing it as Other	
+            desc = aus_form.0006.culture
+        }
+		desc = aus_form.0006.outro	
+    }
+	theme = realm
+	left_portrait = {
+		character = scope:scoped_emperor
+		animation = personality_honorable
+	}
+	immediate = {
+		play_music_cue = "mx_cue_epic_sacral_moment"
+		save_scope_as = scoped_emperor
+		form_sa_decision_effects = yes
+	}
+	option = {
+		name = aus_form.0006.a
+		custom_tooltip = form_coa_union_tooltip
+		# title:e_south_australia = { 
+		# 	set_coa = e_south_australia_form
+		# }
+	}
+	option = {
+		name = aus_form.0006.b
+		custom_tooltip = form_coa_cross_tooltip
+		title:e_south_australia = {
+			set_coa = e_south_australia_alt
+		}
+	}
+	option = {
+		name = aus_form.0006.c
+	}
+}
+
+### Form Empires ###
+
+# North Territory
+
+scripted_effect form_nt_decision_effects = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:k_top_end = {
+		set_de_jure_liege_title = title:e_timor_north
+	}
+	title:k_big_rivers = {
+		set_de_jure_liege_title = title:e_timor_north
+	}
+	title:k_roper_gulf = {
+		set_de_jure_liege_title = title:e_timor_north
+	}
+	title:k_red_centre = {
+		set_de_jure_liege_title = title:e_timor_north
+	}
+	title:k_the_deserts = {
+		set_de_jure_liege_title = title:e_timor_north
+	}
+}
+
+aus_form.0007 = {
+	type = character_event
+	title = aus_form.0007.t
+	desc = {
+		desc = aus_form.0007.intro
+		first_valid = {
+			# Doing it as Commonwealth
+			triggered_desc = {
+				trigger = {
+						has_religion = religion:commonwealth_religion
+                }
+                desc = aus_form.0007.commonwealth
+            }
+			# Doing it as Other	
+            desc = aus_form.0007.culture
+        }
+			
+    }
+	theme = realm
+	left_portrait = {
+		character = scope:scoped_emperor
+		animation = personality_honorable
+	}
+	immediate = {
+		play_music_cue = "mx_cue_epic_sacral_moment"
+		save_scope_as = scoped_emperor
+		form_nt_decision_effects = yes
+	}
+	option = {
+		name = aus_form.0007.a
+	}
+}
+
+# Murray-Darling
+
+scripted_effect form_mdrb_decision_effects = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:e_murray_darling = {
+		change_title_holder = {
+			holder = scope:scoped_emperor
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+	#destroy_title = title:e_galiyarr
+	destroy_title = title:e_riverina
+	destroy_title = title:e_orana
+	destroy_title = title:e_new_england
+	destroy_title = title:e_darling_downs
+	destroy_title = title:e_murray_mallee
+		
+	title:e_orana = {
+		every_in_de_jure_hierarchy = {
+			limit = { tier = tier_kingdom }
+			set_de_jure_liege_title = title:e_murray_darling
+		}
+	}
+
+	title:e_new_england = {
+		every_in_de_jure_hierarchy = {
+			limit = { tier = tier_kingdom }
+			set_de_jure_liege_title = title:e_murray_darling
+		}
+	}
+	title:e_riverina = {
+		every_in_de_jure_hierarchy = {
+			limit = { tier = tier_kingdom }
+			set_de_jure_liege_title = title:e_murray_darling
+		}
+	}
+	title:e_darling_downs = {
+		every_in_de_jure_hierarchy = {
+			limit = { tier = tier_kingdom }
+			set_de_jure_liege_title = title:e_murray_darling
+		}
+	}
+	title:e_murray_mallee = {
+		every_in_de_jure_hierarchy = {
+			limit = { tier = tier_kingdom }
+			set_de_jure_liege_title = title:e_murray_darling
+		}
+	}
+	# title:e_darling_river_basin = {
+	# 	every_in_de_jure_hierarchy = {
+	# 		limit = { tier = tier_kingdom }
+	# 		set_de_jure_liege_title = title:e_murray_darling
+	# 	}
+	# }
+	# title:e_murray_river_basin = {
+	# 	every_in_de_jure_hierarchy = {
+	# 		limit = { tier = tier_kingdom }
+	# 		set_de_jure_liege_title = title:e_murray_darling
+	# 	}
+	# }
+}
+
+aus_form.1001 = {
+    type = character_event
+	title = aus_form.1001.t
+	desc = {
+		desc = aus_form.1001.intro
+		first_valid = {
+			# Doing it as Commonwealth
+			triggered_desc = {
+				trigger = {
+						has_religion = religion:commonwealth_religion
+                }
+                desc = aus_form.0001.commonwealth
+            }
+			# Doing it as Other	
+            desc = aus_form.0001.culture
+        }
+			
+    }
+	theme = realm
+	left_portrait = {
+		character = scope:scoped_emperor
+		animation = personality_honorable
+	}
+	immediate = {
+		play_music_cue = "mx_cue_epic_sacral_moment"
+		save_scope_as = scoped_emperor
+		form_mdrb_decision_effects = yes
+	}
+	option = {
+		name = aus_form.0001.a
+	}
+}
+
+# scripted_effect form_mr_decision_effects = {
+# 	create_title_and_vassal_change = {
+# 		type = created
+# 		save_scope_as = title_change
+# 		add_claim_on_loss = no
+# 	}
+# 	title:e_murray_river_basin = {
+# 		change_title_holder = {
+# 			holder = scope:scoped_emperor
+# 			change = scope:title_change
+# 		}
+# 	}
+# 	resolve_title_and_vassal_change = scope:title_change
+# 	#destroy_title = title:e_galiyarr
+# 	destroy_title = title:e_riverina
+# 	destroy_title = title:e_murray_mallee
+		
+# 	title:e_riverina = {
+# 		every_in_de_jure_hierarchy = {
+# 			limit = { tier = tier_kingdom }
+# 			set_de_jure_liege_title = title:e_murray_river_basin
+# 		}
+# 	}
+# 	title:e_murray_mallee = {
+# 		every_in_de_jure_hierarchy = {
+# 			limit = { tier = tier_kingdom }
+# 			set_de_jure_liege_title = title:e_murray_river_basin
+# 		}
+# 	}
+# }
+
+# aus_form.1002 = {
+#     type = character_event
+# 	title = aus_form.1001.t
+# 	desc = {
+# 		desc = aus_form.1002.intro
+# 		first_valid = {
+# 			# Doing it as Commonwealth
+# 			triggered_desc = {
+# 				trigger = {
+# 						has_religion = religion:commonwealth_religion
+#                 }
+#                 desc = aus_form.0001.commonwealth
+#             }
+# 			# Doing it as Other	
+#             desc = aus_form.0001.culture
+#         }
+			
+#     }
+# 	theme = realm
+# 	left_portrait = {
+# 		character = scope:scoped_emperor
+# 		animation = personality_honorable
+# 	}
+# 	immediate = {
+# 		play_music_cue = "mx_cue_epic_sacral_moment"
+# 		save_scope_as = scoped_emperor
+# 		form_mr_decision_effects = yes
+# 	}
+# 	option = {
+# 		name = aus_form.0001.a
+# 	}
+# }
+
+# scripted_effect form_dr_decision_effects = {
+# 	create_title_and_vassal_change = {
+# 		type = created
+# 		save_scope_as = title_change
+# 		add_claim_on_loss = no
+# 	}
+# 	title:e_darling_river_basin = {
+# 		change_title_holder = {
+# 			holder = scope:scoped_emperor
+# 			change = scope:title_change
+# 		}
+# 	}
+# 	resolve_title_and_vassal_change = scope:title_change
+# 	destroy_title = title:e_orana
+# 	destroy_title = title:e_new_england
+# 	destroy_title = title:e_darling_downs
+		
+# 	title:e_orana = {
+# 		every_in_de_jure_hierarchy = {
+# 			limit = { tier = tier_kingdom }
+# 			set_de_jure_liege_title = title:e_darling_river_basin
+# 		}
+# 	}
+# 	title:e_new_england = {
+# 		every_in_de_jure_hierarchy = {
+# 			limit = { tier = tier_kingdom }
+# 			set_de_jure_liege_title = title:e_darling_river_basin
+# 		}
+# 	}
+# 	title:e_darling_downs = {
+# 		every_in_de_jure_hierarchy = {
+# 			limit = { tier = tier_kingdom }
+# 			set_de_jure_liege_title = title:e_darling_river_basin
+# 		}
+# 	}
+# }
+
+# aus_form.1003 = {
+#     type = character_event
+# 	title = aus_form.1001.t
+# 	desc = {
+# 		desc = aus_form.1003.intro
+# 		first_valid = {
+# 			# Doing it as Commonwealth
+# 			triggered_desc = {
+# 				trigger = {
+# 						has_religion = religion:commonwealth_religion
+#                 }
+#                 desc = aus_form.0001.commonwealth
+#             }
+# 			# Doing it as Other	
+#             desc = aus_form.0001.culture
+#         }
+			
+#     }
+# 	theme = realm
+# 	left_portrait = {
+# 		character = scope:scoped_emperor
+# 		animation = personality_honorable
+# 	}
+# 	immediate = {
+# 		play_music_cue = "mx_cue_epic_sacral_moment"
+# 		save_scope_as = scoped_emperor
+# 		form_dr_decision_effects = yes
+# 	}
+# 	option = {
+# 		name = aus_form.0001.a
+# 	}
+# }
+
+### Form Kingdoms ###
+
+scripted_effect form_gold_east_decision_effects = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:k_gold_east = {
+		change_title_holder = {
+			holder = scope:scoped_emperor
+			change = scope:title_change
+		}
+	}
+	title:d_rous = {
+		set_de_jure_liege_title = title:k_gold_east
+	}
+	title:d_ward = {
+		set_de_jure_liege_title = title:k_gold_east
+	}
+}
+
+aus_form.2001 = {
+    type = character_event
+	title = aus_form.2001.t
+	desc = aus_form.2001.desc
+
+	theme = realm
+	left_portrait = {
+		character = scope:scoped_emperor
+		animation = personality_honorable
+	}
+	immediate = {
+		play_music_cue = "mx_cue_epic_sacral_moment"
+		save_scope_as = scoped_emperor
+		form_gold_east_decision_effects = yes
+	}
+	option = {
+		name = aus_form.2001.a
+	}
+}
+
+scripted_effect form_albury_wodonga_decision_effects = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:k_albury_wodonga = {
+		change_title_holder = {
+			holder = scope:scoped_emperor
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change	
+	title:d_greater_hume  = {
+		set_de_jure_liege_title = title:k_albury_wodonga
+	}
+	title:d_indigo  = {
+		set_de_jure_liege_title = title:k_albury_wodonga
+	}
+}
+
+aus_form.2002 = {
+    type = character_event
+	title = aus_form.2001.t
+	desc = aus_form.2001.desc
+
+	theme = realm
+	left_portrait = {
+		character = scope:scoped_emperor
+		animation = personality_honorable
+	}
+	immediate = {
+		play_music_cue = "mx_cue_epic_sacral_moment"
+		save_scope_as = scoped_emperor
+		form_albury_wodonga_decision_effects = yes
+	}
+	option = {
+		name = aus_form.2002.a
+	}
+}

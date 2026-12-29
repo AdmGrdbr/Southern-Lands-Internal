@@ -1,0 +1,35 @@
+﻿## BUDDHISM
+
+humanistic_buddhism = {
+	name = humanistic_buddhism
+	desc = humanistic_buddhism_desc
+    faith = worldly_buddhism
+    color = { 180 95 2 }
+    icon = humanistic_buddhism
+
+	tenets = {
+		tenet_monasticism
+		tenet_alexandrian_catechism
+		tenet_dharmic_pacifism
+	}
+    
+    doctrines = {
+    	doctrine_temporal_head
+    	doctrine_theocracy_temporal
+    	doctrine_consanguinity_cousins
+    	doctrine_homosexuality_shunned
+    	doctrine_adultery_men_shunned
+    	doctrine_adultery_women_shunned
+    	doctrine_kinslaying_any_dynasty_member_crime
+    	doctrine_deviancy_shunned
+    	doctrine_witchcraft_crime
+    	doctrine_clerical_function_alms_and_pacification
+    	doctrine_clerical_gender_either
+    	doctrine_clerical_marriage_disallowed
+    	doctrine_clerical_succession_spiritual_fixed_appointment	
+    }
+
+    holy_order_names = {
+        { name = "holy_order_shaolin_warriors" }
+    }
+}

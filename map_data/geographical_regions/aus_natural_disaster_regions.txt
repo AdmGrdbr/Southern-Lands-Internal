@@ -1,0 +1,363 @@
+﻿### QLD RIVER REGIONS ###
+# queensland_river_regions_total = {
+# 	regions = {
+# 		brisbane_river_region
+# 		mary_river_region
+# 		flinders_river_region
+# 		burdekin_river_region
+# 		fitzroy_qld_river_region
+# 		hann_river_region
+# 		diamantina_river_region
+# 		cooper_creek_river_region
+# 		staaten_river_region
+# 	}
+# }
+
+brisbane_river_region = {
+	counties = {
+		c_brisbane c_ipswich c_wivenhoe c_gatton c_esk c_helidon ## TODO
+	}
+}
+mary_river_region = {
+	counties = {
+		c_maryborough_qld c_wongi c_tuan c_kilkivan c_gympie c_kenilworth 
+	}
+}
+flinders_river_region = {
+	counties = {
+		c_normanton c_mitungudi c_stokes c_three_rivers c_dalgonally c_maxwellton c_richmond_qld c_hughenden 
+		c_woolgar c_cloncurry c_selwyn c_gilliatt
+	}
+}
+burdekin_river_region = {
+	counties = {
+		c_ayr c_upper_haughton c_guthalungra  c_burdekin_falls c_charters_towers c_star_river c_greenvale c_wairuna c_barrington
+		c_collinsville c_starvation ## bowen river
+		c_mount_coolon c_upper_suttor ## suttor river
+		c_llanarth c_campaspe ## cape river
+		c_frankfield c_belyando c_elgin c_clermont ## belyando river
+	}
+}
+fitzroy_qld_river_region = {
+	counties = {
+		c_rockhampton c_yeppoon c_morinish c_port_alma c_marlborough c_glenroy
+		c_jellinbah c_comet c_duaringa c_bluff c_capella # mackenzie
+		c_lotus_creek c_tierawoomba c_moranbah c_nebo # isaac river
+		c_kokotungo c_wowan c_biloela c_moura c_theodore c_bauhinia c_dawson_range c_cracow c_kinnoul c_taroom c_baroondah c_beilba # dawson river
+		c_emerald c_orion c_springsure c_willows c_rolleston c_rhydding c_arcadia_valley # nogoa river
+	}
+}
+hann_river_region = {
+	counties = {
+		c_cape_melville c_lama_lama c_palmer_river c_palmerville c_laura c_cooktown c_hope_vale
+	}
+}
+# diamantina_river_region = {
+# 	counties = {
+# 		c_dieri c_north_wangganguru c_birdsville c_farrars_creek c_diamantina_lakes c_middleton
+# 	}
+# }
+# cooper_creek_river_region = {
+# 	counties`` = {
+# 		c_north_dhirari c_chastleton c_terebooka c_yamma_yamma c_cooper_creek c_jundah c_longreach
+# 	}
+# }
+staaten_river_region = {
+	counties = {
+		c_kurtjar c_strathmore c_kowanyama c_gamboola c_highbury c_mareeba
+	}
+}
+cape_rivers_region = {
+	counties = {
+		c_thayorre c_kunjen c_wik c_mcilwraith_range c_mapoon c_cape_grenville c_bamaga
+	}
+}
+nicholson_river_region = {
+	counties = {
+		c_upper_nicholson_river c_doomadgee c_gangalidda c_burketown c_lawn_hill
+	}
+}
+
+### MURRAY DARLING ### 
+#		darling_river
+#			macquarie_river
+#			border_rivers
+#			namoi_river
+#			balonne_river
+#		murray_river
+#			upper_murray_river
+#			murrumbidgee_river
+#			lachlan_river
+#			loddon_river
+#
+murray_darling_river_regions_total = {
+	regions = {
+		murray_darling_river_region
+		murray_river_regions_total
+		darling_river_regions_total
+	}
+}
+murray_river_regions_total = {
+	regions = {
+		murray_river_region
+		upper_murray_river_region
+		murrumbidgee_river_region
+		lachlan_river_region
+		loddon_river_region
+	}
+}
+darling_river_regions_total = {
+	regions = {
+		darling_river_region
+		macquarie_river_region
+		border_rivers_region
+		namoi_river_region
+		balonne_river_region
+	}
+}
+
+murray_darling_river_region = {
+	counties = {
+		c_goolwa c_murray_bridge c_swanport c_blanchetown c_copeville c_waikerie c_morgan c_markaranka
+		c_berri c_kingston_on_murray c_loxton c_renmark c_lindsay_point c_pine_camp c_warrananga c_yarrara c_pomona c_wentworth c_mildura
+	}
+}
+darling_river_region = {
+	counties = {
+		c_darling_river c_popio c_moorara c_menindee c_kinchega c_murbee c_wilcannia c_kallara 
+		c_terawynia c_tilpa c_louth c_gundabooka c_bourke c_artesia c_brewarrina c_narran_lake c_briery c_walgett
+	}
+}
+macquarie_river_region = {
+	counties = {
+		c_carinda c_ginghet c_quambone c_nyngan c_methalibah c_trangie c_dandaloo c_narromine c_burroway c_dubbo c_toongi c_wambangalang c_geurie c_wellington c_mumbil
+	}
+}
+border_rivers_region = {
+	counties = {
+		c_eurie_eurie c_mogil c_gingham c_mungindi c_thallon c_bungunya c_baronga c_toobeah c_tulloona c_goondiwindi c_boggabilla c_yetman c_yelarbon c_texas
+	}
+}
+namoi_river_region = {
+	counties = {
+		c_come_by_chance c_burren_junction c_merah_north c_coghill c_wee_waa c_narrabri c_kaputar c_boggabri c_wean c_gunnedah c_manilla c_keepit c_curlewis
+	}
+}
+balonne_river_region = {
+	counties = {
+		c_jobs_gate c_balonne_branches c_cumborah c_lightning_ridge c_angledool c_dirranbandi c_west_st_george c_malanga c_st_george c_wycombe c_glenearn c_surat c_glenmorgan
+	}
+}
+#warrego_river_region = {}
+
+murray_river_region = {
+	counties = {
+		c_monak c_kemendok c_wemen c_euston c_robinvale c_waldaira c_weimby c_tooleybuc c_wakool c_jawbone
+		c_yanga c_balranald c_swan_hill c_nyah c_kerang c_murray_downs c_barham c_moulamein c_mallan c_toogimbie
+	}
+}
+upper_murray_river_region = {
+	counties = {
+		c_west_echuca c_moama c_echuca c_barmah c_deniliquin c_warragoon c_cobram c_berrigan c_wilby c_corowa c_rutherglen c_daysdale 
+		c_lockinvah c_conargo c_jerilderie c_goombargana c_albury c_wodonga c_tallangatta
+	}
+}
+murrumbidgee_river_region = {
+	counties = {
+		c_redbank c_maude c_hay c_galah c_bullewah c_carrathool c_darlington_point c_oolambeyan
+		c_griffith c_leeton c_gillenbah c_narrandera c_lockhart c_north_wagga_wagga c_collingullie c_wagga_wagga c_junee c_adelong c_gundegai
+	}
+}
+lachlan_river_region = {
+	counties = {
+		c_booligal c_one_tree c_willandra c_gunbar c_roto c_hillston c_mt_hope c_cargelligo c_tullibigeal
+		c_kiacatoo c_condobolin c_burcher c_lake_cowal c_forbes c_garema c_parkes c_canowindra c_west_cowra c_cowra
+	}
+}
+loddon_river_region = {
+	counties = {
+		c_mystic_park c_boort c_durham_ox c_wedderburn c_bendigo c_maldon c_maryborough c_castlemaine c_daylesford
+	}
+}
+#goulburn_river_region = {}
+
+### AUSTRALIA ###
+## NSW ##
+richmond_river_region = {
+	counties = {
+		c_ballina c_royal_camp c_lismore c_kyogle c_border_range
+	}
+}
+clarence_river_region = {
+	counties = {
+		c_wooloweyah c_woodburn c_grafton c_south_grafton c_buccarumbi c_hogarth c_ewingar
+	}
+}
+manning_river_region = {
+	counties = {
+		c_taree c_south_wingham c_north_wingham c_barnard_river c_barnard_springs c_gloucester c_mummel
+	}
+}
+hunter_river_region = {
+	counties = {
+		c_newcastle c_maitland c_dungog c_cessnock c_north_singleton c_singleton c_bulga c_muswellbrook c_denman c_wybong_creek
+		c_scone c_merriwa c_widden c_tongo c_bylong_valley c_wollar c_woolooma c_isis_river
+	}
+}
+hawkesbury_river_region = {
+	counties = {
+		c_hawkesbury_river c_wisemans_ferry c_st_albans c_kurrajong c_blackheath c_wollangambe c_wollemi c_wollemi_creek c_gardens_of_stone
+	}
+}
+shoalhaven_river_region = {
+	counties = {
+		c_nowra c_kangaroo_valley c_marulan c_shoalhaven_river c_braidwood c_bungendore c_araluen
+	}
+}
+
+## VIC ##
+yarra_river_region = {
+	counties = {
+		c_melbourne c_collingwood c_healesville c_warburton c_dandenong
+	}
+}
+glenelg_river_region = {
+	counties = {
+		c_glenelg_mouth c_portland c_cobboboonee c_dorodong c_casterton c_chetwynd c_balmoral
+	}
+}
+snowy_river_region = {
+	counties = {
+		c_orbost c_buchan c_ingibirah c_delegate c_ironmungy c_dalgety c_jindabyne c_nimmo c_adaminaby c_bombala
+	}
+}
+
+
+## WA ##
+swan_river_region = {
+	counties = {
+		c_perth c_mundaring c_fremantle c_swan c_northam c_york
+	}
+}
+murchison_river_region = {
+	counties = {
+		c_kalbarri c_nerramyne c_murgoo c_murchison c_meekatharra
+	}
+}
+gascoyne_river_region = {
+	counties = {
+		c_carnavon c_williambury c_gascoyne_junction c_milly_milly c_gascoyne_river c_erivilla
+	}
+}
+ashburton_river_region = {
+	counties = {
+		c_yannarie c_onslow c_wyloo c_paraburdoo
+	}
+}
+fortesque_river_region = {
+	counties = {
+		c_mardie c_karratha c_millstream c_tom_price c_mundabullangana c_newman
+	}
+}
+de_grey_river_region = {
+	counties = {
+		c_pardoo c_port_hedland c_marble_bar c_nullagine
+	}
+}
+fitzroy_wa_river_region = {
+	counties = {
+		c_ardyaloon c_broome c_derby_kim c_camballin c_fitzroy_crossing c_margaret_river c_meda
+	}
+}
+
+## NT ##
+daly_river_region = {
+	counties = {
+		c_peppimenarti c_litchfield c_wagiman c_pine_creek c_claravale c_katherine
+	}
+}
+roper_river_region = {
+	counties = {
+		c_roper_river c_flying_fox_river c_ngukurr c_miniyeri c_daly_waters
+	}
+}
+alligator_rivers_region = {}
+
+## SA ##
+the_coorong_river_region = {
+	counties = {
+		 c_the_coorong c_tintinara c_meningie c_kingston_se c_robe #TODO
+	}
+}
+
+## TAS ##
+derwent_river_region = {
+	counties = {
+		c_hobart c_brighton c_new_norfolk c_ouse c_river_derwent c_hermitage_point c_bothwell c_layatinna
+	}
+}
+
+## VOLCANOES
+volcano_locations = {
+	provinces = {
+		## ZEALANDIA
+		5852 #b_nz_ohakune # Mt Ruapehu
+		5623 #b_nz_tongariro # Mt Tongariro
+		5626 #b_nz_rangipo # Mt Ngauruhoe
+		5614 #b_nz_taupo # Taupo
+		5636 #b_nz_rotorua # Rotorua
+		5642 #b_nz_tarawera # Okataina/Tarawera
+		5779 #b_nz_inglewood # Taranaki Maunga
+		5482 #b_nz_auckland # Auckland Volcanic Field
+		5526 #b_nz_kaikohe # Kaikohe Volcanic Field
+		5504 #b_nz_whangarei # Whangarei Volcanic Field
+		# Whakaari/White Island
+		# Tuhua/Mayor Island
+	}
+}
+volcano_counties = {
+	counties = {
+		c_nz_waimarino c_nz_turangi c_nz_taupo c_nz_rotorua c_nz_te_ipu_wai c_nz_new_plymouth c_nz_auckland c_nz_hokianga c_nz_whangarei
+	}
+}
+
+## TORNADOES
+tornado_region_east_aus = {
+	regions = {
+		world_australia_southqueensland
+		world_australia_vicriverina
+		world_australia_southaustralia_adelaidemountlofty
+		world_australia_nswriverina
+		world_australia_nswtablelands
+		world_australia_northnsw
+		world_australia_murraydarling_lowermurraydarling
+		world_australia_bordertablelands
+		world_australia_highcountry
+		world_australia_southeastsa_wimmera
+	}
+	duchies = { d_the_coorong d_big_desert d_upper_hunter }
+}
+tornado_region_west_aus = {
+	regions = {
+		world_australia_metrowesternaus
+		world_australia_westernaus_southwest
+		world_australia_westernaus_wheatbelt
+	}
+	duchies = {d_wangkathaa d_northern_country}
+}
+
+## HURRICANES
+hurricane_region_total = {
+	regions = { hurricane_region_pilbara hurricane_region_qld hurricane_region_topend }
+}
+hurricane_region_qld = {
+	kingdoms = { k_gulf_country k_cape_york k_leichhardt k_kennedy k_dawson k_fitzroy k_burnett }
+}
+
+hurricane_region_topend = {
+	kingdoms = { k_top_end k_big_rivers k_kimberley k_roper_gulf }
+}
+
+hurricane_region_pilbara = { # Very Severe
+	duchies = { d_exmouth d_shark_bay d_carnavon d_roebourne d_port_hedland }
+}

@@ -1,0 +1,89 @@
+﻿
+diemonian = {
+	name = diemonian
+	desc = diemonian_desc
+	color = { 109 109 109 }
+	icon = diemonian
+	faith = diemonian
+
+	tenets = {
+		tenet_sanctity_of_nature
+		tenet_unrelenting_faith
+		tenet_religious_legal_pronouncements
+	}
+}
+
+min_min = {
+	name = min_min
+	desc = min_min_desc
+	color = { 255 184 220 }
+	icon = min_min
+	faith = min_min
+
+	tenets = {
+		tenet_astrology
+		tenet_ancestor_worship
+		tenet_spiritly_lights
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+spirit_proof = {
+	name = spirit_proof
+	desc = spirit_proof_desc
+	color = { 191 228 255 }
+	icon = spirit_proof
+	faith = spirit_proof
+
+	tenets = {
+		tenet_pentarchy
+		tenet_ancestor_worship
+		tenet_spiritly_lights
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+stargazer = {
+	name = stargazer
+	desc = stargazer_desc
+	color = { 5 0 15 }
+	icon = stargazer
+	faith = stargazer
+
+	tenets = {
+		tenet_megaliths
+		tenet_inner_journey
+		tenet_astrology
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+		doctrine_pilgrimage_encouraged
+	}
+}
+
+antipodal = {
+	name = stargazer
+	desc = stargazer_desc
+	color = { 5 20 15 }
+	icon = stargazer
+	faith = stargazer
+
+	tenets = {
+		tenet_pastoral_isolation 
+		tenet_ritual_hospitality
+		tenet_gruesome_festivals
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+		doctrine_pilgrimage_local_rites
+		doctrine_funeral_bewailment
+	}
+}

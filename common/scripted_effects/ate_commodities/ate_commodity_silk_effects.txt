@@ -1,0 +1,208 @@
+﻿##########
+###silk
+##########
+import_commodity_silk_effect = {
+	if = {
+		limit = {
+			scope:exporter = {
+				produces_commodity_silk = yes
+			}
+		}
+		add_character_modifier = {
+			modifier = import_commodity_silk_modifier_distance_1
+			#years = 10
+		}
+	}
+	else_if = {
+		limit = {
+			scope:exporter = {
+				has_character_modifier = import_commodity_silk_modifier_distance_1
+			}
+		}
+		add_character_modifier = {
+			modifier = import_commodity_silk_modifier_distance_2
+			#years = 10
+		}
+	}
+	else_if = {
+		limit = {
+			scope:exporter = {
+				has_character_modifier = import_commodity_silk_modifier_distance_2
+			}
+		}
+		add_character_modifier = {
+			modifier = import_commodity_silk_modifier_distance_3
+			#years = 10
+		}
+	}
+	else_if = {
+		limit = {
+			scope:exporter = {
+				has_character_modifier = import_commodity_silk_modifier_distance_3
+			}
+		}
+		add_character_modifier = {
+			modifier = import_commodity_silk_modifier_distance_4
+			#years = 10
+		}
+	}
+	else_if = {
+		limit = {
+			scope:exporter = {
+				has_character_modifier = import_commodity_silk_modifier_distance_4
+			}
+		}
+		add_character_modifier = {
+			modifier = import_commodity_silk_modifier_distance_5
+			#years = 10
+		}
+	}
+	else = {
+		add_character_modifier = {
+			modifier = import_commodity_silk_modifier_distance_5
+			#years = 10
+		}
+	}
+	set_variable = {
+		name = imports_commodity_silk
+		value = scope:exporter
+		#days = 3650
+	}
+	
+	if = {
+		limit = {
+			NOT = {
+				has_relation_exporter = scope:exporter
+			}
+		}
+		set_relation_exporter = scope:exporter
+	}
+	
+}
+
+export_commodity_silk_effect = {
+
+	if = {
+		limit = {
+			scope:importer = {
+				OR = {
+					AND = {
+						highest_held_title_tier = tier_empire
+						government_has_flag = government_is_high_republic
+					}
+				}
+			}
+		}
+		add_character_modifier = {
+			modifier = export_commodity_silk_modifier_tier_5
+			#years = 10
+		}
+	}
+	else_if = {
+		limit = {
+			scope:importer = {
+				OR = {
+					highest_held_title_tier = tier_empire
+					AND = {
+						highest_held_title_tier = tier_kingdom
+						government_has_flag = government_is_high_republic
+					}
+				}
+			}
+		}
+		add_character_modifier = {
+			modifier = export_commodity_silk_modifier_tier_4
+			#years = 10
+		}
+	}
+	else_if = {
+		limit = {
+			scope:importer = {
+				OR = {
+					highest_held_title_tier = tier_kingdom
+					AND = {
+						highest_held_title_tier = tier_duchy
+						government_has_flag = government_is_high_republic
+					}
+					AND = {
+						highest_held_title_tier = tier_duchy
+						government_has_mechanic = administrative
+						is_landed = no
+					}
+				}
+			}
+		}
+		add_character_modifier = {
+			modifier = export_commodity_silk_modifier_tier_3
+			#years = 10
+		}
+	}
+	else_if = {
+		limit = {
+			scope:importer = {
+				OR = {
+					highest_held_title_tier = tier_duchy
+					AND = {
+						highest_held_title_tier = tier_county
+						government_has_flag = government_is_high_republic
+					}
+				}
+			}
+		}
+		add_character_modifier = {
+			modifier = export_commodity_silk_modifier_tier_2
+			#years = 10
+		}
+	}
+	else_if = {
+		limit = {
+			scope:importer = {
+				highest_held_title_tier = tier_county
+			}
+		}
+		add_character_modifier = {
+			modifier = export_commodity_silk_modifier_tier_1
+			#years = 10
+		}
+	}
+	else = {
+		add_character_modifier = {
+			modifier = export_commodity_silk_modifier
+			#years = 10
+		}
+	}
+	set_variable = {
+		name = exports_commodity_silk
+		value = scope:importer
+		#days = 3650
+	}
+	
+	#Commodity updating needing for relationships
+	#if = {
+	#	limit = {
+	#		NOT = {
+	#			set_relation_importer = scope:importer
+	#		}
+	#	}
+	#	set_relation_importer = scope:importer
+	#}
+	
+}
+
+remove_all_export_commodity_silk_modifier_effect = {
+	remove_character_modifier = export_commodity_silk_modifier
+	remove_character_modifier = export_commodity_silk_modifier_tier_1
+	remove_character_modifier = export_commodity_silk_modifier_tier_2
+	remove_character_modifier = export_commodity_silk_modifier_tier_3
+	remove_character_modifier = export_commodity_silk_modifier_tier_4
+	remove_character_modifier = export_commodity_silk_modifier_tier_5
+}
+
+remove_all_import_commodity_silk_modifier_effect = {
+	remove_character_modifier = import_commodity_silk_modifier
+	remove_character_modifier = import_commodity_silk_modifier_distance_1
+	remove_character_modifier = import_commodity_silk_modifier_distance_2
+	remove_character_modifier = import_commodity_silk_modifier_distance_3
+	remove_character_modifier = import_commodity_silk_modifier_distance_4
+	remove_character_modifier = import_commodity_silk_modifier_distance_5
+}

@@ -1,0 +1,612 @@
+﻿##########
+###coffee
+##########
+export_commodity_coffee_ai_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_spend_money.dds"
+	}
+	ai_check_interval = 36
+	
+	cooldown = { years = 5 }
+	
+	is_shown = {
+		is_ai = yes
+		#always = yes
+		
+	}
+	
+	is_valid = {
+			has_game_rule = commodity_trade_routes_enabled
+			is_at_war = no
+			is_travelling = no
+			can_export_commodity_coffee = yes
+			exports_commodity_coffee = no
+			is_ruler = yes
+			is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+			highest_held_title_tier >= tier_county
+			
+			OR = {
+				government_has_mechanic = administrative
+				government_has_flag = government_is_high_republic
+			}
+			
+			any_ruler = {
+				is_in_range_for_trade = yes
+				opinion = {
+					target = root
+					value > -50
+				}
+				NOT = {
+					this = root
+				}
+				NOT = {
+					has_variable = denied_exporter_commodity_coffee
+				}
+				can_import_commodity_coffee = yes
+				imports_commodity_coffee = no
+				is_ruler = yes
+				is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+				monthly_character_balance > 1
+				
+				highest_held_title_tier >= tier_county
+			}
+	}
+	
+	effect = {
+		save_scope_as = trade_initiator
+		save_scope_as = actor
+		root.capital_province = {
+			save_scope_as = my_capital
+		}
+		random_ruler = {
+			
+			limit = {
+				is_in_range_for_trade = yes
+				opinion = {
+					target = root
+					value > -50
+				}
+				NOT = {
+					this = root
+				}
+				NOT = {
+					has_variable = denied_exporter_commodity_coffee
+				}
+				can_import_commodity_coffee = yes
+				imports_commodity_coffee = no
+				is_ruler = yes
+				is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+				monthly_character_balance > 1
+				OR = {
+					highest_held_title_tier = tier_empire
+					AND = {
+						highest_held_title_tier >= tier_kingdom
+						government_has_flag = government_is_high_republic
+					}
+				}
+				OR = {
+					can_export_to_high_republic = yes
+					NOT = {
+						government_has_flag = government_is_high_republic
+					}
+				}
+			}
+			alternative_limit = {
+				is_in_range_for_trade = yes
+				opinion = {
+					target = root
+					value > -50
+				}
+				NOT = {
+					this = root
+				}
+				NOT = {
+					has_variable = denied_exporter_commodity_coffee
+				}
+				can_import_commodity_coffee = yes
+				imports_commodity_coffee = no
+				is_ruler = yes
+				is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+				monthly_character_balance > 1
+				
+				OR = {
+					highest_held_title_tier >= tier_kingdom
+					AND = {
+						highest_held_title_tier >= tier_duchy
+						government_has_flag = government_is_high_republic
+					}
+				}
+				OR = {
+					can_export_to_high_republic = yes
+					NOT = {
+						government_has_flag = government_is_high_republic
+					}
+				}
+			}
+			alternative_limit = {
+				is_in_range_for_trade = yes
+				opinion = {
+					target = root
+					value > -50
+				}
+				NOT = {
+					this = root
+				}
+				NOT = {
+					has_variable = denied_exporter_commodity_coffee
+				}
+				can_import_commodity_coffee = yes
+				imports_commodity_coffee = no
+				is_ruler = yes
+				is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+				monthly_character_balance > 1
+				
+				highest_held_title_tier >= tier_duchy
+				OR = {
+					can_export_to_high_republic = yes
+					NOT = {
+						government_has_flag = government_is_high_republic
+					}
+				}
+			}
+			alternative_limit = {
+				is_in_range_for_trade = yes
+				opinion = {
+					target = root
+					value > -50
+				}
+				NOT = {
+					this = root
+				}
+				NOT = {
+					has_variable = denied_exporter_commodity_coffee
+				}
+				can_import_commodity_coffee = yes
+				imports_commodity_coffee = no
+				is_ruler = yes
+				is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+				monthly_character_balance > 1
+				
+				highest_held_title_tier >= tier_county
+				OR = {
+					can_export_to_high_republic = yes
+					NOT = {
+						government_has_flag = government_is_high_republic
+					}
+				}
+			}
+			
+			save_scope_as = target
+		}
+	
+		if = {
+			limit = {
+				scope:target ?= {
+					exists = yes
+				}
+			}
+			save_scope_as = exporter
+			scope:target = {
+				save_scope_as = importer
+			}
+			#HR or landless admin should travel if it's far
+			if = {
+				limit = {
+					OR = {
+						government_has_flag = government_is_high_republic
+						AND = {
+							government_has_mechanic = administrative
+							is_landed = no
+						}
+					}
+					scope:target = {
+						capital_province ?= {
+							save_temporary_scope_as = my_capital
+							scope:trade_initiator.capital_province ?= {
+								squared_distance = {
+									target = scope:my_capital
+									value > squared_distance_huge #722500 or 850 map-pixels. Roughly one Holy Roman Empire away (left to right).
+								}
+							}
+						}
+					}
+				}
+				
+				start_travel_plan = {
+					destination = scope:target.capital_province
+					on_start_on_action = export_commodity_travel_start
+					on_travel_planner_cancel_on_action = export_commodity_coffee_travel_planner_exit
+					on_arrival_event = commodity_coffee.001
+					on_arrival_destinations = all_but_last
+				}
+				
+			}
+			#everyone should use the commodity events!
+			#else_if = {
+			#	limit = {
+			#		scope:target = {
+			#			is_ai = yes
+			#		}
+			#	}
+			#	export_commodity_coffee_effect = yes
+			#
+			#	scope:target = {
+			#		import_commodity_coffee_effect = yes
+			#	}
+			#}
+			else = {
+				scope:target = {
+					trigger_event = commodity_coffee.002
+				}
+			}
+			
+		}
+
+	
+	}
+	
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+		# PERSONALITY
+		ai_value_modifier = {
+			ai_greed = 0.75
+			#min = 0
+		}
+
+		## OPINION INFLUENCE
+		## target is random, can't really do this
+		#opinion_modifier = { # Compare Opinion modifier.
+		#	who = scope:recipient
+		#	opinion_target = scope:actor
+		#	multiplier = 0.25
+		#}
+	}
+	
+}
+
+import_commodity_coffee_ai_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_spend_money.dds"
+	}
+	ai_check_interval = 36
+	
+	cooldown = { years = 5 }
+	
+	is_shown = {
+		is_ai = yes
+		#always = yes
+		
+	}
+	
+	is_valid = {
+			is_at_war = no
+			is_travelling = no
+			can_import_commodity_coffee = yes
+			imports_commodity_coffee = no			
+			
+			is_ruler = yes
+			is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+			highest_held_title_tier >= tier_county
+			
+			monthly_character_balance > 1
+			
+			OR = {
+				#government_has_mechanic = administrative
+				#only HR activelly import, maybe?
+				government_has_flag = government_is_high_republic
+			}
+			
+			any_ruler = {
+				is_in_range_for_trade = yes
+				opinion = {
+					target = root
+					value > -50
+				}
+				NOT = {
+					this = root
+				}
+				NOT = {
+					has_variable = denied_exporter_commodity_coffee
+				}
+				can_import_commodity_coffee = yes
+				imports_commodity_coffee = no
+				is_ruler = yes
+				is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+				monthly_character_balance > 1
+				
+				highest_held_title_tier >= tier_county
+			}
+	}
+	
+	effect = {
+		save_scope_as = trade_initiator
+		save_scope_as = actor
+		root.capital_province = {
+			save_scope_as = my_capital
+		}
+		random_ruler = {
+			#TODO check if the player has denied a request recently
+			limit = {
+				is_in_range_for_trade = yes
+				opinion = {
+					target = root
+					value > -50
+				}
+				NOT = {
+					this = root
+				}
+				NOT = {
+					has_variable = denied_importer_commodity_coffee
+				}
+				is_at_war = no
+			is_travelling = no
+				can_export_commodity_coffee = yes
+				exports_commodity_coffee = no
+				is_ruler = yes
+				is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+				#monthly_character_balance > 1
+			
+				#prefer importing from actual producers
+				produces_commodity_coffee = yes
+				
+				#if we ever reuse this logic to find better deals, don't bother looking if you already have
+				#a deal that is equal or better
+				root = {
+					NOT = {
+						has_character_modifier = import_commodity_coffee_modifier_distance_1
+					}
+				}
+			}
+			alternative_limit = {
+				is_in_range_for_trade = yes
+				opinion = {
+					target = root
+					value > -50
+				}
+				NOT = {
+					this = root
+				}
+				NOT = {
+					has_variable = denied_importer_commodity_coffee
+				}
+				is_at_war = no
+			is_travelling = no
+				can_export_commodity_coffee = yes
+				exports_commodity_coffee = no
+				is_ruler = yes
+				is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+				#monthly_character_balance > 1
+				
+				has_character_modifier = import_commodity_coffee_modifier_distance_1
+				
+				#if we ever reuse this logic to find better deals, don't bother looking if you already have
+				#a deal that is equal or better
+				root = {
+					NOR = {
+						has_character_modifier = import_commodity_coffee_modifier_distance_1
+						has_character_modifier = import_commodity_coffee_modifier_distance_2
+					}
+				}
+			}
+			alternative_limit = {
+				is_in_range_for_trade = yes
+				opinion = {
+					target = root
+					value > -50
+				}
+				NOT = {
+					this = root
+				}
+				NOT = {
+					has_variable = denied_importer_commodity_coffee
+				}
+				can_export_commodity_coffee = yes
+				exports_commodity_coffee = no
+				is_ruler = yes
+				is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+				#monthly_character_balance > 1
+				
+				has_character_modifier = import_commodity_coffee_modifier_distance_2
+				
+				#if we ever reuse this logic to find better deals, don't bother looking if you already have
+				#a deal that is equal or better
+				root = {
+					NOR = {
+						has_character_modifier = import_commodity_coffee_modifier_distance_1
+						has_character_modifier = import_commodity_coffee_modifier_distance_2
+						has_character_modifier = import_commodity_coffee_modifier_distance_3
+					}
+				}
+			}
+			alternative_limit = {
+				is_in_range_for_trade = yes
+				opinion = {
+					target = root
+					value > -50
+				}
+				NOT = {
+					this = root
+				}
+				NOT = {
+					has_variable = denied_importer_commodity_coffee
+				}
+				can_export_commodity_coffee = yes
+				exports_commodity_coffee = no
+				is_ruler = yes
+				is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+				#monthly_character_balance > 1
+				
+				has_character_modifier = import_commodity_coffee_modifier_distance_3
+				
+				#if we ever reuse this logic to find better deals, don't bother looking if you already have
+				#a deal that is equal or better
+				root = {
+					NOR = {
+						has_character_modifier = import_commodity_coffee_modifier_distance_1
+						has_character_modifier = import_commodity_coffee_modifier_distance_2
+						has_character_modifier = import_commodity_coffee_modifier_distance_3
+						has_character_modifier = import_commodity_coffee_modifier_distance_4
+					}
+				}
+			}
+			alternative_limit = {
+				is_in_range_for_trade = yes
+				opinion = {
+					target = root
+					value > -50
+				}
+				NOT = {
+					this = root
+				}
+				NOT = {
+					has_variable = denied_importer_commodity_coffee
+				}
+				can_export_commodity_coffee = yes
+				exports_commodity_coffee = no
+				is_ruler = yes
+				is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+				#monthly_character_balance > 1
+				
+				has_character_modifier = import_commodity_coffee_modifier_distance_4
+				
+				#if we ever reuse this logic to find better deals, don't bother looking if you already have
+				#a deal that is equal or better
+				root = {
+					NOR = {
+						has_character_modifier = import_commodity_coffee_modifier_distance_1
+						has_character_modifier = import_commodity_coffee_modifier_distance_2
+						has_character_modifier = import_commodity_coffee_modifier_distance_3
+						has_character_modifier = import_commodity_coffee_modifier_distance_4
+						has_character_modifier = import_commodity_coffee_modifier_distance_5
+					}
+				}
+			}
+			alternative_limit = {
+				is_in_range_for_trade = yes
+				opinion = {
+					target = root
+					value > -50
+				}
+				NOT = {
+					this = root
+				}
+				NOT = {
+					has_variable = denied_importer_commodity_coffee
+				}
+				can_export_commodity_coffee = yes
+				exports_commodity_coffee = no
+				is_ruler = yes
+				is_landless_adventurer = no #TODO we should add merchant adventurers in the future
+				#monthly_character_balance > 1
+				
+				has_character_modifier = import_commodity_coffee_modifier_distance_5
+				
+				#if we ever reuse this logic to find better deals, don't bother looking if you already have
+				#a deal that is equal or better
+				root = {
+					NOR = {
+						has_character_modifier = import_commodity_coffee_modifier_distance_1
+						has_character_modifier = import_commodity_coffee_modifier_distance_2
+						has_character_modifier = import_commodity_coffee_modifier_distance_3
+						has_character_modifier = import_commodity_coffee_modifier_distance_4
+						has_character_modifier = import_commodity_coffee_modifier_distance_5
+					}
+				}
+			}
+			
+			save_scope_as = target
+		}
+		#TODO add an event that can be denied if the player is selected
+		if = {
+			limit = {
+				scope:target ?= {
+					exists = yes
+				}
+			}
+			save_scope_as = importer
+			scope:target = {
+				save_scope_as = exporter
+			}
+			
+			if = {
+				limit = {
+					OR = {
+						government_has_flag = government_is_high_republic
+						AND = {
+							government_has_mechanic = administrative
+							is_landed = no
+						}
+					}
+					scope:target = {
+						capital_province ?= {
+							save_temporary_scope_as = my_capital
+							scope:trade_initiator.capital_province ?= {
+								squared_distance = {
+									target = scope:my_capital
+									value > squared_distance_huge #722500 or 850 map-pixels. Roughly one Holy Roman Empire away (left to right).
+								}
+							}
+						}
+					}
+				}
+				
+				start_travel_plan = {
+					destination = scope:target.capital_province
+					on_start_on_action = import_commodity_coffee_start
+					on_travel_planner_cancel_on_action = import_commodity_coffee_travel_planner_exit
+					on_arrival_event = commodity_coffee.011
+					on_arrival_destinations = all_but_last
+				}
+				
+			}
+			#else_if = {
+			#	limit = {
+			#		scope:target = {
+			#			is_ai = yes
+			#		}
+			#	}
+			#	import_commodity_coffee_effect = yes
+			#
+			#	scope:target = {
+			#		export_commodity_coffee_effect = yes
+			#	}
+			#}
+			else = {
+				scope:target = {
+					trigger_event = commodity_coffee.012
+				}
+			}
+
+			
+			
+		}
+
+	
+	}
+	
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+		# PERSONALITY
+		ai_value_modifier = {
+			ai_greed = -0.25
+			#min = 0
+		}
+
+		## OPINION INFLUENCE
+		## target is random, can't really do this
+		#opinion_modifier = { # Compare Opinion modifier.
+		#	who = scope:recipient
+		#	opinion_target = scope:actor
+		#	multiplier = 0.25
+		#}
+	}
+	
+}

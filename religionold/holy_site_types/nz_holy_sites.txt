@@ -1,0 +1,454 @@
+############
+## SHARED ##
+############
+
+auckland = {
+	county = c_nz_auckland
+	barony = b_nz_auckland
+	character_modifier = {
+		name = holy_site_auckland_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+nz_wellington = {
+	county = c_nz_wellington
+	barony = b_nz_wellington
+	character_modifier = {
+		name = holy_site_nz_wellington_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+dunedin = {
+	county = c_nz_dunedin
+	barony = b_nz_dunedin
+	character_modifier = {
+		name = holy_site_dunedin_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+kerikeri = {
+	county = c_nz_bay_of_islands
+	barony = b_nz_kerikeri
+	character_modifier = {
+		name = holy_site_kerikeri_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+takaka = {
+	county = c_nz_golden_bay
+	barony = b_nz_takaka
+	character_modifier = {
+		name = holy_site_takaka_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+gisborne = {
+	county = c_nz_gisborne
+	barony = b_nz_gisborne
+	character_modifier = {
+		name = holy_site_gisborne_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+kaingaroa = {
+	county = c_rekohu
+	barony = b_nz_kaingaroa
+	character_modifier = {
+		name = holy_site_kaingaroa_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+invercargill = {
+	county = c_nz_invercargill
+	barony = b_nz_invercargill
+	character_modifier = {
+		name = holy_site_invercargill_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+queenstown = {
+	county = c_nz_queenstown
+	barony = b_nz_queenstown
+	character_modifier = {
+		name = holy_site_queenstown_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+taupo = {
+	county = c_nz_taupo
+	barony = b_nz_taupo
+	character_modifier = {
+		name = holy_site_taupo_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+napier = {
+	county = c_nz_napier
+	barony = b_nz_napier
+	character_modifier = {
+		name = holy_site_napier_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+###############
+## CHRISTIAN ##
+###############
+
+### Te Haahi Ratana ###
+
+ratana = {
+	county = c_nz_tiikeitia_ki_tai
+	barony = b_nz_ratana
+	# Church’s headquarters
+	character_modifier = {
+		name = holy_site_ratana_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+### Ringatu ###
+
+# gisborne
+# Alleged birthplace of Te Kooti; also where his hijacked ship made port
+
+puketapu = {
+	county = c_nz_kaweka
+	barony = b_nz_puketapu
+	# Where the Ringatu remained for two months, fortifying the pa
+	character_modifier = {
+		name = holy_site_puketapu_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+te_kuiti = {
+	county = c_nz_te_kuiti
+ 	barony = b_nz_te_kuiti
+	# Where Te Kooti challenged Kingitanga Tawhiao
+	character_modifier = {
+		name = holy_site_te_kuiti_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+ohope = {
+	county = c_nz_whakatane
+	barony = b_nz_ohope
+	# Where Te Kooti died; the place he was actually buried in remains unknown
+	character_modifier = {
+		name = holy_site_ohope_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+te_haroto  = {
+	county = c_nz_kaweka
+	barony = b_nz_te_haroto
+	# Where Whitmore tried building whaleboats to chase Te Kooti across Lake Waikaremoana; one of the boats remains there to this day.
+	character_modifier = {
+		name = holy_site__effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+# kaingaroa
+# Where Te Kooti escaped from prison
+
+### Pai Marire ###
+
+waverly = {
+	county = c_nz_patea
+	barony = b_nz_waverly
+	# Where Ua had his vision
+	character_modifier = {
+		name = holy_site_waverly_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+# kaingaroa
+# Where many Hauhau were imprisoned
+
+oakura = {
+	county = c_nz_new_plymouth
+	barony = b_nz_oakura
+	# Site of the Ahuahu Attack
+	character_modifier = {
+		name = holy_site_oakura_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+hibiscus = {
+	county = c_nz_north_shore
+	barony = b_nz_hibiscus
+	# Where Ua was imprisoned
+	character_modifier = {
+		name = holy_site_hibiscus_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+raetihi = {
+	county = c_nz_waimarino
+	barony = b_nz_raetihi
+	# Site of one of the East Coast Killings
+	character_modifier = {
+		name = holy_site_raetihi_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+# gisborne
+# Where Pai Marire missionaries were sent
+
+karori = {
+	county = c_nz_wellington
+	barony = b_nz_wellington
+	character_modifier = {
+		name = holy_site_karori_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+##############
+## MEMORIAL ##
+##############
+
+### Carillon Bells ###
+
+#nz_wellington
+# Where the Wellington War Memorial is located
+#auckland
+mt_somers = {
+	county = c_nz_hakatere
+	barony = b_nz_mt_somers
+	# Some of the stone used to build the monument was sourced here
+	character_modifier = {
+		name = holy_site_mt_somers_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+colville = {
+	county = c_nz_coromandel
+	barony = b_nz_colville
+	# Some of the stone used to build the monument was sourced here
+	character_modifier = {
+		name = holy_site_colville_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+# takaka
+# Some of the stone used to build the monument was sourced here
+whangarei = {
+	county = c_nz_whangarei
+	barony = b_nz_whangarei
+	# Some of the stone used to build the monument was sourced here
+	character_modifier = {
+		name = holy_site_whangarei_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+##################
+## COMMONWEALTH ##
+##################
+
+### Zealandic Governance ###
+
+# wellington
+# NZ's capital
+# auckland
+# Auckland War Memorial Museum
+# kerikeri
+# Treaty of Waitangi signing grounds
+# takaka
+# Where Abel Tasman disembarked
+christchurch = {
+	county = c_nz_christchurch	
+	barony = b_nz_christchurch
+	# Christchurch’s Canterbury Museum
+	character_modifier = {
+		name = holy_site_christchurch_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+blenheim = {
+	county = c_nz_wairau
+	barony = b_nz_blenheim
+	# Where the first Maori disembarked
+	character_modifier = {
+		name = holy_site_blenheim_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+################
+## POLYNESIAN ##
+################
+
+### Te Ao Maori ###
+
+eltham = {
+	county = c_nz_stratford
+	barony = b_nz_eltham
+	# Through where Mt. Taranaki travelled and eventually came to rest after losing a battle against Tongariro
+	character_modifier = {
+		name = holy_site_eltham_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+matata = {
+	county = c_nz_maketu
+	barony = b_nz_matata
+	# Where Ngatoro-i-rangi left his waka
+	character_modifier = {
+		name = holy_site_matata_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+tarawera = {
+	county = c_nz_te_ipu_wai
+	barony = b_nz_tarawera
+	# Where Ngatoro-i-rangi buried an atua
+	character_modifier = {
+		name = holy_site_tarawera_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+# nz_wellington
+# Where two taniwha, Whātaitai and Ngake, died
+
+tongariro = {
+	county = c_nz_turangi
+	barony = b_nz_tongariro
+# Where the local volcanoes are personified as mythological beings or ancestors – climbing them is forbidden
+	character_modifier = {
+		name = holy_site_tongariro_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+aoraki = {
+	county = c_nz_pukaki
+	barony = b_nz_mount_cook
+# Where Aoraki became a mountain after failing to perform a karakia
+	character_modifier = {
+		name = holy_site_aoraki_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+### Patupaiarehe ##3
+
+hobbiton = {
+	county = c_nz_matamata
+	barony = b_nz_matamata
+# Where the Hobbiton Movie Set is located
+	character_modifier = {
+		name = holy_site_hobbiton_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+# auckland
+
+# wellington
+
+# dunedin
+
+waimahora = {
+	county = c_nz_wharepuhunga
+	barony = b_nz_waimahora
+}
+
+rekohu = {
+	county = c_nz_rekohu
+}
+
+###########
+## ISLAM ##
+###########
+
+## Fianziyya ##
+
+# auckland
+# Where Fianz was founded; headquarters of one of its associations
+
+canterbury = {
+	county = c_nz_christchurch
+	barony = b_nz_christchurch
+	# Fianz association headquarters
+	character_modifier = {
+		name = holy_site_canterbury_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+# nz_wellington
+# Fianz association headquarters
+
+nz_hamilton = {
+	county = c_nz_hamilton
+	barony = b_nz_hamilton
+	# Fianz association headquarters
+	character_modifier = {
+		name = holy_site_nz_hamilton_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+palmerston_north = {
+	county = c_nz_palmerston
+	barony = b_nz_palmerston_north
+	# Fianz association headquarters
+	character_modifier = {
+		name = holy_site_palmerston_north_effect_name
+		learning_per_piety_level = 1
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+# dunedin
+# Fianz association headquarters

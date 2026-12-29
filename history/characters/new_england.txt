@@ -1,0 +1,271 @@
+﻿flowers1 = {
+    name = "William" 
+
+    dynasty = flowers
+    rite = thunderbolter
+    culture = new_english
+
+    trait = vengeful
+    trait = diligent
+    trait = arrogant
+
+    trait = education_martial_2
+
+    2627.7.3 = {
+        birth = yes
+    }
+
+}
+
+flowers2 = {
+    name = "Greg" 
+
+    dynasty = flowers
+    rite = phillipic
+    culture = new_english
+
+    trait = zealous
+
+    trait = education_diplomacy_3
+
+    2628.4.4 = {
+        birth = yes
+    }
+
+}
+
+flowers3 = {
+    name = "Backer" 
+
+    dynasty = flowers
+    rite = elizabethan
+    culture = new_english
+	
+	father = flowers2
+
+    trait = vengeful
+	trait = gregarious
+	trait = chaste
+
+    trait = education_intrigue_2
+
+    2645.4.11 = {
+        birth = yes
+    }
+
+}
+
+
+armidale1 = {
+    name = "Bowen" 
+    #dynasty
+    rite = anglo_catholic_rite
+    culture = new_english
+
+    trait = zealous
+
+    trait = education_learning_2
+
+    2616.6.6 = {
+        birth = yes
+    }
+}
+
+jumbuck1 = {
+    name = "Angus" 
+	
+	dynasty = jumbuck
+
+    rite = elizabethan
+    culture = new_english
+
+    trait = temperate
+	trait = impatient
+
+    trait = education_martial_1
+
+    2610.10.10 = {
+        birth = yes
+    }
+}
+
+ferrier1 = {
+    name = "Marsh" 
+	dynasty = ferrier
+    rite = elizabethan
+    culture = darling
+
+    trait = content
+
+    trait = education_intrigue_1
+
+    2624.4.5 = {
+        birth = yes
+    }
+}
+
+narra1 = {
+    name = "Wendy"
+	female = yes
+	dynasty = narra
+    rite = thunderbolter
+    culture = darling
+
+    trait = content
+
+    trait = education_martial_2
+
+    2630.4.5 = {
+        birth = yes
+    }
+}
+
+welsh1 = {
+    name = "Fox"
+	dynasty = welsh
+    rite = elizabethan
+    culture = new_english
+
+    trait = ambitious
+
+    trait = education_martial_2
+
+    2639.1.5 = {
+        birth = yes
+    }
+}
+
+axe1 = {
+    name = "Fredrick"
+	dynasty = axe
+    rite = thunderbolter
+    culture = new_english
+
+    trait = brave
+	trait = arbitrary
+
+    trait = education_stewardship_2
+
+    2638.1.2 = {
+        birth = yes
+    }
+}
+
+axe2 = {
+    name = "Indie"
+	female = yes
+	dynasty = axe
+    rite = thunderbolter
+    culture = new_english
+
+    trait = brave
+	trait = arbitrary
+
+    trait = education_learning_1
+
+    2640.1.2 = {
+        birth = yes
+    }
+}
+
+mundine1 = {
+    name = "Watt"
+	dynasty = mundine
+    rite = indigenous
+    culture = bundjalung
+
+    trait = just
+	trait = craven
+	trait = content
+	
+	trait = witch
+
+    trait = education_learning_2
+
+    2596.1.2 = {
+        birth = yes
+    }
+}
+
+cain1 = {
+    name = "Munro"
+	dynasty = cain
+    rite = baiamist
+    culture = kamilaroi
+
+    trait = stubborn
+	trait = compassionate
+	trait = brave
+
+    trait = education_martial_2
+
+    2625.1.2 = {
+        birth = yes
+    }
+}
+
+muni1 = {
+    name = "Kid"
+	dynasty = muni
+    rite = baiamist
+    culture = kamilaroi
+
+    trait = content
+	trait = greedy
+	trait = lazy
+	
+	father = muni2
+
+    trait = education_martial_2
+
+    2645.5.7 = {
+        birth = yes
+    }
+}
+
+muni2 = {
+    name = "Buruma"
+	dynasty = muni
+    rite = baiamist
+    culture = kamilaroi
+
+    trait = brave
+	trait = greedy
+	trait = content
+
+    trait = education_martial_3
+
+    2607.2.7 = {
+        birth = yes
+    }
+	2662.10.10 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+muni3 = {
+    name = "Mundy"
+	dynasty = muni
+    rite = baiamist
+    culture = kamilaroi
+
+    trait = just
+	trait = diligent
+	
+	father = muni2
+
+    trait = education_intrigue_1
+
+    2636.1.5 = {
+        birth = yes
+    }
+}
+
+pilliga0 = {
+    name = "Barwon"
+    culture = darling
+	rite = thunderbolter
+    2620.3.16 = {
+        birth = yes
+    }
+}

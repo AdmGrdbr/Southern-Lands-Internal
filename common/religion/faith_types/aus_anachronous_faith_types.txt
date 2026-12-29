@@ -1,0 +1,1351 @@
+﻿
+## UNIONIST
+
+unionist = {
+	main_rite = battler
+	faith_details = {
+		religion = unionist_religion
+		color = { 225 57 64 }
+		icon = battler
+		graphical_faith = catholic_gfx
+	}
+	holy_sites = {
+		melbourne
+		sydney
+		canberra
+		brisbane
+		ballarat
+	}
+    tenets = {
+        tenet_legalism
+        tenet_fair_go
+        tenet_social_ownership
+    }
+}
+
+## COMMONWEALTH
+
+commonwealthist = {
+	main_rite = elizabethan
+	faith_details = {
+		religion = commonwealth_religion
+		color = { 165 33 97 }
+		icon = elizabethan
+		religious_head = d_governor_general_aus
+	}
+
+	holy_sites = {
+		sydney
+		newcastle
+		paramatta
+		canberra
+		melbourne
+		brisbane
+	}
+	
+	tenets = {
+		tenet_meritocracy
+		tenet_struggle_submission
+		tenet_gnosticism
+	}
+	doctrines = {
+		doctrine_clerical_gender_female_only
+		doctrine_gender_female_dominated
+	}
+	holy_order_names = {
+		{ name = "holy_order_queens_guard" }
+		{ name = "holy_order_country_womens_corps" }
+	}
+}
+
+dominionist = {
+	main_rite = dominionist
+	faith_details = {
+		religion = commonwealth_religion
+		color = { 211 97 131 }
+		icon = dominionist
+	}
+	holy_sites = {
+		perth
+		carnavon
+		port_hedland
+		kalgoorlie
+		esperance
+	}
+	tenets = {
+		tenet_communal_identity
+		tenet_pursuit_of_power
+		tenet_pastoral_isolation
+	}
+
+	localization = {
+		HighGodName = dominionist_high_god_name
+		HighGodNamePossessive = dominionist_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_HE
+		HighGodHerselfHimself = CHARACTER_HIMSELF
+		HighGodHerHis = CHARACTER_HERHIS_HIS
+		HighGodNameAlternate = dominionist_high_god_name_alternate
+		HighGodNameAlternatePossessive = dominionist_high_god_name_alternate_possessive
+
+		#Creator
+		CreatorName = dominionist_creator_god_name
+		CreatorNamePossessive = dominionist_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_HE
+		CreatorHerHis = CHARACTER_HERHIS_HIS
+		CreatorHerHim = CHARACTER_HERHIM_HIM
+
+		#HealthGod
+		HealthGodName = dominionist_health_god_name
+		HealthGodNamePossessive = dominionist_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_HE
+		HealthGodHerHis = CHARACTER_HERHIS_HIS
+		HealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FertilityGod
+		FertilityGodName = dominionist_fertility_god_name
+		FertilityGodNamePossessive = dominionist_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_SHE
+		FertilityGodHerHis = CHARACTER_HERHIS_HER
+		FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+		#WealthGod
+		WealthGodName = dominionist_wealth_god_name
+		WealthGodNamePossessive = dominionist_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_HE
+		WealthGodHerHis = CHARACTER_HERHIS_HIS
+		WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#HouseholdGod
+		HouseholdGodName = dominionist_household_god_name
+		HouseholdGodNamePossessive = dominionist_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_HE
+		HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+		HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FateGod
+		FateGodName = dominionist_fate_god_name
+		FateGodNamePossessive = dominionist_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_HE
+		FateGodHerHis = CHARACTER_HERHIS_HIS
+		FateGodHerHim = CHARACTER_HERHIM_HIM
+
+		#KnowledgeGod
+		KnowledgeGodName = dominionist_knowledge_god_name
+		KnowledgeGodNamePossessive = dominionist_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WarGod
+		WarGodName = dominionist_war_god_name
+		WarGodNamePossessive = dominionist_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_HE
+		WarGodHerHis = CHARACTER_HERHIS_HIS
+		WarGodHerHim = CHARACTER_HERHIM_HIM
+
+		#TricksterGod
+		TricksterGodName = dominionist_trickster_god_name
+		TricksterGodNamePossessive = dominionist_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_HE
+		TricksterGodHerHis = CHARACTER_HERHIS_HIS
+		TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+		#NightGod
+		NightGodName = dominionist_night_god_name
+		NightGodNamePossessive = dominionist_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_HE
+		NightGodHerHis = CHARACTER_HERHIS_HIS
+		NightGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WaterGod
+		WaterGodName = dominionist_water_god_name
+		WaterGodNamePossessive = dominionist_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_HE
+		WaterGodHerHis = CHARACTER_HERHIS_HIS
+		WaterGodHerHim = CHARACTER_HERHIM_HIM
+
+
+		GoodGodNames = {
+			dominionist_high_god_name
+			dominionist_high_god_name_alternate
+			dominionist_health_god_name
+			dominionist_fertility_god_name
+			dominionist_wealth_god_name
+			dominionist_household_god_name
+			dominionist_knowledge_god_name
+			dominionist_war_god_name
+			dominionist_night_god_name
+			dominionist_creator_god_name
+		}
+		# PantheonTerm = dominionist_pantheon
+		# PantheonTermHasHave = pantheon_term_have
+		DevilName = dominionist_devil_name
+		DevilNamePossessive = dominionist_devil_name_possessive
+		DevilSheHe = CHARACTER_SHEHE_THEY
+		DevilHerHis = CHARACTER_HERHIS_THEIR
+		DevilHerselfHimself = CHARACTER_THEMSELF
+		EvilGodNames = {
+			dominionist_devil_name
+		}
+		# HouseOfWorship = dominionist_house_of_worship
+		# HouseOfWorship2 = dominionist_house_of_worship
+		# HouseOfWorship3 = dominionist_house_of_worship
+		# HouseOfWorshipPlural = dominionist_house_of_worship_plural
+		# ReligiousSymbol  = dominionist_religious_symbol
+		# ReligiousSymbol2 = dominionist_religious_symbol
+		# ReligiousSymbol3 = dominionist_religious_symbol
+		# ReligiousText = dominionist_religious_text
+		# ReligiousText2 = dominionist_religious_text
+		# ReligiousText3 = dominionist_religious_text
+		# ReligiousHeadName = dominionist_religious_head_title
+		# ReligiousHeadTitleName = dominionist_religious_head_title_name
+		# DevoteeMale = dominionist_devotee_male
+		# DevoteeMalePlural = dominionist_devotee_male_plural
+		# DevoteeFemale = dominionist_devotee_female
+		# DevoteeFemalePlural = dominionist_devotee_female_plural
+		# DevoteeNeuter = dominionist_devotee_neuter
+		# DevoteeNeuterPlural = dominionist_devotee_neuter_plural
+		# PriestMale = dominionist_priest
+		# PriestMalePlural = dominionist_priest_plural
+		# PriestFemale = dominionist_priest
+		# PriestFemalePlural = dominionist_priest_plural
+		# PriestNeuter = dominionist_priest
+		# PriestNeuterPlural = dominionist_priest_plural
+		# AltPriestTermPlural = dominionist_priest_alternate_plural
+		# BishopMale = dominionist_bishop
+		# BishopMalePlural = dominionist_priest_plural
+		# BishopFemale = dominionist_bishop
+		# BishopFemalePlural = dominionist_bishop_plural
+		# BishopNeuter = dominionist_bishop
+		# BishopNeuterPlural = dominionist_bishop_plural
+		# DivineRealm = dominionist_divine_realm
+		# DivineRealm2 = dominionist_divine_realm
+		# DivineRealm3 = dominionist_divine_realm
+		# PositiveAfterLife = dominionist_positive_afterlife
+		# PositiveAfterLife2 = dominionist_positive_afterlife
+		# PositiveAfterLife3 = dominionist_positive_afterlife
+		# NegativeAfterLife = dominionist_negative_afterlife
+		# NegativeAfterLife2 = dominionist_negative_afterlife
+		# NegativeAfterLife3 = dominionist_negative_afterlife
+		DeathDeityName = dominionist_death_deity_name
+		DeathDeityNamePossessive = dominionist_death_deity_name_possessive
+		DeathDeitySheHe = CHARACTER_SHEHE_HE
+		DeathDeityHerHis = CHARACTER_HERHIS_HIS
+		WitchGodName = witchgodname_dominionist
+		WitchGodNamePossessive = witchgodname_dominionist_possessive
+		WitchGodHerHis = CHARACTER_HERHIS_HIS
+		WitchGodSheHe = CHARACTER_SHEHE_HE
+		WitchGodHerHim = CHARACTER_HERHIM_HIM
+		WitchGodMistressMaster = master
+		WitchGodMotherFather = father
+
+	}
+}
+
+zealandic_governance = {
+	main_rite = zealandic_governance
+	faith_details = {
+		religion = commonwealth_religion
+		color = { 1 33 105 }
+		icon = zealandic_governance
+	}
+	
+	tenets = {
+		tenet_religious_legal_pronouncements
+		tenet_meritocracy
+	}
+	tenet_selection_pair = {
+		requires_dlc_flag = all_under_heaven
+		tenet = tenet_benevolent_governance
+		fallback_tenet = tenet_legalism
+	}
+
+	doctrines = {
+		special_doctrine_treaty_of_waitangi
+		doctrine_polytheist
+		doctrine_temporal_head
+		doctrine_gender_equal
+		doctrine_pluralism_pluralistic
+		doctrine_theocracy_lay_clergy
+		doctrine_consanguinity_restricted
+		doctrine_homosexuality_accepted
+		doctrine_kinslaying_extended_family_crime
+		doctrine_witchcraft_crime
+		doctrine_clerical_function_control
+		doctrine_clerical_gender_either
+		doctrine_clerical_succession_temporal_appointment
+	}
+
+	holy_order_names = {
+		{ name = "holy_order_royal_new_zealand_army" }
+		{ name = "holy_order_pioneer_battalion" }
+	}
+
+	localization = {
+		HighGodName = dominionist_high_god_name
+		HighGodNamePossessive = dominionist_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_HE
+		HighGodHerselfHimself = CHARACTER_HIMSELF
+		HighGodHerHis = CHARACTER_HERHIS_HIS
+		HighGodNameAlternate = dominionist_high_god_name_alternate
+		HighGodNameAlternatePossessive = dominionist_high_god_name_alternate_possessive
+
+		#Creator
+		CreatorName = dominionist_creator_god_name
+		CreatorNamePossessive = dominionist_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_HE
+		CreatorHerHis = CHARACTER_HERHIS_HIS
+		CreatorHerHim = CHARACTER_HERHIM_HIM
+
+		#HealthGod
+		HealthGodName = dominionist_health_god_name
+		HealthGodNamePossessive = dominionist_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_HE
+		HealthGodHerHis = CHARACTER_HERHIS_HIS
+		HealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FertilityGod
+		FertilityGodName = dominionist_fertility_god_name
+		FertilityGodNamePossessive = dominionist_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_SHE
+		FertilityGodHerHis = CHARACTER_HERHIS_HER
+		FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+		#WealthGod
+		WealthGodName = dominionist_wealth_god_name
+		WealthGodNamePossessive = dominionist_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_HE
+		WealthGodHerHis = CHARACTER_HERHIS_HIS
+		WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#HouseholdGod
+		HouseholdGodName = dominionist_household_god_name
+		HouseholdGodNamePossessive = dominionist_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_HE
+		HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+		HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FateGod
+		FateGodName = dominionist_fate_god_name
+		FateGodNamePossessive = dominionist_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_HE
+		FateGodHerHis = CHARACTER_HERHIS_HIS
+		FateGodHerHim = CHARACTER_HERHIM_HIM
+
+		#KnowledgeGod
+		KnowledgeGodName = dominionist_knowledge_god_name
+		KnowledgeGodNamePossessive = dominionist_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WarGod
+		WarGodName = dominionist_war_god_name
+		WarGodNamePossessive = dominionist_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_HE
+		WarGodHerHis = CHARACTER_HERHIS_HIS
+		WarGodHerHim = CHARACTER_HERHIM_HIM
+
+		#TricksterGod
+		TricksterGodName = dominionist_trickster_god_name
+		TricksterGodNamePossessive = dominionist_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_HE
+		TricksterGodHerHis = CHARACTER_HERHIS_HIS
+		TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+		#NightGod
+		NightGodName = dominionist_night_god_name
+		NightGodNamePossessive = dominionist_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_HE
+		NightGodHerHis = CHARACTER_HERHIS_HIS
+		NightGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WaterGod
+		WaterGodName = dominionist_water_god_name
+		WaterGodNamePossessive = dominionist_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_HE
+		WaterGodHerHis = CHARACTER_HERHIS_HIS
+		WaterGodHerHim = CHARACTER_HERHIM_HIM
+
+
+		GoodGodNames = {
+			dominionist_high_god_name
+			dominionist_high_god_name_alternate
+			dominionist_health_god_name
+			dominionist_fertility_god_name
+			dominionist_wealth_god_name
+			dominionist_household_god_name
+			dominionist_knowledge_god_name
+			dominionist_war_god_name
+			dominionist_night_god_name
+			dominionist_creator_god_name
+		}
+		# PantheonTerm = dominionist_pantheon
+		# PantheonTermHasHave = pantheon_term_have
+		DevilName = dominionist_devil_name
+		DevilNamePossessive = dominionist_devil_name_possessive
+		DevilSheHe = CHARACTER_SHEHE_THEY
+		DevilHerHis = CHARACTER_HERHIS_THEIR
+		DevilHerselfHimself = CHARACTER_THEMSELF
+		EvilGodNames = {
+			dominionist_devil_name
+		}
+		# HouseOfWorship = dominionist_house_of_worship
+		# HouseOfWorship2 = dominionist_house_of_worship
+		# HouseOfWorship3 = dominionist_house_of_worship
+		# HouseOfWorshipPlural = dominionist_house_of_worship_plural
+		# ReligiousSymbol  = dominionist_religious_symbol
+		# ReligiousSymbol2 = dominionist_religious_symbol
+		# ReligiousSymbol3 = dominionist_religious_symbol
+		# ReligiousText = dominionist_religious_text
+		# ReligiousText2 = dominionist_religious_text
+		# ReligiousText3 = dominionist_religious_text
+		# ReligiousHeadName = dominionist_religious_head_title
+		# ReligiousHeadTitleName = dominionist_religious_head_title_name
+		# DevoteeMale = dominionist_devotee_male
+		# DevoteeMalePlural = dominionist_devotee_male_plural
+		# DevoteeFemale = dominionist_devotee_female
+		# DevoteeFemalePlural = dominionist_devotee_female_plural
+		# DevoteeNeuter = dominionist_devotee_neuter
+		# DevoteeNeuterPlural = dominionist_devotee_neuter_plural
+		# PriestMale = dominionist_priest
+		# PriestMalePlural = dominionist_priest_plural
+		# PriestFemale = dominionist_priest
+		# PriestFemalePlural = dominionist_priest_plural
+		# PriestNeuter = dominionist_priest
+		# PriestNeuterPlural = dominionist_priest_plural
+		# AltPriestTermPlural = dominionist_priest_alternate_plural
+		# BishopMale = dominionist_bishop
+		# BishopMalePlural = dominionist_priest_plural
+		# BishopFemale = dominionist_bishop
+		# BishopFemalePlural = dominionist_bishop_plural
+		# BishopNeuter = dominionist_bishop
+		# BishopNeuterPlural = dominionist_bishop_plural
+		# DivineRealm = dominionist_divine_realm
+		# DivineRealm2 = dominionist_divine_realm
+		# DivineRealm3 = dominionist_divine_realm
+		# PositiveAfterLife = dominionist_positive_afterlife
+		# PositiveAfterLife2 = dominionist_positive_afterlife
+		# PositiveAfterLife3 = dominionist_positive_afterlife
+		# NegativeAfterLife = dominionist_negative_afterlife
+		# NegativeAfterLife2 = dominionist_negative_afterlife
+		# NegativeAfterLife3 = dominionist_negative_afterlife
+		DeathDeityName = dominionist_death_deity_name
+		DeathDeityNamePossessive = dominionist_death_deity_name_possessive
+		DeathDeitySheHe = CHARACTER_SHEHE_HE
+		DeathDeityHerHis = CHARACTER_HERHIS_HIS
+		WitchGodName = witchgodname_dominionist
+		WitchGodNamePossessive = witchgodname_dominionist_possessive
+		WitchGodHerHis = CHARACTER_HERHIS_HIS
+		WitchGodSheHe = CHARACTER_SHEHE_HE
+		WitchGodHerHim = CHARACTER_HERHIM_HIM
+		WitchGodMistressMaster = master
+		WitchGodMotherFather = father
+	}
+}
+
+## MEMORIAL
+
+tombed = {
+	faith_details = {
+		religion = memorial_religion
+		color = { 180 152 99 }
+		icon = tombed
+	}
+	holy_sites = {
+		canberra
+		sydney
+		melbourne
+		brisbane
+		adelaide
+	}
+	
+	doctrine = tenet_ancestor_worship
+	doctrine = tenet_legalism
+	doctrine = tenet_unrelenting_faith
+	
+	doctrine = doctrine_pilgrimage_mandatory
+
+	localization = {
+		HouseOfWorship = tombed_house_of_worship
+		HouseOfWorship2 = tombed_house_of_worship
+		HouseOfWorship3 = tombed_house_of_worship
+		HouseOfWorshipPlural = tombed_house_of_worship_plural
+	}
+}
+
+returned = {
+	faith_details = {
+		religion = memorial_religion
+		color = { 167 88 16 }
+		icon = returned
+	}
+
+	holy_sites = {
+		canberra
+		sydney
+		melbourne
+		brisbane
+		adelaide
+	}
+
+	doctrine = tenet_ancestor_worship
+	doctrine = tenet_monasticism
+	doctrine = tenet_ritual_hospitality
+
+	localization = {
+		HouseOfWorship = returned_house_of_worship
+		HouseOfWorship2 = returned_house_of_worship
+		HouseOfWorship3 = returned_house_of_worship
+		HouseOfWorshipPlural = returned_house_of_worship_plural
+		ReligiousSymbol  = returned_religious_symbol
+		ReligiousSymbol2 = returned_religious_symbol
+		ReligiousSymbol3 = returned_religious_symbol
+		ReligiousText = returned_religious_text
+		ReligiousText2 = returned_religious_text
+		ReligiousText3 = returned_religious_text
+	}
+}
+
+marcher = {
+	faith_details = {
+		religion = memorial_religion
+		color = { 130 87 18 }
+		icon = marcher
+		religious_head = d_cooee_march
+	}
+	doctrine = tenet_ancestor_worship
+	doctrine = tenet_mendicant_preachers
+	doctrine = tenet_armed_pilgrimages
+	
+	doctrine = doctrine_pilgrimage_mandatory
+	
+	holy_sites = {
+		sydney
+		lithgow
+		gilgandra
+		orange
+		dubbo
+	}
+
+	localization = {
+		HighGodName = marcher_high_god_name
+		HighGodNamePossessive = marcher_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_THEY
+		HighGodHerselfHimself = CHARACTER_THEMSELF
+		HighGodHerHis = CHARACTER_HERHIS_THEIR
+		HighGodNameAlternate = marcher_high_god_name_alternate
+		HighGodNameAlternatePossessive = marcher_high_god_name_alternate_possessive
+
+		#Creator
+		CreatorName = marcher_creator_god_name
+		CreatorNamePossessive = marcher_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_HE
+		CreatorHerHis = CHARACTER_HERHIS_HIS
+		CreatorHerHim = CHARACTER_HERHIM_HIM
+
+		#HealthGod
+		HealthGodName = marcher_health_god_name
+		HealthGodNamePossessive = marcher_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_HE
+		HealthGodHerHis = CHARACTER_HERHIS_HIS
+		HealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FertilityGod
+		FertilityGodName = marcher_fertility_god_name
+		FertilityGodNamePossessive = marcher_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_THEY
+		FertilityGodHerHis = CHARACTER_HERHIS_THEIR
+		FertilityGodHerHim = CHARACTER_HERHIM_THEM
+
+		#WealthGod
+		WealthGodName = marcher_wealth_god_name
+		WealthGodNamePossessive = marcher_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_THEY
+		WealthGodHerHis = CHARACTER_HERHIS_THEIR
+		WealthGodHerHim = CHARACTER_HERHIM_THEM
+
+		#HouseholdGod
+		HouseholdGodName = marcher_household_god_name
+		HouseholdGodNamePossessive = marcher_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_THEY
+		HouseholdGodHerHis = CHARACTER_HERHIS_THEIR
+		HouseholdGodHerHim = CHARACTER_HERHIM_THEM
+
+		#FateGod
+		FateGodName = marcher_fate_god_name
+		FateGodNamePossessive = marcher_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_THEY
+		FateGodHerHis = CHARACTER_HERHIS_THEIR
+		FateGodHerHim = CHARACTER_HERHIM_THEM
+
+		#KnowledgeGod
+		KnowledgeGodName = marcher_knowledge_god_name
+		KnowledgeGodNamePossessive = marcher_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_THEY
+		KnowledgeGodHerHis = CHARACTER_HERHIS_THEIR
+		KnowledgeGodHerHim = CHARACTER_HERHIM_THEM
+
+		#WarGod
+		WarGodName = marcher_war_god_name
+		WarGodNamePossessive = marcher_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_THEY
+		WarGodHerHis = CHARACTER_HERHIS_THEIR
+		WarGodHerHim = CHARACTER_HERHIM_THEM
+
+		#TricksterGod
+		TricksterGodName = marcher_trickster_god_name
+		TricksterGodNamePossessive = marcher_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_THEY
+		TricksterGodHerHis = CHARACTER_HERHIS_THEIR
+		TricksterGodHerHim = CHARACTER_HERHIM_THEM
+
+		#NightGod
+		NightGodName = marcher_night_god_name
+		NightGodNamePossessive = marcher_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_THEY
+		NightGodHerHis = CHARACTER_HERHIS_THEIR
+		NightGodHerHim = CHARACTER_HERHIM_THEM
+
+		#WaterGod
+		WaterGodName = marcher_water_god_name
+		WaterGodNamePossessive = marcher_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_THEY
+		WaterGodHerHis = CHARACTER_HERHIS_THEIR
+		WaterGodHerHim = CHARACTER_HERHIM_THEM
+
+		HouseOfWorship = marcher_house_of_worship
+		HouseOfWorship2 = marcher_house_of_worship
+		HouseOfWorship3 = marcher_house_of_worship
+		HouseOfWorshipPlural = marcher_house_of_worship_plural
+		ReligiousSymbol  = marcher_religious_symbol
+		ReligiousSymbol2 = marcher_religious_symbol
+		ReligiousSymbol3 = marcher_religious_symbol
+		ReligiousText = marcher_religious_text
+		ReligiousText2 = marcher_religious_text
+		ReligiousText3 = marcher_religious_text
+	}
+}
+
+sunraised = {
+	faith_details = {
+		religion = memorial_religion
+		color = { 255 187 140 }
+		icon = sunraised
+	}
+	holy_sites = {
+		coober_pedy
+		broken_hill
+		mildura
+		horsham
+		bendigo
+	}
+
+	doctrine = tenet_pacifism
+	doctrine = tenet_hedonistic
+	doctrine = tenet_sun_worship
+	
+	doctrine = doctrine_gender_male_dominated
+	doctrine = doctrine_pluralism_pluralistic
+	doctrine = doctrine_theocracy_lay_clergy
+	doctrine = doctrine_clerical_function_alms_and_pacification
+	doctrine = doctrine_bastardry_none
+
+	localization = {
+		HighGodName = sunraised_high_god_name
+		HighGodNamePossessive = sunraised_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_THEY
+		HighGodHerselfHimself = CHARACTER_THEMSELF
+		HighGodHerHis = CHARACTER_HERHIS_THEIR
+		HighGodNameAlternate = sunraised_high_god_name_alternate
+		HighGodNameAlternatePossessive = sunraised_high_god_name_alternate_possessive
+
+		#Creator
+		CreatorName = sunraised_creator_god_name
+		CreatorNamePossessive = sunraised_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_THEY
+		CreatorHerHis = CHARACTER_HERHIS_THEIR
+		CreatorHerHim = CHARACTER_HERHIM_THEM
+
+		#HealthGod
+		HealthGodName = sunraised_health_god_name
+		HealthGodNamePossessive = sunraised_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_HE
+		HealthGodHerHis = CHARACTER_HERHIS_HIS
+		HealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FertilityGod
+		FertilityGodName = sunraised_fertility_god_name
+		FertilityGodNamePossessive = sunraised_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_THEY
+		FertilityGodHerHis = CHARACTER_HERHIS_THEIR
+		FertilityGodHerHim = CHARACTER_HERHIM_THEM
+
+		#WealthGod
+		WealthGodName = sunraised_wealth_god_name
+		WealthGodNamePossessive = sunraised_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_THEY
+		WealthGodHerHis = CHARACTER_HERHIS_THEIR
+		WealthGodHerHim = CHARACTER_HERHIM_THEM
+
+		#HouseholdGod
+		HouseholdGodName = sunraised_household_god_name
+		HouseholdGodNamePossessive = sunraised_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_THEY
+		HouseholdGodHerHis = CHARACTER_HERHIS_THEIR
+		HouseholdGodHerHim = CHARACTER_HERHIM_THEM
+
+		#FateGod
+		FateGodName = sunraised_fate_god_name
+		FateGodNamePossessive = sunraised_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_THEY
+		FateGodHerHis = CHARACTER_HERHIS_THEIR
+		FateGodHerHim = CHARACTER_HERHIM_THEM
+
+		#KnowledgeGod
+		KnowledgeGodName = sunraised_knowledge_god_name
+		KnowledgeGodNamePossessive = sunraised_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_THEY
+		KnowledgeGodHerHis = CHARACTER_HERHIS_THEIR
+		KnowledgeGodHerHim = CHARACTER_HERHIM_THEM
+
+		#WarGod
+		WarGodName = sunraised_war_god_name
+		WarGodNamePossessive = sunraised_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_THEY
+		WarGodHerHis = CHARACTER_HERHIS_THEIR
+		WarGodHerHim = CHARACTER_HERHIM_THEM
+
+		#TricksterGod
+		TricksterGodName = sunraised_trickster_god_name
+		TricksterGodNamePossessive = sunraised_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_THEY
+		TricksterGodHerHis = CHARACTER_HERHIS_THEIR
+		TricksterGodHerHim = CHARACTER_HERHIM_THEM
+
+		#NightGod
+		NightGodName = sunraised_night_god_name
+		NightGodNamePossessive = sunraised_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_THEY
+		NightGodHerHis = CHARACTER_HERHIS_THEIR
+		NightGodHerHim = CHARACTER_HERHIM_THEM
+
+		#WaterGod
+		WaterGodName = sunraised_water_god_name
+		WaterGodNamePossessive = sunraised_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_THEY
+		WaterGodHerHis = CHARACTER_HERHIS_THEIR
+		WaterGodHerHim = CHARACTER_HERHIM_THEM
+
+		# HouseOfWorship = sunraised_house_of_worship
+		# HouseOfWorship2 = sunraised_house_of_worship
+		# HouseOfWorship3 = sunraised_house_of_worship
+		# HouseOfWorshipPlural = sunraised_house_of_worship_plural
+		# ReligiousSymbol  = sunraised_religious_symbol
+		# ReligiousSymbol2 = sunraised_religious_symbol
+		# ReligiousSymbol3 = sunraised_religious_symbol
+		# ReligiousText = sunraised_religious_text
+		# ReligiousText2 = sunraised_religious_text
+		# ReligiousText3 = sunraised_religious_text
+	}
+}
+
+nackeroo = {
+	faith_details = {
+		religion = memorial_religion
+		color = { 226 179 74 }
+		icon = nackeroo
+		religious_head = d_nackeroo_unit
+	}
+
+	doctrine = tenet_mendicant_preachers
+	doctrine = tenet_warmonger
+	doctrine = tenet_tax_nonbelievers
+	
+	doctrine = doctrine_witchcraft_accepted
+	
+	holy_sites = {
+		darwin
+		katherine
+		broome
+		townsville
+		torres_strait_islands
+	}
+
+	localization = {
+		HighGodName = nackeroo_high_god_name
+		HighGodNamePossessive = nackeroo_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_IT
+		HighGodHerselfHimself = CHARACTER_ITSELF
+		HighGodHerHis = CHARACTER_HERHIS_ITS
+		HighGodNameAlternate = nackeroo_high_god_name_alternate
+		HighGodNameAlternatePossessive = nackeroo_high_god_name_alternate_possessive
+
+		#Creator
+		CreatorName = nackeroo_creator_god_name
+		CreatorNamePossessive = nackeroo_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_IT
+		CreatorHerHis = CHARACTER_HERHIS_ITS
+		CreatorHerHim = CHARACTER_HERHIM_IT
+
+		#HealthGod
+		HealthGodName = nackeroo_health_god_name
+		HealthGodNamePossessive = nackeroo_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_HE
+		HealthGodHerHis = CHARACTER_HERHIS_HIS
+		HealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FertilityGod
+		FertilityGodName = nackeroo_fertility_god_name
+		FertilityGodNamePossessive = nackeroo_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_SHE
+		FertilityGodHerHis = CHARACTER_HERHIS_HER
+		FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+		#WealthGod
+		WealthGodName = nackeroo_wealth_god_name
+		WealthGodNamePossessive = nackeroo_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_HE
+		WealthGodHerHis = CHARACTER_HERHIS_HIS
+		WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#HouseholdGod
+		HouseholdGodName = nackeroo_household_god_name
+		HouseholdGodNamePossessive = nackeroo_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_HE
+		HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+		HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FateGod
+		FateGodName = nackeroo_fate_god_name
+		FateGodNamePossessive = nackeroo_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_HE
+		FateGodHerHis = CHARACTER_HERHIS_HIS
+		FateGodHerHim = CHARACTER_HERHIM_HIM
+
+		#KnowledgeGod
+		KnowledgeGodName = nackeroo_knowledge_god_name
+		KnowledgeGodNamePossessive = nackeroo_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WarGod
+		WarGodName = nackeroo_war_god_name
+		WarGodNamePossessive = nackeroo_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_HE
+		WarGodHerHis = CHARACTER_HERHIS_HIS
+		WarGodHerHim = CHARACTER_HERHIM_HIM
+
+		#TricksterGod
+		TricksterGodName = nackeroo_trickster_god_name
+		TricksterGodNamePossessive = nackeroo_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_HE
+		TricksterGodHerHis = CHARACTER_HERHIS_HIS
+		TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+		#NightGod
+		NightGodName = nackeroo_night_god_name
+		NightGodNamePossessive = nackeroo_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_HE
+		NightGodHerHis = CHARACTER_HERHIS_HIS
+		NightGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WaterGod
+		WaterGodName = nackeroo_water_god_name
+		WaterGodNamePossessive = nackeroo_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_HE
+		WaterGodHerHis = CHARACTER_HERHIS_HIS
+		WaterGodHerHim = CHARACTER_HERHIM_HIM
+
+
+		GoodGodNames = {
+			nackeroo_high_god_name
+			nackeroo_high_god_name_alternate
+			nackeroo_health_god_name
+			nackeroo_fertility_god_name
+			nackeroo_wealth_god_name
+			nackeroo_household_god_name
+			nackeroo_knowledge_god_name
+			nackeroo_war_god_name
+			nackeroo_night_god_name
+			nackeroo_creator_god_name
+			nackeroo_trickster_god_name
+		}
+		# PantheonTerm = nackeroo_pantheon
+		# PantheonTerm2 = nackeroo_pantheon
+		# PantheonTerm3 = nackeroo_pantheon
+		PantheonTermHasHave = pantheon_term_have
+		EvilGodNames = {
+			memorial_devil_name
+			memorial_evil_god_emperor
+			memorial_evil_god_sultan
+			memorial_evil_god_kaiser
+			memorial_evil_god_fuhrer
+		}
+	}
+}
+
+anzus = {
+	faith_details = {
+		religion = memorial_religion
+		color = { 60 87 118 }
+		icon = anzus
+	}
+	holy_sites = {
+		darwin
+		pine_gap
+		brisbane
+		torres_strait_islands
+		sydney
+	}
+	
+	doctrine = tenet_ancestor_worship
+	doctrine = tenet_mendicant_preachers
+	doctrine = tenet_armed_pilgrimages
+}
+
+flying_doctors = {
+	faith_details = {
+		color = { 255 0 0 }
+		icon = flying_doctors
+		religious_head = d_flying_doctors
+		religion = memorial_religion
+	}
+	
+	holy_sites = {
+		darwin
+		broome
+		alice_springs
+		boulia
+		martu
+	}
+
+	doctrine = tenet_sacred_childbirth
+	doctrine = tenet_mendicant_preachers
+	doctrine = tenet_pacifism
+}
+
+mariners = {
+	faith_details = {
+		color = { 40 50 100 }
+		icon = fleet_blessed
+		religion = memorial_religion
+	}
+
+	holy_sites = {
+		fremantle  #HMAS Stirling
+		geraldton
+		port_hedland
+		moondyne_cave
+		broome
+	}
+
+	doctrine = tenet_astrology
+	doctrine = tenet_sea_change
+	doctrine = tenet_lest_we_forget
+
+	doctrine = doctrine_no_head
+	doctrine = doctrine_pluralism_pluralistic
+
+	doctrine = doctrine_divorce_approval
+	doctrine = doctrine_bastardry_legitimization
+	doctrine = doctrine_consanguinity_aunt_nephew_and_uncle_niece
+
+	doctrine = doctrine_clerical_function_alms_and_pacification
+	doctrine = doctrine_clerical_gender_either
+	doctrine = doctrine_funeral_water_burial	
+}
+
+sovereignist = {
+	faith_details = {
+		color = { 99 99 255 }
+		icon = sovereignist
+		religion = memorial_religion
+	}
+	
+	holy_sites = {
+		canberra
+		sydney
+		melbourne
+		brisbane
+		adelaide
+	}
+	
+	doctrine = tenet_pacifism
+	doctrine = tenet_adaptive
+	doctrine = tenet_meritocracy
+	
+	doctrine = doctrine_witchcraft_virtuous
+
+	localization = {
+		#Creator
+		CreatorName = sovereignist_creator_god_name
+		CreatorNamePossessive = sovereignist_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_IT
+		CreatorHerHis = CHARACTER_HERHIS_ITS
+		CreatorHerHim = CHARACTER_HERHIM_IT
+
+		#HealthGod
+		HealthGodName = sovereignist_health_god_name
+		HealthGodNamePossessive = sovereignist_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_HE
+		HealthGodHerHis = CHARACTER_HERHIS_HIS
+		HealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FertilityGod
+		FertilityGodName = sovereignist_fertility_god_name
+		FertilityGodNamePossessive = sovereignist_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_SHE
+		FertilityGodHerHis = CHARACTER_HERHIS_HER
+		FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+		#WealthGod
+		WealthGodName = sovereignist_wealth_god_name
+		WealthGodNamePossessive = sovereignist_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_HE
+		WealthGodHerHis = CHARACTER_HERHIS_HIS
+		WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#HouseholdGod
+		HouseholdGodName = sovereignist_household_god_name
+		HouseholdGodNamePossessive = sovereignist_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_HE
+		HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+		HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FateGod
+		FateGodName = sovereignist_fate_god_name
+		FateGodNamePossessive = sovereignist_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_HE
+		FateGodHerHis = CHARACTER_HERHIS_HIS
+		FateGodHerHim = CHARACTER_HERHIM_HIM
+
+		#KnowledgeGod
+		KnowledgeGodName = sovereignist_knowledge_god_name
+		KnowledgeGodNamePossessive = sovereignist_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WarGod
+		WarGodName = sovereignist_war_god_name
+		WarGodNamePossessive = sovereignist_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_HE
+		WarGodHerHis = CHARACTER_HERHIS_HIS
+		WarGodHerHim = CHARACTER_HERHIM_HIM
+
+		#TricksterGod
+		TricksterGodName = sovereignist_trickster_god_name
+		TricksterGodNamePossessive = sovereignist_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_SHE
+		TricksterGodHerHis = CHARACTER_HERHIS_HER
+		TricksterGodHerHim = CHARACTER_HERHIM_HER
+
+		#NightGod
+		NightGodName = sovereignist_night_god_name
+		NightGodNamePossessive = sovereignist_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_HE
+		NightGodHerHis = CHARACTER_HERHIS_HIS
+		NightGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WaterGod
+		WaterGodName = sovereignist_water_god_name
+		WaterGodNamePossessive = sovereignist_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_HE
+		WaterGodHerHis = CHARACTER_HERHIS_HIS
+		WaterGodHerHim = CHARACTER_HERHIM_HIM
+
+		HouseOfWorship = sovereignist_house_of_worship
+		HouseOfWorship2 = sovereignist_house_of_worship
+		HouseOfWorship3 = sovereignist_house_of_worship
+		HouseOfWorshipPlural = sovereignist_house_of_worship_plural
+		ReligiousSymbol  = sovereignist_religious_symbol
+		ReligiousSymbol2 = sovereignist_religious_symbol
+		ReligiousSymbol3 = sovereignist_religious_symbol
+		ReligiousText = sovereignist_religious_text
+		ReligiousText2 = sovereignist_religious_text
+		ReligiousText3 = sovereignist_religious_text
+		ReligiousHeadName = sovereignist_religious_head_title
+		ReligiousHeadTitleName = sovereignist_religious_head_title_name
+		# DeathDeityName = sovereignist_death_deity_name
+		# DeathDeityNamePossessive = sovereignist_death_deity_name_possessive
+		# DeathDeitySheHe = CHARACTER_SHEHE_IT
+		# DeathDeityHerHis = CHARACTER_HERHIS_ITS
+		# WitchGodName = witchgodname_sovereignist
+		# WitchGodNamePossessive = witchgodname_sovereignist_possessive
+		# WitchGodHerHis = CHARACTER_HERHIS_HER
+		# WitchGodSheHe = CHARACTER_SHEHE_SHE
+		# WitchGodHerHim = CHARACTER_HERHIM_HER
+		# WitchGodMistressMaster = master
+		# WitchGodMotherFather = father
+	}
+}
+
+carillon_bells = {
+	faith_details = {
+		color = { 37 150 190 }
+		icon = carillon_bells
+		religion = memorial_religion
+    }
+
+	holy_sites = {
+		nz_wellington
+		auckland
+		mt_somers
+		colville
+		takaka
+		whangarei
+	}
+	
+	tenets = {
+		tenet_ancestor_worship
+		tenet_vows_of_poverty
+		tenet_lest_we_forget
+	}
+
+	doctrine = doctrine_pluralism_pluralistic
+	doctrine = doctrine_consanguinity_restricted
+	doctrine = doctrine_kinslaying_close_kin_crime
+
+	# Regional Tolerance
+	doctrine = special_doctrine_treaty_of_waitangi
+
+	holy_order_names = {
+		name = holy_order_stretcher_bearers
+	}
+	
+	localization = {
+		HighGodName = carillon_high_god_name
+		HighGodName2 = carillon_high_god_name_1
+		HighGodName3 = carillon_high_god_name_2
+
+		HighGodNamePossessive = carillon_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_IT
+		HighGodHerselfHimself = CHARACTER_ITSELF
+		HighGodHerHis = CHARACTER_HERHIS_ITS
+		HighGodNameAlternate = carillon_high_god_name_alternate
+		HighGodNameAlternatePossessive = carillon_high_god_name_alternate_possessive
+
+		#Creator
+		CreatorName = carillon_high_god_name
+		CreatorNamePossessive = carillon_high_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_IT
+		CreatorHerHis = CHARACTER_HERHIS_ITS
+		CreatorHerHim = CHARACTER_HERHIM_IT
+
+		#HealthGod
+		HealthGodName = carillon_health_god_name
+		HealthGodNamePossessive = carillon_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_IT
+		HealthGodHerHis = CHARACTER_HERHIS_ITS
+		HealthGodHerHim = CHARACTER_HERHIM_IT
+
+		#FertilityGod
+		FertilityGodName = carillon_fertility_god_name
+		FertilityGodNamePossessive = carillon_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_IT
+		FertilityGodHerHis = CHARACTER_HERHIS_ITS
+		FertilityGodHerHim = CHARACTER_HERHIM_IT
+
+		#WealthGod
+		WealthGodName = carillon_high_god_name_alternate
+		WealthGodNamePossessive = carillon_high_god_name_alternate_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_IT
+		WealthGodHerHis = CHARACTER_HERHIS_ITS
+		WealthGodHerHim = CHARACTER_HERHIM_IT
+
+		#HouseholdGod
+		HouseholdGodName = carillon_household_god_name
+		HouseholdGodNamePossessive = carillon_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_IT
+		HouseholdGodHerHis = CHARACTER_HERHIS_ITS
+		HouseholdGodHerHim = CHARACTER_HERHIM_IT
+
+		#FateGod
+		FateGodName = carillon_fate_god_name
+		FateGodNamePossessive = carillon_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_IT
+		FateGodHerHis = CHARACTER_HERHIS_ITS
+		FateGodHerHim = CHARACTER_HERHIM_IT
+
+		#KnowledgeGod
+		KnowledgeGodName = carillon_knowledge_god_name
+		KnowledgeGodNamePossessive = carillon_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_IT
+		KnowledgeGodHerHis = CHARACTER_HERHIS_ITS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_IT
+
+		#WarGod
+		WarGodName = carillon_war_god_name
+		WarGodNamePossessive = carillon_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_IT
+		WarGodHerHis = CHARACTER_HERHIS_ITS
+		WarGodHerHim = CHARACTER_HERHIM_IT
+
+		#TricksterGod
+		TricksterGodName = carillon_trickster_god_name
+		TricksterGodNamePossessive = carillon_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_IT
+		TricksterGodHerHis = CHARACTER_HERHIS_ITS
+		TricksterGodHerHim = CHARACTER_HERHIM_IT
+
+		#NightGod
+		NightGodName = carillon_night_god_name
+		NightGodNamePossessive = carillon_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_IT
+		NightGodHerHis = CHARACTER_HERHIS_ITS
+		NightGodHerHim = CHARACTER_HERHIM_IT
+
+		#WaterGod
+		WaterGodName = carillon_water_god_name
+		WaterGodNamePossessive = carillon_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_IT
+		WaterGodHerHis = CHARACTER_HERHIS_ITS
+		WaterGodHerHim = CHARACTER_HERHIM_IT
+
+		GoodGodNames = {
+			carillon_high_god_name
+			carillon_high_god_name_1
+			carillon_high_god_name_2
+			carillon_high_god_name_alternate
+			carillon_health_god_name
+			carillon_fertility_god_name
+			carillon_wealth_god_name
+			carillon_household_god_name
+			carillon_knowledge_god_name
+			carillon_war_god_name
+			carillon_night_god_name
+			carillon_creator_god_name
+			carillon_trickster_god_name
+		}
+		PantheonTerm = carillon_pantheon
+		PantheonTerm2 = carillon_pantheon
+		PantheonTerm3 = carillon_pantheon
+		PantheonTermHasHave = pantheon_term_have
+		ReligiousText = carillon_religious_text
+		ReligiousText2 = carillon_religious_text
+		ReligiousText3 = carillon_religious_text
+		ReligiousHeadName = carillon_religious_head_title
+		ReligiousHeadTitleName = carillon_religious_head_title_name
+		DevoteeMale = carillon_devotee_male
+		DevoteeMalePlural = carillon_devotee_male_plural
+		DevoteeFemale = carillon_devotee_female
+		DevoteeFemalePlural = carillon_devotee_female_plural
+		DevoteeNeuter = carillon_devotee_neuter
+		DevoteeNeuterPlural = carillon_devotee_neuter_plural
+		PriestMale = carillon_priest_male
+		PriestMalePlural = carillon_priest_male_plural
+		PriestFemale = carillon_priest_female
+		PriestFemalePlural = carillon_priest_female_plural
+		PriestNeuter = carillon_priest_neuter
+		PriestNeuterPlural = carillon_priest_neuter_plural
+		BishopMale = carillon_bishop_male
+		BishopMalePlural = carillon_bishop_male_plural
+		BishopFemale = carillon_bishop_female
+		BishopFemalePlural = carillon_bishop_female_plural
+		BishopNeuter = carillon_bishop_neuter
+		BishopNeuterPlural = carillon_bishop_neuter_plural
+	}
+}
+
+
+
+## AUTOMOTIVE
+offroader = {
+	main_rite = offroader
+	faith_details = {
+		religion = automotive_religion
+		color = { 73 64 48 }
+		icon = roadtrain
+		reformed_icon = roadtrain
+	}
+	
+	holy_sites = {
+		perth
+		nullarbor
+		alice_springs
+		port_hedland
+		port_augusta
+	}
+
+	tenets = {
+		tenet_pursuit_of_power
+		tenet_armed_pilgrimages
+		tenet_great_musters
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+
+	holy_order_names = {
+		{ name = "holy_order_transaustralian" }
+		{ name = "holy_order_indian_pacific" }
+	}
+}
+
+hooner = {
+	main_rite = hooner
+	faith_details = {
+		religion = automotive_religion
+		color = { 104 98 89 }
+		icon = hooner
+		reformed_icon = hooner
+	}
+
+	holy_sites = {
+		perth
+		alice_springs
+		deniliquin
+		canberra
+		bathurst
+	}
+
+	
+	tenets = {
+		tenet_search_for_paradise
+		tenet_wild_colonial_boys
+		tenet_inner_journey
+	}
+
+	doctrines = {
+		doctrine_pilgrimage_forbidden
+	}
+
+	holy_order_names = {
+		{ name = "holy_order_road_warriors" }
+		{ name = "holy_order_car_meet" }
+	}
+}
+
+roadtrain = {
+	main_rite = roadtrain
+	faith_details = {
+		religion = automotive_religion
+		color = { 73 64 48 }
+		icon = roadtrain
+		reformed_icon = roadtrain
+	}
+
+	holy_sites = {
+		perth
+		nullarbor
+		alice_springs
+		port_hedland
+		port_augusta
+	}
+	
+	tenets = {
+		tenet_pursuit_of_power
+		tenet_armed_pilgrimages
+		tenet_great_musters
+	}
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+	holy_order_names = {
+		{ name = "holy_order_transaustralian" }
+		{ name = "holy_order_indian_pacific" }
+	}
+}

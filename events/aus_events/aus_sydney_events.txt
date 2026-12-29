@@ -1,0 +1,157 @@
+﻿namespace = sydney
+
+###################
+# The Sydney Side #
+###################
+
+#Diverge Eastsyde Westsyde
+sydney.1001 = {
+	scope = none
+	hidden = yes
+	
+	immediate = {
+		# Split the Sydneysider culture into Westsyder, Eastsyder
+		culture:sydneysider = { save_scope_as = sydneysider } # Save scope for player notification events.
+		culture:westsider = {
+			# 'Diverge' this culture by copying innovations/traditions.
+			reset_culture_creation_date = yes
+			get_all_innovations_from = scope:sydneysider
+			copy_all_traditions_from = scope:sydneysider
+			# Save scope for player notification events.
+			save_scope_as = westsider
+		}
+		culture:eastsider = {
+			# 'Diverge' this culture by copying innovations/traditions.
+			reset_culture_creation_date = yes
+			get_all_innovations_from = scope:sydneysider
+			copy_all_traditions_from = scope:sydneysider
+			# Save scope for player notification events.
+			save_scope_as = westsider
+		}
+
+		# Compile a list of all norse counties in Scandanavia to convert to the appropriate culture.
+		geographical_region:custom_total_sydney = {
+			every_county = {
+				add_to_list = sydney_counties
+			}
+		}
+
+		# Convert the norse counties to the new culture.
+		every_in_list = {
+			list = sydney_counties
+			limit = {
+				# Same-culture players get an event informing them of their county's conversion *before* it happens (for their provinces only).
+				NOT = {
+					holder = {
+						OR = {
+							AND = {
+								is_ai = no
+								culture = culture:sydneysider
+							}
+							any_liege_or_above = {
+								is_ai = no
+								culture = culture:sydneysider
+							}
+						}
+					}
+				}
+			}
+						
+			# First, all Norse counties in Denmark become Danish
+			convert_county_and_holder_if_in_region_effect = {
+				OLD_CULTURE = culture:sydneysider
+				NEW_CULTURE = culture:westsider
+				REGION = custom_west_sydney
+			}
+
+			# Second, any Norse counties in Norway become Norwegian
+			convert_county_and_holder_if_in_region_effect = {
+				OLD_CULTURE = culture:sydneysider
+				NEW_CULTURE = culture:eastsider
+				REGION = custom_east_sydney
+			}
+		}
+	}
+	# Send the appropriate notification event to each player.
+	option = {
+		name = sydney.1001.a
+		#embrace_english_culture_effect = yes
+		hidden_effect = { # Moved here from embrace_english_culture_decision
+			# Send event to other players
+			every_player = {
+				limit = {
+					this != root
+					#capital_province = { geographical_region = custom_total_sydney
+					culture = culture:sydneysider
+				}
+				trigger_event = sydney.1002
+			}
+		}
+	}		
+}
+
+
+# Players informed
+sydney.1002 = {
+	type = character_event
+	title = sydney.1001.t
+	desc = sydney.1002.desc
+	theme = culture_change
+	left_portrait = {
+		character = scope:embracer
+		animation = personality_bold
+	}
+
+	option = { # Not 'sider
+		name = sydney.1002.a
+		trigger = {
+			NOT = { has_culture = culture:sydneysider }
+		}
+	}
+	option = { # Also 'sider
+		name = sydney.1002.b
+		trigger = {
+			has_culture = culture:sydneysider
+		}
+	}
+}
+
+#Put it back together
+sydney.1101 = {
+	scope = none
+	hidden = yes
+	
+	immediate = {
+		culture:sydneysider = {
+			get_all_innovations_from = culture:eastsider
+			get_all_innovations_from = culture:westsider
+			copy_all_traditions_from = culture:eastsider
+			copy_all_traditions_from = culture:westsider
+		} # Save scope for player notification events.
+
+
+		# Compile a list of all norse counties in Scandanavia to convert to the appropriate culture.
+		culture:westsider = {
+			every_culture_county = {
+				add_to_list = sydney_counties
+			}
+		}
+		culture:eastsider = {
+			every_culture_county = {
+				add_to_list = sydney_counties
+			}
+		}
+
+		# Convert the norse counties to the new culture.
+		every_in_list = {
+			list = sydney_counties
+		
+			merge_cultures_in_region_effect = {
+				OLD_CULTURE_1 = culture:westsider
+				OLD_CULTURE_2 = culture:eastsider
+				NEW_CULTURE = culture:sydneysider
+				REGION = custom_total_sydney
+			}
+		}
+	}
+}

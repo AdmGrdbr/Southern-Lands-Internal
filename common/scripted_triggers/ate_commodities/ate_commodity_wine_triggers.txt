@@ -1,0 +1,54 @@
+﻿##########
+###wine
+##########
+produces_commodity_wine = {
+	OR = {
+		any_sub_realm_barony = {
+			title_province = {
+				has_building_or_higher = winery_01
+			}
+		}
+		domicile ?= {
+			has_domicile_building_or_higher = vineyard_02
+		}
+	}
+	
+}
+
+imports_commodity_wine = {
+	#TODO we might want to keep this on the title instead
+	has_variable = imports_commodity_wine
+}
+
+exports_commodity_wine = {
+	#TODO we might want to keep this on the title instead
+	has_variable = exports_commodity_wine
+}
+
+can_export_commodity_wine = {
+	OR = {
+		produces_commodity_wine = yes
+		AND = {
+			imports_commodity_wine = yes
+			government_has_mechanic = administrative
+			#highest_held_title_tier >= tier_duchy
+			
+			#let's see what happens if hops are limited to 5
+			NOT = {
+				has_character_modifier = import_commodity_wine_modifier_distance_5
+			}
+		}
+	}
+	#check this later
+	#NOT = {
+	#	exports_commodity_wine = yes
+	#}
+}
+
+can_import_commodity_wine = {
+	produces_commodity_wine = no
+	
+	#check this later
+	#imports_commodity_wine = no
+}
+

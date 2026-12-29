@@ -1,0 +1,307 @@
+﻿
+
+	ifs_override_doctrine = {
+		parameters = {
+			hostility_override_doctrine_pluralism_pluralistic = 0
+			hostility_override_doctrine_pluralism_righteous = 1
+			hostility_override_doctrine_pluralism_fundamentalist = 1
+		}
+	}
+
+
+## HOLY BUILDINGS
+
+	doctrine_building_cathedral = {
+		is_shown = {
+			always = yes
+
+		}
+		can_pick = {
+			custom_description = {
+				text = requires_cathedral_related_tenet
+				faith_building_tradition_cathedral_can_select = yes
+			}
+		}
+		piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = doctrine_building_cathedral }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			loc_parameter_building_cathedral = yes
+			loc_parameter_building_cathedral_convert = yes
+			loc_parameter_building_cathedral_special = yes
+			#loc_parameter_building_cathedral_religion = yes
+			#loc_parameter_building_cathedral_syncretism = yes
+		}
+	}
+
+	doctrine_building_mosque = {
+		is_shown = {
+			faith_building_tradition_mosque = yes
+		}
+		can_pick = {
+			custom_description = {
+				text = requires_mosque_related_tenet
+				faith_building_tradition_mosque_can_select = yes
+			}
+		}
+		piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = doctrine_building_mosque }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			
+			loc_parameter_building_mosque = yes
+			loc_parameter_building_mosque_convert = yes
+			loc_parameter_building_mosque_special = yes
+			#loc_parameter_building_mosque_religion = yes
+			#loc_parameter_building_mosque_syncretism = yes
+		}	
+	}
+
+	doctrine_building_synagogue = {
+		is_shown = {
+			always = yes
+		}
+		can_pick = {
+			custom_description = {
+				text = requires_synagogue_related_tenet
+				faith_building_tradition_synagogue_can_select = yes
+			}
+		}
+		piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = doctrine_building_synagogue }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			
+			loc_parameter_building_synagogue = yes
+			loc_parameter_building_synagogue_convert = yes
+			loc_parameter_building_synagogue_special = yes
+			#loc_parameter_building_synagogue_religion = yes
+			#loc_parameter_building_synagogue_syncretism = yes
+		}	
+	}
+
+	#doctrine_building_gurdwara = {
+	#	is_shown = {
+	#		faith_building_tradition_gurdawara = yes
+	#	}
+	#	can_pick = {
+	#		faith_building_tradition_gurdawara = yes
+	#	}
+	#	piety_cost = {
+	#		value = faith_doctrine_cost_low
+	#		if = {
+	#			limit = { has_doctrine = doctrine_building_gurdwara }
+	#			multiply = faith_unchanged_doctrine_cost_mult
+	#		}
+	#	}
+	#	parameters = {
+	#		
+	#		loc_parameter_building_gurdwara = yes
+	#		loc_parameter_building_gurdwara_convert = yes
+	#		loc_parameter_building_gurdwara_special = yes
+	#		loc_parameter_building_gurdwara_religion = yes
+	#		loc_parameter_building_gurdwara_syncretism = yes
+	#	}	
+	#}
+
+	doctrine_building_temple_fire = {
+		is_shown = {
+			always = yes
+		}
+		can_pick = {
+			custom_description = {
+				text = requires_temple_fire_related_tenet
+				faith_building_tradition_temple_fire_can_select = yes
+			}
+		}
+		piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = doctrine_building_temple_fire }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			
+			loc_parameter_building_temple_fire = yes
+			loc_parameter_building_temple_fire_convert = yes
+			loc_parameter_building_temple_fire_special = yes
+			#loc_parameter_building_temple_fire_religion = yes
+			#loc_parameter_building_temple_fire_syncretism = yes
+		}
+	}
+
+	doctrine_building_temple_harmonic = {
+		is_shown = {
+			always = yes
+		}
+		can_pick = {
+			custom_description = {
+				text = requires_temple_harmonic_related_tenet
+				faith_building_tradition_temple_harmonic_can_select = yes
+			}
+		}
+		piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = doctrine_building_temple_harmonic }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			
+			loc_parameter_building_temple_harmonic = yes
+			loc_parameter_building_temple_harmonic_convert = yes
+			loc_parameter_building_temple_harmonic_special = yes
+			#loc_parameter_building_temple_harmonic_religion = yes
+			#loc_parameter_building_temple_harmonic_syncretism = yes
+		}
+	}
+
+	doctrine_building_temple_pagan = {
+		is_shown = {
+			always = yes
+		}
+		can_pick = {
+			custom_description = {
+				text = requires_temple_pagan_related_tenet
+				faith_building_tradition_temple_pagan_can_select = yes
+			}
+		}
+		piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = doctrine_building_temple_pagan }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			
+			loc_parameter_building_temple_pagan = yes
+			loc_parameter_building_temple_pagan_convert = yes
+			loc_parameter_building_temple_pagan_special = yes
+			#loc_parameter_building_temple_pagan_religion = yes
+			#loc_parameter_building_temple_pagan_syncretism = yes
+		}
+	}
+
+	doctrine_building_temple_civic = {
+		is_shown = {
+			always = yes
+		}
+		can_pick = {
+			custom_description = {
+				text = requires_temple_civic_related_tenet
+				faith_building_tradition_temple_civic_can_select = yes
+			}
+		}
+		piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = doctrine_building_temple_civic }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			
+			loc_parameter_building_temple_civic = yes
+			loc_parameter_building_temple_civic_convert = yes
+			loc_parameter_building_temple_civic_special = yes
+			#loc_parameter_building_temple_civic_religion = yes
+			#loc_parameter_building_temple_civic_syncretism = yes
+		}
+	}
+
+	doctrine_building_temple_other = {
+		is_shown = {
+			always = yes
+		}
+		can_pick = {
+			custom_description = {
+				text = requires_temple_other_related_tenet
+				faith_building_tradition_temple_other_can_select = yes
+			}
+		}
+		piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = doctrine_building_temple_other }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			
+			loc_parameter_building_temple_other = yes
+			loc_parameter_building_temple_other_convert = yes
+			loc_parameter_building_temple_other_special = yes
+			#loc_parameter_building_temple_other_religion = yes
+			#loc_parameter_building_temple_other_syncretism = yes
+		}
+	}
+
+	# doctrine_building_grove = { #To be implemented
+	# 	is_shown = {
+	# 		always = no
+	# 	}
+	# 	can_pick = {
+	# 		custom_description = {
+	# 			text = requires_grove_related_tenet
+	# 			faith_building_tradition_grove_can_select = yes
+	# 		}
+	# 	}
+	# 	piety_cost = {
+	# 		value = faith_doctrine_cost_low
+	# 		if = {
+	# 			limit = { has_doctrine = doctrine_building_grove }
+	# 			multiply = faith_unchanged_doctrine_cost_mult
+	# 		}
+	# 	}
+	# 	parameters = {
+			
+	# 		loc_parameter_building_grove = yes
+	# 		loc_parameter_building_grove_convert = yes
+	# 		loc_parameter_building_grove_special = yes
+	# 		#loc_parameter_building_grove_religion = yes
+	# 		#loc_parameter_building_grove_syncretism = yes
+	# 	}	
+	# }
+	doctrine_building_temple_polynesian = {
+		is_shown = {
+			always = yes
+		}
+		can_pick = {
+			custom_description = {
+				text = requires_temple_polynesian_related_tenet
+				faith_building_tradition_temple_polynesian_can_select = yes
+			}
+		}
+		piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = doctrine_building_temple_pagan }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			
+			loc_parameter_building_temple_polynesian = yes
+			loc_parameter_building_temple_polynesian_convert = yes
+			loc_parameter_building_temple_polynesian_special = yes
+			#loc_parameter_building_temple_polynesian_religion = yes
+			#loc_parameter_building_temple_polynesian_syncretism = yes
+		}
+	}
+
+

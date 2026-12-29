@@ -1,0 +1,229 @@
+﻿h_australia = {
+	1770.8.21 = {
+		holder = hanover_george_3
+	}
+	1820.1.29 = {
+		holder = hanover_george_4
+	}
+	1830.6.26 = {
+		holder = hanover_william_4
+	}
+	1837.6.20 = {
+		holder = hanover_victoria
+	}
+	1901.1.22 = {
+		holder = hanover_edward_7
+	}
+	1910.5.6 = {
+		holder = windsor_george_5
+	}
+	1936.1.20 = {
+		holder = windsor_edward_8
+	}
+	1936.12.11 = {
+		holder = windsor_george_6
+	}
+	1952.2.6 = {
+		holder = windsor_elizabeth_2
+	}
+	2022.9.8 = {
+		holder = windsor_charles_3
+	}
+	2030.8.21 = {
+		holder = 0
+	}
+}
+
+## ANACHRONOUS
+
+# COMMONWEALTH / LEGISLATIVE
+
+d_prime_ministry = {
+	1901.1.1 = {
+		holder = prem_e_barton
+	}
+	1903.9.24 = {
+		holder = prem_a_deakin
+	}
+	1904.4.27 = {
+		holder = prem_c_watson
+	}
+	1904.8.18 = {
+		holder = prem_g_reid
+	}
+	1905.7.5 = {
+		holder = prem_a_deakin #2nd Office
+	}
+	1908.11.13 = {
+		holder = prem_a_fisher
+	}
+	1909.6.2 = {
+		holder = prem_a_deakin #3rd Office
+	}
+	1910.4.29 = {
+		holder = prem_a_fisher #2nd Office
+	}
+	1913.6.24 = {
+		holder = prem_j_cook
+	}
+	1914.9.17 = {
+		holder = prem_a_fisher #3rd Office
+	}
+	1915.2.17 = {
+		holder = prem_b_hughes #changed party twice during office
+	}
+	1923.2.9 = {
+		holder = prem_s_bruce
+	}
+	1929.11.22 = {
+		holder = prem_j_scullin
+	}
+	1932.1.6 = {
+		holder = prem_j_lyons
+	}
+	1939.4.7 = {
+		#holder = prem_e_page #caretaker ministry 
+		holder = prem_r_menzies
+	}
+	1941.8.29 = {
+		holder = prem_a_fadden
+	}
+	1941.10.7 = {
+		holder = prem_j_curtin
+	}
+	1945.7.5 = {
+		#holder = prem_f_forde #caretaker ministry
+		holder = prem_b_chifley
+	}
+	1949.12.19 = {
+		holder = prem_r_menzies #2nd Office #longest office in aus history
+	}
+	1966.1.26 = {
+		holder = prem_h_holt #returned to the sea
+	}
+	1967.12.17 = {
+		#holder = prem_j_mcewen #caretaker ministry
+		holder = prem_j_gorton
+	}
+	1971.3.10 = {
+		holder = prem_w_mcmahon
+	}
+	1972.12.5 = {
+		holder = prem_g_whitlam
+	}
+	1975.11.11 = {
+		holder = prem_m_fraser
+	}
+	1983.3.11 = {
+		holder = prem_b_hawke
+	}
+	1991.12.20 = {
+		holder = prem_p_keating
+	}
+	1995.2.19 = {
+		holder = prem_andy # MISTA PRIME MINISTER! ...ANDY!
+	}
+	1996.3.11 = {
+		holder = prem_j_howard
+	}
+	2007.12.3 = {
+		holder = 0
+	}
+}
+
+# UNIONIST
+
+d_union_chairman = {
+	2666.1.1 = {
+		holder = chiu3
+	}
+}
+
+## ABRAHAMIC
+# CHRISTIANITY
+
+k_anglocatholic = {
+	2652.3.2 = { 
+		government = theocracy_government
+		holder = archbishop1
+		liege = e_south_australia
+	}
+}
+
+d_salvation_army = {
+	2666.1.1 = {
+		government = holy_order_government
+		#holder = limestone0 
+	}
+}
+
+d_anglican_synod ={
+	2666.1.1 = {
+		government = theocracy_government
+		holder = anglican1
+		liege = k_cornwall
+	}
+}
+d_ratana = {
+	1925.5.31 = {
+		government = theocracy_government
+		holder = ratana_00
+	}
+	1939.9.18 = { holder = ratana_01 }
+	1944.8.30 = { holder = ratana_02 }
+	1949.8.7 = { holder = ratana_03 }
+	1966.4.17 = { holder = ratana_04 }
+	1991.9.25 = { holder = ratana_05 }
+	1998.8.12 = { holder = ratana_06 }
+	2022.3.11 = { holder = ratana_07 }
+	2024.5.1 = { holder = 0 }
+	
+	2629.1.1 = { holder = ratana_08 }
+	2630.12.15 = { holder = ratana_09 }
+}
+d_ringatu = {
+	1868.7.4 = { 
+		holder = ringatu_00 
+		government = theocracy_government
+	}
+	1872.5.15 = { holder = 0 }
+	2650.1.1 = { holder = ringatu_01 }
+}
+
+# ISLAM
+
+d_grand_mufti = {
+	2666.1.1 = {
+		government = theocracy_government
+		holder = mufti1
+	}
+}
+d_fianz = {
+	2650.1.1 = {
+		government = theocracy_government
+		holder = fianz_00
+	}
+}
+
+## DHARMIC
+
+d_nan_tien_temple = {
+	2666.1.1 = {
+		government = theocracy_government
+	}
+}
+
+# UNIVERSAL
+
+d_freemason_grand_lodge = {
+	2666.1.1 = {
+		holder = bridger0
+	}
+}
+
+k_kelly_revolt = {
+	2656.3.23 = {
+		holder = greenheart1
+		liege = e_riverina
+	}
+}

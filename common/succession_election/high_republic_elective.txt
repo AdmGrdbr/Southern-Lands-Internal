@@ -1,0 +1,1772 @@
+﻿# The entry should be named in the same way that the elective succession law is named to define it's voter's logic.
+# Root scope - Elector, the character voting in the election.
+# scope:candidate scope - Candidate, Character considered for the title.
+# scope:title scope - Title, The title the nomination is for.
+# scope:holder scope - Ruler, The ruler currently holding the title.
+# scope:holder_candidate scope - Favored Candidate, The title owner's candidate.
+# The voter will vote for the top score candidate calculated from this script.
+
+populism_elective = { #populism
+	elector_vote_strength = {
+		base = 1
+		modifier = { # Emperor
+			desc = tooltip_feudal_vote_strength_emperor_tier
+			add = 1
+			highest_held_title_tier = 5
+		}
+		modifier = { # King
+			desc = tooltip_feudal_vote_strength_king_tier
+			add = 1
+			highest_held_title_tier = 4
+		}
+		modifier = { # Duke
+			desc = tooltip_feudal_vote_strength_duke_tier
+			add = 1
+			highest_held_title_tier = 3
+		}
+		modifier = { # Count
+			desc = tooltip_feudal_vote_strength_count_tier
+			add = 2
+			highest_held_title_tier = 2
+		}
+		
+		#prestige - 5% of the prestige reserves become voting power
+		modifier = {
+			desc = tooltip_vote_strength_prestige_reserve
+			add = {
+				add = prestige
+				multiply = 0.05
+			}
+		}
+		
+		#prestigious characters are more popular
+		modifier = {
+			desc = tooltip_vote_strength_prestige_level
+			add = {
+				add = prestige_level
+				multiply = 2
+			}
+		}
+		
+		#diplomacy characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_diplomacy
+			add = 1
+			has_trait = education_diplomacy
+		}
+		#diplomacy characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_lifestyle_diplomacy
+			add = 1
+			diplomacy_lifestyle_perks > 0	
+		}
+		#diplomacy characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_lifestyle_diplomacy_trait
+			add = 1
+			has_diplomacy_lifestyle_trait_trigger = yes	
+		}
+		#diplomacy characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_diplomacy_3
+			add = 1
+			has_trait = education_diplomacy_3	
+		}
+		#diplomacy characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_diplomacy_4
+			add = 2
+			OR = {
+				has_trait = education_diplomacy_4
+				has_trait = education_diplomacy_5
+			}	
+		}
+		#diplomacy characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_diplomacy_points
+			add = {
+				add = diplomacy
+				multiply = 0.15
+			}
+		}
+		
+		#chancellor has bonuses
+		modifier = {
+			desc = tooltip_vote_strength_chancellor
+			add = 4
+			has_council_position = councillor_chancellor
+		}
+		
+		#Influence
+		modifier = {
+			desc = tooltip_vote_strength_influence_level
+			add = {
+				add = influence_level
+				multiply = 3 #influence_level
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_influence_reserve
+			add = {
+				add = influence
+				multiply = 0.075 #tooltip_vote_strength_influence_reserve
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_slandered
+			factor = 0.5 #tooltip_vote_strength_slandered
+			
+			has_character_modifier = scheme_slandered_modifier
+		}
+
+		modifier = {
+			desc = territory_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_territory
+		}
+
+		modifier = {
+			desc = colony_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_colony
+		}
+		modifier = {
+			desc = colony_desc_succession
+			factor = 1.5
+			
+			vassal_contract_has_flag = vassal_is_citystate
+		}
+		modifier = {
+			desc = tooltip_vote_strength_promoted
+			factor = 1.25 #tooltip_vote_strength_promoted
+			
+			has_character_modifier = scheme_promoted_modifier
+		}
+		
+		min = 0
+	}
+	
+	electors = {
+		add = holder
+		add = {
+			type = title_dejure_vassals #I wanted barons to be able to vote, but I am subject to the whims of a cold uncaring hardcode
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+				any_held_title = { #Elector title must be a de jure vassal of the title being voted on; multi-Dukes (or similar) might have two duchies in multiple electoral domains, which they should be able to vote on. This is only valid for the highest-tier title (so a Duke-Elector who also owns a County which is an electoral title for another title does not get a vote from that county).
+					tier = root.highest_held_title_tier
+					exists = de_jure_liege
+					target_is_de_jure_liege_or_above = scope:title
+				}
+			}
+		}
+		add = {
+			type = holder_direct_vassals 
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+			}
+		}
+		#TODO_CD:If landless electors become supported by Code, add the ruler's courtiers (adults only) to the list of viable Electors.
+	}
+
+	candidate_score = {
+		base = 0
+		######################	Elector self-voting pattern	##########################
+		elector_self_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Holder voting pattern	##########################
+		holder_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (circumstances)	##########################
+		elector_voting_pattern_circumstances_feudal_elective_modifier = yes
+		elector_voting_pattern_circumstances_egalitarian_elective_modifier = yes
+
+		##########################	Elector voting patterns (prestige/piety)	##########################
+		elector_voting_pattern_prestige_piety_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (traits)	##########################
+		elector_voting_pattern_traits_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (opinion)	##########################
+		elector_voting_pattern_opinion_feudal_elective_modifier = yes
+	}
+	
+	#scope:candidate = Candidate, scope:title = Title, scope:holder_candidate = Candidate currently selected by ruler.
+	candidates = {
+		add = {
+			type = holder_direct_vassals
+			limit = {
+				feudal_elective_potential_landed_candidate_trigger = yes
+			}
+		}
+	
+		add = {
+			type = title_claimants
+			limit = {
+				feudal_elective_potential_landless_claimant_candidate_trigger = yes
+			}
+		}
+		add = {
+			type = holder_close_family
+			limit = {
+				is_close_family_of = scope:holder
+				feudal_elective_potential_landless_dynastic_candidate_trigger = yes
+			}
+		}
+	}
+}
+
+oligarchy_elective = { #Oligarchy
+	elector_vote_strength = {
+		base = 0
+		modifier = { # Emperor
+			desc = tooltip_populism_vote_strength_emperor_tier
+			add = 4
+			highest_held_title_tier = 5
+		}
+		modifier = { # King
+			desc = tooltip_feudal_vote_strength_king_tier
+			add = 3
+			highest_held_title_tier = 4
+		}
+		modifier = { # Duke
+			desc = tooltip_feudal_vote_strength_duke_tier
+			add = 2
+			highest_held_title_tier = 3
+		}
+		modifier = { # Count
+			desc = tooltip_feudal_vote_strength_count_tier
+			add = 1
+			highest_held_title_tier = 2
+		}
+		
+		#Influence
+		modifier = {
+			desc = tooltip_vote_strength_influence_level
+			add = {
+				add = influence_level
+				multiply = 3 #influence_level
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_influence_reserve
+			add = {
+				add = influence
+				multiply = 0.075 #tooltip_vote_strength_influence_reserve
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_slandered
+			factor = 0.5 #tooltip_vote_strength_slandered
+			
+			has_character_modifier = scheme_slandered_modifier
+		}
+
+		modifier = {
+			desc = territory_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_territory
+		}
+
+		modifier = {
+			desc = colony_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_colony
+		}
+		modifier = {
+			desc = colony_desc_succession
+			factor = 1.5
+			
+			vassal_contract_has_flag = vassal_is_citystate
+		}
+		modifier = {
+			desc = tooltip_vote_strength_promoted
+			factor = 1.25 #tooltip_vote_strength_promoted
+			
+			has_character_modifier = scheme_promoted_modifier
+		}
+		
+		min = 0
+		
+	}
+	
+	electors = {
+		add = holder
+		add = {
+			type = title_dejure_vassals
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+				any_held_title = { #Elector title must be a de jure vassal of the title being voted on; multi-Dukes (or similar) might have two duchies in multiple electoral domains, which they should be able to vote on. This is only valid for the highest-tier title (so a Duke-Elector who also owns a County which is an electoral title for another title does not get a vote from that county).
+					tier = root.highest_held_title_tier
+					exists = de_jure_liege
+					target_is_de_jure_liege_or_above = scope:title
+				}
+			}
+		}
+		add = {
+			type = holder_direct_vassals 
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+			}
+		}
+		#TODO_CD:If landless electors become supported by Code, add the ruler's courtiers (adults only) to the list of viable Electors.
+	}
+
+	candidate_score = {
+		base = 0
+		######################	Elector self-voting pattern	##########################
+		elector_self_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Holder voting pattern	##########################
+		holder_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (circumstances)	##########################
+		elector_voting_pattern_circumstances_feudal_elective_modifier = yes
+		elector_voting_pattern_circumstances_egalitarian_elective_modifier = yes
+
+		##########################	Elector voting patterns (prestige/piety)	##########################
+		elector_voting_pattern_prestige_piety_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (traits)	##########################
+		elector_voting_pattern_traits_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (opinion)	##########################
+		elector_voting_pattern_opinion_feudal_elective_modifier = yes
+	}
+	
+	#scope:candidate = Candidate, scope:title = Title, scope:holder_candidate = Candidate currently selected by ruler.
+	candidates = {
+		add = {
+			type = holder_direct_vassals
+			limit = {
+				is_vassal_of = scope:holder
+				feudal_elective_potential_landed_candidate_trigger = yes
+			}
+		}
+		
+		add = {
+			type = title_claimants
+			limit = {
+				feudal_elective_potential_landless_claimant_candidate_trigger = yes
+			}
+		}
+		add = {
+			type = holder_close_family
+			limit = {
+				is_close_family_of = scope:holder
+				feudal_elective_potential_landless_dynastic_candidate_trigger = yes
+			}
+		}
+	}
+}
+
+plutocracy_elective = { #Plutocracy
+	elector_vote_strength = {
+		base = 1
+		modifier = { # Emperor
+			desc = tooltip_populism_vote_strength_emperor_tier
+			add = 4
+			highest_held_title_tier = 5
+		}
+		modifier = { # King
+			desc = tooltip_feudal_vote_strength_king_tier
+			add = 3
+			highest_held_title_tier = 4
+		}
+		modifier = { # Duke
+			desc = tooltip_feudal_vote_strength_duke_tier
+			add = 2
+			highest_held_title_tier = 3
+		}
+		modifier = { # Count
+			desc = tooltip_feudal_vote_strength_count_tier
+			add = 1
+			highest_held_title_tier = 2
+		}
+		
+		#money - 5% of the gold reserves become voting power
+		modifier = {
+			desc = tooltip_vote_strength_gold
+			add = {
+				add = gold
+				multiply = 0.05
+			}
+		}
+		
+		#half of the monthly income
+		modifier = {
+			desc = tooltip_vote_strength_monthly_income
+			add = {
+				add = monthly_character_income
+				multiply = 0.5
+			}
+		}
+		
+		#stewardship characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_stewardship
+			add = 1
+			has_trait = education_stewardship
+		}
+		#stewardship characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_lifestyle_stewardship
+			add = 1
+			stewardship_lifestyle_perks > 0	
+		}
+		#stewardship characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_lifestyle_stewardship_trait
+			add = 3
+			has_stewardship_lifestyle_trait_trigger = yes	
+		}
+		#stewardship characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_stewardship_3
+			add = 2
+			has_trait = education_stewardship_3	
+		}
+		#stewardship characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_stewardship_4
+			add = 4
+			OR = {
+				has_trait = education_stewardship_4
+				has_trait = education_stewardship_5
+			}	
+		}
+		#stewardship characters have bonuses
+		modifier = {
+			
+			desc = tooltip_vote_strength_stewardship_points
+			add = {
+				add = stewardship
+				multiply = 0.15
+			}
+		}
+		
+		#steward has bonuses
+		modifier = {
+			desc = tooltip_vote_strength_steward
+			add = 4
+			has_council_position = councillor_steward
+		}
+		
+		#Influence
+		modifier = {
+			desc = tooltip_vote_strength_influence_level
+			add = {
+				add = influence_level
+				multiply = 3 #influence_level
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_influence_reserve
+			add = {
+				add = influence
+				multiply = 0.075 #tooltip_vote_strength_influence_reserve
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_slandered
+			factor = 0.5 #tooltip_vote_strength_slandered
+			
+			has_character_modifier = scheme_slandered_modifier
+		}
+
+		modifier = {
+			desc = territory_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_territory
+		}
+
+		modifier = {
+			desc = colony_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_colony
+		}
+		modifier = {
+			desc = colony_desc_succession
+			factor = 1.5
+			
+			vassal_contract_has_flag = vassal_is_citystate
+		}
+		modifier = {
+			desc = tooltip_vote_strength_promoted
+			factor = 1.25 #tooltip_vote_strength_promoted
+			
+			has_character_modifier = scheme_promoted_modifier
+		}
+		
+		min = 0
+		
+		
+	}
+	
+	electors = {
+		add = holder
+		add = {
+			type = title_dejure_vassals
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+				any_held_title = { #Elector title must be a de jure vassal of the title being voted on; multi-Dukes (or similar) might have two duchies in multiple electoral domains, which they should be able to vote on. This is only valid for the highest-tier title (so a Duke-Elector who also owns a County which is an electoral title for another title does not get a vote from that county).
+					tier = root.highest_held_title_tier
+					exists = de_jure_liege
+					target_is_de_jure_liege_or_above = scope:title
+				}
+			}
+		}
+		add = {
+			type = holder_direct_vassals 
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+			}
+		}
+		#TODO_CD:If landless electors become supported by Code, add the ruler's courtiers (adults only) to the list of viable Electors.
+	}
+
+	candidate_score = {
+		base = 0
+		######################	Elector self-voting pattern	##########################
+		elector_self_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Holder voting pattern	##########################
+		holder_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (circumstances)	##########################
+		elector_voting_pattern_circumstances_feudal_elective_modifier = yes
+		elector_voting_pattern_circumstances_egalitarian_elective_modifier = yes
+
+		##########################	Elector voting patterns (prestige/piety)	##########################
+		elector_voting_pattern_prestige_piety_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (traits)	##########################
+		elector_voting_pattern_traits_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (opinion)	##########################
+		elector_voting_pattern_opinion_feudal_elective_modifier = yes
+	}
+	
+	#scope:candidate = Candidate, scope:title = Title, scope:holder_candidate = Candidate currently selected by ruler.
+	candidates = {
+		add = {
+			type = holder_direct_vassals
+			limit = {
+				is_vassal_of = scope:holder
+				feudal_elective_potential_landed_candidate_trigger = yes
+			}
+		}
+		 
+		add = {
+			type = title_claimants
+			limit = {
+				feudal_elective_potential_landless_claimant_candidate_trigger = yes
+			}
+		}
+		add = {
+			type = holder_close_family
+			limit = {
+				is_close_family_of = scope:holder
+				feudal_elective_potential_landless_dynastic_candidate_trigger = yes
+			}
+		}
+	}
+}
+
+paternalism_elective = { #Paternalism
+	elector_vote_strength = {
+		base = 0
+		modifier = { # Emperor
+			desc = tooltip_populism_vote_strength_emperor_tier
+			add = 4
+			highest_held_title_tier = 5
+		}
+		modifier = { # King
+			desc = tooltip_feudal_vote_strength_king_tier
+			add = 3
+			highest_held_title_tier = 4
+		}
+		modifier = { # Duke
+			desc = tooltip_feudal_vote_strength_duke_tier
+			add = 2
+			highest_held_title_tier = 3
+		}
+		modifier = { # Count
+			desc = tooltip_feudal_vote_strength_count_tier
+			add = 1
+			highest_held_title_tier = 2
+		}
+		
+		#Influence
+		modifier = {
+			desc = tooltip_vote_strength_influence_level
+			add = {
+				add = influence_level
+				multiply = 3 #influence_level
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_influence_reserve
+			add = {
+				add = influence
+				multiply = 0.075 #tooltip_vote_strength_influence_reserve
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_slandered
+			factor = 0.5 #tooltip_vote_strength_slandered
+			
+			has_character_modifier = scheme_slandered_modifier
+		}
+
+		modifier = {
+			desc = territory_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_territory
+		}
+
+		modifier = {
+			desc = colony_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_colony
+		}
+		modifier = {
+			desc = colony_desc_succession
+			factor = 1.5
+			
+			vassal_contract_has_flag = vassal_is_citystate
+		}
+		modifier = {
+			desc = tooltip_vote_strength_promoted
+			factor = 1.25 #tooltip_vote_strength_promoted
+			
+			has_character_modifier = scheme_promoted_modifier
+		}
+		
+		min = 0
+		
+	}
+	
+	electors = {
+		add = holder
+		add = {
+			type = title_dejure_vassals
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+				any_held_title = { #Elector title must be a de jure vassal of the title being voted on; multi-Dukes (or similar) might have two duchies in multiple electoral domains, which they should be able to vote on. This is only valid for the highest-tier title (so a Duke-Elector who also owns a County which is an electoral title for another title does not get a vote from that county).
+					tier = root.highest_held_title_tier
+					exists = de_jure_liege
+					target_is_de_jure_liege_or_above = scope:title
+				}
+			}
+		}
+		#TODO_CD:If landless electors become supported by Code, add the ruler's courtiers (adults only) to the list of viable Electors.
+	}
+
+	candidate_score = {
+		base = 0
+		######################	Elector self-voting pattern	##########################
+		elector_self_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Holder voting pattern	##########################
+		holder_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (circumstances)	##########################
+		elector_voting_pattern_circumstances_feudal_elective_modifier = yes
+		elector_voting_pattern_circumstances_egalitarian_elective_modifier = yes
+
+		##########################	Elector voting patterns (prestige/piety)	##########################
+		elector_voting_pattern_prestige_piety_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (traits)	##########################
+		elector_voting_pattern_traits_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (opinion)	##########################
+		elector_voting_pattern_opinion_feudal_elective_modifier = yes
+	}
+	
+	#scope:candidate = Candidate, scope:title = Title, scope:holder_candidate = Candidate currently selected by ruler.
+	candidates = {
+		#add = {
+		#	type = holder_direct_vassals
+		#	limit = {
+		#		feudal_elective_potential_landed_candidate_trigger = yes
+		#	}
+		#}
+		#add = {
+		#	type = title_dejure_vassals
+		#	limit = {
+		#		is_independent_ruler = yes #De jure vassals of the title who are not de facto vassals of the current ruler.
+		#		feudal_elective_potential_landed_candidate_trigger = yes
+		#	}
+		#}
+		#add = {
+		#	type = title_claimants
+		#	limit = {
+		#		feudal_elective_potential_landless_claimant_candidate_trigger = yes
+		#	}
+		#}
+		add = {
+			type = holder_close_or_extended_family
+			#limit = {
+			#	is_close_family_of = scope:holder
+			#	feudal_elective_potential_landless_dynastic_candidate_trigger = yes
+			#}
+		}
+	}
+}
+
+stratocracy_elective = { #Stratocracy
+	elector_vote_strength = {
+		base = 1
+		modifier = { # Emperor
+			desc = tooltip_populism_vote_strength_emperor_tier
+			add = 1
+			highest_held_title_tier = 5
+		}
+		modifier = { # King
+			desc = tooltip_feudal_vote_strength_king_tier
+			add = 1
+			highest_held_title_tier = 4
+		}
+		modifier = { # Duke
+			desc = tooltip_feudal_vote_strength_duke_tier
+			add = 1
+			highest_held_title_tier = 3
+		}
+		modifier = { # Count
+			desc = tooltip_feudal_vote_strength_count_tier
+			add = 1
+			highest_held_title_tier = 2
+		}
+		
+		#Troops - 1% of the troops become voting power
+		modifier = {
+			desc = tooltip_vote_military_strength
+			add = {
+				
+				add = current_military_strength
+				multiply = 0.01
+			}
+		}
+		
+		#max_number_of_knights
+		modifier = {
+			desc = tooltip_vote_number_of_knights
+			add = {
+				add = max_number_of_knights
+				multiply = 0.5
+			}
+		}
+		
+		#martial characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_martial
+			add = 1
+			has_trait = education_martial
+		}
+		#martial characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_lifestyle_martial
+			add = 1
+			martial_lifestyle_perks > 0	
+		}
+		modifier = {
+			desc = tooltip_vote_strength_commander_traits
+			add = 1
+			number_of_commander_traits > 0	
+		}
+		#martial characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_lifestyle_martial_trait
+			add = 3
+			has_martial_lifestyle_trait_trigger = yes	
+		}
+		#martial characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_martial_3
+			add = 2
+			has_trait = education_martial_3	
+		}
+		#martial characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_martial_4
+			add = 4
+			OR = {
+				has_trait = education_martial_4
+				has_trait = education_martial_5
+			}	
+		}
+		#martial characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_commander_traits_number
+			add = {
+				add = number_of_commander_traits
+			}
+		}
+		#martial characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_martial_points
+			add = {
+				add = martial
+				multiply = 0.15
+			}
+		}
+		
+		#steward has bonuses
+		modifier = {
+			desc = tooltip_vote_strength_marshal
+			add = 4
+			has_council_position = councillor_marshal
+		}
+		
+		#Influence
+		modifier = {
+			desc = tooltip_vote_strength_influence_level
+			add = {
+				add = influence_level
+				multiply = 3 #influence_level
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_influence_reserve
+			add = {
+				add = influence
+				multiply = 0.075 #tooltip_vote_strength_influence_reserve
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_slandered
+			factor = 0.5 #tooltip_vote_strength_slandered
+			
+			has_character_modifier = scheme_slandered_modifier
+		}
+
+		modifier = {
+			desc = territory_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_territory
+		}
+
+		modifier = {
+			desc = colony_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_colony
+		}
+		modifier = {
+			desc = colony_desc_succession
+			factor = 1.5
+			
+			vassal_contract_has_flag = vassal_is_citystate
+		}
+		modifier = {
+			desc = tooltip_vote_strength_promoted
+			factor = 1.25 #tooltip_vote_strength_promoted
+			
+			has_character_modifier = scheme_promoted_modifier
+		}
+		
+		min = 0
+		
+		
+	}
+	
+	electors = {
+		add = holder
+		add = {
+			type = title_dejure_vassals
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+				any_held_title = { #Elector title must be a de jure vassal of the title being voted on; multi-Dukes (or similar) might have two duchies in multiple electoral domains, which they should be able to vote on. This is only valid for the highest-tier title (so a Duke-Elector who also owns a County which is an electoral title for another title does not get a vote from that county).
+					tier = root.highest_held_title_tier
+					exists = de_jure_liege
+					target_is_de_jure_liege_or_above = scope:title
+				}
+			}
+		}
+		add = {
+			type = holder_direct_vassals 
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+			}
+		}
+		#TODO_CD:If landless electors become supported by Code, add the ruler's courtiers (adults only) to the list of viable Electors.
+	}
+
+	candidate_score = {
+		base = 0
+		######################	Elector self-voting pattern	##########################
+		elector_self_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Holder voting pattern	##########################
+		holder_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (circumstances)	##########################
+		elector_voting_pattern_circumstances_feudal_elective_modifier = yes
+		elector_voting_pattern_circumstances_egalitarian_elective_modifier = yes
+
+		##########################	Elector voting patterns (prestige/piety)	##########################
+		elector_voting_pattern_prestige_piety_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (traits)	##########################
+		elector_voting_pattern_traits_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (opinion)	##########################
+		elector_voting_pattern_opinion_feudal_elective_modifier = yes
+	}
+	
+	#scope:candidate = Candidate, scope:title = Title, scope:holder_candidate = Candidate currently selected by ruler.
+	candidates = {
+		add = {
+			type = holder_direct_vassals
+			limit = {
+				is_vassal_of = scope:holder
+				feudal_elective_potential_landed_candidate_trigger = yes
+			}
+		}
+		 
+		add = {
+			type = title_claimants
+			limit = {
+				feudal_elective_potential_landless_claimant_candidate_trigger = yes
+			}
+		}
+		add = {
+			type = holder_close_family
+			limit = {
+				is_close_family_of = scope:holder
+				feudal_elective_potential_landless_dynastic_candidate_trigger = yes
+			}
+		}
+	}
+}
+
+theodemocracy_elective = { #theodemocracy
+	elector_vote_strength = {
+		base = 1
+		modifier = { # Emperor
+			desc = tooltip_feudal_vote_strength_emperor_tier
+			add = 1
+			highest_held_title_tier = 5
+		}
+		modifier = { # King
+			desc = tooltip_feudal_vote_strength_king_tier
+			add = 1
+			highest_held_title_tier = 4
+		}
+		modifier = { # Duke
+			desc = tooltip_feudal_vote_strength_duke_tier
+			add = 1
+			highest_held_title_tier = 3
+		}
+		modifier = { # Count
+			desc = tooltip_feudal_vote_strength_count_tier
+			add = 2
+			highest_held_title_tier = 2
+		}
+		
+		#piety - 5% of the piety reserves become voting power
+		modifier = {
+			desc = tooltip_vote_strength_piety
+			add = {
+				add = piety
+				multiply = 0.05
+			}
+		}
+		
+		#pious characters are more popular
+		modifier = {
+			desc = tooltip_vote_strength_piety_level
+			add = {
+				add = piety_level
+				multiply = 2
+			}
+		}
+		
+		#pious characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_sinful_traits
+			add = {
+				subtract = num_sinful_traits
+				multiply = 2
+			}
+		}
+		#pious characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_virtuous_traits_number
+			add = {
+				add = num_virtuous_traits
+				multiply = 2
+			}
+		}
+		#pious characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_learning
+			add = 1
+			has_trait = education_learning
+		}
+		#pious characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_learning_3
+			add = 1
+			has_trait = education_learning_3	
+		}
+		#pious characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_learning_4
+			add = 2
+			OR = {
+				has_trait = education_learning_4
+				has_trait = education_learning_5
+			}	
+		}
+		#pious characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_learning_points
+			add = {
+				add = learning
+				multiply = 0.15
+			}
+		}
+		
+		#pious has bonuses
+		modifier = {
+			desc = tooltip_vote_strength_chaplain
+			add = 4
+			has_council_position = councillor_court_chaplain
+		}
+		
+		#Influence
+		modifier = {
+			desc = tooltip_vote_strength_influence_level
+			add = {
+				add = influence_level
+				multiply = 3 #influence_level
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_influence_reserve
+			add = {
+				add = influence
+				multiply = 0.075 #tooltip_vote_strength_influence_reserve
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_slandered
+			factor = 0.5 #tooltip_vote_strength_slandered
+			
+			has_character_modifier = scheme_slandered_modifier
+		}
+
+		modifier = {
+			desc = territory_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_territory
+		}
+
+		modifier = {
+			desc = colony_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_colony
+		}
+		modifier = {
+			desc = colony_desc_succession
+			factor = 1.5
+			
+			vassal_contract_has_flag = vassal_is_citystate
+		}
+		modifier = {
+			desc = tooltip_vote_strength_promoted
+			factor = 1.25 #tooltip_vote_strength_promoted
+			
+			has_character_modifier = scheme_promoted_modifier
+		}
+		
+		min = 0
+		
+	}
+	
+	electors = {
+		add = holder
+		add = {
+			type = title_dejure_vassals #I wanted barons to be able to vote, but I am subject to the whims of a cold uncaring hardcode
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+				any_held_title = { #Elector title must be a de jure vassal of the title being voted on; multi-Dukes (or similar) might have two duchies in multiple electoral domains, which they should be able to vote on. This is only valid for the highest-tier title (so a Duke-Elector who also owns a County which is an electoral title for another title does not get a vote from that county).
+					tier = root.highest_held_title_tier
+					exists = de_jure_liege
+					target_is_de_jure_liege_or_above = scope:title
+				}
+			}
+		}
+		add = {
+			type = holder_direct_vassals 
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+			}
+		}
+		#TODO_CD:If landless electors become supported by Code, add the ruler's courtiers (adults only) to the list of viable Electors.
+	}
+
+	candidate_score = {
+		base = 0
+		######################	Elector self-voting pattern	##########################
+		elector_self_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Holder voting pattern	##########################
+		holder_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (circumstances)	##########################
+		elector_voting_pattern_circumstances_feudal_elective_modifier = yes
+		elector_voting_pattern_circumstances_egalitarian_elective_modifier = yes
+
+		##########################	Elector voting patterns (prestige/piety)	##########################
+		elector_voting_pattern_prestige_piety_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (traits)	##########################
+		elector_voting_pattern_traits_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (opinion)	##########################
+		elector_voting_pattern_opinion_feudal_elective_modifier = yes
+	}
+	
+	#scope:candidate = Candidate, scope:title = Title, scope:holder_candidate = Candidate currently selected by ruler.
+	candidates = {
+		add = {
+			type = holder_direct_vassals
+			limit = {
+				feudal_elective_potential_landed_candidate_trigger = yes
+				is_vassal_of = scope:holder
+			}
+		}
+		 
+		add = {
+			type = title_claimants
+			limit = {
+				feudal_elective_potential_landless_claimant_candidate_trigger = yes
+			}
+		}
+		add = {
+			type = holder_close_family
+			limit = {
+				is_close_family_of = scope:holder
+				feudal_elective_potential_landless_dynastic_candidate_trigger = yes
+			}
+		}
+	}
+}
+
+technocracy_elective = { #technocracy
+	elector_vote_strength = {
+		base = 1
+		modifier = { # Emperor
+			desc = tooltip_feudal_vote_strength_emperor_tier
+			add = 1
+			highest_held_title_tier = 5
+		}
+		modifier = { # King
+			desc = tooltip_feudal_vote_strength_king_tier
+			add = 1
+			highest_held_title_tier = 4
+		}
+		modifier = { # Duke
+			desc = tooltip_feudal_vote_strength_duke_tier
+			add = 1
+			highest_held_title_tier = 3
+		}
+		modifier = { # Count
+			desc = tooltip_feudal_vote_strength_count_tier
+			add = 1
+			highest_held_title_tier = 2
+		}
+		
+		
+		#learning characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_learning
+			add = 1
+			has_trait = education_learning
+		}
+		#learning characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_lifestyle_learning
+			add = 1
+			learning_lifestyle_perks > 0	
+		}
+		modifier = {
+			desc = tooltip_vote_strength_lifestyle_learning_perks
+			add = learning_lifestyle_perks	
+		}
+		#learning characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_lifestyle_learning_trait
+			add = 5
+			has_learning_lifestyle_trait_trigger = yes	
+		}
+		#learning characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_learning_3
+			add = 3
+			has_trait = education_learning_3	
+		}
+		#learning characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_learning_4
+			add = 4
+			OR = {
+				has_trait = education_learning_4
+				has_trait = education_learning_5
+			}	
+		}
+		#learning characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_learning_points
+			add = {
+				add = learning
+				multiply = 0.2
+			}
+		}
+		
+		#skilled characters have bonuses
+		#learning characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_diplomacy_4
+			add = 2
+			OR = {
+				has_trait = education_diplomacy_4
+				has_trait = education_diplomacy_5
+			}	
+		}
+		modifier = {
+			desc = tooltip_vote_strength_education_intrigue_4
+			add = 2
+			OR = {
+				has_trait = education_intrigue_4
+				has_trait = education_intrigue_5
+			}	
+		}
+		modifier = {
+			desc = tooltip_vote_strength_education_martial_4
+			add = 2
+			OR = {
+				has_trait = education_martial_4
+				has_trait = education_martial_5
+			}	
+		}
+		modifier = {
+			desc = tooltip_vote_strength_education_stewardship_4
+			add = 2
+			OR = {
+				has_trait = education_stewardship_4
+				has_trait = education_stewardship_5
+			}	
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_stewardship_points
+			add = {
+				add = stewardship
+				multiply = 0.1
+			}
+		}
+		modifier = {
+			desc = tooltip_vote_strength_diplomacy_points
+			add = {
+				add = diplomacy
+				multiply = 0.1
+			}
+		}
+		
+		#councilor has bonuses
+		modifier = {
+			desc = tooltip_vote_strength_councillor
+			add = 4
+			is_councillor = yes
+		}
+		
+		#Influence
+		modifier = {
+			desc = tooltip_vote_strength_influence_level
+			add = {
+				add = influence_level
+				multiply = 3 #influence_level
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_influence_reserve
+			add = {
+				add = influence
+				multiply = 0.075 #tooltip_vote_strength_influence_reserve
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_slandered
+			factor = 0.5 #tooltip_vote_strength_slandered
+			
+			has_character_modifier = scheme_slandered_modifier
+		}
+
+		modifier = {
+			desc = territory_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_territory
+		}
+
+		modifier = {
+			desc = colony_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_colony
+		}
+		modifier = {
+			desc = colony_desc_succession
+			factor = 1.5
+			
+			vassal_contract_has_flag = vassal_is_citystate
+		}
+		modifier = {
+			desc = tooltip_vote_strength_promoted
+			factor = 1.25 #tooltip_vote_strength_promoted
+			
+			has_character_modifier = scheme_promoted_modifier
+		}
+		
+		min = 0
+		
+	}
+	
+	electors = {
+		add = holder
+		add = {
+			type = title_dejure_vassals #I wanted barons to be able to vote, but I am subject to the whims of a cold uncaring hardcode
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+				any_held_title = { #Elector title must be a de jure vassal of the title being voted on; multi-Dukes (or similar) might have two duchies in multiple electoral domains, which they should be able to vote on. This is only valid for the highest-tier title (so a Duke-Elector who also owns a County which is an electoral title for another title does not get a vote from that county).
+					tier = root.highest_held_title_tier
+					exists = de_jure_liege
+					target_is_de_jure_liege_or_above = scope:title
+				}
+			}
+		}
+		add = {
+			type = holder_direct_vassals 
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+			}
+		}
+		#TODO_CD:If landless electors become supported by Code, add the ruler's courtiers (adults only) to the list of viable Electors.
+	}
+
+	candidate_score = {
+		base = 0
+		######################	Elector self-voting pattern	##########################
+		elector_self_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Holder voting pattern	##########################
+		holder_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (circumstances)	##########################
+		elector_voting_pattern_circumstances_feudal_elective_modifier = yes
+		elector_voting_pattern_circumstances_egalitarian_elective_modifier = yes
+
+		##########################	Elector voting patterns (prestige/piety)	##########################
+		elector_voting_pattern_prestige_piety_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (traits)	##########################
+		elector_voting_pattern_traits_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (opinion)	##########################
+		elector_voting_pattern_opinion_feudal_elective_modifier = yes
+	}
+	
+	#scope:candidate = Candidate, scope:title = Title, scope:holder_candidate = Candidate currently selected by ruler.
+	candidates = {
+		add = {
+			type = holder_direct_vassals
+			limit = {
+				is_vassal_of = scope:holder
+				feudal_elective_potential_landed_candidate_trigger = yes
+			}
+		}
+		 
+		add = {
+			type = title_claimants
+			limit = {
+				feudal_elective_potential_landless_claimant_candidate_trigger = yes
+			}
+		}
+		add = {
+			type = holder_close_family
+			limit = {
+				is_close_family_of = scope:holder
+				feudal_elective_potential_landless_dynastic_candidate_trigger = yes
+			}
+		}
+	}
+}
+
+kleptocracy_elective = { #Kleptocracy
+	elector_vote_strength = {
+		base = 1
+		modifier = { # Emperor
+			desc = tooltip_populism_vote_strength_emperor_tier
+			add = 1
+			highest_held_title_tier = 5
+		}
+		modifier = { # King
+			desc = tooltip_feudal_vote_strength_king_tier
+			add = 1
+			highest_held_title_tier = 4
+		}
+		modifier = { # Duke
+			desc = tooltip_feudal_vote_strength_duke_tier
+			add = 1
+			highest_held_title_tier = 3
+		}
+		modifier = { # Count
+			desc = tooltip_feudal_vote_strength_count_tier
+			add = 1
+			highest_held_title_tier = 2
+		}
+		
+		#intrigue characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_intrigue
+			add = 1
+			has_trait = education_intrigue
+		}
+		#intrigue characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_lifestyle_intrigue
+			add = 1
+			intrigue_lifestyle_perks > 0	
+		}
+		modifier = {
+			desc = tooltip_vote_strength_hooks
+			add = 1
+			any_hooked_character = {
+				count > 0
+				exists = this
+			}
+		}
+		modifier = {
+			desc = tooltip_vote_strength_hooks
+			add = 2
+			any_hooked_character = {
+				count > 1
+				exists = this
+			}
+		}
+		modifier = {
+			desc = tooltip_vote_strength_hooks
+			add = 3
+			any_hooked_character = {
+				count > 3
+				exists = this
+			}
+		}
+		modifier = {
+			desc = tooltip_vote_strength_hooks
+			add = 4
+			any_hooked_character = {
+				count > 5
+				exists = this
+			}
+		}
+		modifier = {
+			desc = tooltip_vote_strength_schemes
+			add = 1 
+			any_scheme = {
+				count > 0
+				exists = this
+			}
+		}
+		modifier = {
+			desc = tooltip_vote_strength_schemes
+			add = 2 
+			any_scheme = {
+				count > 1
+				exists = this
+			}
+		}
+		modifier = {
+			desc = tooltip_vote_strength_schemes
+			add = 3 
+			any_scheme = {
+				count > 3
+				exists = this
+			}
+		}
+		modifier = {
+			desc = tooltip_vote_strength_schemes
+			add = 4 
+			any_scheme = {
+				count > 5
+				exists = this
+			}
+		}
+		modifier = {
+			desc = tooltip_vote_strength_secrets
+			add = 1 
+			any_known_secret = {
+				count > 0
+				exists = this
+			}
+		}
+		modifier = {
+			desc = tooltip_vote_strength_secrets
+			add = 2 
+			any_known_secret = {
+				count > 1
+				exists = this
+			}
+		}
+		modifier = {
+			desc = tooltip_vote_strength_secrets
+			add = 3 
+			any_known_secret = {
+				count > 3
+				exists = this
+			}
+		}
+		modifier = {
+			desc = tooltip_vote_strength_secrets
+			add = 4 
+			any_known_secret = {
+				count > 5
+				exists = this
+			}
+		}
+		#intrigue characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_lifestyle_intrigue
+			add = 3
+			has_intrigue_lifestyle_trait_trigger = yes	
+		}
+		#intrigue characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_intrigue_3
+			add = 2
+			has_trait = education_intrigue_3	
+		}
+		#intrigue characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_education_intrigue_4
+			add = 4
+			OR = {
+				has_trait = education_intrigue_4
+				has_trait = education_intrigue_5
+			}	
+		}
+		#intrigue characters have bonuses
+		modifier = {
+			desc = tooltip_vote_strength_intrigue_points
+			add = {
+				add = intrigue
+				multiply = 0.15
+			}
+		}
+		
+		#steward has bonuses
+		modifier = {
+			desc = tooltip_vote_strength_spymaster
+			add = 4
+			has_council_position = councillor_spymaster
+		}
+		
+		#Influence
+		modifier = {
+			desc = tooltip_vote_strength_influence_level
+			add = {
+				add = influence_level
+				multiply = 3 #influence_level
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_influence_reserve
+			add = {
+				add = influence
+				multiply = 0.075 #tooltip_vote_strength_influence_reserve
+			}
+			government_has_mechanic = administrative
+		}
+		
+		modifier = {
+			desc = tooltip_vote_strength_slandered
+			factor = 0.5 #tooltip_vote_strength_slandered
+			
+			has_character_modifier = scheme_slandered_modifier
+		}
+
+		modifier = {
+			desc = territory_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_territory
+		}
+
+		modifier = {
+			desc = colony_desc_succession
+			factor = 0.5
+			
+			vassal_contract_has_flag = vassal_is_colony
+		}
+		modifier = {
+			desc = colony_desc_succession
+			factor = 1.5
+			
+			vassal_contract_has_flag = vassal_is_citystate
+		}
+		modifier = {
+			desc = tooltip_vote_strength_promoted
+			factor = 1.25 #tooltip_vote_strength_promoted
+			
+			has_character_modifier = scheme_promoted_modifier
+		}
+		
+		min = 0
+		
+		
+	}
+	
+	electors = {
+		add = holder
+		add = {
+			type = title_dejure_vassals
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+				any_held_title = { #Elector title must be a de jure vassal of the title being voted on; multi-Dukes (or similar) might have two duchies in multiple electoral domains, which they should be able to vote on. This is only valid for the highest-tier title (so a Duke-Elector who also owns a County which is an electoral title for another title does not get a vote from that county).
+					tier = root.highest_held_title_tier
+					exists = de_jure_liege
+					target_is_de_jure_liege_or_above = scope:title
+				}
+			}
+		}
+		add = {
+			type = holder_direct_vassals 
+			limit = {
+				is_vassal_of = scope:holder #All direct de jure vassals, no matter the tier.
+				is_adult = yes
+				NOT = { has_trait = incapable }
+			}
+		}
+		#TODO_CD:If landless electors become supported by Code, add the ruler's courtiers (adults only) to the list of viable Electors.
+	}
+
+	candidate_score = {
+		base = 0
+		######################	Elector self-voting pattern	##########################
+		elector_self_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Holder voting pattern	##########################
+		holder_voting_pattern_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (circumstances)	##########################
+		elector_voting_pattern_circumstances_feudal_elective_modifier = yes
+		elector_voting_pattern_circumstances_egalitarian_elective_modifier = yes
+
+		##########################	Elector voting patterns (prestige/piety)	##########################
+		elector_voting_pattern_prestige_piety_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (traits)	##########################
+		elector_voting_pattern_traits_feudal_elective_modifier = yes
+
+		##########################	Elector voting patterns (opinion)	##########################
+		elector_voting_pattern_opinion_feudal_elective_modifier = yes
+	}
+	
+	#scope:candidate = Candidate, scope:title = Title, scope:holder_candidate = Candidate currently selected by ruler.
+	candidates = {
+		add = {
+			type = holder_direct_vassals
+			limit = {
+				is_vassal_of = scope:holder
+				feudal_elective_potential_landed_candidate_trigger = yes
+			}
+		}
+		 
+		add = {
+			type = title_claimants
+			limit = {
+				feudal_elective_potential_landless_claimant_candidate_trigger = yes
+			}
+		}
+		add = {
+			type = holder_close_family
+			limit = {
+				is_close_family_of = scope:holder
+				feudal_elective_potential_landless_dynastic_candidate_trigger = yes
+			}
+		}
+	}
+}

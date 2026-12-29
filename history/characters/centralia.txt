@@ -1,0 +1,423 @@
+﻿
+kennedy0 = {
+    name = "Joseph" 
+
+    dynasty = kennedy
+    rite = anzus
+    culture = centralian
+
+    trait = deceitful
+    trait = callous
+    trait = arbitrary
+	
+	martial = 6
+	stewardship = 7
+	diplomacy = 10
+	learning = 5
+	intrigue = 6
+	
+	trait = intellect_good_1
+
+    trait = education_intrigue_3
+
+    2615.6.10 = {
+        birth = yes
+    }
+	2666.1.1 = {
+		effect = {
+			add_secret = { type = secret_non_believer }
+		}
+	}
+}
+
+kennedy1 = {
+    name = "Goldie" 
+    female = yes
+    dynasty = kennedy
+    rite = altjira
+    culture = centralian
+
+    trait = deceitful
+    trait = lustful
+    trait = arbitrary
+	
+	#trait = comeley
+
+    trait = education_intrigue_3
+
+    2639.6.10 = {
+        birth = yes
+    }
+	2646.1.1 = {
+        add_spouse = tjarurru7
+    }
+}
+
+asmodeus0 = {
+    name = "Asmodeus" 
+
+    dynasty = gwoya
+    rite = altjira
+    culture = anmatyerr
+
+    trait = arbitrary
+
+    trait = education_diplomacy_2
+
+    2616.6.10 = {
+        birth = yes
+    }
+}
+
+arrente0 = {
+    name = "Harrison"
+    dynasty = namatjira
+    culture = arrente
+    rite = altyerre
+    2645.1.1 = { birth = yes }
+}
+
+barcoo1 = {
+    name = "Thomas"
+    dynasty = dagon
+    culture = cooper
+    rite = striker
+    2639.5.7 = { birth = yes }
+}
+hell_hole0 = {
+    name = "George"
+    dynasty = dagon
+    culture = cooper
+    rite = striker
+    2639.5.7 = { birth = yes }
+}
+
+tjarurru1 = {
+    name = "Arryn" 
+
+    dynasty = tjarurru
+    rite = tjukurpa
+    culture = tjarra
+
+    trait = brave
+    trait = just
+    trait = vengeful
+	
+	trait = intellect_good_3
+	trait = gallant
+	trait = desert_warrior
+
+    diplomacy = 10
+    martial = 10
+    stewardship = 10
+    intrigue = 10
+    learning = 10
+    prowess = 10
+
+    trait = education_martial_3
+
+    2575.11.15 = {
+        birth = yes
+    }
+
+    2627.1.1 = {
+        death = { death_reason = death_mysterious }
+    }
+}
+
+tjarurru2 = {
+    name = "Ned" 
+
+    dynasty = tjarurru
+    rite = tjukurpa
+    culture = tjarra
+
+    trait = brave
+    trait = just
+    trait = paranoid
+	
+	father = tjarurru1
+	
+	trait = intellect_good_2
+
+    diplomacy = 10
+    martial = 10
+    stewardship = 10
+    intrigue = 10
+    learning = 10
+    prowess = 10
+
+    trait = education_intrigue_3
+
+    2591.12.15 = {
+        birth = yes
+    }
+
+    2630.5.5 = {
+        death = { death_reason = death_poison }
+    }
+}
+
+tjarurru3 = {
+    name = "Robb" 
+
+    dynasty = tjarurru
+    rite = tjukurpa
+    culture = tjarra
+	
+	father = tjarurru2
+
+    trait = brave
+    trait = stubborn
+    trait = vengeful
+	
+	trait = intellect_good_1
+
+    diplomacy = 10
+    martial = 10
+    stewardship = 10
+    intrigue = 10
+    learning = 10
+    prowess = 10
+
+    trait = education_intrigue_1
+
+    2645.6.20 = {
+        birth = yes
+    }
+}
+
+tjarurru4 = {
+    name = "Taparti" 
+
+    dynasty = tjarurru
+    rite = tjukurpa
+    culture = tjarra
+	
+	father = tjarurru1
+
+    trait = content
+    trait = greedy
+    trait = stubborn
+	
+	trait = intellect_good_1 #quick
+
+    trait = education_martial_2
+
+    2592.3.20 = {
+        birth = yes
+    }
+}
+
+tjarurru5 = {
+    name = "Maya" 
+
+	female = yes
+
+    dynasty = tjarurru
+    rite = tjukurpa
+    culture = tjarra
+	
+	father = tjarurru1
+
+    trait = content
+    trait = compassionate
+    trait = shy
+	
+	trait = intellect_good_1 #quick
+
+    trait = education_diplomacy_2
+
+    2594.6.10 = {
+        birth = yes
+    }
+	
+	2614.11.22 = {
+        add_spouse = tjarurru6
+    }
+}
+
+tjarurru6 = {
+    name = "Whiley" 
+
+    dynasty = tjarurru
+    rite = tjukurpa
+    culture = tjarra
+
+    trait = education_diplomacy_1
+
+    2599.2.10 = {
+        birth = yes
+    }
+	2614.11.22 = {
+        add_spouse = tjarurru5
+    }
+}
+
+tjarurru7 = {
+    name = "Russ" 
+	
+	father = tjarurru6
+	mother = tjarurru5
+
+    dynasty = tjarurru
+    rite = tjukurpa
+    culture = tjarra
+
+    trait = education_martial_1
+
+    2635.4.20 = {
+        birth = yes
+    }
+	2646.1.1 = {
+        add_spouse = kennedy1
+    }
+}
+
+## K Saltflats
+morgan_heathgate = {
+    name = "Morgan"
+    female = yes
+    dynasty = heathgate
+    culture = eyrese
+    rite = lapidarian
+    2640.1.1 = { birth = yes }
+}
+arabana0 = {
+    name = "Mohammad"
+    dynasty = fuzzly
+    culture = eyrese
+    rite = ghanziyya
+    2620.9.12 = { birth = yes }
+}
+dhirari0 = {
+    name = "Sofia"
+    female = yes
+    dynasty = fuzzly
+    culture = eyrese
+    rite = ghanziyya
+    2638.10.1 = { birth = yes }
+}
+cooper_pedy0 = {
+    name = "Ron"
+    dynasty = olympic
+    culture = centralian
+    rite = lapidarian
+    2632.7.1 = { birth = yes }       
+}
+kokatha0 = {
+    name = "Flint"
+    dynasty = opalfield
+    culture = eyrese
+    rite = lapidarian
+    2635.2.7 = { birth = yes }       
+}
+
+petyarre1 = {
+    name = "Jedda" 
+
+	female = yes
+
+    dynasty = petyarre
+    rite = altjira
+    culture = alyawarre
+
+    trait = brave
+    trait = compassionate
+    trait = shy
+
+    trait = education_diplomacy_3
+
+    2642.12.12 = {
+        birth = yes
+    }
+}
+
+kruse0 = {
+    name = "Tommy" 
+
+    dynasty = kruse
+    rite = ghanziyya
+    culture = artesian
+
+    2662.6.20 = {
+        birth = yes
+    }
+}
+
+minyardie0 = {
+    name = "Curtis" 
+
+    dynasty = minyardie
+    rite = tjukurpa
+    culture = martu
+
+    trait = education_learning_2
+
+    2626.6.10 = {
+        birth = yes
+    }
+}
+
+napaltjarri0 = {
+    name = "Ningura" 
+
+    dynasty = napaltjarri
+    rite = tingarri
+    culture = pintupi
+
+    trait = education_learning_3
+
+    2595.8.3 = {
+        birth = yes
+    }
+}
+
+goldstone0 = {
+    name = "Earnest" 
+
+    dynasty = goldstone
+    rite = min_min
+    culture = artesian
+	
+	trait = brave
+	trait = greedy
+
+    trait = education_martial_3
+
+    2535.11.11 = {
+        birth = yes
+    }
+}
+
+nyirripi0 = {
+    name = "Vincent"
+    dynasty = nt_walker
+    culture = warlpiri
+	rite = tingarri
+    2610.6.14 = {
+        birth = yes
+    }
+}
+
+boulia0 = {
+    name = "Morgana"
+    dynasty = goldstone
+    female = yes
+    culture = artesian
+	rite = min_min
+    2620.1.3 = {
+        birth = yes
+    }
+}
+
+luritja0 = {
+    name = "Bundoo"
+    culture = luritja
+    rite = tingarri
+    dynasty = napaltjarri
+    2595.1.15 = {
+        birth = yes
+    }
+}
+

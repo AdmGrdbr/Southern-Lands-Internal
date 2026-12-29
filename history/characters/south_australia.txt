@@ -1,0 +1,877 @@
+﻿archbishop1 = {
+    name = "Geoffery" 
+	
+    rite = episcopalian
+    culture = melburnian
+
+    trait = ambitious
+    trait = patient
+
+    diplomacy = 10
+    learning = 15
+
+    trait = education_learning_3
+
+    2595.1.4 = {
+        birth = yes
+    }
+}
+
+garden1 = {
+    name = "Leo" 
+
+    dynasty = garden
+    rite = episcopalian
+    culture = adelaidean
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = cynical
+    trait = diligent
+
+    diplomacy = 3
+    martial = 6
+    stewardship = 7
+    intrigue = 5
+    learning = 5
+    prowess = 5
+
+    trait = education_stewardship_3
+
+    2578.11.15 = {
+        birth = yes
+    }
+
+    2597.3.8 = {
+        add_spouse = garden2
+    }
+
+    2607.7.1 = {
+        death = { death_reason = death_bubonic_plague }
+    }
+}
+
+garden2 = {
+    name = "Alana" 
+    female = yes
+
+    rite = episcopalian
+    culture = adelaidean
+
+    sexuality = heterosexual
+
+    trait = calm
+    trait = cynical
+    trait = just
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 9
+    intrigue = 8
+    learning = 6
+    prowess = 6
+
+    trait = education_diplomacy_3
+
+    2580.6.9 = {
+        birth = yes
+    }
+
+    2636.10.4 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden3 = {
+    name = "Lincoln" 
+
+    dynasty = garden
+    rite = episcopalian
+    culture = adelaidean
+
+    father = garden1
+    mother = garden2
+
+    sexuality = heterosexual
+
+    trait = stubborn
+    trait = generous
+    trait = lustful
+
+    diplomacy = 3
+    martial = 4
+    stewardship = 7
+    intrigue = 6
+    learning = 4
+    prowess = 11
+
+    trait = education_stewardship_3
+
+    2597.12.2 = {
+        birth = yes
+    }
+
+    2631.3.24 = {
+        add_spouse = garden4
+    }
+
+    2664.12.11 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden4 = {
+    name = "Erin" 
+    female = yes
+
+    rite = episcopalian
+    culture = adelaidean
+
+    sexuality = heterosexual
+
+    trait = temperate
+    trait = cynical
+    trait = trusting
+
+    diplomacy = 4
+    martial = 4
+    stewardship = 2
+    intrigue = 4
+    learning = 5
+    prowess = 4
+
+    trait = education_learning_4
+
+    2614.5.13 = {
+        birth = yes
+    }
+
+    2676.9.4 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden5 = {
+    name = "Gabriel" 
+
+    dynasty = garden
+    rite = episcopalian
+    culture = adelaidean
+
+    father = garden3
+    mother = garden4
+
+    sexuality = homosexual
+
+    trait = lustful
+    trait = lazy
+    trait = brave
+
+    diplomacy = 8
+    martial = 8
+    stewardship = 5
+    intrigue = 6
+    learning = 6
+    prowess = 8
+
+    trait = education_diplomacy_3
+
+    2644.8.14 = {
+        birth = yes
+    }
+
+    2679.5.13 = {
+        add_spouse = garden6
+    }
+
+    2714.10.15 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden6 = {
+    name = "Molly" 
+    female = yes
+
+    rite = episcopalian
+    culture = adelaidean
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = forgiving
+    trait = honest
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 3
+    intrigue = 6
+    learning = 4
+    prowess = 10
+
+    trait = education_diplomacy_4
+
+    2662.4.5 = {
+        birth = yes
+    }
+
+    2725.4.14 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden7 = {
+    name = "Max" 
+
+    dynasty = garden
+    rite = episcopalian
+    culture = adelaidean
+
+    father = garden3
+    mother = garden4
+
+    sexuality = heterosexual
+
+    trait = trusting
+    trait = sadistic
+    trait = lazy
+
+    diplomacy = 7
+    martial = 2
+    stewardship = 5
+    intrigue = 7
+    learning = 4
+    prowess = 4
+
+    trait = education_diplomacy_2
+
+    2649.3.3 = {
+        birth = yes
+    }
+
+    2671.2.14 = {
+        add_spouse = garden8
+    }
+
+    2719.8.18 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden8 = {
+    name = "Audrey" 
+    female = yes
+
+    rite = episcopalian
+    culture = adelaidean
+
+    sexuality = heterosexual
+
+    trait = fickle
+    trait = trusting
+    trait = vengeful
+
+    diplomacy = 6
+    martial = 8
+    stewardship = 6
+    intrigue = 7
+    learning = 7
+    prowess = 6
+
+    trait = education_martial_4
+
+    2654.9.11 = {
+        birth = yes
+    }
+
+    2720.7.25 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden9 = {
+    name = "Finn" 
+
+    dynasty = garden
+    rite = episcopalian
+    culture = adelaidean
+
+    father = garden1
+    mother = garden2
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = temperate
+    trait = greedy
+
+    diplomacy = 5
+    martial = 7
+    stewardship = 8
+    intrigue = 5
+    learning = 5
+    prowess = 2
+
+    trait = education_stewardship_2
+
+    2599.4.18 = {
+        birth = yes
+    }
+
+    2600.10.17 = {
+        give_nickname = nick_the_fowler
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+
+    2635.9.27 = {
+        add_spouse = garden10
+    }
+
+    2655.3.18 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden10 = {
+    name = "Audrey" 
+    female = yes
+
+	dynasty = garden
+
+    rite = episcopalian
+    culture = adelaidean
+
+    sexuality = heterosexual
+
+    trait = arrogant
+    trait = lazy
+    trait = shy
+
+    diplomacy = 8
+    martial = 8
+    stewardship = 3
+    intrigue = 6
+    learning = 6
+    prowess = 3
+
+    trait = education_diplomacy_3
+
+    2618.7.27 = {
+        birth = yes
+    }
+
+    2681.10.26 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden11 = {
+    name = "Charlie" 
+
+    dynasty = garden
+    rite = episcopalian
+    culture = adelaidean
+
+    father = garden9
+    mother = garden10
+
+    sexuality = heterosexual
+
+    trait = callous
+    trait = humble
+    trait = honest
+
+    diplomacy = 3
+    martial = 4
+    stewardship = 5
+    intrigue = 2
+    learning = 4
+    prowess = 6
+
+    trait = education_stewardship_3
+
+    2638.7.24 = {
+        birth = yes
+    }
+
+    2660.3.14 = {
+        add_spouse = garden12
+    }
+
+    2699.2.2 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden12 = {
+    name = "Abigail" 
+    female = yes
+	
+	dynasty = garden
+
+    rite = episcopalian
+    culture = adelaidean
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = calm
+    trait = fickle
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 6
+    intrigue = 5
+    learning = 9
+    prowess = 7
+
+    trait = education_learning_3
+
+    2643.6.16 = {
+        birth = yes
+    }
+
+    2699.11.8 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden13 = {
+    name = "Matilda" 
+    female = yes
+	
+	dynasty = garden
+
+    rite = episcopalian
+    culture = adelaidean
+
+    father = garden9
+    mother = garden10
+
+    sexuality = heterosexual
+
+    trait = calm
+    trait = diligent
+    trait = temperate
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 7
+    intrigue = 8
+    learning = 2
+    prowess = 8
+
+    trait = education_diplomacy_3
+
+    2639.11.28 = {
+        birth = yes
+    }
+
+    2707.2.14 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden14 = {
+    name = "Violet" 
+    female = yes
+	
+	dynasty = garden
+
+    rite = episcopalian
+    culture = adelaidean
+
+    father = garden1
+    mother = garden2
+
+    sexuality = bisexual
+
+    trait = callous
+    trait = just
+    trait = brave
+
+    diplomacy = 7
+    martial = 10
+    stewardship = 1
+    intrigue = 9
+    learning = 3
+    prowess = 5
+
+    trait = education_martial_3
+
+    2601.8.28 = {
+        birth = yes
+    }
+
+    2663.10.4 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden15 = {
+    name = "Archie" 
+
+    dynasty = garden
+    rite = episcopalian
+    culture = adelaidean
+
+    father = garden1
+    mother = garden2
+
+    sexuality = heterosexual
+
+    trait = stubborn
+    trait = generous
+    trait = shy
+
+    diplomacy = 6
+    martial = 5
+    stewardship = 3
+    intrigue = 6
+    learning = 6
+    prowess = 7
+
+    trait = education_diplomacy_3
+
+    2603.11.8 = {
+        birth = yes
+    }
+
+    2623.11.13 = {
+        add_spouse = garden16
+    }
+
+    2650.12.17 = {
+        death = { death_reason = death_battle }
+    }
+}
+
+garden16 = {
+    name = "Zoe" 
+    female = yes
+
+    rite = episcopalian
+    culture = adelaidean
+	
+	dynasty = garden
+
+    sexuality = heterosexual
+
+    trait = gluttonous
+    trait = impatient
+    trait = content
+
+    diplomacy = 7
+    martial = 3
+    stewardship = 5
+    intrigue = 9
+    learning = 8
+    prowess = 4
+
+    trait = education_intrigue_2
+
+    2606.5.18 = {
+        birth = yes
+    }
+
+    2665.8.28 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden17 = {
+    name = "Hayley" 
+    female = yes
+	
+	dynasty = garden
+
+    rite = episcopalian
+    culture = adelaidean
+
+    father = garden15
+    mother = garden16
+
+    sexuality = heterosexual
+
+    trait = diligent
+    trait = impatient
+    trait = arbitrary
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 5
+    intrigue = 8
+    learning = 7
+    prowess = 8
+
+    trait = education_intrigue_2
+
+    2630.1.27 = {
+        birth = yes
+    }
+
+    2687.8.10 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden18 = {
+    name = "Alana" 
+    female = yes
+	
+	dynasty = garden
+
+    rite = episcopalian
+    culture = adelaidean
+
+    father = garden15
+    mother = garden16
+
+    sexuality = heterosexual
+
+    trait = ambitious
+    trait = humble
+    trait = just
+
+    diplomacy = 4
+    martial = 3
+    stewardship = 7
+    intrigue = 8
+    learning = 7
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2636.2.9 = {
+        birth = yes
+    }
+
+    2705.10.15 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden19 = {
+    name = "Flynn" 
+
+    dynasty = garden
+    rite = episcopalian
+    culture = adelaidean
+
+    father = garden15
+    mother = garden16
+
+    sexuality = bisexual
+
+    trait = vengeful
+    trait = gregarious
+    trait = deceitful
+
+    diplomacy = 2
+    martial = 7
+    stewardship = 8
+    intrigue = 5
+    learning = 4
+    prowess = 6
+
+    trait = education_stewardship_3
+
+    2637.3.9 = {
+        birth = yes
+    }
+
+    2664.7.24 = {
+        add_spouse = garden20
+    }
+
+    2703.1.5 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+garden20 = {
+    name = "Maddison" 
+    female = yes
+	
+	dynasty = garden
+
+    rite = episcopalian
+    culture = adelaidean
+
+    sexuality = homosexual
+
+    trait = greedy
+    trait = impatient
+    trait = shy
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 3
+    intrigue = 10
+    learning = 5
+    prowess = 7
+
+    trait = education_intrigue_2
+
+    2647.10.7 = {
+        birth = yes
+    }
+
+    2713.7.13 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+port_pirie1 = {
+    name = "Walt" 
+    female = yes
+	
+	dynasty = bronze
+
+    rite = episcopalian
+    culture = croweater
+
+    sexuality = homosexual
+
+    trait = calm
+    trait = impatient
+    trait = shy
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 3
+    intrigue = 10
+    learning = 5
+    prowess = 7
+
+    trait = education_stewardship_2
+
+    2625.10.7 = {
+        birth = yes
+    }
+}
+
+port_pirie2 = {
+    name = "Madi" 
+    female = yes
+	
+	dynasty = bronze
+	
+	mother = port_pirie1
+
+    rite = josephite
+    culture = croweater
+
+    trait = calm
+	
+	#trait = monk
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 3
+    intrigue = 10
+    learning = 5
+    prowess = 7
+
+    trait = education_stewardship_2
+
+    2646.10.10 = {
+        birth = yes
+    }
+}
+
+augusta0 = {
+	name = "Louis"
+    dynasty = yatala
+	culture = croweater
+    rite = josephite
+    2646.1.1 = {
+        birth = yes
+    }
+}
+
+dalhousie0 = {
+	name = "Josephine"
+    female = yes
+    dynasty = yatala
+	culture = croweater
+    rite = josephite
+    2646.1.1 = {
+        birth = yes
+    }
+}
+
+quorn0 = {
+    name = "Hugo"
+    dynasty = flinders
+	culture = croweater
+    rite = josephite
+    2633.12.10 = {
+        birth = yes
+    }
+}
+
+kangaroo_island0 = {
+	name = "Nicolas"
+    dynasty = investigator
+	culture = kangaroo_islander
+    rite = fleet_blessed
+    2646.1.1 = {
+        birth = yes
+    }
+}
+
+whyalla0 = {
+	name = "Alice"
+    female = yes
+    dynasty = hummock
+	culture = croweater
+    rite = josephite
+    2646.1.1 = {
+        birth = yes
+    }
+}
+
+marion_bay0 = {
+	name = "Luis"
+    dynasty = fergusson
+	culture = kernow
+    rite = kernewek
+    2646.1.1 = { birth = yes }
+}
+
+warooka0 = {
+	name = "Sophia"
+    female = yes
+    dynasty = fergusson
+	culture = kernow
+    rite = kernewek
+    2646.1.1 = { birth = yes }
+}
+maitland0 = {
+	name = "Aurora"
+    female = yes
+    dynasty = yorke
+	culture = kernow
+    rite = kernewek
+    2646.1.1 = { birth = yes }
+}
+port_victoria0 = {
+	name = "Victor"
+    dynasty = yorke
+	culture = kernow
+    rite = kernewek
+    2646.1.1 = { birth = yes }
+}
+clinton0 = {
+	name = "Bill"
+    dynasty = hardwicke
+	culture = kernow
+    rite = kernewek
+    2646.1.1 = { birth = yes }
+}

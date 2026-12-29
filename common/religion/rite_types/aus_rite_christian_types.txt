@@ -1,0 +1,895 @@
+﻿## Anglo-Catholic
+
+anglo_catholic_rite = {
+	name = anglo_catholic
+	desc = anglo_catholic_desc
+	faith = episcopalian
+
+	color = { 36 112 148 }
+	icon = episcopalian
+    tenets = {
+        tenet_communion
+        tenet_adaptive
+    }
+
+    tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_dulia
+		fallback_tenet = tenet_armed_pilgrimages
+	}
+
+	doctrines = {
+		special_doctrine_is_western_christian_faith
+		doctrine_clerical_marriage_disallowed
+		doctrine_adultery_men_shunned
+		doctrine_homosexuality_shunned
+		doctrine_anointment_permitted
+	}
+}
+
+fleet_blessed = {
+	name = fleet_blessed
+	desc = fleet_blessed_desc
+	faith = catholic
+
+	color = { 0 215 255 }
+	icon = fleet_blessed
+    tenets = {
+        tenet_communal_identity
+        tenet_pastoral_isolation
+        tenet_sea_change
+    }
+
+    holy_order_names = {
+				{ name = "holy_order_knights_of_saint_brendan" }
+				{ name = "holy_order_knights_of_saint_christopher" }
+			}
+
+	doctrines = {
+		special_doctrine_is_western_christian_faith
+		doctrine_clerical_marriage_disallowed
+		doctrine_adultery_men_shunned
+		doctrine_homosexuality_shunned
+	}
+}
+
+josephite = {
+	name = josephite
+	desc = josephite_desc
+	faith = catholic
+
+	color = { 18 56 73 }
+	icon = josephite
+    tenets = {
+        tenet_vows_of_poverty
+        tenet_sacred_childbirth
+    }
+
+    tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_hyperdulia
+		fallback_tenet = tenet_communion
+	}
+
+	doctrines = {
+		special_doctrine_is_western_christian_faith
+		doctrine_clerical_marriage_disallowed
+		doctrine_adultery_men_shunned
+		doctrine_clerical_gender_either
+		doctrine_monasticism_encouraged
+		doctrine_homosexuality_shunned
+		special_doctrine_pope_blessing
+	}
+
+	holy_order_names = {
+		{ name = "holy_order_battle_sisters_of_st_joseph" }
+	}
+
+	localization = {
+				#FertilityGod
+				FertilityGodName = josephite_fertility_god_name
+				FertilityGodNamePossessive = josephite_fertility_god_name_possessive
+				FertilityGodSheHe = CHARACTER_SHEHE_SHE
+				FertilityGodHerHis = CHARACTER_HERHIS_HER
+				FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+				#WealthGod
+				WealthGodName = josephite_wealth_god_name
+				WealthGodNamePossessive = josephite_wealth_god_name_possessive
+				WealthGodSheHe = CHARACTER_SHEHE_HE
+				WealthGodHerHis = CHARACTER_HERHIS_HIS
+				WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+				#HouseholdGod
+				HouseholdGodName = josephite_household_god_name
+				HouseholdGodNamePossessive = josephite_household_god_name_possessive
+				HouseholdGodSheHe = CHARACTER_SHEHE_HE
+				HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+				HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+				#KnowledgeGod
+				KnowledgeGodName = josephite_knowledge_god_name
+				KnowledgeGodNamePossessive = josephite_knowledge_god_name_possessive
+				KnowledgeGodSheHe = CHARACTER_SHEHE_SHE
+				KnowledgeGodHerHis = CHARACTER_HERHIS_HER
+				KnowledgeGodHerHim = CHARACTER_HERHIM_HER
+
+				#WarGod
+				WarGodName = west_christian_war_god_name
+				WarGodNamePossessive = west_christian_war_god_name_possessive
+				WarGodSheHe = CHARACTER_SHEHE_HE
+				WarGodHerHis = CHARACTER_HERHIS_HIS
+				WarGodHerHim = CHARACTER_HERHIM_HIM
+
+				#WaterGod
+				WaterGodName = west_christian_water_god_name
+				WaterGodNamePossessive = west_christian_water_god_name_possessive
+				WaterGodSheHe = CHARACTER_SHEHE_HE
+				WaterGodHerHis = CHARACTER_HERHIS_HIS
+				WaterGodHerHim = CHARACTER_HERHIM_HIM
+			}
+}
+
+
+# ANGLICAN CHURCH
+
+anglican = {
+	name = anglican
+	desc = anglican_desc
+	faith = anglican_faith
+
+	color = { 211 103 143 }
+	icon = anglican
+    tenets = {
+        tenet_communion
+        tenet_unrelenting_faith
+    }
+
+    tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_miles_christi
+		fallback_tenet = tenet_armed_pilgrimages
+	}
+
+	doctrines = {
+		special_doctrine_is_western_christian_faith
+		doctrine_clerical_marriage_allowed
+		doctrine_adultery_men_shunned
+		doctrine_homosexuality_shunned
+	}
+}
+
+english_church = {
+	name = english_church
+	desc = english_church_desc
+	faith = anglican_faith
+
+	color = { 211 103 143 }
+	icon = english_church
+    tenets = {
+        tenet_communion
+        tenet_unrelenting_faith
+        tenet_adaptive
+    }
+
+	doctrines = {
+		special_doctrine_is_western_christian_faith
+		doctrine_clerical_marriage_allowed
+		doctrine_clerical_gender_either
+		doctrine_adultery_men_shunned
+		doctrine_homosexuality_shunned
+	}
+}
+
+bush_brotherhood = {
+	name = bush_brotherhood
+	desc = bush_brotherhood
+	faith = anglican_faith
+
+	color = { 212 229 98 }
+	icon = bush_brotherhood
+    tenets = {
+        tenet_vows_of_poverty
+        tenet_mendicant_preachers
+    }
+
+    tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_acts_of_apostles
+		fallback_tenet = tenet_esotericism
+	}
+
+	doctrines = {
+		special_doctrine_is_western_christian_faith
+		doctrine_clerical_marriage_disallowed
+		doctrine_clerical_gender_male
+		doctrine_adultery_men_shunned
+		doctrine_homosexuality_shunned
+		special_doctrine_pope_blessing
+	}
+}
+
+# CATHOLIC CHURCH
+
+particular_rite = {
+	name = particular_rite
+	desc = particular_rite
+	faith = catholic
+
+	color = { 0.8 0.8 0.6 }
+	icon = particularlist
+    tenets = {
+        tenet_communion
+    }
+
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_dulia
+		fallback_tenet = tenet_armed_pilgrimages
+	}
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_apostolic_succession
+		fallback_tenet = tenet_communal_identity
+	}
+
+	doctrines = {
+		special_doctrine_is_western_christian_faith
+		doctrine_clerical_marriage_disallowed
+		doctrine_adultery_men_shunned
+		doctrine_homosexuality_shunned
+	}
+
+	localization = { # Utilizes the 'West Christian' Saints, shared by Catholics and Orthodox
+				#FertilityGod
+				FertilityGodName = west_christian_fertility_god_name
+				FertilityGodNamePossessive = west_christian_fertility_god_name_possessive
+				FertilityGodSheHe = CHARACTER_SHEHE_SHE
+				FertilityGodHerHis = CHARACTER_HERHIS_HER
+				FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+				#WealthGod
+				WealthGodName = catholic_wealth_god_name
+				WealthGodNamePossessive = catholic_wealth_god_name_possessive
+				WealthGodSheHe = CHARACTER_SHEHE_HE
+				WealthGodHerHis = CHARACTER_HERHIS_HIS
+				WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+				#HouseholdGod
+				HouseholdGodName = west_christian_household_god_name
+				HouseholdGodNamePossessive = west_christian_household_god_name_possessive
+				HouseholdGodSheHe = CHARACTER_SHEHE_HE
+				HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+				HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+				#KnowledgeGod
+				KnowledgeGodName = west_christian_knowledge_god_name
+				KnowledgeGodNamePossessive = west_christian_knowledge_god_name_possessive
+				KnowledgeGodSheHe = CHARACTER_SHEHE_SHE
+				KnowledgeGodHerHis = CHARACTER_HERHIS_HER
+				KnowledgeGodHerHim = CHARACTER_HERHIM_HER
+
+				#WarGod
+				WarGodName = west_christian_war_god_name
+				WarGodNamePossessive = west_christian_war_god_name_possessive
+				WarGodSheHe = CHARACTER_SHEHE_HE
+				WarGodHerHis = CHARACTER_HERHIS_HIS
+				WarGodHerHim = CHARACTER_HERHIM_HIM
+
+				#WaterGod
+				WaterGodName = west_christian_water_god_name
+				WaterGodNamePossessive = west_christian_water_god_name_possessive
+				WaterGodSheHe = CHARACTER_SHEHE_HE
+				WaterGodHerHis = CHARACTER_HERHIS_HIS
+				WaterGodHerHim = CHARACTER_HERHIM_HIM
+			}
+}
+
+isolated_rite = {
+	name = isolated_rite
+	desc = isolated_rite_desc
+	faith = catholic
+
+	color = { 0.5 0.5 0.3 }
+	icon = insular_celtic
+    tenets = {
+        tenet_communion
+        tenet_pastoral_isolation
+        tenet_vows_of_poverty
+    }
+
+	doctrines = {
+		special_doctrine_is_western_christian_faith
+		doctrine_clerical_marriage_disallowed
+		doctrine_adultery_men_shunned
+		doctrine_homosexuality_shunned
+	}
+}
+
+revrumnovarist = {
+	name = revrumnovarist
+	desc = revrumnovarist_desc
+	faith = catholic
+
+	color = { 145 0 0 }
+	icon = rerumnovarist
+    tenets = {
+        tenet_religious_legal_pronouncements
+    }
+
+    tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_philanthropia
+		fallback_tenet = tenet_armed_pilgrimages
+	}
+
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_love_thy_neighbour
+		fallback_tenet = tenet_adaptive
+	}
+
+	doctrines = {
+		special_doctrine_is_western_christian_faith
+		doctrine_clerical_marriage_disallowed
+		doctrine_adultery_men_shunned
+		doctrine_homosexuality_shunned
+	}
+}
+
+caritasian = {
+	name = cartasian
+	desc = cartasian_desc
+	faith = catholic
+
+	color = { 88 137 173 }
+	icon = cartasian
+    tenets = {
+        tenet_pacifism
+        tenet_vows_of_poverty
+    }
+
+    tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_philanthropia
+		fallback_tenet = tenet_armed_pilgrimages
+	}
+
+	doctrines = {
+		special_doctrine_is_western_christian_faith
+		doctrine_clerical_marriage_disallowed
+		doctrine_adultery_men_shunned
+		doctrine_homosexuality_shunned
+	}
+
+	# TODO_PAM_DESIGN TIT-72804
+	cultures = { italian roman lombard langobard cisalpine }
+}
+
+# PRESBYTERIAN CHURCH
+
+calvanist = {
+	name = calvinist
+	desc = calvinist_desc
+	faith = presbyterian
+	color = { 196 0 38 }
+	icon = calvinist
+
+	tenets = {
+		tenet_aniconism
+		tenet_literalism
+		tenet_vows_of_poverty
+	}
+}
+
+presbyterian = {
+	name = presbyterian
+	desc = presbyterian_desc
+	faith = presbyterian
+	color = { 174 208 204 }
+	icon = calvinist
+
+	tenets = {
+		tenet_aniconism
+		tenet_literalism
+		tenet_vows_of_poverty
+	}
+}
+
+# UNITING CHURCH
+
+uniting_church = {
+	name = uniting_church
+	desc = uniting_chuch_desc
+	faith = uniting_church
+
+	color = { 127 173 107 }
+	icon = uniting_church
+
+	tenets = {
+		tenet_mendicant_preachers
+		tenet_adaptive
+		tenet_alexandrian_catechism
+	}
+
+	doctrines = {
+		doctrine_clerical_marriage_allowed
+		communion_protestant_doctrine
+		doctrine_homosexuality_accepted
+		doctrine_adultery_women_shunned
+		doctrine_divorce_allowed
+		doctrine_monasticism_absent
+		doctrine_anointment_permitted
+		doctrine_clerical_gender_either
+		doctrine_gender_equal
+	}
+}
+
+# ORTHODOX CHURCH
+
+orthodox = {
+	name = orthodox
+	desc = orthodox_desc
+	faith = orthodox
+
+	color = { 0.7 0 0.5 }
+
+	tenets = {
+		tenet_hesychasm
+		tenet_communal_identity
+	}
+
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_dulia
+		fallback_tenet = tenet_communion
+	}
+
+	doctrines = {
+
+	}
+
+	localization = {
+				#FertilityGod
+				FertilityGodName = greekorthodox_christian_health_god_name
+				FertilityGodNamePossessive = greekorthodox_christian_health_god_name_possessive
+				FertilityGodSheHe = CHARACTER_SHEHE_SHE
+				FertilityGodHerHis = CHARACTER_HERHIS_HER
+				FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+				#WealthGod
+				WealthGodName = greekorthodox_christian_wealth_god_name
+				WealthGodNamePossessive = greekorthodox_christian_wealth_god_name_possessive
+				WealthGodSheHe = CHARACTER_SHEHE_HE
+				WealthGodHerHis = CHARACTER_HERHIS_HIS
+				WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+				#HouseholdGod
+				HouseholdGodName = greekorthodox_christian_household_god_name
+				HouseholdGodNamePossessive = greekorthodox_christian_household_god_name_possessive
+				HouseholdGodSheHe = CHARACTER_SHEHE_HE
+				HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+				HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+				#KnowledgeGod
+				KnowledgeGodName = greekorthodox_christian_knowledge_god_name
+				KnowledgeGodNamePossessive = greekorthodox_christian_knowledge_god_name_possessive
+				KnowledgeGodSheHe = CHARACTER_SHEHE_SHE
+				KnowledgeGodHerHis = CHARACTER_HERHIS_HER
+				KnowledgeGodHerHim = CHARACTER_HERHIM_HER
+
+				#WarGod
+				WarGodName = greekorthodox_christian_war_god_name
+				WarGodNamePossessive = greekorthodox_christian_war_god_name_possessive
+				WarGodSheHe = CHARACTER_SHEHE_HE
+				WarGodHerHis = CHARACTER_HERHIS_HIS
+				WarGodHerHim = CHARACTER_HERHIM_HIM
+
+				#WaterGod
+				WaterGodName = greekorthodox_christian_water_god_name
+				WaterGodNamePossessive = greekorthodox_christian_water_god_name_possessive
+				WaterGodSheHe = CHARACTER_SHEHE_HE
+				WaterGodHerHis = CHARACTER_HERHIS_HIS
+				WaterGodHerHim = CHARACTER_HERHIM_HIM
+
+				# Patriarchs instead of Popes
+				ReligiousHeadName = orthodox_religious_head_title
+				ReligiousHeadTitleName = orthodox_religious_head_title_name
+			}
+}
+
+# OTHER PROTESTANTS
+
+brethren = {
+	name = brethren
+	desc = brethren_desc
+	icon = brethren
+	faith = brethren
+	color = { 89 35 0 }
+
+	holy_sites = {
+		sydney
+		melbourne
+		port_pirie
+		perth
+		clermont
+	}
+
+	tenets = {
+		tenet_communion
+		tenet_literalism
+		tenet_religious_legal_pronouncements
+	}
+
+	doctrines = {
+		doctrine_pluralism_fundamentalist
+		doctrine_bastardry_legitimization
+		doctrine_consanguinity_cousins
+		doctrine_theocracy_lay_clergy
+		doctrine_temporal_head
+		doctrine_homosexuality_crime
+		doctrine_adultery_men_crime
+		doctrine_adultery_women_crime
+		doctrine_clerical_function_taxation
+		doctrine_clerical_gender_male_only
+	}
+	localization = {
+		ReligiousHeadName = brethren_religious_head_title
+		ReligiousHeadTitleName = brethren_religious_head_title_name
+	}
+}
+
+salvationist = {
+	name = salvationist
+	desc = salvationist_desc
+	icon = salvationist
+	color = { 132 31 41 }
+	faith = salvationist
+
+	tenets = {
+		tenet_tax_nonbelievers
+		tenet_struggle_submission
+	}
+
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_philanthropia
+		fallback_tenet = tenet_vows_of_poverty
+	}
+
+	doctrines = {
+		communion_protestant_doctrine
+		doctrine_clerical_function_recruitment
+		doctrine_pluralism_pluralistic
+		doctrine_anointment_permitted
+	}
+}
+
+lutheran = {
+	faith = lutheran
+	name = lutheran
+	desc = lutheran
+	icon = lutheran
+	color = { 196 0 38 }
+
+	tenets = {
+		tenet_adaptive
+		tenet_communion
+		tenet_sola_gratia
+	}
+
+	doctrines = {
+		doctrine_anointment_permitted
+		doctrine_pluralism_fundamentalist
+		communion_protestant_doctrine
+		doctrine_clerical_gender_either
+	}
+}
+
+pentecostal = {
+	name = pentecostal
+	desc = pentecostal_desc
+	color = { 174 208 204}
+	icon = pentecostal
+	faith = pentecostal
+
+	tenets = {
+		tenet_faith_healing
+		tenet_greed_is_good
+		tenet_religious_legal_pronouncements
+	}
+
+	doctrines = {
+		doctrine_temporal_head
+		doctrine_homosexuality_crime
+		doctrine_clerical_succession_spiritual_appointment
+		doctrine_clerical_marriage_allowed
+		doctrine_theocracy_lay_clergy
+		doctrine_anointment_permitted
+	}
+}
+
+hillsong = {
+	name = hillsong
+	desc = hillsong_desc
+	icon = hillsong
+	faith = hillsong
+
+	tenets = {
+		tenet_greed_is_good
+		tenet_melodic_transmission
+		tenet_faith_healing
+	}
+
+	doctrines = {
+			doctrine_pluralism_righteous
+			doctrine_clerical_gender_male_only
+			doctrine_anointment_permitted
+			communion_protestant_doctrine
+	}
+}
+
+baiamist = {
+	name = baiamist
+	desc = baiamist_desc
+	color = { 0 38 255 }
+	icon = baiamist
+	faith = baiamist
+
+	tenets = {
+		tenet_communion
+		tenet_dreamtime_syncretism
+		tenet_ritual_celebrations
+	}
+
+	doctrines = {
+		doctrine_clerical_gender_male_only
+		doctrine_no_anointment
+		communion_indigenous_doctrine
+	}
+}
+
+indigenous = {
+	name = indigenous
+	desc = indigenous_desc
+	color = { 204 67 35 }
+	icon = indigenous
+	faith = indigenous
+
+	tenets = {
+		tenet_communion
+		tenet_mendicant_preachers
+		tenet_dreamtime_syncretism
+	}
+
+	doctrines = {
+		doctrine_pluralism_righteous
+		doctrine_witchcraft_virtuous
+		doctrine_clerical_gender_male_only
+		doctrine_no_anointment
+		communion_indigenous_doctrine
+	}
+}
+
+altjira = {
+	name = altjira
+	desc = altjira_desc
+	color = { 183 98 128 }
+	icon = altjira
+	faith = altjira
+
+	tenets = {
+		tenet_unrelenting_faith
+		tenet_dreamtime_syncretism
+		tenet_communion
+	}
+
+	doctrines = {
+		doctrine_pluralism_righteous
+		doctrine_witchcraft_accepted
+		doctrine_divorce_approval
+		doctrine_clerical_gender_male_only
+		doctrine_no_anointment
+		communion_indigenous_doctrine
+	}
+}
+
+coming_of_the_light = {
+	name = coming_of_the_light
+	desc = coming_of_the_light_desc
+	color = { 255 255 255 }
+	icon = coming_of_the_light
+	faith = coming_of_the_light
+
+	tenets = {
+		tenet_pacifism
+		tenet_ritual_celebrations
+		tenet_communal_identity
+	}
+
+	doctrines = {
+			doctrine_pluralism_righteous
+			doctrine_witchcraft_shunned
+			doctrine_no_anointment
+			communion_indigenous_doctrine
+	}
+}
+
+ratana = {
+	name = ratana
+	desc = ratana_desc
+	color = { 204 67 35 }
+	icon = ratana
+	faith = ratana
+
+	tenets = {
+		tenet_communion
+		tenet_legalism
+		tenet_mendicant_preachers
+	}
+
+	doctrines = {
+			doctrine_gender_equal
+			doctrine_monogamy
+			doctrine_consanguinity_restricted
+			doctrine_homosexuality_accepted
+			doctrine_adultery_women_shunned
+			doctrine_deviancy_shunned
+			doctrine_clerical_gender_either
+			doctrine_funeral_bewailment
+			doctrine_imperial_anointment
+			doctrine_building_cathedral
+			communion_indigenous_doctrine
+			special_doctrine_treaty_of_waitangi
+	}
+}
+
+ringatu = {
+	name = ringatu
+	desc = ringatu_desc
+	color = { 180 67 75 }
+	icon = ringatu
+	faith = ringatu
+
+	tenets = {
+		tenet_communion
+		tenet_ritual_celebrations
+		tenet_struggle_submission
+	}
+
+	doctrines = {
+		doctrine_gender_equal
+		doctrine_divorce_allowed
+		doctrine_consanguinity_aunt_nephew_and_uncle_niece
+		doctrine_homosexuality_accepted
+		doctrine_adultery_men_shunned
+		doctrine_adultery_women_crime
+		doctrine_deviancy_shunned
+		doctrine_clerical_function_control
+		doctrine_clerical_gender_either
+		doctrine_clerical_marriage_allowed
+		doctrine_clerical_succession_temporal_appointment
+		doctrine_funeral_bewailment
+		communion_indigenous_doctrine
+		special_doctrine_treaty_of_waitangi
+	}
+}
+
+pai_marire = {
+	name = pai_marire
+	desc = pai_marire_desc
+	color = { 42 1 1 }
+	icon = pai_marire
+	faith = pai_marire
+
+	tenets = {
+		tenet_unrelenting_faith
+		tenet_ritual_celebrations
+		tenet_heroic_stand
+	}
+
+	doctrines = {
+			doctrine_no_head
+			doctrine_gender_equal
+			doctrine_pluralism_fundamentalist
+			doctrine_theocracy_temporal
+			doctrine_pilgrimage_local_rites
+			doctrine_polygamy
+			doctrine_divorce_allowed
+			doctrine_bastardry_none
+			doctrine_consanguinity_aunt_nephew_and_uncle_niece
+			doctrine_adultery_women_shunned doctrine_kinslaying_extended_family_crime
+			doctrine_clerical_function_recruitment
+			doctrine_clerical_gender_either
+			doctrine_clerical_marriage_allowed
+			doctrine_clerical_succession_temporal_fixed_appointment
+			doctrine_funeral_bewailment
+			communion_indigenous_doctrine
+	}
+}
+
+syriac_rite = {
+	name = syriac_rite
+	desc = syriac_rite_desc
+	color = { 178 162 255 }
+	icon = syriac
+	faith = syriac_rite
+
+	tenets = {
+		tenet_communion
+		tenet_communal_identity
+	}
+
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_dulia
+		fallback_tenet = tenet_pacifism
+	}
+
+	doctrines = {
+		communion_orthodox_doctrine
+		doctrine_clerical_gender_male_only
+	}
+}
+
+old_believer = {
+	name = old_believer
+	desc = old_believer_desc
+	color = { 178 15 15 }
+	icon = oldbeliever
+	faith = old_believer
+
+	tenets = {
+		tenet_unrelenting_faith
+		tenet_literalism
+	}
+
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_ora_et_labora
+		fallback_tenet = tenet_asceticism
+	}
+}
+
+neo_apostolic = {
+	name = neo_apostolic
+	desc = neo_apostolic_desc
+	color = { 0.8 0.4 0.1 }
+	icon = christianity_armenian
+	faith = neo_apostolic
+
+	tenets = {
+		tenet_cthonic_redoubts
+		tenet_megaliths
+	}
+
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_khachkar
+		fallback_tenet = tenet_memorial_syncretism
+	}
+
+	doctrines = {
+		doctrine_clerical_marriage_allowed
+		communion_divergent_doctrine
+	}
+}
+
+mormon = {
+	name = mormon
+	desc = mormon_desc
+	color = { 236 236 21 }
+	icon = mormon
+	faith = mormon
+
+	tenets = {
+		tenet_mendicant_preachers
+		tenet_armed_pilgrimages
+	}
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_philanthropia
+		fallback_tenet = tenet_communion
+	}
+
+}

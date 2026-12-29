@@ -1,0 +1,120 @@
+﻿commodity_trade_max_squared_distance_value = {
+	value = squared_distance_almost_massive #1440000 #1200 map-pixels. Roughly 1.5 Holy Roman Empire away (left to right).
+	
+	#Max distance is ~6x HRE for duchy+ coastal HR with Maritime tradition and lvl 4 trader
+	if = {
+		limit = {
+			root = {
+				government_has_mechanic = administrative
+				highest_held_title_tier >= tier_duchy
+			}
+		}
+		multiply = 2 #140%
+	}
+	if = {
+		limit = {
+			root = {
+				government_has_flag = government_is_high_republic 
+			}
+		}
+		multiply = 2 #140%
+	}
+	
+	if = {
+		limit = { is_coastal = no }
+		multiply = 0.5 #70%
+	}
+	
+	#TODO add stuff like traits, technologies and traditions
+	if = {
+		limit = {
+			root.culture = {
+				has_cultural_parameter = commodity_trade_range_bonus
+			}
+		}
+		multiply = 2 #140%
+	}
+	
+	#each level increases effective trade distance by ~22%
+	if = {
+		limit = {
+			root = {
+				has_trait_xp = { trait = merchant value >= 25 }
+			}
+		}
+		multiply = 1.5
+	}
+	if = {
+		limit = {
+			root = {
+				has_trait_xp = { trait = merchant value >= 50 }
+			}
+		}
+		multiply = 1.5
+	}
+	if = {
+		limit = {
+			root = {
+				has_trait_xp = { trait = merchant value >= 75 }
+			}
+		}
+		multiply = 1.5
+	}
+	if = {
+		limit = {
+			root = {
+				has_trait_xp = { trait = merchant value >= 100 }
+			}
+		}
+		multiply = 1.5
+	}
+
+}
+
+export_commodity_tier_1_monthly_income_value = 0.5			#1
+export_commodity_tier_2_monthly_income_value = 0.75			#2
+export_commodity_tier_3_monthly_income_value = 1.00			#3
+export_commodity_tier_4_monthly_income_value = 1.25			#4
+export_commodity_tier_5_monthly_income_value = 1.5			#5
+
+export_commodity_tier_1_monthly_income_mult_value = 0.015	#0.02
+export_commodity_tier_2_monthly_income_mult_value = 0.0175	#0.025
+export_commodity_tier_3_monthly_income_mult_value = 0.02	#0.03
+export_commodity_tier_4_monthly_income_mult_value = 0.0225	#0.035
+export_commodity_tier_5_monthly_income_mult_value = 0.025	#0.04
+
+export_commodity_tier_1_monthly_influence_mult_value = 0.1
+export_commodity_tier_2_monthly_influence_mult_value = 0.15
+export_commodity_tier_3_monthly_influence_mult_value = 0.2
+export_commodity_tier_4_monthly_influence_mult_value = 0.25
+export_commodity_tier_5_monthly_influence_mult_value = 0.3
+
+import_commodity_tier_1_monthly_income_value = -0.25		#-0.5
+import_commodity_tier_2_monthly_income_value = -0.5			#-0.75
+import_commodity_tier_3_monthly_income_value = -0.75		#-1.0
+import_commodity_tier_4_monthly_income_value = -1.00		#-1.25
+import_commodity_tier_5_monthly_income_value = -1.25		#-1.5
+
+import_commodity_tier_1_monthly_income_mult_value = -0.01
+import_commodity_tier_2_monthly_income_mult_value = -0.0125
+import_commodity_tier_3_monthly_income_mult_value = -0.015
+import_commodity_tier_4_monthly_income_mult_value = -0.0175
+import_commodity_tier_5_monthly_income_mult_value = -0.02
+
+import_commodity_tier_1_monthly_influence_mult_value = 0.1
+import_commodity_tier_2_monthly_influence_mult_value = 0.15
+import_commodity_tier_3_monthly_influence_mult_value = 0.2
+import_commodity_tier_4_monthly_influence_mult_value = 0.25
+import_commodity_tier_5_monthly_influence_mult_value = 0.3
+
+import_commodity_monthly_court_grandeur_change_mult_value = 0.1
+import_commodity_court_grandeur_baseline_add_value = 4
+import_commodity_monthly_prestige_gain_mult_value = 0.01
+import_commodity_stress_loss_mult_value = 0.01
+import_commodity_courtier_and_guest_opinion_value = 2
+
+commodity_trade_months_cooldown_value = 24
+
+coffee_plantations_held_discount_value = {
+	value = 1 
+}

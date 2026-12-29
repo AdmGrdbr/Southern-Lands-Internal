@@ -1,0 +1,181 @@
+﻿
+tombed = {
+	name = tombed
+	desc = tombed_desc
+	color = { 180 152 99 }
+	icon = tombed
+	faith = tombed
+
+	tenets = {
+		tenet_ancestor_worship
+		tenet_legalism
+		tenet_unrelenting_faith
+	}
+}
+
+returned = {
+	name = returned
+	desc = returned_desc
+	color = { 167 88 16 }
+	icon = returned
+	faith = returned
+
+	tenets = {
+		tenet_ancestor_worship
+		tenet_ritual_hospitality
+		tenet_inner_journey
+	}
+
+	doctrines = {
+		doctrine_monasticism_accepted
+	}
+}
+
+marcher = {
+	name = marcher
+	desc = marcher_desc
+	color = { 130 87 18 }
+	icon = marcher
+	faith = marcher
+
+	tenets = {
+		tenet_ancestor_worship
+		tenet_mendicant_preachers
+		tenet_armed_pilgrimages
+	}
+
+	doctrine = {
+		doctrine_pilgrimage_mandatory
+	}
+}
+
+sunraised = {
+	name = sunraised
+	desc = sunraised_desc
+	color = { 255 187 140 }
+	icon = sunraised
+	faith = sunraised
+
+	tenets = {
+		tenet_pacifism
+		tenet_hedonistic
+		tenet_sun_worship
+	}
+
+	doctrines = {
+		doctrine_gender_male_dominated
+		doctrine_pluralism_pluralistic
+		doctrine_theocracy_lay_clergy
+		doctrine_clerical_function_alms_and_pacification
+		doctrine_bastardry_none
+	}
+}
+
+nackeroo = {
+	name = nackeroo
+	desc = nackeroo_desc
+	color = { 225 179 74 }
+	icon = nackeroo
+	faith = nackeroo
+
+	tenets = {
+		tenet_mendicant_preachers
+		tenet_warmonger
+		tenet_tax_nonbelievers
+	}
+
+	doctrines = {
+		doctrine_witchcraft_accepted
+	}
+}
+
+anzus = {
+	name = anzus
+	desc = anzus_desc
+	color = { 60 87 118 }
+	icon = anzus
+	faith = anzus
+
+	tenets = {
+		tenet_ancestor_worship
+		tenet_mendicant_preachers
+		tenet_armed_pilgrimages
+	}
+}
+
+flying_doctors = {
+	name = flying_doctors
+	desc = flying_doctors_desc
+	color = { 255 0 0 }
+	icon = flying_doctors
+	faith = flying_doctors
+
+	tenets = {
+		tenet_sacred_childbirth
+		tenet_mendicant_preachers
+		tenet_pacifism
+	}
+}
+
+mariners = {
+	name = mariners
+	desc = mariners_desc
+	color = { 40 50 100 }
+	icon = fleet_blessed
+	faith = mariners
+
+	tenets = {
+		tenet_astrology
+		tenet_sea_change
+		tenet_lest_we_forget
+	}
+
+	doctrines = {
+		doctrine_no_head
+		doctrine_pluralism_pluralistic
+		doctrine_divorce_approval
+		doctrine_bastardry_legitimization
+		doctrine_consanguinity_aunt_nephew_and_uncle_niece
+		doctrine_clerical_gender_either
+		doctrine_funeral_water_burial
+	}
+}
+
+sovereignist = {
+	name = sovereignist
+	desc = sovereignist_desc
+	color = { 99 99 255 }
+	icon = sovereignist
+	faith = sovereignist
+
+	tenets = {
+		tenet_pacifism
+		tenet_adaptive
+		tenet_ancestor_worship
+	}
+
+	doctrines = {
+		doctrine_witchcraft_virtuous
+	}
+}
+
+carillon_bells = {
+	name = carillon_bells
+	desc = carillon_bells_desc
+	color = { 37 150 190 }
+	icon = carillon_bells
+	faith = carillon_bells
+
+	tenets = {
+		tenet_ancestor_worship
+		tenet_vows_of_poverty
+		tenet_lest_we_forget
+	}
+
+	doctrines = {
+		doctrine_pluralism_pluralistic
+		doctrine_consanguinity_restricted
+		doctrine_kinslaying_close_kin_crime
+		special_doctrine_treaty_of_waitangi
+	}
+}

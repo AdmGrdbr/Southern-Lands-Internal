@@ -1,0 +1,137 @@
+﻿
+special_doctrine_is_universal_faith = {
+	parameters = {
+		# Since doctrines cannot modify other faith's views of us, only our view of others, all LDS faiths are given this special doctrine which makes them friendlier to Faiths with the Divina Patriota Syncretism tenet.
+		hostility_override_tenet_universal_syncretism = 0
+		universal_syncretic_recipient_opinion_active = yes
+		opinion_of_universal_syncretic_actor_opinion_active = 30
+	}
+}
+
+special_doctrine_is_dreamtime_faith = {
+	parameters = {
+		# Since doctrines cannot modify other faith's views of us, only our view of others, all Christian faiths are given this special doctrine which makes them friendlier to Faiths with the Christian Syncretism tenet.
+		hostility_override_tenet_dreamtime_syncretism = 1
+		dreamtime_syncretic_recipient_opinion_active = yes
+		opinion_of_dreamtime_syncretic_actor_opinion_active = 30
+		faith_has_corroboree = yes
+	}
+}
+
+# special_doctrine_is_legislative_faith = {
+# 	parameters = {
+# 		# Since doctrines cannot modify other faith's views of us, only our view of others, all Islamic faiths are given this special doctrine which makes them friendlier to Faiths with the Christian Syncretism tenet.
+# 		hostility_override_tenet_legislative_syncretism = 1
+# 		legislative_syncretic_recipient_opinion_active = yes
+# 		opinion_of_legislative_syncretic_actor_opinion_active = 30
+# 		can_form_republic = yes
+# 	}
+# }
+
+
+special_doctrine_is_memorial_faith = {
+	parameters = {
+		# Since doctrines cannot modify other faith's views of us, only our view of others, all Islamic faiths are given this special doctrine which makes them friendlier to Faiths with the Christian Syncretism tenet.
+		hostility_override_tenet_memorial_syncretism = 1
+		memorial_syncretic_recipient_opinion_active = yes
+		opinion_of_excavator_syncretic_actor_opinion_active = 30
+	}
+}
+
+special_doctrine_is_unionist_faith = {
+	parameters = {
+		# Since doctrines cannot modify other faith's views of us, only our view of others, all Islamic faiths are given this special doctrine which makes them friendlier to Faiths with the Christian Syncretism tenet.
+		hostility_override_tenet_unionist_syncretism = 1
+		unionist_syncretic_recipient_opinion_active = yes
+		opinion_of_unionist_syncretic_actor_opinion_active = 30
+		can_form_republic = yes
+	}
+}
+
+special_doctrine_is_commonwealth_faith = {
+	parameters = {
+		# Since doctrines cannot modify other faith's views of us, only our view of others, all Islamic faiths are given this special doctrine which makes them friendlier to Faiths with the Christian Syncretism tenet.
+		hostility_override_tenet_commonwealth_syncretism = 1
+		commonwealth_syncretic_recipient_opinion_active = yes
+		opinion_of_commonwealth_syncretic_actor_opinion_active = 30
+		can_form_republic = yes
+	}
+}
+
+special_doctrine_is_stockmen_faith = {
+	parameters = {
+		# Since doctrines cannot modify other faith's views of us, only our view of others, all Islamic faiths are given this special doctrine which makes them friendlier to Faiths with the Christian Syncretism tenet.
+		hostility_override_tenet_stockmen_syncretism = 1
+		stockmen_syncretic_recipient_opinion_active = yes
+		opinion_of_stockmen_syncretic_actor_opinion_active = 30
+		
+	}
+}
+
+special_doctrine_is_automotive_faith = {
+	parameters = {
+		# Since doctrines cannot modify other faith's views of us, only our view of others, all Islamic faiths are given this special doctrine which makes them friendlier to Faiths with the Christian Syncretism tenet.
+		hostility_override_tenet_automotive_syncretism = 1
+		automotive_syncretic_recipient_opinion_active = yes
+		opinion_of_automotive_syncretic_actor_opinion_active = 30
+		
+	}
+}
+
+special_doctrine_is_excavator_faith = {
+	parameters = {
+		# Since doctrines cannot modify other faith's views of us, only our view of others, all Islamic faiths are given this special doctrine which makes them friendlier to Faiths with the Christian Syncretism tenet.
+		hostility_override_tenet_excavator_syncretism = 1
+		excavator_syncretic_recipient_opinion_active = yes
+		opinion_of_excavator_syncretic_actor_opinion_active = 30
+		diggy_diggy_faith = yes
+	}
+}
+
+special_doctrine_is_bushranger_faith = {
+	parameters = {
+		# Since doctrines cannot modify other faith's views of us, only our view of others, all Islamic faiths are given this special doctrine which makes them friendlier to Faiths with the Christian Syncretism tenet.
+		hostility_override_tenet_bushranger_syncretism = 1
+		bushranger_syncretic_recipient_opinion_active = yes
+		opinion_of_bushranger_syncretic_actor_opinion_active = 30
+		
+	}
+}
+
+special_doctrine_is_environmentalist_faith = {
+	parameters = {
+		# Since doctrines cannot modify other faith's views of us, only our view of others, all Islamic faiths are given this special doctrine which makes them friendlier to Faiths with the Christian Syncretism tenet.
+		hostility_override_tenet_environmentalist_syncretism = 1
+		environmentalist_syncretic_recipient_opinion_active = yes
+		opinion_of_environmentalist_syncretic_actor_opinion_active = 30
+	}
+}
+
+special_doctrine_is_neodreaming_faith = {
+	parameters = {
+		# Since doctrines cannot modify other faith's views of us, only our view of others, all Islamic faiths are given this special doctrine which makes them friendlier to Faiths with the Christian Syncretism tenet.
+		#hostility_override_tenet_environmentalist_syncretism = 1
+		#environmentalist_syncretic_recipient_opinion_active = yes
+		#opinion_of_environmentalist_syncretic_actor_opinion_active = 30
+	}
+}
+
+
+
+special_doctrine_is_gnostic_faith = {
+	parameters = {
+		hostility_override_tenet_gnosticism = 0
+		hostility_override_special_doctrine_is_gnostic_faith = 0
+		granting_titles_gives_stress = yes
+	}
+
+	traits = {
+		virtues = { temperate }
+		sins = { gluttonous }
+	}
+
+	character_modifier = {
+		learning = 2
+		stewardship = -2
+	}
+}

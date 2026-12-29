@@ -1,0 +1,547 @@
+### K Top End
+	k_top_end = {
+		2666.1.1 = { change_development_level = 2 }
+	}
+	## D Palmerston
+		d_palmerston = {
+			2666.1.1 = { change_development_level = 5 }
+			2600.1.8 = {
+				holder = beagle1
+			}
+			2634.1.8 = {
+				holder = beagle0
+			}
+			2650.1.8 = {
+				holder = darwin0
+			}
+		}
+		c_darwin = {
+			2666.1.1 = { change_development_level = 12 }
+			2600.1.8 = {
+				holder = beagle1
+			}
+			2634.1.8 = {
+				holder = beagle0
+			}
+			2650.1.8 = {
+				holder = darwin0
+			}
+		}
+		c_cox = {
+			2655.2.8 = {
+				holder = paspley2
+				liege = d_palmerston
+			}
+			2665.4.25 = {
+				holder = paspaley_1
+				liege = d_palmerston
+			}
+		}
+		c_litchfield = {
+			2600.1.8 = {
+				holder = beagle1
+			}
+			2634.1.8 = {
+				holder = beagle0
+			}
+			2650.1.8 = {
+				holder = alyandabu0
+				liege = d_palmerston
+			}
+		}
+		c_marrakai = {
+			2600.1.8 = {
+				holder = beagle1
+			}
+			2634.1.8 = {
+				holder = beagle0
+			}
+			2650.1.8 = {
+				holder = darwin0
+			}
+		}
+		c_pine_creek = {
+			2600.1.8 = {
+				holder = beagle1
+			}
+			2634.1.8 = {
+				holder = beagle0
+			}
+			2650.1.8 = {
+				holder = darwin0
+			}
+		}
+
+		c_tiwi_islands = {
+			2650.1.1 = {
+				holder = rioli0
+				liege = d_palmerston
+			}
+		}
+		c_bathurst_island = {
+			2650.1.1 = {
+				holder = rioli0
+			}
+		}
+
+	## D East Arnhem
+		d_east_arnhem = {
+			2665.8.4 = {
+				holder = yunupingu1
+			}
+		}
+		c_nhulunbuy = {
+			2665.8.4 = {
+				holder = yunupingu1
+			}
+		}
+		c_galiwin'ku = {
+			2665.8.4 = {
+				holder = yunupingu1
+			}
+		}
+		c_parsons_range = {
+			2665.8.4 = {
+				holder = yunupingu1
+			}
+		}
+
+	## D West Arnhem
+		d_west_arnhem = {
+			2666.1.1 = { change_development_level = 2 }
+		}
+		c_gulung_mardrulk = {
+			2666.1.1 = {
+				holder = darwin0
+			}
+		}
+		c_jabiru = {
+			2650.1.1 = {
+				holder = nadjamerrek0
+				liege = d_palmerston
+			}
+		}
+		c_maningrida = {
+			2650.1.1 = {
+				holder = nadjamerrek0
+				liege = d_palmerston
+			}
+		}
+		c_warruwi = {
+			2650.1.1 = {
+				holder = lamilami0
+				liege = d_palmerston
+			}
+		}
+		c_minjilang = {
+			2650.1.1 = {
+				holder = ngadalwuli0
+			}
+		}
+
+	## D West Daly
+		d_west_daly = {
+			2666.1.1 = { change_development_level = 2 }
+		}
+		c_wadeye = {
+			2649.12.4 = {
+				holder = nagor0
+			}
+		}
+		c_wagiman = {
+			2649.12.4 = {
+				holder = libby0
+			}
+		}
+		c_north_victoria_river = {
+			2649.12.4 = {
+				holder = quilty0
+			}
+		}
+		c_peppimenarti = {
+			2649.12.4 = {
+				holder = dalier0
+			}
+		}
+
+### K Big Rivers
+	k_big_rivers = {
+		2666.1.1 = { change_development_level = 1 }
+	}
+
+	## D Katherine
+		d_katherine = {
+			2600.5.12 = {
+				holder = beagle4
+			}
+		}
+		c_katherine = {
+			2600.5.12 = {
+				holder = beagle4
+			}
+		}
+		c_claravale = {
+			2600.5.12 = {
+				holder = beagle4
+			}
+		}
+		c_daly_waters = {
+			2600.5.12 = {
+				holder = beagle4
+			}
+		}
+	
+	## D Victoria River
+		c_kalkarindji = {
+			2665.8.4 = {
+				holder = nt_walker0
+			}
+		}
+		c_victoria_river = {
+			2665.8.4 = {
+				holder = questro0
+			}
+		}
+		c_baines = {
+			2665.8.4 = {
+				holder = lingiari0
+			}
+		}
+		c_timber_creek = {
+			2600.5.12 = {
+				holder = beagle4
+			}
+		}
+		c_top_springs = {
+			2600.5.12 = {
+				holder = beagle4
+			}
+		}
+	
+	## D Gunwinguan
+		d_gunwinyguan = {
+			2665.8.4 = {
+				holder = yunupingu1
+			}
+		}
+		c_ngukurr = {
+			2630.7.11 = {
+				holder = yugulmangiguy3
+			}
+			2665.4.11 = {
+				holder = yugulmangiguy1
+				liege = k_rom_watangu
+			}
+		}
+		c_numberindi = {
+			2665.8.4 = {
+				holder = yunupingu1
+			}
+		}
+		c_blue_mud_bay = {
+			2640.8.4 = {
+				holder = grooteisland1
+				liege = k_rom_watangu
+			}
+		}
+		c_flying_fox_river = {
+			2630.7.11 = {
+				holder = yugulmangiguy3
+			}
+			2665.4.11 = {
+				holder = yugulmangiguy2
+				liege = k_rom_watangu
+			}
+		}
+		c_miniyeri = {
+			2665.8.4 = {
+				holder = gudanji0
+			}
+		}
+		c_roper_river = {
+			2650.1.1 = {
+				holder = beagle4
+				liege = d_palmerston
+			}
+		}
+
+	## D Broome
+		d_broome = {
+			2666.1.1 = { change_development_level = 1 }
+			2660.1.1 = { 
+				holder = broome0
+				government = tribal_government
+			}
+		}
+		c_broome = {
+			2666.1.1 = { change_development_level = 5 }
+			2660.1.1 = {
+				holder = broome0
+			}
+		}
+		c_ardyaloon = {
+			2660.1.1 = {
+				holder = broome0
+			}
+		}
+		c_eighty_mile_beach = {
+			2660.1.1 = {
+				holder = broome0
+			}
+		}
+
+	## D West Kimberley
+		d_west_kimberley = {
+			2610.5.5 = {
+				holder = wharfinger1
+			}
+			2662.10.4 = {
+				holder = wharfinger0
+			}
+		}
+		c_derby_kim = {
+			2662.10.4 = {
+				holder = wharfinger0
+			}
+		}
+		c_fitzroy_crossing = {
+			2618.11.21 = {
+				holder = miluwindi1
+			}
+			2647.10.4 = {
+				holder = miluwindi0
+			}
+		}
+		c_camballin = {
+			2662.10.4 = {
+				holder = wharfinger0
+			}
+		}
+		c_meda = {
+			2662.10.4 = {
+				holder = wharfinger0
+			}
+		}
+
+### K Kimberley
+	# k_kimberley = {
+	# 	2665.8.4 = {
+	# 		holder = utemorrah0
+	# 	}
+	# }
+
+	## D East Kimberley
+		d_east_kimberley = {
+			2666.1.1 = { change_development_level = 2 }
+		}
+		c_upper_chamberlain = {
+			2665.8.4 = {
+				holder = ngarinyin0
+			}
+		}
+		c_oombulgurri = {
+			2665.8.4 = {
+				holder = utemorrah0
+			}
+		}
+		c_kununurra = {
+			2665.8.4 = {
+				holder = questro0
+			}
+		}
+		c_wyndham_nt = {
+			2665.8.4 = {
+				holder = questro0
+			}
+		}
+
+	## D Wunambal
+		d_wunambal = {
+			2666.1.1 = { change_development_level = 2 }
+			2665.8.4 = {
+				holder = utemorrah0
+			}
+		}
+		c_east_wunambul = {
+			2665.8.4 = {
+				holder = balanggarra0
+			}
+		}
+		c_west_wunambul = {
+			2665.8.4 = {
+				holder = balanggarra0
+			}
+		}
+		c_kalumburu = {
+			2665.8.4 = {
+				holder = balanggarra0
+			}
+		}
+		c_ngarinyin_south = {
+			2665.8.4 = {
+				holder = ngarinyin0
+				liege = d_worrorra
+			}
+		}
+		c_ngarinyin = {
+			2665.8.4 = {
+				holder = ngarinyin0
+			}
+		}
+
+	## D Worrorra
+		d_worrorra = {
+			2666.1.1 = { change_development_level = 2 }
+			2665.8.4 = {
+				holder = utemorrah0
+			}
+		}
+		c_south_worrorra = {
+			2665.8.4 = {
+				holder = utemorrah0
+			}
+		}
+		c_north_worrorra = {
+			2665.8.4 = {
+				holder = utemorrah0
+			}
+		}
+		c_mount_hann = {
+			2665.8.4 = {
+				holder = utemorrah0
+			}
+		}
+
+	## D Kimberley Goldfields
+
+		d_kimberley_goldfields = {
+			2647.12.4 = {
+				holder = miluwindi0
+			}
+		}
+		c_halls_creek = {
+			2665.8.4 = {
+				holder = maynard0
+				liege = d_kimberley_goldfields
+			}
+		}
+		c_durack = {
+			2665.8.4 = {
+				holder = lingiari0
+			}
+		}
+		c_mornington_tableland = {
+			2647.12.4 = {
+				holder = miluwindi0
+			}
+		}
+		c_margaret_river = {
+			2647.12.4 = {
+				holder = miluwindi0
+			}
+		}
+
+	## D Tanami
+		c_tanami_track = {
+			2665.8.4 = {
+				holder = nyirripi0
+			}
+		}
+		c_kundat_djaru = {
+			2665.8.4 = {
+				holder = nt_walker0
+			}
+		}
+		c_sturt_creek = {
+			2665.8.4 = {
+				holder = maynard0
+				liege = d_kimberley_goldfields
+			}
+		}
+
+### K ROPER GULF
+    k_roper_gulf = {
+        2666.1.1 = { change_development_level = 0}
+    }
+    ## D Borroloola
+        d_borroloola = {
+            2666.1.1 = { change_development_level = 1}
+        }
+        c_borroloola = {
+            2666.1.1 = {
+                holder = nurse0
+            }
+        }
+        c_limmen-cox = {
+            2650.1.1 = {
+                holder = gudanji0
+            }
+        }
+        c_seven_emus = {
+            2666.1.1 = {
+                holder = nurse0
+            }
+        }
+        c_calvert_hills = {
+            2666.1.1 = {
+                holder = nurse0
+            }
+        }
+
+    ## D Mcarthur
+        d_mcarthur = {
+            2666.1.1 = { change_development_level = 1}   
+        }
+        c_gunindiri = {
+            2666.1.1 = {
+                holder = nurse0
+            }
+        }
+        c_upper_nicholson_river = {
+            2666.1.1 = {
+                holder = burke0
+            }
+        }
+
+    ## D Kuwarrangu
+        d_kuwarrangu = {
+            2666.1.1 = { change_development_level = 1}   
+        }
+        c_elliott = {
+            2650.1.1 = {
+                holder = jingili0
+            }
+        }
+        c_newcastle_waters = {
+            2650.1.1 = {
+                holder = jingili0
+            }
+        }
+
+    ## D Ngarga
+        # d_ngarga = {
+        #     2666.1.1 = { change_development_level = 2}
+        # }
+        c_tennant_creek = {
+            2666.1.1 = { change_development_level = 1}
+            2650.1.1 = {
+                holder = ngarga0
+            }
+        }
+        c_barkly = {
+            2650.1.1 = {
+                holder = ngarga0
+            }
+        }
+        c_canteen_creek = {
+            2666.1.1 = {
+                holder = petyarre1
+            } 
+        }
+        c_pamayu = {
+            2650.1.1 = {
+                holder = ngarga0
+            }
+        }
+
+    

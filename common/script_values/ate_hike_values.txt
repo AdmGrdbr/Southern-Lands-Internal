@@ -1,0 +1,147 @@
+﻿hike_activity_base_cost = {
+	value = standard_activity_base_cost
+}
+
+standard_hiking_cooldown_time = {
+	value = 4
+}
+
+hike_province_value = {
+	add = {
+		value = 0
+		if = {
+			limit = {
+				or = {
+					terrain = hills
+					terrain = wetlands
+					terrain = tundra
+				}
+			}
+			add = 5
+		}
+		else_if = {
+			limit = {
+				or = {
+					terrain = forest
+					terrain = taiga
+					terrain = jungle
+					terrain = arctic
+				}
+			}
+			add = 10
+		}
+		else_if = {
+			limit = {
+				or = {
+					terrain = desert
+					terrain = jungle
+				}
+			}
+			add = 15
+		}
+		else_if = {
+			limit = {
+				or = {
+					terrain = mountains
+				}
+			}
+			add = 20
+		}
+		else_if = {
+			limit = {
+				or = {
+					terrain = desert_mountains
+				}
+			}
+			add = 25
+		}
+	}
+	if = {
+		limit = { has_holding = no }
+		add = {
+			value = 10
+		}
+	}
+	if = {
+		limit = {this.barony = {is_holy_site_of = scope:host.faith}}
+		add = 10
+	}
+	if = {
+		limit = {has_building_or_higher = hunting_grounds_01}
+		add = 5
+	}
+	if = {
+		limit = {has_building_or_higher = hunting_grounds_03}
+		add = 5
+	}
+	if = {
+		limit = {has_building_or_higher = hunting_grounds_05}
+		add = 5
+	}
+	if = {
+		limit = {has_building_or_higher = hunting_grounds_07}
+		add = 5
+	}
+	if = {
+		limit = { county.development_level >= terrible_development_level }
+		county ?= {
+			add = {
+				value = development_level
+				divide = 3
+				multiply = -1
+			}
+		}
+	}
+}
+
+hike_reward_value = {
+	if = {
+		limit = {scope:activity.var:activity_special_type_progression >= 100}
+		value = 750
+	}
+	else_if = {
+		limit = {scope:activity.var:activity_special_type_progression >= 75}
+		value = 500
+	}
+	else_if = {
+		limit = {scope:activity.var:activity_special_type_progression >= 50}
+		value = 250
+	}
+	else_if = {
+		limit = {scope:activity.var:activity_special_type_progression >= 25}
+		value = 100
+	}
+	else = {
+		value = 50
+	}
+	if = {
+		limit = {not = {this = scope:host}}
+		multiply = 0.5
+	}
+}
+
+hike_stress_loss = {
+	if = {
+		limit = {scope:activity.var:activity_special_type_progression >= 100}
+		value = -40
+	}
+	else_if = {
+		limit = {scope:activity.var:activity_special_type_progression >= 75}
+		value = -32
+	}
+	else_if = {
+		limit = {scope:activity.var:activity_special_type_progression >= 50}
+		value = -24
+	}
+	else_if = {
+		limit = {scope:activity.var:activity_special_type_progression >= 25}
+		value = -16
+	}
+	else = {
+		value = -8
+	}
+	if = {
+		limit = {not = {this = scope:host}}
+		multiply = 0.5
+	}
+}

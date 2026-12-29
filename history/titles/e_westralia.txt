@@ -1,0 +1,258 @@
+﻿
+### KINGDOM of the SWAN RIVER ###
+k_swan_river = {
+    2666.1.1 = { change_development_level = 8 }
+    2650.1.1 = { 
+        government = feudal_government
+        holder = river_stirrest
+    }
+}
+d_perth = {
+    2666.1.1 = { change_development_level = 14 }
+    2650.1.1 = { 
+        government = feudal_government
+        holder = river_stirrest
+    }
+}
+c_perth = {
+    2666.1.1 = { change_development_level = 20 }
+    2650.1.1 = {
+        government = feudal_government
+        holder = river_stirrest
+    }
+}
+c_fremantle = { 
+    2666.1.1 = { change_development_level = 18 }
+    2666.4.25 = { 
+        government = feudal_government
+        holder = river_stirrest
+    }
+}
+
+d_peel = {
+    2666.1.1 = { change_development_level = 10 }
+    2650.1.1 = {
+        government = feudal_government
+        holder = swan_river0
+        liege = k_swan_river
+    }
+}
+c_murray = { 
+    2666.1.1 = { change_development_level = 15 }
+    2666.4.25 = { 
+        government = feudal_government
+        holder = swan_river0
+    }
+}
+c_pinjarra_wa = { 
+    2666.4.25 = { 
+        government = feudal_government
+        holder = swan_river0
+    }
+}
+
+### KINGDOM of the WHEATBELT
+
+k_greatsouthwest = {
+    2666.1.1 = { change_development_level = 5}
+}
+d_wheatbelt = {
+    2666.1.1 = { change_development_level = 6}
+    2650.1.1 = { 
+        holder = wheatbelt0
+    }
+}
+c_narrogin = {
+    2650.1.1 = { 
+        holder = wheatbelt0
+    }
+}
+c_williams = {
+    2650.1.1 = { 
+        holder = wheatbelt0
+    }
+}
+c_lake_grace = {
+    2650.1.1 = { 
+        holder = wheatbelt0
+    }
+}
+
+d_great_south = {
+    2666.1.1 = { change_development_level = 8}
+    2650.1.1 = { 
+        government = high_republic_government
+        holder = eucalypia_marginata
+    }
+}
+c_broomehill = {
+    2650.1.1 = { 
+        holder = eucalypia_marginata
+    }
+}
+c_jerramungup = {
+    2650.1.1 = { 
+        holder = eucalypia_marginata
+    }
+}
+c_albany = {
+    2666.1.1 = { change_development_level = 10}
+    2650.1.1 = { 
+        holder = eucalypia_marginata
+    }
+}
+c_denmark = { 
+    2650.1.1 = { 
+        holder = southern_wa0
+        liege = d_great_south
+    }
+}
+c_walpole = { 
+    2650.1.1 = { 
+        holder = leeuwin0
+    }
+}
+
+d_leeuwin_naturaliste = {
+    2666.1.1 = { change_development_level = 9}
+    2660.1.1 = { 
+        holder = yabringer_warda
+    }
+}
+c_augusta = {
+    2666.1.1 = { change_development_level = 10 }
+    2660.1.1 = { 
+        holder = summers0
+    }
+}
+c_bunbury = {
+    2666.1.1 = { change_development_level = 10 }
+    2660.1.1 = { 
+        holder = yabringer_warda
+    }
+}
+c_manjimup = {
+    2660.1.1 = { 
+        holder = yabringer_warda
+    }
+}
+c_bridgetown = {
+    2660.1.1 = { 
+        holder = leeuwin0
+        liege = d_leeuwin_naturaliste
+    }
+}
+
+
+### KINGDOM of the PINNACLES
+
+k_wheatfield = {
+    2666.1.1 = { change_development_level = 2}
+}
+
+d_central_coast_wa = {
+    2666.1.1 = { change_development_level = 5}
+    2650.1.1 = { 
+        holder = central_wa0
+        liege = k_swan_river
+    }
+}
+c_cervantes = {
+    2666.1.1 = { change_development_level = 8}
+    2650.1.1 = { 
+        holder = central_wa0
+    }
+}
+c_guilderton = {
+    2666.1.1 = { change_development_level = 10}
+    2650.1.1 = { 
+        holder = central_wa0
+    }
+}
+c_carnamah = {
+    2650.1.1 = { 
+        holder = northern_wa0
+    }
+}
+
+d_northern_country = {
+    2666.1.1 = { change_development_level = 3}
+    2650.1.1 = { 
+        holder = batavia0
+    }
+}
+c_geraldton = {
+    2666.1.1 = { change_development_level = 5 }
+    2650.1.1 = { 
+        holder = batavia0
+    }
+}
+c_mullewa = {
+    2650.1.1 = { 
+        holder = northern_wa0
+    }
+}
+c_green_head = {
+    2650.1.1 = { 
+        holder = northern_wa0
+    }
+}
+c_perenjori = {
+    2650.1.1 = { 
+        holder = northern_wa0
+    }
+}
+
+d_avon_midlands = {
+    2666.1.1 = { change_development_level = 5}
+}
+c_northam = {
+    2650.1.1 = { 
+        holder = kim_keller
+        liege = k_swan_river
+    }
+}
+c_york = {
+    2650.1.1 = { 
+        holder = midland0
+        liege = k_swan_river
+    }
+}
+c_goomalling = {
+    2650.1.1 = { 
+        holder = goomaling0
+        liege = d_great_east
+    }
+}
+c_dalwallinu = {
+    2650.1.1 = { 
+        holder = dalwallinu
+        liege = d_northern_country
+    }
+}
+
+d_great_east = {
+    2650.1.1 = { 
+        holder = eastern_wa0
+    }
+}
+c_merredin = {
+    2650.1.1 = { 
+        holder = eastern_wa0
+    }
+}
+c_narembeen = {
+    2650.1.1 = { 
+        holder = eastern_wa0
+    }
+}
+c_jilbadji = {
+    2650.1.1 = { 
+        holder = eastern_wa0
+    }
+}
+c_westonia = {
+    2650.1.1 = { 
+        holder = eastern_wa0
+    }
+}

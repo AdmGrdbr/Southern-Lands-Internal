@@ -1,0 +1,281 @@
+﻿muruwari1 = {
+    name = "Freddie" 
+
+    dynasty = Kooper
+    rite = thangkurayma
+    culture = muruwari
+
+    trait = ambitious
+    trait = vengeful
+
+    diplomacy = 10
+    martial = 10
+    stewardship = 10
+    intrigue = 10
+    learning = 15
+    prowess = 20
+
+    trait = education_martial_2
+
+    2632.12.14 = {
+        birth = yes
+    }
+}
+
+dubbo1 = {
+    name = "Chips" 
+
+    dynasty = dubbo
+    rite = marcher
+    culture = oranan
+
+    trait = brave
+    trait = stubborn
+	trait = wrathful
+	
+	trait = peasant_leader
+
+    prowess = 22
+	martial = 9
+	stewardship = 6
+	diplomacy = 6
+	intrigue = 5
+	learning = 5
+
+    trait = education_martial_3
+
+    2641.12.14 = {
+        birth = yes
+    }
+}
+
+wayley1 = {
+    name = "Matilda" 
+	female = yes
+
+    dynasty = wayley
+    rite = tombed
+    culture = oranan
+
+    trait = vengeful
+	trait = lustful
+	
+	father = wayley2
+
+    trait = education_intrigue_2
+
+    2633.10.14 = {
+        birth = yes
+    }
+}
+
+wayley2 = {
+    name = "Breen" 
+
+    dynasty = wayley
+    rite = tombed
+    culture = oranan
+
+    trait = education_martial_2
+
+    2611.2.4 = {
+        birth = yes
+    }
+}
+
+castle1 = {
+	name = "Simpson"
+    dynasty = stewart
+	rite = baiamist
+    culture = darling
+    2640.1.1 = { birth = yes }
+}
+warrum1 = {
+	name = "Richard"
+	rite = marcher
+    culture = oranan
+    2640.1.1 = { birth = yes }
+}
+narromime1 = {
+	name = "Georgia"
+    female = yes
+	rite = marcher
+    culture = oranan
+    2640.1.1 = { birth = yes }
+}
+bogan1 = {
+	name = "Greggo"
+    dynasty = bigglad
+	rite = marcher
+    culture = oranan
+    2640.1.1 = { birth = yes }
+}
+yanda1 = {
+	name = "Lynn"
+    dynasty = barkinji
+    female = yes
+	rite = songliner
+    culture = paakantyi
+    2640.1.1 = { birth = yes }
+}
+
+cobar0 = {
+	name = "Hartman"
+	rite = drover
+    culture = oranan
+	
+	dynasty = wellsinker
+	
+	trait = diligent
+	trait = stubborn
+	
+	trait = education_stewardship_3
+	
+    2640.1.1 = { birth = yes }
+}
+
+cobar1 = {
+	name = "Marcellus"
+	rite = drover
+    culture = oranan
+	
+	dynasty = wellsinker
+	
+	trait = diligent
+	trait = stubborn
+	
+	trait = education_stewardship_3
+	
+    2599.1.1 = { birth = yes }
+	2652.4.16 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+
+turramulan1 = {
+    name = "Max" 
+	female = yes
+
+    dynasty = turramulan
+    rite = baiamist
+    culture = kamilaroi
+
+    trait = ambitious
+	trait = diligent
+	trait = eccentric
+	
+	father = turramulan2
+	
+	prowess = 13
+	martial = 7
+
+    trait = education_martial_3
+
+    2629.10.14 = {
+        birth = yes
+    }
+}
+
+turramulan2 = {
+    name = "Red" 
+	female = no
+
+    dynasty = turramulan
+    rite = baiamist
+    culture = kamilaroi
+	
+	
+    trait = education_martial_1
+
+    2596.10.10 = {
+        birth = yes
+    }
+	2645.6.8 = {
+        death = { death_reason = death_battle }
+    }
+}
+
+turramulan3 = {
+    name = "Jamesy" 
+	female = no
+
+    dynasty = turramulan
+    rite = baiamist
+    culture = kamilaroi
+	
+	father = turramulan2
+	
+	prowess = 12
+	martial = 5
+
+    trait = education_martial_3
+
+    2630.1.14 = {
+        birth = yes
+    }
+}
+
+turramulan4 = {
+    name = "Logan" 
+	female = yes
+
+    dynasty = turramulan
+    rite = baiamist
+    culture = kamilaroi
+	
+	father = turramulan2
+	
+	prowess = 10
+	martial = 5
+
+    trait = education_martial_3
+
+    2627.1.14 = {
+        birth = yes
+    }
+}
+
+sky1 = {
+    name = "Basho" 
+	female = no
+
+    dynasty = sky
+    rite = baiamist
+    culture = kamilaroi
+
+    trait = content
+	
+	diplomacy = 6
+	martial = 6
+	intrigue = 6
+
+    trait = education_martial_3
+
+    2611.6.2 = {
+        birth = yes
+    }
+}
+
+chancer0 = {
+    name = "Colless" 
+	female = no
+
+    dynasty = chancer
+    rite = tombed
+    culture = darling
+
+    trait = education_martial_2
+
+    2611.6.2 = {
+        birth = yes
+    }
+}
+
+gilgandra0 = {
+    name = "Ambrose"
+    dynasty = windmill
+    rite = marcher
+    culture = oranan
+    2640.1.1 = { birth = yes }
+}

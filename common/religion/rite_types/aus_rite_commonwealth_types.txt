@@ -1,0 +1,488 @@
+﻿# COMMONWEALTHIST
+
+zealandic_governance = {
+	name = zealandic_governance
+	color = { 1 33 105 }
+	desc = zealandic_governance_desc
+	faith = zealandic_governance
+	icon = zealandic_governance
+
+	holy_sites = {
+		nz_wellington
+		auckland
+		kerikeri
+		takaka
+		blenheim
+		christchurch
+	}
+	
+	tenets = {
+		tenet_religious_legal_pronouncements
+		tenet_meritocracy
+	}
+	tenet_selection_pair = {
+		requires_dlc_flag = all_under_heaven
+		tenet = tenet_benevolent_governance
+		fallback_tenet = tenet_legalism
+	}
+
+	doctrines = {
+		special_doctrine_treaty_of_waitangi
+		doctrine_polytheist
+		doctrine_temporal_head
+		doctrine_gender_equal
+		doctrine_pluralism_pluralistic
+		doctrine_theocracy_lay_clergy
+		doctrine_consanguinity_restricted
+		doctrine_homosexuality_accepted
+		doctrine_kinslaying_extended_family_crime
+		doctrine_witchcraft_crime
+		doctrine_clerical_function_control
+		doctrine_clerical_gender_either
+		doctrine_clerical_succession_temporal_appointment
+	}
+
+	holy_order_names = {
+		{ name = "holy_order_royal_new_zealand_army" }
+		{ name = "holy_order_pioneer_battalion" }
+	}
+
+}
+
+dominionist = {
+	name = dominionist
+	color = { 211 97 131 }
+	desc = dominionist_desc
+	faith = dominionist
+	icon = dominionist
+
+	holy_sites = {
+		perth
+		carnavon
+		port_hedland
+		kalgoorlie
+		esperance
+	}
+	
+	tenets = {
+		tenet_communal_identity
+		tenet_pursuit_of_power
+		tenet_pastoral_isolation
+	}
+}
+
+elizabethan = {
+	name = elizabethan
+	color = { 165 33 97 }
+	desc = elizabethan_desc
+	icon = elizabethan
+	faith = commonwealthist
+
+	holy_sites = {
+		newcastle
+		paramatta
+		canberra
+		melbourne
+		brisbane
+	}
+	
+	tenets = {
+		tenet_gnosticism
+		tenet_struggle_submission
+		tenet_meritocracy
+	}
+	holy_order_names = {
+		{ name = "holy_order_queens_guard" }
+		{ name = "holy_order_country_womens_corps" }
+	}
+}
+
+phillipic = {
+	name = phillipic
+	color = { 188 0 94 }
+	icon = phillipic
+	faith = commonwealthist
+
+	holy_sites = {
+		melbourne
+		phillip_island
+		sydney
+		hobart
+		newcastle
+	}
+	
+	tenets = {
+		tenet_pursuit_of_power
+		tenet_megaliths
+		tenet_land_of_plenty
+	}
+
+	localization = { 
+
+		#WaterGod
+		WaterGodName = phillipic_water_god_name
+		WaterGodNamePossessive = phillipic_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_HE
+		WaterGodHerHis = CHARACTER_HERHIS_HIS
+		WaterGodHerHim = CHARACTER_HERHIM_HIM
+		
+		#KnowledgeGod
+		KnowledgeGodName = phillipic_knowledge_god_name
+		KnowledgeGodNamePossessive = phillipic_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+		
+		ReligiousText = phillipic_religious_text
+		ReligiousText2 = phillipic_religious_text
+		ReligiousText3 = phillipic_religious_text
+		WitchGodName = witchgodname_phillipic
+		WitchGodNamePossessive = witchgodname_phillipic_possessive
+	}
+
+}
+
+macquarian = {
+	name = macquarian
+	color = { 160 0 74 }
+	icon = macquarian
+	faith = commonwealthist
+
+	holy_sites = {
+		port_macquarie
+		sydney
+		hobart
+		newcastle
+		bathurst
+	}
+
+	tenets = {
+		tenet_ancestor_worship
+		tenet_pursuit_of_power
+		tenet_religious_legal_pronouncements
+	}
+
+	holy_order_names = {
+		{ name = "holy_order_militia_corps" }
+		{ name = "holy_order_emancipatists" }
+	}
+}
+
+parliamentarian = {
+	name = parliamentarian
+	color = { 0 0 102 }
+	icon = parliamentarian
+	faith = commonwealthist
+
+	holy_sites = {
+		canberra
+		sydney
+		melbourne
+		brisbane
+		adelaide
+	}
+	
+	tenets = {
+		tenet_ancestor_worship
+		tenet_literalism
+		tenet_pursuit_of_power
+	}
+
+	localization = {
+		HighGodName = legislative_high_god_name
+		HighGodName2 = legislative_high_god_name
+		HighGodName3 = legislative_high_god_name
+	
+		HighGodNamePossessive = legislative_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_IT
+		HighGodHerselfHimself = CHARACTER_ITSELF
+		HighGodHerHis = CHARACTER_HERHIS_ITS
+		HighGodNameAlternate = legislative_high_god_name_alternate
+		HighGodNameAlternatePossessive = legislative_high_god_name_alternate_possessive
+
+		#Creator
+		CreatorName = legislative_creator_god_name
+		CreatorNamePossessive = legislative_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_IT
+		CreatorHerHis = CHARACTER_HERHIS_ITS
+		CreatorHerHim = CHARACTER_HERHIM_IT
+
+		#HealthGod
+		HealthGodName = legislative_health_god_name
+		HealthGodNamePossessive = legislative_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_HE
+		HealthGodHerHis = CHARACTER_HERHIS_HIS
+		HealthGodHerHim = CHARACTER_HERHIM_HIM
+	
+		#FertilityGod
+		FertilityGodName = legislative_fertility_god_name
+		FertilityGodNamePossessive = legislative_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_SHE
+		FertilityGodHerHis = CHARACTER_HERHIS_HER
+		FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+		#WealthGod
+		WealthGodName = legislative_wealth_god_name
+		WealthGodNamePossessive = legislative_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_HE
+		WealthGodHerHis = CHARACTER_HERHIS_HIS
+		WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#HouseholdGod
+		HouseholdGodName = legislative_household_god_name
+		HouseholdGodNamePossessive = legislative_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_HE
+		HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+		HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FateGod
+		FateGodName = legislative_fate_god_name
+		FateGodNamePossessive = legislative_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_HE
+		FateGodHerHis = CHARACTER_HERHIS_HIS
+		FateGodHerHim = CHARACTER_HERHIM_HIM
+
+		#KnowledgeGod
+		KnowledgeGodName = legislative_knowledge_god_name
+		KnowledgeGodNamePossessive = legislative_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WarGod
+		WarGodName = legislative_war_god_name
+		WarGodNamePossessive = legislative_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_HE
+		WarGodHerHis = CHARACTER_HERHIS_HIS
+		WarGodHerHim = CHARACTER_HERHIM_HIM
+
+		#TricksterGod
+		TricksterGodName = legislative_trickster_god_name
+		TricksterGodNamePossessive = legislative_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_HE
+		TricksterGodHerHis = CHARACTER_HERHIS_HIS
+		TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+		#NightGod
+		NightGodName = legislative_night_god_name
+		NightGodNamePossessive = legislative_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_HE
+		NightGodHerHis = CHARACTER_HERHIS_HIS
+		NightGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WaterGod
+		WaterGodName = legislative_water_god_name
+		WaterGodNamePossessive = legislative_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_HE
+		WaterGodHerHis = CHARACTER_HERHIS_HIS
+		WaterGodHerHim = CHARACTER_HERHIM_HIM
+
+
+		GoodGodNames = { 
+			legislative_high_god_name 
+			legislative_high_god_name_alternate 
+			legislative_health_god_name 
+			legislative_fertility_god_name 
+			legislative_wealth_god_name 
+			legislative_household_god_name 
+			legislative_knowledge_god_name 
+			legislative_war_god_name 
+			legislative_night_god_name
+			legislative_creator_god_name 
+		}
+		PantheonTerm = legislative_pantheon
+		PantheonTerm2 = legislative_pantheon
+		PantheonTerm3 = legislative_pantheon
+		PantheonTermHasHave = pantheon_term_have
+		DevilName = legislative_devil_name
+		DevilNamePossessive = legislative_devil_name_possessive
+		DevilSheHe = CHARACTER_SHEHE_THEY
+		DevilHerHis = CHARACTER_HERHIS_THEIR
+		DevilHerselfHimself = CHARACTER_THEMSELF
+		EvilGodNames = { 
+			legislative_devil_name 
+		}
+		HouseOfWorship = legislative_house_of_worship
+		HouseOfWorship2 = legislative_house_of_worship
+		HouseOfWorship3 = legislative_house_of_worship
+		HouseOfWorshipPlural = legislative_house_of_worship_plural
+		ReligiousSymbol = legislative_religious_symbol
+		ReligiousSymbol2 = legislative_religious_symbol
+		ReligiousSymbol3 = legislative_religious_symbol
+		ReligiousText = legislative_religious_text
+		ReligiousText2 = legislative_religious_text
+		ReligiousText3 = legislative_religious_text
+		ReligiousHeadName = legislative_religious_head_title
+		ReligiousHeadTitleName = legislative_religious_head_title_name
+		DevoteeMale = legislative_devotee_male
+		DevoteeMalePlural = legislative_devotee_male_plural
+		DevoteeFemale = legislative_devotee_female
+		DevoteeFemalePlural = legislative_devotee_female_plural
+		DevoteeNeuter = legislative_devotee_neuter
+		DevoteeNeuterPlural = legislative_devotee_neuter_plural
+		PriestMale = legislative_priest
+		PriestMalePlural = legislative_priest_plural
+		PriestFemale = legislative_priest
+		PriestFemalePlural = legislative_priest_plural
+		PriestNeuter = legislative_priest
+		PriestNeuterPlural = legislative_priest_plural
+		AltPriestTermPlural = legislative_priest_plural
+		BishopMale = legislative_bishop
+		BishopMalePlural = legislative_priest_plural
+		BishopFemale = legislative_bishop
+		BishopFemalePlural = legislative_bishop_plural
+		BishopNeuter = legislative_bishop
+		BishopNeuterPlural = legislative_bishop_plural
+		DivineRealm = legislative_divine_realm
+		DivineRealm2 = legislative_divine_realm
+		DivineRealm3 = legislative_divine_realm
+		PositiveAfterLife = legislative_positive_afterlife
+		PositiveAfterLife2 = legislative_positive_afterlife
+		PositiveAfterLife3 = legislative_positive_afterlife
+		NegativeAfterLife = legislative_negative_afterlife
+		NegativeAfterLife2 = legislative_negative_afterlife
+		NegativeAfterLife3 = legislative_negative_afterlife
+		DeathDeityName = legislative_death_deity_name
+		DeathDeityNamePossessive = legislative_death_deity_name_possessive
+		DeathDeitySheHe = CHARACTER_SHEHE_IT
+		DeathDeityHerHis = CHARACTER_HERHIS_ITS
+		DeathDeityHerHim = CHARACTER_HERHIM_IT
+		WitchGodName = witchgodname_legislative
+		WitchGodNamePossessive = witchgodname_legislative_possessive
+		WitchGodHerHis = CHARACTER_HERHIS_HER
+		WitchGodSheHe = CHARACTER_SHEHE_SHE
+		WitchGodHerHim = CHARACTER_HERHIM_HER
+		WitchGodMistressMaster = master
+		WitchGodMotherFather = father
+
+		GHWName = ghw_legislative
+		GHWNamePlural = ghw_legislative_plural
+	}	
+}
+
+oxleyite = {
+	name = oxleyite
+	color = { 165 33 97 } 
+	icon = oxleyite
+	faith = commonwealthist
+
+	holy_sites = {
+		brisbane
+		sydney
+		hobart
+		phillip_island
+		bathurst
+	}
+
+	tenets = {
+		tenet_alexandrian_catechism
+		tenet_mendicant_preachers
+		tenet_land_of_plenty
+	}
+	
+	holy_order_names = {
+		{ name = "holy_order_survey_corps" }
+	}
+	
+	localization = { 
+		#HealthGod
+		HealthGodName = oxleyite_health_god_name
+		HealthGodNamePossessive = oxleyite_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_HE
+		HealthGodHerHis = CHARACTER_HERHIS_HIS
+		HealthGodHerHim = CHARACTER_HERHIM_HIM
+		
+		#FertilityGod
+		FertilityGodName = oxleyite_fertility_god_name
+		FertilityGodNamePossessive = oxleyite_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_SHE
+		FertilityGodHerHis = CHARACTER_HERHIS_HER
+		FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+		#WealthGod
+		WealthGodName = oxleyite_wealth_god_name
+		WealthGodNamePossessive = oxleyite_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_HE
+		WealthGodHerHis = CHARACTER_HERHIS_HIS
+		WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#HouseholdGod
+		HouseholdGodName = oxleyite_household_god_name
+		HouseholdGodNamePossessive = oxleyite_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_HE
+		HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+		HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FateGod
+		FateGodName = oxleyite_fate_god_name
+		FateGodNamePossessive = oxleyite_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_HE
+		FateGodHerHis = CHARACTER_HERHIS_HIS
+		FateGodHerHim = CHARACTER_HERHIM_HIM
+
+		#KnowledgeGod
+		KnowledgeGodName = oxleyite_knowledge_god_name
+		KnowledgeGodNamePossessive = oxleyite_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_SHE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HER
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HER
+
+		#WarGod
+		WarGodName = oxleyite_war_god_name
+		WarGodNamePossessive = oxleyite_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_HE
+		WarGodHerHis = CHARACTER_HERHIS_HIS
+		WarGodHerHim = CHARACTER_HERHIM_HIM
+
+		#TricksterGod
+		TricksterGodName = oxleyite_trickster_god_name
+		TricksterGodNamePossessive = oxleyite_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_HE
+		TricksterGodHerHis = CHARACTER_HERHIS_HIS
+		TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+		#NightGod
+		NightGodName = oxleyite_night_god_name
+		NightGodNamePossessive = oxleyite_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_HE
+		NightGodHerHis = CHARACTER_HERHIS_HIS
+		NightGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WaterGod
+		WaterGodName = oxleyite_water_god_name
+		WaterGodNamePossessive = oxleyite_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_HE
+		WaterGodHerHis = CHARACTER_HERHIS_HIS
+		WaterGodHerHim = CHARACTER_HERHIM_HIM
+		
+		# ReligiousText = oxleyite_religious_text
+		# ReligiousText2 = oxleyite_religious_text
+		# ReligiousText3 = oxleyite_religious_text
+	}
+}
+
+victorian = {
+	name = victorian
+	color = { 160 0 74 }
+	icon = victorian
+	faith = commonwealthist
+
+	holy_sites = {
+		sydney
+		brisbane
+		melbourne
+		newcastle
+		bathurst
+	}
+
+	tenets = {
+		tenet_meritocracy
+		tenet_struggle_submission
+		tenet_gnosticism
+	}
+	
+	holy_order_names = {
+		{ name = "holy_order_queens_guard" }
+		{ name = "holy_order_emancipatists" }
+	}
+}

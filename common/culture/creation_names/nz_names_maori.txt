@@ -1,0 +1,133 @@
+﻿# MAORI
+# Mātaatua (Bay of Plenty)
+# Tokomaru (Taranaki)
+# Kurahaupō (Northland)
+# Aotea (M-W / Wellington)
+# Uruao (South Island)
+# Pōneke (Wellington City)
+# Raukawa (Wellington)
+# Ākarana (Auckland City)
+# Tāmaki (Auckland)
+# Rāwhiti (Gisborne)
+# Hauāuru (Waitako/Taranaki/M-W)
+# Hauraki (Hauraki Gulf)
+# Tauranga (Tauranga)
+# Tau Ihu (K NELSON)
+
+# Mātaatua (Bay of Plenty)
+mataatua = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_maori }
+        OR = {
+            has_primary_title = title:k_bay_of_plenty
+            capital_county.kingdom = title:k_bay_of_plenty
+        }
+	}
+}
+# Tokomaru (Taranaki)
+tokumaru = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_maori }
+        OR = {
+            has_primary_title = title:k_taranaki
+            capital_county.kingdom = title:k_taranaki
+        }
+	}
+}
+# Kurahaupō (Northland)
+kurahaupo = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_maori }
+        OR = {
+            has_primary_title = title:k_northland
+            capital_county.kingdom = title:k_northland
+        }
+	}
+}
+# Aotea (M-W / Wellington)
+aotea = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_maori }
+        OR = {
+            has_primary_title = title:k_manawatu_whanganui
+            capital_county.kingdom = title:k_manawatu_whanganui
+        }
+	}
+}
+
+# Uruao (South Island)
+uruao = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_maori }
+        capital_county.empire = title:e_south_zealand
+	}
+}
+
+# Raukawa (Wellington)
+raukawa = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_maori }
+        OR = {
+            has_primary_title = title:k_wellington
+            capital_county.kingdom = title:k_wellington
+        }
+	}
+}
+# Pōneke (Wellington City)
+poneke = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_maori }
+        capital_county = title:c_wellington
+	}
+}
+# Tāmaki (Auckland)
+tamaki = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_maori }
+        OR = {
+            has_primary_title = title:k_auckland
+            capital_county.kingdom = title:k_auckland
+        }
+	}
+}
+# Ākarana (Auckland City)
+akarana = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_maori }
+        capital_county = title:c_nz_auckland
+	}
+}
+
+# Rāwhiti (Gisborne)
+rawhiti = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_maori }
+        OR = {
+            has_primary_title = title:k_gisborne
+            capital_county.kingdom = title:k_gisborne
+        }
+	}
+}
+
+# Hauāuru (Waitako/Taranaki/M-W)
+hauauru = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_maori }
+        OR = {
+            has_primary_title = title:k_waikato
+            capital_county.kingdom = title:k_waikato
+        }
+	}
+}
+# Hauraki (Hauraki Gulf)
+# Tauranga (Tauranga)
+# Tau Ihu (K NELSON)
+tau_ihu = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_maori }
+        OR = {
+            has_primary_title = title:k_nelson
+            capital_county.kingdom = title:k_nelson
+        }
+	}
+}

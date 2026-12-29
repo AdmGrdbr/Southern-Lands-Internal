@@ -1,0 +1,3770 @@
+﻿### Pearl Farms
+	pearl_farm_01 = {
+		construction_time = standard_construction_time
+
+		effect_desc = {
+			desc = building_type_pearl_farm_01_effect
+		}
+
+		can_construct_potential = {
+			building_pearl_requirement_terrain = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_1_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_1
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_1
+			development_growth = normal_building_development_growth_tier_1
+		}
+
+		character_modifier = {
+			monthly_influence = 0.1
+			
+		}
+
+		next_building = pearl_farm_02
+
+		type_icon = "icon_building_pearl_farms.dds"
+
+		ai_value = {
+			base = 14
+			ai_tier_1_building_modifier = yes
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+			modifier = {
+				factor = 2
+				scope:holder.capital_province = this
+			}
+			modifier = {
+				factor = 2
+				scope:holder = {
+					government_has_flag = government_is_administrative
+				}
+			}
+		}
+	}
+
+	pearl_farm_02 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_pearl_farm_01_effect
+		}
+		can_construct_potential = {
+			building_pearl_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_2_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_2
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_2
+			development_growth = normal_building_development_growth_tier_2
+		}
+
+		character_modifier = {
+			monthly_influence = 0.3
+		}
+
+		next_building = pearl_farm_03
+
+		type_icon = "icon_building_pearl_farms.dds"
+
+		ai_value = {
+			base = 9
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	pearl_farm_03 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_pearl_farm_01_effect
+		}
+		can_construct_potential = {
+			building_pearl_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_3_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_3
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_3
+			development_growth = normal_building_development_growth_tier_3
+		}
+
+		character_modifier = {
+			monthly_influence = 0.6
+		}
+
+		next_building = pearl_farm_04
+
+		type_icon = "icon_building_pearl_farms.dds"
+
+		ai_value = {
+			base = 8
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	pearl_farm_04 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_pearl_farm_01_effect
+		}
+		can_construct_potential = {
+			building_pearl_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_4_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_4
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_4
+			development_growth = normal_building_development_growth_tier_4
+		}
+
+		character_modifier = {
+			monthly_influence = 1
+		}
+
+		next_building = pearl_farm_05
+
+		type_icon = "icon_building_pearl_farms.dds"
+
+		ai_value = {
+			base = 7
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	pearl_farm_05 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_pearl_farm_01_effect
+		}
+		can_construct_potential = {
+			building_pearl_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_5_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_5
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_5
+			development_growth = normal_building_development_growth_tier_5
+		}
+
+		character_modifier = {
+			monthly_influence = 1.3
+		}
+
+		next_building = pearl_farm_06
+
+		type_icon = "icon_building_pearl_farms.dds"
+
+		ai_value = {
+			base = 6
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	pearl_farm_06 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_pearl_farm_01_effect
+		}
+		can_construct_potential = {
+			building_pearl_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_6_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_6
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_6
+			development_growth = normal_building_development_growth_tier_6
+		}
+
+		character_modifier = {
+			monthly_influence = 1.8
+		}
+
+		next_building = pearl_farm_07
+
+		type_icon = "icon_building_pearl_farms.dds"
+
+		ai_value = {
+			base = 5
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	pearl_farm_07 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_pearl_farm_01_effect
+		}
+		can_construct_potential = {
+			building_pearl_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_7_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_7
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_7
+			development_growth = normal_building_development_growth_tier_7
+		}
+
+		character_modifier = {
+			monthly_influence = 2.3
+		}
+
+		next_building = pearl_farm_08
+
+		type_icon = "icon_building_pearl_farms.dds"
+
+		ai_value = {
+			base = 4
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	pearl_farm_08 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_pearl_farm_01_effect
+		}
+		can_construct_potential = {
+			building_pearl_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_pearl_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_8_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_8
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_8
+			development_growth = normal_building_development_growth_tier_8
+		}
+
+		character_modifier = {
+			monthly_influence = 3
+		}
+
+		type_icon = "icon_building_pearl_farms.dds"
+
+		ai_value = {
+			base = 3
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+#### Lobster Farms
+	lobster_farm_01 = {
+		construction_time = standard_construction_time
+
+		effect_desc = {
+			desc = building_type_lobster_farm_01_effect
+		}
+
+		can_construct_potential = {
+			building_lobster_requirement_terrain = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_1_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_1
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_1
+			development_growth = normal_building_development_growth_tier_1
+		}
+
+		character_modifier = {
+			monthly_influence = 0.1
+			
+		}
+
+		next_building = lobster_farm_02
+
+		type_icon = "icon_building_lobster_farms.dds"
+
+		ai_value = {
+			base = 14
+			ai_tier_1_building_modifier = yes
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+			modifier = {
+				factor = 2
+				scope:holder.capital_province = this
+			}
+			modifier = {
+				factor = 2
+				scope:holder = {
+					government_has_flag = government_is_administrative
+				}
+			}
+		}
+	}
+
+	lobster_farm_02 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_lobster_farm_01_effect
+		}
+		can_construct_potential = {
+			building_lobster_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_2_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_2
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_2
+			development_growth = normal_building_development_growth_tier_2
+		}
+
+		character_modifier = {
+			monthly_influence = 0.3
+		}
+
+		next_building = lobster_farm_03
+
+		type_icon = "icon_building_lobster_farms.dds"
+
+		ai_value = {
+			base = 9
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	lobster_farm_03 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_lobster_farm_01_effect
+		}
+		can_construct_potential = {
+			building_lobster_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_3_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_3
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_3
+			development_growth = normal_building_development_growth_tier_3
+		}
+
+		character_modifier = {
+			monthly_influence = 0.6
+		}
+
+		next_building = lobster_farm_04
+
+		type_icon = "icon_building_lobster_farms.dds"
+
+		ai_value = {
+			base = 8
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	lobster_farm_04 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_lobster_farm_01_effect
+		}
+		can_construct_potential = {
+			building_lobster_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_4_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_4
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_4
+			development_growth = normal_building_development_growth_tier_4
+		}
+
+		character_modifier = {
+			monthly_influence = 1
+		}
+
+		next_building = lobster_farm_05
+
+		type_icon = "icon_building_lobster_farms.dds"
+
+		ai_value = {
+			base = 7
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	lobster_farm_05 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_lobster_farm_01_effect
+		}
+		can_construct_potential = {
+			building_lobster_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_5_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_5
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_5
+			development_growth = normal_building_development_growth_tier_5
+		}
+
+		character_modifier = {
+			monthly_influence = 1.3
+		}
+
+		next_building = lobster_farm_06
+
+		type_icon = "icon_building_lobster_farms.dds"
+
+		ai_value = {
+			base = 6
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	lobster_farm_06 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_lobster_farm_01_effect
+		}
+		can_construct_potential = {
+			building_lobster_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_6_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_6
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_6
+			development_growth = normal_building_development_growth_tier_6
+		}
+
+		character_modifier = {
+			monthly_influence = 1.8
+		}
+
+		next_building = lobster_farm_07
+
+		type_icon = "icon_building_lobster_farms.dds"
+
+		ai_value = {
+			base = 5
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	lobster_farm_07 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_lobster_farm_01_effect
+		}
+		can_construct_potential = {
+			building_lobster_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_7_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_7
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_7
+			development_growth = normal_building_development_growth_tier_7
+		}
+
+		character_modifier = {
+			monthly_influence = 2.3
+		}
+
+		next_building = lobster_farm_08
+
+		type_icon = "icon_building_lobster_farms.dds"
+
+		ai_value = {
+			base = 4
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	lobster_farm_08 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_lobster_farm_01_effect
+		}
+		can_construct_potential = {
+			building_lobster_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_lobster_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_8_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_8
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_8
+			development_growth = normal_building_development_growth_tier_8
+		}
+
+		character_modifier = {
+			monthly_influence = 3
+		}
+
+		type_icon = "icon_building_lobster_farms.dds"
+
+		ai_value = {
+			base = 3
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+### Wagyu Farms
+	wagyu_farm_01 = {
+		construction_time = standard_construction_time
+
+		effect_desc = {
+			desc = building_type_wagyu_farm_01_effect
+		}
+
+		can_construct_potential = {
+			building_wagyu_requirement_terrain = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			OR = {
+				scope:holder.culture = { has_cultural_parameter = unlock_wagyu_county }
+				scope:holder.house ?= { has_house_modifier = wagyu_domicile_house_modifier }
+			}
+		}
+
+		is_enabled = {
+			OR = {
+				scope:holder.culture = { has_cultural_parameter = unlock_wagyu_county }
+				scope:holder.house ?= { has_house_modifier = wagyu_domicile_house_modifier }
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_1_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_1
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_1
+			development_growth = normal_building_development_growth_tier_1
+		}
+
+		character_modifier = {
+			monthly_influence = 0.1
+			
+		}
+
+		next_building = wagyu_farm_02
+
+		type_icon = "icon_building_pastures.dds"
+
+		ai_value = {
+			base = 14
+			ai_tier_1_building_modifier = yes
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+			modifier = {
+				factor = 2
+				scope:holder.capital_province = this
+			}
+			modifier = {
+				factor = 2
+				scope:holder = {
+					government_has_flag = government_is_administrative
+				}
+			}
+		}
+	}
+
+	wagyu_farm_02 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_wagyu_farm_01_effect
+		}
+		can_construct_potential = {
+			building_wagyu_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			OR = {
+				scope:holder.culture = { has_cultural_parameter = unlock_wagyu_county }
+				scope:holder.house = { has_house_modifier = wagyu_domicile_house_modifier }
+			}
+		}
+
+		is_enabled = {
+			OR = {
+				scope:holder.culture = { has_cultural_parameter = unlock_wagyu_county }
+				scope:holder.house = { has_house_modifier = wagyu_domicile_house_modifier }
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_2_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_2
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_2
+			development_growth = normal_building_development_growth_tier_2
+		}
+
+		character_modifier = {
+			monthly_influence = 0.3
+		}
+
+		next_building = wagyu_farm_03
+
+		type_icon = "icon_building_pastures.dds"
+
+		ai_value = {
+			base = 9
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	wagyu_farm_03 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_wagyu_farm_01_effect
+		}
+		can_construct_potential = {
+			building_wagyu_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			OR = {
+				scope:holder.culture = { has_cultural_parameter = unlock_wagyu_county }
+				scope:holder.house = { has_house_modifier = wagyu_domicile_house_modifier }
+			}
+		}
+
+		is_enabled = {
+			OR = {
+				scope:holder.culture = { has_cultural_parameter = unlock_wagyu_county }
+				scope:holder.house = { has_house_modifier = wagyu_domicile_house_modifier }
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_3_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_3
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_3
+			development_growth = normal_building_development_growth_tier_3
+		}
+
+		character_modifier = {
+			monthly_influence = 0.6
+		}
+
+		next_building = wagyu_farm_04
+
+		type_icon = "icon_building_pastures.dds"
+
+		ai_value = {
+			base = 8
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	wagyu_farm_04 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_wagyu_farm_01_effect
+		}
+		can_construct_potential = {
+			building_wagyu_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_wagyu_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_wagyu_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_4_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_4
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_4
+			development_growth = normal_building_development_growth_tier_4
+		}
+
+		character_modifier = {
+			monthly_influence = 1
+		}
+
+		next_building = wagyu_farm_05
+
+		type_icon = "icon_building_pastures.dds"
+
+		ai_value = {
+			base = 7
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	wagyu_farm_05 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_wagyu_farm_01_effect
+		}
+		can_construct_potential = {
+			building_wagyu_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_wagyu_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_wagyu_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_5_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_5
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_5
+			development_growth = normal_building_development_growth_tier_5
+		}
+
+		character_modifier = {
+			monthly_influence = 1.3
+		}
+
+		next_building = wagyu_farm_06
+
+		type_icon = "icon_building_pastures.dds"
+
+		ai_value = {
+			base = 6
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	wagyu_farm_06 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_wagyu_farm_01_effect
+		}
+		can_construct_potential = {
+			building_wagyu_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_wagyu_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_wagyu_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_6_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_6
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_6
+			development_growth = normal_building_development_growth_tier_6
+		}
+
+		character_modifier = {
+			monthly_influence = 1.8
+		}
+
+		next_building = wagyu_farm_07
+
+		type_icon = "icon_building_pastures.dds"
+
+		ai_value = {
+			base = 5
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	wagyu_farm_07 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_wagyu_farm_01_effect
+		}
+		can_construct_potential = {
+			building_wagyu_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_wagyu_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_wagyu_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_7_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_7
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_7
+			development_growth = normal_building_development_growth_tier_7
+		}
+
+		character_modifier = {
+			monthly_influence = 2.3
+		}
+
+		next_building = wagyu_farm_08
+
+		type_icon = "icon_building_pastures.dds"
+
+		ai_value = {
+			base = 4
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	wagyu_farm_08 = {
+		construction_time = standard_construction_time
+		effect_desc = {
+			desc = building_type_wagyu_farm_01_effect
+		}
+		can_construct_potential = {
+			building_wagyu_requirement_terrain  = yes
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_wagyu_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_wagyu_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_8_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_8
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_8
+			development_growth = normal_building_development_growth_tier_8
+		}
+
+		character_modifier = {
+			monthly_influence = 3
+		}
+
+		type_icon = "icon_building_pastures.dds"
+
+		ai_value = {
+			base = 3
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+### Sugar Cane Plantations ###
+	plantation_sugar_cane_01 = {
+		construction_time = slow_construction_time
+		#effect_desc = plantation_sugar_cane_effect_1_desc
+		effect_desc = building_type_plantation_sugar_cane_01_effect
+		can_construct_potential = {
+			building_plantation_sugar_cane_requirement_terrain = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			scope:holder.culture = {
+				has_innovation = innovation_tenant_plantations
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_1_cost
+
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_1
+		}
+
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.02
+		}
+
+		next_building = plantation_sugar_cane_02
+
+		type_icon = "icon_building_sugar_cane_plantation.dds"
+
+		ai_value = {
+			base = 15 # Significantly higher than normal, they're just that good
+			ai_tier_1_building_modifier = yes
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_farm_estate_improvement_from_culture_modifier = yes
+			ai_general_building_modifier = yes
+			modifier = {
+				factor = 2
+				AND = {
+					building_watermills_requirement_terrain = yes
+					building_windmills_requirement_terrain = yes
+				}
+			}
+		}
+	}
+
+	plantation_sugar_cane_02 = {
+		construction_time = slow_construction_time
+		#effect_desc = plantation_sugar_cane_effect_1_desc
+		effect_desc = {
+			
+			desc = building_type_plantation_sugar_cane_01_effect
+		}
+		can_construct_potential = {
+			building_plantation_sugar_cane_requirement_terrain = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			scope:holder.culture = {
+				has_innovation = innovation_tenant_plantations
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_2_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_2
+			supply_limit_mult = 0.15
+			supply_limit = 500
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.03
+		}
+	
+		
+		next_building = plantation_sugar_cane_03
+		
+		ai_value = {
+			base = 9
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+			modifier = { # Fill all building slots before going for upgrades
+				factor = 0
+				free_building_slots > 0 years_from_game_start > 0.01
+			}
+		}
+	}
+
+	plantation_sugar_cane_03 = {
+		construction_time = slow_construction_time
+		#effect_desc = plantation_sugar_cane_effect_1_desc
+		effect_desc = {
+			
+			desc = building_type_plantation_sugar_cane_01_effect
+		}	
+		can_construct_potential = {
+			building_plantation_sugar_cane_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_innovation = innovation_manorialism
+				has_innovation = innovation_tenant_plantations
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_3_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_3
+			supply_limit_mult = 0.15
+			supply_limit = 500
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.04
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.02
+		}
+		
+	
+		
+		next_building = plantation_sugar_cane_04
+		
+		ai_value = {
+			base = 8
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	plantation_sugar_cane_04 = {
+		construction_time = slow_construction_time
+		#effect_desc = plantation_sugar_cane_effect_1_desc
+		effect_desc = {
+			
+			desc = building_type_plantation_sugar_cane_01_effect
+		}	
+		can_construct_potential = {
+			building_plantation_sugar_cane_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_innovation = innovation_manorialism
+				has_innovation = innovation_tenant_plantations
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_4_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_4
+			supply_limit_mult = 0.15
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.05
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.02
+		}
+		
+	
+		
+		next_building = plantation_sugar_cane_05
+		
+		ai_value = {
+			base = 7
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	plantation_sugar_cane_05 = {
+		construction_time = slow_construction_time
+		#effect_desc = plantation_sugar_cane_effect_2_desc
+		effect_desc = {
+			
+			desc = building_type_plantation_sugar_cane_01_effect
+		}	
+		can_construct_potential = {
+			building_plantation_sugar_cane_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_innovation = innovation_guilds
+				has_innovation = innovation_tenant_plantations
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_5_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_5
+			supply_limit_mult = 0.15
+			levy_size = -0.025
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.06
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.02
+		}
+		
+	
+		
+		next_building = plantation_sugar_cane_06
+		
+		ai_value = {
+			base = 6
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	plantation_sugar_cane_06 = {
+		construction_time = slow_construction_time
+		#effect_desc = plantation_sugar_cane_effect_2_desc
+		effect_desc = {
+			
+			desc = building_type_plantation_sugar_cane_01_effect
+		}	
+		can_construct_potential = {
+			building_plantation_sugar_cane_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_innovation = innovation_guilds
+				has_innovation = innovation_tenant_plantations
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_6_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_6
+			supply_limit_mult = 0.15
+			levy_size = -0.05
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.06
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+			tax_mult = 0.01
+		}
+	
+		
+		next_building = plantation_sugar_cane_07
+		
+		ai_value = {
+			base = 5
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	plantation_sugar_cane_07 = {
+		construction_time = slow_construction_time
+		#effect_desc = plantation_sugar_cane_effect_3_desc
+		effect_desc = {
+			
+			desc = building_type_plantation_sugar_cane_01_effect
+		}	
+		can_construct_potential = {
+			building_plantation_sugar_cane_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_innovation = innovation_cranes
+				has_innovation = innovation_tenant_plantations
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_7_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_7
+			supply_limit_mult = 0.15
+			levy_size = -0.075
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.07
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+			tax_mult = 0.01
+			monthly_county_control_growth_add = 0.2
+		}
+		
+	
+		next_building = plantation_sugar_cane_08
+		
+		ai_value = {
+			base = 4
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	plantation_sugar_cane_08 = {
+		construction_time = slow_construction_time
+		#effect_desc = plantation_sugar_cane_effect_3_desc
+		effect_desc = {
+			
+			desc = building_type_plantation_sugar_cane_01_effect
+		}	
+		can_construct_potential = {
+			building_plantation_sugar_cane_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_innovation = innovation_cranes
+				has_innovation = innovation_tenant_plantations
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_8_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_8
+			supply_limit_mult = 0.15
+			levy_size = -0.1
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.08
+		}
+		county_modifier = {
+			development_growth_factor = 0.05
+			tax_mult = 0.02
+			monthly_county_control_growth_add = 0.2
+		}
+	
+		
+		ai_value = {
+			base = 3
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+### Vineyard - Referred to as winery in code ###
+	winery_01 = {
+		construction_time = slow_construction_time
+		effect_desc = {
+			desc = winery_wedding_effect_1_toto_desc
+			desc = building_type_winery_01_effect
+		}		
+		can_construct_potential = {
+			building_plantation_wine_requirement_terrain = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			scope:holder.culture = {
+				has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_1_cost
+
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_1
+		}
+
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.02
+		}
+
+		next_building = winery_02
+
+		type_icon = "icon_building_vineyard.dds"
+
+		ai_value = {
+			base = 15 # Significantly higher than normal, they're just that good
+			ai_tier_1_building_modifier = yes
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_farm_estate_improvement_from_culture_modifier = yes
+			ai_general_building_modifier = yes
+			modifier = {
+				factor = 2
+				AND = {
+					building_watermills_requirement_terrain = yes
+					building_windmills_requirement_terrain = yes
+				}
+			}
+		}
+	}
+
+	winery_02 = {
+		construction_time = slow_construction_time
+		effect_desc = {
+			desc = winery_wedding_effect_1_toto_desc
+			desc = building_type_winery_01_effect
+		}		
+		can_construct_potential = {
+			building_plantation_wine_requirement_terrain = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			scope:holder.culture = {
+				has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_2_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_2
+			supply_limit_mult = 0.15
+			supply_limit = 500
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.03
+		}
+	
+		
+		next_building = winery_03
+		
+		ai_value = {
+			base = 9
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+			modifier = { # Fill all building slots before going for upgrades
+				factor = 0
+				free_building_slots > 0 years_from_game_start > 0.01
+			}
+		}
+	}
+
+	winery_03 = {
+		construction_time = slow_construction_time
+		effect_desc = {
+			desc = winery_wedding_effect_1_toto_desc
+			desc = building_type_winery_01_effect
+		}			
+		can_construct_potential = {
+			building_plantation_wine_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_innovation = innovation_manorialism
+				has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_3_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_3
+			supply_limit_mult = 0.15
+			supply_limit = 500
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.04
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.02
+		}
+		
+	
+		
+		next_building = winery_04
+		
+		ai_value = {
+			base = 8
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	winery_04 = {
+		construction_time = slow_construction_time
+		effect_desc = {
+			desc = winery_wedding_effect_1_toto_desc
+			desc = building_type_winery_01_effect
+		}		
+		can_construct_potential = {
+			building_plantation_wine_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_innovation = innovation_manorialism
+				has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_4_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_4
+			supply_limit_mult = 0.15
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.05
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.02
+		}
+		
+	
+		
+		next_building = winery_05
+		
+		ai_value = {
+			base = 7
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	winery_05 = {
+		construction_time = slow_construction_time
+		effect_desc = {
+			desc = winery_wedding_effect_2_toto_desc
+			desc = building_type_winery_01_effect
+		}		
+		can_construct_potential = {
+			building_plantation_wine_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_innovation = innovation_guilds
+				has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_5_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_5
+			supply_limit_mult = 0.15
+			levy_size = -0.025
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.06
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.02
+		}
+		
+	
+		
+		next_building = winery_06
+		
+		ai_value = {
+			base = 6
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	winery_06 = {
+		construction_time = slow_construction_time
+		effect_desc = {
+			desc = winery_wedding_effect_2_toto_desc
+			desc = building_type_winery_01_effect
+		}		
+		can_construct_potential = {
+			building_plantation_wine_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_innovation = innovation_guilds
+				has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_6_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_6
+			supply_limit_mult = 0.15
+			levy_size = -0.05
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.06
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+			tax_mult = 0.01
+		}
+	
+		
+		next_building = winery_07
+		
+		ai_value = {
+			base = 5
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	winery_07 = {
+		construction_time = slow_construction_time
+		effect_desc = {
+			desc = winery_wedding_effect_2_toto_desc
+			desc = building_type_winery_01_effect
+		}		
+		can_construct_potential = {
+			building_plantation_wine_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_innovation = innovation_cranes
+				has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_7_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_7
+			supply_limit_mult = 0.15
+			levy_size = -0.075
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.07
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+			tax_mult = 0.01
+			monthly_county_control_growth_add = 0.2
+		}
+		
+	
+		next_building = winery_08
+		
+		ai_value = {
+			base = 4
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	winery_08 = {
+		construction_time = slow_construction_time
+		effect_desc = {
+			desc = winery_wedding_effect_3_toto_desc
+			desc = building_type_winery_01_effect
+		}		
+		can_construct_potential = {
+			building_plantation_wine_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_innovation = innovation_cranes
+				has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_8_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_8
+			supply_limit_mult = 0.15
+			levy_size = -0.1
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.08
+		}
+		county_modifier = {
+			development_growth_factor = 0.05
+			tax_mult = 0.02
+			monthly_county_control_growth_add = 0.2
+		}
+	
+		
+		ai_value = {
+			base = 3
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+### Olive Grove - Referred to as grove_olive in code to reduce issues with the domicile building ###
+	grove_olive_01 = {
+		construction_time = slow_construction_time
+		#effect_desc = grove_olive_effect_1_desc
+		effect_desc = building_type_grove_olive_01_effect
+		can_construct_potential = {
+			building_plantation_olive_requirement_terrain = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			#scope:holder.culture = {
+			#	has_innovation = innovation_med_triad
+			#}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_1_cost
+
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_1
+		}
+
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.02
+		}
+
+		next_building = grove_olive_02
+
+		type_icon = "icon_building_olive_grove.dds"
+
+		ai_value = {
+			base = 15 # Significantly higher than normal, they're just that good
+			ai_tier_1_building_modifier = yes
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_farm_estate_improvement_from_culture_modifier = yes
+			ai_general_building_modifier = yes
+			modifier = {
+				factor = 2
+				AND = {
+					building_watermills_requirement_terrain = yes
+					building_windmills_requirement_terrain = yes
+				}
+			}
+		}
+	}
+
+	grove_olive_02 = {
+		construction_time = slow_construction_time
+		#effect_desc = grove_olive_effect_1_desc
+		effect_desc = building_type_grove_olive_01_effect
+		can_construct_potential = {
+			building_plantation_olive_requirement_terrain = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			#scope:holder.culture = {
+			#	has_innovation = innovation_med_triad
+			#}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_2_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_2
+			supply_limit_mult = 0.15
+			supply_limit = 500
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.03
+		}
+	
+		
+		next_building = grove_olive_03
+		
+		ai_value = {
+			base = 9
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+			modifier = { # Fill all building slots before going for upgrades
+				factor = 0
+				free_building_slots > 0 years_from_game_start > 0.01
+			}
+		}
+	}
+
+	grove_olive_03 = {
+		construction_time = slow_construction_time
+		#effect_desc = grove_olive_effect_1_desc
+		effect_desc = building_type_grove_olive_01_effect	
+		can_construct_potential = {
+			building_plantation_olive_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_innovation = innovation_manorialism
+				#has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_3_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_3
+			supply_limit_mult = 0.15
+			supply_limit = 500
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.04
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.02
+		}
+		
+	
+		
+		next_building = grove_olive_04
+		
+		ai_value = {
+			base = 8
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	grove_olive_04 = {
+		construction_time = slow_construction_time
+		#effect_desc = grove_olive_effect_1_desc
+		effect_desc = building_type_grove_olive_01_effect	
+		can_construct_potential = {
+			building_plantation_olive_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_innovation = innovation_manorialism
+				#has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_4_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_4
+			supply_limit_mult = 0.15
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.05
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.02
+		}
+		
+	
+		
+		next_building = grove_olive_05
+		
+		ai_value = {
+			base = 7
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	grove_olive_05 = {
+		construction_time = slow_construction_time
+		#effect_desc = grove_olive_effect_2_desc
+		effect_desc = building_type_grove_olive_01_effect	
+		can_construct_potential = {
+			building_plantation_olive_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_innovation = innovation_guilds
+				#has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_5_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_5
+			supply_limit_mult = 0.15
+			levy_size = -0.025
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.06
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.02
+		}
+		
+	
+		
+		next_building = grove_olive_06
+		
+		ai_value = {
+			base = 6
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	grove_olive_06 = {
+		construction_time = slow_construction_time
+		#effect_desc = grove_olive_effect_2_desc
+		effect_desc = building_type_grove_olive_01_effect	
+		can_construct_potential = {
+			building_plantation_olive_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_innovation = innovation_guilds
+				#has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_6_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_6
+			supply_limit_mult = 0.15
+			levy_size = -0.05
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.06
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+			tax_mult = 0.01
+		}
+	
+		
+		next_building = grove_olive_07
+		
+		ai_value = {
+			base = 5
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	grove_olive_07 = {
+		construction_time = slow_construction_time
+		#effect_desc = grove_olive_effect_3_desc
+		effect_desc = building_type_grove_olive_01_effect	
+		can_construct_potential = {
+			building_plantation_olive_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_innovation = innovation_cranes
+				#has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_7_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_7
+			supply_limit_mult = 0.15
+			levy_size = -0.075
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.07
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+			tax_mult = 0.01
+			monthly_county_control_growth_add = 0.2
+		}
+		
+	
+		next_building = grove_olive_08
+		
+		ai_value = {
+			base = 4
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	grove_olive_08 = {
+		construction_time = slow_construction_time
+		#effect_desc = grove_olive_effect_3_desc
+		effect_desc = building_type_grove_olive_01_effect	
+		can_construct_potential = {
+			building_plantation_olive_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_innovation = innovation_cranes
+				#has_innovation = innovation_med_triad
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_8_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_8
+			supply_limit_mult = 0.15
+			levy_size = -0.1
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.08
+		}
+		county_modifier = {
+			development_growth_factor = 0.05
+			tax_mult = 0.02
+			monthly_county_control_growth_add = 0.2
+		}
+	
+		
+		ai_value = {
+			base = 3
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+
+###	Coffee Plantations - Hacienda/Fazenda ###
+	plantation_coffee_01 = {
+		construction_time = slow_construction_time
+		effect_desc = plantation_coffee_effect_1_desc
+
+		can_construct_potential = {
+			building_plantation_coffee_requirement_terrain = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_1_cost
+
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_1
+		}
+
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.02
+		}
+
+		next_building = plantation_coffee_02
+
+		type_icon = "icon_building_orchards.dds"
+
+		ai_value = {
+			base = 15 # Significantly higher than normal, they're just that good
+			ai_tier_1_building_modifier = yes
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_farm_estate_improvement_from_culture_modifier = yes
+			ai_general_building_modifier = yes
+			modifier = {
+				factor = 2
+				AND = {
+					building_watermills_requirement_terrain = yes
+					building_windmills_requirement_terrain = yes
+				}
+			}
+		}
+	}
+
+	plantation_coffee_02 = {
+		construction_time = slow_construction_time
+		effect_desc = plantation_coffee_effect_1_desc
+
+		can_construct_potential = {
+			building_plantation_coffee_requirement_terrain = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_2_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_2
+			supply_limit_mult = 0.15
+			supply_limit = 500
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.03
+		}
+	
+		
+		next_building = plantation_coffee_03
+		
+		ai_value = {
+			base = 9
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+			modifier = { # Fill all building slots before going for upgrades
+				factor = 0
+				free_building_slots > 0 years_from_game_start > 0.01
+			}
+		}
+	}
+
+	plantation_coffee_03 = {
+		construction_time = slow_construction_time
+		effect_desc = plantation_coffee_effect_1_desc
+		
+		can_construct_potential = {
+			building_plantation_coffee_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_innovation = innovation_manorialism
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_3_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_3
+			supply_limit_mult = 0.15
+			supply_limit = 500
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.04
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.02
+		}
+		
+	
+		
+		next_building = plantation_coffee_04
+		
+		ai_value = {
+			base = 8
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	plantation_coffee_04 = {
+		construction_time = slow_construction_time
+		effect_desc = plantation_coffee_effect_1_desc
+		
+		can_construct_potential = {
+			building_plantation_coffee_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_innovation = innovation_manorialism
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_4_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_4
+			supply_limit_mult = 0.15
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.05
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.02
+		}
+		
+	
+		
+		next_building = plantation_coffee_05
+		
+		ai_value = {
+			base = 7
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	plantation_coffee_05 = {
+		construction_time = slow_construction_time
+		effect_desc = plantation_coffee_effect_2_desc
+		
+		can_construct_potential = {
+			building_plantation_coffee_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_innovation = innovation_guilds
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_5_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_5
+			supply_limit_mult = 0.15
+			levy_size = -0.025
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.06
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.02
+		}
+		
+	
+		
+		next_building = plantation_coffee_06
+		
+		ai_value = {
+			base = 6
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	plantation_coffee_06 = {
+		construction_time = slow_construction_time
+		effect_desc = plantation_coffee_effect_2_desc
+		
+		can_construct_potential = {
+			building_plantation_coffee_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_innovation = innovation_guilds
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_6_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_6
+			supply_limit_mult = 0.15
+			levy_size = -0.05
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.06
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+			tax_mult = 0.01
+		}
+	
+		
+		next_building = plantation_coffee_07
+		
+		ai_value = {
+			base = 5
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	plantation_coffee_07 = {
+		construction_time = slow_construction_time
+		effect_desc = plantation_coffee_effect_3_desc
+		
+		can_construct_potential = {
+			building_plantation_coffee_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_innovation = innovation_cranes
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_7_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_7
+			supply_limit_mult = 0.15
+			levy_size = -0.075
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.07
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+			tax_mult = 0.01
+			monthly_county_control_growth_add = 0.2
+		}
+		
+	
+		next_building = plantation_coffee_08
+		
+		ai_value = {
+			base = 4
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+	plantation_coffee_08 = {
+		construction_time = slow_construction_time
+		effect_desc = plantation_coffee_effect_3_desc
+		
+		can_construct_potential = {
+			building_plantation_coffee_requirement_terrain = yes
+		}
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_innovation = innovation_cranes
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = normal_building_tier_8_cost
+		
+		province_modifier = {
+			monthly_income = excellent_building_tax_tier_8
+			supply_limit_mult = 0.15
+			levy_size = -0.1
+			supply_limit = 1000
+		}
+		province_terrain_modifier = {
+			parameter = coastal_agriculture_building_bonuses
+			is_coastal = yes
+			tax_mult = 0.08
+		}
+		county_modifier = {
+			development_growth_factor = 0.05
+			tax_mult = 0.02
+			monthly_county_control_growth_add = 0.2
+		}
+	
+		
+		ai_value = {
+			base = 3
+			ai_general_building_modifier = yes
+			ai_economical_building_preference_modifier = yes
+		}
+	}
+
+
+### Silk Farm/Sericulture - County Level
+	silk_farm_01 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_silk_farm_01_effect
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_1_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_1
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_1
+			development_growth = normal_building_development_growth_tier_1
+		}
+
+		character_modifier = {
+			monthly_influence = 0.1
+		}
+
+		next_building = silk_farm_02
+
+		type_icon = "icon_building_silk.dds"
+
+		ai_value = {
+			base = 14
+			ai_tier_1_building_modifier = yes
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+			modifier = {
+				factor = 2
+				scope:holder.capital_province = this
+			}
+			modifier = {
+				factor = 2
+				scope:holder = {
+					government_has_flag = government_is_administrative
+				}
+			}
+		}
+	}
+
+	silk_farm_02 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_silk_farm_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_2_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_2
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_2
+			development_growth = normal_building_development_growth_tier_2
+		}
+
+		character_modifier = {
+			monthly_influence = 0.3
+		}
+
+		next_building = silk_farm_03
+
+		type_icon = "icon_building_silk.dds"
+
+		ai_value = {
+			base = 9
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	silk_farm_03 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_silk_farm_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_3_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_3
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_3
+			development_growth = normal_building_development_growth_tier_3
+		}
+
+		character_modifier = {
+			monthly_influence = 0.6
+		}
+
+		next_building = silk_farm_04
+
+		type_icon = "icon_building_silk.dds"
+
+		ai_value = {
+			base = 8
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	silk_farm_04 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_silk_farm_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_4_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_4
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_4
+			development_growth = normal_building_development_growth_tier_4
+		}
+
+		character_modifier = {
+			monthly_influence = 1
+		}
+
+		next_building = silk_farm_05
+
+		type_icon = "icon_building_silk.dds"
+
+		ai_value = {
+			base = 7
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	silk_farm_05 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_silk_farm_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_5_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_5
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_5
+			development_growth = normal_building_development_growth_tier_5
+		}
+
+		character_modifier = {
+			monthly_influence = 1.3
+		}
+
+		next_building = silk_farm_06
+
+		type_icon = "icon_building_silk.dds"
+
+		ai_value = {
+			base = 6
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	silk_farm_06 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_silk_farm_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_6_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_6
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_6
+			development_growth = normal_building_development_growth_tier_6
+		}
+
+		character_modifier = {
+			monthly_influence = 1.8
+		}
+
+		next_building = silk_farm_07
+
+		type_icon = "icon_building_silk.dds"
+
+		ai_value = {
+			base = 5
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	silk_farm_07 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_silk_farm_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_7_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_7
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_7
+			development_growth = normal_building_development_growth_tier_7
+		}
+
+		character_modifier = {
+			monthly_influence = 2.3
+		}
+
+		next_building = silk_farm_08
+
+		type_icon = "icon_building_silk.dds"
+
+		ai_value = {
+			base = 4
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	silk_farm_08 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_silk_farm_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_8_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_8
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_8
+			development_growth = normal_building_development_growth_tier_8
+		}
+
+		character_modifier = {
+			monthly_influence = 3
+		}
+
+		type_icon = "icon_building_silk.dds"
+
+		ai_value = {
+			base = 3
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+### Public Apiary / Beeyard - County Level
+	apiary_01 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_apiary_01_effect
+		# can_construct_potential = {
+		# 	is_county_capital = yes
+		# 	building_requirement_castle_city_church = { LEVEL = 01 }
+		# 	scope:holder.culture = {
+		# 		has_cultural_parameter = unlock_apiary_county
+		# 	}
+
+		# }
+
+		# is_enabled = {
+		# 	scope:holder.culture = {
+		# 		has_cultural_parameter = unlock_apiary_county
+		# 	}
+		# }
+
+		# can_construct_showing_failures_only = {
+		# 	building_requirement_tribal = no
+		# 	county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		# }
+
+		# can_construct = {
+		# }
+
+		cost_gold = normal_building_tier_1_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_1
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_1
+			development_growth = normal_building_development_growth_tier_1
+		}
+
+		character_modifier = {
+			monthly_influence = 0.1
+		}
+
+		next_building = apiary_02
+
+		type_icon = "icon_building_apiary.dds"
+
+		ai_value = {
+			base = 14
+			ai_tier_1_building_modifier = yes
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+			modifier = {
+				factor = 2
+				scope:holder.capital_province = this
+			}
+			modifier = {
+				factor = 2
+				scope:holder = {
+					government_has_flag = government_is_administrative
+				}
+			}
+		}
+	}
+
+	apiary_02 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_apiary_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 01 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_2_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_2
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_2
+			development_growth = normal_building_development_growth_tier_2
+		}
+
+		character_modifier = {
+			monthly_influence = 0.3
+		}
+
+		next_building = apiary_03
+
+		type_icon = "icon_building_apiary.dds"
+
+		ai_value = {
+			base = 9
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	apiary_03 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_apiary_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_3_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_3
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_3
+			development_growth = normal_building_development_growth_tier_3
+		}
+
+		character_modifier = {
+			monthly_influence = 0.6
+		}
+
+		next_building = apiary_04
+
+		type_icon = "icon_building_apiary.dds"
+
+		ai_value = {
+			base = 8
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	apiary_04 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_apiary_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 02 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_4_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_4
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_4
+			development_growth = normal_building_development_growth_tier_4
+		}
+
+		character_modifier = {
+			monthly_influence = 1
+		}
+
+		next_building = apiary_05
+
+		type_icon = "icon_building_apiary.dds"
+
+		ai_value = {
+			base = 7
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	apiary_05 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_apiary_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_5_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_5
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_5
+			development_growth = normal_building_development_growth_tier_5
+		}
+
+		character_modifier = {
+			monthly_influence = 1.3
+		}
+
+		next_building = apiary_06
+
+		type_icon = "icon_building_apiary.dds"
+
+		ai_value = {
+			base = 6
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	apiary_06 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_apiary_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 03 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_6_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_6
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_6
+			development_growth = normal_building_development_growth_tier_6
+		}
+
+		character_modifier = {
+			monthly_influence = 1.8
+		}
+
+		next_building = apiary_07
+
+		type_icon = "icon_building_apiary.dds"
+
+		ai_value = {
+			base = 5
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	apiary_07 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_apiary_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_7_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_7
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_7
+			development_growth = normal_building_development_growth_tier_7
+		}
+
+		character_modifier = {
+			monthly_influence = 2.3
+		}
+
+		next_building = apiary_08
+
+		type_icon = "icon_building_apiary.dds"
+
+		ai_value = {
+			base = 4
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+	apiary_08 = {
+		construction_time = standard_construction_time
+		effect_desc =  building_type_apiary_01_effect
+
+		can_construct_potential = {
+			is_county_capital = yes
+			building_requirement_castle_city_church = { LEVEL = 04 }
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		is_enabled = {
+			scope:holder.culture = {
+				has_cultural_parameter = unlock_apiary_county
+			}
+		}
+
+		can_construct_showing_failures_only = {
+			building_requirement_tribal = no
+			county = { NOT = { has_county_modifier = backwater_county_modifier } }
+		}
+
+		can_construct = {
+		}
+
+		cost_gold = normal_building_tier_8_cost
+
+		province_modifier = {
+			monthly_income = normal_building_tax_tier_8
+		}
+
+		county_modifier = {
+			development_growth_factor = normal_building_development_growth_factor_tier_8
+			development_growth = normal_building_development_growth_tier_8
+		}
+
+		character_modifier = {
+			monthly_influence = 3
+		}
+
+		type_icon = "icon_building_apiary.dds"
+
+		ai_value = {
+			base = 3
+			ai_tier_1_economical_building_preference_modifier = yes
+			ai_general_building_modifier = yes
+			directive_to_build_economy_modifier = yes
+		}
+	}
+
+
+###

@@ -1,0 +1,958 @@
+﻿tradition_apple_islander = {
+	category = societal
+
+	layers = {
+		0 = intrigue
+		1 = mediterranean
+		4 = food.dds
+	}
+
+	is_shown = {
+		OR = {
+			has_cultural_pillar = heritage_tasmanian
+		}
+	}
+	can_pick = {
+		OR = {
+			has_cultural_pillar = heritage_tasmanian
+		}
+		# Redundant
+		NOT = {
+			has_cultural_tradition = tradition_staunch_traditionalists
+		}
+		NOT = {
+			has_cultural_tradition = tradition_vegetarianism
+		}
+	}
+	parameters = {
+		harder_to_hybridize = yes
+		harder_to_convert_county_culture = yes
+		vegetarian_fruit_orchard_allowed = yes
+		vegetarian_next_level_cereal_fields = yes
+	}
+	character_modifier = {
+		health = 0.25
+		controlled_province_advantage = 5
+		same_culture_opinion = 5
+		opinion_of_liege = -10
+	}
+
+		
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+			if = {
+				limit = {
+					NOR = {
+						culture_pillar:ethos_bellicose = { is_in_list = traits }
+						culture_pillar:ethos_communal = { is_in_list = traits }
+						culture_pillar:ethos_stoic = { is_in_list = traits }
+					}
+				}
+				add = {
+					value = tradition_incompatible_ethos_penalty
+					desc = not_bellicose_stoic_or_communal_desc
+				}
+			}
+			if = {
+				limit = {
+					culture_tradition_reduction_trigger = { TRADITION = tradition_vegetarianism }
+				}
+				multiply = {
+					value = 0.5
+					desc = inspired_by_culture_desc
+				}
+			}
+			
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	
+}
+
+### COMMODITY TRADITIONS
+
+# tradition_sericulture = {
+# 	category = regional
+# 	#Sericulture will need to be modified to have decisions that allow the tradition to be added to other cultures
+# 	#Sericulture makes use of content related to RtP and will be DLC locked at this stage
+
+# 	layers = {
+# 		0 = steward
+# 		1 = mediterranean
+# 		4 = sericulture.dds
+# 	}
+
+# 	is_shown = {
+# 		# DLC check. ## AUS TODO
+# 		always = no # has_ep3_dlc_trigger = yes
+# 		# OR = {
+# 		# 	AND = {
+# 		# 		exists = culture_head
+# 		# 		this = culture_head
+# 		# 		culture_head.house = { has_house_modifier = sericulture_domicile_house_modifier }	
+# 		# 	}
+# 		# 	any_sub_realm_county = {
+# 		# 		culture = root
+# 		# 		any_neighboring_county = {
+# 		# 			culture = {
+# 		# 				has_cultural_tradition = tradition_sericulture
+# 		# 			}
+# 		# 		}
+# 		# 	}
+# 		# }
+# 	}
+
+# 	can_pick = {
+# 		OR = {
+# 			custom_tooltip = {
+# 				text = culture_head_has_silk_house_modifier
+# 				exists = culture_head
+# 				culture_head.house = { has_house_modifier = sericulture_domicile_house_modifier }
+# 			}
+# 			custom_tooltip = {
+# 				text = culture_parent_silk_tradition
+# 				any_parent_culture_or_above = {
+# 					has_cultural_tradition = tradition_sericulture
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	parameters = {
+# 		unlock_sericulture_county = yes
+# 		unlock_sericulture_domicile = yes
+# 		less_likely_to_culture_convert = yes
+# 		other_cultures_more_likely_to_hybridize = yes
+# 	}
+
+# 	character_modifier = {
+# 		monthly_diplomacy_lifestyle_xp_gain_mult = 0.1
+# 		monthly_influence_mult = 0.05
+# 	}
+	
+# 	cost = {
+# 		prestige = {
+# 			add = {
+# 				value = tradition_base_cost
+# 				desc = BASE
+# 				format = "BASE_VALUE_FORMAT"
+# 			}
+# 			if = {
+# 				limit = {
+# 					NOR = {
+# 						culture_pillar:ethos_courtly = { is_in_list = traits }
+# 						culture_pillar:ethos_communal = { is_in_list = traits }
+# 						culture_pillar:ethos_stoic = { is_in_list = traits }
+# 					}
+# 				}
+# 				add = {
+# 					value = tradition_incompatible_ethos_penalty
+# 					desc = not_courtly_communal_or_stoic_desc
+# 				}
+# 			}
+# 		}
+# 	}
+
+
+# 	ai_will_do = {
+# 		value = 0
+# 	}
+# }
+
+tradition_pearl_diving = {
+	category = regional
+
+	layers = {
+		0 = diplo
+		1 = mena
+		4 = ship.dds
+	}
+
+	# always was always will be
+	is_shown = {
+		OR = {
+			has_cultural_pillar = heritage_arnhem
+			has_cultural_pillar = heritage_gulf
+			has_cultural_pillar = heritage_fitzmaurice
+			has_cultural_pillar = heritage_pama
+			has_cultural_pillar = heritage_worrora
+			has_cultural_pillar = heritage_tiwi
+			has_cultural_pillar = heritage_yamatji
+			has_cultural_pillar = heritage_yolngu
+		}
+	}
+	
+	parameters = {
+		unlock_pearl_county = yes
+		#unlock_pearl_domicile = yes
+		coastal_holdings_give_defensive_bonus = yes
+	}
+	
+	character_modifier = {
+		health = 0.1
+		prowess = 1
+		sea_travel_danger = medium_sea_danger_reduction
+		coastal_sea_travel_danger = medium_sea_danger_reduction
+	}
+	
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	
+	ai_will_do = { value = 0 }
+}
+
+tradition_lobster_fishing = {
+	category = regional
+
+	layers = {
+		0 = diplo
+		1 = mena
+		4 = ship.dds
+	}
+
+	# always was always will be
+	# is_shown = {
+	# 	OR = {
+	# 		has_cultural_pillar = heritage_arnhem
+	# 		has_cultural_pillar = heritage_gulf
+	# 		has_cultural_pillar = heritage_fitzmaurice
+	# 		has_cultural_pillar = heritage_pama
+	# 		has_cultural_pillar = heritage_worrora
+	# 		has_cultural_pillar = heritage_tiwi
+	# 		has_cultural_pillar = heritage_yamatji
+	# 		has_cultural_pillar = heritage_yolngu
+	# 	}
+	# }
+	
+	parameters = {
+		unlock_lobster_county = yes
+		#unlock_pearl_domicile = yes
+		coastal_holdings_give_defensive_bonus = yes
+	}
+	
+	character_modifier = {
+		health = 0.1
+		prowess = 1
+		sea_travel_danger = medium_sea_danger_reduction
+		coastal_sea_travel_danger = medium_sea_danger_reduction
+	}
+	
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	
+	ai_will_do = { value = 0 }
+}
+
+
+tradition_wagyu_breeding = {
+	category = realm
+
+	layers = {
+		0 = steward
+		1 = indian
+		4 = sheep.dds
+	}
+	
+	is_shown = {
+		# DLC check.
+		has_ep3_dlc_trigger = yes
+		OR = {
+			AND = {
+				exists = culture_head
+				culture_head.house = { has_house_modifier = wagyu_domicile_house_modifier }	
+			}
+			# any_sub_realm_county = {
+			# 	culture = root
+			# 	any_neighboring_county = {
+			# 		culture = {
+			# 			has_cultural_tradition = tradition_wagyu_breeding
+			# 		}
+			# 	}
+			# }
+		}
+	}
+
+	can_pick = {
+		OR = {
+			custom_tooltip = {
+				text = culture_head_has_wagyu_house_modifier
+				exists = culture_head
+				culture_head.house = { has_house_modifier = wagyu_domicile_house_modifier }
+			}
+			any_parent_culture_or_above = {
+				has_cultural_tradition = tradition_wagyu_breeding
+			}
+		}
+	}
+	
+	parameters = {
+		unlock_wagyu_county = yes
+		unlock_wagyu_domicile = yes
+		pastures_building_bonuses = yes
+		hard_working_traits_more_valued = yes
+	}
+	character_modifier = {
+		monthly_stewardship_lifestyle_xp_gain_mult = 0.2
+		supply_duration = 1
+		movement_speed = 0.1
+	}
+	
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+
+}
+
+
+tradition_RICE_expert_apiculture = {
+	category = societal
+
+	layers = {
+		0 = steward
+		1 = western
+		4 = RICE_honey.dds
+	}
+
+	is_shown = {
+		always = yes
+	}
+
+	# can_pick = {
+	# 	custom_tooltip = {
+	# 		text = culture_not_in_arctic
+	# 		any_culture_county = {
+	# 			count >= 4
+	# 			any_county_province = {
+	# 				NOT = {
+	# 					geographical_region = world_arctic
+	# 				}
+	# 			}
+	# 		}
+	# 	}
+	# }
+	
+	parameters = {
+		unlock_rice_bee_product_decision = yes
+		unlock_rice_bee_tribute_decision = yes
+		unlock_apiary_county = yes
+		unlock_apiary_domicile = yes
+	}
+
+	character_modifier = {
+		negate_health_penalty_add = 0.05
+		monthly_stewardship_lifestyle_xp_gain_mult = 0.05
+	}	
+
+	county_modifier = {
+		#development_growth_factor = 0.1
+		tax_mult = 0.05
+	}
+	
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+
+			if = {
+				limit = {
+					NOT = {
+						any_culture_county = {
+							count >= 10
+							any_county_province = {
+								OR = {
+									has_building_or_higher = logging_camps_01
+									has_building_or_higher = pastures_01
+									has_building_or_higher = orchards_01
+								}
+							}
+						}
+					}
+				}
+				add = {
+					value = tradition_unfulfilled_criteria_penalty
+					desc = apiculture_buildings_percentage_desc
+				}
+			}
+			#if = {
+			#	limit = {
+			#		NOR = {
+			#			culture_pillar:ethos_communal = { is_in_list = traits }
+			#			culture_pillar:ethos_bureaucratic = { is_in_list = traits }
+			#			culture_pillar:ethos_stoic = { is_in_list = traits }
+			#		}
+			#	}
+			#	add = {
+			#		value = tradition_incompatible_ethos_penalty
+			#		desc = not_communal_bureaucratic_or_stoic_desc
+			#	}
+			#}
+			
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	
+	ai_will_do = {
+		value = 100
+		if = {
+			limit = { # AI should avoid stacking traditions for courtly court positions
+				culture_tradition:tradition_music_theory = { is_in_list = traits }
+			}
+			multiply = 0.75
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_culture_county = {
+						count >= 10
+						any_county_province = {
+							OR = {
+								has_building_or_higher = logging_camps_01
+								has_building_or_higher = pastures_01
+								has_building_or_higher = orchards_01
+							}
+						}
+					}
+				}
+			}
+			multiply = 0 #Make it so AI does not pick this if they can't build buildings relevant to honey-making
+		}
+	}
+}
+
+
+
+tradition_RICE_whalers = {
+	category = societal
+
+	layers = {
+		0 = learning
+		1 = western
+		4 = RICE_whale.dds
+	}
+
+	# is_shown = {
+	# 	custom_description = {
+	# 		text = culture_on_coast_desc
+	# 		any_culture_county = {
+	# 			any_county_province = {
+	# 				is_coastal = yes
+	# 			}
+	# 		}
+	# 	}
+	# }
+
+	can_pick = {
+		culture_not_pacifistic_trigger = yes
+		custom_tooltip = {
+			text = cannot_have_tradition_vegetarianism
+			NOT = { culture_tradition:tradition_vegetarianism = { is_in_list = traits } }
+		}
+		NOT = { has_cultural_tradition = tradition_RICE_master_whalers }
+	}
+
+	character_modifier = {
+		embarkation_cost_mult = -0.1
+		coastal_advantage = 2
+		sea_travel_danger = low_sea_danger_reduction
+	}
+
+	parameters = {
+		unlock_rice_whaling = yes
+	}
+	
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+			if = {
+				limit = {
+					NOR = {
+						culture_pillar:ethos_stoic = { is_in_list = traits }
+						culture_pillar:ethos_communal = { is_in_list = traits }
+					}
+				}
+				add = {
+					value = tradition_incompatible_ethos_penalty
+					desc = not_stoic_or_communal_desc
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						any_culture_county = {
+							percent >= 0.7
+							any_county_province = {
+								is_coastal = yes
+							}
+						}
+					}
+				}
+				add = {
+					value = tradition_unfulfilled_criteria_penalty
+					desc = high_coastal_percentage_desc
+				}
+			}
+			
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+
+	ai_will_do = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					scope:character = {
+						any_sub_realm_county = {
+							percent >= 0.3
+							any_county_province = {
+								is_coastal = yes
+							}
+						}
+					}
+				}
+			}
+			multiply = 0
+		}
+		if = {
+			limit = {
+				scope:character = {
+					any_sub_realm_county = {
+						percent >= 0.7
+						any_county_province = {
+							is_coastal = yes
+						}
+					}
+				}
+			}
+			multiply = 2
+		}
+	}
+}
+
+tradition_RICE_master_whalers = {
+	category = societal
+
+	layers = {
+		0 = diplo
+		1 = western
+		4 = RICE_whale.dds
+	}
+
+	is_shown = {
+		any_parent_culture = {
+			has_cultural_tradition = tradition_RICE_master_whalers
+		}
+	}
+
+	can_pick = {
+		any_parent_culture = {
+			has_cultural_tradition = tradition_RICE_master_whalers
+		}
+		culture_not_pacifistic_trigger = yes
+		custom_tooltip = {
+			text = cannot_have_tradition_vegetarianism
+			NOT = { culture_tradition:tradition_vegetarianism = { is_in_list = traits } }
+		}
+		NOT = { has_cultural_tradition = tradition_RICE_whalers }
+	}
+
+	character_modifier = {
+		monthly_stewardship_lifestyle_xp_gain_mult = 0.03
+		diplomatic_range_mult = 0.25
+		embarkation_cost_mult = -0.2
+		coastal_advantage = 4
+		sea_travel_danger = medium_sea_danger_reduction
+	}
+
+	parameters = {
+		unlock_rice_better_whaling = yes
+		unlock_rice_whaling_stations = yes
+	}
+	
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+			if = {
+				limit = {
+					NOR = {
+						culture_pillar:ethos_stoic = { is_in_list = traits }
+						culture_pillar:ethos_communal = { is_in_list = traits }
+					}
+				}
+				add = {
+					value = tradition_incompatible_ethos_penalty
+					desc = not_stoic_or_communal_desc
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						any_culture_county = {
+							percent >= 0.7
+							any_county_province = {
+								is_coastal = yes
+							}
+						}
+					}
+				}
+				add = {
+					value = tradition_unfulfilled_criteria_penalty
+					desc = high_coastal_percentage_desc
+				}
+			}
+			
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+
+	ai_will_do = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					scope:character = {
+						any_sub_realm_county = {
+							percent >= 0.3
+							any_county_province = {
+								is_coastal = yes
+							}
+						}
+					}
+				}
+			}
+			multiply = 0
+		}
+		if = {
+			limit = {
+				scope:character = {
+					any_sub_realm_county = {
+						percent >= 0.7
+						any_county_province = {
+							is_coastal = yes
+						}
+					}
+				}
+			}
+			multiply = 2
+		}
+	}
+}
+
+tradition_armed_constabulary = {
+	category = regional
+
+	layers = {
+		0 = martial
+		1 = western
+		4 = armed_constabulary.dds
+	}
+
+	#Replaces Highland Warriors
+	is_shown = {
+		has_cultural_pillar = heritage_pakeha
+		NOT = { has_cultural_tradition = tradition_highland_warriors }
+	}
+	can_pick = {
+		has_cultural_pillar = heritage_pakeha
+		custom_description = {
+			text = culture_in_hills_desc
+			any_culture_county = {
+				county_has_province_with_terrain = {
+					terrain = hills
+				}
+			}
+		}
+	}
+	
+	parameters = {
+		unlock_maa_armed_constabulary = yes
+		hill_farms_building_bonuses = yes
+
+		rough_terrain_expert_trait_more_common = yes
+		hill_trait_bonuses = yes
+		can_recruit_hill_specialist = yes
+	}
+	character_modifier = {
+		hills_travel_danger = hills_medium_danger_reduction
+		forest_travel_danger = forest_medium_danger_reduction
+	}
+	province_modifier = {
+		hills_levy_size = 0.1
+		hills_supply_limit_mult = 0.25
+	}
+
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+			if = {
+				limit = {
+					NOR = {
+						culture_pillar:ethos_communal = { is_in_list = traits }
+						culture_pillar:ethos_egalitarian = { is_in_list = traits }
+					}
+				}
+				add = {
+					value = tradition_incompatible_ethos_penalty
+					desc = not_communal_or_egalitarian_desc
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						any_culture_county = {
+							percent >= 0.3
+							county_has_province_with_terrain = {
+								terrain = hills
+							}
+						}
+					}
+				}
+				add = {
+					value = tradition_unfulfilled_criteria_penalty
+					desc = hill_percentage_desc
+				}
+			}
+
+			if = {
+				limit = {
+					culture_tradition_reduction_trigger = { TRADITION = tradition_upland_skirmishing }
+				}
+				multiply = {
+					value = 0.5
+					desc = inspired_by_culture_desc
+				}
+			}
+			
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	
+	ai_will_do = {
+		value = 400
+		if = {
+			limit = {
+				NOT = {
+					scope:character = {
+						any_sub_realm_county = {
+							culture = scope:character.culture
+							county_has_province_with_terrain = {
+								terrain = hills
+							}
+						}
+					}
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+
+tradition_cosmopolitan_elitism = {
+	category = realm
+
+	layers = {
+		0 = steward
+		1 = indian
+		4 = city.dds
+	}
+
+	can_pick = {
+		custom_tooltip = {
+			any_culture_county = {
+				any_county_province = {
+					OR = {
+						 has_building_or_higher = castle_04
+						 has_building_or_higher = city_04
+						 has_building_or_higher = temple_04
+					}
+				}
+			}
+			text = has_city_holding
+		}
+	}
+
+	parameters = {
+		architect_trait_prestige = yes
+		poorly_educated_leaders_distrusted = yes
+		can_form_republic = yes
+		wants_to_learn_liege_language = yes
+		#can_form_republic = yes
+	}
+	culture_modifier = {
+		cultural_acceptance_gain_mult = -0.25
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.1
+	}
+
+	character_modifier = {
+		cultural_head_fascination_mult = 0.1
+		general_opinion = -5
+	}
+
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+			# Ethos requirements.
+			if = {
+				limit = {
+					NOR = {
+						culture_pillar:ethos_bureaucratic = { is_in_list = traits }
+						culture_pillar:ethos_courtly = { is_in_list = traits }
+						culture_pillar:ethos_egalitarian = { is_in_list = traits }
+					}
+				}
+				add = {
+					value = tradition_incompatible_ethos_penalty
+					desc = not_bureaucratic_courtly_or_egalitarian_desc
+				}
+			}
+			# Requires communal government innovation.
+			if = {
+				limit = {
+					NOT = { has_innovation = innovation_development_02 }
+				}
+				add = {
+					value = tradition_unfulfilled_criteria_penalty
+					desc = lacks_development_02_innovation_desc
+				}
+			}
+
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+
+	ai_will_do = {
+		value = 50
+		add = {
+			value = scope:character.ai_sociability
+			divide = 2
+		}
+	}
+}
+
+tradition_defiant_ambushers = {
+	category = regional
+
+	layers = {
+		0 = martial
+		1 = asian
+		4 = jungle.dds
+	}
+
+	is_shown = {
+		has_cultural_pillar = heritage_maori
+	}
+	
+	can_pick = {
+		# Mutually exclusive with other Horse Archer MaA
+		NOR = {
+			culture_tradition:tradition_horse_lords = { is_in_list = traits }
+			culture_tradition:tradition_devoted_horsemanship = { is_in_list = traits }
+			culture_tradition:tradition_tgp_imperial_peace = { is_in_list = traits }
+			culture_tradition:tradition_tgp_bushido = { is_in_list = traits }
+		}
+	}
+
+	parameters = {
+		unlock_maa_all_black_order = yes
+		harder_to_convert_county_culture = yes
+		county_peasant_and_populist_factions_more_common = yes
+	}
+
+	character_modifier = {
+		movement_speed_land_raiding = 0.2
+		raid_speed = 0.1
+		levy_reinforcement_rate_even_if_baron = 0.1
+	}
+	
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_double_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+			if = {
+				limit = {
+					NOR = {
+						culture_pillar:ethos_courtly = { is_in_list = traits }
+						culture_pillar:ethos_communal = { is_in_list = traits }
+						culture_pillar:ethos_spiritual = { is_in_list = traits }
+					}
+				}
+				add = {
+					value = tradition_incompatible_ethos_penalty
+					desc = not_courtly_communal_or_spiritual_desc
+				}
+			}
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	
+	ai_will_do = {
+		value = 50
+		if = {
+			# Only Courtly cultures should pick this
+			limit = { NOT = { culture_pillar:ethos_courtly = { is_in_list = traits } } }
+			multiply = 0
+		}
+		if = {
+		 	# AI should avoid stacking traditions for courtly court positions
+			limit = { culture_tradition:tradition_music_theory = { is_in_list = traits } }
+			multiply = 0.25
+		}
+	}
+}

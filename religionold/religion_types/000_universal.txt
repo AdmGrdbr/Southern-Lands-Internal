@@ -1,0 +1,285 @@
+﻿universal_religion = {
+	family = rf_abrahamic
+	graphical_faith = "islamic_gfx"
+	piety_icon_group = eastern
+	doctrine_background_icon = core_tenet_banner_islam.dds
+	#STANDARD DOCTRINES:
+
+	#Abrahamic hostiliy group
+	doctrine = abrahamic_hostility_doctrine
+
+	doctrine = doctrine_polytheist
+	doctrine = doctrine_monogamy
+	doctrine = doctrine_gender_equal
+	doctrine = doctrine_consanguinity_cousins
+	doctrine = doctrine_divorce_approval
+	doctrine = doctrine_bastardry_legitimization
+	doctrine = doctrine_homosexuality_shunned
+	doctrine = doctrine_adultery_men_shunned
+	doctrine = doctrine_adultery_women_shunned
+	doctrine = doctrine_kinslaying_any_dynasty_member_crime
+	doctrine = doctrine_deviancy_shunned
+	doctrine = doctrine_witchcraft_shunned
+	doctrine = doctrine_pluralism_pluralistic
+	doctrine = doctrine_theocracy_lay_clergy
+	doctrine = doctrine_clerical_function_alms_and_pacification
+	doctrine = doctrine_clerical_gender_either
+	doctrine = doctrine_clerical_marriage_allowed
+	doctrine = doctrine_clerical_succession_temporal_fixed_appointment
+	doctrine = doctrine_temporal_head
+	doctrine = doctrine_pilgrimage_encouraged
+	doctrine = doctrine_funeral_stoic
+	#Coronation tradition
+	doctrine = doctrine_anointment_permitted
+	
+	doctrine = doctrine_building_temple_other # ???
+	
+	traits = {
+		virtues = { patient compassionate just }
+		sins = { impatient callous arbitrary }
+	}
+
+	custom_faith_icons = {
+		custom_faith_1 custom_faith_2 custom_faith_3 custom_faith_4 custom_faith_5 custom_faith_6 custom_faith_7 custom_faith_8 custom_faith_9 custom_faith_10 dualism_custom_1 zoroastrian_custom_1 zoroastrian_custom_2 buddhism_custom_1 buddhism_custom_2 buddhism_custom_3 buddhism_custom_4 taoism_custom_1 yazidi_custom_1 sunni_custom_2 sunni_custom_3 sunni_custom_4 muhakkima_1 muhakkima_2 muhakkima_4 muhakkima_5 muhakkima_6 judaism_custom_1 custom_faith_fp1_fenrir custom_faith_fp1_irminsul custom_faith_fp1_jormungandr custom_faith_fp1_odins_ravens custom_faith_fp1_runestone_moon custom_faith_fp1_thors_hammer custom_faith_fp1_valknut custom_faith_fp1_yggdrasil custom_faith_boromian_circles custom_faith_lotus custom_faith_aum_tibetan custom_faith_pentagram custom_faith_pentagram_inverted custom_faith_burning_bush custom_faith_allah custom_faith_gankyil custom_faith_eye_of_providence custom_faith_dove custom_faith_ichthys custom_faith_lamb custom_faith_black_sheep custom_faith_ankh custom_faith_chi_rho custom_faith_hamsa custom_faith_cool_s
+	}
+	
+	holy_order_names = {
+		{ name = "holy_order_universal_order"}
+	}
+	holy_order_maa = { warrior_monks }
+
+	localization = {
+		#HighGodName
+		HighGodName = universal_high_god_name
+		HighGodName2 = universal_high_god_name
+		HighGodName3 = universal_high_god_name
+		
+		HighGodNamePossessive = universal_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_HE
+		HighGodHerselfHimself = CHARACTER_HIMSELF
+		HighGodHerHis = CHARACTER_HERHIS_HIS
+		HighGodNameAlternate = universal_high_god_name
+		HighGodNameAlternatePossessive = universal_high_god_name_possessive
+
+		#Creator
+		CreatorName = universal_creator_god_name
+		CreatorNamePossessive = universal_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_HE
+		CreatorHerHis = CHARACTER_HERHIS_HIS
+		CreatorHerHim = CHARACTER_HERHIM_HIM
+
+		#HealthGod
+		HealthGodName = universal_health_god_name
+		HealthGodNamePossessive = universal_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_SHE
+		HealthGodHerHis = CHARACTER_HERHIS_HER
+		HealthGodHerHim = CHARACTER_HERHIM_HER
+
+		#FertilityGod
+		FertilityGodName = universal_fertility_god_name
+		FertilityGodNamePossessive = universal_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_HE
+		FertilityGodHerHis = CHARACTER_HERHIS_HIS
+		FertilityGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WealthGod
+		WealthGodName = universal_wealth_god_name
+		WealthGodNamePossessive = universal_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_HE
+		WealthGodHerHis = CHARACTER_HERHIS_HIS
+		WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#HouseholdGod
+		HouseholdGodName = universal_household_god_name
+		HouseholdGodNamePossessive = universal_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_HE
+		HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+		HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FateGod
+		FateGodName = universal_fate_god_name
+		FateGodNamePossessive = universal_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_HE
+		FateGodHerHis = CHARACTER_HERHIS_HIS
+		FateGodHerHim = CHARACTER_HERHIM_HIM
+
+		#KnowledgeGod
+		KnowledgeGodName = universal_knowledge_god_name
+		KnowledgeGodNamePossessive = universal_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WarGod
+		WarGodName = universal_war_god_name
+		WarGodNamePossessive = universal_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_HE
+		WarGodHerHis = CHARACTER_HERHIS_HIS
+		WarGodHerHim = CHARACTER_HERHIM_HIM
+
+		#TricksterGod
+		TricksterGodName = universal_trickster_god_name
+		TricksterGodNamePossessive = universal_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_HE
+		TricksterGodHerHis = CHARACTER_HERHIS_HIS
+		TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+		#NightGod
+		NightGodName = universal_night_god_name
+		NightGodNamePossessive = universal_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_HE
+		NightGodHerHis = CHARACTER_HERHIS_HIS
+		NightGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WaterGod
+		WaterGodName = universal_water_god_name
+		WaterGodNamePossessive = universal_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_HE
+		WaterGodHerHis = CHARACTER_HERHIS_HIS
+		WaterGodHerHim = CHARACTER_HERHIM_HIM
+
+
+		PantheonTerm = religion_manifestations_of_god
+		PantheonTerm2 = religion_manifestations_of_god
+		PantheonTerm3 = religion_manifestations_of_god
+		PantheonTermHasHave = pantheon_term_have
+		GoodGodNames = {
+			universal_high_god_name
+		}
+		DevilName = universal_devil_name
+		DevilNamePossessive = universal_devil_name_possessive
+		DevilSheHe = CHARACTER_SHEHE_IT
+		DevilHerHis = CHARACTER_HERHIS_ITS
+		DevilHerselfHimself = CHARACTER_ITSELF
+		EvilGodNames = {
+			universal_devil_name
+		}
+		HouseOfWorship = universal_house_of_worship
+		HouseOfWorship2 = universal_house_of_worship
+		HouseOfWorship3 = universal_house_of_worship
+		HouseOfWorshipPlural = universal_house_of_worship_plural
+		ReligiousSymbol = universal_religious_symbol
+		ReligiousSymbol2 = universal_religious_symbol
+		ReligiousSymbol3 = universal_religious_symbol
+		ReligiousText = universal_religious_text
+		ReligiousText2 = universal_religious_text
+		ReligiousText3 = universal_religious_text
+		ReligiousHeadName = universal_religious_head_title
+		ReligiousHeadTitleName = universal_religious_head_title_name
+		DevoteeMale = universal_devotee
+		DevoteeMalePlural = universal_devotee_plural
+		DevoteeFemale = universal_devotee
+		DevoteeFemalePlural = universal_devotee_plural
+		DevoteeNeuter = universal_devotee
+		DevoteeNeuterPlural = universal_devotee_plural
+		PriestMale = universal_priest
+		PriestMalePlural = universal_priest_plural
+		PriestFemale = universal_priest
+		PriestFemalePlural = universal_priest_plural
+		PriestNeuter = universal_priest
+		PriestNeuterPlural = universal_priest_plural
+		AltPriestTermPlural = paganism_priest_plural
+		BishopMale = universal_bishop
+		BishopMalePlural = universal_bishop_plural
+		BishopFemale = universal_bishop
+		BishopFemalePlural = universal_bishop_plural
+		BishopNeuter = universal_bishop
+		BishopNeuterPlural = universal_bishop_plural
+		DivineRealm = universal_divine_realm
+		DivineRealm2 = universal_divine_realm
+		DivineRealm3 = universal_divine_realm
+		PositiveAfterLife = universal_divine_realm
+		PositiveAfterLife2 = universal_divine_realm
+		PositiveAfterLife3 = universal_divine_realm
+		NegativeAfterLife = universal_death_deity_name
+		NegativeAfterLife2 = universal_death_deity_name
+		NegativeAfterLife3 = universal_death_deity_name
+		DeathDeityName = universal_death_deity_name
+		DeathDeityNamePossessive = universal_death_deity_name_possessive
+		DeathDeitySheHe = CHARACTER_SHEHE_HE
+		DeathDeityHerHis = CHARACTER_HERHIS_HIS
+		DeathDeityHerHim = CHARACTER_HERHIM_HIM
+		WitchGodName = universal_devil_name
+		WitchGodNamePossessive = universal_death_deity_name_possessive
+		WitchGodHerHis = CHARACTER_HERHIS_ITS
+		WitchGodSheHe = CHARACTER_SHEHE_IT
+		WitchGodHerHim = CHARACTER_HERHIM_IT
+		WitchGodMistressMaster = witch_spirit
+		WitchGodMotherFather = witch_source
+
+
+		GHWName = ghw_great_holy_war
+		GHWNamePlural = ghw_great_holy_wars
+	}
+
+	faiths = {
+		bahai = {
+			color = { 198 59 136 }
+
+			holy_site = north_sydney
+			holy_site = perth
+			holy_site = melbourne
+			holy_site = bowral
+			holy_site = hobart
+			#holy_site = samoa
+
+			# Special Tolerance
+			doctrine = special_doctrine_progressive_revelation
+
+			icon = bahai
+			
+			doctrine = tenet_communion
+			doctrine = tenet_pacifism
+			doctrine = tenet_inter_faith_services
+			doctrine = ifs_override_doctrine # necessary for IFS to function properly
+
+			holy_order_names = {
+				{ name = "holy_order_bahai" }
+			}
+		}
+		
+		masonic = {
+			color = { 167 242 242 }
+			icon = masonic
+			religious_head = d_freemason_grand_lodge
+			
+			holy_site = brisbane
+			holy_site = sydney
+			holy_site = melbourne
+			holy_site = adelaide
+			holy_site = charters_towers
+
+			doctrine = tenet_sacred_shadows
+			doctrine = tenet_esotericism
+			doctrine = tenet_religious_legal_pronouncements
+			
+			# Special Tolerance
+			doctrine = special_doctrine_progressive_revelation
+
+
+			holy_order_names = {
+				{ name = "holy_order_knights_masonic" }
+				{ name = "holy_order_knights_templar" }
+			}
+		}
+		
+		buffalo = {
+			color = { 0 0 102 }
+			icon = buffalo
+			
+			holy_site = adelaide
+			holy_site = sydney
+			holy_site = canberra
+			holy_site = melbourne
+			holy_site = brisbane
+
+			# Special Tolerance
+			doctrine = special_doctrine_progressive_revelation
+
+			doctrine = tenet_charity_work
+			doctrine = tenet_commonwealth_syncretism
+			doctrine = tenet_sacred_shadows
+			
+		}
+	}
+}

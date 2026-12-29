@@ -1,0 +1,3913 @@
+﻿##### e_riverina #####
+	#k_central_murray
+		##d_campaspe
+			###c_echuca
+
+			1148 = {		# b_echuca
+				culture = goldfielder
+				rite = kellyan
+				holding = castle_holding
+			}
+			1159 = {		# b_runnymede
+				culture = goldfielder
+				rite = kellyan
+				holding = none
+			}
+			1161 = {		# b_kyabram
+				culture = goldfielder
+				rite = kellyan
+				holding = none
+			}
+			1162 = {		# b_tongala
+				culture = yarra
+				rite = battler
+				holding = none
+			}
+			1165 = {		# b_undera
+				culture = goldfielder
+				rite = kellyan
+				holding = none
+			}
+
+			###c_elmore
+
+			1154 = {		# b_tang_tang
+				culture = goldfielder
+				rite = labourer
+				holding = none
+			}
+			1155 = {		# b_forsyth_road
+				culture = goldfielder
+				rite = labourer
+				holding = none
+			}
+			1156 = {		# b_elmore
+				culture = goldfielder
+				rite = labourer
+				holding = castle_holding
+			}
+
+			###c_rushworth
+
+			772 = {		# b_heathcote_graytown_park
+				culture = yarra
+				rite = battler
+				holding = none
+			}
+			1160 = {		# b_rushworth
+				culture = yarra
+				rite = battler
+				holding = castle_holding
+			}
+			1163 = {		# b_murchison
+				culture = yarra
+				rite = battler
+				holding = none
+			}
+
+			###c_west_echuca
+
+			1149 = {		# b_west_echuca
+				culture = murrayan
+				rite = battler
+				holding = castle_holding
+			}
+			1151 = {		# b_baillieu
+				culture = murrayan
+				rite = battler
+				holding = none
+			}
+			1152 = {		# b_gunbower
+				culture = murrayan
+				rite = battler
+				holding = none
+			}
+			1153 = {		# b_terrick_terrick
+				culture = murrayan
+				rite = battler
+				holding = none
+			}
+			1157 = {		# b_rochester
+				culture = murrayan
+				rite = battler
+				holding = none
+			}
+
+		##d_mitchell
+			###c_broadford
+
+			222 = {		# b_wandong
+				culture = yarra
+				rite = battler
+				holding = none
+			}
+			767 = {		# b_kilmore
+				culture = yarra
+				rite = battler
+				holding = none
+			}
+			768 = {		# b_broadford
+				culture = yarra
+				rite = battler
+				holding = castle_holding
+			}
+
+			###c_heathcote
+
+			773 = {		# b_costerfield
+				culture = goldfielder
+				rite = labourer
+				holding = none
+			}
+			774 = {		# b_heathcote
+				culture = goldfielder
+				rite = labourer
+				holding = castle_holding
+			}
+			1158 = {		# b_crosbie
+				culture = goldfielder
+				rite = labourer
+				holding = none
+			}
+
+			###c_kyneton
+
+			765 = {		# b_lancefield
+				culture = goldfielder
+				rite = labourer
+				holding = none
+			}
+			766 = {		# b_mollison_creek
+				culture = goldfielder
+				rite = labourer
+				holding = none
+			}
+			775 = {		# b_mia_mia
+				culture = goldfielder
+				rite = labourer
+				holding = none
+			}
+			776 = {		# b_kyneton
+				culture = goldfielder
+				rite = labourer
+				holding = castle_holding
+			}
+
+			###c_seymour
+
+			769 = {		# b_seymour
+				culture = yarra
+				rite = battler
+				holding = castle_holding
+			}
+			770 = {		# b_northwood
+				culture = yarra
+				rite = battler
+				holding = none
+			}
+			771 = {		# b_puckapunyal
+				culture = yarra
+				rite = battler
+				holding = none
+			}
+
+		##d_moira
+			###c_barmah
+
+			1190 = {		# b_barmah
+				culture = murrayan
+				rite = kellyan
+				holding = tribal_holding
+			}
+			1195 = {		# b_bearii
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1196 = {		# b_waaia
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1197 = {		# b_barmah_park
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+
+			###c_benalla
+
+			1171 = {		# b_benalla
+				culture = yarra
+				rite = kellyan
+				holding = castle_holding
+			}
+			1172 = {		# b_reef_hills
+				culture = yarra
+				rite = kellyan
+				holding = none
+			}
+			1174 = {		# b_mollyullah
+				culture = yarra
+				rite = kellyan
+				holding = none
+			}
+			1178 = {		# b_moira
+				culture = yarra
+				rite = kellyan
+				holding = none
+			}
+
+			###c_cobram
+
+			1187 = {		# b_cobram
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1188 = {		# b_pendle
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1191 = {		# b_cobram
+				culture = murrayan
+				rite = kellyan
+				holding = castle_holding
+			}
+			1192 = {		# b_katamatite
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+
+			###c_shepparton
+
+			1126 = {		# b_shepparton
+				culture = yarra
+				rite = labourer
+				holding = castle_holding
+			}
+			1173 = {		# b_caniambo
+				culture = yarra
+				rite = labourer
+				holding = none
+			}
+			1185 = {		# b_mount_major
+				culture = yarra
+				rite = labourer
+				holding = none
+			}
+			1186 = {		# b_wunghnu
+				culture = yarra
+				rite = labourer
+				holding = none
+			}
+			1189 = {		# b_nathalia
+				culture = yarra
+				rite = labourer
+				holding = none
+			}
+
+			###c_wilby
+
+			1193 = {		# b_wilby
+				culture = murrayan
+				rite = kellyan
+				holding = castle_holding
+			}
+			1194 = {		# b_yarrawonga
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+
+		##d_rodney
+			###c_euroa
+
+			282 = {		# b_strathbogie
+				culture = yarra
+				rite = kellyan
+				holding = none
+			}
+			1169 = {		# b_euroa
+				culture = yarra
+				rite = kellyan
+				holding = castle_holding
+			}
+			1170 = {		# b_violet_town
+				culture = yarra
+				rite = kellyan
+				holding = none
+			}
+
+			###c_mooroopna
+
+			1127 = {		# b_mooroopna
+				culture = yarra
+				rite = battler
+				holding = castle_holding
+			}
+			1128 = {		# b_kialla
+				culture = yarra
+				rite = battler
+				holding = none
+			}
+			1164 = {		# b_tatura
+				culture = yarra
+				rite = battler
+				holding = none
+			}
+			1167 = {		# b_seven_creeks
+				culture = yarra
+				rite = battler
+				holding = none
+			}
+
+			###c_nagambie
+
+			281 = {		# b_switzerland_range
+				culture = yarra
+				rite = battler
+				holding = none
+			}
+			1166 = {		# b_nagambie
+				culture = yarra
+				rite = battler
+				holding = castle_holding
+			}
+			1168 = {		# b_longwood
+				culture = yarra
+				rite = battler
+				holding = none
+			}
+
+	#k_floodlands
+		##d_edward_river
+			###c_conargo
+
+			1714 = {		# b_conargo
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1716 = {		# b_warriston
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_deniliquin
+
+			1681 = {		# b_mathoura
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1697 = {		# b_deniliquin
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1698 = {		# b_deniboota
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1699 = {		# b_wakool_river
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1718 = {		# b_edward_river
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_jawbone
+
+			1727 = {		# b_niemur
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1728 = {		# b_jawbone
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1729 = {		# b_inverness
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_lockinvah
+
+			1717 = {		# b_pretty_pine
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1731 = {		# b_lockinvah
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+
+			###c_warragoon
+
+			1678 = {		# b_lower_river_floodplains
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1679 = {		# b_toupa
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1680 = {		# b_gulpa
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1713 = {		# b_tuppal
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1715 = {		# b_stansfield
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+		##d_murray_river
+			###c_barham
+
+			1685 = {		# b_koondrook_forest
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1686 = {		# b_barham
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1687 = {		# b_campbells_island_forest
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1695 = {		# b_rathbone
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_mallan
+
+			1722 = {		# b_southern_branch
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1723 = {		# b_cunningyeuk
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1725 = {		# b_mallan
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			1726 = {		# b_buccaneit
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_moama
+
+			1150 = {		# b_moama
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1682 = {		# b_moira_lake
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1683 = {		# b_perricoota
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1684 = {		# b_perricoota_forest
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1694 = {		# b_womboota
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1696 = {		# b_caldwell
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_murray_downs
+
+			1688 = {		# b_bullockhide
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1689 = {		# b_murra
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1690 = {		# b_murray_downs
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1691 = {		# b_tally_lake
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_wakool
+
+			1719 = {		# b_wakool
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1720 = {		# b_green_hill
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1721 = {		# b_northern_branch
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+		##d_murrumbidgee
+			###c_bullewah
+
+			1769 = {		# b_bullewah
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = castle_holding
+			}
+			1770 = {		# b_gum_creek
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+			1772 = {		# b_pooginook
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+
+			###c_darlington_point
+
+			1773 = {		# b_eunanbrennan
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+			1774 = {		# b_coleambally
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+			1775 = {		# b_muddy_creek
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+			1776 = {		# b_darlington_point
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = castle_holding
+			}
+
+			###c_oolambeyan
+
+			1762 = {		# b_abercrombie_swamps
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1764 = {		# b_hay_south
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1766 = {		# b_oolambeyan
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_wanganellah
+
+			1763 = {		# b_carroanboon
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1765 = {		# b_eurolie
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1767 = {		# b_wanganella
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+
+			###c_yanco
+
+			1737 = {		# b_newell_highway
+				culture = murrumbidgeean
+				rite = striker
+				holding = none
+			}
+			1738 = {		# b_yanco_creek
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1768 = {		# b_yanco
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1771 = {		# b_kidman
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+		##d_wakool
+			###c_moulamein
+
+			1753 = {		# b_kyalite
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1756 = {		# b_abercrombie
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1757 = {		# b_moulamein
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+
+			###c_toogimbie
+
+			1759 = {		# b_everslee
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1760 = {		# b_box
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1761 = {		# b_toogimbie
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+
+			###c_tooleybuc
+
+			1692 = {		# b_koraleigh
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1693 = {		# b_tooleybuc
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			1724 = {		# b_yueloga
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_weimby
+
+			1750 = {		# b_weimby
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			1751 = {		# b_wee_wee
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1752 = {		# b_yanga_lake
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_yanga
+
+			1754 = {		# b_yanga_reserve
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			1755 = {		# b_yanga_park
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1758 = {		# b_warwaegae
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+	#k_sunraysia
+		##d_mallee
+			###c_arumpo
+
+			2492 = {		# b_wamberra
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2493 = {		# b_arumpo
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			2495 = {		# b_tapalin
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_euston
+
+			2467 = {		# b_murray_bend
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2468 = {		# b_euston
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			2469 = {		# b_north_euston
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2477 = {		# b_east_mallee
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_kemendok
+
+			2465 = {		# b_kemendok
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			2466 = {		# b_dispersion
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2476 = {		# b_mallee
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_monak
+
+			2463 = {		# b_monak
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			2464 = {		# b_paringi
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2478 = {		# b_mallee_cliffs
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+		##d_mildura
+			###c_kattyong
+
+			1051 = {		# b_mount_crozier
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1062 = {		# b_kattyong
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+
+			###c_mildura
+
+			1056 = {		# b_mildura
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = city_holding
+			}
+			1057 = {		# b_merbein
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1058 = {		# b_red_cliffs
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1064 = {		# b_sunset_floodplains
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1065 = {		# b_kulkyne
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_sunset_hills
+
+			1049 = {		# b_saltbush
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1050 = {		# b_sunset_hills
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1060 = {		# b_carwarp
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1061 = {		# b_rocket_lake
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_wemen
+
+			1063 = {		# b_wymlet
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1066 = {		# b_hattah
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1067 = {		# b_wemen
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1068 = {		# b_heaslip
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_yarrara
+
+			1053 = {		# b_yarrara
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1055 = {		# b_old_mail
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+		##d_wentworth
+			###c_darling_river
+
+			2485 = {		# b_ellerslie_west
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2486 = {		# b_high_darling
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			2487 = {		# b_court_nareen
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_pomona
+
+			2460 = {		# b_pomona
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			2481 = {		# b_silver_city_highway
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2482 = {		# b_mudman
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2483 = {		# b_nearie
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_pooncarrie
+
+			2489 = {		# b_pooncarie
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			2490 = {		# b_tarcoola
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2494 = {		# b_garnpung
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_wentworth
+
+			2461 = {		# b_wentworth
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			2462 = {		# b_buronga
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2479 = {		# b_gol_gol
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2480 = {		# b_balcatherine
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2491 = {		# b_burtundy
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+	#k_murrumbidgee_lachlan
+		##d_balranald
+			###c_balranald
+
+			2472 = {		# b_yanga_woolshed
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2473 = {		# b_balranald
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			2474 = {		# b_paika
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2498 = {		# b_bramah
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2500 = {		# b_tin
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_redbank
+
+			2475 = {		# b_redbank
+				culture = lachlanite
+				rite = drover
+				holding = tribal_holding
+			}
+			2508 = {		# b_glendee
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2511 = {		# b_juanbung
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2574 = {		# b_culpataro
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+
+			###c_st_mungo
+
+			2497 = {		# b_turlee
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2499 = {		# b_bidura
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2501 = {		# b_st_mungo
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			2507 = {		# b_tupra
+				culture = malleer
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_waldaira
+
+			2470 = {		# b_caringay
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2471 = {		# b_waldaira
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			2496 = {		# b_boomiaricool
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+		##d_manara
+			###c_clare
+
+			2505 = {		# b_mulurulu
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2506 = {		# b_til_til
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2509 = {		# b_clare_ivanhoe
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			2885 = {		# b_german_tank
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2886 = {		# b_moornanyah
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_gunneramby
+
+			2575 = {		# b_clifford_grove
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2576 = {		# b_moangull
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2577 = {		# b_gunneramby
+				culture = lachlanite
+				rite = drover
+				holding = tribal_holding
+			}
+			2578 = {		# b_bendigo_park
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2580 = {		# b_belgian_park
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2581 = {		# b_wheonga
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+
+			###c_ivanhoe
+
+			2890 = {		# b_ivanhoe
+				culture = lachlanite
+				rite = drover
+				holding = tribal_holding
+			}
+			2891 = {		# b_kilfera
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2892 = {		# b_springdale
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2901 = {		# b_marfield
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2902 = {		# b_waiko
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2903 = {		# b_conoble
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+
+			###c_mossgiel
+
+			2579 = {		# b_sheep_hills
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2584 = {		# b_boondara
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2585 = {		# b_mossgiel
+				culture = lachlanite
+				rite = drover
+				holding = tribal_holding
+			}
+			2586 = {		# b_thurlow
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+
+		##d_waradgery
+			###c_booligal
+
+			2570 = {		# b_merungle
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2571 = {		# b_booligal
+				culture = lachlanite
+				rite = drover
+				holding = tribal_holding
+			}
+			2582 = {		# b_mayfield
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2583 = {		# b_freshwater
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+
+			###c_galah
+
+			2519 = {		# b_galah
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			2520 = {		# b_uardry
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2554 = {		# b_sidonia
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_hay
+
+			2513 = {		# b_hay
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			2514 = {		# b_benduck
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2516 = {		# b_thelangerin
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2517 = {		# b_ulonga
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2518 = {		# b_illilawa
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_maude
+
+			2512 = {		# b_oxley
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2515 = {		# b_maude
+				culture = lachlanite
+				rite = drover
+				holding = tribal_holding
+			}
+			2572 = {		# b_corrong
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2573 = {		# b_duckshot
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+
+			###c_one_tree
+
+			2551 = {		# b_wallaby
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2552 = {		# b_merool
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2553 = {		# b_one_tree
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+
+	#k_loddon_murray
+		##d_buloke
+			###c_birchip
+
+			1092 = {		# b_rupanyup
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1101 = {		# b_towma
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1102 = {		# b_birchip
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+
+			###c_donald
+
+			1087 = {		# b_schulz_road
+				culture = grampian
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1088 = {		# b_donald
+				culture = grampian
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1104 = {		# b_dooboobetic
+				culture = grampian
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_marnoo
+
+			812 = {		# b_mount_bolangum
+				culture = grampian
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			813 = {		# b_marnoo
+				culture = grampian
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			814 = {		# b_callawadda
+				culture = grampian
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_minyip
+
+			815 = {		# b_lubeck
+				culture = grampian
+				rite = uniting_church
+				holding = none
+			}
+			1081 = {		# b_murtoa
+				culture = grampian
+				rite = uniting_church
+				holding = none
+			}
+			1082 = {		# b_minyip
+				culture = grampian
+				rite = uniting_church
+				holding = castle_holding
+			}
+
+			###c_sea_lake
+
+			1099 = {		# b_lake_tyrrell
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1100 = {		# b_sea_lake
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+				1.1.1 = {
+					special_building = wonder_pink_lake
+				}
+			}
+
+			###c_st_arnaud
+
+			808 = {		# b_navarre
+				culture = grampian
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			809 = {		# b_st_arnaud
+				culture = grampian
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			810 = {		# b_stuart_mill
+				culture = grampian
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_wycheproof
+
+			1103 = {		# b_corack_east
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1105 = {		# b_west_charlton
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1106 = {		# b_wycheproof
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+
+		##d_loddon
+			###c_boort
+
+			1133 = {		# b_meering
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1134 = {		# b_leaghur
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1135 = {		# b_boort
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			1140 = {		# b_normanville_airport
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_charlton
+
+			798 = {		# b_kooyoora
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1138 = {		# b_charlton
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1139 = {		# b_lake_marmal
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_durham_ox
+
+			1144 = {		# b_bears_lagoon
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1145 = {		# b_durham_ox
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			1147 = {		# b_pyramid_hill
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_kerang
+
+			1125 = {		# b_little_murray
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1129 = {		# b_koondrook
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1132 = {		# b_kerang
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1146 = {		# b_cohuna
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_wedderburn
+
+			796 = {		# b_dunolly
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			797 = {		# b_inglewood
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1136 = {		# b_inglewood_reserve
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1137 = {		# b_wychitella
+				culture = goldfielder
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+
+		##d_swan_hill
+			###c_manangatang
+
+			1096 = {		# b_annuello
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1097 = {		# b_calder_highway
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1098 = {		# b_manangatang
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+
+			###c_mystic_park
+
+			1108 = {		# b_the_marshes
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1130 = {		# b_koorangie
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1131 = {		# b_kerang_park
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_nyah
+
+			1112 = {		# b_chillingollah
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1116 = {		# b_nyah
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1117 = {		# b_nyah_west
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1119 = {		# b_west_tooleybuc
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_robinvale
+
+			1120 = {		# b_heywood
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1121 = {		# b_meridian_road
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1122 = {		# b_robinvale
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1123 = {		# b_wandown
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1124 = {		# b_bolton
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_swan_hill
+
+			1109 = {		# b_free_mitchell
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1113 = {		# b_blackwire
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1114 = {		# b_swan_hill
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1115 = {		# b_lake_boga
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1118 = {		# b_beveridge_island
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_the_roads
+
+			1107 = {		# b_andersons_road
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			1110 = {		# b_morrisons_road
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1111 = {		# b_ingrams_road
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+	#k_high_country
+		##d_alpine
+			###c_bright
+
+			285 = {		# b_dandongadale
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			288 = {		# b_harrietville
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			289 = {		# b_bright
+				culture = alpine
+				rite = bushwhacker
+				holding = tribal_holding
+			}
+			290 = {		# b_mount_beauty
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+
+			###c_dargo
+
+			237 = {		# b_wonnangatta
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			238 = {		# b_dungeys_hill
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			239 = {		# b_dargo
+				culture = gippslander
+				rite = uniting_church
+				holding = tribal_holding
+			}
+			240 = {		# b_bundara
+				culture = gippslander
+				rite = uniting_church
+				holding = none
+			}
+
+			###c_omeo
+
+			291 = {		# b_mittagundi
+				culture = alpine
+				rite = montane
+				holding = none
+			}
+			292 = {		# b_omeo
+				culture = alpine
+				rite = montane
+				holding = tribal_holding
+			}
+			293 = {		# b_benambra
+				culture = alpine
+				rite = montane
+				holding = none
+			}
+			297 = {		# b_lake_dartmouth
+				culture = alpine
+				rite = montane
+				holding = none
+			}
+
+			###c_whitfield
+
+			283 = {		# b_madhouse
+				culture = yarra
+				rite = kellyan
+				holding = none
+			}
+			284 = {		# b_whitfield
+				culture = yarra
+				rite = kellyan
+				holding = tribal_holding
+			}
+			287 = {		# b_edi
+				culture = yarra
+				rite = kellyan
+				holding = none
+			}
+
+		##d_indigo
+			###c_eskdale
+
+			306 = {		# b_mitta_mitta
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			307 = {		# b_eskdale
+				culture = alpine
+				rite = bushwhacker
+				holding = tribal_holding
+			}
+			308 = {		# b_kiewa_valley
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			309 = {		# b_gundowring
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+
+			###c_myrtleford
+
+			286 = {		# b_myrtleford
+				culture = yarra
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			310 = {		# b_bruarong
+				culture = yarra
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_rutherglen
+
+			1179 = {		# b_tarrawingee
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1183 = {		# b_rutherglen
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1184 = {		# b_springhurst
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_wangaratta
+
+			1175 = {		# b_glenrowan
+				culture = yarra
+				rite = kellyan
+				holding = none
+			}
+			1176 = {		# b_wangaratta
+				culture = yarra
+				rite = kellyan
+				holding = castle_holding
+			}
+			1177 = {		# b_moyhu
+				culture = yarra
+				rite = kellyan
+				holding = none
+			}
+
+			###c_wodonga
+
+			311 = {		# b_yackandandah
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			758 = {		# b_wodonga
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1180 = {		# b_beechworth
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1181 = {		# b_barnawartha
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1182 = {		# b_chiltern
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+		##d_murray_heights
+			###c_alpine_way
+
+			295 = {		# b_murray_source
+				culture = alpine
+				rite = montane
+				holding = none
+			}
+			296 = {		# b_mount_gibbo
+				culture = alpine
+				rite = montane
+				holding = none
+			}
+			299 = {		# b_buckwong_creek
+				culture = alpine
+				rite = montane
+				holding = none
+			}
+			501 = {		# b_alpine_way
+				culture = alpine
+				rite = montane
+				holding = tribal_holding
+			}
+
+			###c_corryong
+
+			303 = {		# b_corryong
+				culture = alpine
+				rite = montane
+				holding = tribal_holding
+			}
+			317 = {		# b_cudgewa_valley
+				culture = alpine
+				rite = montane
+				holding = none
+			}
+
+			###c_khancoban
+
+			300 = {		# b_mount_youngal
+				culture = alpine
+				rite = montane
+				holding = none
+			}
+			519 = {		# b_khancoban
+				culture = alpine
+				rite = montane
+				holding = castle_holding
+			}
+			522 = {		# b_spring_flat
+				culture = alpine
+				rite = montane
+				holding = none
+			}
+
+		##d_towong
+			###c_burrowye
+
+			315 = {		# b_bullioh
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			316 = {		# b_burrowye
+				culture = alpine
+				rite = bushwhacker
+				holding = tribal_holding
+			}
+			318 = {		# b_walwa
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			320 = {		# b_mount_lawson
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+
+			###c_lucyvale
+
+			298 = {		# b_mount_sassafras
+				culture = alpine
+				rite = montane
+				holding = none
+			}
+			301 = {		# b_wabba
+				culture = alpine
+				rite = montane
+				holding = none
+			}
+			302 = {		# b_thowgla
+				culture = alpine
+				rite = montane
+				holding = none
+			}
+			304 = {		# b_lucyvale
+				culture = alpine
+				rite = montane
+				holding = tribal_holding
+			}
+
+			###c_tallangatta
+
+			305 = {		# b_connels_peak
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			312 = {		# b_tangambalanga
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			313 = {		# b_tallangatta
+				culture = alpine
+				rite = bushwhacker
+				holding = tribal_holding
+			}
+			314 = {		# b_wagra
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			319 = {		# b_hore_hill
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+
+	#k_olympic
+		##d_federation
+			###c_berrigan
+
+			1675 = {		# b_mulwala
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1676 = {		# b_backhouse
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1677 = {		# b_tocumwal
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1707 = {		# b_nungunia
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1708 = {		# b_berrigan
+				culture = murrayan
+				rite = kellyan
+				holding = castle_holding
+			}
+			1712 = {		# b_finley
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+
+			###c_corowa
+
+			1672 = {		# b_corowa
+				culture = murrayan
+				rite = kellyan
+				holding = castle_holding
+			}
+			1673 = {		# b_spring_drive
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1674 = {		# b_east_plain
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1706 = {		# b_bull_plain
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+
+			###c_daysdale
+
+			1703 = {		# b_coreen
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1704 = {		# b_daysdale
+				culture = murrayan
+				rite = kellyan
+				holding = castle_holding
+			}
+			1705 = {		# b_oaklands
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+
+			###c_jerilderie
+
+			1709 = {		# b_jerilderie
+				culture = murrayan
+				rite = kellyan
+				holding = castle_holding
+			}
+			1710 = {		# b_palmer_forest
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1711 = {		# b_nowranie
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+
+		##d_greater_hume
+			###c_albury
+
+			755 = {		# b_jindera
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			756 = {		# b_table_top
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			757 = {		# b_albury
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			759 = {		# b_walla_walla
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1670 = {		# b_howlong
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1700 = {		# b_brocklesby
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_culcairn
+
+			760 = {		# b_culcairn
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			761 = {		# b_jerra_jerra
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			764 = {		# b_henty
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1732 = {		# b_walbundrie
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_goombargana
+
+			1671 = {		# b_riverina_highway
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1701 = {		# b_brocklesby
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1702 = {		# b_goombargana
+				culture = murrayan
+				rite = kellyan
+				holding = castle_holding
+			}
+
+			###c_holbrook
+
+			749 = {		# b_lunts
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			750 = {		# b_holbrook
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			751 = {		# b_narabilla
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			752 = {		# b_mount_jingellic
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			753 = {		# b_woomargama_park
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			754 = {		# b_woomargama
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+		##d_lockhart
+			###c_gillenbah
+
+			1740 = {		# b_buckingbong
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+			1741 = {		# b_gillenbah
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = castle_holding
+			}
+			1777 = {		# b_yamma
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+			1778 = {		# b_euroley
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+
+			###c_lockhart
+
+			1742 = {		# b_cullivel
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+			1743 = {		# b_lockhart
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = castle_holding
+			}
+			1745 = {		# b_osborne
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+			1746 = {		# b_sandigo
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+			1747 = {		# b_old_man
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+
+			###c_urana
+
+			1735 = {		# b_urana
+				culture = murrayan
+				rite = kellyan
+				holding = castle_holding
+			}
+			1736 = {		# b_colombo
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+			1739 = {		# b_morundah
+				culture = murrayan
+				rite = kellyan
+				holding = none
+			}
+
+			###c_urangeline
+
+			1733 = {		# b_rand
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1734 = {		# b_uranagong
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1744 = {		# b_urangeline
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+
+	#k_the_crow
+		##d_cootamundra
+			###c_cootamundra
+
+			727 = {		# b_cootamundra
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			996 = {		# b_berrijerri
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1005 = {		# b_bethungra
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1490 = {		# b_stockinbingal
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1500 = {		# b_congou_hill
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_gundegai
+
+			719 = {		# b_gundagai
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			726 = {		# b_muttama_creek
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			738 = {		# b_nangus
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			739 = {		# b_illabo
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_junee
+
+			736 = {		# b_junee
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			737 = {		# b_wantabadgery
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			989 = {		# b_bucks_creek
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			992 = {		# b_junee
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+		##d_snowy_valleys
+			###c_adelong
+
+			717 = {		# b_adelong
+				culture = murrumbidgeean
+				rite = bushwhacker
+				holding = castle_holding
+			}
+			718 = {		# b_south_gundagai
+				culture = murrumbidgeean
+				rite = bushwhacker
+				holding = none
+			}
+			740 = {		# b_ellerslie
+				culture = murrumbidgeean
+				rite = bushwhacker
+				holding = none
+			}
+			741 = {		# b_green_hills
+				culture = murrumbidgeean
+				rite = bushwhacker
+				holding = none
+			}
+
+			###c_cabramurra
+
+			525 = {		# b_cabramurra
+				culture = alpine
+				rite = bushwhacker
+				holding = tribal_holding
+			}
+			526 = {		# b_blanket_plain
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			534 = {		# b_cooleman_plain
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+
+			###c_nanangroe
+
+			715 = {		# b_billapaloola
+				culture = murrumbidgeean
+				rite = tombed
+				holding = none
+			}
+			720 = {		# b_kangaroo_mountain
+				culture = murrumbidgeean
+				rite = tombed
+				holding = none
+			}
+			721 = {		# b_nanangroe
+				culture = murrumbidgeean
+				rite = tombed
+				holding = tribal_holding
+			}
+
+			###c_tumbarumba
+
+			523 = {		# b_tooma
+				culture = murrayan
+				rite = montane
+				holding = none
+			}
+			524 = {		# b_tooma_river
+				culture = murrayan
+				rite = montane
+				holding = none
+			}
+			540 = {		# b_tumbarumba
+				culture = murrayan
+				rite = montane
+				holding = castle_holding
+			}
+			541 = {		# b_bogandyera
+				culture = murrayan
+				rite = montane
+				holding = none
+			}
+
+			###c_tumut
+
+			536 = {		# b_kells_hut
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			537 = {		# b_goobarragandra
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			538 = {		# b_buddong
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			539 = {		# b_batlow
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			716 = {		# b_tumut
+				culture = alpine
+				rite = bushwhacker
+				holding = castle_holding
+			}
+
+		##d_wagga
+			###c_collingullie
+
+			763 = {		# b_uranquinty
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1748 = {		# b_collingullie
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1749 = {		# b_the_rock
+				culture = murrayan
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_jingellic
+
+			745 = {		# b_rosewood
+				culture = murrayan
+				rite = bushwhacker
+				holding = none
+			}
+			746 = {		# b_humula
+				culture = murrayan
+				rite = bushwhacker
+				holding = none
+			}
+			747 = {		# b_westbrook
+				culture = murrayan
+				rite = bushwhacker
+				holding = none
+			}
+			748 = {		# b_jingellic
+				culture = murrayan
+				rite = bushwhacker
+				holding = castle_holding
+			}
+
+			###c_north_wagga_wagga
+
+			734 = {		# b_north_wagga_wagga
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			735 = {		# b_charles_sturt
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1008 = {		# b_euberta
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_wagga_wagga
+
+			733 = {		# b_wagga_wagga
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			742 = {		# b_borambola
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			743 = {		# b_big_springs
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			744 = {		# b_tarcutta
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			762 = {		# b_mangoplah
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+	#k_kurrajong
+		##d_ashburnham
+			###c_forbes
+
+			1462 = {		# b_forbes
+				culture = lachlanite
+				rite = tombed
+				holding = castle_holding
+			}
+			2043 = {		# b_twilight
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			2044 = {		# b_gunningbland
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			2045 = {		# b_bogan_gate
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			2935 = {		# b_burrawang
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+			###c_parkes
+
+			1452 = {		# b_eugowra
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1847 = {		# b_cookamidgera
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1848 = {		# b_parkes
+				culture = lachlanite
+				rite = tombed
+				holding = castle_holding
+			}
+			2022 = {		# b_bocobra
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			2023 = {		# b_burnley
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+			###c_peak_hill
+
+			2046 = {		# b_wimbin
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			2047 = {		# b_alectown
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			2048 = {		# b_trewilga
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			2049 = {		# b_peak_hill
+				culture = oranan
+				rite = marcher
+				holding = tribal_holding
+			}
+			2944 = {		# b_tullamore
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+
+		##d_bland
+			###c_burcher
+
+			1464 = {		# b_weelah
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1465 = {		# b_banar
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1466 = {		# b_bena
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1467 = {		# b_wallamundry
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1471 = {		# b_burcher
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+
+			###c_tullibigeal
+
+			2538 = {		# b_kikoira
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2539 = {		# b_tullibigeal
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			2540 = {		# b_banar_lake
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2541 = {		# b_worrongorrah
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2542 = {		# b_brotheroney
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_ungarie
+
+			997 = {		# b_humbug_creek
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			999 = {		# b_bygalore
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1000 = {		# b_euglo
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			1491 = {		# b_girral
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_west_wyalong
+
+			1002 = {		# b_west_wyalong
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1488 = {		# b_back_creek
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1489 = {		# b_alleena
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1492 = {		# b_buddigower
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+		##d_bourke
+			###c_barmedman
+
+			995 = {		# b_barmedman
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			1001 = {		# b_curraburrama
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1004 = {		# b_boginderra
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_coolamon
+
+			956 = {		# b_coolamon
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1007 = {		# b_murrulebale
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1495 = {		# b_ardlethan_road
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_mandamah
+
+			991 = {		# b_mandamah
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			1496 = {		# b_yarranjerry
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1497 = {		# b_mirrool
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_temora
+
+			994 = {		# b_temora
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			1003 = {		# b_millvale_road
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1006 = {		# b_ariah_park
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1010 = {		# b_goldfields_way
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1499 = {		# b_grogan_road
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+		##d_lachlan
+			###c_albert
+
+			2943 = {		# b_melrose_plains
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			2945 = {		# b_bulbodney
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			2946 = {		# b_albert
+				culture = oranan
+				rite = marcher
+				holding = tribal_holding
+			}
+
+			###c_condobolin
+
+			2933 = {		# b_condobolin
+				culture = wiradjuri
+				rite = baiamist
+				holding = tribal_holding
+			}
+			2934 = {		# b_yarrabandai
+				culture = wiradjuri
+				rite = baiamist
+				holding = none
+			}
+			2936 = {		# b_botfield
+				culture = wiradjuri
+				rite = baiamist
+				holding = none
+			}
+			2937 = {		# b_murrumbogie
+				culture = wiradjuri
+				rite = baiamist
+				holding = none
+			}
+
+			###c_eulindool
+
+			2940 = {		# b_urambie
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			2941 = {		# b_eulindool
+				culture = oranan
+				rite = marcher
+				holding = tribal_holding
+			}
+			2949 = {		# b_the_overflow
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+
+			###c_kiacatoo
+
+			2931 = {		# b_kiacatoo
+				culture = lachlanite
+				rite = marcher
+				holding = tribal_holding
+			}
+			2932 = {		# b_gulgo
+				culture = lachlanite
+				rite = marcher
+				holding = none
+			}
+			2938 = {		# b_barratta
+				culture = lachlanite
+				rite = marcher
+				holding = none
+			}
+			2939 = {		# b_palesthan
+				culture = lachlanite
+				rite = marcher
+				holding = none
+			}
+
+			###c_tottenham
+
+			2942 = {		# b_majuba
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			2947 = {		# b_millridge
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			2948 = {		# b_peep_of_day
+				culture = oranan
+				rite = marcher
+				holding = tribal_holding
+			}
+
+		##d_weddin
+			###c_garema
+
+			1470 = {		# b_werai
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1472 = {		# b_kaloola
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1474 = {		# b_mulyandry
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1476 = {		# b_garema
+				culture = lachlanite
+				rite = tombed
+				holding = tribal_holding
+			}
+
+			###c_grenfell
+
+			1448 = {		# b_grenfell
+				culture = lachlanite
+				rite = tombed
+				holding = castle_holding
+			}
+			1449 = {		# b_pinnacle
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1460 = {		# b_greenethorpe
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1461 = {		# b_warraderry
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+			###c_lake_cowal
+
+			1459 = {		# b_lake_cowal_west
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			1468 = {		# b_fairholme
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1469 = {		# b_warroo
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1473 = {		# b_cadow
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_pullabooka
+
+			1444 = {		# b_quandialla
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1445 = {		# b_pullabooka
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			1458 = {		# b_lake_cowal_east
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+	#k_mia
+		##d_blaxland
+			###c_irymple
+
+			2911 = {		# b_mawonga
+				culture = lachlanite
+				rite = drover
+				holding = tribal_holding
+			}
+			2912 = {		# b_yathong
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2913 = {		# b_yallock
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2924 = {		# b_thule
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+
+			###c_mt_hope
+
+			2925 = {		# b_mt_hope
+				culture = lachlanite
+				rite = marcher
+				holding = tribal_holding
+			}
+			2926 = {		# b_gunneguldrie
+				culture = lachlanite
+				rite = marcher
+				holding = none
+			}
+			2927 = {		# b_euabalong
+				culture = lachlanite
+				rite = marcher
+				holding = none
+			}
+			2928 = {		# b_dine_dine
+				culture = lachlanite
+				rite = marcher
+				holding = none
+			}
+			2929 = {		# b_marobee
+				culture = lachlanite
+				rite = marcher
+				holding = none
+			}
+
+			###c_roto
+
+			2566 = {		# b_iona
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2567 = {		# b_north_merrowie
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2906 = {		# b_roto
+				culture = lachlanite
+				rite = drover
+				holding = tribal_holding
+			}
+			2907 = {		# b_tocabil
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2908 = {		# b_marakana
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+
+			###c_trida
+
+			2904 = {		# b_trida
+				culture = lachlanite
+				rite = drover
+				holding = tribal_holding
+			}
+			2905 = {		# b_wangaroa
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2909 = {		# b_tibora
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2910 = {		# b_moolah
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+
+			###c_willandra
+
+			2568 = {		# b_wyadra
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2569 = {		# b_furlong
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2587 = {		# b_roeta
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2588 = {		# b_vieta
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+			2589 = {		# b_willandra
+				culture = lachlanite
+				rite = drover
+				holding = tribal_holding
+			}
+			2590 = {		# b_belathene
+				culture = lachlanite
+				rite = drover
+				holding = none
+			}
+
+		##d_cooper
+			###c_leeton
+
+			2525 = {		# b_gogeldrie
+				culture = murrumbidgeean
+				rite = sikhism_rite
+				holding = none
+			}
+			2526 = {		# b_leeton
+				culture = murrumbidgeean
+				rite = sikhism_rite
+				holding = castle_holding
+			}
+			2528 = {		# b_kooba
+				culture = murrumbidgeean
+				rite = sikhism_rite
+				holding = none
+			}
+			2529 = {		# b_merribee
+				culture = murrumbidgeean
+				rite = sikhism_rite
+				holding = none
+			}
+			2530 = {		# b_barellan
+				culture = murrumbidgeean
+				rite = sikhism_rite
+				holding = none
+			}
+
+			###c_moombooldool
+
+			998 = {		# b_beckom
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			1498 = {		# b_narriah
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2531 = {		# b_moombooldool
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			2532 = {		# b_yalgogrin
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2533 = {		# b_quandong
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_narrandera
+
+			990 = {		# b_bunganbil
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+			1009 = {		# b_ardlethan
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+			1493 = {		# b_matong
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+			1494 = {		# b_ganmain
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = none
+			}
+			1730 = {		# b_narrandera
+				culture = murrumbidgeean
+				rite = kellyan
+				holding = castle_holding
+			}
+
+			###c_weethalle
+
+			2534 = {		# b_cocopara
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2535 = {		# b_erigolia
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2536 = {		# b_weethalle
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+
+		##d_griffith
+			###c_cargelligo
+
+			2537 = {		# b_naradhan
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			2543 = {		# b_lake_cargelligo
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2544 = {		# b_uabba
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2545 = {		# b_naradhan
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_carrathool
+
+			2521 = {		# b_groongal
+				culture = murrumbidgeean
+				rite = sikhism_rite
+				holding = castle_holding
+			}
+			2523 = {		# b_warrawidgee
+				culture = murrumbidgeean
+				rite = sikhism_rite
+				holding = none
+			}
+			2556 = {		# b_carrego
+				culture = murrumbidgeean
+				rite = sikhism_rite
+				holding = none
+			}
+
+			###c_goolgowi
+
+			2560 = {		# b_bringagee
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			2564 = {		# b_ballandry
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2565 = {		# b_merool_creek
+				culture = murrumbidgeean
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_griffith
+
+			2510 = {		# b_griffith
+				culture = murrumbidgeean
+				rite = sikhism_rite
+				holding = castle_holding
+				1952.1.1 = {
+					special_building = hermits_cave_01
+				}
+			}
+			2522 = {		# b_benerembah
+				culture = murrumbidgeean
+				rite = sikhism_rite
+				holding = none
+			}
+			2524 = {		# b_wilbriggie
+				culture = murrumbidgeean
+				rite = sikhism_rite
+				holding = none
+			}
+			2527 = {		# b_yenda
+				culture = murrumbidgeean
+				rite = sikhism_rite
+				holding = none
+			}
+			2561 = {		# b_glenroy
+				culture = murrumbidgeean
+				rite = sikhism_rite
+				holding = none
+			}
+
+			###c_gunbar
+
+			2549 = {		# b_whealbahl
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2550 = {		# b_eurugabah
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2555 = {		# b_queel_queel
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2557 = {		# b_wantwood
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2558 = {		# b_gunbar
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = tribal_holding
+			}
+			2559 = {		# b_north_gunbar
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+			###c_hillston
+
+			2546 = {		# b_merri_merrigal
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2547 = {		# b_hillston
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = castle_holding
+			}
+			2548 = {		# b_langtree
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2562 = {		# b_bootheragandra
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+			2563 = {		# b_conapaira
+				culture = lachlanite
+				rite = anglo_catholic_rite
+				holding = none
+			}
+
+
+	#k_central_west
+		##d_bathurst
+			###c_bathurst
+
+			1786 = {		# b_kelso
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1787 = {		# b_bathurst
+				culture = lachlanite
+				rite = tombed
+				holding = castle_holding
+			}
+			1800 = {		# b_fosters_valley
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1801 = {		# b_mount_panorma
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+			###c_burraga
+
+			1796 = {		# b_burraga
+				culture = lachlanite
+				rite = tombed
+				holding = tribal_holding
+			}
+			1798 = {		# b_mount_david
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1799 = {		# b_rockley
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+			###c_oberon
+
+			1793 = {		# b_oberon
+				culture = alpine
+				rite = bushwhacker
+				holding = tribal_holding
+			}
+			1794 = {		# b_jenolan
+				culture = alpine
+				rite = bushwhacker
+				holding = church_holding
+			}
+			1795 = {		# b_gurnang
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			1797 = {		# b_vulcan
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+
+			###c_portland_bathurst
+
+			1781 = {		# b_portland
+				culture = alpine
+				rite = bushwhacker
+				holding = castle_holding
+			}
+			1784 = {		# b_winburndale
+				culture = alpine
+				rite = bushwhacker
+				holding = tribal_holding
+			}
+
+			###c_yetholme
+
+			1788 = {		# b_penrose
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			1789 = {		# b_eusdale
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			1790 = {		# b_mount_oberon
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+
+		##d_cabonne
+			###c_baldry
+
+			2020 = {		# b_baldry
+				culture = oranan
+				rite = marcher
+				holding = tribal_holding
+			}
+			2021 = {		# b_emrose
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			2024 = {		# b_south_goobang
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+
+			###c_manildra
+
+			1846 = {		# b_cudal
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1849 = {		# b_toogong
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1850 = {		# b_manildra
+				culture = lachlanite
+				rite = tombed
+				holding = castle_holding
+			}
+
+			###c_molong
+
+			1842 = {		# b_molong
+				culture = oranan
+				rite = marcher
+				holding = tribal_holding
+			}
+			1851 = {		# b_larras_lee
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			2015 = {		# b_mount_arthur
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			2016 = {		# b_yeoval
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			2018 = {		# b_cumnock
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+
+			###c_mumbil
+
+			1833 = {		# b_triamble
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			1840 = {		# b_mumbil
+				culture = oranan
+				rite = marcher
+				holding = tribal_holding
+			}
+			1852 = {		# b_boomey
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+
+		##d_cowra
+			###c_canowindra
+
+			1463 = {		# b_canowindra
+				culture = lachlanite
+				rite = tombed
+				holding = castle_holding
+			}
+			1813 = {		# b_moorbel
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1845 = {		# b_nangar
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+			###c_cowra
+
+			1451 = {		# b_coota_park
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1453 = {		# b_pine_mount
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1454 = {		# b_cowra
+				culture = lachlanite
+				rite = tombed
+				holding = castle_holding
+			}
+			1812 = {		# b_highfield
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+			###c_pennsylvania
+
+			1802 = {		# b_abercrombie_karst
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1803 = {		# b_pennsylvania
+				culture = lachlanite
+				rite = tombed
+				holding = tribal_holding
+			}
+			1804 = {		# b_copperhannia
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+			###c_west_cowra
+
+			1450 = {		# b_keronga
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1455 = {		# b_west_cowra
+				culture = lachlanite
+				rite = tombed
+				holding = castle_holding
+			}
+			1456 = {		# b_gooloogong
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1457 = {		# b_koorawatha
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+			###c_woodstock
+
+			1808 = {		# b_mandurama
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1809 = {		# b_woodstock
+				culture = lachlanite
+				rite = tombed
+				holding = castle_holding
+			}
+			1810 = {		# b_panuara
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+		##d_mid-west
+			###c_hargraves
+
+			1816 = {		# b_freemantle
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1829 = {		# b_bruinbun
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1830 = {		# b_hargraves
+				culture = lachlanite
+				rite = tombed
+				holding = tribal_holding
+			}
+			1839 = {		# b_ophir
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+			###c_kandos
+
+			1819 = {		# b_kandos
+				culture = alpine
+				rite = bushwhacker
+				holding = castle_holding
+			}
+			1820 = {		# b_coricudgy
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			1821 = {		# b_nullo_mountain
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+			1823 = {		# b_lue
+				culture = alpine
+				rite = bushwhacker
+				holding = none
+			}
+
+			###c_meroo
+
+			1827 = {		# b_meroo
+				culture = oranan
+				rite = marcher
+				holding = tribal_holding
+			}
+			1831 = {		# b_avisford
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			1834 = {		# b_acacia_ridge
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+
+			###c_mudgee
+
+			1822 = {		# b_pyramul
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			1824 = {		# b_mudgee
+				culture = oranan
+				rite = marcher
+				holding = castle_holding
+			}
+			1825 = {		# b_havilah
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			1826 = {		# b_botobolar
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+			1837 = {		# b_gulgong
+				culture = oranan
+				rite = marcher
+				holding = none
+			}
+
+			###c_sofala
+
+			1785 = {		# b_duramana
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1817 = {		# b_sofala
+				culture = lachlanite
+				rite = tombed
+				holding = tribal_holding
+			}
+			1818 = {		# b_clandulla
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1828 = {		# b_windeyer
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+		##d_orange
+			###c_blayney
+
+			1805 = {		# b_barry
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1806 = {		# b_blayney
+				culture = lachlanite
+				rite = tombed
+				holding = castle_holding
+			}
+			1807 = {		# b_wimbledon
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1814 = {		# b_clifton_grove
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1815 = {		# b_vittoria
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+			###c_orange
+
+			1792 = {		# b_orange
+				culture = lachlanite
+				rite = tombed
+				holding = castle_holding
+			}
+			1811 = {		# b_cadia
+				culture = lachlanite
+				rite = tombed
+				holding = none
+
+				1998.1.1 = {
+					special_building_slot = cadia_valley_mine_01
+				}
+			}
+			1841 = {		# b_euchareena
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1843 = {		# b_borenore
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+			1844 = {		# b_cargo
+				culture = lachlanite
+				rite = tombed
+				holding = none
+			}
+
+	

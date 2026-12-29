@@ -1,0 +1,606 @@
+﻿
+tenet_animal_sacrifice = {
+    icon = tenet_gruesome_festivals
+
+    piety_cost = {
+        # If you've already got human sacrifice, this is a nice and easy jump.
+        if = {
+            limit = { 
+                has_doctrine = tenet_human_sacrifice
+            }
+            value = faith_tenet_cost_low
+        }
+        # Otherwise, follow the same pricing tiers as tenet_human_sacrifice.
+        else_if = {
+            limit = {
+                has_doctrine = pagan_hostility_doctrine
+            }
+            value = faith_tenet_cost_mid
+        }
+        else = {
+            value = faith_tenet_cost_massive
+        }
+
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_human_sacrifice }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    
+    can_pick = {
+        custom_description = {
+            text = incompatible_tenet_dharmic_pacifism_trigger
+            NOT = { doctrine:tenet_dharmic_pacifism = { is_in_list = selected_doctrines } }
+        }
+    }
+
+    parameters = {
+        animal_sacrifice_enabled = yes
+    }
+    traits = {
+		# Hunters are a virtue for this religion
+		virtues = {
+			zealous = { weight = 25 scale = 2 }
+			devoted = { weight = 10 scale = 1 }
+		}
+		sins = {
+			gluttonous = { weight = 15 scale = 1 }
+		}
+	}
+}
+
+
+tenet_charms_of_power = {
+	icon = tenet_esotericism
+	piety_cost = {
+		if = {
+			limit = {
+				OR = {
+					religion = {
+						is_in_family = rf_harmonic
+					}
+				}
+			}
+			value = faith_tenet_cost_low
+		}
+		else = {
+			value = faith_tenet_cost_high
+		}
+
+		if = {
+			limit = { rite_has_tenet = tenet_charms_of_power }
+			multiply = faith_unchanged_doctrine_cost_mult
+		}
+	}
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					rite_religion_tag = hinduism_religion
+				}
+				desc = tenet_astradar_name
+			}
+			triggered_desc = {
+				trigger = {
+					rite_religion_tag = southwestern_religion
+				}
+				desc = tenet_katsina_dolls_name
+			}
+			desc = tenet_charms_of_power_name
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					rite_religion_tag = hinduism_religion
+				}
+				desc = tenet_astradar_desc
+			}
+			desc = tenet_charms_of_power_desc
+		}
+	}
+
+	can_pick = {
+		custom_description = {
+			text = incompatible_tenet_aniconism_trigger
+			NOT = { tenet:tenet_aniconism = { is_in_list = selected_doctrines } }
+		}
+	}
+
+	parameters = {
+		charms_of_power_active
+		piety_from_gifts_active
+		sanctify_artifacts_humble
+		sanctify_artifacts_occult
+	}
+
+	personal_tenet_parameters = {
+		charms_of_power_active
+		sanctify_artifacts_humble
+		sanctify_artifacts_occult
+	}
+
+	personal_tenet_modifier = {
+		character_spiritual_fulfillment_gain_mult = 0.15
+	}
+
+	traits = {
+		virtues = {
+			lifestyle_mystic = { weight = 50 scale = 3 }
+		}
+	}
+}
+
+tenet_faith_healing = {
+    icon = tenet_pentarchy
+    name = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    OR = { 
+                        religion_tag = christianity_religion
+                    }
+                }
+                desc = tenet_gifts_of_the_spirit_name
+            }
+            desc = tenet_faith_healing_name
+        }
+    }
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_faith_healing }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    parameters = {
+        #deliverance_ministry_enabled = yes
+        lay_on_hands_enabled = yes
+        pilgrimage_decision_active = yes
+    }
+
+    traits = {
+        virtues = {
+            miraculously_cured
+        }
+    }
+
+}
+
+tenet_flicker_of_youth = {
+	icon = tenet_sacred_childbirth
+	piety_cost = {
+		value = faith_tenet_cost_mid
+
+		# Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_flicker_of_youth }
+			multiply = faith_unchanged_doctrine_cost_mult
+		}
+	}
+
+	can_pick = {
+		custom_description = {
+			text = incompatible_tenet_pacifism_trigger
+			NOT = { tenet:tenet_pacifism = { is_in_list = selected_doctrines } }
+		}
+		custom_description = {
+			text = incompatible_tenet_dharmic_pacifism_trigger
+			NOT = { tenet:tenet_dharmic_pacifism = { is_in_list = selected_doctrines } }
+		}
+		custom_description = {
+			text = incompatible_tenet_warmonger_trigger
+			NOT = { tenet:tenet_warmonger = { is_in_list = selected_doctrines } }
+		}
+	}
+
+	parameters = {
+		warmonger
+		age_based_piety_prestige
+		#unlock_maa_hijos_e_hijas
+		clergy_can_fight
+		sanctify_artifacts_weapons
+	}
+
+	special_parameters = {
+		warmonger = yes
+	}
+
+	personal_tenet_parameters = {
+		warmonger
+		sanctify_artifacts_weapons
+	}
+
+	personal_tenet_modifier = {
+		prowess_per_piety_level = 1
+		maa_damage_mult = 0.05
+	}
+	
+	character_modifier = {
+		diplomacy = 2
+		learning = 2
+		short_reign_duration_mult = -1
+	}
+
+	traits = {
+		virtues = {
+			brave = { weight = 20 scale = 1 }
+			zealous = { weight = 10 scale = 1 }
+		}
+		sins = {
+			craven = { weight = 20 scale = 1 }
+		}
+	}
+}
+
+tenet_heroic_stand = {
+	icon = tenet_warmonger
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					rite_religion_tag = conterraneo_religion
+				}
+				desc = tenet_the_hour_and_the_turn_name
+			}
+			triggered_desc = {
+				trigger = {
+					rite_religion_tag = hinduism_religion
+				}
+				desc = tenet_ram_rajya_name
+			}
+			desc = tenet_heroic_stand_name
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					rite_religion_tag = hinduism_religion
+				}
+				desc = tenet_ram_rajya_desc
+			}
+			desc = tenet_heroic_stand_desc
+		}
+	}
+
+	piety_cost = {
+		value = faith_tenet_cost_low
+	}
+
+	is_shown = {
+		always = yes
+	}
+
+	parameters = {
+		heroic_stand_enabled = yes
+		prowess_from_religious_traits = yes
+	}
+
+	traits = {
+		virtues = { lifestyle_blademaster }
+		sins = { sadistic }
+	}
+
+	character_modifier = {
+		prowess = 4
+	}
+
+	piety_cost = faith_tenet_cost_mid
+}
+
+tenet_holy_tournaments = {
+    icon = tenet_pursuit_of_power
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_holy_tournaments }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        NOT = {
+            has_doctrine = tenet_pursuit_of_power
+        }
+    }
+
+
+    name = tenet_holy_tournaments_name
+    desc = tenet_holy_tournaments_desc
+
+    parameters = {
+        conquest_cb_enabled = yes
+        can_train_for_tournaments = yes
+        piety_from_tournaments = yes
+        cheaper_tournaments = yes
+        enable_stadium_duchy_building = yes
+    }
+
+    character_modifier = {
+        monthly_piety_gain_mult = -0.2
+    }
+
+    traits = {
+        virtues = {
+            athletic
+            strong
+        }
+        sins = {
+            lazy
+        }
+    }
+}
+
+tenet_inter_faith_services = {
+	#WIP - Allows for inter-faith services events
+	icon = tenet_aniconism
+
+	piety_cost = {
+		value = faith_tenet_cost_high
+
+		# Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_inter_faith_services }
+			multiply = faith_unchanged_doctrine_cost_mult
+		}
+	}
+	
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					rite_religion_tag = judaism_religion
+				}
+				desc = tenet_interfaith_deep_ecumenism_name
+			}
+			desc = tenet_inter_faith_services_name
+		}
+	}
+	
+	
+
+	is_shown = {
+		always = yes
+	}
+
+	can_pick = {
+		custom_description = {
+			text = doctrine_inverted_pluralism_pluralistic_trigger
+			NOR = {
+				doctrine:doctrine_pluralism_fundamentalist = { is_in_list = selected_doctrines }
+				doctrine:doctrine_pluralism_righteous = { is_in_list = selected_doctrines }
+			}
+		}
+	}
+
+	parameters = {
+		inter_faith_services_active = yes
+		reduced_vassal_religion_discontent = yes
+		doctrine_pluralism_pluralistic = 0
+		doctrine_pluralism_righteous = 1
+		doctrine_pluralism_fundamentalist = 1
+		loc_parameter_ifs_hostility_explanation = yes
+		loc_parameter_building_inter_faith_tenet = yes
+	}
+	
+	character_modifier = {
+		different_faith_county_opinion_mult = -0.15
+		different_faith_liege_opinion = 10
+		different_faith_opinion = 5
+	}
+}
+
+
+tenet_inward_perfection = {
+    icon = tenet_astrology
+    
+    name = tenet_inward_perfection_name
+    desc = tenet_inward_perfection_desc
+
+
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = neopagan_religion
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_high
+        }
+
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_inward_perfection }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+    can_pick = {
+        always = yes
+    }
+
+	character_modifier = {
+		monthly_lifestyle_xp_gain_mult = 0.10
+		stress_gain_mult = 0.2
+		hostile_scheme_phase_duration_add = minor_scheme_phase_duration_malus_value
+		personal_scheme_phase_duration_add = minor_scheme_phase_duration_malus_value
+	}
+
+	traits = {
+		virtues = {
+			diligent
+		}
+		sins = {
+			lazy
+		}
+	}
+}
+
+tenet_melodic_transmission = {
+    icon = tenet_alexandrian_catechism
+    piety_cost = {
+        value = faith_tenet_cost_mid
+
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_melodic_transmission }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    
+    name = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    religion_tag = hinduism_religion
+                }
+                desc = tenet_bhajanam_name
+            }
+            desc = tenet_melodic_transmission_name
+        }
+    }
+
+
+    is_shown = {
+        always = yes
+    }
+
+    parameters = {
+        poetry_slam_enabled = yes #this is my funny name for the poetry competition
+        compose_epic_religious_enabled = yes
+        mendicant_preachers_conversion_active = yes #rename?
+    }
+    
+    traits = {
+        virtues = {
+            lifestyle_poet = 2
+        }
+    }
+}
+
+tenet_sacramental_herbs = {
+    icon = tenet_weed
+    
+    name = {
+        first_valid = {
+            #desc = tenet_mary_jane_name
+            desc = tenet_sacramental_herbs_name
+        }
+    }
+
+    piety_cost = {
+        if = {
+            limit = {
+                religion_tag = environmentalist_religion
+            }
+            value = faith_tenet_cost_low
+        }
+        else_if = {
+            limit = {
+                religion_tag = islam_religion
+            }
+            value = faith_tenet_cost_massive
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+    }
+
+    traits = { 
+        virtues = {hashishiyah}
+    }
+
+    character_modifier = {
+        stress_loss_mult = 0.33
+    }
+
+    parameters = {
+        tenet_sacramental_herbs_active = yes
+    }
+}
+
+
+tenet_sola_fide = {
+    icon = tenet_consolamentum
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_sola_fide }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        OR = { 
+            religion_tag = christianity_religion
+        }
+    }
+
+    traits = {
+        virtues = {
+            zealous = 2
+            forgiving = { monthly_piety = 0.5 }
+            compassionate = { monthly_piety = 0.5 }
+        }
+
+        sins = {
+            cynical = 2
+            vengeful = { monthly_piety = -0.5 }
+            sadistic = { monthly_piety = -0.5 }
+            lustful = { monthly_piety = -0.5 }
+        }
+    }
+}
+
+
+tenet_sola_gratia = {
+    icon = tenet_consolamentum
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_sola_gratia }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        OR = { 
+            religion_tag = christianity_religion
+        }
+    }
+    
+    character_modifier = { 
+        build_gold_cost = -0.05
+        development_growth_factor = -0.05
+        monthly_lifestyle_xp_gain_mult = 0.05
+        stress_gain_mult = 0.1
+    }
+}

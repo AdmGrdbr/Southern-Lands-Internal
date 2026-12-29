@@ -1,0 +1,74 @@
+﻿
+mining_success_chance = {
+	alias = { mining_success_chance_no_prefix }
+	texture = "gfx/interface/icons/activities/activity_mining.dds"
+	parent = activity
+}
+
+mineral_resource = {
+	alias = { mineral_resources resource resources }
+	texture = "gfx/interface/icons/activities/activity_mining.dds"
+	parent = activity
+}
+
+
+
+muhim = {
+	
+}
+
+the_bad_times = {
+	texture = "gfx/interface/icons/faith/aftertheendtorch.dds"
+}
+
+australian_outback = {
+	texture = "gfx/interface/icons/icon_county_fertility.dds"
+	parent = situation
+	alias = { the_outback }
+}
+
+
+the_second_flood = {
+	texture = "gfx/interface/icons/faith/te_ao_maori.dds"
+}
+
+polynesian_migration = {
+	texture = "gfx/interface/icons/casus_bellis/polynesian_migration.dds"
+}
+
+
+bushfire = {
+	texture = "gfx/interface/icons/situation_types/natural_disaster_generic.dds"
+	alias = {
+		bushfires
+	}
+}
+volcanic_eruption = {
+	parent = disaster
+	texture = "gfx/interface/icons/situation_types/natural_disaster_volcanic_eruption.dds"
+	alias = {
+		volcanic_eruptions
+	}
+}
+
+the_second_flood = {
+	texture = "gfx/interface/icons/faith/te_ao_maori.dds"
+}
+
+te_riri_pakeha = {
+	texture = "gfx/interface/icons/faith/te_ao_maori.dds"
+}
+polynesian_migration = {
+	texture = "gfx/interface/icons/casus_bellis/polynesian_migration.dds"
+}
+treaty_of_waitangi = {
+	texture = "gfx/interface/icons/faith_doctrines/special_doctrine_treaty_of_waitangi_reversed.dds"
+}
+
+the_silence = {
+	texture = "gfx/interface/icons/faith/southernman.dds"
+}
+
+autonomy = {
+	texture = "gfx/interface/icons/faith/southernman.dds"
+}

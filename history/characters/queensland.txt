@@ -1,0 +1,515 @@
+﻿#######################
+# KINGDOM OF SUNSHINE #
+#######################
+
+### irwin lineage ###
+#m_names: Steve Stephen Robert Clarence Bob Chandler
+#f_names: Terri Sue Bindi Grace Lyn
+
+irwin_steve = {
+    name = "Steve"
+    dynasty = irwin
+    culture = melburnian
+    rite = intertidal
+
+    1962.2.22 = { birth = yes }
+    2006.9.4 = { death = yes }
+}
+irwin_robert = {
+    name = "Robert"
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    father = irwin_steve
+    2003.12.1 = { birth = yes }
+    2095.1.1 = { death = yes }
+}
+irwin_bindi = {
+    name = "Bindi"
+    female = yes
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    father = irwin_steve
+    1998.7.24 = { birth = yes }
+    2087.1.1 = { death = yes }
+}
+irwin_grace = {
+    name = "Grace"
+    female = yes
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    mother = irwin_bindi
+    2021.3.25 = { birth = yes }
+    2099.1.1 = { death = yes }
+}
+irwin0 = {
+    name = "Robert"
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    mother = irwin_grace
+    2055.1.1 = { birth = yes }
+    2130.1.1 = { death = yes }
+}
+irwin01 = {
+    name = "Chandler"
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    father = irwin0
+    2090.1.1 = { birth = yes }
+    2175.1.1 = { death = yes }
+}
+irwin02 = {
+    name = "Steve"
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    father = irwin01
+    2125.1.1 = { birth = yes }
+    2210.1.1 = { death = yes }
+}
+irwin03 = {
+    name = "Chandler"
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    father = irwin02
+    2160.1.1 = { birth = yes }
+    2245.1.1 = { death = yes }
+}
+irwin04 = {
+    name = "Lyn"
+    female = yes
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    father = irwin03
+    2195.1.1 = { birth = yes }
+    2280.1.1 = { death = yes }
+}
+irwin05 = {
+    name = "Bob"
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    mother = irwin04
+    2230.1.1 = { birth = yes }
+    2315.1.1 = { death = yes }
+}
+irwin06 = {
+    name = "Susan"
+    female = yes
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    father = irwin05
+    2265.1.1 = { birth = yes }
+    2350.1.1 = { death = yes }
+}
+irwin07 = {
+    name = "Bindi"
+    female = yes
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    mother = irwin06
+    2300.1.1 = { birth = yes }
+    2385.1.1 = { death = yes }
+}
+irwin08 = {
+    name = "Lyn"
+    female = yes
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    mother = irwin07
+    2335.1.1 = { birth = yes }
+    2410.1.1 = { death = yes }
+}
+irwin09 = {
+    name = "Chandler"
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    mother = irwin08
+    2360.1.1 = { birth = yes }
+    2445.1.1 = { death = yes }
+}
+irwin10 = {
+    name = "Lyn"
+    female = yes
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    father = irwin09
+    2395.1.1 = { birth = yes }
+    2480.1.1 = { death = yes }
+}
+irwin01A = {
+    name = "Steve"
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    mother = irwin10
+    2430.1.1 = { birth = yes }
+    2515.1.1 = { death = yes }
+}
+irwin011 = {
+    name = "Susan"
+    female = yes
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    father = irwin01A
+    2465.1.1 = { birth = yes }
+    2550.1.1 = { death = yes }
+}
+irwin012 = {
+    name = "Bindi"
+    female = yes
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    mother = irwin011
+    2500.1.1 = { birth = yes }
+    2585.1.1 = { death = yes }
+}
+irwin013 = {
+    name = "Julia"
+    female = yes
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    mother = irwin012
+    2535.1.1 = { birth = yes }
+    2610.1.1 = { death = yes }
+}
+irwin014 = {
+    name = "Clarence"
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    mother = irwin013
+    2560.1.1 = { birth = yes }
+    2645.1.1 = { death = yes }
+}
+irwin1 = {
+    name = "Robert"
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    father = irwin014
+    2595.1.1 = { birth = yes }
+}
+irwin2A = {
+    name = "Susan"
+    female = yes
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    father = irwin1
+    2625.1.1 = { birth = yes }
+}
+irwin2B = {
+    name = "Clarence"
+    dynasty = irwin
+    culture = sunnie
+    rite = intertidal
+
+    father = irwin1
+    2630.1.1 = { birth = yes }
+}
+
+gigarbora0 = {
+    name = "Alinta"
+    dynasty = gigarbora
+    rite = intertidal
+    culture = gubbi_gubbi
+    2650.1.1 = { birth = yes }
+}
+sunshine0 = {
+
+	name = "Willow"
+    female = yes
+	rite = intertidal
+    culture = sunnie
+    2650.1.1 = { birth = yes }
+}
+kgari0 = {
+    name = "Olga"
+    rite = intertidal
+    culture = sunnie
+    2630.1.1 = { birth = yes }
+}
+##########################
+# KINGDOM OF MORETON BAY #
+##########################
+
+## Brisbane ##
+bridger_000 = {
+    name = "William"
+    dynasty = bridger
+    rite = masonic
+    culture = brissie
+    2538.10.16 = { birth = yes }
+}
+bridger_001 = {
+    name = "Brisbane"
+    dynasty = bridger
+    rite = masonic
+    culture = brissie
+    father = bridger_000
+    2557.8.22 = { birth = yes }
+}
+bridger_002 = {
+    name = "Victoria"
+    female = yes
+    dynasty = bridger
+    rite = masonic
+    culture = brissie
+    father = bridger_001
+    2574.6.15 = { birth = yes }
+}
+bridger_010 = {
+    name = "Victoria"
+    female = yes
+    dynasty = bridger
+    rite = masonic
+    culture = brissie
+    mother = bridger_002
+    2597.6.15 = { birth = yes }
+}
+
+bridger0 = {
+    name = "Fortitude"
+    dynasty = bridger
+    rite = masonic
+    culture = brissie
+    mother = bridger_010
+    #dna = dna_fortitude_bridger
+    trait = patient
+    trait = deceitful
+    trait = arrogant
+
+	trait = intellect_good_2
+    trait = education_stewardship_3
+
+    trait = lifestyle_freemason
+
+    2632.4.30 = { birth = yes }
+    2666.1.1 = {
+        add_trait_xp = {
+            trait = lifestyle_freemason
+            value = 100
+        }
+    }
+}
+
+bridger1 = {
+    name = "William"
+    dynasty = bridger
+    rite = masonic
+    culture = brissie
+    mother = bridger_010
+
+    trait = lifestyle_freemason
+    2635.3.30 = { birth = yes }
+}
+
+bridger2 = {
+    name = "Victoria"
+    female = yes
+    dynasty = bridger
+    rite = masonic
+    culture = brissie
+    father = bridger0
+
+    trait = lifestyle_freemason
+    2653.6.15 = { birth = yes }
+}
+
+##Loganlea
+vegas0 = {
+    name = "Patrick"
+    dynasty = vegas
+    rite = salvationist
+    culture = brissie
+    2628.6.8 = { birth = yes }
+}
+
+##Moreton Bay
+longman0 = {
+    name = "Artemsia"
+    dynasty = longman
+    rite = intertidal
+    culture = brissie
+    2624.4.2 = { birth = yes }
+}
+
+toowong0 = {
+    name = "Jiang"
+    #dynasty = toowong0
+    rite = xinyang
+    culture = brissie
+    2639.7.7 = { birth = yes }
+}
+
+quandamooka0 = {
+    name = "Kabul"
+    dynasty = noonuccal
+    rite = indigenous
+    culture = bundjalung
+    2642.1.3 = { birth = yes }
+}
+
+##Ipswich
+limestone0 = {
+    name = "Amberley"
+    dynasty = limestone
+    rite = salvationist
+    culture = brissie
+    2624.4.2 = { birth = yes }
+}
+
+## Gold Coast ##
+
+dorado0 = {
+    name = "Mitchell"
+    dynasty = dorado
+    
+    rite = salvationist
+    culture = goldie
+    2638.1.1 = { birth = yes }
+}
+dorado1 = {
+    name = "Mitchell"
+    dynasty = dorado
+    
+    rite = salvationist
+    culture = goldie
+    2615.1.1 = { birth = yes }
+    2666.1.1 = {
+        give_nickname = nick_the_younger
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+}
+goldie0 = {
+	name = "Georgia"
+    female = yes
+    dynasty = blumburg
+	rite = salvationist
+    culture = goldie
+    2650.1.1 = { birth = yes }
+}
+
+### Upper Brisbane River ###
+somerset0 = {
+    name = "Robert"
+    dynasty = hudson
+    rite = salvationist
+    culture = brissie
+    2650.1.1 = { birth = yes }
+}
+lockyer0 = {
+    name = "Laura"
+    dynasty = desrosiers
+    female = yes
+    rite = salvationist
+    culture = brissie
+    2650.1.1 = { birth = yes }
+}
+
+########################
+## KINGDOM OF BURNETT ##
+########################
+
+## Burnett
+lungfish0 = {
+    name = "Charlie"
+    dynasty = lungfish
+    rite = intertidal
+    culture = bundie
+	
+	female = yes
+	
+    2640.1.1 = { birth = yes }
+}
+lungfish1 = {
+    name = "Sarah"
+    female = yes
+    dynasty = lungfish
+    rite = elizabethan
+    culture = bundie
+    2640.1.1 = { birth = yes }
+}
+cherbourg0 = {
+    name = "Jones"
+    dynasty = kulibora
+    rite = intertidal
+    culture = gubbi_gubbi
+    2640.1.1 = { birth = yes }
+}
+burnett0 = {
+	name = "Quinn"
+    female = yes
+    dynasty = callide
+	rite = elizabethan
+    culture = bundie
+    2650.1.1 = { birth = yes }
+}
+
+## Bundaburg ##
+
+brewer0 = {
+    name = "Harry"
+    dynasty = brewer
+    rite = intertidal
+    culture = bundie
+    2650.1.1 = { birth = yes }
+}
+bundaburg0 = {
+	name = "Delilah"
+    female = yes
+    dynasty = hinkler
+	rite = intertidal
+    culture = bundie
+    2650.1.1 = { birth = yes }
+}
+
+gladstone0 = {
+    name = "Stewart"
+    dynasty_house = cutter
+    rite = elizabethan
+    culture = rockie
+    2650.1.1 = { birth = yes }
+}
+
+

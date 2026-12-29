@@ -1,0 +1,311 @@
+﻿
+### NEW
+	doctrine_gender_business = {
+		doctrine_group_type = doctrine_gender
+		index = 3
+		divergence = 20
+
+		piety_cost = {
+			value = faith_doctrine_cost_high
+			if = {
+				limit = { has_doctrine = doctrine_gender_business }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			gender_equal_law = yes
+			combatant_must_be_male_if_no_roco = yes
+			male_claims_are_weak = yes
+			female_claims_are_weak = yes
+		}
+	}
+
+
+## Funeral Doctrine
+	doctrine_funeral_water_burial = {
+		doctrine_group_type = doctrine_funeral
+		index = 6
+		divergence = 2.5
+		piety_cost = {
+			value = faith_doctrine_cost_mid
+			if = {
+				limit = { has_doctrine = doctrine_funeral_water_burial }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			water_burials_active = yes
+		}
+	}
+
+	doctrine_funeral_celebration_of_life = { # Life Celebrations
+		doctrine_group_type = doctrine_funeral
+		index = 7
+		divergence = 2.5
+		piety_cost = {
+			value = faith_doctrine_cost_mid
+			if = {
+				limit = { has_doctrine = doctrine_funeral_celebration_of_life }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			celebration_of_life_funeral = yes
+		}
+	}
+
+	doctrine_funeral_consecrative = { # State/Military-esque honors
+
+		doctrine_group_type = doctrine_funeral
+		index = 7
+		divergence = 2.5
+		piety_cost = {
+			value = faith_doctrine_cost_mid
+			if = {
+				limit = { has_doctrine = doctrine_funeral_consecrative }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			consecrative_funeral = yes
+		}
+	}
+
+	doctrine_funeral_nature_burial = { # irl nature burials
+
+		doctrine_group_type = doctrine_funeral
+		index = 8
+		divergence = 2.5
+
+		piety_cost = {
+			value = faith_doctrine_cost_mid
+			if = {
+				limit = { has_doctrine = doctrine_funeral_nature_burial }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			nature_burials_active = yes
+		}
+		character_modifier = {
+			negate_health_penalty_add = 0.25
+		}
+	}
+
+	doctrine_funeral_taboo = { # does not see funerals as something warranting hosting an activity
+		doctrine_group_type = doctrine_funeral
+		index = 9
+		divergence = 2.5
+		
+		piety_cost = {
+			value = faith_doctrine_cost_mid
+			if = {
+				limit = { has_doctrine = doctrine_funeral_nature_burial }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		parameters = {
+			cannot_do_funeral_activity = yes
+		}
+		character_modifier = {
+			negate_health_penalty_add = 0.25
+			stress_gain_mult = -0.1
+			legitimacy_gain_mult = 0.07
+		}
+	}
+
+
+
+### Special Tolerencies
+
+	special_doctrine_progressive_revelation = {
+		doctrine_group_type = special_tolerance
+
+		is_shown = {
+			has_doctrine = special_doctrine_progressive_revelation
+		}
+
+		can_pick = { 
+			has_doctrine = special_doctrine_progressive_revelation
+		}
+		
+		parameters = {
+			hostility_same_religion = 1
+			hostility_same_family = 1
+			hostility_others = 1
+		}
+	}
+
+	# Judaism
+	special_doctrine_shema_yisrael = {
+		doctrine_group_type = special_tolerance
+
+		is_shown = {
+			has_doctrine = special_doctrine_shema_yisrael
+		}
+
+		can_pick = { 
+			has_doctrine = special_doctrine_shema_yisrael 
+			custom_description = {
+				text = WITHIN_REASONABLE_BOUNDS
+				NOR = {
+					has_tenet = tenet_human_sacrifice
+					has_tenet = tenet_gruesome_festivals 
+					has_tenet = tenet_consolamentum 
+					has_tenet = tenet_sacrificial_ceremonies 
+					has_tenet = tenet_carnal_exaltation 
+					has_tenet = tenet_divine_marriage 
+					has_tenet = tenet_gnosticism 
+					has_tenet = tenet_ritual_cannibalism 
+				}
+			}
+		}
+		
+		parameters = {
+			hostility_override_special_doctrine_shema_yisrael = 1
+		}
+	}
+
+	# Fraternity
+	# Freemasons are required to have a belief in a "supreme being"
+	# Abrahamic Faiths pass
+	# some Dharmic Faiths pass
+	# Polytheists don't pass
+	special_doctrine_supreme_being = {
+		doctrine_group_type = special_tolerance
+		
+		is_shown = {
+			has_doctrine = special_doctrine_supreme_being
+		}
+
+		can_pick = { 
+			has_doctrine = special_doctrine_supreme_being
+		}
+	}
+
+	special_doctrine_ecumenical_christian = {
+		parameters = {
+			hostility_override_special_doctrine_ecumenical_christian = 1
+		}
+	}
+
+	# Hates everyone and is hated by everyone - Functional "Other" option for when the player can't pick anything else
+	special_doctrine_apostate = {
+		is_shown = {
+			always = yes
+		}
+		
+		piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = special_doctrine_apostate }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		
+		character_modifier = {
+			advantage_against_coreligionists = 5
+		}
+		
+		parameters = {
+			same_hof_hostility_override = 1
+		}
+	}
+
+	special_doctrine_ik_onkar = {
+		is_shown = {
+			has_doctrine = special_doctrine_ik_onkar
+		}
+		parameters = {
+			hostility_override_special_doctrine_is_islamic_faith = 1
+			same_hof_hostility_override = 0
+		}
+	}
+
+	special_doctrine_treaty_of_waitangi = {
+		icon = "special_doctrine_treaty_of_waitangi"
+		is_shown = {
+			has_doctrine = special_doctrine_treaty_of_waitangi
+		}
+		parameters = {
+			hostility_override_special_doctrine_treaty_of_waitangi = 1
+			same_hof_hostility_override = 0
+		}
+	}
+
+
+
+
+## Anachronous Tolerencies ##
+
+# doctrine_commonwealth_tolerance = {
+# 	group = "main_group"
+# 	is_available_on_create = {
+# 		religion_tag = commonwealth_religion
+# 	}
+	
+# 	special_doctrine_crown_in_parliament = {
+# 		piety_cost = {
+# 			value = faith_doctrine_cost_low # always a small extra cost, regardless of if the old faith had this doctrine
+# 		}
+		
+# 		can_pick = {
+# 			custom_description = {
+# 				text = require_doctrine_temporal_head_trigger
+# 				doctrine:doctrine_temporal_head = { is_in_list = selected_doctrines }
+# 			}
+# 		}
+		
+# 		parameters = {
+# 			#follows_americanist_presidency = yes
+# 			hostility_override_special_doctrine_crown_in_parliament = 1
+# 			hostility_override_special_doctrine_monarchist = 1
+# 		}
+# 	}
+# 	special_doctrine_crown_dominion = {
+# 		piety_cost = {
+# 			value = faith_doctrine_cost_mid
+# 			if = {
+# 				limit = { has_doctrine = special_doctrine_crown_in_parliament }
+# 				multiply = faith_unchanged_doctrine_cost_mult
+# 			}
+# 		}
+		
+# 		character_modifier = {
+# 			advantage_against_coreligionists = 2
+# 			attacker_advantage = 2
+# 		}
+# 		parameters = {
+# 			hostility_override_special_doctrine_crown_dominion = 1
+# 		}
+# 	}
+# }
+
+# doctrine_unionist_tolerance = {
+# 	special_doctrine_one_but_many = {
+# 				piety_cost = {
+# 			value = faith_doctrine_cost_mid
+# 			if = {
+# 				limit = { has_doctrine = special_doctrine_crown_in_parliament }
+# 				multiply = faith_unchanged_doctrine_cost_mult
+# 			}
+# 		}
+# 		parameters = {
+# 			hostility_override_special_doctrine_one_but_many = 1
+# 		}
+# 	}
+# 	special_doctrine_nothing_to_lose = {
+# 				piety_cost = {
+# 			value = faith_doctrine_cost_mid
+# 			if = {
+# 				limit = { has_doctrine = special_doctrine_crown_in_parliament }
+# 				multiply = faith_unchanged_doctrine_cost_mult
+# 			}
+# 		}
+# 		character_modifier = {
+# 			advantage_against_coreligionists = 2
+# 			attacker_advantage = 2
+# 		}
+# 	}
+# }
+

@@ -1,0 +1,83 @@
+﻿#### Local Types ####
+@great_fleet = "gfx/interface/icons/culture_innovations/great_fleet.dds"
+@vegemite_barrel = "gfx/interface/icons/culture_innovations/vegemite_barrel.dds"
+
+
+#culture_group_military
+innovation_waka_hourua = { 
+	skill = martial
+	group = culture_group_military
+	culture_era = culture_era_early_medieval
+	region = world_zealandia
+	icon = @great_fleet
+
+	potential = {
+		has_innovation = innovation_polynesian_canoes
+
+		OR = {
+			has_cultural_pillar = heritage_maori
+			has_cultural_pillar = heritage_moriori
+		}
+	}
+
+	character_modifier = {
+		embarkation_cost_mult = 0.1
+		naval_speed = 0.25
+		monthly_piety = 0.05
+    	monthly_prestige = 0.2
+	}
+	
+	custom = unlock_polynesian_migration_cb
+
+	flag = global_regional
+	flag = early_medieval_era_regional
+	
+	ai_weight_for_fascination = {
+		value = 100
+	}
+}
+
+#culture_group_civic
+innovation_yeast_extract = {
+	skill = stewardship
+	group = culture_group_civic
+	culture_era = culture_era_early_medieval
+	icon = @vegemite_barrel
+
+	asset = { #Marmite
+		trigger = {
+			OR = {
+				has_cultural_pillar = heritage_maori
+				has_cultural_pillar = heritage_pakeha
+				has_cultural_pillar = heritage_moriori
+			}
+		}
+		name = innovation_marmite
+	}
+
+	asset = { #Vegemite
+    	trigger = {
+        	culture_has_any_australian_heritage_pillar_trigger
+		}
+		name = innovation_vegemite
+	}
+
+
+ 	potential = {
+        has_cultural_tradition = tradition_brewery
+    }
+
+	county_modifier = {
+		epidemic_resistance = 2
+		popular_opinion = 2
+    	monthly_county_control_growth_add = 0.05
+		supply_limit_mult = 0.05
+	}
+
+	flag = global_regular
+	flag = early_medieval_era_regular
+	
+	ai_weight_for_fascination = {
+		value = 100
+	}
+}

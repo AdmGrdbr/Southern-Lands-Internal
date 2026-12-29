@@ -1,0 +1,54 @@
+﻿##########
+###coffee
+##########
+produces_commodity_coffee = {
+	OR = {
+		any_sub_realm_barony = {
+			title_province = {
+				has_building_or_higher = plantation_coffee_01
+			}
+		}
+		domicile ?= {
+			has_domicile_building_or_higher = private_plantation_02_coffee
+		}
+	}
+	
+}
+
+imports_commodity_coffee = {
+	#TODO we might want to keep this on the title instead
+	has_variable = imports_commodity_coffee
+}
+
+exports_commodity_coffee = {
+	#TODO we might want to keep this on the title instead
+	has_variable = exports_commodity_coffee
+}
+
+can_export_commodity_coffee = {
+	OR = {
+		produces_commodity_coffee = yes
+		AND = {
+			imports_commodity_coffee = yes
+			government_has_mechanic = administrative
+			#highest_held_title_tier >= tier_duchy
+			
+			#let's see what happens if hops are limited to 5
+			NOT = {
+				has_character_modifier = import_commodity_coffee_modifier_distance_5
+			}
+		}
+	}
+	#check this later
+	#NOT = {
+	#	exports_commodity_coffee = yes
+	#}
+}
+
+can_import_commodity_coffee = {
+	produces_commodity_coffee = no
+	
+	#check this later
+	#imports_commodity_coffee = no
+}
+

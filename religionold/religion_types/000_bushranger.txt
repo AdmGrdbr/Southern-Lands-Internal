@@ -1,0 +1,535 @@
+﻿bushranger_religion = {
+	family = rf_pagan
+	graphical_faith = pagan_gfx
+	doctrine = pagan_hostility_doctrine 
+	pagan_roots = yes
+	doctrine = special_doctrine_is_bushranger_faith
+
+	#Main Group
+	doctrine = doctrine_polytheist
+	doctrine = doctrine_spiritual_head
+	doctrine = doctrine_gender_equal
+	doctrine = doctrine_pluralism_righteous
+	doctrine = doctrine_theocracy_temporal
+
+	#Marriage
+	doctrine = doctrine_polygamy
+	doctrine = doctrine_divorce_approval
+	doctrine = doctrine_bastardry_legitimization
+	doctrine = doctrine_consanguinity_aunt_nephew_and_uncle_niece
+
+	#Crimes
+	doctrine = doctrine_homosexuality_shunned
+	doctrine = doctrine_adultery_men_accepted
+	doctrine = doctrine_adultery_women_shunned
+	doctrine = doctrine_kinslaying_extended_family_crime
+	doctrine = doctrine_deviancy_accepted
+	doctrine = doctrine_witchcraft_accepted
+
+	#Clerical Functions
+	doctrine = doctrine_clerical_function_taxation
+	doctrine = doctrine_clerical_gender_either
+	doctrine = doctrine_clerical_marriage_allowed
+	doctrine = doctrine_clerical_succession_temporal_appointment
+	doctrine = doctrine_pilgrimage_encouraged
+	#Coronation tradition
+	doctrine = doctrine_no_anointment
+	
+	doctrine = doctrine_funeral_stoic
+	
+	doctrine = doctrine_building_temple_pagan
+	
+	traits = {
+		virtues = { ambitious vengeful just }
+		sins = { craven arbitrary honest }
+	}
+
+	custom_faith_icons = {
+		custom_faith_1 custom_faith_2 custom_faith_3 custom_faith_4 custom_faith_5 custom_faith_6 custom_faith_7 custom_faith_8 custom_faith_9 custom_faith_10 dualism_custom_1 zoroastrian_custom_1 zoroastrian_custom_2 buddhism_custom_1 buddhism_custom_2 buddhism_custom_3 buddhism_custom_4 taoism_custom_1 yazidi_custom_1 sunni_custom_2 sunni_custom_3 sunni_custom_4 muhakkima_1 muhakkima_2 muhakkima_4 muhakkima_5 muhakkima_6 judaism_custom_1 custom_faith_fp1_fenrir custom_faith_fp1_irminsul custom_faith_fp1_jormungandr custom_faith_fp1_odins_ravens custom_faith_fp1_runestone_moon custom_faith_fp1_thors_hammer custom_faith_fp1_valknut custom_faith_fp1_yggdrasil custom_faith_boromian_circles custom_faith_lotus custom_faith_aum_tibetan custom_faith_pentagram custom_faith_pentagram_inverted custom_faith_burning_bush custom_faith_allah custom_faith_gankyil custom_faith_eye_of_providence custom_faith_dove custom_faith_ichthys custom_faith_lamb custom_faith_black_sheep custom_faith_ankh custom_faith_chi_rho custom_faith_hamsa custom_faith_cool_s
+	}
+
+	holy_order_names = {
+		{ name = "holy_order_wild_colonial_boys" }
+	}
+	holy_order_maa = { bush_hunter }
+	
+	localization = {
+		HighGodName = bushranger_high_god_name
+		HighGodName2 = bushranger_high_god_name
+		HighGodName3 = bushranger_high_god_name
+		HighGodNamePossessive = bushranger_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_HE
+		HighGodHerselfHimself = CHARACTER_HIMSELF
+		HighGodHerHis = CHARACTER_HERHIS_HIS
+		HighGodNameAlternate = bushranger_high_god_name_alternate
+		HighGodNameAlternatePossessive = bushranger_high_god_name_alternate_possessive
+
+		#Creator
+		CreatorName = bushranger_creator_god_name
+		CreatorNamePossessive = bushranger_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_IT
+		CreatorHerHis = CHARACTER_HERHIS_ITS
+		CreatorHerHim = CHARACTER_HERHIM_IT
+
+		#HealthGod
+		HealthGodName = bushranger_health_god_name
+		HealthGodNamePossessive = bushranger_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_HE
+		HealthGodHerHis = CHARACTER_HERHIS_HIS
+		HealthGodHerHim = CHARACTER_HERHIM_HIM
+		
+		#FertilityGod
+		FertilityGodName = bushranger_fertility_god_name
+		FertilityGodNamePossessive = bushranger_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_SHE
+		FertilityGodHerHis = CHARACTER_HERHIS_HER
+		FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+		#WealthGod
+		WealthGodName = bushranger_wealth_god_name
+		WealthGodNamePossessive = bushranger_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_HE
+		WealthGodHerHis = CHARACTER_HERHIS_HIS
+		WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#HouseholdGod
+		HouseholdGodName = bushranger_household_god_name
+		HouseholdGodNamePossessive = bushranger_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_HE
+		HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+		HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FateGod
+		FateGodName = bushranger_fate_god_name
+		FateGodNamePossessive = bushranger_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_HE
+		FateGodHerHis = CHARACTER_HERHIS_HIS
+		FateGodHerHim = CHARACTER_HERHIM_HIM
+
+		#KnowledgeGod
+		KnowledgeGodName = bushranger_knowledge_god_name
+		KnowledgeGodNamePossessive = bushranger_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WarGod
+		WarGodName = bushranger_war_god_name
+		WarGodNamePossessive = bushranger_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_HE
+		WarGodHerHis = CHARACTER_HERHIS_HIS
+		WarGodHerHim = CHARACTER_HERHIM_HIM
+
+		#TricksterGod
+		TricksterGodName = bushranger_trickster_god_name
+		TricksterGodNamePossessive = bushranger_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_SHE
+		TricksterGodHerHis = CHARACTER_HERHIS_HER
+		TricksterGodHerHim = CHARACTER_HERHIM_HER
+
+		#NightGod
+		NightGodName = bushranger_night_god_name
+		NightGodNamePossessive = bushranger_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_HE
+		NightGodHerHis = CHARACTER_HERHIS_HIS
+		NightGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WaterGod
+		WaterGodName = bushranger_water_god_name
+		WaterGodNamePossessive = bushranger_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_IT
+		WaterGodHerHis = CHARACTER_HERHIS_ITS
+		WaterGodHerHim = CHARACTER_HERHIM_IT
+
+
+		GoodGodNames = { 
+			bushranger_high_god_name 
+			bushranger_high_god_name_alternate 
+			bushranger_health_god_name 
+			bushranger_fertility_god_name 
+			bushranger_wealth_god_name 
+			bushranger_household_god_name 
+			bushranger_knowledge_god_name 
+			bushranger_war_god_name 
+			bushranger_water_god_name
+			bushranger_creator_god_name
+			bushranger_night_god_name
+			bushranger_death_deity_name
+		}
+		PantheonTerm = bushranger_pantheon
+		PantheonTerm2 = bushranger_pantheon
+		PantheonTerm3 = bushranger_pantheon
+		PantheonTermHasHave = pantheon_term_have
+		DevilName = bushranger_devil_name
+		DevilNamePossessive = bushranger_devil_name_possessive
+		DevilSheHe = CHARACTER_SHEHE_HE
+		DevilHerHis = CHARACTER_HERHIS_HIS
+		DevilHerselfHimself = CHARACTER_HIMSELF
+		EvilGodNames = { 
+			bushranger_devil_name  
+		}
+		HouseOfWorship = bushranger_house_of_worship
+		HouseOfWorship2 = bushranger_house_of_worship
+		HouseOfWorship3 = bushranger_house_of_worship
+		HouseOfWorshipPlural = bushranger_house_of_worship_plural
+		ReligiousSymbol = bushranger_religious_symbol
+		ReligiousSymbol2 = bushranger_religious_symbol
+		ReligiousSymbol3 = bushranger_religious_symbol
+		ReligiousText = bushranger_religious_text
+		ReligiousText2 = bushranger_religious_text
+		ReligiousText3 = bushranger_religious_text
+		ReligiousHeadName = bushranger_religious_head_title
+		ReligiousHeadTitleName = bushranger_religious_head_title_name
+		DevoteeMale = bushranger_devotee_male
+		DevoteeMalePlural = bushranger_devotee_male_plural
+		DevoteeFemale = bushranger_devotee_female
+		DevoteeFemalePlural = bushranger_devotee_female_plural
+		DevoteeNeuter = bushranger_devotee_neuter
+		DevoteeNeuterPlural = bushranger_devotee_neuter_plural
+		PriestMale = bushranger_priest
+		PriestMalePlural = bushranger_priest_plural
+		PriestFemale = bushranger_priest_female
+		PriestFemalePlural = bushranger_priest_female_plural
+		PriestNeuter = bushranger_priest
+		PriestNeuterPlural = bushranger_priest_plural
+		AltPriestTermPlural = bushranger_priest_plural
+		BishopMale = bushranger_priest
+		BishopMalePlural = bushranger_priest_plural
+		BishopFemale = bushranger_priest
+		BishopFemalePlural = bushranger_priest_plural
+		BishopNeuter = bushranger_priest
+		BishopNeuterPlural = bushranger_priest_plural
+		DivineRealm = bushranger_divine_realm
+		DivineRealm2 = bushranger_divine_realm
+		DivineRealm3 = bushranger_divine_realm
+		PositiveAfterLife = bushranger_positive_afterlife
+		PositiveAfterLife2 = bushranger_positive_afterlife
+		PositiveAfterLife3 = bushranger_positive_afterlife
+		NegativeAfterLife = bushranger_negative_afterlife
+		NegativeAfterLife2 = bushranger_negative_afterlife
+		NegativeAfterLife3 = bushranger_negative_afterlife
+		DeathDeityName = bushranger_death_deity_name
+		DeathDeityNamePossessive = bushranger_death_deity_name_possessive
+		DeathDeitySheHe = CHARACTER_SHEHE_HE
+		DeathDeityHerHis = CHARACTER_HERHIS_HIS
+		DeathDeityHerHim = CHARACTER_HERHIM_HIM
+		WitchGodName = witchgodname_bushranger
+		WitchGodNamePossessive = witchgodname_bushranger_possessive
+		WitchGodHerHis = CHARACTER_HERHIS_HIS
+		WitchGodSheHe = CHARACTER_SHEHE_HE
+		WitchGodHerHim = CHARACTER_HERHIM_HIM
+		WitchGodMistressMaster = master
+		WitchGodMotherFather = father
+
+		GHWName = ghw_great_holy_war
+		GHWNamePlural = ghw_great_holy_wars
+	}	
+
+	faiths = {
+		thunderbolter = {
+			color = { 255 168 71 }
+			icon = thunderbolter
+			reformed_icon = thunderbolter
+
+			holy_site = uralla
+			holy_site = inverell
+			holy_site = gloucester
+			holy_site = sydney
+			holy_site = bourke
+			
+			doctrine = unreformed_faith_doctrine
+			
+			doctrine = tenet_wild_colonial_boys
+			doctrine = tenet_religious_legal_pronouncements
+			doctrine = tenet_ritual_hospitality
+
+			localization = {
+				# HighGodName = thunderbolter_high_god_name
+				# HighGodNamePossessive = thunderbolter_high_god_name_possessive
+				# HighGodNameSheHe = CHARACTER_SHEHE_HE
+				# HighGodHerselfHimself = CHARACTER_HIMSELF
+				# HighGodHerHis = CHARACTER_HERHIS_HIS
+				# HighGodNameAlternate = thunderbolter_high_god_name_alternate
+				# HighGodNameAlternatePossessive = thunderbolter_high_god_name_alternate_possessive
+				
+				# WarGodName = thunderbolter_war_god_name
+				# WarGodNamePossessive = thunderbolter_war_god_name_possessive
+				# WarGodSheHe = CHARACTER_SHEHE_HE
+				# WarGodHerHis = CHARACTER_HERHIS_HIS
+				# WarGodHerHim = CHARACTER_HERHIM_HIM
+			}
+		}
+		
+		jandamarran = {
+			color = { 186 51 82 }
+			icon = jandamarran
+			reformed_icon = jandamarran
+
+			holy_site = fitzroy_crossing
+			holy_site = derby
+			holy_site = perth
+			holy_site = bandilngan
+			holy_site = dimalurru
+			
+			doctrine = unreformed_faith_doctrine
+			
+			doctrine = tenet_heroic_stand
+			doctrine = tenet_dreamtime_syncretism
+			doctrine = tenet_bone_pointing
+
+			localization = {
+				HighGodName = bushranger_high_god_name
+				HighGodName2 = bushranger_high_god_name
+				HighGodName3 = bushranger_high_god_name
+				HighGodNamePossessive = bushranger_high_god_name_possessive
+				HighGodNameSheHe = CHARACTER_SHEHE_HE
+				HighGodHerselfHimself = CHARACTER_HIMSELF
+				HighGodHerHis = CHARACTER_HERHIS_HIS
+				HighGodNameAlternate = bushranger_high_god_name_alternate
+				HighGodNameAlternatePossessive = bushranger_high_god_name_alternate_possessive
+
+				#Creator
+				CreatorName = bushranger_creator_god_name
+				CreatorNamePossessive = bushranger_creator_god_name_possessive
+				CreatorSheHe = CHARACTER_SHEHE_IT
+				CreatorHerHis = CHARACTER_HERHIS_ITS
+				CreatorHerHim = CHARACTER_HERHIM_IT
+
+				#HealthGod
+				HealthGodName = bushranger_health_god_name
+				HealthGodNamePossessive = bushranger_health_god_name_possessive
+				HealthGodSheHe = CHARACTER_SHEHE_HE
+				HealthGodHerHis = CHARACTER_HERHIS_HIS
+				HealthGodHerHim = CHARACTER_HERHIM_HIM
+				
+				#FertilityGod
+				FertilityGodName = bushranger_fertility_god_name
+				FertilityGodNamePossessive = bushranger_fertility_god_name_possessive
+				FertilityGodSheHe = CHARACTER_SHEHE_SHE
+				FertilityGodHerHis = CHARACTER_HERHIS_HER
+				FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+				#WealthGod
+				WealthGodName = bushranger_wealth_god_name
+				WealthGodNamePossessive = bushranger_wealth_god_name_possessive
+				WealthGodSheHe = CHARACTER_SHEHE_HE
+				WealthGodHerHis = CHARACTER_HERHIS_HIS
+				WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+				#HouseholdGod
+				HouseholdGodName = bushranger_household_god_name
+				HouseholdGodNamePossessive = bushranger_household_god_name_possessive
+				HouseholdGodSheHe = CHARACTER_SHEHE_HE
+				HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+				HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+				#FateGod
+				FateGodName = bushranger_fate_god_name
+				FateGodNamePossessive = bushranger_fate_god_name_possessive
+				FateGodSheHe = CHARACTER_SHEHE_HE
+				FateGodHerHis = CHARACTER_HERHIS_HIS
+				FateGodHerHim = CHARACTER_HERHIM_HIM
+
+				#KnowledgeGod
+				KnowledgeGodName = bushranger_knowledge_god_name
+				KnowledgeGodNamePossessive = bushranger_knowledge_god_name_possessive
+				KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+				KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+				KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+				#WarGod
+				WarGodName = bushranger_war_god_name
+				WarGodNamePossessive = bushranger_war_god_name_possessive
+				WarGodSheHe = CHARACTER_SHEHE_HE
+				WarGodHerHis = CHARACTER_HERHIS_HIS
+				WarGodHerHim = CHARACTER_HERHIM_HIM
+
+				#TricksterGod
+				TricksterGodName = bushranger_trickster_god_name
+				TricksterGodNamePossessive = bushranger_trickster_god_name_possessive
+				TricksterGodSheHe = CHARACTER_SHEHE_SHE
+				TricksterGodHerHis = CHARACTER_HERHIS_HER
+				TricksterGodHerHim = CHARACTER_HERHIM_HER
+
+				#NightGod
+				NightGodName = bushranger_night_god_name
+				NightGodNamePossessive = bushranger_night_god_name_possessive
+				NightGodSheHe = CHARACTER_SHEHE_HE
+				NightGodHerHis = CHARACTER_HERHIS_HIS
+				NightGodHerHim = CHARACTER_HERHIM_HIM
+
+				#WaterGod
+				WaterGodName = bushranger_water_god_name
+				WaterGodNamePossessive = bushranger_water_god_name_possessive
+				WaterGodSheHe = CHARACTER_SHEHE_IT
+				WaterGodHerHis = CHARACTER_HERHIS_ITS
+				WaterGodHerHim = CHARACTER_HERHIM_IT
+
+
+				GoodGodNames = { 
+					bushranger_high_god_name 
+					bushranger_high_god_name_alternate 
+					bushranger_health_god_name 
+					bushranger_fertility_god_name 
+					bushranger_wealth_god_name 
+					bushranger_household_god_name 
+					bushranger_knowledge_god_name 
+					bushranger_war_god_name 
+					bushranger_water_god_name
+					bushranger_creator_god_name
+					bushranger_night_god_name
+					bushranger_death_deity_name
+				}
+				PantheonTerm = bushranger_pantheon
+				PantheonTerm2 = bushranger_pantheon
+				PantheonTerm3 = bushranger_pantheon
+				PantheonTermHasHave = pantheon_term_have
+				DevilName = bushranger_devil_name
+				DevilNamePossessive = bushranger_devil_name_possessive
+				DevilSheHe = CHARACTER_SHEHE_HE
+				DevilHerHis = CHARACTER_HERHIS_HIS
+				DevilHerselfHimself = CHARACTER_HIMSELF
+				EvilGodNames = { 
+					bushranger_devil_name  
+				}
+			}
+		}
+		
+		kellyan = {
+			color = { 79 79 79 }
+			icon = kellyan
+			reformed_icon = kellyan
+
+			holy_site = stringybark_creek
+			holy_site = melbourne
+			holy_site = jerilderie
+			holy_site = glenrowan
+			holy_site = euroa
+
+			doctrine = unreformed_faith_doctrine
+			
+			doctrine = tenet_wild_colonial_boys
+			doctrine = tenet_warmonger
+			doctrine = tenet_religious_legal_pronouncements
+		}
+		
+		moondyne = {
+			color = { 203 142 49 }
+			icon = moondyne
+			reformed_icon = moondyne
+
+			holy_site = fremantle
+			holy_site = moondyne
+			holy_site = moondyne_cave
+			holy_site = port_augusta
+			holy_site = westonia
+
+			doctrine = unreformed_faith_doctrine
+			
+			doctrine = tenet_wild_colonial_boys
+			doctrine = tenet_struggle_submission
+			doctrine = tenet_gnosticism
+			
+			localization = {
+				# HighGodName = moondyne_high_god_name
+				# HighGodNamePossessive = moondyne_high_god_name_possessive
+				# HighGodNameSheHe = CHARACTER_SHEHE_HE
+				# HighGodHerselfHimself = CHARACTER_HIMSELF
+				# HighGodHerHis = CHARACTER_HERHIS_HIS
+				# HighGodNameAlternate = moondyne_high_god_name_alternate
+				# HighGodNameAlternatePossessive = moondyne_high_god_name_alternate_possessive
+				
+				# WarGodName = moondyne_war_god_name
+				# WarGodNamePossessive = moondyne_war_god_name_possessive
+				# WarGodSheHe = CHARACTER_SHEHE_HE
+				# WarGodHerHis = CHARACTER_HERHIS_HIS
+				# WarGodHerHim = CHARACTER_HERHIM_HIM
+			}
+		}
+
+		ballader = {
+			color = { 204 187 57 }
+			icon = ballader
+			reformed_icon = ballader
+			doctrine = unreformed_faith_doctrine			
+			doctrine = tenet_melodic_transmission
+			doctrine = tenet_mendicant_preachers
+			doctrine = tenet_adaptive
+			
+			holy_site = winton_qld
+			holy_site = tamworth
+			holy_site = orange
+			holy_site = sydney
+			holy_site = snowy_river
+
+			holy_order_names = {
+				{ name = "holy_order_waltzing_matildas" }
+			}
+			
+			localization = {
+				HighGodName = ballader_high_god_name
+				HighGodNamePossessive = ballader_high_god_name_possessive
+				HighGodNameSheHe = CHARACTER_SHEHE_HE
+				HighGodHerselfHimself = CHARACTER_HIMSELF
+				HighGodHerHis = CHARACTER_HERHIS_HIS
+				HighGodNameAlternate = ballader_high_god_name_alternate
+				HighGodNameAlternatePossessive = ballader_high_god_name_alternate_possessive
+			}
+		}
+	
+		# lawsonist = {
+		# 	color = { 204 187 57 }
+		# 	icon = ballader
+		# 	reformed_icon = ballader
+		# 	doctrine = unreformed_faith_doctrine
+
+		# 	doctrine = tenet_melodic_transmission
+		# 	doctrine = tenet_mendicant_preachers
+		# 	doctrine = tenet_adaptive
+		# 	#aus todo			
+		# 	holy_site = winton_qld
+		# 	holy_site = tamworth
+		# 	holy_site = orange
+		# 	holy_site = sydney
+		# 	holy_site = snowy_river
+
+		# 	holy_order_names = {
+		# 		{ name = "holy_order_borderlanders" }
+		# 	}
+			
+		# 	localization = {
+		# 		HighGodName = ballader_high_god_name
+		# 		HighGodNamePossessive = ballader_high_god_name_possessive
+		# 		HighGodNameSheHe = CHARACTER_SHEHE_HE
+		# 		HighGodHerselfHimself = CHARACTER_HIMSELF
+		# 		HighGodHerHis = CHARACTER_HERHIS_HIS
+		# 		HighGodNameAlternate = ballader_high_god_name_alternate
+		# 		HighGodNameAlternatePossessive = ballader_high_god_name_alternate_possessive
+		# 	}
+		# }
+		
+		# TODO
+		southman = {
+			color = { 79 79 79 }
+			icon = southernman
+			reformed_icon = southernman
+
+			holy_site = aoraki #highest peak
+			holy_site = dunedin
+			holy_site = invercargill
+			holy_site = queenstown
+			holy_site = christchurch #James McKenzie arrested here
+
+			doctrine = unreformed_faith_doctrine
+			
+			doctrine = tenet_wild_colonial_boys
+			doctrine = tenet_warmonger
+			doctrine = tenet_religious_legal_pronouncements
+			
+			# Regional Tolerance
+			doctrine = special_doctrine_treaty_of_waitangi
+
+		}
+	
+	}
+}

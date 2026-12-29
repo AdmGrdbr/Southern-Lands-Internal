@@ -1,0 +1,1797 @@
+﻿# world_australia
+# > world_australia_tasmania
+# >> world_australia_tasmania_north # world_australia_tasmania_south # world_australia_tasmania_west # world_australia_tasmania_bass
+# > world_australia_victoria
+# > world_australia_southeastsa
+# > world_australia_vicriverina
+# > world_australia_nswriverina
+# > world_australia_highcountry
+# > world_australia_greaterwales
+# > world_australia_nswtablelands
+# > world_australia_murraydarling
+# > world_australia_northcoast
+# > world_australia_bordertablelands
+# > world_australia_northnsw
+# > world_australia_southaustralia
+# > world_australia_southeastsa
+# > world_australia_bight
+# > world_australia_centraldeserts
+# > world_australia_easterndeserts
+# > world_australia_westerndeserts
+# > world_australia_northaus
+# > world_australia_gulfcountry
+# > world_australia_wetnorth
+# > world_australia_midqueensland
+# > world_australia_southqueensland
+# > world_australia_steppe
+# > world_australia_westernaus
+# > world_australia_metrowesternaus
+# world_zealandia
+# > world_zealandia_ni
+# > world_zealandia_si
+
+
+world_australia_tasmania_north = {
+	duchies = {
+		d_launceston
+		d_dorset
+		d_break_of_day
+	}
+}
+world_australia_tasmania_south = {
+	duchies = {
+		d_hobart
+		d_spring_bay
+		d_northern_midlands
+		d_huon
+		d_derwent_valley
+		d_central_highlands
+		d_bathurst_harbour
+	}
+}
+world_australia_tasmania_west = {
+	duchies = {
+		d_devonport
+		d_west_coast
+		d_waratah
+		d_burnie
+		d_pieman_river
+		d_circular_head
+	}
+}
+world_australia_tasmania_bass = {
+	duchies = {
+		d_king_island
+		d_furneaux_group
+	}
+}
+world_australia_tasmania = {
+	regions = {
+		world_australia_tasmania_north
+		world_australia_tasmania_south
+		world_australia_tasmania_west
+		world_australia_tasmania_bass
+	}
+}
+
+world_australia_victoria_gippsland = {
+	duchies = {
+		d_wilsons_promontory
+		d_baw_baw
+		d_gippsland_lakes
+		d_lower_snowy
+	}
+}
+world_australia_victoria_portphillip = {
+	duchies = {
+		d_melbourne
+		d_werribee
+		d_mornington_peninsula
+		d_cardinia
+		d_yarra_river
+	}
+}
+world_australia_victoria_corangamite = {
+	duchies = {
+		d_geelong
+		d_goldfields
+		d_corangamite
+		d_otway
+	}
+}
+world_australia_victoria = {
+	regions = {
+		world_australia_victoria_corangamite
+		world_australia_victoria_portphillip
+		world_australia_victoria_gippsland
+	}
+}
+
+world_australia_southeastsa_glenelghopkins = {
+	duchies = {
+		d_moyne
+		d_ararat
+		d_grampians
+		d_lower_glenelg
+		d_upper_glenelg
+	}
+}
+world_australia_southeastsa_wimmera = {
+	duchies = {
+		d_hindmarsh
+		d_buloke
+		d_walpeup
+	}
+}
+world_australia_southeastsa_sasoutheast = {
+	duchies = {
+		d_wattle_range
+		d_naracoorte
+		d_kings_robe
+		d_the_coorong
+		d_big_desert
+		d_tatiara
+	}
+}
+world_australia_southeastsa = {
+	regions = {
+		world_australia_southeastsa_sasoutheast
+		world_australia_southeastsa_glenelghopkins
+		world_australia_southeastsa_wimmera
+	}
+}
+
+world_australia_vicriverina_northcentralvic = {
+	duchies = {
+		d_greater_bendigo
+		d_loddon
+		d_campaspe
+		d_swan_hill
+	}
+}
+world_australia_vicriverina_goulburnbroken = {
+	duchies = {
+		d_mitchell
+		d_rodney
+		d_murrindindi
+		d_moira
+		d_mansfield
+	}
+}
+world_australia_vicriverina_northeastvic = {
+	duchies = {
+		d_alpine
+		d_indigo
+		d_towong
+		d_murray_heights
+	}
+}
+world_australia_vicriverina = {
+	regions = {
+		world_australia_vicriverina_goulburnbroken
+		world_australia_vicriverina_northeastvic
+		world_australia_vicriverina_northcentralvic
+	}
+}
+
+world_australia_nswriverina_murray = {
+	duchies = {
+		d_murray_river
+		d_edward_river
+		d_federation
+		d_greater_hume
+	}
+}
+world_australia_nswriverina_eastriverina = {
+	duchies = {
+		d_griffith
+		d_cooper
+		d_lockhart
+	}
+}
+world_australia_nswriverina_westriverina = {
+	duchies = {
+		d_wakool
+		d_waradgery
+		d_murrumbidgee
+	}
+}
+world_australia_nswriverina = {
+	regions = {
+		world_australia_nswriverina_eastriverina
+		world_australia_nswriverina_westriverina
+		world_australia_nswriverina_murray
+	}
+}
+
+world_australia_highcountry_alpinehighlands = {
+	duchies = {
+		d_canberra
+		d_monaro
+		d_wellesley
+		d_upper_snowy
+		d_snowy_valleys
+		d_yass_valley
+	}
+}
+world_australia_highcountry_easternriverina = {
+	duchies = {
+		d_wagga
+		d_cootamundra
+		d_bourke
+	}
+}
+world_australia_highcountry = {
+	regions = {
+		world_australia_highcountry_alpinehighlands
+		world_australia_highcountry_easternriverina
+	}
+}
+
+world_australia_greaterwales_sydney = {
+	duchies = {
+		d_sydney
+		d_central_coast
+	}
+}
+world_australia_greaterwales_huntervalley = {
+	duchies = {
+		d_hunter
+		d_singleton
+		d_muswellbrook
+		d_upper_hunter
+	}
+}
+world_australia_greaterwales_southeastcoast = {
+	duchies = {
+		d_heaven
+		d_bega_valley
+		d_eurobodalla
+		d_clyde_river
+		d_illawarra
+	}
+}
+world_australia_greaterwales = {
+	regions = {
+		world_australia_greaterwales_southeastcoast
+		world_australia_greaterwales_sydney
+		world_australia_greaterwales_huntervalley
+	}
+}
+
+world_australia_nswtablelands_sheepcountry = {
+	duchies = {
+		d_mulwaree
+		d_upper_lachlan
+		d_wingecarribee
+		d_hilltops
+	}
+}
+world_australia_nswtablelands_centralwest = {
+	duchies = {
+		d_dubbo
+		d_ashburnham
+		d_weddin
+		d_bland
+		d_lachlan
+		d_narromine
+		d_gilgandra
+		d_coonamble
+		d_bogan
+		d_castlereagh
+		d_warrumbungle
+	}
+}
+world_australia_nswtablelands_centraltablelands = {
+	duchies = {
+		d_hawkesbury
+		d_blue_mountains
+		d_bathurst
+		d_cowra
+		d_cabonne
+		d_mid_west
+	}
+}
+world_australia_nswtablelands = {
+	regions = {
+		world_australia_nswtablelands_centralwest
+		world_australia_nswtablelands_centraltablelands
+		world_australia_nswtablelands_sheepcountry
+	}
+}
+
+world_australia_murraydarling_malleerivers = {
+	duchies = {
+		d_wentworth
+		d_mallee
+		d_balranald
+		d_tarawind
+	}
+}
+world_australia_murraydarling_midmurraydarling = {
+	duchies = {
+		d_mildura
+		d_alfred
+		d_albert
+		d_riverland
+	}
+}
+world_australia_murraydarling_lowermurraydarling = {
+	duchies = {
+		d_alexandrina
+		d_murray_bridge
+		d_mid_murray
+	}
+}
+world_australia_murraydarling = {
+	regions = {
+		world_australia_murraydarling_lowermurraydarling
+		world_australia_murraydarling_midmurraydarling
+		world_australia_murraydarling_malleerivers
+	}
+}
+
+world_australia_northcoast_nswnortherncoast = {
+	duchies = {
+		d_fitzroy
+		d_clarence_valley
+		d_grafton
+		d_ward
+		d_richmond_valley
+	}
+}
+world_australia_northcoast_nswsouthernnorthcoast = {
+	duchies = {
+		d_midcoast
+		d_barnard
+		d_hastings
+		d_kempsey
+		d_mid_north_coast
+	}
+}
+world_australia_northcoast = {
+	regions = {
+		world_australia_northcoast_nswsouthernnorthcoast
+		world_australia_northcoast_nswnortherncoast
+	}
+}
+
+world_australia_bordertablelands_northerntablelands = {
+	duchies = {
+		d_armidale
+		d_walcha
+		d_uralla
+		d_glen_innes_severn
+		d_tenterfield
+		d_inverell
+		d_star
+		d_stanthorpe
+	}
+}
+world_australia_bordertablelands_condamine = {
+	duchies = {
+		d_toowoomba
+		d_southern_downs
+		d_wambo
+		d_bringalily
+		d_chinchilla
+	}
+}
+world_australia_bordertablelands_borderrivers = {
+	duchies = {
+		d_goondiwindi
+		d_waggamba
+		d_warrilla
+		d_belmore
+		d_east_balonne
+		d_bungil
+		d_dawson
+		d_west_balonne
+		d_booringa
+	}
+}
+world_australia_bordertablelands = {
+	regions = {
+		world_australia_bordertablelands_northerntablelands
+		world_australia_bordertablelands_condamine
+		world_australia_bordertablelands_borderrivers
+	}
+}
+
+world_australia_northnsw_nswnorthwest = {
+	duchies = {
+		d_finch
+		d_walgett
+		d_brewarrina
+	}
+}
+world_australia_northnsw_newengland = {
+	duchies = {
+		d_liverpool_plains
+		d_gunnedah
+		d_the_pilliga
+		d_narrabri
+		d_gwydir
+		d_tamworth
+		d_yallaroi
+		d_moree_plains
+		d_gamilaraay
+	}
+}
+world_australia_northnsw = {
+	regions = {
+		world_australia_northnsw_newengland
+		world_australia_northnsw_nswnorthwest
+	}
+}
+
+world_australia_southaustralia_adelaidemountlofty = {
+	duchies = {
+		d_adelaide
+		d_fleurieau_peninsula
+		d_wakefield
+	}
+}
+world_australia_southaustralia_kangarooisland = {
+	duchies = {
+		d_kangaroo_island
+	}
+}
+world_australia_southaustralia_northernandyorke = {
+	duchies = {
+		d_yorke
+		d_copper_coast
+		d_port_pirie
+		d_port_augusta
+		d_dalhousie
+		d_flinders_ranges
+	}
+}
+world_australia_southaustralia = {
+	regions = {
+		world_australia_southaustralia_northernandyorke
+		world_australia_southaustralia_adelaidemountlofty
+		world_australia_southaustralia_kangarooisland
+	}
+}
+
+world_australia_bight_eyrepeninsula = {
+	duchies = {
+		d_flinders
+		d_franklin_harbour
+		d_musgrave
+		d_robinson_sa
+		d_murat_bay
+		d_whyalla
+		d_lake_gairdner
+	}
+}
+world_australia_bight_nullarbor = {
+	duchies = {
+		d_mirning
+		d_wirangu
+	}
+}
+world_australia_bight = {
+	regions = {
+		world_australia_bight_nullarbor
+		world_australia_bight_eyrepeninsula
+	}
+}
+
+world_australia_centraldeserts_alinytjarawilurara = {
+	duchies = {
+		d_kokatha
+		d_arabana
+		d_southern_arrernte
+		d_pitjantjatjara
+	}
+}
+world_australia_centraldeserts_alice = {
+	duchies = {
+		d_central_arrernte
+		d_western_desert
+		d_alyawarra
+		d_tanami
+		d_luritja
+	}
+}
+world_australia_centraldeserts = {
+	regions = {
+		world_australia_centraldeserts_alice
+		world_australia_centraldeserts_alinytjarawilurara
+	}
+}
+
+world_australia_easterndeserts_saarid = {
+	duchies = {
+		d_taunton
+		d_andyamathanha
+		d_dhirari
+		d_derby
+		d_herbert
+		d_yandruwandha
+	}
+}
+world_australia_easterndeserts_desertchannels = {
+	duchies = {
+		d_diamantina
+		d_boulia
+		d_barcoo
+		d_iningai
+		d_winton
+		d_wanggamala
+	}
+}
+world_australia_easterndeserts = {
+	regions = {
+		world_australia_easterndeserts_desertchannels
+		world_australia_easterndeserts_saarid
+	}
+}
+
+world_australia_westerndeserts_northrangelands = {
+	duchies = {
+		d_port_hedland
+		d_roebourne
+		d_east_pilbara
+		d_ashburton
+	}
+}
+world_australia_westerndeserts_southrangelands = {
+	duchies = {
+		d_wangkathaa
+		d_laverton
+		d_pini
+		d_gibson_desert
+		d_ngaatjatjarra
+	}
+}
+world_australia_westerndeserts = {
+	regions = {
+		world_australia_westerndeserts_northrangelands
+		world_australia_westerndeserts_southrangelands
+	}
+}
+
+world_australia_northaus_barkly = {
+	duchies = {
+		d_ngarga
+		d_wagaya
+		d_mcarthur
+	}
+}
+world_australia_northaus_topend = {
+	duchies = {
+		d_west_daly
+		d_katherine
+		d_palmerston
+		d_west_arnhem
+		d_east_arnhem
+		d_gunwinyguan
+	}
+}
+world_australia_northaus_bigrivers = {
+	duchies = {
+		d_victoria_river
+		d_borroloola
+		d_kuwarrangu
+	}
+}
+world_australia_northaus_kimberley = {
+	regions = {
+		world_australia_northaus_kimberley_north
+		world_australia_northaus_kimberley_south
+	}
+}
+world_australia_northaus_kimberley_north = {
+	duchies = {
+		d_worrorra
+		d_wunambal
+		d_east_kimberley
+	}
+}
+world_australia_northaus_kimberley_south = {
+	duchies = {
+		d_broome
+		d_west_kimberley
+		d_kimberley_goldfields
+	}
+}
+world_australia_northaus = {
+	regions = {
+		world_australia_northaus_kimberley
+		world_australia_northaus_topend
+		world_australia_northaus_bigrivers
+		world_australia_northaus_barkly
+	}
+}
+
+world_australia_gulfcountry_southerngulf = {
+	duchies = {
+		d_burke
+		d_mount_isa
+		d_cloncurry
+		d_flinders_shire
+	}
+}
+world_australia_gulfcountry_northerngulf = {
+	duchies = {
+		d_croydon
+		d_carpentaria
+		d_etheridge
+		d_mornington
+	}
+}
+world_australia_gulfcountry = {
+	regions = {
+		world_australia_gulfcountry_southerngulf
+		world_australia_gulfcountry_northerngulf
+	}
+}
+
+world_australia_wetnorth_capeyork = {
+	duchies = {
+		d_cape_york
+		d_paman
+		d_hann
+		d_woothakata
+		d_hope_vale
+		d_banks
+		d_mareeba
+		d_herberton
+		d_torres_strait
+	}
+}
+world_australia_wetnorth_wettropics = {
+	duchies = {
+		d_cairns
+		d_cassowary_coast
+	}
+}
+world_australia_wetnorth = {
+	regions = {
+		world_australia_wetnorth_capeyork
+		world_australia_wetnorth_wettropics
+	}
+}
+
+world_australia_midqueensland_burdekin = {
+	regions = {
+		world_australia_midqueensland_burdekin_coastal
+		world_australia_midqueensland_burdekin_inland
+	}
+}
+world_australia_midqueensland_burdekin_coastal = {
+	duchies = {
+		d_townsville
+		d_burdekin
+	}
+}
+world_australia_midqueensland_burdekin_inland = {
+	duchies = {
+		d_gugu_badhun
+		d_dalrymple
+		d_wangaratta
+		d_belyando
+		d_jericho
+	}
+}
+world_australia_midqueensland_mackaywhitsunday = {
+	duchies = {
+		d_pioneer
+		d_whitsunday
+	}
+}
+world_australia_midqueensland_fitzroybasin = {
+	regions = {
+		world_australia_midqueensland_fitzroybasin_coastal
+		world_australia_midqueensland_fitzroybasin_inland
+	}
+}
+world_australia_midqueensland_fitzroybasin_coastal = {
+	duchies = {
+		d_rockhampton
+		d_livingstone_qld
+		d_murchison
+	}
+}
+world_australia_midqueensland_fitzroybasin_inland = {
+	duchies = {
+		d_broadsound
+		d_peak_downs
+		d_duaringa
+		d_bauhinia
+		d_taroom
+		d_banana
+	}
+}
+world_australia_midqueensland = {
+	regions = {
+		world_australia_midqueensland_burdekin
+		world_australia_midqueensland_mackaywhitsunday
+		world_australia_midqueensland_fitzroybasin
+	}
+}
+
+world_australia_southqueensland_burnettmary = {
+	regions = {
+		world_australia_southqueensland_burnettmary_coastal
+		world_australia_southqueensland_burnettmary_inland
+	}
+}
+world_australia_southqueensland_burnettmary_coastal = {
+	duchies = {
+		d_gladstone
+		d_bundaberg
+		d_fraser_coast
+		d_wide_bay
+	}
+}
+world_australia_southqueensland_burnettmary_inland = {
+	duchies = {
+		d_upper_burnett
+		d_north_burnett
+		d_south_burnett
+	}
+}
+world_australia_southqueensland_southeastqueensland = {
+	duchies = {
+		d_greater_brisbane
+		d_scenic_rim
+		d_somerset
+		d_sunshine
+		d_lockyer_valley
+		d_rous
+	}
+}
+world_australia_southqueensland = {
+	regions = {
+		world_australia_southqueensland_burnettmary
+		world_australia_southqueensland_southeastqueensland
+	}
+}
+
+world_australia_steppe_southwestqueensland = {
+	duchies = {
+		d_murweh
+		d_adavale
+		d_quilpie
+		d_kargoolnah
+	}
+}
+world_australia_steppe_nswsteppe = {
+	duchies = {
+		d_paroo
+		d_cowper
+		d_yanda
+		d_yungnulgra
+		d_bulloo
+	}
+}
+world_australia_steppe_nswwest = {
+	duchies = {
+		d_yancowinna
+		d_livingstone
+		d_young
+		d_manara
+		d_rankin
+		d_blaxland
+		d_robinson
+	}
+}
+world_australia_steppe = {
+	regions = {
+		world_australia_steppe_southwestqueensland
+		world_australia_steppe_nswsteppe
+		world_australia_steppe_nswwest
+	}
+}
+
+world_australia_westernaus_northernagricultural = {
+	duchies = {
+		d_murchison_river
+		d_northern_country
+		d_south_murchison
+		d_upper_murchison
+	}
+}
+world_australia_westernaus_sharkbay = {
+	duchies = {
+		d_shark_bay
+		d_carnavon
+		d_exmouth
+		d_upper_gascoyne
+	}
+}
+world_australia_westernaus_southwest = {
+	duchies = {
+		d_leeuwin_naturaliste
+		d_great_south
+		d_wheatbelt
+	}
+}
+world_australia_westernaus_wheatbelt = {
+	duchies = {
+		d_great_east
+		d_great_north
+		d_kalaamaya
+	}
+}
+world_australia_westernaus_wasouthcoast = {
+	duchies = {
+		d_roe
+		d_mgatjumay
+	}
+}
+world_australia_westernaus = {
+	regions = {
+		world_australia_westernaus_southwest
+		world_australia_westernaus_wheatbelt
+		world_australia_westernaus_wasouthcoast
+		world_australia_westernaus_northernagricultural
+		world_australia_westernaus_sharkbay
+	}
+}
+
+world_australia_metrowesternaus_perth = {
+	duchies = {
+		d_perth
+		d_central_coast_wa
+	}
+}
+world_australia_metrowesternaus_peelharvey = {
+	duchies = {
+		d_peel
+		d_avon_midlands
+	}
+}
+world_australia_metrowesternaus = {
+	regions = {
+		world_australia_metrowesternaus_perth
+		world_australia_metrowesternaus_peelharvey
+	}
+}
+##
+
+world_zealandia_ni = {
+	kingdoms = {
+		k_auckland
+		k_bay_of_plenty
+		k_gisborne
+		k_hawkes_bay
+		k_manawatu_whanganui
+		k_taranaki
+		k_waikato
+	}
+	duchies = { 
+		d_wellington d_wairarapa #Wellington
+		d_kaipara d_far_north d_whangarei #Northland
+	}
+}
+world_zealandia_si = {
+	kingdoms = {
+		k_nelson
+		k_otago
+		k_southland
+		k_westland
+		k_canterbury
+	}
+	duchies = {
+		d_gore d_invercargill d_fiordland #Southland Main 
+	}
+}
+world_zealandia_stewart = {
+	duchies = { d_stewart_island }
+}
+world_zealandia_chatham = {
+	duchies = { d_chatham_islands }
+}
+world_zealandia = {
+	regions = {
+		world_zealandia_ni
+		world_zealandia_si
+		world_zealandia_stewart
+		world_zealandia_chatham
+	}
+}
+
+world_oceania_norfolk = {
+	duchies = { d_norfolk }
+}
+
+#TODO 
+#world_oceania
+#world_oceania_norfolk
+#world_polynesia
+#world_polynesia_wallisfutuna
+#world_polynesia_samoa
+#world_polynesia_tonga
+#world_polynesia_tokelau
+#world_polynesia_niue
+#world_polynesia_tuvalu
+#world_melenesia
+#world_melenesia_newcale
+#world_melenesia_fiji
+#world_melenesia_vanuatu
+#world_melenesia_solomons
+#world_melenesia_nauru
+#world_papua
+#world_papua_png
+#world_papua_wng
+
+###
+
+world_australia_queensland = {
+	regions = {
+		world_australia_southqueensland_burnettmary
+		world_australia_southqueensland_southeastqueensland
+		world_australia_midqueensland_burdekin
+		world_australia_midqueensland_mackaywhitsunday
+		world_australia_midqueensland_fitzroybasin
+		world_australia_wetnorth_capeyork
+		world_australia_wetnorth_wettropics
+	}
+}
+
+world_steppe = { 
+	regions = {
+		world_steppe_east
+		world_steppe_central
+		world_steppe_west
+	}
+}
+
+
+world_australia = {
+	regions = {
+		world_australia_tasmania
+		world_australia_metrowesternaus
+		world_australia_westernaus
+		world_australia_westerndeserts
+		world_australia_northaus
+		world_australia_centraldeserts
+		world_australia_gulfcountry
+		world_australia_wetnorth
+		world_australia_midqueensland
+		world_australia_southqueensland
+		world_australia_bordertablelands
+		world_australia_steppe
+		world_australia_easterndeserts
+		world_australia_murraydarling
+		world_australia_nswriverina
+		world_australia_northnsw
+		world_australia_northcoast
+		world_australia_greaterwales
+		world_australia_nswtablelands
+		world_australia_vicriverina
+		world_australia_highcountry
+		world_australia_victoria
+		world_australia_bight
+		world_australia_southaustralia
+		world_australia_southeastsa
+	}
+}
+
+custom_west_sydney = {
+	counties = {
+		c_penrith
+		c_campbelltown
+	}
+	duchies = {
+		d_blue_mountains
+		d_wingecarribee
+		d_illawarra
+	}
+}
+custom_east_sydney = {
+	counties = {
+		c_sydney
+		c_north_sydney
+		c_paramatta
+	}
+	duchies = {
+		d_central_coast
+		d_hawkesbury
+	}
+}
+custom_total_sydney = {
+	regions = {
+		custom_east_sydney
+		custom_west_sydney
+	}
+}
+
+custom_aus_capitals = {
+	counties = {
+		c_sydney
+		c_brisbane
+		c_melbourne
+		c_perth
+		c_south_adelaide
+		c_hobart
+		c_south_canberra
+		c_darwin
+	}
+}
+
+custom_deep_desert = {
+	duchies = {
+		d_tanami
+		d_gibson_desert
+		d_ngaatjatjarra
+		d_western_desert
+		d_luritja
+		d_pitjantjatjara
+		d_dhirari
+	}
+}
+
+
+# custom_aus_states = {
+# 	regions = {
+# 		custom_queensland
+# 		custom_new_south_wales
+# 		custom_victoria
+# 		custom_western_australia
+# 		custom_south_australia
+# 		custom_northern_territory
+# 	}
+# }
+
+custom_queensland = {
+	regions = {
+		world_australia_southqueensland
+		world_australia_midqueensland
+		world_australia_wetnorth
+		world_australia_gulfcountry
+		world_australia_easterndeserts_desertchannels
+		world_australia_steppe_southwestqueensland
+		world_australia_bordertablelands_condamine
+		world_australia_bordertablelands_borderrivers
+	}
+}
+custom_new_south_wales = {
+	regions = {
+		world_australia_steppe_nswsteppe
+		world_australia_steppe_nswwest
+		world_australia_nswriverina
+		world_australia_northnsw
+		world_australia_northcoast
+		world_australia_greaterwales
+		world_australia_nswtablelands
+		world_australia_bordertablelands_northerntablelands
+		world_australia_murraydarling_malleerivers
+		world_australia_highcountry_alpinehighlands
+		world_australia_highcountry_easternriverina
+	}
+}
+
+custom_victoria = {
+	regions = {
+		world_australia_vicriverina
+		#world_australia_highcountry
+		world_australia_victoria
+		world_australia_southeastsa_glenelghopkins
+		world_australia_southeastsa_wimmera
+	}
+	duchies = {
+		d_mildura
+	}
+}
+
+custom_western_australia = {
+	regions = {
+		world_australia_metrowesternaus
+		world_australia_westernaus
+		world_australia_westerndeserts
+		world_australia_northaus_kimberley
+	}
+	duchies = {
+		d_mirning
+	}
+}
+
+
+custom_south_australia = {
+	regions = {
+		world_australia_bight_eyrepeninsula
+		world_australia_southaustralia
+		#world_australia_southeastsa
+		world_australia_southeastsa_sasoutheast
+		world_australia_easterndeserts_saarid
+		world_australia_murraydarling_lowermurraydarling
+		world_australia_centraldeserts_alinytjarawilurara
+	}
+	duchies = {
+		d_alfred
+		d_albert
+		d_riverland
+		d_wirangu
+	}
+}
+
+custom_northern_territory = {
+	regions = {
+		world_australia_northaus_topend
+		world_australia_northaus_bigrivers
+		world_australia_northaus_barkly
+		world_australia_centraldeserts_alice
+	}
+}
+
+
+
+### Very Long Fences
+aus_great_fences_all = {
+	regions = {
+		aus_rabbit_proof_fence
+		aus_dingo_proof_fence
+	}
+}
+
+## Rabbit Proof Fence
+aus_rabbit_proof_fence = {
+	regions = {
+		aus_rabbit_proof_fence_no1
+		aus_rabbit_proof_fence_no2
+		aus_rabbit_proof_fence_no3
+	}
+}
+aus_rabbit_proof_fence_no1 = {
+	regions = {
+		aus_rabbit_proof_fence_no1_north
+		aus_rabbit_proof_fence_no1_south
+	}
+}
+aus_rabbit_proof_fence_no1_north = {
+
+}
+aus_rabbit_proof_fence_no1_south = {
+
+}
+aus_rabbit_proof_fence_no2 = {
+
+}
+aus_rabbit_proof_fence_no3 = {
+
+}
+
+## Dingo Proof Fence
+aus_dingo_proof_fence = {
+	regions = {
+		aus_dingo_proof_fence_sa_qld
+		aus_dingo_proof_fence_wa
+	}
+}
+aus_dingo_proof_fence_sa_qld = {
+	regions = {
+		aus_dingo_proof_fence_qld
+		aus_dingo_proof_fence_sa
+	}
+}
+aus_dingo_proof_fence_sa = {
+
+}
+aus_dingo_proof_fence_qld = {
+
+}
+aus_dingo_proof_fence_wa = {
+
+}
+
+
+### Highways
+
+aus_motorways_all = {
+	regions = {
+		aus_motorway_orbital
+		aus_motorways_national
+	}
+}
+
+aus_motorway_orbital = {
+	regions = {
+		aus_motorway_orbital_not_special
+		aus_motorway_great_ocean_road
+		aus_motorway_ninety_mile_straight
+	}
+}
+aus_motorway_orbital_not_special = {
+	regions = {
+		aus_motorway_orbital_esperance_to_perth
+		aus_motorway_orbital_perth_to_port_hedland
+		aus_motorway_orbital_port_hedland_to_darwin
+		aus_motorway_orbital_darwin_to_cairns
+		aus_motorway_orbital_cairns_to_brisbane
+		aus_motorway_orbital_brisbane_to_sydney
+		aus_motorway_orbital_sydney_to_melbourne
+		aus_motorway_orbital_melbourne_to_adelaide_not_gor
+		aus_motorway_orbital_adelaide_to_esperance_not_90ms
+	}
+}
+
+aus_motorway_orbital_esperance_to_perth = {
+
+}
+aus_motorway_orbital_perth_to_port_hedland = {
+
+}
+aus_motorway_orbital_port_hedland_to_darwin = {
+
+}
+aus_motorway_orbital_darwin_to_cairns = {
+
+}
+aus_motorway_orbital_cairns_to_brisbane = {
+
+}
+aus_motorway_orbital_brisbane_to_sydney = {
+
+}
+aus_motorway_orbital_sydney_to_melbourne = {
+
+}
+aus_motorway_orbital_melbourne_to_adelaide = {
+	regions = {
+		aus_motorway_great_ocean_road
+		aus_motorway_orbital_melbourne_to_adelaide_not_gor 
+	}
+}
+aus_motorway_orbital_melbourne_to_adelaide_not_gor = {
+
+}
+
+aus_motorway_orbital_adelaide_to_esperance = {
+	regions = {
+		aus_motorway_ninety_mile_straight
+		aus_motorway_orbital_adelaide_to_esperance_not_90ms
+	}
+}
+aus_motorway_orbital_adelaide_to_esperance_not_90ms = {
+
+}
+
+### Ninety Mile Straight special building
+aus_motorway_ninety_mile_straight = {
+
+}
+
+### Great Ocean Road special building
+aus_motorway_great_ocean_road = {
+
+}
+
+
+#### Outside the Orbital A1 
+
+### National Highways Building
+aus_motorways_national = {
+	regions = {
+		aus_motorways_national_stuart_hwy
+		aus_motorways_national_hume_hwy
+		aus_motorways_national_hobart_to_burnie
+	}
+}
+
+## Stuart Highway
+aus_motorways_national_stuart_hwy = {
+	regions = {
+		aus_motorways_national_adelaide_to_alice_springs
+		aus_motorways_national_alice_springs_to_darwin
+	}
+}
+aus_motorways_national_adelaide_to_alice_springs = {
+
+}
+aus_motorways_national_alice_springs_to_darwin = {
+
+}
+
+# Hume Highway
+aus_motorways_national_hume_hwy = {
+	regions = {
+		aus_motorways_national_sydney_to_melbourne
+		aus_motorways_national_hume_hwy_to_canberra
+	}
+}
+aus_motorways_national_sydney_to_melbourne = {
+
+}
+aus_motorways_national_hume_hwy_to_canberra = {
+
+}
+
+## Poor Tasmania :(
+aus_motorways_national_hobart_to_burnie = {
+
+}
+
+
+#####################
+# Special Regions
+#####################
+
+### Mongol Conquest regions
+special_ride_eternal_start_region = {
+	regions = {
+		world_steppe_west
+	}
+}
+special_ride_eternal_conquest_region_A = {
+	regions = {
+		world_steppe_west
+	}
+}
+special_ride_eternal_conquest_region_A_2 = {
+	regions = {
+		world_outback_bonus_west
+	}
+}
+
+special_ride_eternal_conquest_region_B = {
+	regions = {
+		world_steppe_central
+	}
+}
+special_ride_eternal_conquest_region_B_2 = {
+	regions = {
+		world_outback_bonus_central
+	}
+}
+
+special_ride_eternal_conquest_region_C = {
+	regions = {
+		world_steppe_east
+	}
+}
+special_ride_eternal_conquest_region_C_2 = {
+	regions = {
+		world_outback_bonus_east
+	}
+}
+
+# special_ride_eternal_conquest_all_regions = {
+# 	regions = {
+# 		special_ride_eternal_start_region
+# 		special_ride_eternal_conquest_region_A
+# 		special_ride_eternal_conquest_region_B
+# 		special_ride_eternal_conquest_region_C
+# 		special_ride_eternal_conquest_region_A_2
+# 		special_ride_eternal_conquest_region_B_2
+# 		special_ride_eternal_conquest_region_C_2
+# 	}
+# }
+
+### AUS Outback Expansion Zones
+
+world_outback_bonus = {
+	regions = {
+		world_outback_bonus_east
+		world_outback_bonus_central
+		world_outback_bonus_west
+	}
+}
+world_outback_bonus_east = {
+	regions = {
+		#East
+		world_outback_bonus_middlensw
+		world_outback_bonus_northnsw
+		world_outback_bonus_middleqld
+		world_outback_bonus_southqld
+		world_outback_bonus_riverina
+		world_australia_wetnorth_capeyork
+	}
+}
+world_outback_bonus_central = {
+	regions = {
+		#Central
+		world_australia_northaus_topend
+		world_australia_northaus_kimberley_north
+		world_outback_bonus_eyre_pen
+		world_outback_bonus_yorke_pen
+	}
+}
+world_outback_bonus_west = {
+	regions = {
+		#West
+		world_australia_westernaus_southwest
+		world_australia_metrowesternaus
+	}
+}
+
+world_outback_bonus_middlensw = {
+	regions = {
+		world_australia_nswtablelands_centralwest
+		world_australia_highcountry_easternriverina
+	}
+}
+world_outback_bonus_northnsw = {
+	regions = {
+		world_australia_northnsw
+	}
+	duchies = {
+		d_east_balonne
+	}
+}
+world_outback_bonus_riverina = {
+	regions = {
+		world_australia_nswriverina
+		world_australia_murraydarling_malleerivers
+	}
+	duchies = {
+		d_livingstone
+		d_manara
+		d_rankin
+		d_blaxland
+		d_robinson
+		d_riverland
+	}
+}
+world_outback_bonus_middleqld = {
+	regions = {
+		world_australia_midqueensland_burdekin_inland
+		world_australia_midqueensland_fitzroybasin_inland
+	}
+}
+world_outback_bonus_southqld = {
+	duchies = {
+		d_goondiwindi
+		d_waggamba
+		d_warrilla
+		d_belmore
+		d_bungil
+		d_dawson
+		d_chinchilla
+	}
+}
+world_outback_bonus_eyre_pen = {
+	duchies = {
+		## Central
+		d_robinson_sa
+		d_musgrave
+		d_flinders
+		d_franklin_harbour
+		
+	}
+}
+world_outback_bonus_yorke_pen = {
+	duchies = {
+		## Central
+		d_yorke
+		d_copper_coast
+		d_port_pirie
+		d_wakefield
+		d_adelaide
+	}
+}
+
+
+### AUS Aboriginal Culture Return Zones
+## Always Was Always Will be
+
+outback_pintupi_return_area = {
+	counties = {
+		c_patjarr
+		c_kaltukatjara
+		c_kintore
+	}
+}
+outback_anmatyerre_return_area = {
+	counties = {
+		c_nyirripi
+		c_willowra
+		c_ti_tree
+	}
+}
+outback_alyawarre_return_area = {
+	counties = {
+		c_kaytej
+		c_alyawarre
+		c_andegerebenha
+	}
+}
+outback_warlpiri_return_area = {
+	counties = {
+		c_tanami_track
+		c_kundat_djaru
+		c_kalkarindji
+	}
+}
+outback_arrernte_return_area = {
+	duchies = {
+		d_southern_arrernte
+		d_central_arrernte
+	}
+}
+outback_yindjilandji_return_area = {
+	duchies = {
+		d_wagaya
+		d_mount_isa
+	}
+}
+outback_jingili_return_area = {
+	duchies = {
+		d_kuwarrangu
+		d_ngarga
+	}
+}
+outback_garrwa_return_area = {
+	duchies = { d_mcarthur d_ngarga }
+}
+outback_yura_return_area = {
+	duchies = { d_andyamathanha }
+	counties = { c_arrowie c_blinman c_parachilna }
+
+}
+outback_wirangu_return_area = {
+	duchies = {
+		d_wirangu d_murat_bay
+	}
+}
+
+### ATE Epidemic Zones
+
+custom_marsh_fever_zone_high = {
+	regions = {
+		world_australia_northaus
+		world_australia_wetnorth
+		world_australia_midqueensland
+	}
+}
+custom_marsh_fever_zone_low = {
+	regions = {
+		world_australia
+	}
+}
+custom_red_death_zone = {}
+custom_influenza_zone = {}
+
+
+# ## Commodities
+# commodity_region_total = {
+# 	regions = {
+# 		commodity_region_coffee_all
+# 		commodity_region_olive_all
+# 		commodity_region_sugar_cane_all
+# 		commodity_region_wine_all
+# 		commodity_region_pearl_all
+# 		commodity_region_lobster_all
+# 		mineral_coal_region
+# 		mineral_gems_region
+# 		mineral_gold_region
+# 		mineral_iron_region
+# 	}
+# }
+
+
+
+commodity_region_old_south = { # Tenant Plantations Innovation
+	#commodity_region_sugar_cane_all + commodity_region_coffee_all
+	regions = {
+		world_australia_wetnorth
+		world_australia_gulfcountry_northerngulf
+		world_australia_midqueensland_burdekin_coastal
+		world_australia_midqueensland_fitzroybasin_coastal
+		world_australia_midqueensland_mackaywhitsunday
+		world_australia_southqueensland_burnettmary_coastal
+		world_australia_southqueensland_southeastqueensland
+		world_australia_northcoast
+		world_australia_greaterwales_sydney
+	}
+	duchies = {
+		d_gugu_badhun
+		d_dalrymple
+		d_broadsound
+		d_illawarra
+		d_hunter
+	}
+}
+
+commodity_region_coffee_all = {
+	regions = {
+		world_australia_wetnorth
+		world_australia_gulfcountry_northerngulf
+		world_australia_midqueensland_burdekin_coastal
+	}
+	duchies = {
+		d_gugu_badhun
+		d_dalrymple
+	}
+}
+commodity_region_sugar_cane_all = {
+	regions = {
+		world_australia_wetnorth_wettropics
+		world_australia_gulfcountry_northerngulf
+		world_australia_midqueensland_burdekin_coastal
+		world_australia_midqueensland_fitzroybasin_coastal
+		world_australia_midqueensland_mackaywhitsunday
+		world_australia_southqueensland_burnettmary_coastal
+		world_australia_southqueensland_southeastqueensland
+		world_australia_northcoast
+		world_australia_greaterwales_sydney
+	}
+	duchies = {
+		d_broadsound
+		d_paman
+		d_hann
+		d_woothakata
+		d_hope_vale
+		d_banks
+		d_mareeba
+		d_herberton
+		d_illawarra
+		d_hunter
+	}
+}
+
+commodity_region_med_triad = { # Antique Triad Innovation
+	# commodity_region_olive_all + commodity_region_wine_all
+	regions = {
+		world_australia_metrowesternaus
+		world_australia_southaustralia
+		world_australia_victoria
+		world_australia_southeastsa
+		world_australia_greaterwales
+		world_australia_northcoast
+		world_australia_southqueensland
+		world_australia_highcountry
+		world_australia_nswtablelands
+		world_australia_vicriverina
+		world_australia_nswriverina
+		world_australia_murraydarling
+		world_australia_westernaus_southwest
+		world_australia_bordertablelands
+		world_australia_northnsw_newengland
+		world_australia_tasmania_north
+		world_australia_tasmania_south
+	}
+	duchies = {
+		d_flinders
+		d_devonport
+		d_blaxland
+		d_manara
+	}
+}
+
+commodity_region_olive_all = {
+	regions = {
+		world_australia_metrowesternaus
+		world_australia_southaustralia
+		world_australia_victoria
+		world_australia_southeastsa
+		world_australia_greaterwales
+		world_australia_northcoast
+		world_australia_southqueensland
+		world_australia_highcountry
+		world_australia_nswtablelands
+		world_australia_vicriverina
+		world_australia_nswriverina
+		world_australia_murraydarling
+		world_australia_westernaus_southwest
+		world_australia_bordertablelands
+		world_australia_northnsw_newengland
+	}
+	duchies = {
+		d_flinders
+		d_launceston
+		d_devonport
+		d_hobart
+	}
+}
+commodity_region_wine_all = {
+	regions = {
+		world_australia_metrowesternaus
+		world_australia_southaustralia_adelaidemountlofty
+		world_australia_southaustralia_kangarooisland
+		world_australia_murraydarling
+		world_australia_southeastsa
+		world_australia_nswriverina
+		world_australia_victoria_gippsland
+		world_australia_victoria_portphillip
+		world_australia_tasmania_north
+		world_australia_tasmania_south
+		world_australia_bordertablelands_northerntablelands
+		world_australia_greaterwales_huntervalley
+		world_australia_highcountry_easternriverina
+	}
+	duchies = {
+		d_blaxland
+		d_manara
+		d_goldfields
+
+	}
+}
+
+## AUS added Commodities
+
+commodity_region_pearl_all = {
+	regions = {
+		world_australia_northaus_kimberley
+		world_australia_westernaus_sharkbay
+		world_australia_westerndeserts_northrangelands
+	}
+	duchies = {
+		d_palmerston
+		d_west_arnhem
+		d_east_arnhem
+		d_gunwinyguan
+		d_torres_strait
+		d_cape_york
+	}
+}
+
+commodity_region_lobster_all = {
+	regions = {
+		world_australia_tasmania
+		world_australia_victoria
+		world_australia_southaustralia
+		world_australia_southeastsa
+		world_australia_greaterwales_southeastcoast
+		world_australia_bight_eyrepeninsula
+		world_australia_murraydarling_lowermurraydarling
+	}
+}
+
+commodity_region_wagyu_all = {
+	regions = {
+		world_australia ## # AUS TODO
+	}
+}
+
+mineral_gold_region = {
+    regions = {
+        world_australia_westernaus_wheatbelt world_australia_westerndeserts_southrangelands world_australia_westerndeserts_northrangelands
+        world_australia_southeastsa_wimmera world_australia_vicriverina_northcentralvic world_australia_vicriverina_goulburnbroken
+        world_australia_nswtablelands_centralwest world_australia_bordertablelands_northerntablelands world_australia_southqueensland_burnettmary
+        world_australia_midqueensland_fitzroybasin world_australia_midqueensland_burdekin
+    }
+    duchies = {
+        d_adelaide d_copper_coast d_kokatha d_derby d_mount_isa d_herberton d_etheridge d_ngarga d_palmerston d_katherine d_upper_murchison d_south_murchison
+    }
+}
+
+mineral_iron_region = {
+    regions = {
+        world_australia_westerndeserts_northrangelands world_australia_bight_eyrepeninsula world_australia_tasmania_west
+    }
+    duchies = {
+        d_upper_murchison d_south_murchison d_kalaamaya d_gunwinyguan d_arabana d_derby
+    }
+}
+
+mineral_coal_region = {
+    regions = {
+        world_australia_westernaus_wheatbelt world_australia_westerndeserts_southrangelands world_australia_westerndeserts_northrangelands
+        world_australia_southaustralia_adelaidemountlofty world_australia_southeastsa_wimmera world_australia_vicriverina_northcentralvic
+        world_australia_victoria_corangamite world_australia_vicriverina_northeastvic world_australia_tasmania_west world_australia_tasmania_north
+
+        world_australia_nswtablelands world_australia_northnsw world_australia_northcoast world_australia_southqueensland world_australia_midqueensland
+    }
+    duchies = {
+        d_mount_isa d_palmerston d_west_kimberley d_kimberley_goldfields
+    }
+}
+
+mineral_gems_region = {
+	regions = {
+		mineral_opal_region
+		mineral_diamond_region
+	}
+}
+
+mineral_opal_region = {
+    regions = {
+        world_australia_bordertablelands_borderrivers
+    }
+    duchies = {
+        d_kokatha d_arabana d_young d_walgett d_quilpie d_winton d_iningai d_kargoolnah d_adavale
+    }
+}
+
+mineral_diamond_region = {
+    counties = {
+        c_kalkarindji c_calvert_hills c_fitzroy_crossing c_kalumburu c_bingara
+    }
+}
+

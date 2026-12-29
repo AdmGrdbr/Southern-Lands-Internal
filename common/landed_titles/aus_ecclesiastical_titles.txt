@@ -1,0 +1,318 @@
+﻿@never_primary_score = -1000
+
+### Ecclesiastical Titles
+
+## AUSTRALIA
+    #Catholic #Anglican
+    d_et_canberra_goulburn = { # Canberra-Goulburn
+        color = { 128 0 128 }
+        capital = c_north_canberra
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican
+    d_et_hobart = { # Hobart
+        color = { 247 112 71 }
+        capital = c_hobart
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }   
+
+  # New South Wales # Archdiocese of Sydney
+    #Catholic #Anglican
+    d_et_sydney = { # Sydney Archbishophric
+        color = { 0 136 170 }
+        capital = c_sydney
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican
+    d_et_armidale = { # 
+        color = { 142 212 255 }
+        capital = c_armidale
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican
+    d_et_bathurst = { # 
+        color = { 42 162 255 }
+        capital = c_bathurst
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic
+    d_et_broken_bay = { # broken bay
+        color = { 142 212 255 }
+        capital = c_north_sydney
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican
+    d_et_lismore = { #
+        color = { 42 212 255 }
+        capital = c_lismore
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican
+    d_et_maitland_newcastle = { # maitland-newcastle
+        color = { 42 202 205 }
+        capital = c_newcastle
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic
+    d_et_parramatta = { # parramatta
+        color = { 42 212 155 }
+        capital = c_paramatta
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic
+    d_et_wagga_wagga = { # wagga-wagga
+        color = { 42 212 255 }
+        capital = c_wagga_wagga
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic
+    d_et_wilcannia_forbes = { # wilcania-forbes
+        color = { 142 212 155 }
+        capital = c_wilcannia
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic
+    d_et_wollongong = { # wollongong
+        color = { 42 212 255 }
+        capital = c_wollongong
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+
+  # Queensland # Archdiocese of Brisbane
+    #Catholic #Anglican
+    d_et_brisbane = { # Brisbane
+        color = { 212 85 0 }
+        capital = c_brisbane
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic
+    d_et_cairns = { #
+        color = { 225 152 0 } 
+        capital = c_cairns
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican
+    d_et_rockhampton = { #
+        color = { 255 102 50 }
+        capital = c_rockhampton
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic
+    d_et_toowoomba = { #
+        color = { 255 102 0 }
+        capital = c_toowoomba
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican (North Queensland)
+    d_et_townsville = { #
+        color = { 255 102 0 }
+        capital = c_townsville
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+
+  # South Australia Northern Territory # Archdiocese of Adelaide
+    #Catholic #Anglican
+    d_et_adelaide = { # Adelaide
+        color = { 0 128 0 }
+        capital = c_north_adelaide
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican (Northern Australia)
+    d_et_darwin = { # Darwin
+        color = { 0 255 0 }
+        capital = c_darwin
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican (Willochra)
+    d_et_port_pirie = { #
+        color = { 0 192 0 }
+        capital = c_port_pirie
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+
+  # Victoria # Archdiocese of Melbourne
+    #Catholic #Anglican
+    d_et_melbourne = { # Melbourne
+        color = { 128 0 0 }
+        capital = c_melbourne
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican
+    d_et_ballarat = { # Ballarat
+        color = { 255 0 0 }
+        capital = c_ballarat
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican (Gippsland)
+    d_et_sale = { # Sale
+        color = { 128 80 80 }
+        capital = c_sale
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican (Bendigo)
+    d_et_sandhurst = { # Sandhurst
+        color = { 255 80 0 }
+        capital = c_bendigo
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+
+  # Western Australia # Archdiocese of Perth
+    #Catholic #Anglican
+    d_et_perth = { # Perth
+        color = { 212 170 0 }
+        capital = c_perth
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic
+    d_et_broome = { # Broome
+        color = { 255 204 100 }
+        capital = c_broome
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican
+    d_et_bunbury = { # Bunbury
+        color = { 255 204 0 }
+        capital = c_bunbury
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    #Catholic #Anglican (North West Australia)
+    d_et_geraldton = { # Geraldton
+        color = { 255 204 0 }
+        capital = c_geraldton
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+
+## OCEANIA
+  # New Zealand
+    d_et_auckland = { # Auckland
+        color = { 200 200 200 }
+        capital = c_nz_auckland
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }  
+    d_et_hamilton = { # Hamilton
+        color = { 150 150 150 }
+        capital = c_nz_hamilton
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    d_et_palmerston = { # Hamilton
+        color = { 128 128 128 }
+        capital = c_nz_palmerston
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    d_et_wellington = { # Wellington
+        color = { 100 100 100 }
+        capital = c_nz_wellington
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    d_et_christchurch = { # Christchurch
+        color = { 150 150 150 }
+        capital = c_nz_christchurch
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }
+    d_et_dunedin = { # Dunedin
+        color = { 128 128 128 }
+        capital = c_nz_dunedin
+        landless = yes
+        always_follows_primary_heir = yes
+        no_automatic_claims = yes
+        ai_primary_priority = { add = @never_primary_score }
+    }

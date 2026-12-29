@@ -1,0 +1,362 @@
+﻿
+holy_site_ruins = {
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_ruined_temple.dds"
+
+	can_construct_potential = {
+		always = no
+	}
+
+	can_construct = {
+		always = no
+	}
+
+	is_enabled = {
+		always = yes
+	}
+
+	type = special
+
+	cost_gold = 0
+
+}
+
+holy_site_synagogue_01 = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_soltaniyeh.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	can_construct = {
+		custom_description = {
+			text = holy_site_building_trigger
+			barony = {
+				is_holy_site_of = scope:holder.faith
+			}
+		}
+		scope:holder = {
+			culture = {
+				has_innovation = innovation_crop_rotation
+			}
+		}
+	}
+
+	is_enabled = {
+		custom_description = {
+			text = holy_site_building_trigger
+			barony = {
+				is_holy_site_of = scope:holder.faith
+			}
+		}
+		custom_description = {
+			text = holy_site_correct_building_trigger
+			scope:holder.faith = { faith_building_tradition_synagogue = yes }
+		}
+	}
+
+	cost_gold = 1000
+
+	character_modifier = {
+		monthly_piety = 0.25
+		monthly_dynasty_prestige_mult = 0.05
+		men_at_arms_maintenance = -0.025
+		short_reign_duration_mult = -0.1
+		monthly_county_control_growth_factor = 0.05
+	}
+
+	county_modifier = {
+		tax_mult = 0.2
+		development_growth_factor = 0.2
+		development_growth = 0.15
+	}
+
+	province_modifier = {
+		monthly_income = 2
+	}
+
+	ai_value = {
+		base = 100
+		modifier = { # Fill all building slots before going for special buildings
+			factor = 0
+			free_building_slots > 0
+		}
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_religious
+}
+
+holy_site_civic_grand_temple_01 = {
+	type_icon = "cow_icon_structure_hellenic_temple.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	can_construct = {
+		custom_description = {
+			text = holy_site_building_trigger
+			barony = {
+				is_holy_site_of = scope:holder.faith
+			}
+		}
+		scope:holder = {
+			culture = {
+				has_innovation = innovation_crop_rotation
+			}
+		}
+	}
+
+	is_enabled = {
+		custom_description = {
+			text = holy_site_building_trigger
+			barony = {
+				is_holy_site_of = scope:holder.faith
+			}
+		}
+		custom_description = {
+			text = holy_site_correct_building_trigger
+			scope:holder.faith = { faith_building_tradition_temple_civic = yes }
+		}
+	}
+
+	cost_gold = 1000
+
+	character_modifier = {
+		monthly_piety = 0.25
+		monthly_dynasty_prestige_mult = 0.05
+		domain_tax_different_faith_mult = 0.15
+		levy_reinforcement_rate_same_faith = 0.15
+		monthly_county_control_growth_factor = 0.05
+
+	}
+
+	county_modifier = {
+		tax_mult = 0.2
+		development_growth_factor = 0.2
+		development_growth = 0.15
+	}
+
+	province_modifier = {
+		monthly_income = 2
+	}
+
+	ai_value = {
+		base = 100
+		modifier = { # Fill all building slots before going for special buildings
+			factor = 0
+			free_building_slots > 0
+		}
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_religious
+}
+
+##Bahai House of Worship
+
+bahai_house = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_bahai_house.dds"
+
+	is_enabled = {
+		custom_description = {
+			text = holy_site_universalist_or_holy_site_trigger
+			OR = {
+				scope:holder = {
+					religion = religion:universal_religion
+				}
+				custom_description = {
+					text = holy_site_building_trigger
+					barony = {
+						is_holy_site_of = scope:holder.faith
+					}
+				}
+			}
+		}
+	}
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = 2000
+
+	character_modifier = {
+		different_faith_opinion = 15
+		monthly_piety = 3
+		tax_mult = 0.5
+	}
+	
+	county_modifier = {
+		development_growth_factor = 0.1
+		county_opinion_add = 5
+	}
+	
+	province_modifier = {
+		monthly_income = 6
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_diplomatic
+}
+
+##Marree Mosque
+
+marree_mosque_01 = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_building_longhouses.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	can_construct = {
+		OR = {
+			scope:holder = {
+				religion = religion:islam_religion
+			}
+			custom_description = {
+				text = holy_site_building_trigger
+				barony = {
+					is_holy_site_of = scope:holder.faith
+				}
+			}
+		}
+	}
+
+	is_enabled = {
+		custom_description = {
+			text = holy_site_muslim_or_holy_site_trigger
+			OR = {
+				scope:holder = {
+					religion = religion:islam_religion
+				}
+				custom_description = {
+					text = holy_site_building_trigger
+					barony = {
+						is_holy_site_of = scope:holder.faith
+					}
+				}
+			}
+		}
+	}
+
+	show_disabled = yes
+
+	cost_gold = 1000
+
+	character_modifier = {
+		monthly_piety = 1
+		monthly_dynasty_prestige_mult = 0.05
+        character_capital_county_monthly_development_growth_add = 0.2
+	}
+
+	county_modifier = {
+		tax_mult = 0.15
+		levy_size = 0.15
+		development_growth_factor = 0.2
+		development_growth = 0.2
+	}
+
+    province_modifier = {
+        monthly_income = 3
+    }
+
+	ai_value = {
+		base = 100
+	}
+
+	next_building = marree_mosque_02
+
+	type = special
+
+	flag = travel_point_of_interest_religious
+}
+
+marree_mosque_02 = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_great_mosque_of_cordoba.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	can_construct = {
+		OR = {
+			scope:holder = {
+				religion = religion:islam_religion
+			}
+			custom_description = {
+				text = holy_site_building_trigger
+				barony = {
+					is_holy_site_of = scope:holder.faith
+				}
+			}
+		}
+	}
+
+	is_enabled = {
+		custom_description = {
+			text = holy_site_muslim_or_holy_site_trigger
+			OR = {
+				scope:holder = {
+					religion = religion:islam_religion
+				}
+				custom_description = {
+					text = holy_site_building_trigger
+					barony = {
+						is_holy_site_of = scope:holder.faith
+					}
+				}
+			}
+		}
+	}
+
+	show_disabled = yes
+
+	cost_gold = 1000
+
+	character_modifier = {
+		monthly_piety = 1
+		monthly_dynasty_prestige_mult = 0.05
+        character_capital_county_monthly_development_growth_add = 0.2
+	}
+
+	county_modifier = {
+		tax_mult = 0.15
+		levy_size = 0.15
+		development_growth_factor = 0.2
+		development_growth = 0.2
+	}
+
+    province_modifier = {
+        monthly_income = 3
+    }
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_religious
+}

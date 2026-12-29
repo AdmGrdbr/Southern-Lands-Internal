@@ -1,0 +1,106 @@
+﻿
+# PAKEHA
+# Farnorse (Northland)
+# Mooloon (Waitako)
+# Steamers (Bay of Plenty)
+# Gisborn (Gisborne)
+# Otagoans (Otago)
+# Marlburians (Marlborough)
+# Palmyite (M-W)
+# Nelsonians (Nelson)
+# Coasters (West Coast)
+
+
+# Steamers (Bay of Plenty)
+steamers = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_pakeha }
+        OR = {
+            has_primary_title = title:k_bay_of_plenty
+            capital_county.kingdom = title:k_bay_of_plenty
+        }
+	}
+}
+
+# Farnorse (Northland)
+farnorse = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_pakeha }
+        OR = {
+            has_primary_title = title:k_northland
+            capital_county.kingdom = title:k_northland
+        }
+	}
+}
+# Palmyite (M-W)
+palmyite = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_pakeha }
+        OR = {
+            has_primary_title = title:k_manawatu_whanganui
+            capital_county.kingdom = title:k_manawatu_whanganui
+        }
+	}
+}
+
+# Gisborn (Gisborne)
+gisborn = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_pakeha }
+        OR = {
+            has_primary_title = title:k_gisborne
+            capital_county.kingdom = title:k_gisborne
+        }
+	}
+}
+
+# Mooloon (Waitako)
+mooloon = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_pakeha }
+        OR = {
+            has_primary_title = title:k_waikato
+            capital_county.kingdom = title:k_waikato
+        }
+	}
+}
+# Nelsonians (Nelson)
+nelsonians = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_pakeha }
+        has_primary_title = title:c_nz_nelson
+	}
+}
+
+# Otagoans (Otago)
+otagoans = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_pakeha }
+        OR = {
+            has_primary_title = title:k_otago
+            capital_county.kingdom = title:k_otago
+        }
+	}
+}
+
+# Coasters (West Coast)
+coasters = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_pakeha }
+        OR = {
+            has_primary_title = title:k_westland
+            capital_county.kingdom = title:k_westland
+        }
+	}
+}
+
+# Marlburians (Marlborough)
+marlburians = {
+    trigger = {
+        scope:culture = { has_cultural_pillar = heritage_pakeha }
+        OR = {
+            has_primary_title = title:d_marlborough
+            capital_county.duchy = title:d_marlborough
+        }
+	}
+}

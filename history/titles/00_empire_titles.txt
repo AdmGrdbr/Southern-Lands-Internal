@@ -1,0 +1,180 @@
+e_acterria = {
+	2666.1.1 = { change_development_level = 7 }
+}
+
+e_bight = {
+	2666.1.1 = { change_development_level = 0 }
+}
+##### e_capricornia #####
+e_capricornia = {
+	2666.1.1 = { change_development_level = 0 }
+	2623.1.1 = {
+		holder = alexandra_thegreat
+	}
+	2666.1.1 = {
+		holder = clermont1
+	}
+}
+
+e_carpentaria = {
+    2666.1.1 = { change_development_level = 0 } 
+	1966.1.1 = {
+        government = feudal_government
+        holder = katter_sr
+    }
+	1993.1.1 = {
+        holder = bob_katter
+    }
+    2040.2.25 = {
+        holder = 0
+    }
+
+}
+
+e_centralia = {
+    2666.1.1 = { change_development_level = 0 }
+}
+
+e_darling_downs = {
+	2666.1.1 = { change_development_level = 0 }
+}
+
+e_murray_mallee = {
+	2666.1.1 = { change_development_level = 3 }
+}
+
+e_new_england = {
+	2666.1.1 = { change_development_level = 3 }
+	2665.8.3 = {
+		holder = welsh1
+		succession_laws = { feudal_elective_succession_law }
+	}
+}
+
+e_orana = {
+	2666.1.1 = { change_development_level = 0 }
+}
+
+e_outback = {
+	2666.1.1 = { change_development_level = 0 }
+}
+
+e_queensland = {
+    2666.1.1 = { change_development_level = 7 }
+}
+
+e_red_west = {
+    2666.1.1 = { change_development_level = 0 }
+}
+
+e_riverina = {
+	2666.1.1 = { change_development_level = 3}
+	
+	2529.5.8 = {
+		holder = hardy1
+		succession_laws = {
+			princely_elective_succession_law
+		}
+	}
+	2557.7.19 = {
+		holder = hardy3
+	}
+	2591.10.11 = {
+		holder = hardy7
+	}
+	2625.12.25 = {
+		holder = hardy9
+	}
+	2652.6.21 = {
+		holder = hardy11
+	}
+	2655.3.23 = {
+		holder = hardy17
+	}
+}
+
+e_south_australia = {
+	2666.1.1 = { change_development_level = 3 }
+	2666.1.1 = {
+		government = administrative_government
+		# succession_laws = {
+		# 	acclamation_succession_law
+		# }
+		effect = {
+			# if = {
+			# 	limit = {
+			# 		exists = holder
+			# 		holder = { has_government = administrative_government }
+			# 	}
+			# 	set_state_faith = faith:parliament_house
+			# }
+			if = {
+				limit = {
+					exists = holder
+					has_dlc_feature = royal_court
+				}
+				holder = {
+					set_court_type = court_intrigue
+				}
+			}
+			if = {
+				limit = {
+					exists = holder
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = {
+					change_government = feudal_government
+					add_realm_law_skip_effects = single_heir_succession_law
+				}
+			}
+		}
+	} ## Manual Setting
+
+	2632.11.8 = {
+		holder = garden15
+	}
+	2651.12.1 = {
+		holder = garden19
+	}
+}
+
+e_tasmania = {
+	2666.1.1 = { change_development_level = 3}
+}
+
+e_timor_north = {
+	1951.1.1 = {
+		holder = paspaley4
+	}
+	1984.3.21 = {
+		holder = crocodiledundee
+	}
+	1986.4.15 = {
+		holder = stevehatton
+	}
+	1988.7.14 = {
+		holder = marshallperron
+	}
+	1995.4.26 = {
+		holder = shanestone
+	}
+	1999.2.8 = {
+		holder = dennisburke
+	}
+	2001.7.21 = {
+		holder = 0
+	}
+	2666.1.1 = { change_development_level = 0 }
+}
+
+e_victoria = {
+	2666.1.1 = { change_development_level = 8}
+}
+
+e_wales = {
+	2666.1.1 = { change_development_level = 8}
+}
+
+e_westralia = {
+    2666.1.1 = { change_development_level = 3}
+}

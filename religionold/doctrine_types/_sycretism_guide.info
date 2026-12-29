@@ -1,0 +1,87 @@
+# The following Placeholder LOC is required for each new syncretism doctrine and respective tenet:
+
+	tenet_xyz_syncretism = {
+		icon = core_tenet_pacifism
+
+		piety_cost = {
+			value = faith_tenet_cost_low
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { has_doctrine = tenet_xyz_syncretism }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+		is_shown = {
+			NOT = {	religion_tag = xyz_religion }
+		}
+		can_pick = {
+			custom_description = {
+				text = incompatible_tenet_other_syncretism_trigger
+				NOR = {
+                    doctrine:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+                    doctrine:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+
+                    doctrine:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+                    doctrine:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+                    doctrine:tenet_jewish_syncretism = { is_in_list = selected_doctrines }
+					doctrine:tenet_universal_syncretism = { is_in_list = selected_doctrines }
+
+                    doctrine:tenet_stockmen_syncretism = { is_in_list = selected_doctrines }
+                    doctrine:tenet_automotive_syncretism = { is_in_list = selected_doctrines }
+                    doctrine:tenet_excavator_syncretism = { is_in_list = selected_doctrines }
+                    doctrine:tenet_bushranger_syncretism = { is_in_list = selected_doctrines }
+                    doctrine:tenet_environmentalist_syncretism = { is_in_list = selected_doctrines }
+                    
+                    doctrine:tenet_memorial_syncretism = { is_in_list = selected_doctrines }
+                    doctrine:tenet_unionist_syncretism = { is_in_list = selected_doctrines }
+                    doctrine:tenet_commonwealth_syncretism = { is_in_list = selected_doctrines }
+
+                    doctrine:tenet_dreamtime_syncretism = { is_in_list = selected_doctrines }
+				}
+			}
+		}
+		parameters = {
+			hostility_override_special_doctrine_is_xyz_faith = 1
+			xyz_syncretic_actor_opinion_active = yes
+			opinion_of_xyz_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+			loc_parameter_building_cathedral_syncretism_tenet = yes
+		}
+		traits = {
+			#virtues = { brave }
+			#sins = { craven }
+		}
+	}
+
+###
+
+is_xyz_faith = {
+	group = "special"
+	
+	is_available_on_create = {
+		has_doctrine = special_doctrine_is_xyz_faith
+	}
+
+	special_doctrine_is_xyz_faith = {
+		parameters = {
+			# Since doctrines cannot modify other faith's views of us, only our view of others, all LDS faiths are given this special doctrine which makes them friendlier to Faiths with the Divina Patriota Syncretism tenet.
+			hostility_override_tenet_xyz_syncretism = 1
+			xyz_syncretic_recipient_opinion_active = yes
+			opinion_of_xyz_syncretic_actor_opinion_active = 30
+		}
+	}
+}
+
+###
+
+ is_xyz_faith_name:0 "is Xyz faith"
+ special_doctrine_is_xyz_faith_name:0 "Teachings of Thing"
+ special_doctrine_is_xyz_faith_desc:0 "Although we may disagree on matters of faith, there are many who share our values."
+ doctrine_parameter_hostility_override_tenet_xyz_syncretism:3 "Non-Xyz [faiths|E] with the $tenet_xyz_syncretism_name$ tenet are considered [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+
+ tenet_xyz_syncretism_name:0 "Xyz Syncretism"
+ tenet_xyz_syncretism_desc:0 "Although we may disagree with the Xyz's on certain matters, we also share similar core values."
+ doctrine_parameter_hostility_override_special_doctrine_is_xyz_faith:2 "Considers Xyz [faiths|E], and is considered by Xyz $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ doctrine_parameter_xyz_syncretic_actor_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with Xyz [faiths|E]"
+ doctrine_parameter_xyz_syncretic_recipient_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with [faiths|E] that have the $tenet_xyz_syncretism_name$ [core_tenet|E]"
+
+###

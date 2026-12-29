@@ -1,0 +1,725 @@
+﻿excavator_religion = {
+	family = rf_pagan
+	doctrine = pagan_hostility_doctrine 
+	pagan_roots = yes
+	
+	doctrine = special_doctrine_is_excavator_faith
+
+	#Main Group
+	doctrine = doctrine_polytheist
+	doctrine = doctrine_no_head
+	doctrine = doctrine_gender_male_dominated
+	doctrine = doctrine_pluralism_righteous
+	doctrine = doctrine_theocracy_lay_clergy
+
+	#Marriage
+	doctrine = doctrine_monogamy
+	doctrine = doctrine_divorce_allowed
+	doctrine = doctrine_bastardry_legitimization
+	doctrine = doctrine_consanguinity_cousins
+
+	#Crimes
+	doctrine = doctrine_homosexuality_shunned
+	doctrine = doctrine_adultery_men_shunned
+	doctrine = doctrine_adultery_women_shunned
+	doctrine = doctrine_kinslaying_extended_family_crime
+	doctrine = doctrine_deviancy_shunned
+	doctrine = doctrine_witchcraft_accepted
+
+	#Clerical Functions
+	doctrine = doctrine_clerical_function_taxation
+	doctrine = doctrine_clerical_gender_male_only
+	doctrine = doctrine_clerical_marriage_allowed
+	doctrine = doctrine_clerical_succession_temporal_appointment
+	doctrine = doctrine_pilgrimage_encouraged
+	doctrine = doctrine_funeral_cremation
+	#Coronation tradition
+	doctrine = doctrine_anointment_permitted
+
+	doctrine = doctrine_building_temple_fire
+
+	traits = {
+		virtues = { stubborn trusting diligent }
+		sins = { fickle paranoid lazy }
+	}
+
+	custom_faith_icons = {
+		custom_faith_1 custom_faith_2 custom_faith_3 custom_faith_4 custom_faith_5 custom_faith_6 custom_faith_7 custom_faith_8 custom_faith_9 custom_faith_10 dualism_custom_1 zoroastrian_custom_1 zoroastrian_custom_2 buddhism_custom_1 buddhism_custom_2 buddhism_custom_3 buddhism_custom_4 taoism_custom_1 yazidi_custom_1 sunni_custom_2 sunni_custom_3 sunni_custom_4 muhakkima_1 muhakkima_2 muhakkima_4 muhakkima_5 muhakkima_6 judaism_custom_1 custom_faith_fp1_fenrir custom_faith_fp1_irminsul custom_faith_fp1_jormungandr custom_faith_fp1_odins_ravens custom_faith_fp1_runestone_moon custom_faith_fp1_thors_hammer custom_faith_fp1_valknut custom_faith_fp1_yggdrasil custom_faith_boromian_circles custom_faith_lotus custom_faith_aum_tibetan custom_faith_pentagram custom_faith_pentagram_inverted custom_faith_burning_bush custom_faith_allah custom_faith_gankyil custom_faith_eye_of_providence custom_faith_dove custom_faith_ichthys custom_faith_lamb custom_faith_black_sheep custom_faith_ankh custom_faith_chi_rho custom_faith_hamsa custom_faith_cool_s
+	}
+
+	holy_order_names = {
+		{ name = "holy_order_anzac_corps" }
+		{ name = "holy_order_diggers" }
+	}
+	holy_order_maa = { mountaineer }
+	
+	localization = {
+		HighGodName = lapidarian_high_god_name
+		HighGodName2 = lapidarian_high_god_name
+		HighGodName3 = lapidarian_high_god_name
+		HighGodNamePossessive = lapidarian_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_IT
+		HighGodHerselfHimself = CHARACTER_ITSELF
+		HighGodHerHis = CHARACTER_HERHIS_ITS
+		HighGodNameAlternate = lapidarian_high_god_name_alternate
+		HighGodNameAlternatePossessive = lapidarian_high_god_name_alternate_possessive
+
+		#Creator
+		CreatorName = lapidarian_creator_god_name
+		CreatorNamePossessive = lapidarian_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_IT
+		CreatorHerHis = CHARACTER_HERHIS_ITS
+		CreatorHerHim = CHARACTER_HERHIM_IT
+
+		#HealthGod
+		HealthGodName = lapidarian_health_god_name
+		HealthGodNamePossessive = lapidarian_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_IT
+		HealthGodHerHis = CHARACTER_HERHIS_ITS
+		HealthGodHerHim = CHARACTER_HERHIM_IT
+		
+		#FertilityGod
+		FertilityGodName = lapidarian_fertility_god_name
+		FertilityGodNamePossessive = lapidarian_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_IT
+		FertilityGodHerHis = CHARACTER_HERHIS_ITS
+		FertilityGodHerHim = CHARACTER_HERHIM_IT
+
+		#WealthGod
+		WealthGodName = lapidarian_wealth_god_name
+		WealthGodNamePossessive = lapidarian_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_IT
+		WealthGodHerHis = CHARACTER_HERHIS_ITS
+		WealthGodHerHim = CHARACTER_HERHIM_IT
+
+		#HouseholdGod
+		HouseholdGodName = lapidarian_household_god_name
+		HouseholdGodNamePossessive = lapidarian_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_IT
+		HouseholdGodHerHis = CHARACTER_HERHIS_ITS
+		HouseholdGodHerHim = CHARACTER_HERHIM_IT
+
+		#FateGod
+		FateGodName = lapidarian_fate_god_name
+		FateGodNamePossessive = lapidarian_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_IT
+		FateGodHerHis = CHARACTER_HERHIS_ITS
+		FateGodHerHim = CHARACTER_HERHIM_IT
+
+		#KnowledgeGod
+		KnowledgeGodName = lapidarian_knowledge_god_name
+		KnowledgeGodNamePossessive = lapidarian_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_IT
+		KnowledgeGodHerHis = CHARACTER_HERHIS_ITS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_IT
+
+		#WarGod
+		WarGodName = lapidarian_war_god_name
+		WarGodNamePossessive = lapidarian_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_IT
+		WarGodHerHis = CHARACTER_HERHIS_ITS
+		WarGodHerHim = CHARACTER_HERHIM_IT
+
+		#TricksterGod
+		TricksterGodName = lapidarian_trickster_god_name
+		TricksterGodNamePossessive = lapidarian_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_IT
+		TricksterGodHerHis = CHARACTER_HERHIS_ITS
+		TricksterGodHerHim = CHARACTER_HERHIM_IT
+
+		#NightGod
+		NightGodName = lapidarian_night_god_name
+		NightGodNamePossessive = lapidarian_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_IT
+		NightGodHerHis = CHARACTER_HERHIS_ITS
+		NightGodHerHim = CHARACTER_HERHIM_IT
+
+		#WaterGod
+		WaterGodName = lapidarian_water_god_name
+		WaterGodNamePossessive = lapidarian_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_IT
+		WaterGodHerHis = CHARACTER_HERHIS_ITS
+		WaterGodHerHim = CHARACTER_HERHIM_IT
+
+
+		GoodGodNames = { 
+			lapidarian_high_god_name 
+			lapidarian_high_god_name_alternate 
+			lapidarian_health_god_name 
+			lapidarian_fertility_god_name 
+			lapidarian_wealth_god_name 
+			lapidarian_household_god_name 
+			lapidarian_knowledge_god_name 
+			lapidarian_war_god_name 
+			lapidarian_night_god_name
+			lapidarian_creator_god_name 
+		}
+		PantheonTerm = lapidarian_pantheon
+		PantheonTerm2 = lapidarian_pantheon
+		PantheonTerm3 = lapidarian_pantheon
+		PantheonTermHasHave = pantheon_term_have
+		DevilName = lapidarian_devil_name
+		DevilNamePossessive = lapidarian_devil_name_possessive
+		DevilSheHe = CHARACTER_SHEHE_IT
+		DevilHerHis = CHARACTER_HERHIS_ITS
+		DevilHerselfHimself = CHARACTER_ITSELF
+		EvilGodNames = { 
+			lapidarian_devil_name
+			lapidarian_trickster_god_name
+		}
+		DivineRealm = excavator_divine_realm
+		DivineRealm2 = excavator_divine_realm
+		DivineRealm3 = excavator_divine_realm
+		PositiveAfterLife = excavator_positive_afterlife
+		PositiveAfterLife2 = excavator_positive_afterlife
+		PositiveAfterLife3 = excavator_positive_afterlife
+		NegativeAfterLife = excavator_negative_afterlife
+		NegativeAfterLife2 = excavator_negative_afterlife
+		NegativeAfterLife3 = excavator_negative_afterlife
+		DeathDeityName = lapidarian_death_deity_name
+		DeathDeityNamePossessive = lapidarian_death_deity_name_possessive
+		DeathDeitySheHe = CHARACTER_SHEHE_IT
+		DeathDeityHerHis = CHARACTER_HERHIS_ITS
+		DeathDeityHerHim = CHARACTER_HERHIM_IT
+		WitchGodName = witchgodname_lapidarian
+		WitchGodNamePossessive = witchgodname_lapidarian_possessive
+		WitchGodMistressMaster = witch_spirit
+		WitchGodMotherFather = witch_source
+		WitchGodHerHis = CHARACTER_HERHIS_ITS
+		WitchGodSheHe = CHARACTER_SHEHE_IT
+		WitchGodHerHim = CHARACTER_HERHIM_IT
+
+		HouseOfWorship = excavator_house_of_worship
+		HouseOfWorship2 = excavator_house_of_worship
+		HouseOfWorship3 = excavator_house_of_worship
+		HouseOfWorshipPlural = excavator_house_of_worship_plural
+		ReligiousSymbol = excavator_religious_symbol
+		ReligiousSymbol2 = excavator_religious_symbol
+		ReligiousSymbol3 = excavator_religious_symbol
+		ReligiousText = excavator_religious_text
+		ReligiousText2 = excavator_religious_text
+		ReligiousText3 = excavator_religious_text
+		ReligiousHeadName = excavator_religious_head_title
+		ReligiousHeadTitleName = excavator_religious_head_title_name
+		DevoteeMale = excavator_devotee_male
+		DevoteeMalePlural = excavator_devotee_male_plural
+		DevoteeFemale = excavator_devotee_female
+		DevoteeFemalePlural = excavator_devotee_female_plural
+		DevoteeNeuter = excavator_devotee_neuter
+		DevoteeNeuterPlural = excavator_devotee_neuter_plural
+		PriestMale = excavator_priest
+		PriestMalePlural = excavator_priest_plural
+		PriestFemale = excavator_priest
+		PriestFemalePlural = excavator_priest_plural
+		PriestNeuter = excavator_priest
+		PriestNeuterPlural = excavator_priest_plural
+		AltPriestTermPlural = excavator_priest_alternate_plural
+		BishopMale = excavator_bishop
+		BishopMalePlural = excavator_priest_plural
+		BishopFemale = excavator_bishop
+		BishopFemalePlural = excavator_bishop_plural
+		BishopNeuter = excavator_bishop
+		BishopNeuterPlural = excavator_bishop_plural
+	
+		GHWName = ghw_excavator
+		GHWNamePlural = ghw_excavator
+		
+		
+	}	
+
+	faiths = {
+		mine_ghost = {
+		 	color = { 224 239 239 }
+		 	icon = mine_ghost
+			
+		 	holy_site = gilgunnia
+		 	holy_site = cobar
+		 	holy_site = bourke
+		 	holy_site = boulia
+		 	holy_site = albury
+
+		 	doctrine = tenet_hallowed_mines
+		 	doctrine = tenet_ancestor_worship
+		 	doctrine = tenet_ritual_celebrations
+			
+		 	doctrine = doctrine_pilgrimage_forbidden
+			
+		 	localization = {
+		 		HighGodName = mine_ghost_high_god_name
+		 		HighGodNamePossessive = mine_ghost_high_god_name_possessive
+		 		HighGodNameSheHe = CHARACTER_SHEHE_THEY
+		 		HighGodHerselfHimself = CHARACTER_THEMSELF
+		 		HighGodHerHis = CHARACTER_HERHIS_THEIR
+		 		HighGodNameAlternate = mine_ghost_high_god_name_alternate
+		 		HighGodNameAlternatePossessive = mine_ghost_high_god_name_alternate_possessive
+
+		 		Creator
+		 		CreatorName = mine_ghost_creator_god_name
+		 		CreatorNamePossessive = mine_ghost_creator_god_name_possessive
+		 		CreatorSheHe = CHARACTER_SHEHE_THEY
+		 		CreatorHerHis = CHARACTER_HERHIS_THEIR
+		 		CreatorHerHim = CHARACTER_HERHIM_THEM
+
+		 		HealthGod
+		 		HealthGodName = mine_ghost_health_god_name
+		 		HealthGodNamePossessive = mine_ghost_health_god_name_possessive
+		 		HealthGodSheHe = CHARACTER_SHEHE_THEY
+		 		HealthGodHerHis = CHARACTER_HERHIS_THEIR
+		 		HealthGodHerHim = CHARACTER_HERHIM_THEM
+				
+		 		FertilityGod
+		 		FertilityGodName = mine_ghost_fertility_god_name
+		 		FertilityGodNamePossessive = mine_ghost_fertility_god_name_possessive
+		 		FertilityGodSheHe = CHARACTER_SHEHE_THEY
+		 		FertilityGodHerHis = CHARACTER_HERHIS_THEIR
+		 		FertilityGodHerHim = CHARACTER_HERHIM_THEM
+
+		 		WealthGod
+		 		WealthGodName = mine_ghost_wealth_god_name
+		 		WealthGodNamePossessive = mine_ghost_wealth_god_name_possessive
+		 		WealthGodSheHe = CHARACTER_SHEHE_THEY
+		 		WealthGodHerHis = CHARACTER_HERHIS_THEIR
+		 		WealthGodHerHim = CHARACTER_HERHIM_THEM
+
+		 		HouseholdGod
+		 		HouseholdGodName = mine_ghost_household_god_name
+		 		HouseholdGodNamePossessive = mine_ghost_household_god_name_possessive
+		 		HouseholdGodSheHe = CHARACTER_SHEHE_THEY
+		 		HouseholdGodHerHis = CHARACTER_HERHIS_THEIR
+		 		HouseholdGodHerHim = CHARACTER_HERHIM_THEM
+
+		 		FateGod
+		 		FateGodName = mine_ghost_fate_god_name
+		 		FateGodNamePossessive = mine_ghost_fate_god_name_possessive
+		 		FateGodSheHe = CHARACTER_SHEHE_THEY
+		 		FateGodHerHis = CHARACTER_HERHIS_THEIR
+		 		FateGodHerHim = CHARACTER_HERHIM_THEM
+
+		 		KnowledgeGod
+		 		KnowledgeGodName = mine_ghost_knowledge_god_name
+		 		KnowledgeGodNamePossessive = mine_ghost_knowledge_god_name_possessive
+		 		KnowledgeGodSheHe = CHARACTER_SHEHE_THEY
+		 		KnowledgeGodHerHis = CHARACTER_HERHIS_THEIR
+		 		KnowledgeGodHerHim = CHARACTER_HERHIM_THEM
+
+		 		WarGod
+		 		WarGodName = mine_ghost_war_god_name
+		 		WarGodNamePossessive = mine_ghost_war_god_name_possessive
+		 		WarGodSheHe = CHARACTER_SHEHE_HE
+		 		WarGodHerHis = CHARACTER_HERHIS_HIS
+		 		WarGodHerHim = CHARACTER_HERHIM_HIM
+
+		 		TricksterGod
+		 		TricksterGodName = mine_ghost_trickster_god_name
+		 		TricksterGodNamePossessive = mine_ghost_trickster_god_name_possessive
+		 		TricksterGodSheHe = CHARACTER_SHEHE_HE
+		 		TricksterGodHerHis = CHARACTER_HERHIS_HIS
+		 		TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+		 		NightGod
+		 		NightGodName = mine_ghost_night_god_name
+		 		NightGodNamePossessive = mine_ghost_night_god_name_possessive
+		 		NightGodSheHe = CHARACTER_SHEHE_HE
+		 		NightGodHerHis = CHARACTER_HERHIS_HIS
+		 		NightGodHerHim = CHARACTER_HERHIM_HIM
+
+		 		WaterGod
+		 		WaterGodName = mine_ghost_water_god_name
+		 		WaterGodNamePossessive = mine_ghost_water_god_name_possessive
+		 		WaterGodSheHe = CHARACTER_SHEHE_HE
+		 		WaterGodHerHis = CHARACTER_HERHIS_HIS
+		 		WaterGodHerHim = CHARACTER_HERHIM_HIM
+
+
+		 		GoodGodNames = { 
+		 			mine_ghost_high_god_name 
+		 			mine_ghost_high_god_name_alternate 
+		 			mine_ghost_health_god_name 
+		 			mine_ghost_fertility_god_name 
+		 			mine_ghost_wealth_god_name 
+		 			mine_ghost_household_god_name 
+		 			mine_ghost_knowledge_god_name 
+		 			mine_ghost_war_god_name 
+		 			mine_ghost_night_god_name
+		 			mine_ghost_creator_god_name 
+		 		}
+		 		PantheonTerm = mine_ghost_pantheon
+		 		PantheonTerm2 = mine_ghost_pantheon
+		 		PantheonTerm3 = mine_ghost_pantheon
+		 		PantheonTermHasHave = pantheon_term_have
+		 		DevilName = mine_ghost_devil_name
+		 		DevilNamePossessive = mine_ghost_devil_name_possessive
+		 		DevilSheHe = CHARACTER_SHEHE_THEY
+		 		DevilHerHis = CHARACTER_HERHIS_THEIR
+		 		DevilHerselfHimself = CHARACTER_THEMSELF
+		 		EvilGodNames = { 
+		 			mine_ghost_devil_name
+		 			mine_ghost_trickster_god_name
+		 		}
+		 		DivineRealm = mine_ghost_divine_realm
+		 		DivineRealm2 = mine_ghost_divine_realm
+		 		DivineRealm3 = mine_ghost_divine_realm
+		 		PositiveAfterLife = mine_ghost_positive_afterlife
+		 		PositiveAfterLife2 = mine_ghost_positive_afterlife
+		 		PositiveAfterLife3 = mine_ghost_positive_afterlife
+		 		NegativeAfterLife = mine_ghost_negative_afterlife
+		 		NegativeAfterLife2 = mine_ghost_negative_afterlife
+		 		NegativeAfterLife3 = mine_ghost_negative_afterlife
+		 		DeathDeityName = mine_ghost_death_deity_name
+		 		DeathDeityNamePossessive = mine_ghost_death_deity_name_possessive
+		 		DeathDeitySheHe = CHARACTER_SHEHE_THEY
+		 		DeathDeityHerHis = CHARACTER_HERHIS_THEIR
+		 		DeathDeityHerHim = CHARACTER_HERHIM_THEM
+		 		WitchGodName = witchgodname_mine_ghost
+		 		WitchGodNamePossessive = witchgodname_mine_ghost_possessive
+		 		WitchGodMistressMaster = witch_spirit
+		 		WitchGodMotherFather = witch_source
+		 		WitchGodHerHis = CHARACTER_HERHIS_THEIR
+		 		WitchGodSheHe = CHARACTER_SHEHE_THEY
+		 		WitchGodHerHim = CHARACTER_HERHIM_THEM
+		 	}
+		}
+
+		lapidarian = {
+			color = { 11 218 165 }
+			icon = lapidarian
+			
+			holy_site = jenolan
+			holy_site = glen_innes
+			holy_site = winton_qld
+			holy_site = broken_hill
+			holy_site = coober_pedy
+			
+			doctrine = tenet_hallowed_mines
+			doctrine = tenet_esotericism
+			doctrine = tenet_greed_is_good
+			
+			doctrine = doctrine_witchcraft_virtuous 
+			
+			localization = {
+				HighGodName = lapidarian_high_god_name
+				HighGodNamePossessive = lapidarian_high_god_name_possessive
+				HighGodNameSheHe = CHARACTER_SHEHE_IT
+				HighGodHerselfHimself = CHARACTER_ITSELF
+				HighGodHerHis = CHARACTER_HERHIS_ITS
+				HighGodNameAlternate = lapidarian_high_god_name_alternate
+				HighGodNameAlternatePossessive = lapidarian_high_god_name_alternate_possessive
+
+				#Creator
+				CreatorName = lapidarian_creator_god_name
+				CreatorNamePossessive = lapidarian_creator_god_name_possessive
+				CreatorSheHe = CHARACTER_SHEHE_IT
+				CreatorHerHis = CHARACTER_HERHIS_ITS
+				CreatorHerHim = CHARACTER_HERHIM_IT
+
+				#HealthGod
+				HealthGodName = lapidarian_health_god_name
+				HealthGodNamePossessive = lapidarian_health_god_name_possessive
+				HealthGodSheHe = CHARACTER_SHEHE_IT
+				HealthGodHerHis = CHARACTER_HERHIS_ITS
+				HealthGodHerHim = CHARACTER_HERHIM_IT
+				
+				#FertilityGod
+				FertilityGodName = lapidarian_fertility_god_name
+				FertilityGodNamePossessive = lapidarian_fertility_god_name_possessive
+				FertilityGodSheHe = CHARACTER_SHEHE_IT
+				FertilityGodHerHis = CHARACTER_HERHIS_ITS
+				FertilityGodHerHim = CHARACTER_HERHIM_IT
+
+				#WealthGod
+				WealthGodName = lapidarian_wealth_god_name
+				WealthGodNamePossessive = lapidarian_wealth_god_name_possessive
+				WealthGodSheHe = CHARACTER_SHEHE_IT
+				WealthGodHerHis = CHARACTER_HERHIS_ITS
+				WealthGodHerHim = CHARACTER_HERHIM_IT
+
+				#HouseholdGod
+				HouseholdGodName = lapidarian_household_god_name
+				HouseholdGodNamePossessive = lapidarian_household_god_name_possessive
+				HouseholdGodSheHe = CHARACTER_SHEHE_IT
+				HouseholdGodHerHis = CHARACTER_HERHIS_ITS
+				HouseholdGodHerHim = CHARACTER_HERHIM_IT
+
+				#FateGod
+				FateGodName = lapidarian_fate_god_name
+				FateGodNamePossessive = lapidarian_fate_god_name_possessive
+				FateGodSheHe = CHARACTER_SHEHE_IT
+				FateGodHerHis = CHARACTER_HERHIS_ITS
+				FateGodHerHim = CHARACTER_HERHIM_IT
+
+				#KnowledgeGod
+				KnowledgeGodName = lapidarian_knowledge_god_name
+				KnowledgeGodNamePossessive = lapidarian_knowledge_god_name_possessive
+				KnowledgeGodSheHe = CHARACTER_SHEHE_IT
+				KnowledgeGodHerHis = CHARACTER_HERHIS_ITS
+				KnowledgeGodHerHim = CHARACTER_HERHIM_IT
+
+				#WarGod
+				WarGodName = lapidarian_war_god_name
+				WarGodNamePossessive = lapidarian_war_god_name_possessive
+				WarGodSheHe = CHARACTER_SHEHE_IT
+				WarGodHerHis = CHARACTER_HERHIS_ITS
+				WarGodHerHim = CHARACTER_HERHIM_IT
+
+				#TricksterGod
+				TricksterGodName = lapidarian_trickster_god_name
+				TricksterGodNamePossessive = lapidarian_trickster_god_name_possessive
+				TricksterGodSheHe = CHARACTER_SHEHE_IT
+				TricksterGodHerHis = CHARACTER_HERHIS_ITS
+				TricksterGodHerHim = CHARACTER_HERHIM_IT
+
+				#NightGod
+				NightGodName = lapidarian_night_god_name
+				NightGodNamePossessive = lapidarian_night_god_name_possessive
+				NightGodSheHe = CHARACTER_SHEHE_IT
+				NightGodHerHis = CHARACTER_HERHIS_ITS
+				NightGodHerHim = CHARACTER_HERHIM_IT
+
+				#WaterGod
+				WaterGodName = lapidarian_water_god_name
+				WaterGodNamePossessive = lapidarian_water_god_name_possessive
+				WaterGodSheHe = CHARACTER_SHEHE_IT
+				WaterGodHerHis = CHARACTER_HERHIS_ITS
+				WaterGodHerHim = CHARACTER_HERHIM_IT
+
+
+				GoodGodNames = { 
+					lapidarian_high_god_name 
+					lapidarian_high_god_name_alternate 
+					lapidarian_health_god_name 
+					lapidarian_fertility_god_name 
+					lapidarian_wealth_god_name 
+					lapidarian_household_god_name 
+					lapidarian_knowledge_god_name 
+					lapidarian_war_god_name 
+					lapidarian_night_god_name
+					lapidarian_creator_god_name 
+				}
+				# PantheonTerm = lapidarian_pantheon
+				# PantheonTerm2 = lapidarian_pantheon
+				# PantheonTerm3 = lapidarian_pantheon
+				PantheonTermHasHave = pantheon_term_have
+				DevilName = lapidarian_devil_name
+				DevilNamePossessive = lapidarian_devil_name_possessive
+				DevilSheHe = CHARACTER_SHEHE_IT
+				DevilHerHis = CHARACTER_HERHIS_ITS
+				DevilHerselfHimself = CHARACTER_ITSELF
+				EvilGodNames = { 
+					lapidarian_devil_name
+					lapidarian_trickster_god_name
+				}
+				# DivineRealm = lapidarian_divine_realm
+				# DivineRealm2 = lapidarian_divine_realm
+				# DivineRealm3 = lapidarian_divine_realm
+				# PositiveAfterLife = lapidarian_positive_afterlife
+				# PositiveAfterLife2 = lapidarian_positive_afterlife
+				# PositiveAfterLife3 = lapidarian_positive_afterlife
+				# NegativeAfterLife = lapidarian_negative_afterlife
+				# NegativeAfterLife2 = lapidarian_negative_afterlife
+				# NegativeAfterLife3 = lapidarian_negative_afterlife
+				DeathDeityName = lapidarian_death_deity_name
+				DeathDeityNamePossessive = lapidarian_death_deity_name_possessive
+				DeathDeitySheHe = CHARACTER_SHEHE_IT
+				DeathDeityHerHis = CHARACTER_HERHIS_ITS
+				DeathDeityHerHim = CHARACTER_HERHIM_IT
+				WitchGodName = witchgodname_lapidarian
+				WitchGodNamePossessive = witchgodname_lapidarian_possessive
+				WitchGodHerHis = CHARACTER_HERHIS_ITS
+				WitchGodSheHe = CHARACTER_SHEHE_IT
+				WitchGodHerHim = CHARACTER_HERHIM_IT
+
+			}
+		}
+		
+		lasseterite = {
+			color = { 255 184 0 }
+			icon = lasseterite
+			
+			holy_site = uluru
+			holy_site = kalgoorlie
+			holy_site = gibson_reserve
+			holy_site = esperance
+			holy_site = ballarat
+
+			doctrine = tenet_hallowed_mines
+			doctrine = tenet_search_for_paradise
+			doctrine = tenet_greed_is_good
+			
+			localization = {
+				HighGodName = lasseterite_high_god_name
+				HighGodNamePossessive = lasseterite_high_god_name_possessive
+				HighGodNameSheHe = CHARACTER_SHEHE_IT
+				HighGodHerselfHimself = CHARACTER_ITSELF
+				HighGodHerHis = CHARACTER_HERHIS_ITS
+				HighGodNameAlternate = lasseterite_high_god_name_alternate
+				HighGodNameAlternatePossessive = lasseterite_high_god_name_alternate_possessive
+
+				#Creator
+				CreatorName = lasseterite_creator_god_name
+				CreatorNamePossessive = lasseterite_creator_god_name_possessive
+				CreatorSheHe = CHARACTER_SHEHE_IT
+				CreatorHerHis = CHARACTER_HERHIS_ITS
+				CreatorHerHim = CHARACTER_HERHIM_IT
+
+				#HealthGod
+				HealthGodName = lasseterite_health_god_name
+				HealthGodNamePossessive = lasseterite_health_god_name_possessive
+				HealthGodSheHe = CHARACTER_SHEHE_IT
+				HealthGodHerHis = CHARACTER_HERHIS_ITS
+				HealthGodHerHim = CHARACTER_HERHIM_IT
+				
+				#FertilityGod
+				FertilityGodName = lasseterite_fertility_god_name
+				FertilityGodNamePossessive = lasseterite_fertility_god_name_possessive
+				FertilityGodSheHe = CHARACTER_SHEHE_IT
+				FertilityGodHerHis = CHARACTER_HERHIS_ITS
+				FertilityGodHerHim = CHARACTER_HERHIM_IT
+
+				#WealthGod
+				WealthGodName = lasseterite_wealth_god_name
+				WealthGodNamePossessive = lasseterite_wealth_god_name_possessive
+				WealthGodSheHe = CHARACTER_SHEHE_IT
+				WealthGodHerHis = CHARACTER_HERHIS_ITS
+				WealthGodHerHim = CHARACTER_HERHIM_IT
+
+				#HouseholdGod
+				HouseholdGodName = lasseterite_household_god_name
+				HouseholdGodNamePossessive = lasseterite_household_god_name_possessive
+				HouseholdGodSheHe = CHARACTER_SHEHE_IT
+				HouseholdGodHerHis = CHARACTER_HERHIS_ITS
+				HouseholdGodHerHim = CHARACTER_HERHIM_IT
+
+				#FateGod
+				FateGodName = lasseterite_fate_god_name
+				FateGodNamePossessive = lasseterite_fate_god_name_possessive
+				FateGodSheHe = CHARACTER_SHEHE_IT
+				FateGodHerHis = CHARACTER_HERHIS_ITS
+				FateGodHerHim = CHARACTER_HERHIM_IT
+
+				#KnowledgeGod
+				KnowledgeGodName = lasseterite_knowledge_god_name
+				KnowledgeGodNamePossessive = lasseterite_knowledge_god_name_possessive
+				KnowledgeGodSheHe = CHARACTER_SHEHE_IT
+				KnowledgeGodHerHis = CHARACTER_HERHIS_ITS
+				KnowledgeGodHerHim = CHARACTER_HERHIM_IT
+
+				#WarGod
+				WarGodName = lasseterite_war_god_name
+				WarGodNamePossessive = lasseterite_war_god_name_possessive
+				WarGodSheHe = CHARACTER_SHEHE_IT
+				WarGodHerHis = CHARACTER_HERHIS_ITS
+				WarGodHerHim = CHARACTER_HERHIM_IT
+
+				#TricksterGod
+				TricksterGodName = lasseterite_trickster_god_name
+				TricksterGodNamePossessive = lasseterite_trickster_god_name_possessive
+				TricksterGodSheHe = CHARACTER_SHEHE_IT
+				TricksterGodHerHis = CHARACTER_HERHIS_ITS
+				TricksterGodHerHim = CHARACTER_HERHIM_IT
+
+				#NightGod
+				NightGodName = lasseterite_night_god_name
+				NightGodNamePossessive = lasseterite_night_god_name_possessive
+				NightGodSheHe = CHARACTER_SHEHE_IT
+				NightGodHerHis = CHARACTER_HERHIS_ITS
+				NightGodHerHim = CHARACTER_HERHIM_IT
+
+				#WaterGod
+				WaterGodName = lasseterite_water_god_name
+				WaterGodNamePossessive = lasseterite_water_god_name_possessive
+				WaterGodSheHe = CHARACTER_SHEHE_IT
+				WaterGodHerHis = CHARACTER_HERHIS_ITS
+				WaterGodHerHim = CHARACTER_HERHIM_IT
+
+
+				GoodGodNames = { 
+					lasseterite_high_god_name 
+					lasseterite_high_god_name_alternate 
+					lasseterite_health_god_name 
+					lasseterite_fertility_god_name 
+					lasseterite_wealth_god_name 
+					lasseterite_household_god_name 
+					lasseterite_knowledge_god_name 
+					lasseterite_war_god_name 
+					lasseterite_night_god_name
+					lasseterite_creator_god_name 
+				}
+				PantheonTerm = lasseterite_pantheon
+				PantheonTerm2 = lasseterite_pantheon
+				PantheonTerm3 = lasseterite_pantheon
+				PantheonTermHasHave = pantheon_term_have
+				DevilName = lasseterite_devil_name
+				DevilNamePossessive = lasseterite_devil_name_possessive
+				DevilSheHe = CHARACTER_SHEHE_IT
+				DevilHerHis = CHARACTER_HERHIS_ITS
+				DevilHerselfHimself = CHARACTER_ITSELF
+				EvilGodNames = { 
+					lasseterite_devil_name
+					lasseterite_trickster_god_name
+				}
+				DivineRealm = lasseterite_divine_realm
+				DivineRealm2 = lasseterite_divine_realm
+				DivineRealm3 = lasseterite_divine_realm
+				PositiveAfterLife = lasseterite_positive_afterlife
+				PositiveAfterLife2 = lasseterite_positive_afterlife
+				PositiveAfterLife3 = lasseterite_positive_afterlife
+				NegativeAfterLife = lasseterite_negative_afterlife
+				NegativeAfterLife2 = lasseterite_negative_afterlife
+				NegativeAfterLife3 = lasseterite_negative_afterlife
+				DeathDeityName = lasseterite_death_deity_name
+				DeathDeityNamePossessive = lasseterite_death_deity_name_possessive
+				DeathDeitySheHe = CHARACTER_SHEHE_IT
+				DeathDeityHerHis = CHARACTER_HERHIS_ITS
+				DeathDeityHerHim = CHARACTER_HERHIM_IT
+				WitchGodName = witchgodname_lasseterite
+				WitchGodNamePossessive = witchgodname_lasseterite_possessive
+				WitchGodMistressMaster = witch_spirit
+				WitchGodMotherFather = witch_source
+				WitchGodHerHis = CHARACTER_HERHIS_ITS
+				WitchGodSheHe = CHARACTER_SHEHE_IT
+				WitchGodHerHim = CHARACTER_HERHIM_IT
+
+			}
+		}
+		
+		pyroclast = {
+			icon = pyroclast
+			reformed_icon = pyroclast
+			doctrine = unreformed_faith_doctrine
+			color = { 73 74 73 }
+			
+			holy_site = black_mountain
+			holy_site = moranbah
+			holy_site = newcastle
+			holy_site = clermont
+			holy_site = ipswich
+			
+			doctrine = tenet_sun_worship
+			doctrine = tenet_unrelenting_faith
+			doctrine = tenet_call_of_the_deep
+		
+			doctrine = doctrine_theocracy_temporal
+			doctrine = doctrine_witchcraft_virtuous
+		}	
+		
+		ironband = {
+			icon = ironband
+			reformed_icon = ironband
+			doctrine = unreformed_faith_doctrine
+			color = { 80 70 69 }
+			
+			holy_site = port_hedland
+			holy_site = perth
+			holy_site = paraburdoo
+			holy_site = boulder
+			holy_site = carnavon
+			
+			doctrine = tenet_automotive_syncretism
+			doctrine = tenet_hallowed_mines
+			doctrine = tenet_pursuit_of_power
+
+			doctrine = doctrine_pilgrimage_mandatory
+		}	
+		
+	}
+}

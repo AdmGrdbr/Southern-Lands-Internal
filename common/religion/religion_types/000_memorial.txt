@@ -1,0 +1,235 @@
+memorial_religion = {
+	religion_details = {
+		family = rf_anachronous
+		piety_icon_group = "pagan"
+	}
+	doctrine = anachronous_hostility_doctrine
+	doctrine = special_doctrine_is_memorial_faith
+
+	#Main Group
+	doctrine = doctrine_polytheist
+	doctrine = doctrine_spiritual_head
+	doctrine = doctrine_gender_equal
+	doctrine = doctrine_pluralism_righteous
+	doctrine = doctrine_theocracy_temporal
+
+	#Marriage
+	doctrine = doctrine_monogamy
+	doctrine = doctrine_divorce_allowed
+	doctrine = doctrine_bastardry_legitimization
+	doctrine = doctrine_consanguinity_cousins
+
+	#Crimes
+	doctrine = doctrine_homosexuality_accepted
+	doctrine = doctrine_adultery_men_shunned
+	doctrine = doctrine_adultery_women_shunned
+	doctrine = doctrine_kinslaying_extended_family_crime
+	doctrine = doctrine_deviancy_shunned
+	doctrine = doctrine_witchcraft_shunned
+
+	#Clerical Functions
+	doctrine = doctrine_clerical_function_recruitment
+	doctrine = doctrine_clerical_gender_male_only
+	doctrine = doctrine_clerical_marriage_allowed
+	doctrine = doctrine_clerical_succession_spiritual_appointment
+	doctrine = doctrine_pilgrimage_encouraged
+	doctrine = doctrine_funeral_stoic
+	#Coronation tradition
+	doctrine = doctrine_anointment_permitted
+
+	doctrine = doctrine_building_temple_civic
+
+	traits = {
+		virtues = { brave stubborn patient }
+		sins = { craven forgiving shy }
+	}
+
+	custom_faith_icons = {
+		custom_faith_1 custom_faith_2 custom_faith_3 custom_faith_4 custom_faith_5 custom_faith_6 custom_faith_7 custom_faith_8 custom_faith_9 custom_faith_10 dualism_custom_1 zoroastrian_custom_1 zoroastrian_custom_2 buddhism_custom_1 buddhism_custom_2 buddhism_custom_3 buddhism_custom_4 taoism_custom_1 yazidi_custom_1 sunni_custom_2 sunni_custom_3 sunni_custom_4 muhakkima_1 muhakkima_2 muhakkima_4 muhakkima_5 muhakkima_6 judaism_custom_1 custom_faith_fp1_fenrir custom_faith_fp1_irminsul custom_faith_fp1_jormungandr custom_faith_fp1_odins_ravens custom_faith_fp1_runestone_moon custom_faith_fp1_thors_hammer custom_faith_fp1_valknut custom_faith_fp1_yggdrasil custom_faith_boromian_circles custom_faith_lotus custom_faith_aum_tibetan custom_faith_pentagram custom_faith_pentagram_inverted custom_faith_burning_bush custom_faith_allah custom_faith_gankyil custom_faith_eye_of_providence custom_faith_dove custom_faith_ichthys custom_faith_lamb custom_faith_black_sheep custom_faith_ankh custom_faith_chi_rho custom_faith_hamsa custom_faith_cool_s
+	}
+
+	holy_order_names = {
+		{ name = "holy_order_anzac_corps" }
+		{ name = "holy_order_diggers" }
+		{ name = "holy_order_rats_of_tobruk"}
+		{ name = "holy_order_canakkale_martyrs" }
+	}
+	holy_order_maa = { palace_guards }
+
+
+	localization = {
+		HighGodName = memorial_high_god_name
+		HighGodName2 = memorial_high_god_name
+		HighGodName3 = memorial_high_god_name
+
+		HighGodNamePossessive = memorial_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_IT
+		HighGodHerselfHimself = CHARACTER_ITSELF
+		HighGodHerHis = CHARACTER_HERHIS_ITS
+		HighGodNameAlternate = memorial_high_god_name_alternate
+		HighGodNameAlternatePossessive = memorial_high_god_name_alternate_possessive
+
+		#Creator
+		CreatorName = memorial_creator_god_name
+		CreatorNamePossessive = memorial_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_IT
+		CreatorHerHis = CHARACTER_HERHIS_ITS
+		CreatorHerHim = CHARACTER_HERHIM_IT
+
+		#HealthGod
+		HealthGodName = memorial_health_god_name
+		HealthGodNamePossessive = memorial_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_HE
+		HealthGodHerHis = CHARACTER_HERHIS_HIS
+		HealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FertilityGod
+		FertilityGodName = memorial_fertility_god_name
+		FertilityGodNamePossessive = memorial_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_SHE
+		FertilityGodHerHis = CHARACTER_HERHIS_HER
+		FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+		#WealthGod
+		WealthGodName = memorial_wealth_god_name
+		WealthGodNamePossessive = memorial_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_HE
+		WealthGodHerHis = CHARACTER_HERHIS_HIS
+		WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#HouseholdGod
+		HouseholdGodName = memorial_household_god_name
+		HouseholdGodNamePossessive = memorial_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_HE
+		HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+		HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FateGod
+		FateGodName = memorial_fate_god_name
+		FateGodNamePossessive = memorial_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_HE
+		FateGodHerHis = CHARACTER_HERHIS_HIS
+		FateGodHerHim = CHARACTER_HERHIM_HIM
+
+		#KnowledgeGod
+		KnowledgeGodName = memorial_knowledge_god_name
+		KnowledgeGodNamePossessive = memorial_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WarGod
+		WarGodName = memorial_war_god_name
+		WarGodNamePossessive = memorial_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_HE
+		WarGodHerHis = CHARACTER_HERHIS_HIS
+		WarGodHerHim = CHARACTER_HERHIM_HIM
+
+		#TricksterGod
+		TricksterGodName = memorial_trickster_god_name
+		TricksterGodNamePossessive = memorial_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_HE
+		TricksterGodHerHis = CHARACTER_HERHIS_HIS
+		TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+		#NightGod
+		NightGodName = memorial_night_god_name
+		NightGodNamePossessive = memorial_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_HE
+		NightGodHerHis = CHARACTER_HERHIS_HIS
+		NightGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WaterGod
+		WaterGodName = memorial_water_god_name
+		WaterGodNamePossessive = memorial_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_HE
+		WaterGodHerHis = CHARACTER_HERHIS_HIS
+		WaterGodHerHim = CHARACTER_HERHIM_HIM
+
+
+		GoodGodNames = {
+			memorial_high_god_name
+			memorial_high_god_name_alternate
+			memorial_health_god_name
+			memorial_fertility_god_name
+			memorial_wealth_god_name
+			memorial_household_god_name
+			memorial_knowledge_god_name
+			memorial_war_god_name
+			memorial_night_god_name
+			memorial_creator_god_name
+			memorial_trickster_god_name
+		}
+		PantheonTerm = memorial_pantheon
+		PantheonTerm2 = memorial_pantheon
+		PantheonTerm3 = memorial_pantheon
+		PantheonTermHasHave = pantheon_term_have
+		DevilName = memorial_devil_name
+		DevilNamePossessive = memorial_devil_name_possessive
+		DevilSheHe = CHARACTER_SHEHE_THEY
+		DevilHerHis = CHARACTER_HERHIS_THEIR
+		DevilHerselfHimself = CHARACTER_THEMSELF
+		EvilGodNames = {
+			memorial_devil_name
+			memorial_evil_god_emperor
+			memorial_evil_god_sultan
+			memorial_evil_god_kaiser
+			memorial_evil_god_fuhrer
+		}
+		HouseOfWorship = memorial_house_of_worship
+		HouseOfWorship2 = memorial_house_of_worship
+		HouseOfWorship3 = memorial_house_of_worship
+		HouseOfWorshipPlural = memorial_house_of_worship_plural
+		ReligiousSymbol = memorial_religious_symbol
+		ReligiousSymbol2 = memorial_religious_symbol
+		ReligiousSymbol3 = memorial_religious_symbol
+		ReligiousText = memorial_religious_text
+		ReligiousText2 = memorial_religious_text
+		ReligiousText3 = memorial_religious_text
+		ReligiousHeadName = memorial_religious_head_title
+		ReligiousHeadTitleName = memorial_religious_head_title_name
+		DevoteeMale = memorial_devotee_male
+		DevoteeMalePlural = memorial_devotee_male_plural
+		DevoteeFemale = memorial_devotee_female
+		DevoteeFemalePlural = memorial_devotee_female_plural
+		DevoteeNeuter = memorial_devotee_neuter
+		DevoteeNeuterPlural = memorial_devotee_neuter_plural
+		PriestMale = memorial_priest
+		PriestMalePlural = memorial_priest_plural
+		PriestFemale = memorial_priest
+		PriestFemalePlural = memorial_priest_plural
+		PriestNeuter = memorial_priest
+		PriestNeuterPlural = memorial_priest_plural
+		AltPriestTermPlural = memorial_priest_plural
+		BishopMale = memorial_bishop
+		BishopMalePlural = memorial_priest_plural
+		BishopFemale = memorial_bishop
+		BishopFemalePlural = memorial_bishop_plural
+		BishopNeuter = memorial_bishop
+		BishopNeuterPlural = memorial_bishop_plural
+		DivineRealm = memorial_divine_realm
+		DivineRealm2 = memorial_divine_realm
+		DivineRealm3 = memorial_divine_realm
+		PositiveAfterLife = memorial_positive_afterlife
+		PositiveAfterLife2 = memorial_positive_afterlife
+		PositiveAfterLife3 = memorial_positive_afterlife
+		NegativeAfterLife = memorial_negative_afterlife
+		NegativeAfterLife2 = memorial_negative_afterlife
+		NegativeAfterLife3 = memorial_negative_afterlife
+		DeathDeityName = memorial_death_deity_name
+		DeathDeityNamePossessive = memorial_death_deity_name_possessive
+		DeathDeitySheHe = CHARACTER_SHEHE_IT
+		DeathDeityHerHis = CHARACTER_HERHIS_ITS
+		DeathDeityHerHim = CHARACTER_HERHIM_IT
+		WitchGodName = witchgodname_memorial
+		WitchGodNamePossessive = witchgodname_memorial_possessive
+		WitchGodHerHis = CHARACTER_HERHIS_HER
+		WitchGodSheHe = CHARACTER_SHEHE_SHE
+		WitchGodHerHim = CHARACTER_HERHIM_HER
+		WitchGodMistressMaster = master
+		WitchGodMotherFather = father
+
+		GHWName = ghw_memorial
+		GHWNamePlural = ghw_memorial
+	}
+}

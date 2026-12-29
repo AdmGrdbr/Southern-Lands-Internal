@@ -1,0 +1,80 @@
+war = {
+	name = "war_2666_bushranger_rebellion"
+	start_date = 2665.1.26
+	end_date = 2667.10.10
+	targeted_titles={
+		k_olympic 
+		k_high_country 
+		k_central_murray
+	}
+	casus_belli = independence_faction_war
+	attackers = { greenheart1 bay3 weston5 weston4 nsw_esquire0 bisset3 onus5 hammond3 warren3 varano3 nsw_riversider0 }
+	defenders = { hardy17 }
+
+	hardy17 = {
+		2666.4.25 = {
+			location = 1697
+		}
+	}	
+}
+
+war = {
+	start_date = 2666.4.25
+	end_date = 2666.10.10
+	targeted_titles={
+		d_west_coast
+	}
+	casus_belli = refused_liege_demand_war
+	attackers = { rose36 }
+	defenders = { archer36 }
+
+	rose36 = {
+		2666.4.25 = {
+			location = 1232
+		}
+	}
+	archer36 = {
+		2666.4.25 = {
+			location = 1239
+		}
+	}	
+}
+
+#Palmerstone Revolts
+
+war = {
+	name = "war_2666_palmerston_revolts"
+	start_date = 2640.3.25
+	end_date = 2667.1.1
+	targeted_titles={
+		c_jabiru c_maningrida c_warruwi c_tiwi_islands
+	}
+	casus_belli = independence_war
+	attackers = { nadjamerrek0 ngadalwuli0 lamilami0 rioli0 }
+	defenders = { darwin0 }
+
+	darwin0 = {
+		2666.4.25 = {
+			location = 4663
+		}
+	}	
+}
+
+
+war = {
+	start_date = 2640.3.25
+	end_date = 2667.1.1
+	targeted_titles={
+		c_litchfield
+	}
+	casus_belli = independence_war
+	attackers = { alyandabu0 libby0 dalier0 nagor0 }
+	defenders = { darwin0 }
+
+	darwin0 = {
+		2666.4.25 = {
+			location = 4663
+		}
+	}	
+}
+

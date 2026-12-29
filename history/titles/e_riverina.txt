@@ -1,0 +1,1722 @@
+
+k_floodlands = {
+	2666.1.1 = { change_development_level = 7 }
+}
+d_edward_river = {
+	2666.1.1 = { change_development_level = 8}
+	2529.5.8 = {
+		holder = hardy1
+	}
+	2557.7.19 = {
+		holder = hardy3
+	}
+	2591.10.11 = {
+		holder = hardy7
+	}
+	2625.12.25 = {
+		holder = hardy9
+	}
+	2652.6.21 = {
+		holder = hardy11
+	}
+	2655.3.23 = {
+		holder = hardy17
+	}
+}
+c_deniliquin = {
+	2529.5.8 = {
+		holder = hardy1
+	}
+	2557.7.19 = {
+		holder = hardy3
+	}
+	2591.10.11 = {
+		holder = hardy7
+	}
+	2625.12.25 = {
+		holder = hardy9
+	}
+	2652.6.21 = {
+		holder = hardy11
+	}
+	2655.3.23 = {
+		holder = hardy17
+	}
+}
+c_warragoon = {
+	2655.3.23 = {
+		holder = hardy17
+	}
+	2658.11.5 = {
+		holder = nsw_riversider0
+		liege = k_kelly_revolt
+	}
+}
+c_lockinvah = {
+	2655.3.23 = {
+		holder = hardy17
+	}
+}
+c_jawbone = {
+	2655.3.23 = {
+		holder = hardy17
+	}
+}
+c_conargo = {
+	2655.3.23 = {
+		holder = hardy17
+	}
+}
+
+d_wakool = {
+	2655.3.23 = {
+		holder = wakool0
+		liege = e_riverina
+	}
+}
+c_moulamein = {
+	2655.3.23 = {
+		holder = wakool0
+	}
+}
+c_toogimbie = {
+	2655.3.23 = {
+		holder = wakool0
+	}
+}
+c_yanga = {
+	2655.3.23 = {
+		holder = wakool0
+	}
+}
+c_weimby = {
+	2655.3.23 = {
+		holder = wakool0
+	}
+}
+c_tooleybuc = {
+	2655.3.23 = {
+		holder = wakool0
+	}
+}
+
+d_murray_river = {
+	2666.1.1 = { change_development_level = 8}
+}
+c_moama = {
+	2655.3.23 = {
+		holder = hardy17
+	}
+}
+c_barham = {
+	2655.3.23 = {
+		holder = hardy17
+	}
+}
+c_wakool = {
+	2655.3.23 = {
+		holder = hardy17
+	}
+}
+c_murray_downs = {
+	2655.3.23 = {
+		holder = hardy17
+	}
+}
+c_mallan = {
+	2655.3.23 = {
+		holder = hardy17
+	}
+}
+
+
+d_murrumbidgee = {
+	2666.1.1 = { change_development_level = 8 }
+}
+c_oolambeyan = {
+	2630.1.1 = {
+		holder = of_oolambeyan1
+	}
+	2664.6.18 = {
+		holder = of_oolambeyan3
+		liege = e_riverina
+	}
+}
+c_darlington_point = {
+	2635.1.1 = {
+		holder = bay1
+	}
+	2638.2.6 = {
+		holder = bay3
+		liege = k_kelly_revolt
+	}
+}
+c_bullewah = {
+	2635.1.1 = {
+		holder = bay1
+	}
+	2638.2.6 = {
+		holder = bay3
+		liege = e_riverina
+	}
+}
+c_wanganellah = {
+	2635.1.1 = {
+		holder = of_yanco1
+		liege = e_riverina
+	}
+}
+c_yanco = {
+	2635.1.1 = {
+		holder = of_yanco1
+		liege = e_riverina
+	}
+}
+
+k_olympic = {
+	2666.1.1 = { change_development_level = 8 }
+	2529.5.8 = {
+		holder = hardy1
+	}
+	2557.7.19 = {
+		holder = hardy31
+	}
+	2594.1.15 = {
+		holder = hardy33
+	}
+	2622.10.10 = {
+		holder = hardy38
+	}
+	2664.10.27 = {
+		holder = hardy40
+		liege = e_riverina
+	}
+}
+
+d_greater_hume = {
+	2529.5.8 = {
+		holder = hardy1
+	}
+	2557.7.19 = {
+		holder = hardy31
+	}
+	2594.1.15 = {
+		holder = hardy33
+	}
+	2622.10.10 = {
+		holder = hardy38
+	}
+	2664.10.27 = {
+		holder = hardy40
+		liege = e_riverina
+	}
+}
+c_albury = {
+	2666.1.1 = { change_development_level = 11 }
+	2529.5.8 = {
+		holder = hardy1
+	}
+	2557.7.19 = {
+		holder = hardy31
+	}
+	2594.1.15 = {
+		holder = hardy33
+	}
+	2622.10.10 = {
+		holder = hardy38
+	}
+	2664.10.27 = {
+		holder = hardy40
+		liege = e_riverina
+	}
+}
+c_holbrook = {
+	2630.6.3 = {
+		holder = wheeler5
+	}
+	2637.6.3 = {
+		holder = wheeler7
+		liege = d_greater_hume
+	}
+}
+c_culcairn = {
+	2529.5.8 = {
+		holder = hardy1
+	}
+	2557.7.19 = {
+		holder = hardy31
+	}
+	2594.1.15 = {
+		holder = hardy33
+	}
+	2622.10.10 = {
+		holder = hardy38
+	}
+	2664.10.27 = {
+		holder = hardy40
+		liege = e_riverina
+	}
+}
+c_goombargana = {
+	2658.4.6 = {
+		holder = nsw_esquire0
+		liege = k_kelly_revolt
+	}
+}
+
+d_federation = {
+	2666.1.1 = { change_development_level = 8}
+	2600.1.1 = {
+		holder = joshi1
+	}
+	2609.11.8 = {
+		holder = joshi3
+	}
+	2636.3.23 = {
+		holder = joshi5
+	}
+	2655.10.26 = {
+		holder = joshi7
+		liege = k_olympic
+	}
+}
+c_berrigan = {
+	2600.1.1 = {
+		holder = joshi1
+	}
+	2609.11.8 = {
+		holder = joshi3
+	}
+	2636.3.23 = {
+		holder = joshi5
+	}
+	2655.10.26 = {
+		holder = joshi7
+	}
+}
+c_jerilderie = {
+	2600.1.1 = {
+		holder = joshi1
+	}
+	2609.11.8 = {
+		holder = joshi3
+	}
+	2636.3.23 = {
+		holder = joshi5
+	}
+	2655.10.26 = {
+		holder = greenheart1
+	}
+}
+c_corowa = {
+	2600.1.1 = {
+		holder = joshi1
+	}
+	2609.11.8 = {
+		holder = joshi3
+	}
+	2636.3.23 = {
+		holder = joshi5
+	}
+	2655.10.26 = {
+		holder = joshi9
+		liege = d_federation
+	}
+}
+c_daysdale = {
+	2600.1.1 = {
+		holder = bisset1
+	}
+	2648.7.18 = {
+		holder = bisset3
+		liege = k_kelly_revolt
+	}
+}
+
+
+d_lockhart = {
+	2666.1.1 = { change_development_level = 8}
+}
+c_lockhart = {
+	2615.1.1 = {
+		holder = weston1
+	}
+	2660.9.17 = {
+		holder = weston5
+		liege = k_kelly_revolt
+	}
+}
+c_urangeline = {
+	2605.1.1 = {
+		holder = weston1
+	}
+	2660.9.17 = {
+		holder = weston4
+		liege = k_kelly_revolt
+	}
+}
+c_urana = {
+	2615.1.1 = {
+		holder = weston1
+	}
+	2660.9.17 = {
+		holder = weston4
+		liege = e_riverina
+	}
+}
+c_gillenbah = {
+	2615.1.1 = {
+		holder = joshi6
+	}
+	2662.8.7 = {
+		holder = joshi12
+		liege = d_federation
+	}
+}
+
+### KINGDOM of THE CROW
+k_the_crow = {
+	2666.1.1 = { change_development_level = 8}
+	2608.1.1 = {
+		holder = WAGGA_aziz0
+	}
+	2624.7.2 = {
+		holder = CBR_3
+	}
+	2649.4.19 = {
+		holder = CBR_6
+	}
+}
+
+d_wagga = {
+	2604.1.1 = {
+		holder = WAGGA_aziz0
+	}
+	2624.7.2 = {
+		holder = CBR_3
+	}
+	2649.4.19 = {
+		holder = CBR_6
+	}
+}
+c_wagga_wagga = {
+	2600.1.1 = {
+		holder = WAGGA_aziz0
+	}
+	2624.7.2 = {
+		holder = CBR_3
+	}
+	2649.4.19 = {
+		holder = CBR_6
+	}
+}
+c_north_wagga_wagga = {
+	2600.1.1 = {
+		holder = WAGGA_aziz0
+	}
+	2624.7.2 = {
+		holder = CBR_3
+	}
+	2649.4.19 = {
+		holder = CBR_4
+		liege = k_the_crow
+	}
+}
+c_jingellic = {
+	2600.1.1 = {
+		holder = WAGGA_aziz0
+	}
+	2624.7.2 = {
+		holder = CBR_3
+	}
+	2649.4.19 = {
+		holder = CBR_4
+	}
+}
+c_collingullie = {
+	2603.1.1 = {
+		holder = WAGGA_aziz0
+	}
+	2624.7.2 = {
+		holder = CBR_3
+	}
+	2649.4.19 = {
+		holder = CBR_6
+	}
+}
+
+d_cootamundra = {
+	2606.1.1 = {
+		holder = WAGGA_aziz0
+	}
+	2624.7.2 = {
+		holder = WAGGA_aziz2
+	}
+	2662.11.10 = {
+		holder = WAGGA_aziz3
+		liege = k_the_crow
+	}
+}
+c_cootamundra = {
+	2606.1.1 = {
+		holder = WAGGA_aziz0
+	}
+	2624.7.2 = {
+		holder = WAGGA_aziz2
+	}
+	2662.11.10 = {
+		holder = WAGGA_aziz3
+	}
+}
+c_junee = {
+	2604.1.1 = {
+		holder = WAGGA_aziz0
+	}
+	2624.7.2 = {
+		holder = WAGGA_aziz2
+	}
+	2662.11.10 = {
+		holder = WAGGA_aziz3
+	}
+}
+c_gundegai = {
+	2604.1.1 = {
+		holder = WAGGA_aziz0
+	}
+	2624.7.2 = {
+		holder = WAGGA_aziz2
+	}
+	2662.11.10 = {
+		holder = WAGGA_aziz5
+		liege = d_cootamundra
+	}
+}
+
+d_snowy_valleys = {
+	2659.1.1 = {
+		holder = CBR_48
+	}
+}
+c_tumut = {
+	2600.1.1 = {
+		holder = elder1
+	}
+	2611.3.27 = {
+		holder = elder3
+	}
+	2637.6.17 = {
+		holder = elder5
+		liege = 0
+	}
+	2649.1.1 = {
+		holder = CBR_39
+	}
+	2650.1.1 = {
+		holder = CBR_48
+	}
+}
+c_nanangroe = {
+	2649.1.1 = {
+		holder = CBR_39
+	}
+	2650.1.1 = {
+		holder = CBR_48
+	}
+}
+c_cabramurra = {
+	2649.1.1 = {
+		holder = CBR_39
+	}
+	2650.1.1 = {
+		holder = CBR_48
+	}
+}
+c_adelong = {
+	2600.1.1 = {
+		holder = elder1
+	}
+	2611.3.27 = {
+		holder = elder3
+	}
+	2637.6.17 = {
+		holder = elder10
+		liege = k_the_crow
+	}
+}
+c_tumbarumba = {
+	2600.1.1 = {
+		holder = elder1
+	}
+	2611.3.27 = {
+		holder = elder21
+	}
+	2656.7.10 = {
+		holder = elder23
+		liege = k_the_crow
+	}
+}
+
+### KINGDOM of the HIGH COUNTRY
+k_high_country = {
+	2666.1.1 = { change_development_level = 7}
+	2529.5.8 = {
+		holder = hardy1
+	}
+	2557.7.19 = {
+		holder = hardy3
+	}
+	2591.10.11 = {
+		holder = hardy22
+	}
+	2621.9.10 = {
+		holder = hardy24
+		liege = e_riverina
+	}
+}
+
+d_indigo = {
+	2666.1.1 = { change_development_level = 9 }
+	2529.5.8 = {
+		holder = hardy1
+	}
+	2557.7.19 = {
+		holder = hardy3
+	}
+	2591.10.11 = {
+		holder = hardy22
+	}
+	2621.9.10 = {
+		holder = hardy24
+	}
+}
+c_wodonga = {
+	2666.1.1 = { change_development_level = 11 }
+	2529.5.8 = {
+		holder = hardy1
+	}
+	2557.7.19 = {
+		holder = hardy3
+	}
+	2591.10.11 = {
+		holder = hardy22
+	}
+	2621.9.10 = {
+		holder = hardy24
+	}
+}
+c_rutherglen = {
+	2529.5.8 = {
+		holder = hardy1
+	}
+	2557.7.19 = {
+		holder = hardy3
+	}
+	2591.10.11 = {
+		holder = hardy22
+	}
+	2621.9.10 = {
+		holder = hardy24
+	}
+}
+c_wangaratta = {
+	2640.1.1 = {
+		holder = varano1
+	}
+	2654.3.14 = {
+		holder = varano3
+		liege = k_kelly_revolt
+	}
+}
+c_myrtleford = {
+	2640.1.1 = {
+		holder = varano1
+	}
+	2654.3.14 = {
+		holder = varano3
+		liege = d_indigo
+	}
+}
+c_eskdale = {
+	2640.1.1 = {
+		holder = seaver2
+	}
+	2650.12.2 = {
+		holder = seaver3
+		liege = d_indigo
+	}
+}
+
+d_alpine = {
+	2666.1.1 = { change_development_level = 8 }	
+}
+c_bright = {
+	2640.1.1 = {
+		holder = seaver2
+	}
+	2650.12.2 = {
+		holder = seaver12
+		liege = d_indigo
+	}
+}
+c_dargo = {
+	2610.1.1 = {
+		holder = lyle2
+	}
+	2611.8.26 = {
+		holder = lyle3
+	}
+}
+c_whitfield = {
+	2529.5.8 = {
+		holder = hardy1
+	}
+	2557.7.19 = {
+		holder = hardy3
+	}
+	2591.10.11 = {
+		holder = hardy22
+	}
+	2621.9.10 = {
+		holder = hardy24
+	}
+}
+c_omeo = {
+	2610.1.1 = {
+		holder = lyle2
+	}
+	2611.8.26 = {
+		holder = lyle3
+	}
+}
+
+d_towong = {
+	2666.1.1 = { change_development_level = 8 }	
+}
+c_tallangatta = {
+	2623.1.1 = {
+		holder = cerro1
+	}
+	2645.6.24 = {
+		holder = cerro3
+		liege = d_murray_heights
+	}
+}
+c_burrowye = {
+	2638.1.1 = {
+		holder = sharrow0
+	}
+	2650.12.16 = {
+		holder = sharrow2
+	}
+	2653.12.16 = {
+		holder = sharrow3
+	}
+}
+c_lucyvale = {
+	2623.1.1 = {
+		holder = cerro1
+	}
+	2645.6.24 = {
+		holder = cerro8
+		liege = d_murray_heights
+	}
+}
+
+d_murray_heights = {
+	2638.1.1 = {
+		holder = sharrow0
+	}
+	2650.12.16 = {
+		holder = sharrow2
+	}
+	2653.12.16 = {
+		holder = sharrow3
+	}
+}
+c_corryong = {
+	2638.1.1 = {
+		holder = sharrow0
+	}
+	2650.12.16 = {
+		holder = sharrow2
+	}
+	2653.12.16 = {
+		holder = sharrow3
+	}
+}
+c_alpine_way = {
+	2650.6.24 = {
+		holder = cerro4
+		liege = d_murray_heights
+	}
+}
+c_khancoban = {
+	2638.1.1 = {
+		holder = sharrow0
+	}
+	2650.12.16 = {
+		holder = sharrow2
+	}
+	2653.12.16 = {
+		holder = sharrow3
+	}
+}
+
+### KINGDOM of MURRUMBIDGEE
+k_murrumbidgee_lachlan = {
+	2666.1.1 = { change_development_level = 3 }
+}
+d_waradgery = {
+	2666.1.1 = { change_development_level = 4 }
+	2600.1.1 = {
+		holder = lang1
+	}
+	2617.12.27 = {
+		holder = lang3
+	}
+	2642.4.11 = {
+		holder = lang6
+		liege = e_riverina
+	}
+}
+c_hay = {
+	2600.1.1 = {
+		holder = lang1
+	}
+	2617.12.27 = {
+		holder = lang3
+	}
+	2642.4.11 = {
+		holder = lang6
+	}
+}
+c_galah = {
+	2600.1.1 = {
+		holder = lang1
+	}
+	2617.12.27 = {
+		holder = lang3
+	}
+	2642.4.11 = {
+		holder = lang6
+	}
+}
+c_one_tree = {
+	2600.1.1 = {
+		holder = lang1
+	}
+	2617.12.27 = {
+		holder = lang11
+	}
+	2651.5.7 = {
+		holder = lang15
+		liege = d_waradgery
+	}
+}
+c_booligal = {
+	2600.1.1 = {
+		holder = lang1
+	}
+	2617.12.27 = {
+		holder = lang11
+	}
+	2651.5.7 = {
+		holder = lang15
+		liege = d_waradgery
+	}
+}
+c_maude = {
+	2620.1.1 = {
+		holder = parker1
+	}
+	2645.7.22 = {
+		holder = parker3
+	}
+	2655.2.20 = {
+		holder = parker5
+		liege = d_waradgery
+	}
+}
+
+d_balranald = {
+	2666.1.1 = { change_development_level = 5}
+	2661.1.1 = {
+		holder = balranald0
+		liege = e_riverina
+	}
+}
+c_balranald = {
+	2661.1.1 = {
+		holder = balranald0
+	}
+}
+c_st_mungo = {
+	2661.1.1 = {
+		holder = balranald0
+	}
+}
+c_waldaira = {
+	2661.1.1 = {
+		holder = balranald0
+	}
+}
+
+c_redbank = {
+	2625.1.1 = {
+		holder = street1
+	}
+	2646.12.20 = {
+		holder = street3
+		liege = e_riverina
+	}
+}
+
+d_manara = {
+	2615.1.1 = {
+		holder = street1
+	}
+	2646.12.20 = {
+		holder = street3
+		liege = e_riverina
+	}
+}
+c_ivanhoe = {
+	2615.1.1 = {
+		holder = street1
+	}
+	2646.12.20 = {
+		holder = street3
+	}
+}
+c_mossgiel = {
+	2630.1.1 = {
+		holder = rigby1
+	}
+	2655.9.8 = {
+		holder = rigby3
+		liege = d_manara
+	}
+}
+c_gunneramby = {
+	2630.1.1 = {
+		holder = rigby1
+	}
+	2655.9.8 = {
+		holder = rigby3
+		liege = d_manara
+	}
+}
+c_clare = {
+	2615.1.1 = {
+		holder = street1
+	}
+	2646.12.20 = {
+		holder = street3
+	}
+}
+
+
+
+
+k_loddon_murray = {
+	2666.1.1 = { change_development_level = 7}
+}
+d_swan_hill = {
+	2666.1.1 = { change_development_level = 8}
+	2660.1.1 = {
+		holder = swanhill0
+		liege = e_riverina
+	}
+}
+c_swan_hill = {
+	2660.1.1 = {
+		holder = swanhill0
+	}
+}
+c_mystic_park = {
+	2660.1.1 = {
+		holder = swanhill0
+	}
+}
+c_nyah = {
+	2660.1.1 = {
+		holder = swanhill0
+	}
+}
+c_robinvale = {
+	2660.1.1 = {
+		holder = swanhill0
+	}
+}
+c_manangatang = {
+	2660.1.1 = {
+		holder = swanhill0
+	}
+}
+c_the_roads = {
+	2660.1.1 = {
+		holder = swanhill0
+	}
+}
+
+d_loddon = {
+	2653.1.1 = {
+		holder = loddon1
+		liege = e_riverina
+		government = theocracy_government
+	}
+}
+c_wedderburn = {
+	2657.1.1 = {
+		holder = loddon1
+		government = theocracy_government
+	}
+}
+c_charlton = {
+	2657.1.1 = {
+		holder = loddon1
+		government = theocracy_government
+	}
+}
+c_boort = {
+	2657.1.1 = {
+		holder = loddon2
+		liege = d_loddon
+		government = theocracy_government
+	}
+}
+c_durham_ox = {
+	2657.1.1 = {
+		holder = loddon3
+		liege = d_loddon
+		government = theocracy_government
+	}
+}
+c_kerang = {
+	2657.1.1 = {
+		holder = loddon4
+		liege = d_loddon
+		government = theocracy_government
+	}
+}
+
+d_buloke = {
+	2666.1.1 = { change_development_level = 5}
+	2650.1.1 = {
+		holder = buloke0
+		liege = e_riverina
+	}
+}
+c_wycheproof = {
+	2650.1.1 = {
+		holder = buloke0
+	}
+}
+c_donald = {
+	2650.1.1 = {
+		holder = buloke0
+	}
+}
+c_st_arnaud = {
+	2650.1.1 = {
+		holder = buloke0
+	}
+}
+c_marnoo = {
+	2650.1.1 = {
+		holder = buloke0
+	}
+}
+c_minyip = {
+	2650.1.1 = {
+		holder = buloke0
+	}
+}
+c_birchip = {
+	2650.1.1 = {
+		holder = buloke0
+	}
+}
+c_sea_lake = {
+	2650.1.1 = {
+		holder = buloke0
+	}
+}
+
+### KINGDOM of the CENTRAL MURRAY
+k_central_murray = {
+	2666.1.1 = { change_development_level = 8 }
+}
+
+d_campaspe = {
+	2666.1.1 = { change_development_level = 8}
+	2600.1.1 = {
+		holder = onus2
+	}
+	2634.8.11 = {
+		holder = onus3
+	}
+	2658.4.6 = {
+		holder = onus5
+		liege = k_kelly_revolt
+	}
+}
+c_echuca = {
+	2600.1.1 = {
+		holder = onus2
+	}
+	2634.8.11 = {
+		holder = onus3
+	}
+	2658.4.6 = {
+		holder = onus5
+	}
+}
+c_west_echuca = {
+	2600.1.1 = {
+		holder = onus2
+	}
+	2634.8.11 = {
+		holder = onus19
+	}
+	2647.11.4 = {
+		holder = onus22
+		liege = d_campaspe
+	}
+}
+c_rushworth = {
+	2620.1.1 = {
+		holder = harver2
+		liege = d_campaspe
+	}
+}
+c_elmore = {
+	2600.1.1 = {
+		holder = onus2
+	}
+	2634.8.11 = {
+		holder = onus19
+	}
+	2647.11.4 = {
+		holder = onus22
+		liege = d_campaspe
+	}
+}
+
+d_moira = {
+	2666.1.1 = { change_development_level = 8}
+	2600.1.1 = {
+		holder = joshi1
+	}
+	2609.11.8 = {
+		holder = joshi15
+	}
+	2643.1.24 = {
+		holder = joshi17
+		liege = e_riverina
+	}
+}
+c_cobram = {
+	2600.1.1 = {
+		holder = joshi1
+	}
+	2609.11.8 = {
+		holder = joshi15
+	}
+	2643.1.24 = {
+		holder = joshi17
+	}
+}
+c_barmah = {
+	2600.1.1 = {
+		holder = hammond1
+	}
+	2658.11.5 = {
+		holder = hammond3
+		liege = k_kelly_revolt
+	}
+}
+c_shepparton = {
+	2600.1.1 = {
+		holder = joshi1
+	}
+	2609.11.8 = {
+		holder = joshi15
+	}
+	2643.1.24 = {
+		holder = joshi17
+	}
+}
+c_wilby = {
+	2600.1.1 = {
+		holder = warren1
+	}
+	2647.7.26 = {
+		holder = warren3
+		liege = k_kelly_revolt
+	}
+}
+c_benalla = {
+	2600.1.1 = {
+		holder = warren1
+	}
+	2647.7.26 = {
+		holder = warren3
+		liege = d_moira
+	}
+}
+
+d_rodney = {
+	2666.1.1 = { change_development_level = 8}
+}
+c_nagambie = {
+	2600.1.1 = {
+		holder = onus2
+	}
+	2634.8.11 = {
+		holder = onus3
+	}
+	2658.4.6 = {
+		holder = onus5
+	}
+}
+c_mooroopna = {
+	2600.1.1 = {
+		holder = onus2
+	}
+	2634.8.11 = {
+		holder = onus3
+	}
+	2658.4.6 = {
+		holder = onus5
+	}
+}
+c_euroa = {
+	2600.1.1 = {
+		holder = onus2
+	}
+	2634.8.11 = {
+		holder = onus19
+	}
+	2647.11.4 = {
+		holder = onus22
+		liege = d_campaspe
+	}
+}
+
+d_mitchell = {
+	2666.1.1 = { change_development_level = 5}
+	2640.1.1 = {
+		holder = ezard1
+	}
+	2646.1.5 = {
+		holder = ezard8
+		liege = k_melbourne
+	}
+}
+c_seymour = {
+	2634.8.11 = {
+		holder = onus3
+	}
+	2658.4.6 = {
+		holder = onus5
+		liege = e_riverina
+	}
+}
+c_broadford = {
+	2640.1.1 = {
+		holder = ezard1
+	}
+	2646.1.5 = {
+		holder = ezard8
+		liege = d_melbourne
+	}
+}
+c_heathcote = {
+	2600.1.1 = {
+		holder = stacks1
+	}
+	2665.5.20 = {
+		holder = stacks3
+		liege = d_campaspe
+	}
+}
+c_kyneton = {
+	2640.1.1 = {
+		holder = ezard1
+	}
+	2646.1.5 = {
+		holder = ezard8
+		liege = d_melbourne
+	}
+}
+
+
+k_sunraysia = {
+	2666.1.1 = { change_development_level = 5}
+}
+d_mildura = {
+	2666.1.1 = { change_development_level = 7}
+	2655.3.23 = {
+		government = high_republic_government
+		holder = mildura0
+		liege = e_riverina
+	}
+}
+c_mildura = {
+	2666.1.1 = { change_development_level = 8}
+	2655.3.23 = {
+		holder = mildura0
+	}
+}
+c_wemen = {
+	2655.3.23 = {
+		holder = mildura0
+	}
+}
+c_yarrara = {
+	2655.3.23 = {
+		holder = mildura0
+	}
+}
+c_sunset_hills = {
+	2655.3.23 = {
+		holder = mildura0
+	}
+}
+c_kattyong = {
+	2655.3.23 = {
+		holder = mildura0
+	}
+}
+
+d_wentworth = {
+	2666.1.1 = { change_development_level = 5}
+	2650.1.1 = {
+		holder = wentworth0
+		liege = e_riverina
+	}
+}
+c_wentworth = {
+	2650.1.1 = {
+		holder = wentworth0
+	}
+}
+c_pomona = {
+	2650.1.1 = {
+		holder = wentworth0
+	}
+}
+c_darling_river = {
+	2650.1.1 = {
+		holder = wentworth0
+	}
+}
+c_pooncarrie = {
+	2650.1.1 = {
+		holder = wentworth0
+	}
+}
+
+
+d_mallee = {
+	2666.1.1 = { change_development_level = 5}
+	2661.1.1 = {
+		holder = mallee0
+		liege = e_riverina
+	}
+}
+c_euston = {
+	2661.1.1 = {
+		holder = mallee0
+	}
+}
+c_kemendok = {
+	2661.1.1 = {
+		holder = mallee0
+	}
+}
+c_monak = {
+	2661.1.1 = {
+		holder = mallee0
+	}
+}
+c_arumpo = {
+	2661.1.1 = {
+		holder = mallee0
+	}
+}
+
+
+### KINGDOM of MIA ###
+k_mia = {
+	2666.1.1 = { change_development_level = 3 }
+	2630.6.21 = {
+		holder = hardy10
+	}
+	2652.2.17 = {
+		holder = hardy11
+	}
+	2655.3.23 = {
+		holder = hardy13
+		liege = e_riverina
+	}
+}
+
+d_griffith = {
+	2666.1.1 = { change_development_level = 5 }
+	2630.6.21 = {
+		holder = hardy10
+	}
+	2652.2.17 = {
+		holder = hardy11
+	}
+	2655.3.23 = {
+		holder = hardy13
+		liege = e_riverina
+	}
+}
+
+c_griffith = {
+	2630.6.21 = {
+		holder = hardy10
+	}
+	2652.2.17 = {
+		holder = hardy11
+	}
+	2655.3.23 = {
+		holder = hardy13
+		liege = e_riverina
+	}
+}
+
+c_carrathool = {
+	2630.6.21 = {
+		holder = hardy10
+	}
+	2652.2.17 = {
+		holder = hardy11
+	}
+	2655.3.23 = {
+		holder = hardy13
+		liege = e_riverina
+	}
+}
+
+c_goolgowi = {
+	2630.6.21 = {
+		holder = hardy10
+	}
+	2652.2.17 = {
+		holder = hardy11
+	}
+	2655.3.23 = {
+		holder = hardy13
+		liege = e_riverina
+	}
+}
+c_gunbar = {
+	2630.6.21 = {
+		holder = travis1
+	}
+	2635.4.4 = {
+		holder = travis4
+		liege = k_mia
+	}
+}
+c_hillston = {
+	2660.2.8 = {
+		holder = travis6
+		liege = k_mia
+	}
+}
+c_cargelligo = {
+	2660.2.8 = {
+		holder = travis6
+		liege = k_mia
+	}
+}
+
+d_blaxland = {
+	2630.6.21 = {
+		holder = hardy10
+	}
+	2652.2.17 = {
+		holder = hardy11
+	}
+	2655.3.23 = {
+		holder = hardy13
+		liege = e_riverina
+	}
+}
+
+c_roto = {
+	2630.6.21 = {
+		holder = patrick1
+	}
+	2644.12.21 = {
+		holder = patrick3
+		liege = k_mia
+	}
+}
+
+c_trida = {
+	2630.6.21 = {
+		holder = patrick1
+	}
+	2644.12.21 = {
+		holder = patrick7
+		liege = k_mia
+	}
+}
+
+c_willandra = {
+	2630.6.21 = {
+		holder = patrick1
+	}
+	2644.12.21 = {
+		holder = patrick3
+		liege = k_mia
+	}
+}
+
+c_irymple = {
+	2610.1.1 = {
+		holder = bourke1
+	}
+	2645.5.11 = {
+		holder = bourke5
+		liege = d_rankin
+	}
+}
+
+c_mt_hope = {
+	2630.1.1 = {
+		holder = strong1
+	}
+	2655.12.19 = {
+		holder = strong4
+		liege = d_bogan
+	}
+}
+
+d_cooper = {
+	2666.1.1 = { change_development_level = 7 }
+	2630.6.21 = {
+		holder = hardy10
+	}
+	2652.2.17 = {
+		holder = hardy11
+	}
+	2655.3.23 = {
+		holder = hardy13
+		liege = e_riverina
+	}
+}
+c_narrandera = {
+	2630.6.21 = {
+		holder = alessi1
+	}
+	2638.5.12 = {
+		holder = alessi3
+		liege = e_riverina
+	}
+}
+c_weethalle = {
+	2630.6.21 = {
+		holder = hardy10
+	}
+	2652.2.17 = {
+		holder = hardy11
+	}
+	2655.3.23 = {
+		holder = hardy13
+		liege = e_riverina
+	}
+}
+c_leeton = {
+	2630.6.21 = {
+		holder = milano1
+	}
+	2643.6.20 = {
+		holder = milano3
+		liege = e_riverina
+	}
+}
+c_moombooldool = {
+	2630.6.21 = {
+		holder = milano1
+	}
+	2643.6.20 = {
+		holder = milano3
+		liege = e_riverina
+	}
+}
+
+d_ashburnham = {
+	2666.1.1 = {
+		holder = ashburn0
+	}
+}
+c_parkes = {
+	2666.1.1 = {
+		holder = ashburn0
+	}
+}
+c_forbes = {
+	2666.1.1 = {
+		holder = ashburn0
+	}
+}
+c_peak_hill = {
+	2666.1.1 = {
+		holder = ashburn0
+	}
+}
+
+
+d_bland = {
+	2666.1.1 = { change_development_level = 7 }
+	2661.8.18 = {
+		holder = smith5
+	}
+}
+c_west_wyalong = {
+	2661.8.18 = {
+		holder = smith5
+	}
+}
+c_ungarie = {
+	2661.8.18 = {
+		holder = smith5
+	}
+}
+c_burcher = {
+	2661.8.18 = {
+		holder = smith5
+	}
+}
+c_tullibigeal = {
+	2661.8.18 = {
+		holder = smith5
+	}
+}
+
+
+d_weddin = {
+	2630.1.1 = {
+		holder = gage_garema0 
+	}
+}
+c_grenfell = {
+	2630.1.1 = {
+		holder = gage_garema0 
+	}
+}
+c_pullabooka = {
+	2630.1.1 = {
+		holder = smith1
+	}
+	2658.2.26 = {
+		holder = smith3
+	}
+}
+c_garema = {
+	2630.1.1 = {
+		holder = gage_garema0 
+	}
+}
+c_lake_cowal = {
+	2630.1.1 = {
+		holder = smith1
+	}
+	2661.8.18 = {
+		holder = smith5
+	}
+}
+
+
+
+
+d_bourke = {
+	2666.1.1 = { change_development_level = 7 }
+	2600.1.1 = {
+		holder = polaris1
+	}
+	2609.10.16 = {
+		holder = polaris3
+	}
+	2615.4.8 = {
+		holder = WAGGA_aziz0
+	}
+	2624.7.2 = {
+		holder = 0
+	}
+}
+c_temora = {
+	2600.1.1 = {
+		holder = polaris1
+	}
+	2609.10.16 = {
+		holder = polaris3
+	}
+	2644.4.11 = {
+		holder = polaris5
+		liege = k_the_crow
+	}
+}
+c_coolamon = {
+	2600.1.1 = {
+		holder = polaris1
+	}
+	2609.10.16 = {
+		holder = polaris3
+	}
+	2644.4.11 = {
+		holder = polaris6
+		liege = k_the_crow
+	}
+}
+c_mandamah = {
+	2600.1.1 = {
+		holder = polaris1
+	}
+	2609.10.16 = {
+		holder = polaris3
+	}
+	2644.4.11 = {
+		holder = polaris7
+		liege = k_the_crow
+	}
+}
+c_barmedman = {
+	2600.1.1 = {
+		holder = polaris1
+	}
+	2609.10.16 = {
+		holder = polaris3
+	}
+	2644.4.11 = {
+		holder = polaris16
+		liege = k_the_crow
+	}
+}
+
+c_bendigo = {
+	2661.8.18 = {
+		holder = lalor1
+	}
+}
+
+c_maldon = {
+	2661.8.18 = {
+		holder = ross1
+	}
+}
+
+c_castlemaine = {
+	2661.8.18 = {
+		holder = ross1
+	}
+}
+

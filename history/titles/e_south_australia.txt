@@ -1,0 +1,340 @@
+
+k_yorke_peninsula = {
+	2666.1.1 = { change_development_level = 7 }
+}
+
+d_port_pirie = {
+	2666.4.25 = {
+		government = administrative_government ## manual
+	}
+	2666.1.1 = { change_development_level = 10 }
+	2664.1.1 = {
+		holder = port_pirie2
+		liege = e_south_australia
+	}
+}
+c_burra = {
+	2666.1.1 = {
+		holder = port_pirie2
+	}
+}
+c_crystal_brook = {
+	2666.1.1 = {
+		holder = port_pirie2
+	}
+}
+c_spalding = {
+	2666.1.1 = {
+		holder = port_pirie2
+	}
+}
+
+d_copper_coast = {
+	2666.4.25 = {
+		government = administrative_government ## manual
+	}
+	2666.1.1 = { change_development_level = 8 }
+	2664.1.1 = {
+		holder = clinton0
+		liege = e_south_australia
+	}
+}
+c_clinton = {
+	2666.1.1 = {
+		holder = clinton0
+	}
+}
+c_kadina = {
+	2666.1.1 = {
+		holder = clinton0
+	}
+}
+c_port_broughton = {
+	2666.1.1 = {
+		holder = clinton0
+	}
+}
+
+
+d_yorke = {
+	2666.1.1 = { change_development_level = 8 }
+	2666.1.1 = {
+		holder = warooka0
+	}
+}
+c_warooka = {
+	2666.1.1 = {
+		holder = warooka0
+	}
+}
+c_minlaton = {
+	2666.1.1 = {
+		holder = warooka0
+	}
+}
+c_marion_bay = {
+	2666.1.1 = {
+		holder = marion_bay0
+		liege = d_yorke
+	}
+}
+c_maitland_sa = {
+	2666.1.1 = {
+		holder = maitland0
+		liege = d_yorke
+	}
+}
+c_port_victoria = {
+	2666.1.1 = {
+		holder = port_victoria0
+		liege = d_yorke
+	}
+}
+
+k_yura-kadli = {
+	2666.1.1 = { change_development_level = 7 }
+	2650.1.1 = {
+		holder = dalhousie0
+	}
+}
+d_port_augusta = {
+	2666.4.25 = {
+		government = tribal_government ## manual
+	}
+	2666.1.1 = { change_development_level = 8 }
+	2666.1.1 = {
+		holder = augusta0
+		liege = e_south_australia
+	}
+}
+c_port_augusta = {
+	2666.1.1 = { change_development_level = 10 }
+	2664.1.1 = {
+		holder = augusta0
+	}
+}
+c_wilmington = {
+	2666.1.1 = {
+		holder = augusta0
+	}
+}
+c_yadlamalka = {
+	2666.1.1 = {
+		holder = augusta0
+	}
+}
+
+d_whyalla = {
+	2666.4.25 = {
+		government = administrative_government ## manual
+	}
+	2666.1.1 = { change_development_level = 7 }
+	2666.1.1 = {
+		holder = whyalla0
+		liege = e_south_australia
+	}
+}
+c_whyalla = {
+	2666.1.1 = {
+		holder = whyalla0
+	}
+}
+c_lake_gilles = {
+	2666.1.1 = {
+		holder = whyalla0
+	}
+}
+c_wartaka = {
+    2666.1.1 = {
+        holder = morgan_heathgate
+    } 
+}
+
+
+d_flinders_ranges = {
+	2666.1.1 = { change_development_level = 3 }
+	2666.1.1 = {
+		holder = quorn0
+		liege = k_yura-kadli
+	}
+}
+c_quorn = {
+	2666.1.1 = {
+		holder = dalhousie0
+	}
+}
+c_kanyaka = {
+	2666.1.1 = {
+		holder = dalhousie0
+	}
+}
+c_witchitie = {
+	2666.1.1 = {
+		holder = dalhousie0
+	}
+}
+c_hawker = {
+	2666.1.1 = {
+		holder = dalhousie0
+	}
+}
+
+d_taunton = {
+	2666.1.1 = { change_development_level = 3 }	
+}
+c_prelinna = {
+	2666.1.1 = {
+		holder = quorn0
+	}
+}
+c_edeowie = {
+	2666.1.1 = {
+		holder = quorn0
+	}
+}
+c_blinman = {
+	2666.1.1 = {
+		holder = yura0
+	}
+}
+c_parachilna = {
+	2666.1.1 = {
+		holder = yura0
+	}
+}
+
+
+d_dalhousie = {
+	2666.1.1 = { change_development_level = 5 }
+	2666.1.1 = {
+		holder = dalhousie0
+	}
+}
+c_peterborough_sa = {
+	2666.1.1 = {
+		holder = dalhousie0
+	}
+}
+c_melrose = {
+	2666.1.1 = {
+		holder = dalhousie0
+	}
+}
+c_orroroo = {
+	2666.1.1 = {
+		holder = dalhousie0
+	}
+}
+c_carrieton = {
+	2666.1.1 = {
+		holder = dalhousie0
+	}
+}
+
+
+k_adelaide_plains = {
+	2666.1.1 = { change_development_level = 12 }
+	2632.11.8 = {
+		holder = garden15
+	}
+	 2650.12.17 = {
+		holder = garden19
+	}
+}
+
+
+d_adelaide = {
+	2666.1.1 = { change_development_level = 15 }
+}
+c_north_adelaide = {
+	2666.1.1 = { change_development_level = 20 }
+	2666.1.1 = {
+		holder = archbishop1
+		liege = e_south_australia
+	}
+}
+c_south_adelaide = {
+	2666.1.1 = { change_development_level = 20 }
+	2665.12.1 = {
+		holder = garden19
+	}
+}
+c_gawler = {
+	2665.12.1 = {
+		holder = garden19
+	}
+}
+
+d_fleurieau_peninsula = {
+	2665.12.1 = {
+		holder = garden19
+	}
+}
+c_victor_harbor = {
+	2665.12.1 = {
+		holder = garden19
+	}
+}
+c_normanville = {
+	2665.12.1 = {
+		holder = garden19
+	}
+}
+
+d_wakefield = {
+	2665.12.1 = {
+		holder = garden19
+	}
+}
+c_port_wakefield = {
+	2665.12.1 = {
+		holder = garden19
+	}
+}
+c_mallala = {
+	2665.12.1 = {
+		holder = garden19
+	}
+}
+c_light_river = {
+	2665.12.1 = {
+		holder = garden19
+	}
+}
+c_auburn = {
+	2665.12.1 = {
+		holder = garden19
+	}
+}
+
+k_kangaroo_island = {
+	2666.1.1 = { change_development_level = 4 }
+}
+d_kangaroo_island = {
+	2666.4.25 = {
+		government = administrative_government ## manual
+	}
+	2666.1.1 = {
+		holder = kangaroo_island0
+		liege = e_south_australia
+	}
+}
+c_kingscote = {
+	2666.1.1 = {
+		holder = kangaroo_island0
+	}
+}
+c_vivonne_bay = {
+	2666.1.1 = {
+		holder = kangaroo_island0
+	}
+}
+c_ravine = {
+	2666.1.1 = {
+		holder = kangaroo_island0
+	}
+}
+
+
+
+

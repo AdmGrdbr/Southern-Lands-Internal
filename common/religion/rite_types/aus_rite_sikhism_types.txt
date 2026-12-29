@@ -1,0 +1,20 @@
+﻿sikhism_rite = {
+    name = sikhism_rite
+	desc = sikhism_rite_desc
+	faith = sikhism_faith
+	color = { 177 58 1 }
+    icon = sikh
+	
+    tenets = {
+		tenet_unrelenting_faith
+		tenet_reincarnation
+    }
+    tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_philanthropia
+		fallback_tenet = tenet_communal_possessions
+	}
+	doctrines = {
+		special_doctrine_ik_onkar
+	}
+}

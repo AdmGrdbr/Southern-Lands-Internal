@@ -1,0 +1,12174 @@
+﻿hardy1 = {
+    name = "Lincoln" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = fickle
+    trait = gluttonous
+
+    diplomacy = 26
+    martial = 24
+    stewardship = 25
+    intrigue = 9
+    learning = 11
+    prowess = 26
+
+    trait = education_diplomacy_4
+
+    2490.2.5 = {
+        birth = yes
+    }
+
+    2518.3.3 = {
+        add_spouse = hardy2
+    }
+
+    2557.7.19 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy2 = {
+    name = "Elizabeth" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = asexual
+
+    trait = zealous
+    trait = craven
+    trait = callous
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 7
+    intrigue = 3
+    learning = 6
+    prowess = 6
+
+    trait = education_stewardship_2
+
+    2501.2.28 = {
+        birth = yes
+    }
+
+    2564.5.1 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy3 = {
+    name = "Cohen" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy1
+    mother = hardy2
+
+    sexuality = heterosexual
+
+    trait = lazy
+    trait = paranoid
+    trait = humble
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 7
+    intrigue = 10
+    learning = 5
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2522.1.20 = {
+        birth = yes
+    }
+
+    2523.3.3 = {
+        give_nickname = nick_the_dull
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+
+    2556.11.12 = {
+        add_spouse = hardy4
+    }
+
+    2591.10.11 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy4 = {
+    name = "Yan" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = wrathful
+    trait = gluttonous
+
+    diplomacy = 5
+    martial = 3
+    stewardship = 5
+    intrigue = 5
+    learning = 5
+    prowess = 9
+
+    trait = education_diplomacy_4
+
+    2539.4.28 = {
+        birth = yes
+    }
+
+    2596.8.15 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy5 = {
+    name = "Adeline" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy3
+    mother = hardy4
+
+    sexuality = heterosexual
+
+    trait = lustful
+    trait = just
+    trait = generous
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 5
+    intrigue = 7
+    learning = 4
+    prowess = 4
+
+    trait = education_martial_3
+
+    2557.12.21 = {
+        birth = yes
+    }
+
+    2615.6.19 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy6 = {
+    name = "Violet" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy3
+    mother = hardy4
+
+    sexuality = bisexual
+
+    trait = lazy
+    trait = gluttonous
+    trait = vengeful
+
+    diplomacy = 5
+    martial = 9
+    stewardship = 7
+    intrigue = 7
+    learning = 6
+    prowess = 3
+
+    trait = education_martial_3
+
+    2560.7.6 = {
+        birth = yes
+    }
+
+    2617.2.13 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy7 = {
+    name = "Ibrahim" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy3
+    mother = hardy4
+
+    sexuality = bisexual
+
+    trait = brave
+    trait = deceitful
+    trait = compassionate
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 6
+    intrigue = 6
+    learning = 5
+    prowess = 6
+
+    trait = education_diplomacy_2
+
+    2561.12.1 = {
+        birth = yes
+    }
+
+    2589.1.1 = {
+        add_spouse = hardy8
+    }
+
+    2625.12.25 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy8 = {
+    name = "Mei" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = asexual
+
+    trait = calm
+    trait = vengeful
+    trait = shy
+
+    diplomacy = 4
+    martial = 6
+    stewardship = 5
+    intrigue = 7
+    learning = 6
+    prowess = 4
+
+    trait = education_intrigue_4
+
+    2572.11.6 = {
+        birth = yes
+    }
+
+    2640.8.18 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy9 = {
+    name = "Archie" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy7
+    mother = hardy8
+
+    sexuality = heterosexual
+
+    trait = wrathful
+    trait = gluttonous
+    trait = gregarious
+
+    diplomacy = 6
+    martial = 8
+    stewardship = 2
+    intrigue = 4
+    learning = 3
+    prowess = 4
+
+    trait = education_martial_2
+
+    2589.6.9 = {
+        birth = yes
+    }
+
+    2624.5.8 = {
+        add_spouse = hardy10
+    }
+
+    2652.6.21 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy10 = {
+    name = "Amira" 
+    female = yes
+
+	rite = landcare
+	culture = murrumbidgeean
+
+    sexuality = homosexual
+
+    trait = deceitful
+    trait = trusting
+    trait = calm
+
+    diplomacy = 4
+    martial = 7
+    stewardship = 6
+    intrigue = 5
+    learning = 4
+    prowess = 7
+
+    trait = education_martial_4
+
+    2607.6.20 = {
+        birth = yes
+    }
+	2652.2.17 = {
+	    death = { death_reason = death_natural_causes }
+    }	
+}
+
+hardy11 = {
+    name = "William" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy9
+    mother = hardy10
+
+    sexuality = heterosexual
+
+    trait = gregarious
+    trait = ambitious
+    trait = stubborn
+
+    diplomacy = 6
+    martial = 4
+    stewardship = 9
+    intrigue = 3
+    learning = 6
+    prowess = 5
+
+    trait = education_stewardship_4
+
+    2628.9.24 = {
+        birth = yes
+    }
+
+    2645.11.2 = {
+        add_spouse = hardy12
+    }
+
+    2655.3.23 = {
+        death = { death_reason = death_leper }
+    }
+}
+
+hardy12 = {
+    name = "Xin" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = homosexual
+
+    trait = diligent
+    trait = wrathful
+    trait = craven
+
+    diplomacy = 5
+    martial = 8
+    stewardship = 5
+    intrigue = 5
+    learning = 6
+    prowess = 5
+
+    trait = education_martial_2
+
+    2628.3.5 = {
+        birth = yes
+    }
+}
+
+hardy13 = {
+    name = "Jasmine" 
+    female = yes
+
+	dynasty = hardy
+	rite = landcare
+	culture = murrumbidgeean
+
+    father = hardy9
+    mother = hardy10
+
+    sexuality = heterosexual
+
+    trait = zealous
+    trait = humble
+    trait = temperate
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 6
+    intrigue = 3
+    learning = 7
+    prowess = 6
+
+    trait = education_diplomacy_4
+
+    2629.8.24 = {
+        birth = yes
+    }
+	2647.4.23  = {
+        add_spouse = hardy49
+    }
+}
+
+hardy14 = {
+    name = "Alba" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy7
+    mother = hardy8
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = lustful
+    trait = gregarious
+
+    diplomacy = 4
+    martial = 11
+    stewardship = 4
+    intrigue = 2
+    learning = 5
+    prowess = 6
+
+    trait = education_martial_4
+
+    2592.1.24 = {
+        birth = yes
+    }
+
+    2655.12.24 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy15 = {
+    name = "Thomas" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy7
+    mother = hardy8
+
+    sexuality = bisexual
+
+    trait = trusting
+    trait = arbitrary
+    trait = impatient
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 6
+    intrigue = 7
+    learning = 4
+    prowess = 6
+
+    trait = education_intrigue_3
+
+    2598.1.9 = {
+        birth = yes
+    }
+
+    2614.10.14 = {
+        add_spouse = hardy16
+    }
+
+    2655.1.8 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy16 = {
+    name = "Matilda" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = shy
+    trait = ambitious
+    trait = arrogant
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 8
+    intrigue = 5
+    learning = 5
+    prowess = 5
+
+    trait = education_stewardship_2
+
+    2597.4.15 = {
+        birth = yes
+    }
+
+    2660.12.28 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy17 = {
+    name = "Harrison" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy15
+    mother = hardy16
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = zealous
+    trait = gregarious
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 7
+    intrigue = 8
+    learning = 4
+    prowess = 8
+
+    trait = education_intrigue_2
+
+    2618.12.27 = {
+        birth = yes
+    }
+
+    2644.2.3 = {
+        add_spouse = hardy18
+    }
+}
+
+hardy18 = {
+    name = "Linh" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = bisexual
+
+    trait = vengeful
+    trait = gregarious
+    trait = chaste
+
+    diplomacy = 4
+    martial = 4
+    stewardship = 3
+    intrigue = 7
+    learning = 6
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2627.2.10 = {
+        birth = yes
+    }
+}
+
+hardy19 = {
+    name = "Eleanor" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy15
+    mother = hardy16
+
+    sexuality = bisexual
+
+    trait = vengeful
+    trait = cynical
+    trait = temperate
+
+    diplomacy = 3
+    martial = 7
+    stewardship = 7
+    intrigue = 2
+    learning = 6
+    prowess = 6
+
+    trait = education_martial_2
+
+    2622.1.16 = {
+        birth = yes
+    }
+}
+
+hardy20 = {
+    name = "Harpreet" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy15
+    mother = hardy16
+
+    sexuality = homosexual
+
+    trait = generous
+    trait = impatient
+    trait = lazy
+
+    diplomacy = 6
+    martial = 9
+    stewardship = 4
+    intrigue = 7
+    learning = 5
+    prowess = 4
+
+    trait = education_martial_2
+
+    2629.10.25 = {
+        birth = yes
+    }
+
+    2665.6.27 = {
+        add_spouse = hardy21
+    }
+}
+
+hardy21 = {
+    name = "Abigail" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = asexual
+
+    trait = honest
+    trait = shy
+    trait = sadistic
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 5
+    intrigue = 5
+    learning = 6
+    prowess = 4
+
+    trait = education_learning_3
+
+    2648.2.18 = {
+        birth = yes
+    }
+}
+
+hardy22 = {
+    name = "Jett" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy3
+    mother = hardy4
+
+    sexuality = bisexual
+
+    trait = arbitrary
+    trait = greedy
+    trait = patient
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 6
+    intrigue = 4
+    learning = 5
+    prowess = 5
+
+    trait = education_diplomacy_3
+
+    2562.5.20 = {
+        birth = yes
+    }
+
+    2590.6.15 = {
+        add_spouse = hardy23
+    }
+
+    2621.9.10 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy23 = {
+    name = "Xiao" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = bisexual
+
+    trait = trusting
+    trait = stubborn
+    trait = sadistic
+
+    diplomacy = 8
+    martial = 7
+    stewardship = 9
+    intrigue = 8
+    learning = 6
+    prowess = 4
+
+    trait = education_stewardship_4
+
+    2573.8.10 = {
+        birth = yes
+    }
+
+    2630.7.1 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy24 = {
+    name = "Leo" 
+
+    dynasty_house = elgin
+    rite = landcare
+    culture = murrayan
+
+    father = hardy22
+    mother = hardy23
+
+    sexuality = heterosexual
+
+    trait = brave
+    trait = lustful
+    trait = shy
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 7
+    intrigue = 8
+    learning = 6
+    prowess = 4
+
+    trait = education_intrigue_4
+
+    2594.8.21 = {
+        birth = yes
+    }
+
+    2627.4.3 = {
+        add_spouse = lyle12
+    }
+}
+
+hardy26 = {
+    name = "John" 
+
+    dynasty_house = elgin
+    rite = landcare
+    culture = murrayan
+
+    father = hardy24
+    mother = lyle12
+
+    sexuality = bisexual
+
+    trait = lazy
+    trait = content
+    trait = forgiving
+
+    diplomacy = 16
+    martial = 20
+    stewardship = 23
+    intrigue = 15
+    learning = 17
+    prowess = 28
+
+    trait = education_stewardship_4
+
+    2633.11.27 = {
+        birth = yes
+    }
+
+    2662.8.2 = {
+        add_spouse = sharrow11
+    }
+}
+
+hardy271 = {
+    name = "Jemima" 
+    female = yes
+
+    dynasty_house = elgin
+	father = hardy26
+	mother = sharrow11
+
+    rite = landcare
+    culture = murrayan
+
+    2666.4.20 = {
+        birth = yes
+    }
+}
+
+hardy28 = {
+    name = "Millie" 
+    female = yes
+
+    dynasty_house = elgin
+    rite = landcare
+    culture = murrayan
+
+    father = hardy24
+    mother = lyle12
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = cynical
+    trait = diligent
+
+    diplomacy = 8
+    martial = 3
+    stewardship = 6
+    intrigue = 7
+    learning = 5
+    prowess = 5
+
+    trait = education_diplomacy_2
+
+    2634.3.20 = {
+        birth = yes
+    }
+}
+
+hardy29 = {
+    name = "Ahmed" 
+
+    dynasty_house = elgin
+    rite = landcare
+    culture = murrayan
+
+    father = hardy24
+    mother = lyle12
+
+    sexuality = heterosexual
+
+    trait = ambitious
+    trait = calm
+    trait = cynical
+
+    diplomacy = 7
+    martial = 9
+    stewardship = 5
+    intrigue = 9
+    learning = 8
+    prowess = 6
+
+    trait = education_martial_3
+
+    2635.9.2 = {
+        birth = yes
+    }
+
+    2657.3.25 = {
+        add_spouse = lyle11
+    }
+}
+
+hardy301 = {
+    name = "Xiao" 
+    female = yes
+
+	father = hardy29
+	mother = lyle11
+
+    dynasty_house = elgin
+	rite = landcare
+    culture = murrayan
+
+    2659.3.1 = {
+        birth = yes
+    }
+}
+
+hardy302 = {
+    name = "Lucy" 
+    female = yes
+
+	father = hardy29
+	mother = lyle11
+
+    dynasty_house = elgin
+	rite = landcare
+    culture = murrayan
+
+    2662.1.18 = {
+        birth = yes
+    }
+}
+
+hardy303 = {
+    name = "Trang" 
+    female = yes
+
+	father = hardy29
+	mother = lyle11
+
+    dynasty_house = elgin
+	rite = landcare
+    culture = murrayan
+
+    2665.11.20 = {
+        birth = yes
+    }
+}
+
+hardy31 = {
+    name = "Hao" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy1
+    mother = hardy2
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = fickle
+    trait = temperate
+
+    diplomacy = 8
+    martial = 4
+    stewardship = 4
+    intrigue = 2
+    learning = 4
+    prowess = 5
+
+    trait = education_diplomacy_2
+
+    2527.2.21 = {
+        birth = yes
+    }
+
+    2528.1.21 = {
+        give_nickname = nick_the_magnificent
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+
+    2548.3.22 = {
+        add_spouse = hardy32
+    }
+
+    2594.1.15 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy32 = {
+    name = "Elizabeth" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = impatient
+    trait = lustful
+    trait = lazy
+
+    diplomacy = 2
+    martial = 8
+    stewardship = 8
+    intrigue = 8
+    learning = 5
+    prowess = 6
+
+    trait = education_martial_3
+
+    2531.7.11 = {
+        birth = yes
+    }
+
+    2601.8.4 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy33 = {
+    name = "Sukhdeep" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy31
+    mother = hardy32
+
+    sexuality = heterosexual
+
+    trait = ambitious
+    trait = forgiving
+    trait = humble
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 6
+    intrigue = 3
+    learning = 6
+    prowess = 4
+
+    trait = education_diplomacy_4
+
+    2558.4.23 = {
+        birth = yes
+    }
+
+    2581.2.24 = {
+        add_spouse = hardy34
+    }
+
+    2622.10.10 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy34 = {
+    name = "Mackenzie" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = bisexual
+
+    trait = generous
+    trait = trusting
+    trait = sadistic
+
+    diplomacy = 5
+    martial = 4
+    stewardship = 7
+    intrigue = 2
+    learning = 5
+    prowess = 7
+
+    trait = education_stewardship_2
+
+    2564.6.20 = {
+        birth = yes
+    }
+
+    2634.2.17 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy35 = {
+    name = "Sophie" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy33
+    mother = hardy34
+
+    sexuality = heterosexual
+
+    trait = deceitful
+    trait = fickle
+    trait = trusting
+
+    diplomacy = 5
+    martial = 5
+    stewardship = 6
+    intrigue = 8
+    learning = 6
+    prowess = 7
+
+    trait = education_intrigue_3
+
+    2587.10.26 = {
+        birth = yes
+    }
+
+    2644.6.8 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy36 = {
+    name = "Isabella" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy33
+    mother = hardy34
+
+    sexuality = heterosexual
+
+    trait = honest
+    trait = ambitious
+    trait = humble
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 9
+    intrigue = 5
+    learning = 7
+    prowess = 8
+
+    trait = education_stewardship_2
+
+    2590.8.25 = {
+        birth = yes
+    }
+
+    2649.2.6 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy37 = {
+    name = "Annalise" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy33
+    mother = hardy34
+
+    sexuality = asexual
+
+    trait = temperate
+    trait = humble
+    trait = lazy
+
+    diplomacy = 6
+    martial = 8
+    stewardship = 8
+    intrigue = 3
+    learning = 6
+    prowess = 6
+
+    trait = education_martial_1
+
+    2593.9.3 = {
+        birth = yes
+    }
+
+    2658.5.13 = {
+        death = { death_reason = death_typhus }
+    }
+}
+
+hardy38 = {
+    name = "Jasper" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy33
+    mother = hardy34
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = callous
+    trait = humble
+
+    diplomacy = 7
+    martial = 3
+    stewardship = 4
+    intrigue = 5
+    learning = 2
+    prowess = 4
+
+    trait = education_diplomacy_3
+
+    2594.5.28 = {
+        birth = yes
+    }
+
+    2612.10.2 = {
+        add_spouse = hardy39
+    }
+
+    2664.10.27 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy39 = {
+    name = "Ada" 
+    female = yes
+
+    dynasty_house = elgin
+    rite = landcare
+    culture = murrayan
+
+    father = hardy22
+    mother = hardy23
+
+    sexuality = bisexual
+
+    trait = craven
+    trait = generous
+    trait = calm
+
+    diplomacy = 5
+    martial = 7
+    stewardship = 6
+    intrigue = 6
+    learning = 5
+    prowess = 9
+
+    trait = education_martial_3
+
+    2595.9.15 = {
+        birth = yes
+    }
+
+    2656.10.7 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy40 = {
+    name = "Nam" 
+
+    dynasty_house = dean
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy38
+    mother = hardy39
+
+    sexuality = homosexual
+
+    trait = lustful
+    trait = calm
+    trait = diligent
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 7
+    intrigue = 8
+    learning = 2
+    prowess = 8
+
+    trait = education_diplomacy_3
+
+    2626.9.6 = {
+        birth = yes
+    }
+
+    2643.1.24 = {
+        add_spouse = hardy41
+    }
+}
+
+hardy41 = {
+    name = "Annika" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = bisexual
+
+    trait = callous
+    trait = just
+    trait = brave
+
+    diplomacy = 7
+    martial = 10
+    stewardship = 1
+    intrigue = 9
+    learning = 3
+    prowess = 5
+
+    trait = education_martial_3
+
+    2626.8.13 = {
+        birth = yes
+    }
+}
+
+hardy42 = {
+    name = "Patrick" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy31
+    mother = hardy32
+
+    sexuality = heterosexual
+
+    trait = stubborn
+    trait = generous
+    trait = shy
+
+    diplomacy = 6
+    martial = 5
+    stewardship = 3
+    intrigue = 6
+    learning = 6
+    prowess = 7
+
+    trait = education_diplomacy_3
+
+    2559.10.15 = {
+        birth = yes
+    }
+
+    2579.5.24 = {
+        add_spouse = hardy43
+    }
+
+    2599.10.17 = {
+        death = { death_reason = death_battle }
+    }
+}
+
+hardy43 = {
+    name = "Neveah" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = gluttonous
+    trait = impatient
+    trait = content
+
+    diplomacy = 7
+    martial = 3
+    stewardship = 5
+    intrigue = 9
+    learning = 8
+    prowess = 4
+
+    trait = education_intrigue_2
+
+    2562.5.2 = {
+        birth = yes
+    }
+
+    2622.12.2 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy44 = {
+    name = "Layla" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy42
+    mother = hardy43
+
+    sexuality = heterosexual
+
+    trait = diligent
+    trait = impatient
+    trait = arbitrary
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 5
+    intrigue = 8
+    learning = 7
+    prowess = 8
+
+    trait = education_intrigue_2
+
+    2581.9.24 = {
+        birth = yes
+    }
+
+    2644.1.27 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy45 = {
+    name = "Hazel" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy42
+    mother = hardy43
+
+    sexuality = heterosexual
+
+    trait = ambitious
+    trait = humble
+    trait = just
+
+    diplomacy = 4
+    martial = 3
+    stewardship = 7
+    intrigue = 8
+    learning = 7
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2583.1.21 = {
+        birth = yes
+    }
+
+    2643.1.23 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy46 = {
+    name = "Phoebe" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy42
+    mother = hardy43
+
+    sexuality = bisexual
+
+    trait = vengeful
+    trait = gregarious
+    trait = deceitful
+
+    diplomacy = 7
+    martial = 2
+    stewardship = 7
+    intrigue = 8
+    learning = 5
+    prowess = 4
+
+    trait = education_intrigue_3
+
+    2584.8.4 = {
+        birth = yes
+    }
+
+    2652.4.3 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy47 = {
+    name = "Beau" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy42
+    mother = hardy43
+
+    sexuality = heterosexual
+
+    trait = temperate
+    trait = greedy
+    trait = impatient
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 3
+    intrigue = 10
+    learning = 5
+    prowess = 7
+
+    trait = education_intrigue_2
+
+    2588.11.8 = {
+        birth = yes
+    }
+
+    2624.8.26 = {
+        add_spouse = hardy48
+    }
+
+    2646.10.27 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy48 = {
+    name = "Xiaoyan" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = bisexual
+
+    trait = content
+    trait = fickle
+    trait = calm
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 6
+    intrigue = 2
+    learning = 5
+    prowess = 4
+
+    trait = education_diplomacy_2
+
+    2607.1.23 = {
+        birth = yes
+    }
+}
+
+hardy49 = {
+    name = "Majid" 
+
+    dynasty_house = walter
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = hardy47
+    mother = hardy48
+
+    sexuality = asexual
+
+    trait = trusting
+    trait = deceitful
+    trait = arrogant
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 7
+    intrigue = 6
+    learning = 7
+    prowess = 7
+
+    trait = education_diplomacy_3
+
+    2631.4.23 = {
+        birth = yes
+    }
+}
+
+hardy50 = {
+    name = "Heidi" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = shy
+    trait = deceitful
+    trait = lazy
+
+    diplomacy = 6
+    martial = 5
+    stewardship = 10
+    intrigue = 6
+    learning = 6
+    prowess = 6
+
+    trait = education_stewardship_1
+
+    2637.1.25 = {
+        birth = yes
+    }
+}
+
+hardy51 = {
+    name = "Lily" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy47
+    mother = hardy48
+
+    sexuality = heterosexual
+
+    trait = content
+    trait = vengeful
+    trait = wrathful
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 6
+    intrigue = 6
+    learning = 5
+    prowess = 7
+
+    trait = education_diplomacy_2
+
+    2635.10.20 = {
+        birth = yes
+    }
+
+    2654.4.22 = {
+        death = { death_reason = death_pneumonic }
+    }
+}
+
+hardy52 = {
+    name = "Stella" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy1
+    mother = hardy2
+
+    sexuality = heterosexual
+
+    trait = gregarious
+    trait = impatient
+    trait = temperate
+
+    diplomacy = 8
+    martial = 4
+    stewardship = 6
+    intrigue = 8
+    learning = 8
+    prowess = 6
+
+    trait = education_diplomacy_3
+
+    2533.5.4 = {
+        birth = yes
+    }
+
+    2589.10.4 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hardy53 = {
+    name = "Sophie" 
+    female = yes
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy17
+    mother = hardy18
+
+    sexuality = heterosexual
+
+    trait = gregarious
+    trait = paranoid
+    trait = ambitious
+
+    diplomacy = 8
+    martial = 4
+    stewardship = 6
+    intrigue = 8
+    learning = 8
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2647.2.18 = {
+        birth = yes
+    }
+}
+
+hardy54 = {
+    name = "James" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy17
+    mother = hardy18
+
+    2650.7.1 = {
+        birth = yes
+    }
+}
+
+hardy55 = {
+    name = "Steven" 
+
+    dynasty = hardy
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = hardy17
+    mother = hardy18
+
+    2653.1.20 = {
+        birth = yes
+    }
+}
+
+hardy56 = {
+	name = "Jason"
+	
+	dynasty_house = dean
+	rite = anglo_catholic_rite
+	culture = murrayan
+	
+	father = hardy40
+	mother = hardy41
+	
+	trait = charming
+	
+	2659.5.14 = {
+		birth = yes
+	}
+}
+
+hardy57 = {
+	name = "James"
+	
+	dynasty_house = dean
+	rite = anglo_catholic_rite
+	culture = murrayan
+	
+	father = hardy40
+	mother = hardy41
+	
+	trait = beauty_good_3
+	
+	2662.2.1 = {
+		birth = yes
+	}
+}
+
+hardy58 = {
+	name = "Sarah"
+	female = yes
+	
+	dynasty_house = dean
+	rite = anglo_catholic_rite
+	culture = murrayan
+	
+	father = hardy40
+	mother = hardy41
+	
+	trait = beauty_good_1
+	
+	2665.12.29 = {
+		birth = yes
+	}
+}
+
+hardy59 = {
+	name = "Julia"
+	female = yes
+	
+	dynasty_house = walter
+	rite = landcare
+	culture = murrumbidgeean
+	
+	father = hardy49
+	mother = hardy13
+	
+	2654.5.23 = {
+		birth = yes
+	}
+}
+
+hardy60 = {
+	name = "Jayden"
+	
+	dynasty_house = walter
+	rite = landcare
+	culture = murrumbidgeean
+	
+	father = hardy49
+	mother = hardy13
+	
+	2657.3.3 = {
+		birth = yes
+	}
+}
+
+hardy61 = {
+	name = "Abiramy"
+	female = yes
+	
+	dynasty_house = walter
+	rite = landcare
+	culture = murrumbidgeean
+	
+	father = hardy49
+	mother = hardy13
+	
+	2659.10.3 = {
+		birth = yes
+	}
+}
+
+hardy62 = {
+	name = "Marion"
+	female = yes
+	
+	dynasty_house = walter
+	rite = landcare
+	culture = murrumbidgeean
+	
+	father = hardy49
+	mother = hardy13
+	
+	2662.12.1 = {
+		birth = yes
+	}
+}
+
+hardy63 = {
+	name = "Steven"
+	
+	dynasty_house = walter
+	rite = landcare
+	culture = murrumbidgeean
+	
+	father = hardy49
+	mother = hardy13
+	
+	2664.6.18 = {
+		birth = yes
+	}
+}
+
+hammond1 = {
+    name = "Khanh" 
+
+    dynasty = hammond
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = homosexual
+
+    trait = shy
+    trait = generous
+    trait = callous
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 7
+    intrigue = 3
+    learning = 4
+    prowess = 5
+
+    trait = education_stewardship_1
+
+    2590.7.5 = {
+        birth = yes
+    }
+
+    2613.2.3 = {
+        add_spouse = hammond2
+    }
+
+    2658.11.5 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hammond2 = {
+    name = "Penelope" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = deceitful
+    trait = gluttonous
+    trait = craven
+
+    diplomacy = 6
+    martial = 3
+    stewardship = 5
+    intrigue = 7
+    learning = 6
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2596.10.11 = {
+        birth = yes
+    }
+
+    2653.10.23 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+hammond3 = {
+    name = "Ethan" 
+
+    dynasty = hammond
+    rite = kellyan
+    culture = murrayan
+
+    father = hammond1
+    mother = hammond2
+
+    sexuality = heterosexual
+
+    trait = greedy
+    trait = impatient
+    trait = lustful
+	
+	trait = peasant_leader
+
+    diplomacy = 5
+    martial = 7
+    stewardship = 9
+    intrigue = 5
+    learning = 7
+    prowess = 8
+
+    trait = education_stewardship_1
+
+    2620.12.28 = {
+        birth = yes
+    }
+
+    # 2656.4.23 = {
+    #     add_spouse = hammond4
+    # }
+}
+
+hammond5 = {
+    name = "Mackenzie" 
+
+    rite = kellyan
+    culture = murrayan
+
+    father = hammond1
+    mother = hammond2
+
+    sexuality = bisexual
+
+    trait = craven
+    trait = deceitful
+    trait = stubborn
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 7
+    intrigue = 6
+    learning = 5
+    prowess = 3
+
+    trait = education_stewardship_3
+
+    2627.9.24 = {
+        birth = yes
+    }
+}
+
+warren1 = {
+    name = "Bo" 
+
+    dynasty = warren
+    rite = kellyan
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = fickle
+    trait = paranoid
+    trait = gluttonous
+
+    diplomacy = 5
+    martial = 3
+    stewardship = 6
+    intrigue = 6
+    learning = 6
+    prowess = 2
+
+    trait = education_stewardship_2
+
+    2592.8.14 = {
+        birth = yes
+    }
+
+    2611.3.28 = {
+        add_spouse = warren2
+    }
+
+    2647.7.26 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+warren2 = {
+    name = "Nadia" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    sexuality = bisexual
+
+    trait = arrogant
+    trait = callous
+    trait = trusting
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 4
+    intrigue = 9
+    learning = 5
+    prowess = 7
+
+    trait = education_intrigue_3
+
+    2594.9.14 = {
+        birth = yes
+    }
+
+    2652.4.11 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+warren3 = {
+    name = "Cameron" 
+
+    dynasty = warren
+    rite = kellyan
+    culture = murrayan
+
+    father = warren1
+    mother = warren2
+
+    sexuality = homosexual
+
+    trait = temperate
+    trait = lazy
+    trait = deceitful
+
+	trait = peasant_leader
+
+    diplomacy = 6
+    martial = 5
+    stewardship = 6
+    intrigue = 5
+    learning = 10
+    prowess = 6
+
+    trait = education_learning_3
+
+    2625.1.12 = {
+        birth = yes
+    }
+
+    2658.8.14 = {
+        add_spouse = warren4
+    }
+}
+
+warren4 = {
+    name = "Sophia" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = just
+    trait = lustful
+    trait = content
+
+    diplomacy = 5
+    martial = 3
+    stewardship = 7
+    intrigue = 7
+    learning = 6
+    prowess = 6
+
+    trait = education_stewardship_2
+
+    2641.4.24 = {
+        birth = yes
+    }
+}
+
+warren5 = {
+    name = "Huy" 
+
+    dynasty = warren
+    rite = kellyan
+    culture = murrayan
+
+    father = warren3
+    mother = warren4
+
+    2658.8.14 = {
+        birth = yes
+    }
+}
+
+
+warren7 = {
+    name = "Neveah" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    father = warren3
+    mother = warren4
+
+    2661.9.9 = {
+        birth = yes
+    }
+}
+
+warren8 = {
+    name = "Francesca" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    father = warren3
+    mother = warren4
+
+    2664.3.8 = {
+        birth = yes
+    }
+}
+
+varano1 = {
+    name = "Minh" 
+
+    dynasty = varano
+    rite = landcare
+    culture = yarra
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = fickle
+    trait = gluttonous
+
+    diplomacy = 27
+    martial = 27
+    stewardship = 17
+    intrigue = 8
+    learning = 15
+    prowess = 17
+
+    trait = education_diplomacy_4
+
+    2589.2.3 = {
+        birth = yes
+    }
+
+    2622.2.25 = {
+        add_spouse = varano2
+    }
+
+    2654.3.14 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+varano2 = {
+    name = "Fatimah" 
+    female = yes
+
+    rite = landcare
+    culture = yarra
+
+    sexuality = asexual
+
+    trait = zealous
+    trait = craven
+    trait = callous
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 7
+    intrigue = 3
+    learning = 6
+    prowess = 6
+
+    trait = education_stewardship_2
+
+    2605.4.28 = {
+        birth = yes
+    }
+}
+
+varano3 = {
+    name = "George" 
+
+    dynasty = varano
+    rite = kellyan
+    culture = yarra
+
+    father = varano1
+    mother = varano2
+
+    sexuality = heterosexual
+
+    trait = lazy
+    trait = paranoid
+    trait = humble
+	
+	trait = peasant_leader
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 7
+    intrigue = 10
+    learning = 5
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2628.3.25 = {
+        birth = yes
+    }
+
+    2629.5.9 = {
+        give_nickname = nick_the_dull
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+
+    2656.6.28 = {
+        add_spouse = cerro22
+    }
+}
+
+varano5 = {
+    name = "Jonathan" 
+
+    dynasty = varano
+    rite = landcare
+    culture = yarra
+
+    father = varano3
+    mother = cerro22
+
+    2661.1.10 = {
+        birth = yes
+    }
+}
+
+varano7 = {
+    name = "Henry" 
+
+    dynasty = varano
+    rite = landcare
+    culture = yarra
+
+    father = varano1
+    mother = varano2
+
+    sexuality = heterosexual
+
+    trait = deceitful
+    trait = compassionate
+    trait = greedy
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 6
+    intrigue = 5
+    learning = 6
+    prowess = 5
+
+    trait = education_diplomacy_1
+
+    2630.1.3 = {
+        birth = yes
+    }
+
+    2655.4.24 = {
+        add_spouse = varano8
+    }
+}
+
+varano8 = {
+    name = "Fatima" 
+    female = yes
+
+    rite = landcare
+    culture = yarra
+
+    sexuality = heterosexual
+
+    trait = vengeful
+    trait = shy
+    trait = lustful
+
+    diplomacy = 6
+    martial = 5
+    stewardship = 7
+    intrigue = 6
+    learning = 4
+    prowess = 9
+
+    trait = education_stewardship_3
+
+    2638.9.15 = {
+        birth = yes
+    }
+}
+
+varano9 = {
+    name = "George" 
+
+    dynasty = varano
+    rite = landcare
+    culture = yarra
+
+    father = varano7
+    mother = varano8
+
+    2657.4.17 = {
+        birth = yes
+    }
+}
+
+varano11 = {
+    name = "Abigail" 
+    female = yes
+
+    rite = landcare
+    culture = yarra
+
+    father = varano7
+    mother = varano8
+
+    2664.5.24 = {
+        birth = yes
+    }
+}
+
+seaver1 = {
+    name = "Oliver" 
+
+    rite = bushwhacker
+    culture = alpine
+
+    sexuality = heterosexual
+
+    trait = paranoid
+    trait = arbitrary
+    trait = impatient
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 6
+    intrigue = 7
+    learning = 4
+    prowess = 6
+
+    trait = education_intrigue_3
+
+    2580.4.1 = {
+        birth = yes
+    }
+
+    2597.11.8 = {
+        add_spouse = seaver2
+    }
+
+    2646.8.7 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+seaver2 = {
+    name = "Hazel" 
+    female = yes
+
+    dynasty = seaver
+    rite = bushwhacker
+    culture = alpine
+
+    sexuality = heterosexual
+
+    trait = shy
+    trait = ambitious
+    trait = arrogant
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 8
+    intrigue = 5
+    learning = 5
+    prowess = 5
+
+    trait = education_stewardship_2
+
+    2580.9.26 = {
+        birth = yes
+    }
+
+    2650.12.21 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+seaver3 = {
+    name = "Gurmukh" 
+
+    dynasty = seaver
+    rite = bushwhacker
+    culture = alpine
+
+    father = seaver1
+    mother = seaver2
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = zealous
+    trait = gregarious
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 7
+    intrigue = 8
+    learning = 4
+    prowess = 8
+
+    trait = education_intrigue_2
+
+    2607.10.10 = {
+        birth = yes
+    }
+
+    2634.7.4 = {
+        add_spouse = seaver4
+    }
+}
+
+seaver4 = {
+    name = "Xiaoyan" 
+    female = yes
+
+    rite = bushwhacker
+    culture = alpine
+
+    sexuality = bisexual
+
+    trait = vengeful
+    trait = gregarious
+    trait = chaste
+
+    diplomacy = 4
+    martial = 4
+    stewardship = 3
+    intrigue = 7
+    learning = 6
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2617.6.9 = {
+        birth = yes
+    }
+
+    2644.8.1 = {
+        death = { death_reason = death_smallpox }
+    }
+}
+
+seaver5 = {
+    name = "Layla" 
+    female = yes
+
+    rite = bushwhacker
+    culture = alpine
+
+    father = seaver3
+    mother = seaver4
+
+    sexuality = bisexual
+
+    trait = vengeful
+    trait = cynical
+    trait = temperate
+
+    diplomacy = 3
+    martial = 7
+    stewardship = 7
+    intrigue = 2
+    learning = 6
+    prowess = 6
+
+    trait = education_martial_2
+
+    2636.1.2 = {
+        birth = yes
+    }
+}
+
+seaver6 = {
+    name = "Michael" 
+
+    dynasty = seaver
+    rite = bushwhacker
+    culture = alpine
+
+    father = seaver3
+    mother = seaver4
+
+    sexuality = homosexual
+
+    trait = generous
+    trait = impatient
+    trait = lazy
+
+    diplomacy = 6
+    martial = 9
+    stewardship = 4
+    intrigue = 7
+    learning = 5
+    prowess = 4
+
+    trait = education_martial_2
+
+    2638.1.4 = {
+        birth = yes
+    }
+}
+
+seaver8 = {
+    name = "Harvey" 
+
+    dynasty = seaver
+    rite = bushwhacker
+    culture = alpine
+
+    father = seaver3
+    mother = seaver4
+
+    sexuality = bisexual
+
+    trait = arbitrary
+    trait = greedy
+    trait = patient
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 6
+    intrigue = 4
+    learning = 5
+    prowess = 5
+
+    trait = education_diplomacy_3
+
+    2639.5.8 = {
+        birth = yes
+    }
+
+    2664.7.18 = {
+        add_spouse = seaver9
+    }
+}
+
+seaver9 = {
+    name = "Fatima" 
+    female = yes
+
+    rite = bushwhacker
+    culture = alpine
+
+    sexuality = bisexual
+
+    trait = trusting
+    trait = stubborn
+    trait = sadistic
+
+    diplomacy = 8
+    martial = 7
+    stewardship = 9
+    intrigue = 8
+    learning = 6
+    prowess = 4
+
+    trait = education_stewardship_4
+
+    2647.10.8 = {
+        birth = yes
+    }
+}
+
+seaver10 = {
+    name = "Blake" 
+
+    dynasty = seaver
+    rite = bushwhacker
+    culture = alpine
+
+    father = seaver3
+    mother = seaver4
+
+    sexuality = heterosexual
+
+    trait = brave
+    trait = lustful
+    trait = shy
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 7
+    intrigue = 8
+    learning = 6
+    prowess = 4
+
+    trait = education_intrigue_4
+
+    2640.7.12 = {
+        birth = yes
+    }
+
+    2660.2.23 = {
+        add_spouse = seaver11
+    }
+}
+
+seaver11 = {
+    name = "Penelope" 
+    female = yes
+
+    rite = bushwhacker
+    culture = alpine
+
+    sexuality = bisexual
+
+    trait = ambitious
+    trait = greedy
+    trait = diligent
+
+    diplomacy = 8
+    martial = 7
+    stewardship = 5
+    intrigue = 5
+    learning = 8
+    prowess = 6
+
+    trait = education_diplomacy_4
+
+    2643.6.18 = {
+        birth = yes
+    }
+}
+
+seaver12 = {
+    name = "Liam" 
+
+    dynasty = seaver
+    rite = bushwhacker
+    culture = alpine
+
+    father = seaver1
+    mother = seaver2
+
+    sexuality = bisexual
+
+    trait = lazy
+    trait = content
+    trait = forgiving
+
+    diplomacy = 20
+    martial = 14
+    stewardship = 22
+    intrigue = 19
+    learning = 11
+    prowess = 26
+
+    trait = education_stewardship_4
+
+    2611.11.21 = {
+        birth = yes
+    }
+
+    2631.9.5 = {
+        add_spouse = seaver13
+    }
+}
+
+seaver13 = {
+    name = "Navdeep" 
+    female = yes
+
+    rite = bushwhacker
+    culture = alpine
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = stubborn
+    trait = patient
+
+    diplomacy = 5
+    martial = 8
+    stewardship = 4
+    intrigue = 6
+    learning = 9
+    prowess = 5
+
+    trait = education_learning_4
+
+    2614.7.26 = {
+        birth = yes
+    }
+}
+
+seaver14 = {
+    name = "Phoenix" 
+
+    dynasty = seaver
+    rite = bushwhacker
+    culture = alpine
+
+    father = seaver12
+    mother = seaver13
+
+    2651.9.23 = {
+        birth = yes
+    }
+}
+
+lyle1 = {
+    name = "Omar" 
+
+    dynasty = lyle
+    rite = montane
+    culture = gippslander
+
+    sexuality = heterosexual
+
+    trait = content
+    trait = stubborn
+    trait = generous
+
+    diplomacy = 7
+    martial = 3
+    stewardship = 4
+    intrigue = 7
+    learning = 6
+    prowess = 4
+
+    trait = education_diplomacy_4
+
+    2580.10.23 = {
+        birth = yes
+    }
+
+    2601.4.13 = {
+        add_spouse = lyle2
+    }
+
+    2644.12.8 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+lyle2 = {
+    name = "Aisyah" 
+    female = yes
+
+    rite = montane
+    culture = gippslander
+
+    sexuality = heterosexual
+
+    trait = temperate
+    trait = cynical
+    trait = trusting
+
+    diplomacy = 4
+    martial = 4
+    stewardship = 2
+    intrigue = 4
+    learning = 5
+    prowess = 4
+
+    trait = education_learning_4
+
+    2584.7.19 = {
+        birth = yes
+    }
+
+    2611.8.26 = {
+        death = { death_reason = death_consumption }
+    }
+}
+
+lyle3 = {
+    name = "Cohen" 
+
+    dynasty = lyle
+    rite = montane
+    culture = gippslander
+
+    father = lyle1
+    mother = lyle2
+
+    sexuality = homosexual
+
+    trait = lustful
+    trait = lazy
+    trait = brave
+
+    diplomacy = 8
+    martial = 8
+    stewardship = 5
+    intrigue = 6
+    learning = 6
+    prowess = 8
+
+    trait = education_diplomacy_3
+
+    2603.7.2 = {
+        birth = yes
+    }
+
+    2620.12.1 = {
+        add_spouse = lyle4
+    }
+}
+
+lyle4 = {
+    name = "Jocelyn" 
+    female = yes
+
+    rite = montane
+    culture = gippslander
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = forgiving
+    trait = honest
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 3
+    intrigue = 6
+    learning = 4
+    prowess = 10
+
+    trait = education_diplomacy_4
+
+    2603.10.17 = {
+        birth = yes
+    }
+
+    2661.2.28 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+lyle5 = {
+    name = "Lachlan" 
+
+    dynasty = lyle
+    rite = montane
+    culture = gippslander
+
+    father = lyle3
+    mother = lyle4
+
+    sexuality = heterosexual
+
+    trait = trusting
+    trait = sadistic
+    trait = lazy
+
+    diplomacy = 7
+    martial = 2
+    stewardship = 5
+    intrigue = 7
+    learning = 4
+    prowess = 4
+
+    trait = education_diplomacy_2
+
+    2623.2.7 = {
+        birth = yes
+    }
+
+    2641.9.22 = {
+        add_spouse = lyle6
+    }
+}
+
+lyle6 = {
+    name = "Hong" 
+    female = yes
+
+    rite = montane
+    culture = gippslander
+
+    sexuality = heterosexual
+
+    trait = fickle
+    trait = trusting
+    trait = vengeful
+
+    diplomacy = 6
+    martial = 8
+    stewardship = 6
+    intrigue = 7
+    learning = 7
+    prowess = 6
+
+    trait = education_martial_4
+
+    2624.5.20 = {
+        birth = yes
+    }
+}
+
+lyle7 = {
+    name = "Phoenix" 
+
+    dynasty = lyle
+    rite = montane
+    culture = gippslander
+
+    father = lyle3
+    mother = lyle4
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = temperate
+    trait = greedy
+
+    diplomacy = 5
+    martial = 7
+    stewardship = 8
+    intrigue = 5
+    learning = 5
+    prowess = 2
+
+    trait = education_stewardship_2
+
+    2624.4.20 = {
+        birth = yes
+    }
+
+    2625.8.16 = {
+        give_nickname = nick_the_fowler
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+
+    2642.12.16 = {
+        add_spouse = lyle8
+    }
+}
+
+lyle8 = {
+    name = "Hong" 
+    female = yes
+
+    rite = montane
+    culture = gippslander
+
+    sexuality = heterosexual
+
+    trait = arrogant
+    trait = lazy
+    trait = shy
+
+    diplomacy = 8
+    martial = 8
+    stewardship = 3
+    intrigue = 6
+    learning = 6
+    prowess = 3
+
+    trait = education_diplomacy_3
+
+    2625.5.22 = {
+        birth = yes
+    }
+}
+
+lyle9 = {
+    name = "Austin" 
+
+    dynasty = lyle
+    rite = montane
+    culture = gippslander
+
+    father = lyle3
+    mother = lyle4
+
+    sexuality = heterosexual
+
+    trait = callous
+    trait = humble
+    trait = honest
+
+    diplomacy = 3
+    martial = 4
+    stewardship = 5
+    intrigue = 2
+    learning = 4
+    prowess = 6
+
+    trait = education_stewardship_3
+
+    2628.7.9 = {
+        birth = yes
+    }
+
+    2646.10.1 = {
+        add_spouse = lyle10
+    }
+}
+
+lyle10 = {
+    name = "Jing" 
+    female = yes
+
+    rite = montane
+    culture = gippslander
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = calm
+    trait = fickle
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 6
+    intrigue = 5
+    learning = 9
+    prowess = 7
+
+    trait = education_learning_3
+
+    2629.7.7 = {
+        birth = yes
+    }
+}
+
+lyle11 = {
+    name = "Matilda" 
+    female = yes
+
+    rite = montane
+    culture = gippslander
+
+    father = lyle3
+    mother = lyle4
+
+    sexuality = heterosexual
+
+    trait = calm
+    trait = diligent
+    trait = temperate
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 7
+    intrigue = 8
+    learning = 2
+    prowess = 8
+
+    trait = education_diplomacy_3
+
+    2630.7.17 = {
+        birth = yes
+    }
+}
+
+lyle12 = {
+    name = "Evelyn" 
+    female = yes
+
+	dynasty = lyle
+    rite = montane
+    culture = gippslander
+
+    father = lyle1
+    mother = lyle2
+
+    sexuality = bisexual
+
+    trait = callous
+    trait = just
+    trait = brave
+
+    diplomacy = 7
+    martial = 10
+    stewardship = 1
+    intrigue = 9
+    learning = 3
+    prowess = 5
+
+    trait = education_martial_3
+
+    2604.5.13 = {
+        birth = yes
+    }
+
+    2666.3.2 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+lyle13 = {
+    name = "Jack" 
+
+    dynasty = lyle
+    rite = montane
+    culture = gippslander
+
+    father = lyle1
+    mother = lyle2
+
+    sexuality = heterosexual
+
+    trait = stubborn
+    trait = generous
+    trait = shy
+
+    diplomacy = 6
+    martial = 5
+    stewardship = 3
+    intrigue = 6
+    learning = 6
+    prowess = 7
+
+    trait = education_diplomacy_3
+
+    2606.2.23 = {
+        birth = yes
+    }
+
+    2626.4.7 = {
+        add_spouse = lyle14
+    }
+
+    2650.8.7 = {
+        death = { death_reason = death_battle }
+    }
+}
+
+lyle14 = {
+    name = "Hien" 
+    female = yes
+
+    rite = montane
+    culture = gippslander
+
+    sexuality = heterosexual
+
+    trait = gluttonous
+    trait = impatient
+    trait = content
+
+    diplomacy = 7
+    martial = 3
+    stewardship = 5
+    intrigue = 9
+    learning = 8
+    prowess = 4
+
+    trait = education_intrigue_2
+
+    2609.4.24 = {
+        birth = yes
+    }
+}
+
+lyle15 = {
+    name = "Emily" 
+    female = yes
+
+    rite = montane
+    culture = gippslander
+
+    father = lyle13
+    mother = lyle14
+
+    sexuality = heterosexual
+
+    trait = diligent
+    trait = impatient
+    trait = arbitrary
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 5
+    intrigue = 8
+    learning = 7
+    prowess = 8
+
+    trait = education_intrigue_2
+
+    2627.12.26 = {
+        birth = yes
+    }
+}
+
+lyle16 = {
+    name = "Theodore" 
+
+    dynasty = lyle
+    rite = montane
+    culture = gippslander
+
+    father = lyle13
+    mother = lyle14
+
+    sexuality = heterosexual
+
+    trait = ambitious
+    trait = humble
+    trait = just
+
+    diplomacy = 3
+    martial = 7
+    stewardship = 8
+    intrigue = 7
+    learning = 6
+    prowess = 4
+
+    trait = education_stewardship_3
+
+    2631.8.22 = {
+        birth = yes
+    }
+
+    2632.8.12 = {
+        give_nickname = nick_the_ecumenist
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+
+    2664.9.22 = {
+        add_spouse = lyle17
+    }
+}
+
+lyle17 = {
+    name = "Poppy" 
+    female = yes
+
+    rite = montane
+    culture = gippslander
+
+    sexuality = heterosexual
+
+    trait = gregarious
+    trait = deceitful
+    trait = arbitrary
+
+    diplomacy = 2
+    martial = 7
+    stewardship = 8
+    intrigue = 5
+    learning = 4
+    prowess = 6
+
+    trait = education_stewardship_3
+
+    2647.7.16 = {
+        birth = yes
+    }
+}
+
+alessi1 = {
+    name = "Wei" 
+
+    dynasty = alessi
+    rite = landcare
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = fickle
+    trait = gluttonous
+
+    diplomacy = 16
+    martial = 22
+    stewardship = 20
+    intrigue = 8
+    learning = 26
+    prowess = 15
+
+    trait = education_learning_4
+
+    2580.11.10 = {
+        birth = yes
+    }
+
+    2605.6.21 = {
+        add_spouse = alessi2
+    }
+
+    2638.5.12 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+alessi2 = {
+    name = "Isla" 
+    female = yes
+
+    rite = landcare
+    culture = murrumbidgeean
+
+    sexuality = asexual
+
+    trait = zealous
+    trait = craven
+    trait = callous
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 7
+    intrigue = 3
+    learning = 6
+    prowess = 6
+
+    trait = education_stewardship_2
+
+    2588.8.10 = {
+        birth = yes
+    }
+
+    2647.12.4 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+alessi3 = {
+    name = "Bingo" 
+
+    dynasty = alessi
+    rite = kellyan
+    culture = murrumbidgeean
+
+    father = alessi1
+    mother = alessi2
+
+    sexuality = heterosexual
+
+    trait = lazy
+    trait = paranoid
+    trait = humble
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 7
+    intrigue = 10
+    learning = 5
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2610.8.12 = {
+        birth = yes
+    }
+
+    2611.3.15 = {
+        give_nickname = nick_the_dull
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+
+    2639.3.12 = {
+        add_spouse = alessi4
+    }
+}
+
+alessi4 = {
+    name = "Elizabeth" 
+    female = yes
+
+    rite = landcare
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = wrathful
+    trait = gluttonous
+
+    diplomacy = 5
+    martial = 3
+    stewardship = 5
+    intrigue = 5
+    learning = 5
+    prowess = 9
+
+    trait = education_diplomacy_4
+
+    2622.5.28 = {
+        birth = yes
+    }
+}
+
+alessi5 = {
+    name = "James" 
+
+    dynasty = alessi
+    rite = landcare
+    culture = murrumbidgeean
+
+    father = alessi3
+    mother = alessi4
+
+    sexuality = heterosexual
+
+    trait = lustful
+    trait = just
+    trait = generous
+
+    diplomacy = 7
+    martial = 5
+    stewardship = 7
+    intrigue = 4
+    learning = 4
+    prowess = 6
+
+    trait = education_diplomacy_1
+
+    2643.9.6 = {
+        birth = yes
+    }
+}
+
+milano1 = {
+    name = "Jesse" 
+
+    dynasty = milano
+    rite = sikhism_rite
+    culture = murrumbidgeean
+
+    sexuality = bisexual
+
+    trait = brave
+    trait = deceitful
+    trait = compassionate
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 6
+    intrigue = 6
+    learning = 5
+    prowess = 6
+
+    trait = education_diplomacy_2
+
+    2580.11.6 = {
+        birth = yes
+    }
+
+    2605.10.1 = {
+        add_spouse = milano2
+    }
+
+    2643.6.20 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+milano2 = {
+    name = "Emily" 
+    female = yes
+
+    rite = sikhism_rite
+    culture = murrumbidgeean
+
+    sexuality = asexual
+
+    trait = calm
+    trait = vengeful
+    trait = shy
+
+    diplomacy = 4
+    martial = 6
+    stewardship = 5
+    intrigue = 7
+    learning = 6
+    prowess = 4
+
+    trait = education_intrigue_4
+
+    2588.8.23 = {
+        birth = yes
+    }
+
+    2657.10.14 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+milano3 = {
+    name = "Caleb" 
+
+    dynasty = milano
+    rite = sikhism_rite
+    culture = murrumbidgeean
+
+    father = milano1
+    mother = milano2
+
+    sexuality = heterosexual
+
+    trait = wrathful
+    trait = gluttonous
+    trait = gregarious
+
+    diplomacy = 6
+    martial = 8
+    stewardship = 2
+    intrigue = 4
+    learning = 3
+    prowess = 4
+
+    trait = education_martial_2
+
+    2617.10.10 = {
+        birth = yes
+    }
+
+    2633.4.14 = {
+        add_spouse = milano4
+    }
+}
+
+milano4 = {
+    name = "Savannah" 
+    female = yes
+
+    rite = sikhism_rite
+    culture = murrumbidgeean
+
+    sexuality = homosexual
+
+    trait = deceitful
+    trait = trusting
+    trait = calm
+
+    diplomacy = 4
+    martial = 7
+    stewardship = 6
+    intrigue = 5
+    learning = 4
+    prowess = 7
+
+    trait = education_martial_4
+
+    2616.9.15 = {
+        birth = yes
+    }
+}
+
+milano5 = {
+    name = "Zhi" 
+
+    dynasty = milano
+    rite = sikhism_rite
+    culture = murrumbidgeean
+
+    father = milano3
+    mother = milano4
+
+    sexuality = heterosexual
+
+    trait = gregarious
+    trait = ambitious
+    trait = stubborn
+
+    diplomacy = 6
+    martial = 4
+    stewardship = 9
+    intrigue = 3
+    learning = 6
+    prowess = 5
+
+    trait = education_stewardship_4
+
+    2642.4.23 = {
+        birth = yes
+    }
+}
+
+milano7 = {
+    name = "Madeline" 
+    female = yes
+
+    rite = sikhism_rite
+    culture = murrumbidgeean
+
+    father = milano3
+    mother = milano4
+
+    sexuality = heterosexual
+
+    trait = zealous
+    trait = humble
+    trait = temperate
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 6
+    intrigue = 3
+    learning = 7
+    prowess = 6
+
+    trait = education_diplomacy_4
+
+    2643.3.11 = {
+        birth = yes
+    }
+}
+
+patrick1 = {
+    name = "Hamza" 
+
+    dynasty = patrick
+    rite = drover
+    culture = lachlanite
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = lustful
+    trait = gregarious
+
+    diplomacy = 11
+    martial = 4
+    stewardship = 2
+    intrigue = 5
+    learning = 6
+    prowess = 9
+
+    trait = education_diplomacy_3
+
+    2599.8.3 = {
+        birth = yes
+    }
+
+    2634.1.23 = {
+        add_spouse = patrick2
+    }
+
+    2644.12.21 = {
+        death = { death_reason = death_great_pox }
+    }
+}
+
+patrick2 = {
+    name = "Gemma" 
+    female = yes
+
+    rite = drover
+    culture = lachlanite
+
+    sexuality = bisexual
+
+    trait = arbitrary
+    trait = impatient
+    trait = sadistic
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 6
+    intrigue = 7
+    learning = 4
+    prowess = 6
+
+    trait = education_intrigue_3
+
+    2617.6.13 = {
+        birth = yes
+    }
+}
+
+patrick3 = {
+    name = "Lei" 
+
+    dynasty = patrick
+    rite = drover
+    culture = lachlanite
+
+    father = patrick1
+    mother = patrick2
+
+    sexuality = heterosexual
+
+    trait = shy
+    trait = ambitious
+    trait = arrogant
+
+    diplomacy = 7
+    martial = 8
+    stewardship = 5
+    intrigue = 5
+    learning = 5
+    prowess = 4
+
+    trait = education_martial_3
+
+    2639.12.16 = {
+        birth = yes
+    }
+
+    2665.1.27 = {
+        add_spouse = patrick4
+    }
+}
+
+patrick4 = {
+    name = "Hazel" 
+    female = yes
+
+    rite = drover
+    culture = lachlanite
+
+    sexuality = heterosexual
+
+    trait = zealous
+    trait = gregarious
+    trait = content
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 7
+    intrigue = 8
+    learning = 4
+    prowess = 8
+
+    trait = education_intrigue_2
+
+    2648.4.27 = {
+        birth = yes
+    }
+}
+
+patrick7 = {
+    name = "Joseph" 
+
+    dynasty = patrick
+    rite = drover
+    culture = lachlanite
+
+    father = patrick1
+    mother = patrick2
+
+    sexuality = heterosexual
+
+    trait = impatient
+    trait = lazy
+    trait = forgiving
+
+    diplomacy = 9
+    martial = 4
+    stewardship = 7
+    intrigue = 5
+    learning = 4
+    prowess = 4
+
+    trait = education_diplomacy_1
+
+    2641.1.14 = {
+        birth = yes
+    }
+
+    2665.2.4 = {
+        add_spouse = patrick8
+    }
+}
+
+patrick8 = {
+    name = "Sienna" 
+    female = yes
+
+    rite = drover
+    culture = lachlanite
+
+    sexuality = heterosexual
+
+    trait = shy
+    trait = sadistic
+    trait = ambitious
+
+    diplomacy = 5
+    martial = 5
+    stewardship = 5
+    intrigue = 6
+    learning = 4
+    prowess = 6
+
+    trait = education_intrigue_4
+
+    2648.9.13 = {
+        birth = yes
+    }
+}
+
+travis1 = {
+    name = "Nicholas" 
+
+    dynasty = travis
+    rite = drover
+    culture = lachlanite
+
+    sexuality = bisexual
+
+    trait = lazy
+    trait = content
+    trait = forgiving
+
+    diplomacy = 23
+    martial = 16
+    stewardship = 17
+    intrigue = 21
+    learning = 16
+    prowess = 26
+
+    trait = education_diplomacy_4
+
+    2579.4.10 = {
+        birth = yes
+    }
+
+    2610.7.1 = {
+        add_spouse = travis2
+    }
+
+    2635.4.4 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+travis2 = {
+    name = "Hui" 
+    female = yes
+
+    rite = drover
+    culture = lachlanite
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = stubborn
+    trait = patient
+
+    diplomacy = 5
+    martial = 8
+    stewardship = 4
+    intrigue = 6
+    learning = 9
+    prowess = 5
+
+    trait = education_learning_4
+
+    2593.1.3 = {
+        birth = yes
+    }
+
+    2663.3.16 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+travis3 = {
+    name = "Molly" 
+    female = yes
+
+    rite = drover
+    culture = lachlanite
+
+    father = travis1
+    mother = travis2
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = cynical
+    trait = diligent
+
+    diplomacy = 8
+    martial = 3
+    stewardship = 6
+    intrigue = 7
+    learning = 5
+    prowess = 5
+
+    trait = education_diplomacy_2
+
+    2610.7.15 = {
+        birth = yes
+    }
+}
+
+travis4 = {
+    name = "Christian" 
+
+    dynasty = travis
+    rite = drover
+    culture = lachlanite
+
+    father = travis1
+    mother = travis2
+
+    sexuality = heterosexual
+
+    trait = ambitious
+    trait = calm
+    trait = cynical
+
+    diplomacy = 7
+    martial = 9
+    stewardship = 5
+    intrigue = 9
+    learning = 8
+    prowess = 6
+
+    trait = education_martial_3
+
+    2612.11.23 = {
+        birth = yes
+    }
+
+    2646.11.17 = {
+        add_spouse = travis5
+    }
+}
+
+travis5 = {
+    name = "Jocelyn" 
+    female = yes
+
+    rite = drover
+    culture = lachlanite
+
+    sexuality = heterosexual
+
+    trait = content
+    trait = stubborn
+    trait = generous
+
+    diplomacy = 4
+    martial = 7
+    stewardship = 3
+    intrigue = 4
+    learning = 7
+    prowess = 6
+
+    trait = education_martial_2
+
+    2629.12.17 = {
+        birth = yes
+    }
+}
+
+travis6 = {
+    name = "Manpreet" 
+
+    dynasty = travis
+    rite = drover
+    culture = lachlanite
+
+    father = travis4
+    mother = travis5
+
+    2653.5.19 = {
+        birth = yes
+    }
+
+    2654.5.12 = {
+        give_nickname = nick_the_magnificent
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+}
+
+travis8 = {
+    name = "Louis" 
+
+    dynasty = travis
+    rite = drover
+    culture = lachlanite
+
+    father = travis4
+    mother = travis5
+
+    2654.12.7 = {
+        birth = yes
+    }
+}
+
+travis10 = {
+    name = "Nurul" 
+    female = yes
+
+    rite = drover
+    culture = lachlanite
+
+    father = travis4
+    mother = travis5
+
+    2661.4.13 = {
+        birth = yes
+    }
+}
+
+onus1 = {
+    name = "Jasper" 
+
+    rite = labourer
+    culture = yarra
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = fickle
+    trait = gluttonous
+
+    diplomacy = 27
+    martial = 24
+    stewardship = 19
+    intrigue = 14
+    learning = 13
+    prowess = 17
+
+    trait = education_diplomacy_4
+
+    2562.12.28 = {
+        birth = yes
+    }
+
+    2584.4.3 = {
+        add_spouse = onus2
+    }
+
+    2623.7.25 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+onus2 = {
+    name = "Ngoc" 
+    female = yes
+
+    dynasty = onus
+    rite = labourer
+    culture = yarra
+
+    sexuality = asexual
+
+    trait = zealous
+    trait = craven
+    trait = callous
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 7
+    intrigue = 3
+    learning = 6
+    prowess = 6
+
+    trait = education_stewardship_2
+
+    2567.3.24 = {
+        birth = yes
+    }
+
+    2634.8.11 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+onus3 = {
+    name = "Jack" 
+
+    dynasty = onus
+    rite = labourer
+    culture = yarra
+
+    father = onus1
+    mother = onus2
+
+    sexuality = heterosexual
+
+    trait = lazy
+    trait = paranoid
+    trait = humble
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 7
+    intrigue = 10
+    learning = 5
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2588.9.11 = {
+        birth = yes
+    }
+
+    2589.1.18 = {
+        give_nickname = nick_the_dull
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+
+    2611.4.14 = {
+        add_spouse = onus4
+    }
+
+    2658.4.6 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+onus4 = {
+    name = "Layla" 
+    female = yes
+
+    rite = labourer
+    culture = yarra
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = wrathful
+    trait = gluttonous
+
+    diplomacy = 5
+    martial = 3
+    stewardship = 5
+    intrigue = 5
+    learning = 5
+    prowess = 9
+
+    trait = education_diplomacy_4
+
+    2594.2.19 = {
+        birth = yes
+    }
+
+    2653.12.19 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+onus5 = {
+    name = "Tariq" 
+
+    dynasty = onus
+    rite = kellyan
+    culture = yarra
+
+    father = onus3
+    mother = onus4
+
+    sexuality = heterosexual
+
+    trait = lustful
+    trait = just
+    trait = generous
+
+    diplomacy = 7
+    martial = 5
+    stewardship = 7
+    intrigue = 4
+    learning = 4
+    prowess = 6
+
+    trait = education_diplomacy_1
+
+    2616.2.3 = {
+        birth = yes
+    }
+
+    2643.3.25 = {
+        add_spouse = onus6
+    }
+}
+
+onus6 = {
+    name = "Layla" 
+    female = yes
+
+    rite = kellyan
+    culture = yarra
+
+    sexuality = heterosexual
+
+    trait = gluttonous
+    trait = vengeful
+    trait = fickle
+
+    diplomacy = 9
+    martial = 7
+    stewardship = 7
+    intrigue = 6
+    learning = 3
+    prowess = 6
+
+    trait = education_diplomacy_3
+
+    2626.5.3 = {
+        birth = yes
+    }
+}
+
+onus7 = {
+    name = "Angus" 
+
+    dynasty = onus
+    rite = kellyan
+    culture = yarra
+
+    father = onus5
+    mother = onus6
+
+    2651.11.16 = {
+        birth = yes
+    }
+}
+
+onus14 = {
+    name = "Hardeep" 
+    female = yes
+
+    rite = kellyan
+    culture = yarra
+
+    father = onus5
+    mother = onus6
+
+    2658.11.15 = {
+        birth = yes
+    }
+}
+
+onus15 = {
+    name = "Mustafa" 
+
+    dynasty = onus
+    rite = kellyan
+    culture = yarra
+
+    father = onus5
+    mother = onus6
+
+    2659.7.24 = {
+        birth = yes
+    }
+}
+
+onus19 = {
+    name = "Poppy" 
+    female = yes
+
+    dynasty = onus
+    rite = labourer
+    culture = yarra
+
+    father = onus1
+    mother = onus2
+
+    sexuality = bisexual
+
+    trait = vengeful
+    trait = cynical
+    trait = temperate
+
+    diplomacy = 3
+    martial = 7
+    stewardship = 7
+    intrigue = 2
+    learning = 6
+    prowess = 6
+
+    trait = education_martial_2
+
+    2591.8.17 = {
+        birth = yes
+    }
+
+	2619.8.20 = {
+        add_spouse = onus20
+    }
+
+    2647.11.4 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+onus20 = {
+    name = "Nam" 
+
+    rite = labourer
+    culture = yarra
+
+    sexuality = homosexual
+
+    trait = generous
+    trait = impatient
+    trait = lazy
+
+    diplomacy = 6
+    martial = 9
+    stewardship = 4
+    intrigue = 7
+    learning = 5
+    prowess = 4
+
+    trait = education_martial_2
+
+    2596.3.14 = {
+        birth = yes
+    }
+    2653.10.24 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+onus22 = {
+    name = "Liam" 
+
+    dynasty = onus
+    rite = battler
+    culture = goldfielder
+
+    father = onus20
+    mother = onus19
+
+    sexuality = bisexual
+
+    trait = arbitrary
+    trait = greedy
+    trait = patient
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 6
+    intrigue = 4
+    learning = 5
+    prowess = 5
+
+    trait = education_diplomacy_3
+
+    2621.7.11 = {
+        birth = yes
+    }
+
+    2637.8.6 = {
+        add_spouse = onus23
+    }
+}
+
+onus23 = {
+    name = "Bella" 
+    female = yes
+
+    rite = battler
+    culture = goldfielder
+
+    sexuality = bisexual
+
+    trait = trusting
+    trait = stubborn
+    trait = sadistic
+
+    diplomacy = 8
+    martial = 7
+    stewardship = 9
+    intrigue = 8
+    learning = 6
+    prowess = 4
+
+    trait = education_stewardship_4
+
+    2620.1.13 = {
+        birth = yes
+    }
+}
+
+onus24 = {
+    name = "Omar" 
+
+    dynasty = onus
+    rite = battler
+    culture = goldfielder
+
+    father = onus22
+    mother = onus23
+
+    sexuality = heterosexual
+
+    trait = brave
+    trait = lustful
+    trait = shy
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 7
+    intrigue = 8
+    learning = 6
+    prowess = 4
+
+    trait = education_intrigue_4
+
+    2642.10.2 = {
+        birth = yes
+    }
+}
+
+onus29 = {
+    name = "Khanh" 
+
+    dynasty = onus
+    rite = battler
+    culture = goldfielder
+
+    father = onus22
+    mother = onus23
+
+    2650.6.10 = {
+        birth = yes
+    }
+}
+
+onus36 = {
+    name = "Maria" 
+    female = yes
+
+    rite = labourer
+    culture = yarra
+
+    father = onus20
+    mother = onus19
+
+    sexuality = heterosexual
+
+    trait = honest
+    trait = ambitious
+    trait = humble
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 9
+    intrigue = 5
+    learning = 7
+    prowess = 8
+
+    trait = education_stewardship_2
+
+    2628.8.1 = {
+        birth = yes
+    }
+}
+
+onus37 = {
+    name = "Yan" 
+    female = yes
+
+    rite = labourer
+    culture = yarra
+
+    father = onus20
+    mother = onus19
+
+    sexuality = asexual
+
+    trait = temperate
+    trait = humble
+    trait = lazy
+
+    diplomacy = 6
+    martial = 8
+    stewardship = 8
+    intrigue = 3
+    learning = 6
+    prowess = 6
+
+    trait = education_martial_1
+
+    2632.8.20 = {
+        birth = yes
+    }
+
+    2660.5.16 = {
+        death = { death_reason = death_typhus }
+    }
+}
+
+onus38 = {
+    name = "Sofia" 
+    female = yes
+
+    rite = labourer
+    culture = yarra
+
+    father = onus20
+    mother = onus19
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = callous
+    trait = humble
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 3
+    intrigue = 4
+    learning = 5
+    prowess = 2
+
+    trait = education_martial_2
+
+    2634.2.2 = {
+        birth = yes
+    }
+}
+
+onus39 = {
+    name = "Fangfang" 
+    female = yes
+
+    rite = labourer
+    culture = yarra
+
+    father = onus1
+    mother = onus2
+
+    sexuality = heterosexual
+
+    trait = gluttonous
+    trait = craven
+    trait = generous
+
+    diplomacy = 3
+    martial = 5
+    stewardship = 7
+    intrigue = 6
+    learning = 6
+    prowess = 5
+
+    trait = education_stewardship_4
+
+    2598.2.23 = {
+        birth = yes
+    }
+
+    2666.3.13 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+stacks1 = {
+    name = "Marco" 
+
+    dynasty = stacks
+    rite = labourer
+    culture = goldfielder
+
+    sexuality = heterosexual
+
+    trait = greedy
+    trait = impatient
+    trait = lustful
+
+    diplomacy = 5
+    martial = 7
+    stewardship = 9
+    intrigue = 5
+    learning = 7
+    prowess = 8
+
+    trait = education_stewardship_1
+
+    2597.1.24 = {
+        birth = yes
+    }
+
+    2620.3.24 = {
+        add_spouse = stacks2
+    }
+
+    2665.5.20 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+stacks2 = {
+    name = "Matilda" 
+    female = yes
+
+    rite = labourer
+    culture = goldfielder
+
+    sexuality = heterosexual
+
+    trait = arrogant
+    trait = cynical
+    trait = callous
+
+    diplomacy = 7
+    martial = 2
+    stewardship = 7
+    intrigue = 10
+    learning = 1
+    prowess = 9
+
+    trait = education_intrigue_1
+
+    2603.6.5 = {
+        birth = yes
+    }
+
+    2664.9.13 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+stacks3 = {
+    name = "Ngoc" 
+    female = yes
+
+    dynasty = stacks
+    rite = labourer
+    culture = goldfielder
+
+    father = stacks1
+    mother = stacks2
+
+    sexuality = bisexual
+
+    trait = craven
+    trait = deceitful
+    trait = stubborn
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 7
+    intrigue = 6
+    learning = 5
+    prowess = 3
+
+    trait = education_stewardship_3
+
+    2626.7.2 = {
+        birth = yes
+    }
+}
+
+stacks6 = {
+    name = "Cameron" 
+
+    dynasty = stacks
+    rite = labourer
+    culture = goldfielder
+
+    father = poe10
+    mother = stacks3
+
+    2662.5.6 = {
+        birth = yes
+    }
+}
+
+stacks8 = {
+    name = "Poppy" 
+    female = yes
+
+    rite = labourer
+    culture = goldfielder
+
+    father = poe10
+    mother = stacks3
+
+    2665.6.18 = {
+        birth = yes
+    }
+}
+
+poe1 = {
+    name = "Nam" 
+
+    rite = labourer
+    culture = goldfielder
+
+    sexuality = heterosexual
+
+    trait = fickle
+    trait = paranoid
+    trait = gluttonous
+
+    diplomacy = 5
+    martial = 3
+    stewardship = 6
+    intrigue = 6
+    learning = 6
+    prowess = 2
+
+    trait = education_stewardship_2
+
+    2591.8.14 = {
+        birth = yes
+    }
+
+    2619.3.14 = {
+        add_spouse = poe2
+    }
+
+    2661.2.15 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+poe2 = {
+    name = "Hazel" 
+    female = yes
+
+    dynasty = poe
+    rite = labourer
+    culture = goldfielder
+
+    sexuality = bisexual
+
+    trait = arrogant
+    trait = callous
+    trait = trusting
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 4
+    intrigue = 9
+    learning = 5
+    prowess = 7
+
+    trait = education_intrigue_3
+
+    2602.5.8 = {
+        birth = yes
+    }
+
+    2666.2.1 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+poe3 = {
+    name = "Jasper" 
+
+    dynasty = poe
+    rite = labourer
+    culture = goldfielder
+
+    father = poe1
+    mother = poe2
+
+    sexuality = homosexual
+
+    trait = temperate
+    trait = lazy
+    trait = deceitful
+
+    diplomacy = 6
+    martial = 5
+    stewardship = 6
+    intrigue = 5
+    learning = 10
+    prowess = 6
+
+    trait = education_learning_3
+
+    2621.2.3 = {
+        birth = yes
+    }
+
+    2639.3.16 = {
+        add_spouse = poe4
+    }
+}
+
+poe4 = {
+    name = "Nurul" 
+    female = yes
+
+    rite = labourer
+    culture = goldfielder
+
+    sexuality = heterosexual
+
+    trait = just
+    trait = lustful
+    trait = content
+
+    diplomacy = 5
+    martial = 3
+    stewardship = 7
+    intrigue = 7
+    learning = 6
+    prowess = 6
+
+    trait = education_stewardship_2
+
+    2622.7.8 = {
+        birth = yes
+    }
+
+    2649.4.3 = {
+        death = { death_reason = death_typhus }
+    }
+}
+
+poe5 = {
+    name = "Daniel" 
+
+    dynasty = poe
+    rite = labourer
+    culture = goldfielder
+
+    father = poe3
+    mother = poe4
+
+    sexuality = bisexual
+
+    trait = craven
+    trait = gregarious
+    trait = impatient
+
+    diplomacy = 8
+    martial = 4
+    stewardship = 6
+    intrigue = 8
+    learning = 8
+    prowess = 6
+
+    trait = education_diplomacy_3
+
+    2642.2.16 = {
+        birth = yes
+    }
+
+    2660.3.16 = {
+        add_spouse = poe6
+    }
+}
+
+poe6 = {
+    name = "Evie" 
+    female = yes
+
+    rite = labourer
+    culture = goldfielder
+
+    sexuality = bisexual
+
+    trait = deceitful
+    trait = arrogant
+    trait = wrathful
+
+    diplomacy = 7
+    martial = 5
+    stewardship = 3
+    intrigue = 5
+    learning = 10
+    prowess = 5
+
+    trait = education_learning_3
+
+    2643.1.26 = {
+        birth = yes
+    }
+}
+
+poe7 = {
+    name = "Aria" 
+    female = yes
+
+    rite = labourer
+    culture = goldfielder
+
+    father = poe3
+    mother = poe4
+
+    sexuality = heterosexual
+
+    trait = ambitious
+    trait = generous
+    trait = arrogant
+
+    diplomacy = 5
+    martial = 7
+    stewardship = 6
+    intrigue = 7
+    learning = 3
+    prowess = 3
+
+    trait = education_martial_2
+
+    2645.3.16 = {
+        birth = yes
+    }
+}
+
+poe8 = {
+    name = "Zara" 
+    female = yes
+
+    rite = labourer
+    culture = goldfielder
+
+    father = poe1
+    mother = poe2
+
+    sexuality = heterosexual
+
+    trait = fickle
+    trait = paranoid
+    trait = cynical
+
+    diplomacy = 6
+    martial = 5
+    stewardship = 1
+    intrigue = 5
+    learning = 4
+    prowess = 7
+
+    trait = education_diplomacy_4
+
+    2624.5.17 = {
+        birth = yes
+    }
+}
+
+poe9 = {
+    name = "Ivy" 
+    female = yes
+
+    rite = labourer
+    culture = goldfielder
+
+    father = poe1
+    mother = poe2
+
+    sexuality = bisexual
+
+    trait = chaste
+    trait = deceitful
+    trait = arrogant
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 8
+    intrigue = 3
+    learning = 5
+    prowess = 8
+
+    trait = education_stewardship_2
+
+    2626.3.23 = {
+        birth = yes
+    }
+}
+
+poe10 = {
+    name = "Elijah" 
+
+    dynasty = poe
+    rite = labourer
+    culture = goldfielder
+
+    father = poe1
+    mother = poe2
+
+    sexuality = bisexual
+
+    trait = greedy
+    trait = paranoid
+    trait = ambitious
+
+    diplomacy = 8
+    martial = 4
+    stewardship = 10
+    intrigue = 10
+    learning = 8
+    prowess = 6
+
+    trait = education_stewardship_3
+
+    2629.1.12 = {
+        birth = yes
+    }
+
+    2652.4.4 = {
+        add_spouse = stacks3
+    }
+}
+
+loddon1 = {
+    name = "Leah"
+	female = yes
+
+    rite = labourer
+    culture = goldfielder
+
+    2618.1.17 = {
+        birth = yes
+    }
+}
+
+loddon2 = {
+    name = "Mohammed" 
+
+    rite = labourer
+    culture = goldfielder
+
+    2605.10.1 = {
+        birth = yes
+    }
+}
+
+loddon3 = {
+    name = "Isla" 
+	female = yes
+
+    rite = labourer
+    culture = goldfielder
+
+    2635.10.7 = {
+        birth = yes
+    }
+}
+
+loddon4 = {
+    name = "Denise" 
+	female = yes
+
+    rite = labourer
+    culture = goldfielder
+
+    2640.1.7 = {
+        birth = yes
+    }
+}
+
+street1 = {
+    name = "Nam" 
+
+    dynasty = street
+    rite = drover
+    culture = oranan
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = fickle
+    trait = gluttonous
+
+    diplomacy = 23
+    martial = 17
+    stewardship = 20
+    intrigue = 18
+    learning = 20
+    prowess = 25
+
+    trait = education_diplomacy_4
+
+    2579.1.15 = {
+        birth = yes
+    }
+
+    2604.6.16 = {
+        add_spouse = street2
+    }
+
+    2646.12.20 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+street2 = {
+    name = "Zoe" 
+    female = yes
+
+    rite = drover
+    culture = oranan
+
+    sexuality = asexual
+
+    trait = zealous
+    trait = craven
+    trait = callous
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 7
+    intrigue = 3
+    learning = 6
+    prowess = 6
+
+    trait = education_stewardship_2
+
+    2587.11.14 = {
+        birth = yes
+    }
+
+    2642.5.12 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+street3 = {
+    name = "Jasper" 
+
+    dynasty = street
+    rite = drover
+    culture = oranan
+
+    father = street1
+    mother = street2
+
+    sexuality = heterosexual
+
+    trait = lazy
+    trait = paranoid
+    trait = humble
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 7
+    intrigue = 10
+    learning = 5
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2623.11.14 = {
+        birth = yes
+    }
+
+    2644.11.7 = {
+        add_spouse = street4
+    }
+}
+
+street4 = {
+    name = "Francesca" 
+    female = yes
+
+    rite = drover
+    culture = oranan
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = wrathful
+    trait = gluttonous
+
+    diplomacy = 5
+    martial = 3
+    stewardship = 5
+    intrigue = 5
+    learning = 5
+    prowess = 9
+
+    trait = education_diplomacy_4
+
+    2627.5.22 = {
+        birth = yes
+    }
+}
+
+street5 = {
+    name = "Amritpal" 
+
+    dynasty = street
+    rite = drover
+    culture = oranan
+
+    father = street3
+    mother = street4
+
+    sexuality = heterosexual
+
+    trait = lustful
+    trait = just
+    trait = generous
+
+    diplomacy = 7
+    martial = 5
+    stewardship = 7
+    intrigue = 4
+    learning = 4
+    prowess = 6
+
+    trait = education_diplomacy_1
+
+    2648.7.8 = {
+        birth = yes
+    }
+}
+
+rigby1 = {
+    name = "Jun" 
+
+    dynasty = rigby
+    rite = drover
+    culture = oranan
+
+    sexuality = bisexual
+
+    trait = brave
+    trait = deceitful
+    trait = compassionate
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 6
+    intrigue = 6
+    learning = 5
+    prowess = 6
+
+    trait = education_diplomacy_2
+
+    2593.5.19 = {
+        birth = yes
+    }
+
+    2622.4.21 = {
+        add_spouse = rigby2
+    }
+
+    2655.9.8 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+rigby2 = {
+    name = "Harlow" 
+    female = yes
+
+    rite = drover
+    culture = oranan
+
+    sexuality = asexual
+
+    trait = calm
+    trait = vengeful
+    trait = shy
+
+    diplomacy = 4
+    martial = 6
+    stewardship = 5
+    intrigue = 7
+    learning = 6
+    prowess = 4
+
+    trait = education_intrigue_4
+
+    2605.9.18 = {
+        birth = yes
+    }
+}
+
+rigby3 = {
+    name = "Eli" 
+
+    dynasty = rigby
+    rite = drover
+    culture = oranan
+
+    father = rigby1
+    mother = rigby2
+
+    sexuality = heterosexual
+
+    trait = wrathful
+    trait = gluttonous
+    trait = gregarious
+
+    diplomacy = 6
+    martial = 8
+    stewardship = 2
+    intrigue = 4
+    learning = 3
+    prowess = 4
+
+    trait = education_martial_2
+
+    2633.1.19 = {
+        birth = yes
+    }
+
+    2660.10.23 = {
+        add_spouse = rigby4
+    }
+}
+
+rigby4 = {
+    name = "Mariam" 
+    female = yes
+
+    rite = drover
+    culture = oranan
+
+    sexuality = homosexual
+
+    trait = deceitful
+    trait = trusting
+    trait = calm
+
+    diplomacy = 4
+    martial = 7
+    stewardship = 6
+    intrigue = 5
+    learning = 4
+    prowess = 7
+
+    trait = education_martial_4
+
+    2643.2.17 = {
+        birth = yes
+    }
+}
+
+rigby5 = {
+    name = "Rafael" 
+
+    dynasty = rigby
+    rite = drover
+    culture = oranan
+
+    father = rigby3
+    mother = rigby4
+
+    2662.11.14 = {
+        birth = yes
+    }
+}
+
+
+rigby7 = {
+    name = "Fang" 
+    female = yes
+
+    rite = drover
+    culture = oranan
+
+    father = rigby3
+    mother = rigby4
+
+    2664.5.13 = {
+        birth = yes
+    }
+}
+
+ezard1 = {
+    name = "David" 
+
+    dynasty = ezard
+    rite = battler
+    culture = yarra
+
+    sexuality = homosexual
+
+    trait = cynical
+    trait = ambitious
+    trait = forgiving
+
+    diplomacy = 5
+    martial = 4
+    stewardship = 6
+    intrigue = 7
+    learning = 4
+    prowess = 3
+
+    trait = education_intrigue_3
+
+    2580.5.14 = {
+        birth = yes
+    }
+
+    2616.6.25 = {
+        add_spouse = ezard2
+    }
+
+    2646.1.5 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+ezard2 = {
+    name = "Elizabeth" 
+    female = yes
+
+    rite = battler
+    culture = yarra
+
+    sexuality = heterosexual
+
+    trait = content
+    trait = shy
+    trait = sadistic
+
+    diplomacy = 7
+    martial = 5
+    stewardship = 6
+    intrigue = 6
+    learning = 7
+    prowess = 2
+
+    trait = education_diplomacy_3
+
+    2599.12.24 = {
+        birth = yes
+    }
+
+    2659.12.1 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+ezard3 = {
+    name = "Eddie" 
+
+    dynasty = ezard
+    rite = battler
+    culture = yarra
+
+    father = ezard1
+    mother = ezard2
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = gluttonous
+    trait = forgiving
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 7
+    intrigue = 6
+    learning = 4
+    prowess = 5
+
+    trait = education_diplomacy_1
+
+    2622.5.11 = {
+        birth = yes
+    }
+
+    2623.2.6 = {
+        give_nickname = nick_the_affable
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+
+    2658.5.3 = {
+        add_spouse = sunbury5
+    }
+}
+
+ezard5 = {
+    name = "Aisha" 
+    female = yes
+
+    rite = battler
+    culture = yarra
+
+    father = ezard3
+    mother = sunbury5
+
+    2661.5.8 = {
+        birth = yes
+    }
+}
+
+ezard6 = {
+    name = "Yusuf" 
+
+    dynasty = ezard
+    rite = battler
+    culture = yarra
+
+    father = ezard3
+    mother = sunbury5
+
+    2665.10.8 = {
+        birth = yes
+    }
+}
+
+ezard8 = {
+    name = "Andrew" 
+
+    dynasty = ezard
+    rite = battler
+    culture = yarra
+
+    father = ezard1
+    mother = ezard2
+
+    sexuality = bisexual
+
+    trait = craven
+    trait = gregarious
+    trait = impatient
+
+    diplomacy = 8
+    martial = 4
+    stewardship = 6
+    intrigue = 8
+    learning = 8
+    prowess = 6
+
+    trait = education_diplomacy_3
+
+    2624.7.15 = {
+        birth = yes
+    }
+
+    2650.4.9 = {
+        add_spouse = ezard9
+    }
+}
+
+ezard9 = {
+    name = "Hong" 
+    female = yes
+
+    rite = battler
+    culture = yarra
+
+    sexuality = bisexual
+
+    trait = deceitful
+    trait = arrogant
+    trait = wrathful
+
+    diplomacy = 7
+    martial = 5
+    stewardship = 3
+    intrigue = 5
+    learning = 10
+    prowess = 5
+
+    trait = education_learning_3
+
+    2633.12.7 = {
+        birth = yes
+    }
+}
+
+ezard10 = {
+    name = "Olivia" 
+    female = yes
+
+    rite = battler
+    culture = yarra
+
+    father = ezard8
+    mother = ezard9
+
+    2653.10.18 = {
+        birth = yes
+    }
+}
+
+ezard11 = {
+    name = "Evie" 
+    female = yes
+
+    rite = battler
+    culture = yarra
+
+    father = ezard8
+    mother = ezard9
+
+    2654.6.8 = {
+        birth = yes
+    }
+}
+
+ezard12 = {
+    name = "Anna" 
+    female = yes
+
+    rite = battler
+    culture = yarra
+
+    father = ezard8
+    mother = ezard9
+
+    2659.12.12 = {
+        birth = yes
+    }
+}
+
+ezard13 = {
+    name = "Benjamin" 
+
+    dynasty = ezard
+    rite = battler
+    culture = yarra
+
+    father = ezard8
+    mother = ezard9
+
+    2663.8.6 = {
+        birth = yes
+    }
+}
+
+ezard15 = {
+    name = "Amritpal" 
+
+    dynasty = ezard
+    rite = battler
+    culture = yarra
+
+    father = ezard8
+    mother = ezard9
+
+    2665.7.11 = {
+        birth = yes
+    }
+}
+
+
+ezard17 = {
+    name = "Navjot" 
+
+    dynasty = ezard
+    rite = battler
+    culture = yarra
+
+    father = ezard1
+    mother = ezard2
+
+    sexuality = homosexual
+
+    trait = wrathful
+    trait = just
+    trait = impatient
+
+    diplomacy = 6
+    martial = 3
+    stewardship = 6
+    intrigue = 6
+    learning = 3
+    prowess = 6
+
+    trait = education_diplomacy_2
+
+    2626.12.15 = {
+        birth = yes
+    }
+
+    2649.11.7 = {
+        add_matrilineal_spouse = cheese8
+    }
+
+    2661.12.4 = {
+        death = { death_reason = death_cancer }
+    }
+}
+
+ezard19 = {
+    name = "Navjot" 
+
+    dynasty = ezard
+    rite = battler
+    culture = yarra
+
+    father = ezard17
+    mother = cheese8
+
+    2651.9.26 = {
+        birth = yes
+    }
+}
+
+ezard21 = {
+    name = "Beau" 
+
+    dynasty = ezard
+    rite = battler
+    culture = yarra
+
+    father = ezard17
+    mother = cheese8
+
+    2653.11.4 = {
+        birth = yes
+    }
+}
+
+
+ezard23 = {
+    name = "Trang" 
+    female = yes
+
+    rite = battler
+    culture = yarra
+
+    father = ezard17
+    mother = cheese8
+
+    2655.12.8 = {
+        birth = yes
+    }
+}
+
+ezard24 = {
+    name = "Sofia" 
+    female = yes
+
+    rite = battler
+    culture = yarra
+
+    father = ezard1
+    mother = ezard2
+
+    sexuality = bisexual
+
+    trait = calm
+    trait = lustful
+    trait = craven
+
+    diplomacy = 6
+    martial = 9
+    stewardship = 5
+    intrigue = 5
+    learning = 8
+    prowess = 6
+
+    trait = education_martial_2
+
+    2631.12.20 = {
+        birth = yes
+    }
+}
+lang1 = {
+    name = "Ali" 
+
+    dynasty = lang
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = fickle
+    trait = gluttonous
+
+    diplomacy = 15
+    martial = 20
+    stewardship = 24
+    intrigue = 9
+    learning = 15
+    prowess = 20
+
+    trait = education_stewardship_4
+
+    2553.4.16 = {
+        birth = yes
+    }
+
+    2573.12.9 = {
+        add_spouse = lang2
+    }
+
+    2617.12.27 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+lang2 = {
+    name = "Salma" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = asexual
+
+    trait = zealous
+    trait = craven
+    trait = callous
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 7
+    intrigue = 3
+    learning = 6
+    prowess = 6
+
+    trait = education_stewardship_2
+
+    2556.9.9 = {
+        birth = yes
+    }
+
+    2616.1.26 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+lang3 = {
+    name = "Archie" 
+
+    dynasty = lang
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang1
+    mother = lang2
+
+    sexuality = heterosexual
+
+    trait = lazy
+    trait = paranoid
+    trait = humble
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 7
+    intrigue = 10
+    learning = 5
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2576.9.4 = {
+        birth = yes
+    }
+
+    2577.1.23 = {
+        give_nickname = nick_the_dull
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+
+    2610.9.9 = {
+        add_spouse = lang4
+    }
+
+    2642.4.11 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+lang4 = {
+    name = "Ling" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = wrathful
+    trait = gluttonous
+
+    diplomacy = 5
+    martial = 3
+    stewardship = 5
+    intrigue = 5
+    learning = 5
+    prowess = 9
+
+    trait = education_diplomacy_4
+
+    2593.11.12 = {
+        birth = yes
+    }
+
+    2661.5.23 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+lang5 = {
+    name = "Elsie" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang3
+    mother = lang4
+
+    sexuality = heterosexual
+
+    trait = lustful
+    trait = just
+    trait = generous
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 5
+    intrigue = 7
+    learning = 4
+    prowess = 4
+
+    trait = education_martial_3
+
+    2620.3.7 = {
+        birth = yes
+    }
+}
+
+lang6 = {
+    name = "Jesse" 
+
+    dynasty = lang
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = lang3
+    mother = lang4
+
+    sexuality = bisexual
+
+    trait = lazy
+    trait = gluttonous
+    trait = vengeful
+
+    diplomacy = 9
+    martial = 7
+    stewardship = 7
+    intrigue = 6
+    learning = 3
+    prowess = 6
+
+    trait = education_diplomacy_3
+
+    2625.1.4 = {
+        birth = yes
+    }
+
+    2643.2.24 = {
+        add_spouse = lang7
+    }
+}
+
+lang7 = {
+    name = "Freya" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = deceitful
+    trait = compassionate
+    trait = greedy
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 6
+    intrigue = 6
+    learning = 5
+    prowess = 6
+
+    trait = education_diplomacy_2
+
+    2626.7.20 = {
+        birth = yes
+    }
+}
+
+lang8 = {
+    name = "Feng" 
+
+    dynasty = lang
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = lang6
+    mother = lang7
+
+    sexuality = asexual
+
+    trait = calm
+    trait = vengeful
+    trait = shy
+
+    diplomacy = 6
+    martial = 5
+    stewardship = 7
+    intrigue = 6
+    learning = 4
+    prowess = 9
+
+    trait = education_stewardship_3
+
+    2648.8.9 = {
+        birth = yes
+    }
+
+    2666.2.16 = {
+        add_spouse = lang9
+    }
+}
+
+lang9 = {
+    name = "Nellie" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = gluttonous
+    trait = gregarious
+    trait = humble
+
+    diplomacy = 8
+    martial = 2
+    stewardship = 4
+    intrigue = 3
+    learning = 4
+    prowess = 5
+
+    trait = education_diplomacy_2
+
+    2648.6.4 = {
+        birth = yes
+    }
+}
+
+lang10 = {
+    name = "Emilia" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang1
+    mother = lang2
+
+    sexuality = homosexual
+
+    trait = deceitful
+    trait = trusting
+    trait = calm
+
+    diplomacy = 4
+    martial = 7
+    stewardship = 6
+    intrigue = 5
+    learning = 4
+    prowess = 7
+
+    trait = education_martial_4
+
+    2579.9.25 = {
+        birth = yes
+    }
+
+    2648.8.12 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+lang11 = {
+    name = "Jian" 
+
+    dynasty = lang
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang1
+    mother = lang2
+
+    sexuality = heterosexual
+
+    trait = gregarious
+    trait = ambitious
+    trait = stubborn
+
+    diplomacy = 6
+    martial = 4
+    stewardship = 9
+    intrigue = 3
+    learning = 6
+    prowess = 5
+
+    trait = education_stewardship_4
+
+    2581.2.26 = {
+        birth = yes
+    }
+
+    2605.6.17 = {
+        add_spouse = lang12
+    }
+
+    2651.5.7 = {
+        death = { death_reason = death_leper }
+    }
+}
+
+lang12 = {
+    name = "Juan" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = homosexual
+
+    trait = diligent
+    trait = wrathful
+    trait = craven
+
+    diplomacy = 5
+    martial = 8
+    stewardship = 5
+    intrigue = 5
+    learning = 6
+    prowess = 5
+
+    trait = education_martial_2
+
+    2588.6.20 = {
+        birth = yes
+    }
+
+    2654.4.8 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+lang13 = {
+    name = "Fatimah" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang11
+    mother = lang12
+
+    sexuality = heterosexual
+
+    trait = zealous
+    trait = humble
+    trait = temperate
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 6
+    intrigue = 3
+    learning = 7
+    prowess = 6
+
+    trait = education_diplomacy_4
+
+    2608.6.19 = {
+        birth = yes
+    }
+
+    2663.4.13 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+lang14 = {
+    name = "Poppy" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang11
+    mother = lang12
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = lustful
+    trait = gregarious
+
+    diplomacy = 4
+    martial = 11
+    stewardship = 4
+    intrigue = 2
+    learning = 5
+    prowess = 6
+
+    trait = education_martial_4
+
+    2611.11.27 = {
+        birth = yes
+    }
+}
+
+lang15 = {
+    name = "Ahmad" 
+
+    dynasty = lang
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang11
+    mother = lang12
+
+    sexuality = bisexual
+
+    trait = trusting
+    trait = arbitrary
+    trait = impatient
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 6
+    intrigue = 7
+    learning = 4
+    prowess = 6
+
+    trait = education_intrigue_3
+
+    2612.12.9 = {
+        birth = yes
+    }
+
+    2641.9.3 = {
+        add_spouse = lang16
+    }
+}
+
+lang16 = {
+    name = "Jie" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = shy
+    trait = ambitious
+    trait = arrogant
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 8
+    intrigue = 5
+    learning = 5
+    prowess = 5
+
+    trait = education_stewardship_2
+
+    2624.10.28 = {
+        birth = yes
+    }
+}
+
+lang17 = {
+    name = "Gurpreet" 
+
+    dynasty = lang
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang15
+    mother = lang16
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = zealous
+    trait = gregarious
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 7
+    intrigue = 8
+    learning = 4
+    prowess = 8
+
+    trait = education_intrigue_2
+
+    2644.10.7 = {
+        birth = yes
+    }
+
+    2664.2.21 = {
+        add_spouse = lang18
+    }
+}
+
+lang18 = {
+    name = "Georgia" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = bisexual
+
+    trait = vengeful
+    trait = gregarious
+    trait = chaste
+
+    diplomacy = 4
+    martial = 4
+    stewardship = 3
+    intrigue = 7
+    learning = 6
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2647.9.6 = {
+        birth = yes
+    }
+}
+
+lang19 = {
+    name = "Madeline" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang15
+    mother = lang16
+
+    sexuality = bisexual
+
+    trait = vengeful
+    trait = cynical
+    trait = temperate
+
+    diplomacy = 3
+    martial = 7
+    stewardship = 7
+    intrigue = 2
+    learning = 6
+    prowess = 6
+
+    trait = education_martial_2
+
+    2645.11.21 = {
+        birth = yes
+    }
+}
+
+lang20 = {
+    name = "Harpreet" 
+
+    dynasty = lang
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang15
+    mother = lang16
+
+    2649.11.27 = {
+        birth = yes
+    }
+}
+
+lang22 = {
+    name = "Archie" 
+
+    dynasty = lang
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang15
+    mother = lang16
+
+    2651.9.7 = {
+        birth = yes
+    }
+}
+
+lang24 = {
+    name = "Koby" 
+
+    dynasty = lang
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang15
+    mother = lang16
+
+    2655.7.10 = {
+        birth = yes
+    }
+}
+
+lang26 = {
+    name = "Jesse" 
+
+    dynasty = lang
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang11
+    mother = lang12
+
+    sexuality = bisexual
+
+    trait = lazy
+    trait = content
+    trait = forgiving
+
+    diplomacy = 16
+    martial = 13
+    stewardship = 16
+    intrigue = 18
+    learning = 13
+    prowess = 24
+
+    trait = education_intrigue_4
+
+    2614.10.23 = {
+        birth = yes
+    }
+
+    2647.4.18 = {
+        add_spouse = lang27
+    }
+}
+
+lang27 = {
+    name = "Emily" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = stubborn
+    trait = patient
+
+    diplomacy = 5
+    martial = 8
+    stewardship = 4
+    intrigue = 6
+    learning = 9
+    prowess = 5
+
+    trait = education_learning_4
+
+    2630.6.28 = {
+        birth = yes
+    }
+}
+
+lang28 = {
+    name = "Clara" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang26
+    mother = lang27
+
+    2654.11.4 = {
+        birth = yes
+    }
+}
+
+lang29 = {
+    name = "Michael" 
+
+    dynasty = lang
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang26
+    mother = lang27
+
+    2660.6.4 = {
+        birth = yes
+    }
+}
+
+lang31 = {
+    name = "Tao" 
+
+    dynasty = lang
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang26
+    mother = lang27
+
+    2664.11.7 = {
+        birth = yes
+    }
+}
+
+lang33 = {
+    name = "Elijah" 
+
+    dynasty = lang
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang26
+    mother = lang27
+
+    2665.12.9 = {
+        birth = yes
+    }
+}
+
+lang35 = {
+    name = "Alice" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang1
+    mother = lang2
+
+    sexuality = heterosexual
+
+    trait = deceitful
+    trait = fickle
+    trait = trusting
+
+    diplomacy = 5
+    martial = 5
+    stewardship = 6
+    intrigue = 8
+    learning = 6
+    prowess = 7
+
+    trait = education_intrigue_3
+
+    2583.8.23 = {
+        birth = yes
+    }
+
+    2653.10.9 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+lang36 = {
+    name = "Harper" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = lang1
+    mother = lang2
+
+    sexuality = heterosexual
+
+    trait = honest
+    trait = ambitious
+    trait = humble
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 9
+    intrigue = 5
+    learning = 7
+    prowess = 8
+
+    trait = education_stewardship_2
+
+    2586.11.14 = {
+        birth = yes
+    }
+
+    2651.6.1 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+parker1 = {
+    name = "Hugo" 
+
+    dynasty = parker
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = fickle
+    trait = sadistic
+    trait = temperate
+
+    diplomacy = 7
+    martial = 5
+    stewardship = 6
+    intrigue = 8
+    learning = 8
+    prowess = 3
+
+    trait = education_intrigue_3
+
+    2581.12.26 = {
+        birth = yes
+    }
+
+    2612.8.13 = {
+        add_spouse = parker2
+    }
+
+    2645.7.22 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+parker2 = {
+    name = "Hala" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = homosexual
+
+    trait = shy
+    trait = generous
+    trait = callous
+
+    diplomacy = 10
+    martial = 6
+    stewardship = 6
+    intrigue = 7
+    learning = 3
+    prowess = 4
+
+    trait = education_diplomacy_2
+
+    2595.1.6 = {
+        birth = yes
+    }
+
+    2628.2.6 = {
+        death = { death_reason = death_consumption }
+    }
+}
+
+parker3 = {
+    name = "Louis" 
+
+    dynasty = parker
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = parker1
+    mother = parker2
+
+    sexuality = heterosexual
+
+    trait = deceitful
+    trait = gluttonous
+    trait = craven
+
+    diplomacy = 3
+    martial = 5
+    stewardship = 7
+    intrigue = 6
+    learning = 6
+    prowess = 5
+
+    trait = education_stewardship_4
+
+    2628.10.3 = {
+        birth = yes
+    }
+
+    2645.6.8 = {
+        add_spouse = parker4
+    }
+
+    2655.2.20 = {
+        death = { death_reason = death_consumption }
+    }
+}
+
+parker4 = {
+    name = "Emily" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = impatient
+    trait = lustful
+    trait = calm
+
+    diplomacy = 5
+    martial = 7
+    stewardship = 9
+    intrigue = 5
+    learning = 7
+    prowess = 8
+
+    trait = education_stewardship_1
+
+    2628.5.10 = {
+        birth = yes
+    }
+}
+
+parker5 = {
+    name = "Ali" 
+
+    dynasty = parker
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = parker3
+    mother = parker4
+
+    sexuality = heterosexual
+
+    trait = arrogant
+    trait = cynical
+    trait = callous
+
+    diplomacy = 2
+    martial = 7
+    stewardship = 10
+    intrigue = 1
+    learning = 9
+    prowess = 3
+
+    trait = education_stewardship_2
+
+    2647.4.5 = {
+        birth = yes
+    }
+}
+
+parker7 = {
+    name = "Marco" 
+
+    dynasty = parker
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = parker3
+    mother = parker4
+
+    sexuality = heterosexual
+
+    trait = just
+    trait = trusting
+    trait = generous
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 7
+    intrigue = 4
+    learning = 7
+    prowess = 3
+
+    trait = education_diplomacy_2
+
+    2648.7.26 = {
+        birth = yes
+    }
+}
+
+parker9 = {
+    name = "Oscar" 
+
+    dynasty = parker
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = parker3
+    mother = parker4
+
+    sexuality = bisexual
+
+    trait = ambitious
+    trait = forgiving
+    trait = deceitful
+
+    diplomacy = 4
+    martial = 6
+    stewardship = 7
+    intrigue = 4
+    learning = 3
+    prowess = 7
+
+    trait = education_stewardship_4
+
+    2649.11.18 = {
+        birth = yes
+    }
+
+    2666.3.10 = {
+        add_spouse = parker10
+    }
+}
+
+parker10 = {
+    name = "Sofia" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = shy
+    trait = sadistic
+    trait = temperate
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 6
+    intrigue = 7
+    learning = 2
+    prowess = 7
+
+    trait = education_intrigue_4
+
+    2649.1.9 = {
+        birth = yes
+    }
+}
+
+parker11 = {
+    name = "Millie" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = parker3
+    mother = parker4
+
+    2651.2.12 = {
+        birth = yes
+    }
+}
+
+parker12 = {
+    name = "Hala" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = parker3
+    mother = parker4
+
+
+    2652.10.7 = {
+        birth = yes
+    }
+}
+
+of_oolambeyan1 = {
+    name = "Alijah" 
+
+    dynasty = of_oolambeyan
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = asexual
+
+    trait = brave
+    trait = just
+    trait = arrogant
+
+    diplomacy = 2
+    martial = 7
+    stewardship = 5
+    intrigue = 10
+    learning = 5
+    prowess = 5
+
+    trait = education_intrigue_2
+
+    2608.9.8 = {
+        birth = yes
+    }
+
+    2624.8.13 = {
+        add_spouse = of_oolambeyan2
+    }
+
+    2664.6.18 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+of_oolambeyan2 = {
+    name = "Aria" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = patient
+    trait = lazy
+    trait = humble
+
+    diplomacy = 6
+    martial = 11
+    stewardship = 9
+    intrigue = 5
+    learning = 8
+    prowess = 7
+
+    trait = education_martial_3
+
+    2607.5.15 = {
+        birth = yes
+    }
+}
+
+of_oolambeyan3 = {
+    name = "Edward" 
+
+    dynasty = of_oolambeyan
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = of_oolambeyan1
+    mother = of_oolambeyan2
+
+    sexuality = heterosexual
+
+    trait = chaste
+    trait = callous
+    trait = content
+
+    diplomacy = 7
+    martial = 4
+    stewardship = 7
+    intrigue = 7
+    learning = 8
+    prowess = 6
+
+    trait = education_learning_1
+
+    2625.3.19 = {
+        birth = yes
+    }
+
+    2648.10.24 = {
+        add_spouse = of_oolambeyan4
+    }
+}
+
+of_oolambeyan4 = {
+    name = "Laila" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = chaste
+    trait = stubborn
+
+    diplomacy = 11
+    martial = 7
+    stewardship = 5
+    intrigue = 6
+    learning = 6
+    prowess = 3
+
+    trait = education_diplomacy_3
+
+    2631.3.1 = {
+        birth = yes
+    }
+}
+
+of_oolambeyan5 = {
+    name = "Stella" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = of_oolambeyan3
+    mother = of_oolambeyan4
+
+    2650.10.4 = {
+        birth = yes
+    }
+}
+
+of_oolambeyan6 = {
+    name = "Daniel" 
+
+    dynasty = of_oolambeyan
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = of_oolambeyan3
+    mother = of_oolambeyan4
+
+    2654.8.6 = {
+        birth = yes
+    }
+}
+
+of_oolambeyan7 = {
+    name = "Olive" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = of_oolambeyan3
+    mother = of_oolambeyan4
+
+
+    2659.2.20 = {
+        birth = yes
+    }
+}
+
+of_oolambeyan8 = {
+    name = "Maria" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = of_oolambeyan1
+    mother = of_oolambeyan2
+
+    sexuality = heterosexual
+
+    trait = impatient
+    trait = chaste
+    trait = stubborn
+
+    diplomacy = 1
+    martial = 8
+    stewardship = 9
+    intrigue = 5
+    learning = 5
+    prowess = 9
+
+    trait = education_stewardship_2
+
+    2638.10.11 = {
+        birth = yes
+    }
+}
+
+of_oolambeyan9 = {
+    name = "Fatima" 
+    female = yes
+
+    rite = roadtrain
+    culture = murrumbidgeean
+
+    father = of_oolambeyan1
+    mother = of_oolambeyan2
+
+    sexuality = heterosexual
+
+    trait = sadistic
+    trait = humble
+    trait = honest
+
+    diplomacy = 4
+    martial = 8
+    stewardship = 2
+    intrigue = 8
+    learning = 7
+    prowess = 5
+
+    trait = education_martial_4
+
+    2641.9.16 = {
+        birth = yes
+    }
+}
+
+of_yanco1 = {
+    name = "Lincoln" 
+
+    dynasty = of_yanco
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = homosexual
+
+    trait = vengeful
+    trait = diligent
+    trait = arrogant
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 7
+    intrigue = 3
+    learning = 4
+    prowess = 4
+
+    trait = education_martial_1
+
+    2608.7.16 = {
+        birth = yes
+    }
+
+    2632.5.3 = {
+        add_spouse = of_yanco2
+    }
+}
+
+of_yanco2 = {
+    name = "Elsie" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = cynical
+    trait = gregarious
+
+    diplomacy = 5
+    martial = 8
+    stewardship = 3
+    intrigue = 4
+    learning = 10
+    prowess = 8
+
+    trait = education_learning_4
+
+    2615.5.22 = {
+        birth = yes
+    }
+}
+
+of_yanco3 = {
+    name = "Louis" 
+
+    dynasty = of_yanco
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = of_yanco1
+    mother = of_yanco2
+
+    sexuality = homosexual
+
+    trait = arrogant
+    trait = callous
+    trait = generous
+
+    diplomacy = 8
+    martial = 4
+    stewardship = 5
+    intrigue = 7
+    learning = 5
+    prowess = 6
+
+    trait = education_diplomacy_4
+
+    2635.11.13 = {
+        birth = yes
+    }
+
+    2654.11.20 = {
+        add_spouse = of_yanco4
+    }
+}
+
+of_yanco4 = {
+    name = "Navdeep" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = bisexual
+
+    trait = generous
+    trait = temperate
+    trait = humble
+
+    diplomacy = 6
+    martial = 3
+    stewardship = 2
+    intrigue = 5
+    learning = 6
+    prowess = 5
+
+    trait = education_diplomacy_3
+
+    2637.2.16 = {
+        birth = yes
+    }
+}
+
+of_yanco5 = {
+    name = "Aisha" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = of_yanco3
+    mother = of_yanco4
+
+    2658.6.11 = {
+        birth = yes
+    }
+}
+
+of_yanco6 = {
+    name = "Hui" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = of_yanco1
+    mother = of_yanco2
+
+    sexuality = bisexual
+
+    trait = shy
+    trait = zealous
+    trait = humble
+
+    diplomacy = 6
+    martial = 8
+    stewardship = 7
+    intrigue = 8
+    learning = 4
+    prowess = 7
+
+    trait = education_martial_3
+
+    2642.2.11 = {
+        birth = yes
+    }
+}
+
+of_yanco7 = {
+    name = "Nicholas" 
+
+    dynasty = of_yanco
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = of_yanco3
+    mother = of_yanco4
+
+    2664.11.21 = {
+        birth = yes
+    }
+}
+
+of_yanco9 = {
+    name = "Lucas" 
+
+    dynasty = of_yanco
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = of_yanco1
+    mother = of_yanco2
+
+    sexuality = heterosexual
+
+    trait = craven
+    trait = cynical
+    trait = sadistic
+
+    diplomacy = 6
+    martial = 5
+    stewardship = 4
+    intrigue = 4
+    learning = 4
+    prowess = 7
+
+    trait = education_diplomacy_3
+
+    2646.2.14 = {
+        birth = yes
+    }
+}
+
+bay1 = {
+    name = "Oliver" 
+
+    dynasty = bay
+    rite = kellyan
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = gluttonous
+    trait = arrogant
+    trait = forgiving
+
+    diplomacy = 5
+    martial = 5
+    stewardship = 4
+    intrigue = 7
+    learning = 8
+    prowess = 4
+
+    trait = education_learning_4
+
+    2601.2.28 = {
+        birth = yes
+    }
+
+    2628.10.24 = {
+        add_spouse = bay2
+    }
+
+    2638.2.6 = {
+        death = { death_reason = death_gout_ridden }
+    }
+}
+
+bay2 = {
+    name = "Lottie" 
+    female = yes
+
+    rite = kellyan
+    culture = murrumbidgeean
+
+    sexuality = bisexual
+
+    trait = stubborn
+    trait = honest
+    trait = trusting
+
+    diplomacy = 4
+    martial = 8
+    stewardship = 6
+    intrigue = 6
+    learning = 3
+    prowess = 3
+
+    trait = education_martial_4
+
+    2611.12.9 = {
+        birth = yes
+    }
+}
+
+bay3 = {
+    name = "Theodore" 
+
+    dynasty = bay
+    rite = kellyan
+    culture = murrumbidgeean
+
+    father = bay1
+    mother = bay2
+
+    sexuality = asexual
+
+    trait = chaste
+    trait = vengeful
+    trait = shy
+	
+	trait = peasant_leader
+
+    diplomacy = 4
+    martial = 8
+    stewardship = 7
+    intrigue = 5
+    learning = 3
+    prowess = 9
+
+    trait = education_martial_3
+
+    2628.5.6 = {
+        birth = yes
+    }
+
+    2659.6.24 = {
+        add_spouse = bay4
+    }
+}
+
+bay4 = {
+    name = "Aisyah" 
+    female = yes
+
+    rite = kellyan
+    culture = murrumbidgeean
+
+    sexuality = asexual
+
+    trait = ambitious
+    trait = cynical
+    trait = greedy
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 7
+    intrigue = 8
+    learning = 5
+    prowess = 5
+
+    trait = education_intrigue_4
+
+    2642.12.9 = {
+        birth = yes
+    }
+}
+
+bay5 = {
+    name = "Simran" 
+
+    dynasty = bay
+    rite = kellyan
+    culture = murrumbidgeean
+
+    father = bay1
+    mother = bay2
+
+    sexuality = heterosexual
+
+    trait = content
+    trait = callous
+    trait = lazy
+
+    diplomacy = 13
+    martial = 14
+    stewardship = 20
+    intrigue = 22
+    learning = 27
+    prowess = 14
+
+    trait = education_learning_4
+
+    2630.8.5 = {
+        birth = yes
+    }
+
+    2654.3.7 = {
+        add_spouse = bay6
+    }
+}
+
+bay6 = {
+    name = "Maria" 
+    female = yes
+
+    rite = kellyan
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = sadistic
+    trait = content
+    trait = just
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 5
+    intrigue = 7
+    learning = 7
+    prowess = 5
+
+    trait = education_diplomacy_2
+
+    2637.9.21 = {
+        birth = yes
+    }
+}
+
+bay7 = {
+    name = "Henry" 
+
+    dynasty = bay
+    rite = kellyan
+    culture = murrumbidgeean
+
+    father = bay3
+    mother = bay4
+
+    2661.9.11 = {
+        birth = yes
+    }
+}
+
+bay8 = {
+    name = "Fang" 
+    female = yes
+
+    rite = kellyan
+    culture = murrumbidgeean
+
+    father = bay3
+    mother = bay4
+
+    2666.5.12 = {
+        birth = yes
+    }
+}
+
+bay9 = {
+    name = "Sadie" 
+    female = yes
+
+    rite = kellyan
+    culture = murrumbidgeean
+
+    father = bay3
+    mother = bay4
+
+    2663.1.4 = {
+        birth = yes
+    }
+}
+
+harver1 = {
+    name = "Jackson" 
+
+    rite = battler
+    culture = yarra
+
+    sexuality = heterosexual
+
+    trait = arrogant
+    trait = wrathful
+    trait = arbitrary
+
+    diplomacy = 3
+    martial = 7
+    stewardship = 6
+    intrigue = 6
+    learning = 8
+    prowess = 9
+
+    trait = education_learning_2
+
+    2601.1.9 = {
+        birth = yes
+    }
+
+    2618.4.3 = {
+        add_spouse = harver2
+    }
+
+    2657.10.15 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+harver2 = {
+    name = "Aisyah" 
+    female = yes
+
+    dynasty = harver
+    rite = battler
+    culture = yarra
+
+    sexuality = bisexual
+
+    trait = stubborn
+    trait = paranoid
+    trait = gluttonous
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 5
+    intrigue = 6
+    learning = 6
+    prowess = 6
+
+    trait = education_martial_3
+
+    2601.9.25 = {
+        birth = yes
+    }
+}
+
+harver3 = {
+    name = "Nor" 
+    female = yes
+
+    rite = battler
+    culture = yarra
+
+    father = harver1
+    mother = harver2
+
+    sexuality = bisexual
+
+    trait = lazy
+    trait = lustful
+    trait = content
+
+    diplomacy = 6
+    martial = 10
+    stewardship = 5
+    intrigue = 5
+    learning = 7
+    prowess = 5
+
+    trait = education_martial_3
+
+    2623.5.7 = {
+        birth = yes
+    }
+}
+
+harver4 = {
+    name = "Hazel" 
+    female = yes
+
+    rite = battler
+    culture = yarra
+
+    father = harver1
+    mother = harver2
+
+    sexuality = heterosexual
+
+    trait = arbitrary
+    trait = sadistic
+    trait = vengeful
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 7
+    intrigue = 5
+    learning = 8
+    prowess = 8
+
+    trait = education_learning_3
+
+    2626.4.24 = {
+        birth = yes
+    }
+}
+
+harver5 = {
+    name = "Penelope" 
+    female = yes
+
+    rite = battler
+    culture = yarra
+
+    father = harver1
+    mother = harver2
+
+    sexuality = heterosexual
+
+    trait = sadistic
+    trait = brave
+    trait = stubborn
+
+    diplomacy = 7
+    martial = 5
+    stewardship = 5
+    intrigue = 4
+    learning = 5
+    prowess = 6
+
+    trait = education_diplomacy_4
+
+    2629.1.21 = {
+        birth = yes
+    }
+}
+
+harver6 = {
+    name = "Poppy" 
+    female = yes
+
+    rite = battler
+    culture = yarra
+
+    father = harver1
+    mother = harver2
+
+    sexuality = heterosexual
+
+    trait = just
+    trait = patient
+    trait = gluttonous
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 4
+    intrigue = 9
+    learning = 5
+    prowess = 3
+
+    trait = education_intrigue_2
+
+    2630.7.10 = {
+        birth = yes
+    }
+}
+
+harver7 = {
+    name = "Koby" 
+
+    dynasty = harver
+    rite = battler
+    culture = yarra
+
+    father = harver1
+    mother = harver2
+
+    sexuality = heterosexual
+
+    trait = greedy
+    trait = compassionate
+    trait = gregarious
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 7
+    intrigue = 4
+    learning = 4
+    prowess = 7
+
+    trait = education_martial_4
+
+    2631.3.28 = {
+        birth = yes
+    }
+
+    2662.1.4 = {
+        add_spouse = harver8
+    }
+}
+
+harver8 = {
+    name = "Abigail" 
+    female = yes
+
+    rite = battler
+    culture = yarra
+
+    sexuality = heterosexual
+
+    trait = lazy
+    trait = temperate
+    trait = patient
+
+    diplomacy = 7
+    martial = 4
+    stewardship = 9
+    intrigue = 8
+    learning = 7
+    prowess = 3
+
+    trait = education_stewardship_3
+
+    2645.1.15 = {
+        birth = yes
+    }
+}
+
+CBR_3 = {
+    name = "Charlotte"
+    culture = murrumbidgeean
+    faith = anglo_catholic_rite
+    female = yes
+    dynasty = WAGGA_aziz #Aziz
+	mother = WAGGA_aziz0
+    2597.11.18 = {
+        birth = yes
+    }
+    2649.4.19 = {
+        death = yes
+    }
+}
+
+CBR_4 = {
+    name = "Lauren"
+    culture = murrumbidgeean
+    faith = "anglo_catholic_rite"
+    female = yes
+    dynasty = WAGGA_aziz #Aziz
+    mother = CBR_3 #Charlotte
+    trait = education_learning_4
+    trait = brave
+    trait = compassionate
+    trait = paranoid
+    trait = theologian
+    trait = holy_warrior
+    2632.8.14 = {
+        birth = yes
+    }
+    2655.4.13 = {
+        add_spouse = CBR_48 #Wayne
+    }
+}
+
+CBR_5 = {
+    name = "Minh"
+    culture = murrumbidgeean
+    faith = "anglo_catholic_rite"
+    dynasty = WAGGA_aziz #Aziz
+    father = CBR_42 #Leo
+    mother = CBR_6 #Ruby
+    2651.3.4 = {
+        birth = yes
+    }
+}
+
+CBR_6 = {
+    name = "Ruby"
+    culture = murrumbidgeean
+    faith = "anglo_catholic_rite"
+    female = yes
+    dynasty = WAGGA_aziz #Aziz
+    mother = CBR_3 #Charlotte
+    trait = vengeful
+    trait = physique_good_2
+    trait = just
+    trait = generous
+    trait = education_martial_3
+    2623.4.30 = {
+        birth = yes
+    }
+    2647.11.7 = {
+        add_spouse = CBR_42 #Leo
+    }
+}
+
+CBR_7 = {
+    name = "Swati"
+    culture = murrumbidgeean
+    faith = anglo_catholic_rite
+    female = yes
+    dynasty = WAGGA_aziz #Aziz
+    father = CBR_42 #Leo
+    mother = CBR_6 #Ruby
+    2657.2.25 = {
+        birth = yes
+    }
+}
+
+elder1 = {
+    name = "Tuan" 
+
+    dynasty = elder
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = bisexual
+
+    trait = patient
+    trait = generous
+    trait = lazy
+
+    diplomacy = 6
+    martial = 9
+    stewardship = 4
+    intrigue = 7
+    learning = 5
+    prowess = 4
+
+    trait = education_martial_2
+
+    2555.7.28 = {
+        birth = yes
+    }
+
+    2572.2.26 = {
+        add_spouse = elder2
+    }
+
+    2611.3.27 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+elder2 = {
+    name = "Lan" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = asexual
+
+    trait = honest
+    trait = shy
+    trait = sadistic
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 5
+    intrigue = 5
+    learning = 6
+    prowess = 4
+
+    trait = education_learning_3
+
+    2555.10.11 = {
+        birth = yes
+    }
+
+    2625.4.24 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+elder3 = {
+    name = "Jian" 
+
+    dynasty = elder
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder1
+    mother = elder2
+
+    sexuality = bisexual
+
+    trait = arbitrary
+    trait = greedy
+    trait = patient
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 6
+    intrigue = 4
+    learning = 5
+    prowess = 5
+
+    trait = education_diplomacy_3
+
+    2578.2.5 = {
+        birth = yes
+    }
+
+    2601.6.27 = {
+        add_spouse = elder4
+    }
+
+    2637.6.17 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+elder4 = {
+    name = "Aisha" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = bisexual
+
+    trait = trusting
+    trait = stubborn
+    trait = sadistic
+
+    diplomacy = 8
+    martial = 7
+    stewardship = 9
+    intrigue = 8
+    learning = 6
+    prowess = 4
+
+    trait = education_stewardship_4
+
+    2584.2.25 = {
+        birth = yes
+    }
+
+    2651.1.1 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+elder5 = {
+    name = "Leo" 
+
+    dynasty = elder
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder3
+    mother = elder4
+
+    sexuality = heterosexual
+
+    trait = brave
+    trait = lustful
+    trait = shy
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 7
+    intrigue = 8
+    learning = 6
+    prowess = 4
+
+    trait = education_intrigue_4
+
+    2601.4.18 = {
+        birth = yes
+    }
+
+    2628.6.3 = {
+        add_spouse = elder6
+    }
+
+    2667.9.7 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+elder6 = {
+    name = "Maria" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = bisexual
+
+    trait = ambitious
+    trait = greedy
+    trait = diligent
+
+    diplomacy = 8
+    martial = 7
+    stewardship = 5
+    intrigue = 5
+    learning = 8
+    prowess = 6
+
+    trait = education_diplomacy_4
+
+    2611.9.25 = {
+        birth = yes
+    }
+
+    2680.1.28 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+elder7 = {
+    name = "Jaxon" 
+
+    dynasty = elder
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder5
+    mother = elder6
+
+    sexuality = bisexual
+
+    trait = lazy
+    trait = content
+    trait = forgiving
+
+    diplomacy = 15
+    martial = 16
+    stewardship = 10
+    intrigue = 15
+    learning = 16
+    prowess = 28
+
+    trait = education_martial_4
+
+    2638.9.8 = {
+        birth = yes
+    }
+}
+
+elder9 = {
+    name = "Freya" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder5
+    mother = elder6
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = cynical
+    trait = diligent
+
+    diplomacy = 8
+    martial = 3
+    stewardship = 6
+    intrigue = 7
+    learning = 5
+    prowess = 5
+
+    trait = education_diplomacy_2
+
+    2639.5.7 = {
+        birth = yes
+    }
+}
+
+elder10 = {
+    name = "Sukhdeep" 
+
+    dynasty = elder
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder3
+    mother = elder4
+
+    sexuality = heterosexual
+
+    trait = ambitious
+    trait = calm
+    trait = cynical
+
+    diplomacy = 7
+    martial = 9
+    stewardship = 5
+    intrigue = 9
+    learning = 8
+    prowess = 6
+
+    trait = education_martial_3
+
+    2604.1.10 = {
+        birth = yes
+    }
+
+    2627.10.11 = {
+        add_spouse = elder11
+    }
+}
+
+elder11 = {
+    name = "Chloe" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = content
+    trait = stubborn
+    trait = generous
+
+    diplomacy = 4
+    martial = 7
+    stewardship = 3
+    intrigue = 4
+    learning = 7
+    prowess = 6
+
+    trait = education_martial_2
+
+    2610.3.18 = {
+        birth = yes
+    }
+}
+
+elder12 = {
+    name = "Levi" 
+
+    dynasty = elder
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder10
+    mother = elder11
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = fickle
+    trait = temperate
+
+    diplomacy = 8
+    martial = 4
+    stewardship = 4
+    intrigue = 2
+    learning = 4
+    prowess = 5
+
+    trait = education_diplomacy_2
+
+    2630.10.14 = {
+        birth = yes
+    }
+
+    2631.8.14 = {
+        give_nickname = nick_the_magnificent
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+
+    2650.5.10 = {
+        add_spouse = elder13
+    }
+}
+
+elder13 = {
+    name = "Thu" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = impatient
+    trait = lustful
+    trait = lazy
+
+    diplomacy = 2
+    martial = 8
+    stewardship = 8
+    intrigue = 8
+    learning = 5
+    prowess = 6
+
+    trait = education_martial_3
+
+    2633.5.12 = {
+        birth = yes
+    }
+}
+
+elder14 = {
+    name = "Jackson" 
+
+    dynasty = elder
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder10
+    mother = elder11
+
+    sexuality = heterosexual
+
+    trait = ambitious
+    trait = forgiving
+    trait = humble
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 6
+    intrigue = 3
+    learning = 6
+    prowess = 4
+
+    trait = education_diplomacy_4
+
+    2637.12.20 = {
+        birth = yes
+    }
+}
+
+elder16 = {
+    name = "Fatimah" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder10
+    mother = elder11
+
+    sexuality = heterosexual
+
+    trait = deceitful
+    trait = fickle
+    trait = trusting
+
+    diplomacy = 5
+    martial = 5
+    stewardship = 6
+    intrigue = 8
+    learning = 6
+    prowess = 7
+
+    trait = education_intrigue_3
+
+    2639.9.15 = {
+        birth = yes
+    }
+}
+
+elder17 = {
+    name = "Sarah" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder10
+    mother = elder11
+
+    sexuality = heterosexual
+
+    trait = honest
+    trait = ambitious
+    trait = humble
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 9
+    intrigue = 5
+    learning = 7
+    prowess = 8
+
+    trait = education_stewardship_2
+
+    2643.5.13 = {
+        birth = yes
+    }
+}
+
+elder18 = {
+    name = "Isla" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder3
+    mother = elder4
+
+    sexuality = asexual
+
+    trait = temperate
+    trait = humble
+    trait = lazy
+
+    diplomacy = 6
+    martial = 8
+    stewardship = 8
+    intrigue = 3
+    learning = 6
+    prowess = 6
+
+    trait = education_martial_1
+
+    2609.4.11 = {
+        birth = yes
+    }
+
+    2626.5.5 = {
+        death = { death_reason = death_typhus }
+    }
+}
+
+elder19 = {
+    name = "Linh" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder3
+    mother = elder4
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = callous
+    trait = humble
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 3
+    intrigue = 4
+    learning = 5
+    prowess = 2
+
+    trait = education_martial_2
+
+    2612.7.24 = {
+        birth = yes
+    }
+}
+
+elder20 = {
+    name = "Juan" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder1
+    mother = elder2
+
+    sexuality = heterosexual
+
+    trait = gluttonous
+    trait = craven
+    trait = generous
+
+    diplomacy = 3
+    martial = 5
+    stewardship = 7
+    intrigue = 6
+    learning = 6
+    prowess = 5
+
+    trait = education_stewardship_4
+
+    2584.11.9 = {
+        birth = yes
+    }
+
+    2652.8.24 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+elder21 = {
+    name = "Isaac" 
+
+    dynasty = elder
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder1
+    mother = elder2
+
+    sexuality = heterosexual
+
+    trait = impatient
+    trait = lustful
+    trait = calm
+
+    diplomacy = 7
+    martial = 9
+    stewardship = 5
+    intrigue = 7
+    learning = 8
+    prowess = 2
+
+    trait = education_martial_3
+
+    2587.10.10 = {
+        birth = yes
+    }
+
+    2603.9.7 = {
+        add_spouse = elder22
+    }
+
+    2656.7.10 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+elder22 = {
+    name = "Aria" 
+    female = yes
+
+    rite = montane
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = cynical
+    trait = callous
+    trait = just
+
+    diplomacy = 2
+    martial = 7
+    stewardship = 10
+    intrigue = 1
+    learning = 9
+    prowess = 3
+
+    trait = education_stewardship_2
+
+    2586.7.13 = {
+        birth = yes
+    }
+
+    2654.12.9 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+elder23 = {
+    name = "Harpreet" 
+
+    dynasty = elder
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder21
+    mother = elder22
+
+    sexuality = heterosexual
+
+    trait = craven
+    trait = deceitful
+    trait = stubborn
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 6
+    intrigue = 5
+    learning = 3
+    prowess = 6
+
+    trait = education_martial_3
+
+    2605.6.15 = {
+        birth = yes
+    }
+
+    2627.1.13 = {
+        add_spouse = elder24
+    }
+
+    2667.12.11 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+elder24 = {
+    name = "Nour" 
+    female = yes
+
+	dynasty = sharrow
+    rite = montane
+    culture = alpine
+	
+	mother = sharrow0
+
+    sexuality = homosexual
+
+    trait = trusting
+    trait = generous
+    trait = gluttonous
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 7
+    intrigue = 4
+    learning = 7
+    prowess = 3
+
+    trait = education_diplomacy_2
+
+    2610.7.9 = {
+        birth = yes
+    }
+
+    2665.4.8 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+elder25 = {
+    name = "Elijah" 
+
+    dynasty = elder
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder23
+    mother = elder24
+
+    sexuality = heterosexual
+
+    trait = content
+    trait = diligent
+    trait = compassionate
+
+    diplomacy = 5
+    martial = 7
+    stewardship = 7
+    intrigue = 7
+    learning = 7
+    prowess = 5
+
+    trait = education_martial_4
+
+    2634.1.23 = {
+        birth = yes
+    }
+}
+
+elder27 = {
+    name = "Gemma" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder23
+    mother = elder24
+
+    sexuality = heterosexual
+
+    trait = sadistic
+    trait = temperate
+    trait = vengeful
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 7
+    intrigue = 2
+    learning = 7
+    prowess = 8
+
+    trait = education_stewardship_2
+
+    2639.10.27 = {
+        birth = yes
+    }
+}
+
+elder28 = {
+    name = "Thuy" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder23
+    mother = elder24
+
+    sexuality = bisexual
+
+    trait = forgiving
+    trait = generous
+    trait = temperate
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 6
+    intrigue = 4
+    learning = 5
+    prowess = 3
+
+    trait = education_martial_4
+
+    2642.6.15 = {
+        birth = yes
+    }
+}
+
+elder29 = {
+    name = "Aisha" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder23
+    mother = elder24
+
+    sexuality = heterosexual
+
+    trait = paranoid
+    trait = stubborn
+    trait = gluttonous
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 3
+    intrigue = 6
+    learning = 6
+    prowess = 6
+
+    trait = education_intrigue_1
+
+    2643.7.3 = {
+        birth = yes
+    }
+}
+
+elder30 = {
+    name = "Thu" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder21
+    mother = elder22
+
+    sexuality = heterosexual
+
+    trait = temperate
+    trait = arrogant
+    trait = callous
+
+    diplomacy = 8
+    martial = 6
+    stewardship = 7
+    intrigue = 4
+    learning = 9
+    prowess = 5
+
+    trait = education_learning_3
+
+    2614.2.1 = {
+        birth = yes
+    }
+}
+
+elder31 = {
+    name = "Jesse" 
+
+    dynasty = elder
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder1
+    mother = elder2
+
+    sexuality = homosexual
+
+    trait = patient
+    trait = temperate
+    trait = lazy
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 5
+    intrigue = 6
+    learning = 5
+    prowess = 10
+
+    trait = education_diplomacy_3
+
+    2589.6.9 = {
+        birth = yes
+    }
+
+    2613.12.18 = {
+        add_spouse = elder32
+    }
+
+    2659.2.15 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+elder32 = {
+    name = "Amira" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = vengeful
+    trait = chaste
+    trait = just
+
+    diplomacy = 4
+    martial = 4
+    stewardship = 5
+    intrigue = 3
+    learning = 7
+    prowess = 7
+
+    trait = education_learning_3
+
+    2596.3.1 = {
+        birth = yes
+    }
+
+    2653.10.11 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+elder33 = {
+    name = "Flynn" 
+
+    dynasty = elder
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder31
+    mother = elder32
+
+    sexuality = homosexual
+
+    trait = ambitious
+    trait = craven
+    trait = cynical
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 7
+    intrigue = 8
+    learning = 4
+    prowess = 6
+
+    trait = education_intrigue_4
+
+    2621.2.23 = {
+        birth = yes
+    }
+
+    2644.10.8 = {
+        add_spouse = elder34
+    }
+}
+
+elder34 = {
+    name = "Zara" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = diligent
+    trait = trusting
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 7
+    intrigue = 3
+    learning = 7
+    prowess = 5
+
+    trait = education_stewardship_1
+
+    2627.1.25 = {
+        birth = yes
+    }
+}
+
+elder35 = {
+    name = "Violet" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder33
+    mother = elder34
+
+    sexuality = heterosexual
+
+    trait = just
+    trait = forgiving
+    trait = stubborn
+
+    diplomacy = 4
+    martial = 4
+    stewardship = 6
+    intrigue = 7
+    learning = 5
+    prowess = 7
+
+    trait = education_intrigue_3
+
+    2646.10.26 = {
+        birth = yes
+    }
+}
+
+elder36 = {
+    name = "Koby" 
+
+    dynasty = elder
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = elder33
+    mother = elder34
+
+    2656.12.22 = {
+        birth = yes
+    }
+}
+
+WAGGA_aziz0 = {
+    name = "Lillian" 
+	female = yes
+
+    dynasty = WAGGA_aziz
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = ambitious
+    trait = vengeful
+    trait = brave
+
+    diplomacy = 8
+    martial = 10
+    stewardship = 7
+    intrigue = 4
+    learning = 5
+    prowess = 15
+
+    trait = education_martial_4
+
+    2576.10.2 = {
+        birth = yes
+    }
+
+    2624.7.2 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+WAGGA_aziz1 = {
+    name = "Christian" 
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = arbitrary
+    trait = vengeful
+    trait = paranoid
+
+    diplomacy = 8
+    martial = 4
+    stewardship = 7
+    intrigue = 8
+    learning = 4
+    prowess = 10
+
+    trait = education_diplomacy_4
+
+    2580.10.28 = {
+        birth = yes
+    }
+
+    2614.12.4 = {
+        add_spouse = WAGGA_aziz2
+    }
+
+    2649.9.11 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+WAGGA_aziz2 = {
+    name = "Edith" 
+    female = yes
+
+    dynasty = WAGGA_aziz
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+	mother = WAGGA_aziz0
+
+    sexuality = homosexual
+
+    trait = greedy
+    trait = lustful
+    trait = just
+
+    diplomacy = 7
+    martial = 8
+    stewardship = 5
+    intrigue = 3
+    learning = 6
+    prowess = 3
+
+    trait = education_martial_2
+
+    2599.6.21 = {
+        birth = yes
+    }
+
+    2662.11.10 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+WAGGA_aziz3 = {
+    name = "Andreas" 
+
+    dynasty = WAGGA_aziz
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = WAGGA_aziz1
+    mother = WAGGA_aziz2
+
+    sexuality = asexual
+
+    trait = brave
+    trait = just
+    trait = arrogant
+
+    diplomacy = 2
+    martial = 7
+    stewardship = 5
+    intrigue = 10
+    learning = 5
+    prowess = 5
+
+    trait = education_intrigue_2
+
+    2620.12.3 = {
+        birth = yes
+    }
+
+    2642.8.5 = {
+        add_spouse = WAGGA_aziz4
+    }
+}
+
+WAGGA_aziz4 = {
+    name = "Ariana" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    sexuality = heterosexual
+
+    trait = patient
+    trait = lazy
+    trait = humble
+
+    diplomacy = 6
+    martial = 11
+    stewardship = 9
+    intrigue = 5
+    learning = 8
+    prowess = 7
+
+    trait = education_martial_3
+
+    2625.1.3 = {
+        birth = yes
+    }
+}
+
+WAGGA_aziz5 = {
+    name = "Benjamin" 
+
+    dynasty = WAGGA_aziz
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = WAGGA_aziz3
+    mother = WAGGA_aziz4
+
+    2651.9.7 = {
+        birth = yes
+    }
+}
+
+WAGGA_aziz10 = {
+    name = "Farida" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = WAGGA_aziz3
+    mother = WAGGA_aziz4
+
+    2653.8.27 = {
+        birth = yes
+    }
+}
+
+WAGGA_aziz11 = {
+    name = "Neveah" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrumbidgeean
+
+    father = WAGGA_aziz3
+    mother = WAGGA_aziz4
+
+    2659.5.5 = {
+        birth = yes
+    }
+}
+
+wheeler1 = {
+    name = "Abdul" 
+
+    dynasty = wheeler
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = trusting
+    trait = deceitful
+    trait = arrogant
+
+    diplomacy = 7
+    martial = 5
+    stewardship = 3
+    intrigue = 5
+    learning = 10
+    prowess = 5
+
+    trait = education_learning_3
+
+    2550.9.3 = {
+        birth = yes
+    }
+
+    2571.7.13 = {
+        add_spouse = wheeler2
+    }
+
+    2612.9.8 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+wheeler2 = {
+    name = "Ruby" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = ambitious
+    trait = generous
+    trait = arrogant
+
+    diplomacy = 5
+    martial = 7
+    stewardship = 6
+    intrigue = 7
+    learning = 3
+    prowess = 3
+
+    trait = education_martial_2
+
+    2554.3.4 = {
+        birth = yes
+    }
+
+    2609.12.19 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+wheeler3 = {
+    name = "Penelope" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = wheeler1
+    mother = wheeler2
+
+    sexuality = heterosexual
+
+    trait = fickle
+    trait = paranoid
+    trait = cynical
+
+    diplomacy = 6
+    martial = 5
+    stewardship = 1
+    intrigue = 5
+    learning = 4
+    prowess = 7
+
+    trait = education_diplomacy_4
+
+    2572.7.5 = {
+        birth = yes
+    }
+
+    2640.2.26 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+wheeler4 = {
+    name = "Xiao" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = wheeler1
+    mother = wheeler2
+
+    sexuality = bisexual
+
+    trait = chaste
+    trait = deceitful
+    trait = arrogant
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 8
+    intrigue = 3
+    learning = 5
+    prowess = 8
+
+    trait = education_stewardship_2
+
+    2573.10.15 = {
+        birth = yes
+    }
+
+    2629.5.11 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+wheeler5 = {
+    name = "Vincent" 
+
+    dynasty = wheeler
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = wheeler1
+    mother = wheeler2
+
+    sexuality = bisexual
+
+    trait = greedy
+    trait = paranoid
+    trait = ambitious
+
+    diplomacy = 8
+    martial = 4
+    stewardship = 10
+    intrigue = 10
+    learning = 8
+    prowess = 6
+
+    trait = education_stewardship_3
+
+    2575.2.17 = {
+        birth = yes
+    }
+
+    2600.3.14 = {
+        add_spouse = wheeler6
+    }
+
+    2637.6.3 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+wheeler6 = {
+    name = "Piper" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = paranoid
+    trait = forgiving
+    trait = craven
+
+    diplomacy = 6
+    martial = 3
+    stewardship = 5
+    intrigue = 6
+    learning = 5
+    prowess = 10
+
+    trait = education_diplomacy_1
+
+    2583.7.10 = {
+        birth = yes
+    }
+
+    2616.12.19 = {
+        death = { death_reason = death_training_accident  }
+    }
+}
+
+wheeler7 = {
+    name = "Amir" 
+
+    dynasty = wheeler
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = wheeler5
+    mother = wheeler6
+
+    sexuality = heterosexual
+
+    trait = craven
+    trait = impatient
+    trait = fickle
+
+    diplomacy = 5
+    martial = 5
+    stewardship = 5
+    intrigue = 5
+    learning = 5
+    prowess = 6
+
+    trait = education_diplomacy_3
+
+    2604.2.2 = {
+        birth = yes
+    }
+
+    2626.12.21 = {
+        add_spouse = wheeler8
+    }
+}
+
+wheeler8 = {
+    name = "Aisyah" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = sadistic
+    trait = diligent
+
+    diplomacy = 8
+    martial = 7
+    stewardship = 6
+    intrigue = 7
+    learning = 6
+    prowess = 6
+
+    trait = education_diplomacy_2
+
+    2609.12.9 = {
+        birth = yes
+    }
+}
+
+wheeler9 = {
+    name = "Gurmukh" 
+
+    dynasty = wheeler
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = wheeler5
+    mother = wheeler6
+
+    sexuality = homosexual
+
+    trait = wrathful
+    trait = just
+    trait = impatient
+
+    diplomacy = 6
+    martial = 3
+    stewardship = 6
+    intrigue = 6
+    learning = 3
+    prowess = 6
+
+    trait = education_diplomacy_2
+
+    2607.5.11 = {
+        birth = yes
+    }
+
+    2626.12.14 = {
+        add_spouse = wheeler10
+    }
+
+    2647.7.12 = {
+        death = { death_reason = death_cancer }
+    }
+}
+
+wheeler10 = {
+    name = "Jie" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = asexual
+
+    trait = arrogant
+    trait = lazy
+    trait = generous
+
+    diplomacy = 6
+    martial = 3
+    stewardship = 6
+    intrigue = 6
+    learning = 9
+    prowess = 5
+
+    trait = education_learning_2
+
+    2609.11.15 = {
+        birth = yes
+    }
+}
+
+wheeler11 = {
+    name = "Henry" 
+
+    dynasty = wheeler
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = wheeler5
+    mother = wheeler6
+
+    sexuality = heterosexual
+
+    trait = vengeful
+    trait = lazy
+    trait = calm
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 8
+    intrigue = 6
+    learning = 6
+    prowess = 5
+
+    trait = education_stewardship_1
+
+    2609.4.14 = {
+        birth = yes
+    }
+
+    2644.1.21 = {
+        add_spouse = wheeler12
+    }
+
+    2664.2.25 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+wheeler12 = {
+    name = "Harper" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = bisexual
+
+    trait = lazy
+    trait = chaste
+    trait = craven
+
+    diplomacy = 7
+    martial = 8
+    stewardship = 6
+    intrigue = 8
+    learning = 10
+    prowess = 6
+
+    trait = education_learning_1
+
+    2627.10.4 = {
+        birth = yes
+    }
+}
+
+wheeler13 = {
+    name = "William" 
+
+    dynasty = wheeler
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = wheeler5
+    mother = wheeler6
+
+    sexuality = heterosexual
+
+    trait = arbitrary
+    trait = generous
+    trait = vengeful
+
+    diplomacy = 8
+    martial = 4
+    stewardship = 6
+    intrigue = 7
+    learning = 6
+    prowess = 7
+
+    trait = education_diplomacy_2
+
+    2611.6.28 = {
+        birth = yes
+    }
+
+    2641.9.15 = {
+        add_spouse = wheeler14
+    }
+}
+
+wheeler14 = {
+    name = "Penelope" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = bisexual
+
+    trait = fickle
+    trait = ambitious
+    trait = callous
+
+    diplomacy = 4
+    martial = 6
+    stewardship = 5
+    intrigue = 5
+    learning = 10
+    prowess = 6
+
+    trait = education_learning_3
+
+    2624.11.9 = {
+        birth = yes
+    }
+
+    2660.3.19 = {
+        death = { death_reason = death_leper }
+    }
+}
+
+joshi1 = {
+    name = "Andreas" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = fickle
+    trait = gluttonous
+
+    diplomacy = 25
+    martial = 22
+    stewardship = 27
+    intrigue = 19
+    learning = 17
+    prowess = 28
+
+    trait = education_stewardship_4
+
+    2541.1.24 = {
+        birth = yes
+    }
+
+    2576.5.3 = {
+        add_spouse = joshi2
+    }
+
+    2609.11.8 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+joshi2 = {
+    name = "Alba" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = asexual
+
+    trait = zealous
+    trait = craven
+    trait = callous
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 7
+    intrigue = 3
+    learning = 6
+    prowess = 6
+
+    trait = education_stewardship_2
+
+    2559.7.25 = {
+        birth = yes
+    }
+
+    2618.9.13 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+joshi3 = {
+    name = "Jian" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi1
+    mother = joshi2
+
+    sexuality = heterosexual
+
+    trait = lazy
+    trait = paranoid
+    trait = humble
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 7
+    intrigue = 10
+    learning = 5
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2578.6.5 = {
+        birth = yes
+    }
+
+    2579.11.4 = {
+        give_nickname = nick_the_dull
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+
+    2596.12.10 = {
+        add_spouse = joshi4
+    }
+
+    2636.3.23 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+joshi4 = {
+    name = "Linh" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = wrathful
+    trait = gluttonous
+
+    diplomacy = 5
+    martial = 3
+    stewardship = 5
+    intrigue = 5
+    learning = 5
+    prowess = 9
+
+    trait = education_diplomacy_4
+
+    2579.9.10 = {
+        birth = yes
+    }
+
+    2645.9.19 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+joshi5 = {
+    name = "James" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi3
+    mother = joshi4
+
+    sexuality = heterosexual
+
+    trait = lustful
+    trait = just
+    trait = generous
+
+    diplomacy = 7
+    martial = 5
+    stewardship = 7
+    intrigue = 4
+    learning = 4
+    prowess = 6
+
+    trait = education_diplomacy_1
+
+    2596.9.24 = {
+        birth = yes
+    }
+
+    2624.8.2 = {
+        add_spouse = joshi6
+    }
+
+    2655.10.26 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+joshi6 = {
+    name = "Rania" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = gluttonous
+    trait = vengeful
+    trait = fickle
+
+    diplomacy = 9
+    martial = 7
+    stewardship = 7
+    intrigue = 6
+    learning = 3
+    prowess = 6
+
+    trait = education_diplomacy_3
+
+    2607.4.9 = {
+        birth = yes
+    }
+
+    2662.8.7 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+joshi7 = {
+    name = "Tariq" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi5
+    mother = joshi6
+
+    sexuality = heterosexual
+
+    trait = deceitful
+    trait = compassionate
+    trait = greedy
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 6
+    intrigue = 5
+    learning = 6
+    prowess = 5
+
+    trait = education_diplomacy_1
+
+    2625.9.20 = {
+        birth = yes
+    }
+
+    2642.7.3 = {
+        add_spouse = joshi8
+    }
+}
+
+joshi8 = {
+    name = "Lila" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = vengeful
+    trait = shy
+    trait = lustful
+
+    diplomacy = 6
+    martial = 5
+    stewardship = 7
+    intrigue = 6
+    learning = 4
+    prowess = 9
+
+    trait = education_stewardship_3
+
+    2625.11.1 = {
+        birth = yes
+    }
+}
+
+joshi81 = {
+	name = "Harry"
+	
+	father = joshi7
+	mother = joshi8
+	
+	dynasty = joshi
+	rite = anglo_catholic_rite
+	culture = murrayan
+	
+	2650.6.18 = {
+		birth = yes
+	}
+}
+
+joshi82 = {
+	name = "David"
+	
+	father = joshi7
+	mother = joshi8
+	
+	dynasty = joshi
+	rite = anglo_catholic_rite
+	culture = murrayan
+	
+	2653.2.4 = {
+		birth = yes
+	}
+}
+
+joshi83 = {
+	name = "Kieran"
+	
+	father = joshi7
+	mother = joshi8
+	
+	dynasty = joshi
+	rite = anglo_catholic_rite
+	culture = murrayan
+	
+	2659.9.11 = {
+		birth = yes
+	}
+}
+
+joshi84 = {
+	name = "Isla"
+	female = yes
+	
+	father = joshi7
+	mother = joshi8
+	
+	dynasty = joshi
+	rite = anglo_catholic_rite
+	culture = murrayan
+	
+	2662.3.2 = {
+		birth = yes
+	}
+}
+
+joshi9 = {
+    name = "Vincent" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi5
+    mother = joshi6
+
+    sexuality = heterosexual
+
+    trait = gluttonous
+    trait = gregarious
+    trait = humble
+
+    diplomacy = 2
+    martial = 4
+    stewardship = 3
+    intrigue = 4
+    learning = 5
+    prowess = 4
+
+    trait = education_learning_1
+
+    2628.12.10 = {
+        birth = yes
+    }
+
+    2650.12.14 = {
+        add_spouse = joshi10
+    }
+}
+
+joshi10 = {
+    name = "Amelia" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = trusting
+    trait = calm
+    trait = content
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 5
+    intrigue = 4
+    learning = 7
+    prowess = 9
+
+    trait = education_diplomacy_3
+
+    2633.5.2 = {
+        birth = yes
+    }
+}
+
+joshi101 = {
+	name = "Farida"
+	female = yes
+	
+	father = joshi9
+	mother = joshi10
+	
+	dynasty = joshi
+	rite = anglo_catholic_rite
+	culture = murrayan
+	
+	2653.1.15 = {
+		birth = yes
+	}
+}
+
+joshi11 = {
+    name = "Bella" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi5
+    mother = joshi6
+
+    sexuality = heterosexual
+
+    trait = gregarious
+    trait = ambitious
+    trait = stubborn
+
+    diplomacy = 3
+    martial = 6
+    stewardship = 4
+    intrigue = 9
+    learning = 3
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2632.10.26 = {
+        birth = yes
+    }
+}
+
+joshi12 = {
+    name = "Joseph" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi5
+    mother = joshi6
+
+    sexuality = heterosexual
+
+    trait = arbitrary
+    trait = diligent
+    trait = wrathful
+
+    diplomacy = 5
+    martial = 8
+    stewardship = 5
+    intrigue = 5
+    learning = 6
+    prowess = 5
+
+    trait = education_martial_2
+
+    2637.8.3 = {
+        birth = yes
+    }
+
+    2665.4.16 = {
+        add_spouse = joshi13
+    }
+}
+
+joshi13 = {
+    name = "Hong" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = zealous
+    trait = humble
+    trait = temperate
+
+    diplomacy = 9
+    martial = 5
+    stewardship = 6
+    intrigue = 3
+    learning = 7
+    prowess = 6
+
+    trait = education_diplomacy_4
+
+    2648.8.17 = {
+        birth = yes
+    }
+}
+
+joshi14 = {
+    name = "Annabelle" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi1
+    mother = joshi2
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = lustful
+    trait = gregarious
+
+    diplomacy = 4
+    martial = 11
+    stewardship = 4
+    intrigue = 2
+    learning = 5
+    prowess = 6
+
+    trait = education_martial_4
+
+    2583.9.23 = {
+        birth = yes
+    }
+
+    2653.1.20 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+joshi15 = {
+    name = "Duy" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi1
+    mother = joshi2
+
+    sexuality = bisexual
+
+    trait = trusting
+    trait = arbitrary
+    trait = impatient
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 6
+    intrigue = 7
+    learning = 4
+    prowess = 6
+
+    trait = education_intrigue_3
+
+    2588.5.6 = {
+        birth = yes
+    }
+
+    2606.1.16 = {
+        add_spouse = joshi16
+    }
+
+    2643.1.24 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+joshi16 = {
+    name = "Thu" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = shy
+    trait = ambitious
+    trait = arrogant
+
+    diplomacy = 6
+    martial = 7
+    stewardship = 8
+    intrigue = 5
+    learning = 5
+    prowess = 5
+
+    trait = education_stewardship_2
+
+    2589.1.5 = {
+        birth = yes
+    }
+
+    2644.12.1 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+joshi17 = {
+    name = "Aiden" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi15
+    mother = joshi16
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = zealous
+    trait = gregarious
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 7
+    intrigue = 8
+    learning = 4
+    prowess = 8
+
+    trait = education_intrigue_2
+
+    2606.3.8 = {
+        birth = yes
+    }
+
+    2633.9.7 = {
+        add_spouse = joshi18
+    }
+}
+
+joshi18 = {
+    name = "Nurul" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = bisexual
+
+    trait = vengeful
+    trait = gregarious
+    trait = chaste
+
+    diplomacy = 4
+    martial = 4
+    stewardship = 3
+    intrigue = 7
+    learning = 6
+    prowess = 6
+
+    trait = education_intrigue_2
+
+    2616.8.12 = {
+        birth = yes
+    }
+
+    2663.8.12 = {
+        death = { death_reason = death_smallpox }
+    }
+}
+
+joshi19 = {
+    name = "Freya" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi17
+    mother = joshi18
+
+    sexuality = bisexual
+
+    trait = vengeful
+    trait = cynical
+    trait = temperate
+
+    diplomacy = 3
+    martial = 7
+    stewardship = 7
+    intrigue = 2
+    learning = 6
+    prowess = 6
+
+    trait = education_martial_2
+
+    2636.2.11 = {
+        birth = yes
+    }
+}
+
+joshi20 = {
+    name = "Jian" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi17
+    mother = joshi18
+
+    sexuality = homosexual
+
+    trait = generous
+    trait = impatient
+    trait = lazy
+
+    diplomacy = 6
+    martial = 9
+    stewardship = 4
+    intrigue = 7
+    learning = 5
+    prowess = 4
+
+    trait = education_martial_2
+
+    2639.3.1 = {
+        birth = yes
+    }
+}
+
+joshi22 = {
+    name = "Koby" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi17
+    mother = joshi18
+
+    sexuality = bisexual
+
+    trait = arbitrary
+    trait = greedy
+    trait = patient
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 6
+    intrigue = 4
+    learning = 5
+    prowess = 5
+
+    trait = education_diplomacy_3
+
+    2644.7.25 = {
+        birth = yes
+    }
+}
+
+joshi24 = {
+    name = "Nicholas" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi17
+    mother = joshi18
+
+    sexuality = heterosexual
+
+    trait = brave
+    trait = lustful
+    trait = shy
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 7
+    intrigue = 8
+    learning = 6
+    prowess = 4
+
+    trait = education_intrigue_4
+
+    2647.12.27 = {
+        birth = yes
+    }
+}
+
+joshi26 = {
+    name = "Andrew" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi15
+    mother = joshi16
+
+    sexuality = bisexual
+
+    trait = lazy
+    trait = content
+    trait = forgiving
+
+    diplomacy = 26
+    martial = 20
+    stewardship = 11
+    intrigue = 14
+    learning = 24
+    prowess = 28
+
+    trait = education_diplomacy_4
+
+    2607.8.4 = {
+        birth = yes
+    }
+
+    2627.9.26 = {
+        add_spouse = joshi27
+    }
+}
+
+joshi27 = {
+    name = "Mai" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = stubborn
+    trait = patient
+
+    diplomacy = 5
+    martial = 8
+    stewardship = 4
+    intrigue = 6
+    learning = 9
+    prowess = 5
+
+    trait = education_learning_4
+
+    2610.3.12 = {
+        birth = yes
+    }
+}
+
+joshi28 = {
+    name = "Sarah" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi26
+    mother = joshi27
+
+    sexuality = heterosexual
+
+    trait = humble
+    trait = cynical
+    trait = diligent
+
+    diplomacy = 8
+    martial = 3
+    stewardship = 6
+    intrigue = 7
+    learning = 5
+    prowess = 5
+
+    trait = education_diplomacy_2
+
+    2631.10.18 = {
+        birth = yes
+    }
+}
+
+joshi29 = {
+    name = "Noah" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi26
+    mother = joshi27
+
+    sexuality = heterosexual
+
+    trait = ambitious
+    trait = calm
+    trait = cynical
+
+    diplomacy = 7
+    martial = 9
+    stewardship = 5
+    intrigue = 9
+    learning = 8
+    prowess = 6
+
+    trait = education_martial_3
+
+    2636.8.22 = {
+        birth = yes
+    }
+
+    2663.8.13 = {
+        add_spouse = joshi30
+    }
+}
+
+joshi30 = {
+    name = "Amelia" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = content
+    trait = stubborn
+    trait = generous
+
+    diplomacy = 4
+    martial = 7
+    stewardship = 3
+    intrigue = 4
+    learning = 7
+    prowess = 6
+
+    trait = education_martial_2
+
+    2646.3.22 = {
+        birth = yes
+    }
+}
+
+joshi31 = {
+    name = "Logan" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi26
+    mother = joshi27
+
+    sexuality = heterosexual
+
+    trait = generous
+    trait = fickle
+    trait = temperate
+
+    diplomacy = 8
+    martial = 4
+    stewardship = 4
+    intrigue = 2
+    learning = 4
+    prowess = 5
+
+    trait = education_diplomacy_2
+
+    2637.7.23 = {
+        birth = yes
+    }
+
+    2638.8.21 = {
+        give_nickname = nick_the_magnificent
+        effect = {
+            add_character_flag = {
+                flag = had_nickname_event
+            }
+        }
+    }
+
+    2657.9.9 = {
+        add_spouse = joshi32
+    }
+}
+
+joshi32 = {
+    name = "Giselle" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = impatient
+    trait = lustful
+    trait = lazy
+
+    diplomacy = 2
+    martial = 8
+    stewardship = 8
+    intrigue = 8
+    learning = 5
+    prowess = 6
+
+    trait = education_martial_3
+
+    2640.10.25 = {
+        birth = yes
+    }
+}
+
+joshi33 = {
+    name = "Austin" 
+
+    dynasty = joshi
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi26
+    mother = joshi27
+
+    sexuality = heterosexual
+
+    trait = ambitious
+    trait = forgiving
+    trait = humble
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 6
+    intrigue = 3
+    learning = 6
+    prowess = 4
+
+    trait = education_diplomacy_4
+
+    2641.12.20 = {
+        birth = yes
+    }
+
+    2657.1.17 = {
+        add_spouse = joshi34
+    }
+}
+
+joshi34 = {
+    name = "Georgia" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    sexuality = bisexual
+
+    trait = generous
+    trait = trusting
+    trait = sadistic
+
+    diplomacy = 5
+    martial = 4
+    stewardship = 7
+    intrigue = 2
+    learning = 5
+    prowess = 7
+
+    trait = education_stewardship_2
+
+    2640.8.22 = {
+        birth = yes
+    }
+}
+
+joshi35 = {
+    name = "Nellie" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi15
+    mother = joshi16
+
+    sexuality = heterosexual
+
+    trait = deceitful
+    trait = fickle
+    trait = trusting
+
+    diplomacy = 5
+    martial = 5
+    stewardship = 6
+    intrigue = 8
+    learning = 6
+    prowess = 7
+
+    trait = education_intrigue_3
+
+    2613.4.20 = {
+        birth = yes
+    }
+}
+
+joshi36 = {
+    name = "Madeline" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi15
+    mother = joshi16
+
+    sexuality = heterosexual
+
+    trait = honest
+    trait = ambitious
+    trait = humble
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 9
+    intrigue = 5
+    learning = 7
+    prowess = 8
+
+    trait = education_stewardship_2
+
+    2614.2.7 = {
+        birth = yes
+    }
+}
+
+joshi37 = {
+    name = "Layla" 
+    female = yes
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+
+    father = joshi1
+    mother = joshi2
+
+    sexuality = asexual
+
+    trait = temperate
+    trait = humble
+    trait = lazy
+
+    diplomacy = 6
+    martial = 8
+    stewardship = 8
+    intrigue = 3
+    learning = 6
+    prowess = 6
+
+    trait = education_martial_1
+
+    2591.2.23 = {
+        birth = yes
+    }
+
+    2653.7.16 = {
+        death = { death_reason = death_typhus }
+    }
+}
+
+bisset1 = {
+    name = "Louis" 
+
+    dynasty = bisset
+    rite = kellyan
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = zealous
+    trait = chaste
+    trait = deceitful
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 8
+    intrigue = 3
+    learning = 5
+    prowess = 8
+
+    trait = education_stewardship_2
+
+    2592.10.22 = {
+        birth = yes
+    }
+
+    2622.9.9 = {
+        add_spouse = bisset2
+    }
+
+    2648.7.18 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+bisset2 = {
+    name = "Angela" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    sexuality = bisexual
+
+    trait = greedy
+    trait = paranoid
+    trait = ambitious
+
+    diplomacy = 7
+    martial = 8
+    stewardship = 4
+    intrigue = 10
+    learning = 10
+    prowess = 8
+
+    trait = education_intrigue_3
+
+    2605.5.15 = {
+        birth = yes
+    }
+}
+
+bisset3 = {
+    name = "Eli" 
+
+    dynasty = bisset
+    rite = kellyan
+    culture = murrayan
+
+    father = bisset1
+    mother = bisset2
+
+    sexuality = heterosexual
+
+    trait = just
+    trait = arrogant
+    trait = paranoid
+	
+	trait = peasant_leader
+
+    diplomacy = 3
+    martial = 6
+    stewardship = 3
+    intrigue = 5
+    learning = 6
+    prowess = 5
+
+    trait = education_martial_4
+
+    2626.6.6 = {
+        birth = yes
+    }
+
+    2660.12.6 = {
+        add_spouse = bisset4
+    }
+}
+
+bisset4 = {
+    name = "Hala" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = honest
+    trait = craven
+    trait = impatient
+
+    diplomacy = 5
+    martial = 10
+    stewardship = 5
+    intrigue = 5
+    learning = 5
+    prowess = 5
+
+    trait = education_martial_2
+
+    2643.12.3 = {
+        birth = yes
+    }
+}
+
+bisset5 = {
+    name = "Tariq" 
+
+    dynasty = bisset
+    rite = kellyan
+    culture = murrayan
+
+    father = bisset3
+    mother = bisset4
+
+    2664.10.8 = {
+        birth = yes
+    }
+}
+
+
+bisset8 = {
+    name = "Felix" 
+
+    dynasty = bisset
+    rite = kellyan
+    culture = murrayan
+
+    father = bisset1
+    mother = bisset2
+
+    sexuality = heterosexual
+
+    trait = vengeful
+    trait = lazy
+    trait = calm
+
+    diplomacy = 5
+    martial = 6
+    stewardship = 8
+    intrigue = 6
+    learning = 6
+    prowess = 5
+
+    trait = education_stewardship_1
+
+    2632.5.4 = {
+        birth = yes
+    }
+
+    2654.7.3 = {
+        add_spouse = bisset9
+    }
+}
+
+bisset9 = {
+    name = "Annabelle" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    sexuality = bisexual
+
+    trait = lazy
+    trait = chaste
+    trait = craven
+
+    diplomacy = 7
+    martial = 8
+    stewardship = 6
+    intrigue = 8
+    learning = 10
+    prowess = 6
+
+    trait = education_learning_1
+
+    2637.6.2 = {
+        birth = yes
+    }
+}
+
+bisset10 = {
+    name = "Xavier" 
+
+    dynasty = bisset
+    rite = kellyan
+    culture = murrayan
+
+    father = bisset8
+    mother = bisset9
+
+    2659.2.25 = {
+        birth = yes
+    }
+}
+
+bisset12 = {
+    name = "Mai" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    father = bisset8
+    mother = bisset9
+
+    2663.5.21 = {
+        birth = yes
+    }
+}
+
+bisset13 = {
+    name = "Jasmine" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    father = bisset1
+    mother = bisset2
+
+    sexuality = bisexual
+
+    trait = calm
+    trait = lustful
+    trait = craven
+
+    diplomacy = 6
+    martial = 9
+    stewardship = 5
+    intrigue = 5
+    learning = 8
+    prowess = 6
+
+    trait = education_martial_2
+
+    2633.3.24 = {
+        birth = yes
+    }
+}
+
+weston1 = {
+    name = "Austin" 
+
+    dynasty = weston
+    rite = kellyan
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = chaste
+    trait = callous
+    trait = paranoid
+
+    diplomacy = 11
+    martial = 5
+    stewardship = 7
+    intrigue = 7
+    learning = 10
+    prowess = 6
+
+    trait = education_diplomacy_1
+
+    2592.10.2 = {
+        birth = yes
+    }
+
+    2614.7.8 = {
+        add_spouse = weston2
+    }
+
+    2660.9.17 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+weston2 = {
+    name = "Juan" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = honest
+    trait = compassionate
+
+    diplomacy = 6
+    martial = 9
+    stewardship = 7
+    intrigue = 6
+    learning = 7
+    prowess = 6
+
+    trait = education_martial_3
+
+    2597.11.9 = {
+        birth = yes
+    }
+
+    2624.1.17 = {
+        death = { death_reason = death_dungeon  }
+    }
+}
+
+weston3 = {
+    name = "Amira" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    father = weston1
+    mother = weston2
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = just
+    trait = content
+
+    diplomacy = 6
+    martial = 4
+    stewardship = 10
+    intrigue = 5
+    learning = 3
+    prowess = 8
+
+    trait = education_stewardship_3
+
+    2615.1.7 = {
+        birth = yes
+    }
+
+    2646.4.11 = {
+        death = { death_reason = death_typhus }
+    }
+}
+
+weston4 = {
+    name = "Sana" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    father = weston1
+    mother = weston2
+
+    sexuality = bisexual
+
+    trait = sadistic
+    trait = lazy
+    trait = gregarious
+	
+	trait = peasant_leader
+
+    diplomacy = 9
+    martial = 9
+    stewardship = 6
+    intrigue = 8
+    learning = 6
+    prowess = 6
+
+    trait = education_diplomacy_4
+
+    2618.3.14 = {
+        birth = yes
+    }
+}
+
+weston5 = {
+    name = "Simran" 
+
+    dynasty = weston
+    rite = kellyan
+    culture = murrayan
+
+    father = weston1
+    mother = weston2
+
+    sexuality = heterosexual
+
+    trait = gluttonous
+    trait = arbitrary
+    trait = cynical
+	
+	trait = peasant_leader
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 6
+    intrigue = 7
+    learning = 6
+    prowess = 4
+
+    trait = education_diplomacy_2
+
+    2619.1.3 = {
+        birth = yes
+    }
+
+    2645.4.7 = {
+        add_spouse = weston6
+    }
+}
+
+weston6 = {
+    name = "Eleanor" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    sexuality = bisexual
+
+    trait = vengeful
+    trait = callous
+    trait = shy
+
+    diplomacy = 10
+    martial = 6
+    stewardship = 7
+    intrigue = 5
+    learning = 3
+    prowess = 8
+
+    trait = education_diplomacy_3
+
+    2628.4.14 = {
+        birth = yes
+    }
+}
+
+weston7 = {
+    name = "Joseph" 
+
+    dynasty = weston
+    rite = kellyan
+    culture = murrayan
+
+    father = weston5
+    mother = weston6
+
+    2650.7.2 = {
+        birth = yes
+    }
+}
+
+weston9 = {
+    name = "Charlotte" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    father = weston5
+    mother = weston6
+
+    2656.3.11 = {
+        birth = yes
+    }
+}
+
+weston10 = {
+    name = "Li" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    father = weston5
+    mother = weston6
+
+    2662.10.15 = {
+        birth = yes
+    }
+}
+
+weston11 = {
+    name = "Georgia" 
+    female = yes
+
+    rite = kellyan
+    culture = murrayan
+
+    father = weston1
+    mother = weston2
+
+    sexuality = heterosexual
+
+    trait = arrogant
+    trait = wrathful
+    trait = callous
+
+    diplomacy = 5
+    martial = 5
+    stewardship = 2
+    intrigue = 8
+    learning = 6
+    prowess = 6
+
+    trait = education_intrigue_4
+
+    2620.11.13 = {
+        birth = yes
+    }
+}
+
+sharrow0 = {
+    name = "Jesse" 
+    female = yes
+    dynasty = sharrow
+    rite = montane
+    culture = alpine
+
+    2585.5.16 = {
+        birth = yes
+    }
+
+    2650.12.16 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+sharrow1 = {
+    name = "Cameron" 
+
+    dynasty = sharrow
+    rite = montane
+    culture = alpine
+
+    sexuality = heterosexual
+
+    trait = craven
+    trait = trusting
+    trait = gregarious
+
+    diplomacy = 5
+    martial = 4
+    stewardship = 7
+    intrigue = 5
+    learning = 4
+    prowess = 5
+
+    trait = education_stewardship_3
+
+    2596.5.16 = {
+        birth = yes
+    }
+
+    2632.12.8 = {
+        add_spouse = sharrow2
+    }
+
+    2653.12.16 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+sharrow2 = {
+    name = "Madeline" 
+    female = yes
+
+    dynasty = sharrow
+    rite = montane
+    culture = alpine
+
+	mother = sharrow0
+
+    sexuality = bisexual
+
+    trait = humble
+    trait = temperate
+    trait = fickle
+
+    diplomacy = 3
+    martial = 7
+    stewardship = 6
+    intrigue = 7
+    learning = 5
+    prowess = 7
+
+    trait = education_martial_2
+
+    2608.6.15 = {
+        birth = yes
+    }
+	2653.12.16 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+sharrow3 = {
+    name = "Minh" 
+
+    dynasty = sharrow
+    rite = montane
+    culture = alpine
+
+    father = sharrow1
+    mother = sharrow2
+
+    sexuality = bisexual
+
+    trait = lustful
+    trait = shy
+    trait = craven
+
+    diplomacy = 8
+    martial = 5
+    stewardship = 6
+    intrigue = 6
+    learning = 1
+    prowess = 7
+
+    trait = education_diplomacy_4
+
+    2633.9.19 = {
+        birth = yes
+    }
+
+    2658.3.3 = {
+        add_spouse = sharrow4
+    }
+}
+
+sharrow4 = {
+    name = "Lottie" 
+    female = yes
+
+    rite = montane
+    culture = alpine
+
+    sexuality = heterosexual
+
+    trait = callous
+    trait = patient
+    trait = content
+
+    diplomacy = 4
+    martial = 10
+    stewardship = 7
+    intrigue = 8
+    learning = 4
+    prowess = 4
+
+    trait = education_martial_2
+
+    2641.4.22 = {
+        birth = yes
+    }
+}
+
+sharrow5 = {
+    name = "Navdeep" 
+    female = yes
+
+    rite = montane
+    culture = alpine
+
+    father = sharrow3
+    mother = sharrow4
+
+    2661.2.25 = {
+        birth = yes
+    }
+}
+
+sharrow6 = {
+    name = "Isaac" 
+
+    dynasty = sharrow
+    rite = montane
+    culture = alpine
+
+    father = sharrow3
+    mother = sharrow4
+
+    2664.5.12 = {
+        birth = yes
+    }
+}
+
+sharrow7 = {
+    name = "Savannah" 
+    female = yes
+
+    rite = montane
+    culture = alpine
+
+    2663.9.22 = {
+        birth = yes
+    }
+}
+
+sharrow10 = {
+    name = "Olive" 
+    female = yes
+
+    rite = montane
+    culture = alpine
+
+    father = sharrow1
+    mother = sharrow2
+
+    sexuality = asexual
+
+    trait = brave
+    trait = just
+    trait = callous
+
+    diplomacy = 4
+    martial = 5
+    stewardship = 6
+    intrigue = 9
+    learning = 4
+    prowess = 8
+
+    trait = education_intrigue_3
+
+    2635.3.21 = {
+        birth = yes
+    }
+}
+
+sharrow11 = {
+    name = "Phoebe" 
+    female = yes
+
+    rite = montane
+    culture = alpine
+
+    father = sharrow1
+    mother = sharrow2
+
+    sexuality = heterosexual
+
+    trait = arbitrary
+    trait = calm
+    trait = brave
+
+    diplomacy = 9
+    martial = 4
+    stewardship = 8
+    intrigue = 6
+    learning = 4
+    prowess = 5
+
+    trait = education_diplomacy_3
+
+    2639.3.25 = {
+        birth = yes
+    }
+}
+
+cerro1 = {
+    name = "Aiden" 
+
+    dynasty = cerro
+    rite = montane
+    culture = alpine
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = zealous
+    trait = generous
+
+    diplomacy = 4
+    martial = 9
+    stewardship = 5
+    intrigue = 2
+    learning = 5
+    prowess = 7
+
+    trait = education_martial_2
+
+    2588.4.11 = {
+        birth = yes
+    }
+
+    2623.5.5 = {
+        add_spouse = cerro2
+    }
+
+    2645.6.24 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+cerro2 = {
+    name = "Eleni" 
+    female = yes
+
+    rite = montane
+    culture = alpine
+
+    sexuality = homosexual
+
+    trait = content
+    trait = calm
+    trait = diligent
+
+    diplomacy = 4
+    martial = 10
+    stewardship = 4
+    intrigue = 7
+    learning = 9
+    prowess = 5
+
+    trait = education_martial_2
+
+    2606.3.7 = {
+        birth = yes
+    }
+}
+
+cerro3 = {
+    name = "Rajvir" 
+
+    dynasty = cerro
+    rite = montane
+    culture = alpine
+
+    father = cerro1
+    mother = cerro2
+
+    sexuality = heterosexual
+
+    trait = lustful
+    trait = deceitful
+    trait = lazy
+
+    diplomacy = 7
+    martial = 6
+    stewardship = 6
+    intrigue = 5
+    learning = 2
+    prowess = 5
+
+    trait = education_diplomacy_4
+
+    2628.8.12 = {
+        birth = yes
+    }
+
+    2659.2.14 = {
+        add_spouse = cerro4
+    }
+}
+
+cerro4 = {
+    name = "Harpreet" 
+    female = yes
+
+    rite = montane
+    culture = alpine
+
+    sexuality = heterosexual
+
+    trait = impatient
+    trait = lazy
+    trait = cynical
+
+    diplomacy = 3
+    martial = 6
+    stewardship = 6
+    intrigue = 8
+    learning = 6
+    prowess = 8
+
+    trait = education_intrigue_4
+
+    2642.11.28 = {
+        birth = yes
+    }
+}
+
+cerro8 = {
+    name = "Archie" 
+
+    dynasty = cerro
+    rite = montane
+    culture = alpine
+
+    father = cerro1
+    mother = cerro2
+
+    sexuality = heterosexual
+
+    trait = gluttonous
+    trait = stubborn
+    trait = lazy
+
+    diplomacy = 5
+    martial = 4
+    stewardship = 4
+    intrigue = 5
+    learning = 4
+    prowess = 6
+
+    trait = education_diplomacy_4
+
+    2631.8.10 = {
+        birth = yes
+    }
+
+    2665.7.14 = {
+        add_spouse = cerro9
+    }
+}
+
+cerro9 = {
+    name = "Linh" 
+    female = yes
+
+    rite = montane
+    culture = alpine
+
+    sexuality = homosexual
+
+    trait = diligent
+    trait = patient
+    trait = stubborn
+
+    diplomacy = 3
+    martial = 9
+    stewardship = 5
+    intrigue = 7
+    learning = 11
+    prowess = 5
+
+    trait = education_learning_2
+
+    2648.11.25 = {
+        birth = yes
+    }
+}
+
+cerro10 = {
+    name = "Rosa" 
+    female = yes
+
+    rite = montane
+    culture = alpine
+
+    father = cerro8
+    mother = cerro9
+
+    2666.5.21 = {
+        birth = yes
+    }
+}
+
+cerro14 = {
+    name = "George" 
+
+    dynasty = cerro
+    rite = montane
+    culture = alpine
+
+    father = cerro1
+    mother = cerro2
+
+    sexuality = bisexual
+
+    trait = arbitrary
+    trait = calm
+    trait = gregarious
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 6
+    intrigue = 1
+    learning = 6
+    prowess = 7
+
+    trait = education_diplomacy_4
+
+    2633.5.8 = {
+        birth = yes
+    }
+
+    2656.3.16 = {
+        add_spouse = cerro15
+    }
+}
+
+cerro15 = {
+    name = "Fang" 
+    female = yes
+
+    rite = montane
+    culture = alpine
+
+    sexuality = heterosexual
+
+    trait = forgiving
+    trait = deceitful
+    trait = just
+
+    diplomacy = 7
+    martial = 4
+    stewardship = 7
+    intrigue = 9
+    learning = 7
+    prowess = 9
+
+    trait = education_intrigue_2
+
+    2639.10.20 = {
+        birth = yes
+    }
+}
+
+cerro16 = {
+    name = "Hien" 
+    female = yes
+
+    rite = montane
+    culture = alpine
+
+    father = cerro14
+    mother = cerro15
+
+    2656.4.2 = {
+        birth = yes
+    }
+}
+
+cerro17 = {
+    name = "Omar" 
+
+    dynasty = cerro
+    rite = montane
+    culture = alpine
+
+    father = cerro14
+    mother = cerro15
+
+    2662.7.12 = {
+        birth = yes
+    }
+}
+
+cerro22 = {
+    name = "Penelope" 
+    female = yes
+
+    rite = montane
+    culture = alpine
+
+    father = cerro1
+    mother = cerro2
+
+    sexuality = heterosexual
+
+    trait = callous
+    trait = humble
+    trait = brave
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 5
+    intrigue = 6
+    learning = 4
+    prowess = 7
+
+    trait = education_diplomacy_2
+
+    2636.6.22 = {
+        birth = yes
+    }
+
+    2665.7.25 = {
+        death = { death_reason = death_typhus }
+    }
+}
+
+mallee0 = {
+    name = "Jonathan"
+    culture = malleer
+    rite = anglo_catholic_rite
+    2646.2.3 = { birth = yes }
+}
+swanhill0 = {
+    name = "Lisa"
+    female = yes
+    culture = murrayan
+    rite = anglo_catholic_rite
+    2629.7.18 = { birth = yes }
+}
+
+buloke0 = {
+    name = "Terrick"
+    dynasty = smallhill
+    culture = murrayan
+    rite = anglo_catholic_rite
+    2620.11.10 = { 
+        birth = yes
+    }
+}
+wentworth0 = {
+    name = "Danielle"
+    female = yes
+    culture = murrayan
+    rite = anglo_catholic_rite
+    2620.11.10 = { 
+        birth = yes
+    }
+}
+balranald0 = {
+    name = "Graham"
+    culture = murrayan
+    rite = anglo_catholic_rite
+    2620.11.10 = { 
+        birth = yes
+    }
+}
+mildura0 = {
+    name = "Calabria"
+    female = yes
+    culture = murrayan
+    rite = anglo_catholic_rite
+    2620.11.10 = { 
+        birth = yes
+    }
+}
+
+wakool0 = {
+    name = "Farrer"
+    culture = murrayan
+    rite = anglo_catholic_rite
+    2613.3.11 = { birth = yes }
+}
+
+greenheart1 = {
+    name = "Shay" 
+    female = yes
+	dynasty = greenheart
+
+    rite = kellyan
+    culture = murrayan
+
+    sexuality = heterosexual
+	
+	trait = peasant_leader
+	trait = heresiarch
+	trait = intellect_good_1
+	trait = scarred
+	trait = holy_warrior
+
+    trait = arrogant
+    trait = ambitious
+    trait = patient
+
+    diplomacy = 8
+    martial = 8
+    stewardship = 6
+    intrigue = 8
+    learning = 5
+    prowess = 9
+
+    trait = education_martial_2
+
+    2606.2.12 = {
+        birth = yes
+    }
+
+}
+
+greenheart2 = {
+    name = "Tommy" 
+	dynasty = greenheart
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+	
+	mother = greenheart1
+
+    2634.7.12 = {
+        birth = yes
+    }
+	2638.7.5 = {
+        death = { death_reason = death_sickly }
+    }
+
+}
+
+greenheart3 = {
+    name = "Arlo" 
+	dynasty = greenheart
+
+    rite = anglo_catholic_rite
+    culture = murrayan
+	
+	mother = greenheart1
+
+    2636.10.20 = {
+        birth = yes
+    }
+	2653.7.5 = {
+        death = { death_reason = death_battle }
+    }
+
+}
+
+greenheart4 = {
+    name = "Ned" 
+	dynasty = greenheart
+
+    rite = kellyan
+    culture = murrayan
+	
+	mother = greenheart1
+	
+	diplomacy = 7
+    martial = 7
+    stewardship = 7
+    intrigue = 7
+    learning = 7
+    prowess = 8
+	
+	trait = education_martial_2
+
+    2638.5.17 = {
+        birth = yes
+    }
+
+}
+
+
+
+nsw_esquire0 = {
+    name = "Manfred" 
+
+    rite = kellyan
+    culture = murrumbidgeean
+
+    sexuality = asexual
+
+    trait = brave
+    trait = vengeful
+    trait = shy
+	
+	trait = peasant_leader
+
+    diplomacy = 4
+    martial = 6
+    stewardship = 5
+    intrigue = 7
+    learning = 6
+    prowess = 4
+
+    trait = education_martial_3
+
+    2588.8.23 = {
+        birth = yes
+    }
+
+}
+
+nsw_riversider0 = {
+    name = "Rober" 
+	
+	dynasty = riversider
+
+    rite = kellyan
+    culture = murrayan
+	
+    trait = brave
+    trait = vengeful
+    trait = shy
+	
+	trait = peasant_leader
+
+    diplomacy = 4
+    martial = 6
+    stewardship = 5
+    intrigue = 7
+    learning = 6
+    prowess = 4
+
+    trait = education_martial_3
+
+    2588.8.23 = {
+        birth = yes
+    }
+
+}

@@ -1,0 +1,47 @@
+﻿
+## TAOISM
+
+shangqing = {
+	name = shangqing
+	desc = shangqing_desc
+    faith = shangqing_faith
+    color = { 78 173 167 }
+    icon = shangqing
+
+	holy_sites = {
+		sydney
+		melbourne
+		brisbane
+		perth
+		adelaide
+	}
+
+    tenets = {
+        tenet_monasticism
+        tenet_asceticism
+        tenet_pacifism
+    }
+}
+
+xinyang = {
+    name = xinyang
+	desc = xinyang_desc
+    faith = xinyang_faith
+    color = { 177 58 1 }
+    icon = chinese_folk
+ 
+	holy_sites = {
+		sydney
+		melbourne
+		brisbane
+		perth
+		adelaide
+	}
+
+    tenets = {
+        tenet_ancestor_worship
+        tenet_esotericism
+        tenet_unreformed_syncretism
+    }
+
+}

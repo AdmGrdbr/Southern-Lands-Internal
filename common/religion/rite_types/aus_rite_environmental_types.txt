@@ -1,0 +1,164 @@
+﻿gnarlist = {
+	name = gnarlist
+	desc = gnarlist_desc
+	color = { 0 191 178 }
+	icon = gnarlist
+	faith = gnarlist
+
+	tenets = {
+		tenet_ritual_celebrations
+		tenet_sea_change
+		tenet_mendicant_preachers
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+		doctrine_pluralism_pluralistic
+		doctrine_theocracy_lay_clergy
+		doctrine_concubines
+		doctrine_divorce_allowed
+		doctrine_bastardry_legitimization
+		doctrine_kinslaying_extended_family_crime
+		doctrine_deviancy_crime
+		doctrine_clerical_function_alms_and_pacification
+		doctrine_clerical_gender_either
+		doctrine_clerical_marriage_allowed
+		doctrine_clerical_succession_temporal_appointment
+	}
+}
+
+bushwhacker = {
+	name = bushwhacker
+	desc = bushwhacker_desc
+	color = { 0 127 26 }
+	icon = bushwhacker
+	faith = naturalist
+
+	tenets = {
+		tenet_asceticism
+		tenet_sanctity_of_nature
+		tenet_mendicant_preachers
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+montane = {
+	name = montane
+	desc = montane_desc
+	color = { 71 204 135 }
+	icon = montane
+	faith = naturalist
+
+	tenets = {
+		tenet_cthonic_redoubts
+		tenet_sanctity_of_nature
+		tenet_land_of_plenty
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+		doctrine_funeral_sky_burial
+	}
+}
+
+landcare = {
+	name = landcare
+	desc = landcare_desc
+	color = { 109 206 30 }
+	icon = landcare
+	faith = naturalist
+
+	tenets = {
+		tenet_adaptive
+		tenet_sanctity_of_nature
+		tenet_pastoral_isolation
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+		doctrine_gender_equal
+		doctrine_homosexuality_shunned
+		doctrine_witchcraft_shunned
+	}
+}
+
+anthozoan = {
+	name = anthozoan
+	desc = anthozoan_desc
+	color = { 47 131 131 }
+	icon = anthozoan
+	faith = barrierite
+
+	tenets = {
+		tenet_sea_change
+		tenet_sanctity_of_nature
+		tenet_pastoral_isolation
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+		doctrine_pluralism_righteous
+		doctrine_theocracy_lay_clergy
+	}
+}
+
+intertidal = {
+	name = intertidal
+	desc = intertidal_desc
+	color = { 132 148 97 }
+	icon = intertidal
+	faith = barrierite
+
+	tenets = {
+		tenet_adaptive
+		tenet_sanctity_of_nature
+		tenet_inner_journey
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+		doctrine_pilgrimage_encouraged
+	}
+}
+
+greatwalk = {
+	name = greatwalk
+	desc = greatwalk_desc
+	color = { 0 127 26 }
+	icon = great_walk
+	faith = greatwalk
+
+	tenets = {
+		tenet_land_of_plenty
+		tenet_sanctity_of_nature
+		tenet_mendicant_preachers
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+		doctrine_pilgrimage_encouraged
+	}
+}
+
+ringoffire = {
+	name = ringoffire
+	desc = ringoffire_desc
+	color = { 204 135 71 }
+	icon = ringoffire
+	faith = ringoffire
+
+	tenets = {
+		tenet_cthonic_redoubts
+		tenet_sanctity_of_nature
+		tenet_aniconism
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+		doctrine_funeral_sky_burial
+		special_doctrine_treaty_of_waitangi
+	}
+}

@@ -1,0 +1,276 @@
+﻿
+thangkurayma = {
+	name = thangkurayma
+	desc = thangkurayma_desc
+	color = { 181 230 246 }
+	icon = thangkurayma
+	faith = thangkurayma
+
+	tenets = {
+		tenet_communal_identity
+		tenet_sanctity_of_nature
+		tenet_astrology
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+ngurunderi = {
+	name = ngurunderi
+	desc = ngurunderi_desc
+	color = { 35 42 112 }
+	icon = ngurunderi
+	faith = ngurunderi
+
+	tenets = {
+		tenet_communal_identity
+		tenet_ritual_celebrations
+		tenet_esotericism
+	}
+}
+
+tjukur = {
+	name = tjukur
+	desc = tjukur_desc
+	color = { 0 84 99 }
+	icon = tjukur
+	faith = tjukur
+
+	tenets = {
+		tenet_bone_pointing
+		tenet_esotericism
+	}
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_dulia
+		fallback_tenet = tenet_asceticism
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+nganwi = {
+	name = nganwi
+	desc = nganwi_desc
+	color = { 243 205 104 }
+	icon = nganwi
+	faith = nganwi
+
+	tenets = {
+		tenet_communal_identity
+		tenet_ritual_celebrations
+		tenet_esotericism
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+yura_muda = {
+	name = yura_muda
+	desc = yura_muda_desc
+	color = { 113 74 9 }
+	icon = yura_muda
+	faith = yura_muda
+
+	tenets = {
+		tenet_sanctity_of_nature
+		tenet_communal_identity
+		tenet_communal_possessions
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+wunggur = {
+	name = wunggur
+	desc = wunggur_desc
+	color = { 243 215 0 }
+	icon = wunggur
+	faith = wunggur
+
+	tenets = {
+		tenet_sacred_childbirth
+		tenet_communal_possessions
+		tenet_megaliths
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+magaya = {
+	name = magaya
+	desc = magaya_desc
+	color = { 130 36 22 }
+	icon = magaya
+	faith = magaya
+
+	tenets = {
+		tenet_ritual_celebrations
+		tenet_communal_identity
+		tenet_religious_legal_pronouncements
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+palaneri = {
+	name = palaneri
+	desc = palaneri_desc
+	color = { 249 185 0 }
+	icon = palaneri
+	faith = palaneri
+
+	tenet = {
+		tenet_sacred_childbirth
+		tenet_ritual_celebrations
+		tenet_sea_change
+		}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+altyerre = {
+	name = altyerre
+	desc = altyerre_desc
+	color = { 248 135 4 }
+	icon = altyerre
+	faith = altyerre
+
+	tenet = {
+		tenet_reincarnation
+		tenet_bone_pointing
+	}
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_dulia
+		fallback_tenet = tenet_asceticism
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+tjukurpa = {
+	name = tjukurpa
+	desc = tjukurpa_desc
+	color = { 229 109 4 }
+	icon = tjukurpa
+	faith = tjukurpa
+
+	tenet = {
+		tenet_communal_possessions
+		tenet_adorcism
+		tenet_ritual_celebrations
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+tingarri = {
+	name = tingarri
+	desc = tingarri_desc
+	color = { 229 109 4 }
+	icon = lost_tribe
+	faith = tingarri
+
+	tenets = {
+		tenet_communal_possessions
+		tenet_pastoral_isolation
+		tenet_gnosticism
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+thuwathu = {
+	name = thuwathu
+	desc = thuwathu_desc
+	color = { 248 135 4 }
+	icon = thuwathu
+	faith = thuwathu
+
+	tenets = {
+		tenet_pentarchy
+		tenet_hedonistic
+		tenet_communal_identity
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+ngalyod = {
+	name = ngalyod
+	desc = ngalyod_desc
+	color = { 159 106 22 }
+	icon = ngalyod
+	faith = ngalyod
+
+	tenets = {
+		tenet_communal_possessions
+		tenet_communal_identity
+		tenet_sacred_childbirth
+	}
+
+	doctrines = {
+		doctrine_witchcraft_virtuous
+		doctrine_funeral_nature_burial
+		unreformed_faith_doctrine
+	}
+}
+
+niyakara = {
+	name = niyakara
+	desc = niyakara_desc
+	color = { 159 106 22 }
+	icon = niyakara
+	faith = niyakara
+
+	tenets = {
+		tenet_adorcism
+		tenet_sanctity_of_nature
+		tenet_communal_identity
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+kundaam = {
+	name = kundaam
+	desc = kundaam_desc
+	color = { 248 135 4 }
+	icon = kundaam
+	faith = kundaam
+
+	tenets = {
+		tenet_sanctity_of_nature
+		tenet_ancestor_worship
+		tenet_communal_identity
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}

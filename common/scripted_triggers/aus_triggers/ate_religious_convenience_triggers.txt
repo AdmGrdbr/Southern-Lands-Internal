@@ -1,0 +1,916 @@
+﻿# THIS TRIGGER WORKS OFF OF CHARACTERS. You have a character, then run this trigger off of them to see whether their faith's foundational faith matches
+ate_foundational_faith_trigger = {
+	trigger_if = {
+		limit = {
+			exists = this
+			this.faith = { has_variable = foundational_faith }
+		}
+		this.faith.var:foundational_faith = $FAITH$
+	}
+	trigger_else = { always = no }
+}
+
+# THIS TRIGGERS WORKS OFF OF FAITHS. You have a faith, then run this trigger off of them to see whether their foundational faith matches
+ate_faith_based_foundational_faith_trigger = {
+	trigger_if = {
+		limit = {
+			exists = this
+			this = { has_variable = foundational_faith }
+		}
+		this.var:foundational_faith = $FAITH$
+	}
+	trigger_else = { always = no }
+}
+
+ate_characters_faith_or_descendant_trigger = {
+	trigger_if = {
+		limit = {
+			exists = this
+			this.faith = { has_variable = foundational_faith }
+		}
+		this.faith.var:foundational_faith = $FAITH$
+	}
+	trigger_else = { this.faith = $FAITH$ }
+}
+
+ate_is_faith_or_descendant_trigger = {
+	trigger_if = {
+		limit = {
+			exists = this
+			this = { has_variable = foundational_faith }
+		}
+		this.var:foundational_faith = $FAITH$
+	}
+	trigger_else = { this = $FAITH$ }
+}
+
+has_standard_holy_building = { #Needed for the generic holy building decisions
+	OR = {
+		has_building_or_higher = holy_site_cathedral_01
+		has_building_or_higher = holy_site_mosque_01
+		has_building_or_higher = holy_site_synagogue_01
+		has_building_or_higher = holy_site_pagan_grand_temple_01
+		has_building_or_higher = holy_site_indian_grand_temple_01
+		has_building_or_higher = holy_site_civic_grand_temple_01
+		has_building_or_higher = holy_site_other_grand_temple_01
+	}
+}
+
+has_correct_holy_building = { #Use for 00_special_building requirements only
+	OR = {
+		AND = {
+			scope:holder.faith = {
+				OR = {
+					has_doctrine = doctrine_building_cathedral
+					has_doctrine = tenet_inter_faith_services
+					has_doctrine = tenet_christian_syncretism
+				}
+			}
+			OR = {
+				has_building = holy_site_cathedral_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:holder.faith = {
+					has_doctrine = doctrine_building_mosque
+				}
+				scope:holder.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						has_doctrine = tenet_islamic_syncretism
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_mosque_01
+			}
+		}
+		AND = {
+			OR = {
+			scope:holder.faith = {
+					has_doctrine = doctrine_building_synagogue
+				}
+				scope:holder.faith = {
+					has_doctrine = tenet_inter_faith_services
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_synagogue_01
+			}
+		}
+		AND = {
+			OR = {
+			scope:holder.faith = {
+					has_doctrine = doctrine_building_temple_fire
+				}
+				scope:holder.faith = {
+					has_doctrine = tenet_inter_faith_services
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_fire_temple_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:holder.faith = {
+					has_doctrine = doctrine_building_temple_harmonic
+				}
+			scope:holder.faith = {
+				OR = {
+					has_doctrine = tenet_inter_faith_services
+					#Syncretism Tenets
+					has_doctrine = tenet_eastern_syncretism
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_indian_grand_temple_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:holder.faith = {
+					has_doctrine = doctrine_building_temple_pagan
+				}
+				scope:holder.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_dreamtime_syncretism
+						has_doctrine = tenet_unreformed_syncretism
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_pagan_grand_temple_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:holder.faith = {
+					has_doctrine = doctrine_building_temple_civic
+				}
+				scope:holder.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						#
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_civic_grand_temple_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:holder.faith = {
+					has_doctrine = doctrine_building_temple_other
+				}
+				scope:holder.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_other_grand_temple_01
+			}
+		}
+	}
+}
+
+has_correct_holy_building_funeral = { #Use for funeral.txt and activity_values.txt
+	OR = {
+		AND = {
+			OR = {
+				scope:host.faith = {
+					has_doctrine = doctrine_building_cathedral
+				}
+				scope:host.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_christian_syncretism
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_cathedral_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:host.faith = {
+					has_doctrine = doctrine_building_mosque
+				}
+				scope:host.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_islamic_syncretism
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_mosque_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:host.faith = {
+					has_doctrine = doctrine_building_synagogue
+				}
+				scope:host.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						has_doctrine = tenet_jewish_syncretism
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_synagogue_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:host.faith = {
+					has_doctrine = doctrine_building_temple_fire
+				}
+				scope:host.faith = {
+					has_doctrine = tenet_inter_faith_services
+					has_doctrine = tenet_lightkeeper
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_fire_temple_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:host.faith = {
+					has_doctrine = doctrine_building_temple_harmonic
+				}
+				scope:host.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_eastern_syncretism
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_indian_grand_temple_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:host.faith = {
+					has_doctrine = doctrine_building_temple_pagan
+				}
+				scope:host.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_dreamtime_syncretism
+						has_doctrine = tenet_unreformed_syncretism
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_pagan_grand_temple_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:host.faith = {
+					has_doctrine = doctrine_building_temple_civic
+				}
+				scope:host.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_civic_grand_temple_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:host.faith = {
+					has_doctrine = doctrine_building_temple_other
+				}
+				scope:host.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_other_grand_temple_01
+			}
+		}
+	}
+}
+
+has_correct_standard_holy_building = {
+	OR = {
+		AND = {
+			has_building = holy_site_cathedral_01
+			OR = {
+				root.faith = {
+					has_doctrine = doctrine_building_cathedral
+				}
+				root.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_christian_syncretism
+					}
+				}
+			}
+		}
+		AND = {
+			has_building = holy_site_mosque_01
+			OR = {
+				root.faith = {
+					has_doctrine = doctrine_building_mosque
+				}
+				root.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_islamic_syncretism
+					}
+				}
+			}
+		}
+		AND = {
+			has_building = holy_site_synagogue_01
+			OR = {
+				root.faith = {
+					has_doctrine = doctrine_building_synagogue
+				}
+				root.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_jewish_syncretism
+					}
+				}
+			}
+		}
+		AND = {
+			has_building = holy_site_fire_temple_01
+			OR = {
+				root.faith = {
+					has_doctrine = doctrine_building_temple_fire
+				}
+				root.faith = {
+					has_doctrine = tenet_inter_faith_services
+					has_doctrine = tenet_lightkeeper
+				}
+			}
+
+		}
+		AND = {
+			has_building = holy_site_indian_grand_temple_01
+			OR = {
+				root.faith = {
+					has_doctrine = doctrine_building_temple_harmonic
+				}
+				root.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_eastern_syncretism
+					}
+				}
+			}
+		}
+		AND = {
+			has_building = holy_site_pagan_grand_temple_01
+			OR = {
+				root.faith = {
+					has_doctrine = doctrine_building_temple_pagan
+				}
+				root.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_dreamtime_syncretism
+						has_doctrine = tenet_unreformed_syncretism
+					}
+				}
+			}
+
+		}
+		AND = {
+			has_building = holy_site_civic_grand_temple_01
+			OR = {
+				root.faith = {
+					has_doctrine = doctrine_building_temple_civic
+				}
+				root.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+					}
+				}
+			}
+		}
+		AND = {
+			has_building = holy_site_other_grand_temple_01
+			OR = {
+				root.faith = {
+					has_doctrine = doctrine_building_temple_other
+				}
+				root.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+					}
+				}
+			}
+		}
+	}
+}
+
+has_correct_special_holy_building = {
+	#always = no ## AUS TODO
+	OR = {
+	# 	AND = {
+	# 		OR = {
+	# 			root.faith = {
+	# 				has_doctrine = doctrine_building_cathedral
+	# 			}
+	# 			root.faith = {
+	# 				OR = {
+	# 					has_doctrine = tenet_inter_faith_services
+	# 					#Syncretism Tenets
+	# 					has_doctrine = tenet_christian_syncretism
+	# 				}
+	# 			}
+	# 		}
+	# 		OR = {
+	# 			has_building_or_higher = billy_graham_library
+	# 			has_building_or_higher = dc_national_basilica
+	# 			has_building_or_higher = las_lajas
+	# 			has_building_or_higher = st_anne_basilica
+	# 			has_building_or_higher = cathedral_se
+	# 			has_building_or_higher = chicago_white_city_complex_cathedral
+	# 		}
+	# 	}
+	# 	AND = {
+	# 		OR = {
+	# 			root.faith = {
+	# 				has_doctrine = doctrine_building_mosque
+	# 			}
+	# 			root.faith = {
+	# 				OR = {
+	# 					has_doctrine = tenet_inter_faith_services
+	# 					#Syncretism Tenets
+	# 					has_doctrine = tenet_islamic_syncretism
+	# 				}
+	# 			}
+	# 		}
+	# 		OR = {
+	# 			has_building_or_higher = dc_islamic_center
+	# 			has_building_or_higher = dearborn_islamic_center_1
+	# 			has_building_or_higher = great_mosque_of_orange
+	# 			has_building_or_higher = chicago_white_city_complex_mosque
+	# 		}
+	# 	}
+	# 	AND = {
+	# 		OR = {
+	# 			county.holder.faith = {
+	# 				has_doctrine = doctrine_building_synagogue
+	# 			}
+	# 			county.holder.faith = {
+	# 				OR = {
+	# 					has_doctrine = tenet_inter_faith_services
+	# 					#Syncretism Tenets
+	# 					has_doctrine = tenet_jewish_syncretism
+	# 				}
+	# 			}
+	# 		}
+	# 		OR = {
+	# 			has_building_or_higher = dc_adas_israel
+	# 			has_building_or_higher = chicago_white_city_complex_synagogue
+	# 		}
+	# 	}
+	# 	AND = {
+	# 		OR = {
+	# 			root.faith = {
+	# 				has_doctrine = doctrine_building_temple_fire
+	# 			}
+	# 			root.faith = {
+	# 				has_doctrine = tenet_inter_faith_services
+	# 				has_doctrine = tenet_lightkeeper
+	# 			}
+	# 		}
+	# 		OR = {
+	# 			has_building_or_higher = sunsphere_ruined
+	# 			has_building_or_higher = mariners_church
+	# 			has_building_or_higher = chicago_white_city_complex_fire_temple
+	# 		}
+	# 	}
+	# 	AND = {
+	# 		OR = {
+	# 			root.faith = {
+	# 				has_doctrine = doctrine_building_temple_harmonic
+	# 			}
+	# 			root.faith = {
+	# 				OR = {
+	# 					has_doctrine = tenet_inter_faith_services
+	# 					#Syncretism Tenets
+	# 					has_doctrine = tenet_eastern_syncretism
+	# 				}
+	# 			}
+	# 		}
+	# 		OR = {
+	# 			has_building_or_higher = chicago_white_city_complex_harmonic
+	# 		}
+	# 	}
+	# 	AND = {
+	# 		OR = {
+	# 			root.faith = {
+	# 				has_doctrine = doctrine_building_temple_pagan
+	# 			}
+	# 			root.faith = {
+	# 				OR = {
+	# 					has_doctrine = tenet_inter_faith_services
+	# 					#Syncretism Tenets
+	# 					has_doctrine = tenet_native_syncretism
+	# 					has_doctrine = tenet_unreformed_syncretism
+	# 					has_doctrine = tenet_trailwalker_syncretism
+	# 				}
+	# 			}
+	# 		}
+	# 		OR = {
+	# 			has_building_or_higher = teatro_griego
+	# 			has_building_or_higher = detroit_stadium
+	# 			has_building_or_higher = chicago_white_city_complex_pagan
+	# 		}
+	# 	}
+		AND = {
+			root.faith = {
+				OR = {
+					has_doctrine = doctrine_building_temple_civic
+					has_doctrine = tenet_inter_faith_services
+				}
+			}
+			OR = {
+				has_building_or_higher = parliament_house_old
+			}
+		}
+	# 	AND = {
+	# 		OR = {
+	# 			root.faith = {
+	# 				has_doctrine = doctrine_building_temple_other
+	# 			}
+	# 			root.faith = {
+	# 				OR = {
+	# 					has_doctrine = tenet_inter_faith_services
+	# 					#Syncretism Tenets
+	# 					has_doctrine = tenet_astronomer_syncretism
+	# 				}
+	# 			}
+	# 		}
+	# 		OR = {
+	# 			has_building_or_higher = detroit_masonic_temple
+	# 			has_building_or_higher = chicago_white_city_complex_other
+	# 		}
+	# 	}
+	}
+}
+
+has_attacker_correct_holy_building = { #Use for protect_holy_site_war requirements only
+	OR = {
+		AND = {
+			OR = {
+				scope:attacker.faith = {
+					has_doctrine = doctrine_building_cathedral
+				}
+				scope:attacker.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_christian_syncretism
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_cathedral_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:attacker.faith = {
+					has_doctrine = doctrine_building_mosque
+				}
+				scope:attacker.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_islamic_syncretism
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_mosque_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:attacker.faith = {
+					has_doctrine = doctrine_building_synagogue
+				}
+				scope:attacker.faith = {
+					has_doctrine = tenet_inter_faith_services
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_synagogue_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:attacker.faith = {
+					has_doctrine = doctrine_building_temple_fire
+				}
+				scope:attacker.faith = {
+					has_doctrine = tenet_inter_faith_services
+					has_doctrine = tenet_lightkeeper
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_fire_temple_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:attacker.faith = {
+					has_doctrine = doctrine_building_temple_harmonic
+				}
+				scope:attacker.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_eastern_syncretism
+					}
+				}
+				OR = {
+					has_building_or_higher = holy_site_indian_grand_temple_01
+				}
+			}
+		}
+		AND = {
+			OR = {
+				scope:attacker.faith = {
+					has_doctrine = doctrine_building_temple_pagan
+				}
+				scope:attacker.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+						has_doctrine = tenet_dreamtime_syncretism
+						has_doctrine = tenet_unreformed_syncretism
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_pagan_grand_temple_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:attacker.faith = {
+					has_doctrine = doctrine_building_temple_civic
+				}
+				scope:attacker.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_civic_grand_temple_01
+			}
+		}
+		AND = {
+			OR = {
+				scope:attacker.faith = {
+					has_doctrine = doctrine_building_temple_other
+				}
+				scope:attacker.faith = {
+					OR = {
+						has_doctrine = tenet_inter_faith_services
+						#Syncretism Tenets
+					}
+				}
+			}
+			OR = {
+				has_building_or_higher = holy_site_other_grand_temple_01
+			}
+		}
+	}
+}
+
+is_constructing_holy_building = {
+	OR = {
+		has_county_modifier = holy_building_construction_special
+		has_county_modifier = holy_building_construction_cathedral
+		has_county_modifier = holy_building_construction_mosque
+		has_county_modifier = holy_building_construction_synagogue
+		has_county_modifier = holy_building_construction_temple_fire
+		has_county_modifier = holy_building_construction_temple_harmonic
+		has_county_modifier = holy_building_construction_temple_pagan
+		has_county_modifier = holy_building_construction_temple_civic
+		has_county_modifier = holy_building_construction_temple_other
+		has_county_modifier = holy_building_demolishing_quarry
+		has_county_modifier = holy_building_demolishing_scrap
+	}
+}
+
+is_religiously_protected = {
+	OR = {
+		AND = {
+			top_liege = root
+			is_ruler = yes
+			is_independent_ruler = no
+			vassal_contract_has_flag = religiously_protected
+		}
+		any_liege_or_above = {
+			top_liege = root
+			is_ruler = yes
+			is_independent_ruler = no
+			vassal_contract_has_flag = religiously_protected
+		}
+	}
+}
+
+faith_building_tradition_cathedral = {
+	OR = {
+		has_doctrine = doctrine_building_cathedral
+		has_doctrine = tenet_inter_faith_services
+		religion_tag = christianity_religion
+		has_doctrine = tenet_christian_syncretism
+	}
+}
+
+faith_building_tradition_cathedral_can_select = {
+	OR = {
+		faith_building_tradition_cathedral = yes
+		doctrine:doctrine_building_cathedral = { is_in_list = selected_doctrines }
+		doctrine:tenet_inter_faith_services = { is_in_list = selected_doctrines }
+		doctrine:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+	}
+}
+
+faith_building_tradition_mosque = {
+	OR = {
+		has_doctrine = doctrine_building_mosque
+		has_doctrine = tenet_inter_faith_services
+		religion_tag = islam_religion
+		has_doctrine = tenet_islamic_syncretism
+	}
+}
+
+faith_building_tradition_mosque_can_select = {
+	OR = {
+		faith_building_tradition_mosque = yes
+		doctrine:doctrine_building_mosque = { is_in_list = selected_doctrines }
+		doctrine:tenet_inter_faith_services = { is_in_list = selected_doctrines }
+		doctrine:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+	}
+}
+
+faith_building_tradition_synagogue = {
+	OR = {
+		has_doctrine = doctrine_building_synagogue
+		has_doctrine = tenet_inter_faith_services
+		religion = religion:judaism_religion
+		has_doctrine = tenet_jewish_syncretism
+	}
+}
+
+faith_building_tradition_synagogue_can_select = {
+	OR = {
+		faith_building_tradition_synagogue = yes
+		doctrine:doctrine_building_synagogue = { is_in_list = selected_doctrines }
+		doctrine:tenet_inter_faith_services = { is_in_list = selected_doctrines }
+		doctrine:tenet_jewish_syncretism = { is_in_list = selected_doctrines }
+	}
+}
+
+faith_building_tradition_temple_fire = {
+	OR = {
+		has_doctrine = doctrine_building_temple_fire
+		has_doctrine = tenet_inter_faith_services
+		religion_tag = zoroastrianism_religion
+		has_doctrine = tenet_lightkeeper
+	}
+}
+
+faith_building_tradition_temple_fire_can_select = {
+	OR = {
+		faith_building_tradition_temple_fire = yes
+		doctrine:doctrine_building_temple_fire = { is_in_list = selected_doctrines }
+		doctrine:tenet_inter_faith_services = { is_in_list = selected_doctrines }
+		doctrine:tenet_lightkeeper = { is_in_list = selected_doctrines }
+	}
+}
+
+faith_building_tradition_temple_harmonic = {
+	OR = {
+		has_doctrine = doctrine_building_temple_harmonic
+		has_doctrine = tenet_inter_faith_services
+		religion_tag = buddhism_religion
+		religion_tag = jainism_religion
+		religion_tag = hinduism_religion
+		has_doctrine = tenet_eastern_syncretism
+	}
+}
+
+
+faith_building_tradition_temple_harmonic_can_select = {
+	OR = {
+		faith_building_tradition_temple_harmonic = yes
+		doctrine:doctrine_building_temple_harmonic = { is_in_list = selected_doctrines }
+		doctrine:tenet_inter_faith_services = { is_in_list = selected_doctrines }
+		doctrine:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+	}
+}
+
+faith_building_tradition_temple_pagan = {
+	OR = {
+		has_doctrine = doctrine_building_temple_pagan
+		has_doctrine = tenet_inter_faith_services
+		has_doctrine = tenet_dreamtime_syncretism
+		has_doctrine = tenet_unreformed_syncretism
+	}
+}
+
+faith_building_tradition_temple_pagan_can_select = {
+	OR = {
+		faith_building_tradition_temple_pagan = yes
+		doctrine:doctrine_building_temple_pagan = { is_in_list = selected_doctrines }
+		doctrine:tenet_inter_faith_services = { is_in_list = selected_doctrines }
+
+		#doctrine:tenet_native_syncretism = { is_in_list = selected_doctrines }
+		doctrine:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+	}
+}
+
+faith_building_tradition_temple_civic = {
+	OR = {
+		has_doctrine = doctrine_building_temple_civic
+		has_doctrine = tenet_inter_faith_services
+	
+	}
+}
+
+faith_building_tradition_temple_civic_can_select = {
+	OR = {
+		faith_building_tradition_temple_civic = yes
+		doctrine:doctrine_building_temple_civic = { is_in_list = selected_doctrines }
+		doctrine:tenet_inter_faith_services = { is_in_list = selected_doctrines }
+
+	}
+}
+
+faith_building_tradition_temple_other = {
+	OR = {
+		has_doctrine = doctrine_building_temple_other
+		has_doctrine = tenet_inter_faith_services
+		religion_tag = universal_religion
+	}
+}
+
+faith_building_tradition_temple_other_can_select = {
+	OR = {
+		faith_building_tradition_temple_other = yes
+		doctrine:doctrine_building_temple_other = { is_in_list = selected_doctrines }
+		doctrine:tenet_inter_faith_services = { is_in_list = selected_doctrines }
+	}
+}
+
+
+# has_locked_hof = {
+# 	OR = {
+# 		has_doctrine_parameter = maintains_head_of_faith_on_creation
+# 		has_doctrine_parameter = follows_americanist_presidency
+# 		has_doctrine_parameter = follows_grand_command
+# 		has_doctrine_parameter = follows_council_presidency
+# 		has_doctrine_parameter = follows_nohoch_tata
+# 		this = faith:jolljepunco
+# 	}
+# }

@@ -1,0 +1,11 @@
+﻿## ATE
+high_republic_vassal = {
+	admin_province_contract = high_republic_provinces
+
+	contracts = {
+		high_republic_obligations
+		high_republic_provinces
+	}
+
+	modify_contract_layout = admin
+}

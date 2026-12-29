@@ -1,0 +1,1045 @@
+﻿yunupingu1 = {
+    name = "Djalu" 
+
+    dynasty = yunupingu
+    rite = magaya
+    culture = yolngu
+
+    trait = generous
+    trait = calm
+
+    diplomacy = 10
+    martial = 10
+    stewardship = 10
+    intrigue = 10
+    learning = 15
+    prowess = 10
+
+    trait = education_learning_3
+
+    2604.12.14 = {
+        birth = yes
+    }
+}
+
+darwin0 = {
+    name = "Charles"
+    culture = topender
+	rite = nackeroo
+	dynasty = beagle
+	
+	father = beagle0
+	
+	martial = 8
+	diplomacy = 6
+	stewardship = 7
+	intrigue = 8
+	learning = 5
+	
+	trait = arrogant
+	trait = arbitrary
+	trait = forgiving
+	
+    2636.1.1 = { birth = yes }
+}
+
+beagle0 = {
+    name = "Charles"
+    culture = topender
+	rite = nackeroo
+	dynasty = beagle
+	
+	father = beagle1
+	
+	trait = brave
+	trait = arbitrary
+	trait = ambitious
+	
+    2606.1.1 = { birth = yes }
+	2650.1.8 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+beagle1 = {
+    name = "Franco"
+    culture = topender
+	rite = nackeroo
+	dynasty = beagle
+	
+    2580.1.1 = { birth = yes }
+	2634.1.8 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+beagle2 = {
+    name = "Artemis"
+    culture = topender
+	rite = nackeroo
+	dynasty = beagle
+	
+	female = yes
+	
+	father = beagle1
+	
+    2637.1.1 = { birth = yes }
+}
+
+beagle3 = {
+    name = "Gale"
+    culture = topender
+	rite = nackeroo
+	dynasty = beagle
+	
+	female = yes
+	
+	mother = beagle2
+	
+    2649.2.14 = { birth = yes }
+}
+
+beagle5 = {
+    name = "Bert"
+    culture = topender
+	rite = nackeroo
+	dynasty = beagle
+	
+	father = beagle4
+	
+	female = no
+	
+    2617.6.1 = { birth = yes }
+}
+
+beagle4 = {
+    name = "Maxim"
+    culture = topender
+	rite = nackeroo
+	dynasty = beagle
+	
+	trait = zealous
+	trait = stubborn
+	trait = gregarious
+	
+	martial = 9
+	diplomacy = 4
+	stewardship = 7
+	intrigue = 6
+	learning = 4
+	prowess = 7
+	
+	female = no
+	
+    2597.5.12 = { birth = yes }
+}
+
+broome0 = {
+    name = "Napoleon"
+    dynasty = upfield
+    culture = topender
+	rite = indigenous
+    2626.1.1 = { birth = yes }
+}
+
+kokalango0 = {
+    name = "Rrurrambu" 
+
+    dynasty = kokalango
+    rite = magaya
+    culture = yolngu
+
+    trait = content
+    trait = arbitrary
+	trait = forgiving
+
+    diplomacy = 7
+    martial = 7
+    stewardship = 7
+    intrigue = 7
+    learning = 5
+    prowess = 7
+
+    trait = education_stewardship_2
+
+    2603.8.14 = {
+        birth = yes
+    }
+}
+
+Madarrpa0 = {
+    name = "Marrirra" 
+
+    dynasty = madarrpa
+    rite = magaya
+    culture = yolngu
+
+    trait = zealous
+    trait = arbitrary
+	trait = diligent
+
+    diplomacy = 6
+    martial = 10
+    stewardship = 6
+    intrigue = 6
+    learning = 5
+    prowess = 6
+
+    trait = education_martial_2
+
+    2607.4.10 = {
+        birth = yes
+    }
+}
+
+wharfinger0 = {
+    name = "Bebe" 
+	
+	father = wharfinger1
+
+    dynasty = wharfinger
+    rite = wunggur
+    culture = wororra
+
+    trait = compassionate
+    trait = humble
+	trait = diligent
+
+    trait = education_diplomacy_2
+
+    2644.7.10 = {
+        birth = yes
+    }
+}
+
+wharfinger1 = {
+    name = "Trevor" 
+
+    dynasty = wharfinger
+    rite = wunggur
+    culture = wororra
+
+    trait = brave
+    trait = ambitious
+	trait = diligent
+
+    trait = education_martial_3
+
+    2610.5.5 = {
+        birth = yes
+    }
+	
+	2662.10.4 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+miluwindi0 = {
+    name = "Hercules" 
+	
+	mother = miluwindi2
+	father = miluwindi1
+
+    dynasty = miluwindi
+    rite = jandamarran
+    culture = bunuba
+    trait = zealous
+    trait = brave
+	trait = vengeful
+	
+	trait = desert_warrior
+
+    trait = education_martial_2
+
+    2639.11.11 = {
+        birth = yes
+    }
+}
+
+nyikina-mangala0 = {
+    name = "Annie_Nayina"
+    female = yes
+    dynasty = loongkoonan 
+    culture = nyikina_mangala
+    rite = indigenous
+    2642.3.4 = {
+        birth = yes
+    }
+}
+bardi-jawi0 = {
+    name = "Norman"
+    dynasty = djamar
+    culture = bardi_jawi
+    rite = indigenous
+    2645.1.1 = {
+        birth = yes
+    }
+}
+karajarri0 = {
+    name = "John_Dodo"
+    dynasty = la_grange
+    culture = karajarri
+    rite = indigenous
+    2645.1.1 = {
+        birth = yes
+    }
+}
+
+ngarinyin0 = {
+    name = "Robin"
+    dynasty = bandaiyan
+    culture = ngarinyin
+    rite = wunggur
+    2633.9.19 = {
+        birth = yes
+    }
+}
+
+balanggarra0 = {
+    name = "Drysdale"
+    culture = wororra
+    rite = indigenous
+    2645.1.1 = {
+        birth = yes
+    }
+}
+
+# jamindjung0 = {
+#     name = "Hanley"
+#     culture = jamindjung
+#     rite = indigenous
+#     2645.1.1 = {
+#         birth = yes
+#     }
+# }
+# wagiman0 = {
+#     name = "Tindale"
+#     culture = wagiman
+#     rite = indigenous
+#     2645.1.1 = {
+#         birth = yes
+#     }
+# }
+# malak-malak0 = {
+#     name = "Tyerraty"
+#     culture = malak_malak
+#     rite = indigenous
+#     2645.1.1 = {
+#         birth = yes
+#     }
+# }
+# maung0 = {
+#     name = "Lazarus"
+#     culture = maung
+#     rite = indigenous
+#     2645.1.1 = {
+#         birth = yes
+#     }
+# }
+# iwaidja0 = {
+#     name = "Yamirr"
+#     female = yes
+#     culture = iwaidja
+#     rite = indigenous
+#     2645.1.1 = {
+#         birth = yes
+#     }
+# }
+# anindilyakwa0 = {
+#     name = "Bakala"
+#     culture = anindilyakwa
+#     rite = indigenous
+#     2645.1.1 = {
+#         birth = yes
+#     }
+# }
+# yugul-mangi0 = {
+#     name = "Djambu"
+#     culture = yugul_mangi
+#     rite = indigenous
+#     2645.1.1 = {
+#         birth = yes
+#     }
+# }
+# alawa0 = {
+#     name = "Larrakia"
+#     female = yes
+#     culture = alawa
+#     rite = indigenous
+#     2645.1.1 = {
+#         birth = yes
+#     }
+# }
+
+gudanji0 = {
+    name = "Angie"
+    dynasty = kakaringa
+    culture = gudanji
+    rite = indigenous
+    2645.1.1 = {
+        birth = yes
+    }
+}
+
+miluwindi1 = {
+    name = "Barber" 
+
+    dynasty = miluwindi
+    rite = jandamarran
+    culture = bunuba
+
+    trait = humble
+    trait = brave
+	trait = lazy
+
+    trait = education_stewardship_1
+
+    2618.11.21 = {
+        birth = yes
+    }
+	
+	2624.2.1 = {
+        add_spouse = miluwindi2
+    }
+	
+	2647.10.4 = {
+        death = { death_reason = death_battle }
+    }
+}
+
+miluwindi2 = {
+    name = "Rose" 
+	female = yes
+
+    dynasty = miluwindi
+    rite = jandamarran
+    culture = bunuba
+
+    trait = education_stewardship_2
+
+    2618.11.21 = {
+        birth = yes
+    }
+	
+	2647.10.8 = {
+        death = { death_reason = death_siege }
+    }
+}
+
+nt_walker0 = {
+    name = "Darby" 
+	female = yes
+
+    dynasty = nt_walker
+    rite = indigenous
+    culture = warlpiri
+
+    trait = stubborn
+    trait = brave
+	trait = vengeful
+
+    trait = education_stewardship_3
+
+    2609.5.17 = {
+        birth = yes
+    }
+}
+
+maynard0 = {
+    name = "Jaji" 
+
+    dynasty = maynard
+    rite = jandamarran
+    culture = warlpiri
+
+    trait = chaste
+    trait = brave
+	trait = sadistic
+
+    trait = education_martial_3
+
+    2637.8.18 = {
+        birth = yes
+    }
+}
+
+utemorrah0 = {
+    name = "Danna" 
+	female = yes
+
+    dynasty = utemorrah
+    rite = wunggur
+    culture = wororra
+
+    trait = wrathful
+    trait = content
+	trait = gluttonous
+
+    trait = education_diplomacy_3
+
+    2627.4.14 = {
+        birth = yes
+    }
+}
+
+questro0 = {
+    name = "Appian" 
+
+    dynasty = questro
+    rite = indigenous
+    culture = miriuwung_gajerrong
+
+    trait = generous
+    trait = brave
+	trait = gluttonous
+	
+	trait = adventurer
+
+    trait = education_martial_1
+
+    2640.2.2 = {
+        birth = yes
+    }
+}
+
+vincent_lingiari = {
+    name = "Appian" 
+
+    dynasty = lingiari
+    rite = indigenous
+    culture = ngumpit
+
+    trait = stubborn
+    trait = brave
+	trait = generous
+	
+	trait = peasant_leader
+
+    trait = education_diplomacy_4
+
+    1908.6.13 = {
+        birth = yes
+    }
+	
+	1966.6.13 = {
+        add_same_sex_spouse = blanche_nangi
+    }
+	
+	1988.1.21 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+blanche_nangi = {
+    name = "Blanche_Nangi" 
+
+    dynasty = lingiari
+    rite = indigenous
+    culture = ngumpit
+
+    trait = education_diplomacy_3
+
+    1908.6.13 = {
+        birth = yes
+    }
+	
+	1966.6.13 = {
+        add_spouse = vincent_lingiari
+    }
+	
+	1988.1.21 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+lingiari0 = {
+    name = "Joseph" 
+
+    dynasty = lingiari
+    rite = indigenous
+    culture = ngumpit
+
+    trait = vengeful
+    trait = arbitrary
+	trait = stubborn
+
+    trait = education_learning_2
+
+    2623.4.20 = {
+        birth = yes
+    }
+}
+
+nagor0 = {
+    name = "Ryder" 
+
+    dynasty = nagor
+    rite = ngalyod
+    culture = murrinh_patha
+
+    trait = gregarious
+    trait = trusting
+	trait = fickle
+
+    trait = education_diplomacy_3
+
+    2623.6.20 = {
+        birth = yes
+    }
+	
+	2624.2.1 = {
+        add_spouse = libby0
+    }
+}
+
+libby0 = {
+    name = "Terry" 
+	female = yes
+
+    dynasty = libby
+    rite = ngalyod
+    culture = wagiman
+
+    trait = deceitful
+    trait = gregarious
+	trait = humble
+
+    trait = education_diplomacy_1
+
+    2616.6.20 = {
+        birth = yes
+    }
+}
+
+libby1 = {
+    name = "Maria" 
+	female = yes
+	
+	mother = libby0
+
+    dynasty = libby
+    rite = ngalyod
+    culture = wagiman
+	
+	mother = libby0
+
+    2652.2.12 = {
+        birth = yes
+    }
+	
+	2666.1.1 = {
+        effect = {
+			create_betrothal = character:quilty2
+		}
+    }
+}
+
+quilty0 = {
+    name = "Edric" 
+
+    dynasty = quilty
+    rite = ngalyod
+    culture = jamindjung
+	
+	trait = gluttonous
+	trait = fickle
+	trait = just
+
+    2596.7.4 = {
+        birth = yes
+    }
+}
+
+quilty1 = {
+    name = "Gordon" 
+
+    dynasty = quilty
+    rite = ngalyod
+    culture = jamindjung
+	
+	father = quilty0
+
+    2618.7.4 = {
+        birth = yes
+    }
+}
+
+quilty2 = {
+    name = "Jaxon" 
+
+    dynasty = quilty
+    rite = ngalyod
+    culture = jamindjung
+	
+	father = quilty0
+
+    2620.5.4 = {
+        birth = yes
+    }
+}
+
+dalier0 = {
+    name = "Mildred" 
+
+    dynasty = dalier
+    rite = ngalyod
+    culture = malak_malak
+	
+	trait = compassionate
+	trait = patient
+	trait = arbitrary
+	
+	trait = education_stewardship_3
+
+    2600.4.11 = {
+        birth = yes
+    }
+}
+
+nadjamerrek0 = {
+    name = "Bobby" 
+
+    dynasty = nadjamerrek
+    rite = ngalyod
+    culture = bininj
+	
+	trait = brave
+	trait = patient
+	trait = arbitrary
+	
+	trait = education_martial_2
+
+    2634.2.19 = {
+        birth = yes
+    }
+}
+
+lamilami0 = {
+    name = "Mondalmi"
+	female = yes
+
+    dynasty = lamilami
+    rite = ngalyod
+    culture = maung
+	
+	trait = humble
+	trait = stubborn
+	trait = just
+	
+	trait = education_learning_2
+
+    2639.2.10 = {
+        birth = yes
+    }
+}
+
+rioli0 = {
+    name = "Francis"
+
+    dynasty = rioli
+    rite = palaneri
+    culture = tiwi
+	
+	trait = brave
+	trait = stubborn
+	trait = gregarious
+	
+	trait = education_martial_2
+
+    2646.5.5 = {
+        birth = yes
+    }
+}
+
+ngadalwuli0 = {
+    name = "Cyrus"
+
+    dynasty = ngadalwuli
+    rite = ngalyod
+    culture = iwaidja
+	
+	trait = calm
+	trait = greedy
+	trait = diligent
+	
+	trait = education_stewardship_2
+
+    2646.5.5 = {
+        birth = yes
+    }
+}
+
+alyandabu0 = {
+    name = "Lyman"
+
+    dynasty = alyandabu 
+    rite = ngalyod
+    culture = kungarakany
+	
+	trait = brave
+	trait = stubborn
+	trait = gregarious
+	
+	trait = education_stewardship_2
+
+    2627.2.15 = {
+        birth = yes
+    }
+}
+
+paspaley_1 = { # Michael Paspaley
+    name = "Michael"
+    dynasty = paspaley
+    dna = dna_paspaley_1
+
+    rite = "orthodox"
+    culture = "topender"
+
+    trait = ambitious
+    trait = deceitful
+    trait = gregarious
+    trait = education_intrigue_4
+
+    father = paspaley2
+
+    2639.4.27 = {
+        birth = yes
+    }
+
+    2666.4.24 = {
+        add_pressed_claim = title:c_darwin
+        add_pressed_claim = title:d_palmerston
+    }
+
+    2666.4.25 = {
+        add_character_flag = do_not_generate_starting_family
+    }
+
+}
+
+paspaley2 = { # Nick Paspaley
+    name = "Nick"
+    dynasty = paspaley
+    
+    rite = "orthodox"
+    culture = "topender"
+
+    2610.8.28 = {
+        birth = yes
+    }
+
+    2665.4.25 = {
+        death = yes
+    }
+}
+
+paspaley3 = { # IRL Theodosis Paspaley
+    name = "Theodosis"
+    dynasty = paspaley
+    
+    rite = "orthodox"
+    culture = "hellenic"
+
+    1860.8.28 = {
+        birth = yes
+    }
+
+    1921.4.25 = {
+        death = yes
+    }
+}
+
+paspaley4 = { # IRL Nicholas Paspaley
+    name = "Nicholas"
+    dynasty = paspaley
+    father = paspaley3
+    
+    rite = "orthodox"
+    culture = "hellenic"
+
+    1913.11.14 = {
+        birth = yes
+    }
+
+    1984.3.20 = {
+        death = yes
+    }
+}
+
+paspaley6 = { # IRL Michael Paspaley
+    name = "Michael"
+    dynasty = paspaley
+    father = paspaley3
+    
+    rite = "orthodox"
+    culture = "hellenic"
+
+    1911.11.14 = {
+        birth = yes
+    }
+
+    1972.10.17 = {
+        death = yes
+    }
+}
+
+paspaley5 = { # IRL Nicholas Paspaley Jnr
+    name = "Nicholas"
+    dynasty = paspaley
+    father = paspaley4
+    
+    rite = "orthodox"
+    culture = "hellenic"
+
+    1948.11.14 = {
+        birth = yes
+    }
+
+    2026.3.20 = {
+        death = yes
+    }
+}
+
+stevehatton = {
+    name = "Steve"
+    dynasty = hatton
+
+    rite = "episcopalian"
+    culture = "topender"
+
+    1948.1.28 = {
+        birth = yes
+    }
+    1988.1.1 = { give_nickname = nick_hatton_flusher }
+    2026.3.20 = {
+        death = yes
+    }
+}
+
+marshallperron = {
+    name = "Marshall"
+    dynasty = perron
+    
+    rite = "nackeroo"
+    culture = "topender"
+
+    1942.2.5 = {
+        birth = yes
+    }
+    1988.1.1 = { give_nickname = nick_perron_merciful }
+    2026.3.20 = {
+        death = yes
+    }
+}
+
+shanestone = {
+    name = "Shane"
+    dynasty = stone2
+
+    rite = "episcopalian"
+    culture = "topender"
+
+    1950.9.25 = {
+        birth = yes
+    }
+    1988.1.1 = { give_nickname = nick_stone_redneck }
+    2026.3.20 = {
+        death = yes
+    }
+}
+
+crocodiledundee = {
+    name = "Mick"
+    dynasty = dundee
+
+    trait = peasant_leader
+
+    rite = "ballader"
+    culture = "topender"
+
+    1954.10.1 = {
+        birth = yes
+    }
+    1988.1.1 = { give_nickname = nick_crocodiledundee }
+    1999.8.3 = {
+        death = yes
+    }
+
+}
+
+dennisburke = {
+    name = "Dennis"
+    dynasty = burke
+
+    trait = education_martial_4
+
+    rite = "nackeroo"
+    culture = "topender"
+
+    1948.9.22 = {
+        birth = yes
+    }
+    1988.1.1 = { give_nickname = nick_burke_general }
+    2026.3.20 = {
+        death = yes
+    }
+}
+
+grooteisland1 = {
+    name = "Nandjiwarra"
+    dynasty = wurramara
+
+    trait = calm
+    trait = patient
+    trait = content
+    trait = education_diplomacy_3
+
+    rite = "anglican"
+    culture = "anindilyakwa"
+
+    2610.5.21 = {
+        birth = yes
+    }
+}
+
+yugulmangiguy1 = {
+    name = "Gary"
+    dynasty = nt_roberts     
+    culture = "yugul_mangi"
+    rite = "magaya"
+    father = yugulmangiguy3
+
+    trait = twin
+
+    2645.1.1 = {
+        birth = yes
+    }
+ }
+
+yugulmangiguy2 = {
+    name = "Larry"
+    dynasty = nt_roberts   
+    culture = yugul_mangi
+    rite = magaya
+    father = yugulmangiguy3
+
+    trait = twin
+
+    2645.1.1 = {
+        birth = yes
+    }
+ }
+
+yugulmangiguy3 = {
+    name = "Harry"
+    dynasty = nt_roberts
+    culture = yugul_mangi
+    rite = magaya
+
+    2604.3.20 = {
+        birth = yes
+    }
+    2665.4.11 = {
+        death = yes
+    }
+}

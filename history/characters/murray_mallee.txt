@@ -1,0 +1,160 @@
+﻿crown1 = {
+    name = "Enfield" 
+
+    dynasty = vic_crown
+    rite = sunraised
+    culture = grampian
+
+	father = crown3
+
+    trait = content
+    trait = brave
+	trait = calm
+
+    diplomacy = 10
+    stewardship = 20
+    learning = 15
+
+    trait = education_stewardship_2
+
+    2630.10.14 = {
+        birth = yes
+    }
+}
+
+crown2 = {
+    name = "Lee" 
+
+    dynasty = vic_crown
+    rite = sunraised
+    culture = grampian
+	
+	father = crown3
+
+    trait = ambitious
+    trait = brave
+	trait = arbitrary
+	
+	trait = adventurer
+	trait = disloyal
+
+    diplomacy = 10
+    martial = 20
+    intrigue = 15
+
+    trait = education_martial_3
+
+    2631.10.14 = {
+        birth = yes
+    }
+}
+
+crown3 = {
+    name = "Webley" 
+
+    dynasty = vic_crown
+    rite = sunraised
+    culture = murrayan
+
+    trait = generous
+    trait = just
+	trait = cynical
+
+
+    trait = education_learning_1
+
+    2596.5.5 = {
+        birth = yes
+    }
+}
+
+goolwa0 = {
+	name = "Unity"
+    female = yes
+    dynasty = finniss
+	culture = malleer
+    rite = uniting_church
+    2646.1.1 = {
+        birth = yes
+    }
+}
+
+ngarrindjeri0 = {
+	name = "Owen"
+    dynasty = karloan
+	culture = ngarrindjeri
+    rite = ngurunderi
+    2646.1.1 = {
+        birth = yes
+    }
+} 
+
+waikerie0 = {
+	name = "Sebastian"
+    dynasty = finniss
+	culture = malleer
+    rite = uniting_church
+    2646.1.1 = {
+        birth = yes
+    }
+}
+
+kingsrobe0 = {
+	name = "Charles"
+    dynasty = boothby
+	culture = malleer
+    rite = uniting_church
+    2646.1.1 = {
+        birth = yes
+    }
+}   
+
+hindmarsh0 = {
+    name = "Tucker"
+    dynasty = lowan
+    rite = sunraised
+    culture = grampian
+    2622.8.14 = { birth = yes }
+}
+
+eaglehawk0 = {
+    name = "Evelyn" 
+	female = yes
+
+    dynasty = eaglehawk
+    rite = uniting_church
+    culture = portman
+
+    trait = stubborn
+    trait = patient
+	trait = greedy
+
+	trait = lifestyle_traveler
+	trait = adventurer
+	trait = beauty_good_1
+
+    trait = education_diplomacy_3
+
+    2632.10.15 = {
+        birth = yes
+    }
+}
+
+kincraig0 = {
+    name = "Joseph" 
+
+    dynasty = kincraig
+    rite = uniting_church
+    culture = grampian
+
+    trait = lustful
+    trait = forgiving
+	trait = lazy
+
+
+    trait = education_martial_2
+
+    2636.12.12 = {
+        birth = yes
+    }
+}

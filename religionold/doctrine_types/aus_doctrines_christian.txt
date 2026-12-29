@@ -1,0 +1,117 @@
+﻿### Christian Communion
+    communion_anglican_doctrine = {
+		visible = yes
+        piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = communion_anglican_doctrine }
+				multiply = 0
+			}
+		}
+		parameters = {
+			hostility_override_communion_anglican_doctrine = 1
+            hostility_override_communion_catholic_doctrine = 1
+            hostility_override_communion_indigenous_doctrine = 1
+            hostility_override_communion_protestant_doctrine = 1
+			same_hof_hostility_override = 0
+		}
+    }
+    communion_catholic_doctrine = {
+		visible = yes
+        piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = communion_catholic_doctrine }
+				multiply = 0
+			}
+		}
+		parameters = {
+			hostility_override_communion_anglican_doctrine = 1
+            hostility_override_communion_catholic_doctrine = 1
+            hostility_override_communion_indigenous_doctrine = 1
+            hostility_override_communion_orthodox_doctrine = 1
+			same_hof_hostility_override = 0
+		}
+    }
+    communion_divergent_doctrine = {
+		visible = yes
+        piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = communion_divergent_doctrine }
+				multiply = 0
+			}
+		}
+		parameters = {
+			same_hof_hostility_override = 1
+		}
+    }
+	communion_indigenous_doctrine = {
+		visible = yes
+        piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = communion_indigenous_doctrine }
+				multiply = 0
+			}
+		}
+		parameters = {
+			hostility_override_communion_anglican_doctrine = 1
+            hostility_override_communion_catholic_doctrine = 1
+            hostility_override_communion_indigenous_doctrine = 1
+            hostility_override_communion_protestant_doctrine = 1
+			same_hof_hostility_override = 0
+		}
+    }	
+	communion_protestant_doctrine = {
+		visible = yes
+		piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = communion_protestant_doctrine }
+				multiply = 0
+			}
+			
+		}
+		parameters = {
+			hostility_override_communion_anglican_doctrine = 1
+            hostility_override_communion_indigenous_doctrine = 1
+            hostility_override_communion_protestant_doctrine = 1
+			same_hof_hostility_override = 0
+		}
+	}
+	communion_orthodox_doctrine = {
+		visible = yes
+		piety_cost = {
+			value = faith_doctrine_cost_high
+			if = {
+				limit = { has_doctrine = communion_orthodox_doctrine }
+				multiply = 0
+			}
+			
+		}
+		parameters = {
+			hostility_override_communion_anglican_doctrine = 1
+            hostility_override_communion_catholic_doctrine = 1
+            hostility_override_communion_orthodox_doctrine = 1
+			same_hof_hostility_override = 0
+		}
+	}
+	communion_radical_doctrine = {
+		visible = yes
+        piety_cost = {
+			value = faith_doctrine_cost_low
+			if = {
+				limit = { has_doctrine = communion_radical_doctrine }
+				multiply = 0
+			}
+		}
+		character_modifier = {
+			advantage_against_coreligionists = 5
+		}
+		parameters = {
+			# Radicals hate & are hated by everyone.
+			hostility_override_special_doctrine_is_christian_faith = 3
+		}
+    }
+

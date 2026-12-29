@@ -1,0 +1,363 @@
+
+k_moreton_bay = {
+    2666.1.1 = { change_development_level = 12 }
+    2666.1.1 = {
+        government = high_republic_government
+        holder = bridger0
+        succession_laws = { technocracy_elective_succession_law }
+    }
+}
+
+d_greater_brisbane = {
+    2666.1.1 = { change_development_level = 15 }
+    2666.1.1 = {
+        government = high_republic_government
+        holder = bridger0
+        succession_laws = { technocracy_elective_succession_law }
+    }
+}
+c_brisbane = {
+    2666.1.1 = { change_development_level = 22 }
+    2666.1.1 = {
+        holder = bridger0
+    }
+}
+c_logan = {
+    2666.1.1 = {
+        government = high_republic_government
+        holder = vegas0
+        liege = k_moreton_bay
+    }
+}
+c_ipswich = {
+    2666.1.1 = {
+        government = high_republic_government
+        holder = limestone0
+        liege = k_moreton_bay
+    }
+}
+c_moreton_bay = {
+    2666.1.1 = {
+        government = high_republic_government
+        holder = longman0
+        liege = k_moreton_bay
+    }
+}
+
+d_rous = {
+    2666.1.1 = { change_development_level = 14 }
+    2666.1.1 = {
+        government = high_republic_government
+        holder = dorado0
+    }    
+}
+c_gold_coast = {
+    2666.1.1 = { change_development_level = 18 }
+    2666.1.1 = {
+        holder = dorado0
+    }    
+}
+c_moreton_islands = {
+    2666.1.1 = {
+        holder = quandamooka0
+        liege = k_moreton_bay
+    }    
+}
+
+d_scenic_rim = {
+    2666.1.1 = {
+        holder = goldie0
+    }
+}
+c_beaudesert = {
+    2666.1.1 = {
+        holder = goldie0 
+    }
+}
+c_rathdowney = {
+    2666.1.1 = {
+        holder = goldie0
+    }
+}
+c_boonah_qld = {
+    2666.1.1 = {
+        holder = goldie0
+        liege = d_scenic_rim
+    }
+}
+
+
+d_lockyer_valley = {
+    2666.1.1 = {
+        holder = lockyer0
+    }
+}
+c_gatton = {
+    2666.1.1 = {
+        holder = lockyer0
+    } 
+}
+c_glen_rock = {
+    2666.1.1 = {
+        holder = lockyer0
+    } 
+}
+c_helidon = {
+    2666.1.1 = {
+        holder = lockyer0
+    } 
+}
+
+## KINGDOM of SUNSHINE
+
+k_sunshine = {
+    2666.1.1 = { change_development_level = 9 }
+}
+
+d_sunshine = {
+    2666.1.1 = { change_development_level = 10 }
+    2666.1.1 = {
+        holder = irwin2A
+    }
+}
+c_sunshine_coast = {
+    2666.1.1 = { change_development_level = 12 }   
+    2666.1.1 = {
+        holder = irwin2A
+    }
+}
+c_glass_house = {
+    2666.1.1 = {
+        holder = irwin2A
+    }
+}
+c_noosa_heads = {
+    2666.1.1 = {
+        holder = irwin2A
+    }
+}
+c_kenilworth = {
+    2666.1.1 = {
+        holder = sunshine0
+        liege = d_sunshine
+    }
+}
+
+d_wide_bay = {
+    2666.1.1 = {
+        holder = irwin2B
+    }
+}
+c_gympie ={
+    2666.1.1 = {
+        holder = irwin2B
+    }
+}
+c_kilkivan ={
+    2666.1.1 = {
+        holder = irwin2B
+    }
+}
+c_tuan ={
+    2666.1.1 = {
+        holder = irwin2B
+    }
+}
+c_wongi ={
+    2666.1.1 = {
+        holder = irwin2B
+    }
+}
+
+d_fraser_coast = {
+    2666.1.1 = { change_development_level = 8 }
+}
+c_maryborough_qld = {
+    2666.1.1 = {
+        holder = irwin2B
+    }
+}
+c_k'gari = {
+    2666.1.1 = {
+        holder = kgari0
+        liege = d_wide_bay
+    }
+}
+
+# D somerset
+d_somerset = {
+    2666.1.1 = {
+        holder = somerset0
+    }
+}
+c_kilcoy = {
+    2666.1.1 = {
+        holder = somerset0
+    }
+}
+c_esk = {
+    2666.1.1 = {
+        holder = somerset0
+    }
+}
+c_wivenhoe = {
+    2666.1.1 = {
+        holder = lockyer0
+    }
+}
+
+## KINGDOM of BURNETT
+
+k_burnett = {
+    2666.1.1 = { change_development_level = 3 }
+    2666.1.1 = {
+        holder = lungfish0
+    }
+}
+
+d_bundaberg = {
+    2666.1.1 = { change_development_level = 5 }
+    2666.1.1 = {
+        holder = irwin2B
+    }
+}
+c_bundaberg = {
+    2666.1.1 = { change_development_level = 10 }
+    2666.1.1 = {
+        holder = brewer0
+        liege = d_wide_bay
+    }
+}
+c_childers = {
+    2666.1.1 = {
+        holder = bundaburg0
+        liege = d_bundaberg
+    }
+}
+c_lake_paradise = {
+    2666.1.1 = {
+        holder = bundaburg0
+    }
+}
+c_monduran = {
+    2666.1.1 = {
+        holder = irwin2B
+    }
+}
+c_gin_gin = {
+    2666.1.1 = {
+        holder = irwin2B
+    }
+}
+
+
+d_gladstone = {
+    2666.1.1 = { change_development_level = 5 }
+    2666.1.1 = {
+        holder = gladstone0
+    }
+}
+c_gladstone = {
+    2666.1.1 = { change_development_level = 9 }
+    2666.1.1 = {
+        holder = gladstone0
+    }
+}
+c_agnes_water = {
+    2666.1.1 = {
+        holder = gladstone0
+    }
+}
+c_rodds_bay = {
+    2666.1.1 = {
+        holder = gladstone0
+    }
+}
+c_boyne_valley = {
+    2666.1.1 = {
+        holder = gladstone0
+    }
+}
+
+d_south_burnett = {
+    2666.1.1 = {
+        holder = lungfish1
+        liege = k_burnett
+    }
+}
+c_kingaroy = {
+    2666.1.1 = {
+        holder = lungfish1
+    }
+}
+c_wondai = {
+    2666.1.1 = {
+        holder = lungfish1
+    }
+}
+c_durah = {
+    2666.1.1 = {
+        holder = lungfish1
+    }
+}
+
+c_cherbourg = {
+    2666.1.1 = {
+        holder = cherbourg0
+    }
+}
+
+
+d_upper_burnett = {
+    2666.1.1 = {
+        holder = burnett0
+        liege = k_burnett
+    }
+}
+c_monto = {
+    2666.1.1 = {
+        holder = burnett0
+    }
+}
+c_cania = {
+    2666.1.1 = {
+        holder = burnett0
+    }
+}
+c_smalls = {
+    2666.1.1 = {
+        holder = burnett0
+    }
+}
+
+
+d_north_burnett = {
+    2666.1.1 = {
+        holder = lungfish0
+    }
+}
+c_eidsvold = {
+    2666.1.1 = {
+        holder = lungfish0
+    }
+}
+c_mount_perry = {
+    2666.1.1 = {
+        holder = lungfish0
+    }
+}
+c_gayndah = {
+    2666.1.1 = {
+        holder = lungfish0
+    }
+}
+c_boyne_river = {
+    2666.1.1 = {
+        holder = lungfish0
+    }
+}
+c_brovinia = {
+    2666.1.1 = {
+        holder = lungfish0
+    }
+}

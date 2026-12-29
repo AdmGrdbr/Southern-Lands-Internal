@@ -1,0 +1,420 @@
+﻿
+        ### KINGDOM of the RED CENTRE
+        k_red_centre = {
+            2666.1.1 = { change_development_level = 0 }
+        }
+
+        d_central_arrernte = {
+            2666.1.1 = { change_development_level = 1 }
+            2666.1.1 = {
+                holder = kennedy0
+                government = clan_government
+            }
+        }
+        c_alice_springs = {
+            2666.1.1 = { change_development_level = 5 }
+            2666.1.1 = {
+                holder = kennedy0
+            }
+        }
+        c_santa_teresa = {
+            2666.1.1 = { change_development_level = 2 }
+            2666.1.1 = {
+                holder = kennedy0
+            }
+        }
+        c_hart = {
+            2666.1.1 = { change_development_level = 2 }
+            2666.1.1 = {
+                holder = arrente0
+            }
+        }
+
+        d_wanggamala = {
+            2666.1.1 = { change_development_level = 0 }
+        }
+        c_toko = {
+            2666.1.1 = {
+                holder = kngwarreye0
+            }
+        }
+        c_sturt = {
+            2666.1.1 = {
+                holder = kngwarreye0
+            }
+        }
+        c_andegerebenha = {
+            2666.1.1 = {
+                holder = kngwarreye0
+            } 
+        }
+
+        d_alyawarra = {
+            2666.1.1 = { change_development_level = 0 }
+        }
+        c_ti_tree = {
+            2666.1.1 = {
+                holder = asmodeus0
+            }
+        }
+        c_alyawarre = {
+            2666.1.1 = {
+                holder = petyarre1
+            } 
+        }
+        c_kaytej = {
+            2666.1.1 = {
+                holder = petyarre1
+            } 
+        }
+        ### KINGDOM of THE DESERTS
+        k_the_deserts = {
+            2594.1.1 = {
+                holder = tjarurru1
+            }
+            2627.1.1 = {
+                holder = tjarurru2
+            }
+        }
+        d_luritja = {
+            2666.1.1 = { change_development_level = 0 }
+        }
+        c_imanpa = {
+            2627.1.1 = {
+                holder = luritja0
+            }
+        }
+        c_amadeus = {
+            2627.1.1 = {
+                holder = tjarurru4
+            }
+        }
+        c_papunya = {
+            2627.1.1 = {
+                holder = luritja0
+            }
+        }
+        c_erldunda = {
+            2666.1.1 = {
+                holder = luritja0
+            }
+        }
+
+        d_ngaatjatjarra = {
+            2666.1.1 = { change_development_level = 0 }
+            2627.1.1 = {
+                holder = tjarurru5
+            }
+        }
+        c_warburton_wa = {
+            2627.1.1 = {
+                holder = tjarurru5
+            }
+        }
+        c_kanpa = {
+            2627.1.1 = {
+                holder = tjarurru5
+            }
+        }
+        c_papulankutja = {
+            2627.1.1 = {
+                holder = tjarurru5
+            }
+        }
+        c_patjarr = {
+            2666.1.1 = {
+                holder = napaltjarri0
+            } 
+        }
+
+        d_western_desert = {
+            2666.1.1 = { change_development_level = 0 }
+        }
+        c_kaltukatjara = {
+            2627.1.1 = {
+                holder = tjarurru4
+                liege = d_pitjantjatjara
+            }
+            2666.1.1 = {
+                liege = 0
+            }
+        }
+        c_willowra = {
+            2666.1.1 = {
+                holder = asmodeus0
+            }
+        }
+        c_kintore = {
+            2666.1.1 = {
+                holder = napaltjarri0
+            } 
+        }
+        c_nyirripi = {
+            2666.1.1 = {
+                holder = nyirripi0
+            } 
+        }
+
+        d_gibson_desert = {
+            2666.1.1 = { change_development_level = 0 }
+        }
+        c_birriliburu = {
+            2666.1.1 = {
+                holder = minyardie0
+            } 
+        }
+        c_burnside = {
+            2666.1.1 = {
+                holder = minyardie0
+            } 
+        }
+        c_mangkili = {
+            2666.1.1 = {
+                holder = minyardie0
+            } 
+        }
+        c_gibson_reserve = {
+            2666.1.1 = {
+                holder = minyardie0
+            } 
+        }
+
+        d_pitjantjatjara = {
+            2666.1.1 = { change_development_level = 1 }
+            2627.1.1 = {
+                holder = tjarurru2
+            }
+            2630.5.5 = {
+                holder = tjarurru3
+            }
+        }
+        c_mutitjulu = {
+            2627.1.1 = {
+                holder = tjarurru2
+            }
+            2630.5.5 = {
+                holder = tjarurru3
+            }
+        }
+        c_amata = {
+            2627.1.1 = {
+                holder = tjarurru2
+            }
+            2630.5.5 = {
+                holder = tjarurru3
+            }
+        }
+        c_fregon = {
+            2627.1.1 = {
+                holder = tjarurru2
+            }
+            2630.5.5 = {
+                holder = tjarurru3
+            }
+        }
+
+### KINGDOM OF THE SALTFLATS
+    k_saltflats = {
+        2666.1.1 = { change_development_level = 0 }
+        # 2666.1.1 = {
+        #     holder = morgan_heathgate
+        # }
+    }
+    #d_arabana
+        c_oodnadatta = {
+            2666.1.1 = {
+                holder = arabana0
+            }
+        }
+        c_anna_creek = {
+            2666.1.1 = {
+                holder = arabana0
+            }
+        }
+        c_south_wangganguru = {
+            2666.1.1 = {
+                holder = arabana0
+            }
+        }
+        c_north_wangganguru = {
+            2666.1.1 = {
+                holder = arabana0
+            }
+        }
+        c_coober_pedy = {
+            2666.1.1 = {
+                holder = cooper_pedy0
+                #liege = k_saltflats
+            } 
+        }
+
+        d_lake_gairdner = {
+            2666.1.1 = { change_development_level = 2 }
+            2666.1.1 = { 
+                holder = morgan_heathgate
+            }
+        }
+        c_gairdner = {
+            2666.1.1 = { 
+                holder = morgan_heathgate
+            }
+        }
+        c_kolendo = {
+            2666.1.1 = { 
+                holder = morgan_heathgate
+            }
+        }
+        c_mt_ive = {
+            2666.1.1 = { 
+                holder = morgan_heathgate
+            }
+        }
+        c_wirraminna = {
+            2666.1.1 = { 
+                holder = morgan_heathgate
+            }
+        }
+
+
+        d_kokatha = {
+            2666.1.1. = {
+                holder = kokatha0
+                #liege = k_saltflats
+            }
+        }
+        c_tarcoola = {
+            2666.1.1. = {
+                holder = kokatha0
+            }
+        }
+        c_woomera = {
+            2666.1.1. = {
+                holder = kokatha0
+            }
+        }
+        c_olympic_dam = {
+            2666.1.1. = {
+                holder = kokatha0
+            }
+        }
+
+        d_dhirari = {
+            2666.1.1 = {
+                holder = dhirari0
+            }
+        }
+        c_south_dhirari = {
+            2666.1.1 = {
+                holder = dhirari0
+            }
+        }
+        c_north_dhirari = {
+            2666.1.1 = {
+                holder = dhirari0
+            }
+        }
+        c_dieri = {
+            2666.1.1 = {
+                holder = dhirari0
+            }
+        }
+
+        d_southern_arrernte = {
+            2666.1.1 = { change_development_level = 1 }
+            2666.1.1 = {
+                holder = arrente0
+            }
+        }
+        c_charlotte_waters = {
+            2666.1.1 = { change_development_level = 2 }
+            2666.1.1 = {
+                holder = arrente0
+            }
+        }
+        c_macumba = {
+            2666.1.1 = {
+                holder = arrente0
+            }
+        }
+        c_antakarinja = {
+            2666.1.1 = {
+                holder = cooper_pedy0
+            }
+        }
+
+## KINGDOM of PITTA PITTA
+    k_channel_country = {
+        2666.1.1 = { change_development_level = 0 }
+    }
+
+        d_diamantina = {
+            2666.1.1 = {
+                holder = kruse0
+            } 
+        }
+        c_birdsville = {
+            2666.1.1 = {
+                holder = kruse0
+            } 
+        }
+        c_bedourie = {
+            2666.1.1 = {
+                holder = kruse0
+            } 
+        }
+        c_diamantina_lakes = {
+            2666.1.1 = {
+                holder = goldstone0
+            } 
+        }
+        c_farrars_creek = {
+            2666.1.1 = {
+                holder = goldstone0
+            } 
+        }
+
+        d_boulia = {
+            2666.1.1 = { change_development_level = 0 }
+        }
+        c_boulia = {
+            2666.1.1 = {
+                holder = boulia0
+            } 
+        }
+        c_middleton = {
+            2666.1.1 = {
+                holder = goldstone0
+            } 
+        }
+        c_warburton_qld = {
+            2666.1.1 = {
+                holder = boulia0
+            } 
+        }
+
+    #d_barcoo
+        c_windorah = {
+            2640.1.1 = {
+                holder = barcoo1
+            }
+        }
+        c_jundah = {
+            2640.1.1 = {
+                holder = barcoo1
+            }
+        }
+        c_hell_hole = {
+            2640.1.1 = {
+                holder = hell_hole0
+            }
+        }
+        c_cooper_creek = {
+            2640.1.1 = {
+                holder = hell_hole0
+            }
+        }
+        c_yamma_yamma = {
+            2640.1.1 = {
+                holder = barcoo1
+            }
+        }

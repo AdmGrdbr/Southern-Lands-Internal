@@ -1,0 +1,143 @@
+﻿
+kernewek = {
+	name = kernewek
+	desc = kernewek_desc
+	color = { 207 181 59 }
+	icon = kernewek
+	faith = kernewek
+
+	tenets = {
+		tenet_ancestor_worship
+		tenet_hedonistic
+		tenet_melodic_transmission
+	}
+}
+
+aquarian = {
+	name = aquarian
+	desc = aquarian_desc
+	color = { 104 61 124 }
+	icon = aquarian
+	faith = aquarian
+
+	tenets = {
+		tenet_esotericism
+		tenet_sanctity_of_nature
+		tenet_astrology
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+
+anubian = {
+	name = anubian
+	desc = anubian_desc
+	color = { 255 216 0 }
+	icon = anubian
+	faith = anubian
+
+	tenets = {
+		tenet_megaliths
+		tenet_sun_worship
+		tenet_pursuit_of_power
+	}
+
+	doctrines = {
+		doctrine_spiritual_head
+		doctrine_gender_equal
+		doctrine_pluralism_righteous
+		doctrine_theocracy_temporal
+		doctrine_polygamy
+		doctrine_divorce_approval
+		doctrine_bastardry_legitimization
+		doctrine_consanguinity_aunt_nephew_and_uncle_niece
+		doctrine_homosexuality_shunned
+		doctrine_adultery_men_accepted
+		doctrine_adultery_women_shunned
+		doctrine_kinslaying_close_kin_crime
+		doctrine_deviancy_accepted
+		doctrine_witchcraft_virtuous
+		doctrine_clerical_function_taxation
+		doctrine_clerical_gender_either
+		doctrine_clerical_marriage_allowed
+		doctrine_clerical_succession_temporal_appointment
+		doctrine_pilgrimage_mandatory
+		doctrine_funeral_mummification
+	}
+}
+
+dreamer = {
+	name = dreamer
+	desc = dreamer_desc
+	color = { 66 3 3 }
+	icon = dreamer
+	faith = dreamer
+
+	tenets = {
+		tenet_pacifism
+		tenet_dreamtime_syncretism
+		tenet_astrology
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+bunyip = {
+	name = bunyip
+	desc = bunyip_desc
+	color = { 106 119 86 }
+	icon = dreamer
+	faith = dreamer
+
+	tenets = {
+		tenet_pacifism
+		tenet_unreformed_syncretism
+		tenet_astrology
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+tongue_law = {
+	name = tongue_law
+	desc = tongue_law_desc
+	color = { 55 56 88 }
+	icon = tongue_law
+	faith = tongue_law
+
+	tenets = {
+		tenet_animal_sacrifice
+		tenet_enviromentalist_syncretism
+		tenet_sea_change
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+		doctrine_temporal_head
+	}
+}
+
+serpentines = {
+	name = serpentines
+	desc = serpentines_desc
+	color = { 255 94 236 }
+	icon = serpentines
+	faith = dreamer
+
+	tenets = {
+		tenet_ritual_celebrations
+		tenet_sanctity_of_nature
+		tenet_dreamtime_syncretism
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}

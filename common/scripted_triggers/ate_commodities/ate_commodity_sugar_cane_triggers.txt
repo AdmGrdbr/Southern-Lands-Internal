@@ -1,0 +1,54 @@
+﻿##########
+###sugar_cane
+##########
+produces_commodity_sugar_cane = {
+	OR = {
+		any_sub_realm_barony = {
+			title_province = {
+				has_building_or_higher = plantation_sugar_cane_01
+			}
+		}
+		domicile ?= {
+			has_domicile_building_or_higher = private_plantation_02_sugar_cane
+		}
+	}
+	
+}
+
+imports_commodity_sugar_cane = {
+	#TODO we might want to keep this on the title instead
+	has_variable = imports_commodity_sugar_cane
+}
+
+exports_commodity_sugar_cane = {
+	#TODO we might want to keep this on the title instead
+	has_variable = exports_commodity_sugar_cane
+}
+
+can_export_commodity_sugar_cane = {
+	OR = {
+		produces_commodity_sugar_cane = yes
+		AND = {
+			imports_commodity_sugar_cane = yes
+			government_has_mechanic = administrative
+			#highest_held_title_tier >= tier_duchy
+			
+			#let's see what happens if hops are limited to 5
+			NOT = {
+				has_character_modifier = import_commodity_sugar_cane_modifier_distance_5
+			}
+		}
+	}
+	#check this later
+	#NOT = {
+	#	exports_commodity_sugar_cane = yes
+	#}
+}
+
+can_import_commodity_sugar_cane = {
+	produces_commodity_sugar_cane = no
+	
+	#check this later
+	#imports_commodity_sugar_cane = no
+}
+

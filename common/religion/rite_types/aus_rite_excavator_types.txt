@@ -1,0 +1,87 @@
+﻿
+mine_ghost = {
+	name = mine_ghost
+	desc = mine_ghost_desc
+	color = { 224 239 239 }
+	icon = mine_ghost
+	faith = mine_ghost
+
+	tenets = {
+		tenet_hallowed_mines
+		tenet_ancestor_worship
+		tenet_ritual_celebrations
+	}
+
+	doctrines = {
+		doctrine_pilgrimage_forbidden
+	}
+}
+
+lapidarian = {
+	name = lapidarian
+	desc = lapidarian_desc
+	color = { 11 218 165 }
+	icon = lapidarian
+	faith = lapidarian
+
+	tenets = {
+		tenet_hallowed_mines
+		tenet_esotericism
+		tenet_greed_is_good
+	}
+
+	doctrines = {
+		doctrine_witchcraft_virtuous
+	}
+}
+
+ironband = {
+	name = ironband
+	desc = ironband_desc
+	color = { 80 70 69 }
+	icon = ironband
+	faith = ironband
+
+	tenets = {
+		tenet_hallowed_mines
+		tenet_pursuit_of_power
+		tenet_automotive_syncretism
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+	}
+}
+
+lasseterite = {
+	name = lasseterite
+	desc = lasseterite_desc
+	color = { 255 184 0 }
+	icon = lasseterite
+	faith = lasseterite
+
+	tenets = {
+		tenet_hallowed_mines
+		tenet_search_for_paradise
+		tenet_greed_is_good
+	}
+}
+
+pyroclast = {
+	name = pyroclast
+	desc = pyroclast_desc
+	color = { 73 74 73 }
+	icon = pyroclast
+	faith = pyroclast
+
+	tenets = {
+		tenet_sun_worship
+		tenet_unrelenting_faith
+		tenet_hallowed_mines
+	}
+
+	doctrines = {
+		doctrine_theocracy_temporal
+		doctrine_witchcraft_virtuous
+	}
+}

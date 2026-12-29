@@ -1,0 +1,48 @@
+﻿
+elector_voting_pattern_circumstances_egalitarian_elective_modifier = {
+	##########################	Additional patterns for the egalitarian elective	##########################
+	modifier = { #diplo score
+		desc = tooltip_egalitarian_elector_vote_elective
+		NOT = { this = scope:candidate }
+		scope:candidate = { diplomacy >= 10 }
+		add = {
+			value = 5
+			if = {
+				limit = {
+					scope:candidate = { diplomacy > 12 }
+				}
+				add = 5
+			}
+			if = {
+				limit = {
+					scope:candidate = { diplomacy > 16 }
+				}
+				add = 5
+			}
+			if = {
+				limit = {
+					scope:candidate = { diplomacy > 18 }
+				}
+				add = 5
+			}
+			if = {
+				limit = {
+					scope:candidate = { diplomacy > 20 }
+				}
+				add = 5
+			}
+			if = {
+				limit = {
+					scope:candidate = { diplomacy > 25 }
+				}
+				add = 5
+			}
+			if = {
+				limit = {
+					scope:candidate = { diplomacy > 30 }
+				}
+				add = 5
+			}
+		}
+	}	
+}

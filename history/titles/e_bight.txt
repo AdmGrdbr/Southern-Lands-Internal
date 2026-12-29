@@ -1,0 +1,260 @@
+
+
+### KINGDOM of EYRE
+k_eyre = {
+    2666.1.1 = { change_development_level = 3 }
+}
+
+d_flinders = {
+    2666.4.25 = {
+		government = feudal_government ## manual
+	}
+    2650.1.1 = { 
+        holder = franklin0
+        liege = e_south_australia
+    }
+}
+c_port_lincoln = {
+    2650.1.1 = { 
+        holder = franklin0
+    }
+}
+c_coffin_bay = {
+    2650.1.1 = { 
+        holder = franklin0
+    }
+}
+c_wanilla = {
+    2650.1.1 = { 
+        holder = franklin0
+    }
+}
+c_tumby_bay = {
+    2650.1.1 = { 
+        holder = franklin0
+    }
+}
+
+d_musgrave = {
+    2650.1.1 = { 
+        holder = musgrave0
+    }
+}
+c_elliston = {
+    2650.1.1 = { 
+        holder = musgrave0
+    }
+}
+c_kiana = {
+    2650.1.1 = { 
+        holder = musgrave0
+    }
+}
+c_lock = {
+    2650.1.1 = { 
+        holder = musgrave0
+    }
+}
+c_hincks = {
+    2650.1.1 = { 
+        holder = musgrave0
+    }
+}
+
+d_robinson_sa = {
+    2650.1.1 = { 
+        holder = musgrave0
+    }
+}
+c_venus_bay = {
+    2650.1.1 = { 
+        holder = robinson0
+    }
+}
+c_poochera = {
+    2650.1.1 = { 
+        holder = robinson0
+    }
+}
+c_wudinna = {
+    2650.1.1 = { 
+        holder = robinson0
+    }
+}
+
+c_streaky_bay = {
+    2650.1.1 = { 
+        holder = wirangu0
+    }    
+}
+
+d_franklin_harbour = {
+    2650.1.1 = { 
+        holder = franklin0
+        liege = e_south_australia
+    }
+}
+c_cowell = {
+    2650.1.1 = { 
+        holder = franklin0
+    }
+}
+c_cleve = {
+    2650.1.1 = { 
+        holder = franklin0
+    }
+}
+c_kielpa = {
+    2650.1.1 = { 
+        holder = franklin0
+    }
+}
+
+### KINGDOM of OCONNOR
+k_oconnor = {
+    2666.1.1 = { change_development_level = 1 }
+}
+
+d_roe = {
+    2666.1.1 = { change_development_level = 3 }
+    2650.1.1 = { 
+        holder = pat_opal
+    }
+}
+c_esperance = {
+    2666.1.1 = { change_development_level = 4 }
+    2650.1.1 = { 
+        holder = pat_opal
+    }
+}
+c_norseman = {
+    2650.1.1 = { 
+        holder = pat_opal
+    }
+}
+c_cape_arid = {
+    2650.1.1 = { 
+        holder = pat_opal		
+    }
+}
+c_jerdacuttup = {
+    2650.1.1 = { 
+        holder = roe0
+        liege = d_roe
+    }
+}
+c_ravensthorpe = {
+    2650.1.1 = { 
+        holder = roe0
+        liege = d_roe
+    }
+}
+
+d_mgatjumay = {
+    2666.1.1 = { change_development_level = 1 }
+}
+
+c_balladonia = {
+    2650.1.1 = { 
+        holder = mgatjumay0
+		liege = d_mirning
+    }
+}
+
+c_dundas = {
+    2650.1.1 = { 
+        holder = zanthus0
+    }
+}
+
+c_leffroy = {
+    2650.1.1 = { 
+        holder = zanthus0
+    }
+}
+c_zanthus = {
+    2650.1.1 = { 
+        holder = zanthus0
+    }
+}
+
+
+### KINGDOM of the SOUTHERN OCEAN
+k_southern_ocean = {
+    2666.1.1 = { change_development_level = 0 }
+}
+
+d_wirangu = {
+    2666.1.1 = { change_development_level = 1 }
+    2650.1.1 = { 
+        holder = wirangu0
+    }
+}
+c_yalata = {
+    2650.1.1 = { 
+        holder = wirangu0
+    }
+}
+c_penong = {
+    2650.1.1 = { 
+        holder = wirangu0
+    }
+}
+c_sand_hills = {
+    2650.1.1 = { 
+        holder = wirangu0
+    }
+}
+
+d_murat_bay = {
+    2666.1.1 = { change_development_level = 2 }
+}
+c_charra = {
+    2650.1.1 = { 
+        holder = wirangu0
+    }
+}
+c_ceduna = {
+    2650.1.1 = { 
+        holder = wirangu0
+    }
+}
+
+c_perlubie = {
+    2650.1.1 = { 
+        holder = perlubie0
+    }    
+}
+c_pinjarra = {
+    2650.1.1 = { 
+        holder = perlubie0
+    }    
+}
+c_nunyah_water = {
+    2650.1.1 = { 
+        holder = perlubie0
+    }    
+}
+
+d_mirning = {
+	2650.1.1 = { 
+        holder = mirning0
+    }
+    2666.1.1 = { change_development_level = 0 }
+}
+c_cook = {
+    2650.1.1 = { 
+        holder = mirning0
+    }
+}
+c_eucla = {
+    2650.1.1 = { 
+        holder = mirning0
+    }
+}
+c_madura = {
+    2650.1.1 = { 
+        holder = madura0
+		liege = d_mirning
+    }    
+}

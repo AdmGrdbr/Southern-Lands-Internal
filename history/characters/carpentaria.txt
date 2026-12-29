@@ -1,0 +1,177 @@
+﻿katter0 = {
+    name = "Carlos"
+    dynasty = katter
+    rite = ballader
+    culture = flinder
+	
+	trait = trusting
+	trait = zealous
+	trait = wrathful
+	
+    2630.1.1 = { birth = yes }
+}
+
+bob_katter = {
+	name = "Bob" 
+	
+	dynasty = katter
+	
+    rite = rerumnovarist
+    culture = flinder
+
+    sexuality = heterosexual
+
+    trait = eccentric
+    trait = zealous
+    trait = wrathful
+	
+	father = katter_sr
+	
+	trait = peasant_leader
+	trait = intellect_good_3
+	trait = physique_good_3
+
+    trait = education_diplomacy_4
+
+    1945.5.22 = {
+        birth = yes
+    }
+	2040.2.25 = {
+        death = { death_reason = death_heart_ripped_out }
+    }
+}
+
+katter_sr = {
+	name = "Bob_Cummin" 
+	
+	dynasty = katter
+	
+    rite = rerumnovarist
+    culture = flinder
+
+    sexuality = heterosexual
+
+    trait = stubborn
+    trait = zealous
+    trait = compassionate
+
+    trait = education_diplomacy_4
+
+    1918.10.5 = {
+        birth = yes
+    }
+	1990.5.18 = {
+        death = { death_reason = death_natural_causes }
+    }
+}
+
+croydon0 = {
+    name = "Arthur"
+    dynasty = chalmers
+    rite = returned
+    culture = atherton
+    2640.1.1 = { birth = yes }
+}
+carpentaria0 = {
+    name = "Matthew"
+    dynasty = carpenter
+    rite = brethren
+    culture = flinder
+    2640.1.1 = { birth = yes }
+}
+burke0 = {
+    name = "Oscar"
+    dynasty = jarrod
+    rite = brethren
+    culture = gangalidda
+    2645.1.1 = { birth = yes }
+} 
+
+nurse0 = {
+	name = "Jack" 
+	
+	dynasty = nurse
+	
+    rite = songliner
+    culture = garrwa
+
+    sexuality = heterosexual
+
+    trait = stubborn
+    trait = patient
+    trait = gregarious
+
+    trait = education_diplomacy_2
+
+	2655.5.18 = {
+        birth = yes
+    }
+}
+
+cheedy0 = {
+	name = "Gracey" 
+	
+	dynasty = cheedy
+	
+    rite = songliner
+    culture = yindjilandji
+
+    sexuality = heterosexual
+
+    trait = diligent
+    trait = patient
+    trait = stubborn
+
+    trait = education_learning_4
+
+	2600.2.2 = {
+        birth = yes
+    }
+}
+
+kngwarreye0 = {
+	name = "Ilperrelhelame" 
+	dynasty = kngwarreye
+	
+    rite = altyerre
+    culture = alyawarre
+
+    trait = education_learning_2
+
+	2607.2.2 = {
+        birth = yes
+    }
+}
+
+waluwara0 = {
+    name = "Injilinji"
+    dynasty = kapula
+    culture = yindjilandji
+    rite = songliner
+    2622.3.18 = { birth = yes }
+}
+
+ngarga0 = {
+    name = "Matthew"
+    dynasty = overlander
+    culture = centralian
+    rite = altjira
+    2640.3.13 = { birth = yes }
+}
+
+jingili0 = {
+    name = "Flynn"
+    dynasty = mirndi
+    culture = jingili
+    rite = songliner
+    2613.1.20 = {birth = yes}
+}
+
+thuwathu0 = {
+    name = "Juwarnda"
+    female = yes
+    dynasty = lardil
+    culture = kunhanaamendaa
+    rite = thuwathu
+    2624.2.11 = { birth = yes }
+}

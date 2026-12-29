@@ -1,0 +1,74 @@
+﻿
+# POLYNESIAN
+
+te_ao_maori = {
+	name = te_ao_maori
+	desc = te_ao_maori_desc
+	color = { 181 230 246 }
+	icon = te_ao_maori
+	faith = te_ao_maori
+
+	tenets = {
+		tenet_communal_identity
+		tenet_sanctity_of_nature
+		tenet_ritual_celebrations
+	}
+
+	doctrines = {
+		unreformed_faith_doctrine
+		doctrine_gender_equal
+		doctrine_monogamy
+		doctrine_pilgrimage_local_rites
+		doctrine_homosexuality_accepted
+		special_doctrine_treaty_of_waitangi
+	}
+}
+
+patupaiarehe = {
+	name = patupaiarehe
+	desc = patupaiarehe_desc
+	color = { 111 230 146 }
+	icon = patupaiarehe
+	faith = patupaiarehe
+
+	tenets = {
+		tenet_communal_identity
+		tenet_pastoral_isolation
+		tenet_cthonic_redoubts
+	}
+
+	doctrines = {
+		doctrine_gender_equal
+		doctrine_pilgrimage_local_rites
+		doctrine_monogamy
+		doctrine_divorce_approval
+		doctrine_bastardry_legitimization
+		doctrine_homosexuality_accepted
+		doctrine_witchcraft_accepted
+		doctrine_clerical_function_alms_and_pacification
+		doctrine_clerical_gender_either
+		doctrine_clerical_succession_spiritual_fixed_appointment
+		doctrine_funeral_bewailment
+		special_doctrine_treaty_of_waitangi
+	}
+}
+
+te_ture_a_nunuku = {
+	name = te_ture_a_nunuku
+	desc = te_ture_a_nunuku_desc
+	color = { 111 230 146 }
+	icon = rakau_momori
+	faith = te_ture_a_nunuku
+
+	tenets = {
+		tenet_adorcism
+		tenet_pacifism
+		tenet_meritocracy
+	}
+
+	doctrines = {
+		special_doctrine_treaty_of_waitangi
+	}
+}
+
+

@@ -1,0 +1,51 @@
+﻿##########
+###lobster
+##########
+produces_commodity_generic = {
+	produces_commodity_$COMMODITY$ = yes
+}
+## TODO
+produces_commodity_wagyu = {
+	OR = {
+		any_sub_realm_barony = {
+			title_province = {
+				has_building_or_higher = wagyu_farm_01
+			}
+		}
+		domicile ?= {
+			has_domicile_building_or_higher = wagyu_pasture_04
+		}
+	}
+	
+}
+
+imports_commodity_generic = {
+	#TODO we might want to keep this on the title instead
+	has_variable = imports_commodity_$COMMODITY$
+}
+
+exports_commodity_generic = {
+	#TODO we might want to keep this on the title instead
+	has_variable = exports_commodity_$COMMODITY$
+}
+
+can_export_commodity_generic = {
+	OR = {
+		produces_commodity_generic = { COMMODITY = $COMMODITY$ }
+		AND = {
+			imports_commodity_generic = { COMMODITY = $COMMODITY$ }
+			government_has_mechanic = administrative
+			#highest_held_title_tier >= tier_duchy
+			
+			#let's see what happens if hops are limited to 5
+			NOT = {
+				has_character_modifier = import_commodity_$COMMODITY$_modifier_distance_5
+			}
+		}
+	}
+}
+
+can_import_commodity_generic = {
+	NOT = { produces_commodity_generic = { COMMODITY = $COMMODITY$ } }
+}
+

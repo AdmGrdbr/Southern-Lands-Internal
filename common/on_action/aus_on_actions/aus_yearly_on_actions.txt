@@ -1,0 +1,96 @@
+﻿## AUS TODO
+	
+	# Mongol Invasion
+		# if = { limit = { has_game_rule = ride_eternal_never } }
+		# else_if = {
+		# 	limit = {
+		# 		has_game_rule = ride_eternal_random
+		# 		NOT = { has_global_variable = ride_eternal_started }
+		# 		#Greatest of khans hasn't come along
+		# 		NOT = { has_global_variable = greatest_of_khans_title }
+		# 		#Someone's not currently trying to be greatest of khans
+		# 		NOT = { has_global_variable = mpo_gok_war_ongoing }
+		# 		#Temujin dying prevents Mongol invasion for at least 50 years
+		# 		# NOT = {
+		# 		# 	has_global_variable = joe_smith_failed #temujin_failed
+		# 		# }
+		# 	}
+		# 	random = {
+		# 		chance = 1 #joe_smith_appearance_base_chance
+		# 		modifier = {
+		# 			factor = 0.25
+		# 			current_date < 2680.1.1
+		# 		}
+		# 		modifier = {
+		# 			add = 2
+		# 			current_date > 2700.1.1
+		# 		}
+		# 		modifier = {
+		# 			add = 2
+		# 			current_date > 2750.1.1
+		# 		}
+		# 		modifier = {
+		# 			add = 3
+		# 			current_date > 2800.1.1
+		# 		}
+		# 		set_global_variable = {
+		# 			name = ride_eternal_started
+		# 			value = yes
+		# 		}
+		# 		debug_log = "Attempting to spawn mongol invasion within 240 days"
+		# 		trigger_event = {
+		# 			id = ride_eternal.0001
+		# 			days = { 2 240 }
+		# 		}
+		# 	}
+		# }
+		# else = {
+		# 	if = {
+		# 		limit = {
+		# 			current_date > 2680.1.1
+		# 			current_date < 2750.1.1
+		# 			NOT = { has_global_variable = mongols_have_appeared }
+		# 			#Greatest of khans hasn't come along
+		# 			NOT = { has_global_variable = greatest_of_khans_title }
+		# 			#Someone's not currently trying to be greatest of khans
+		# 			NOT = { has_global_variable = mpo_gok_war_ongoing }
+
+		# 			#Temujin dying prevents Mongol invasion for at least 50 years
+		# 			NOT = {
+		# 				has_global_variable = joe_smith_failed
+		# 			}
+		# 		}
+		# 		debug_log = "Checking for chance of spawning mongols under historical settings"
+		# 		random = {
+		# 			chance = 1 #joe_smith_appearance_base_chance
+		# 			modifier = {
+		# 				add = 9
+		# 				current_date > 2700.1.1
+		# 			}
+		# 			modifier = {
+		# 				add = 10
+		# 				current_date > 2720.1.1
+		# 			}
+		# 			modifier = {
+		# 				add = 20
+		# 				current_date > 2740.1.1
+		# 			}
+		# 			modifier = {
+		# 				add = 30
+		# 				exists = character:joe_smith #125501 # Temüjin
+		# 				character:joe_smith = {
+		# 					is_physically_able_ai_adult = yes
+		# 				}
+		# 			}
+		# 			set_global_variable = {
+		# 				name = mongols_have_appeared
+		# 				value = yes
+		# 			}
+		# 			debug_log = "Attempting to spawn mongol invasion within 240 days"
+		# 			trigger_event = {
+		# 				id = ride_eternal.0001
+		# 				days = { 2 240 }
+		# 			}
+		# 		}
+		# 	}
+		# }

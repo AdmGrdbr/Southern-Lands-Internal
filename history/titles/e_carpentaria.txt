@@ -1,0 +1,582 @@
+##### E Carpentaria
+
+### K GULF COUNTRY
+    k_gulf_country = {
+        2666.1.1 = { change_development_level = 0 }
+    }
+
+    ## D Mount Isa
+        d_mount_isa = {
+            2666.1.1 = { change_development_level = 1}
+        }
+        c_mount_isa = {
+            2666.1.1 = { change_development_level = 5}
+            2666.1.1 = {
+                holder = katter0
+            }
+        }
+        c_gunpowder = {
+            2666.1.1 = {
+                holder = katter0
+            }
+        }
+        c_carrandotta = {
+            2666.1.1 = {
+                holder = waluwara0
+            }
+        }
+        c_dajarra = {
+            2666.1.1 = {
+                holder = waluwara0
+            }
+        }
+        c_piturie = {
+            2666.1.1 = {
+                holder = waluwara0
+            }
+        }
+
+    ## D Wagaya
+        d_wagaya = {
+            2666.1.1 = { change_development_level = 1}
+        }
+        c_rankine = {
+            2666.1.1 = {
+                holder = cheedy0
+            }
+        }
+        c_camooweal = {
+            2666.1.1 = {
+                holder = cheedy0
+            }
+        }
+        c_lake_nash = {
+            2666.1.1 = {
+                holder = kngwarreye0
+            } 
+        }
+    
+    ## D Burke
+        d_burke = {
+            2666.1.1 = { change_development_level = 1}
+            2666.1.1 = {
+                holder = burke0
+            }
+        }
+        c_burketown = {
+            2666.1.1 = {
+                holder = burke0
+            }
+        }
+        c_gangalidda = {
+            2666.1.1 = {
+                holder = burke0
+            }
+        }
+        c_doomadgee = {
+            2666.1.1 = {
+                holder = burke0
+            }
+        }
+        c_gregory = {
+            2666.1.1 = {
+                holder = burke0
+            }
+        }
+        c_lawn_hill = {
+            2666.1.1 = {
+                holder = burke0
+            }
+        }
+
+    ## D Mornington
+        d_mornington = {
+            2666.1.1 = { change_development_level = 1 }
+        }
+        c_mornington = {
+            2650.1.1 = {
+                holder = thuwathu0
+            }
+        }
+
+    ## D Carpentaria
+        d_carpentaria = {
+            2666.1.1 = { change_development_level = 2}
+            2666.1.1 = {
+                holder = carpentaria0
+            }
+        }
+        c_normanton = {
+            2666.1.1 = {
+                holder = carpentaria0
+            }
+        }
+        c_karumba = {
+            2666.1.1 = {
+                holder = carpentaria0
+            }
+        }
+        c_stokes = {
+            2666.1.1 = {
+                holder = carpentaria0
+            }
+        }
+        c_mitungudi = {
+            2666.1.1 = {
+                holder = carpentaria0
+            }
+        }
+
+    ## D Cloncurry
+        d_cloncurry = {
+            2666.1.1 = { change_development_level = 2}
+            1993.1.1 = {
+                holder = bob_katter
+            }
+            2666.1.1 = {
+                holder = katter0
+            }
+        }
+        c_cloncurry = {
+            2666.1.1 = {
+                holder = katter0
+            }
+        }
+        c_selwyn = {
+            2666.1.1 = {
+                holder = selwyn0
+                liege = d_cloncurry
+            }
+        }
+        c_gilliatt = {
+            2666.1.1 = {
+                holder = katter0
+            }
+        }
+        c_dalgonally = {
+            2666.1.1 = {
+                holder = katter0
+            }
+        }
+        c_three_rivers = {
+            2666.1.1 = {
+                holder = katter0
+            }
+        }
+
+    ## D Croydon
+        d_croydon = {
+            2666.1.1 = {
+                holder = croydon0
+            }
+        }
+        c_croydon = {
+            2666.1.1 = { change_development_level = 2}
+            2666.1.1 = {
+                holder = croydon0
+            }
+        }
+        c_carron_river = {
+            2666.1.1 = {
+                holder = croydon0
+            }
+        }
+        c_clara_river = {
+            2666.1.1 = {
+                holder = croydon0
+            }
+        }
+
+### K CAPE YORK
+
+    ## D Cape York
+        d_cape_york = {
+            2666.1.1 = { change_development_level = 1 }
+        }
+        c_bamaga = {
+            2666.1.1 = {
+                holder = mabo1
+            }
+        }
+        c_mapoon = {
+            2666.1.1 = {
+                holder = koowarta1
+            }
+        }
+        c_cape_grenville = {
+            2666.1.1 = {
+                holder = yama1
+            }
+        }
+    ## D Torres Strait
+        d_torres_strait = {
+            1981.1.1 = {
+                holder = mabo0
+            }
+            2666.1.1 = {
+                holder = mabo1
+            }
+        }
+        c_torres_strait_islands = {
+                2666.1.1 = {
+                holder = mabo1
+            }
+        }
+        c_east_torres_islands = {
+            2666.1.1 = {
+                holder = mabo1
+            }
+        }
+    ## D Paman
+        d_paman = {
+            2666.1.1 = {
+                holder = yama1
+            }
+        }
+        c_mcilwraith_range = {
+            2666.1.1 = {
+                holder = yama1
+            }
+        }
+        c_umpila = {
+            2666.1.1 = {
+                holder = yama1
+            }
+        }
+        c_wik = {
+            2666.1.1 = {
+                holder = koowarta1
+            }
+        }
+
+
+### K LEICHHARDT
+    k_leichhardt = {
+        2666.1.1 = { change_development_level = 1 }
+    }
+
+    ## D Banks
+        d_banks = {
+            2666.1.1 = {
+                holder = stormer1
+            }
+        }
+        c_cooktown = {
+            2666.1.1 = {
+                holder = stormer1
+            }
+        }
+        c_laura = {
+            2666.1.1 = {
+                holder = stormer1
+            }
+        }
+        c_solander = {
+            2666.1.1 = {
+                holder = stormer1
+            }
+        }
+
+    ## D Mareeba
+        d_mareeba = {
+            2666.1.1 = {
+                holder = mareeba0 
+            }
+        }
+        c_mareeba = {
+            2666.1.1 = {
+                holder = mareeba0 
+            }
+        }
+        c_palmerville = {
+            2666.1.1 = {
+                holder = mareeba0 
+            }
+        }
+        c_gamboola = {
+            2666.1.1 = {
+                holder = mareeba0 
+            }
+        }
+
+    ## D Hope Vale
+        d_hope_vale = {
+            2666.1.1 = { change_development_level = 2 }
+        }
+        c_hope_vale = {
+            2666.1.1 = {
+                holder = cooktown0
+                liege = d_banks
+            }
+        }
+        c_cape_melville = {
+            2666.1.1 = {
+                holder = cooktown0
+            }
+        }
+    ## D Woothakata
+        d_woothakata = {
+            2666.1.1 = {
+                holder = koowarta1
+            }
+        }
+        c_kowanyama = {
+            2666.1.1 = {
+                holder = koowarta1
+            } 
+        }
+        c_kurtjar = {
+            2666.1.1 = {
+                holder = kurtjar0
+            } 
+        }
+        c_strathmore = {
+            2666.1.1 = {
+                holder = kurtjar0
+            } 
+        }
+    ## D Hann
+        d_hann = {
+            2666.1.1 = { change_development_level = 2 }
+        }
+
+        c_lama_lama = {
+            2650.1.1 = {
+                holder = hann0
+            }
+        }
+        c_highbury = {
+            2650.1.1 = {
+                holder = hann0
+            }
+        }
+        c_kunjen = {
+            2650.1.1 = {
+                holder = hann0
+            }
+        }
+        c_palmer_river = {
+            2650.1.1 = {
+                holder = hann0
+            }
+        }
+
+        c_thayorre = {
+            2666.1.1 = {
+                holder = koowarta1
+            }
+        }
+
+
+### K KENNEDY
+    k_kennedy = {
+        2666.1.1 = { change_development_level = 5 }
+    }
+
+    ## D Townsville
+        d_townsville = {
+            2666.1.1 = { change_development_level = 8}
+            2666.1.1 = {
+                government = high_republic_government
+                holder = forger0
+            }
+        }
+        c_townsville = {
+            2666.1.1 = { change_development_level = 12}
+            2666.1.1 = {
+                holder = forger0
+            }
+        }
+        c_ingham = {
+            2666.1.1 = {
+                holder = forger0
+            }
+        }
+
+    ## D Burdekin
+        c_ayr = {
+            2666.1.1 = {
+                holder = townsville0
+                liege = d_townsville
+            }
+        }
+
+        c_upper_haughton = {
+            2666.1.1 = {
+                holder = burdekin0
+            }
+        }
+        c_guthalungra = {
+            2666.1.1 = {
+                holder = burdekin0
+            }
+        }
+
+    ## D Cairns
+        d_cairns = {
+            2666.1.1 = { change_development_level = 7}
+            2666.1.1 = {
+                holder = yidinji1
+            }
+        }
+        c_cairns = {
+            2666.1.1 = { change_development_level = 12}
+            2666.1.1 = {
+                holder = yidinji1
+            }
+        }
+        c_port_douglas = {
+            2666.1.1 = {
+                holder = yidinji1
+            }
+        }
+
+    ## D Cassowary Coast
+        d_cassowary_coast = {
+            2666.1.1 = { change_development_level = 4}
+        }
+        c_innisfail = {
+            2666.1.1 = {
+                holder = cairns0
+                liege = d_cairns
+            }
+        }
+        c_tully = {
+            2666.1.1 = {
+                holder = cairns0
+            }
+        }
+        c_atherton = {
+            2650.1.1 = {
+                holder = atherton0
+            }
+        }
+
+### K TOWERS
+    k_towers = {
+        2650.1.1 = {
+            holder = hightower1
+            liege = e_capricornia
+        }
+    }
+
+    ## D Dalrymple
+        d_dalrymple = {
+            2666.1.1 = { change_development_level = 1 }
+            2650.1.1 = {
+                holder = hightower1
+            }
+        }
+        c_charters_towers = {
+            2666.1.1 = { change_development_level = 3 }
+            2650.1.1 = {
+                holder = hightower1
+            }
+        }
+        c_burdekin_falls = {
+            2650.1.1 = {
+                holder = hightower1
+            }
+        }
+        c_campaspe = {
+            2650.1.1 = {
+                holder = hightower1
+            }
+        }
+        c_pentland = {
+            2650.1.1 = {
+                holder = hightower1
+            }
+        }
+    
+    ## D Gugu Badhun
+        d_gugu_badhun = {
+            2650.1.1 = {
+                holder = gugu_badhun0
+                liege = k_towers
+            }
+        }
+        c_greenvale = {
+            2650.1.1 = {
+                holder = gugu_badhun0
+            }
+        }
+        c_star_river = {
+            2650.1.1 = {
+                holder = gugu_badhun0
+            }
+        }
+        c_barrington = {
+            2650.1.1 = {
+                holder = gugu_badhun0
+            }
+        }
+
+    ## D Flinders Shire
+        d_flinders_shire = {
+            2666.1.1 = {
+                holder = flinder0
+            }
+        }
+        c_woolgar = {
+            2666.1.1 = {
+                holder = flinder0
+            }
+        }
+        c_hughenden = {
+            2666.1.1 = {
+                holder = flinder0
+            }
+        }
+        c_richmond_qld = {
+            2666.1.1 = {
+                holder = flinder0
+            }
+        }
+        c_maxwellton = {
+            2666.1.1 = {
+                holder = flinder0
+            }
+        }
+
+    ## D Etheridge
+        d_etheridge = {
+            2650.1.1 = {
+                holder = etheridge0
+            }
+        }
+        c_georgetown_qld = {
+            2650.1.1 = {
+                holder = etheridge0
+            }
+        }
+        c_forsayth = {
+            2650.1.1 = {
+                holder = etheridge0
+            }
+        }
+        c_jervoise = {
+            2650.1.1 = {
+                holder = etheridge0
+            }
+        }
+    
+    ## D Herberton
+        c_mount_garnet = {
+            2650.1.1 = {
+                holder = tower_0
+                liege = d_etheridge
+            }
+        }
+        c_mount_surprise = {
+            2650.1.1 = {
+                holder = tower_0
+                liege = d_etheridge
+            }
+        }
+
+        c_wairuna = {
+            2650.1.1 = {
+                holder = hightower1
+            }
+        }

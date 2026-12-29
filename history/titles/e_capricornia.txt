@@ -1,0 +1,495 @@
+
+
+### KINGDOM of ISAAC
+k_isaac = {
+	2666.1.1 = { change_development_level = 1 }
+	2666.1.1 = {
+		holder = clermont1
+		liege = e_capricornia
+	}
+}
+d_wangaratta = {
+	2666.1.1 = { change_development_level = 2 }
+	2666.1.1 = {
+		holder = twinriver0
+		liege = e_capricornia
+	}
+}
+c_mount_coolon = {
+	2666.1.1 = {
+		holder = twinriver0
+	}
+}
+c_upper_suttor = {
+	2666.1.1 = {
+		holder = twinriver0
+	}
+}
+c_llanarth = {
+	2666.1.1 = {
+		holder = twinriver0
+	}
+}
+
+c_belyando = {
+	2666.1.1 = {
+		holder = twinriver0
+	}
+}
+
+d_belyando = {
+	2666.1.1 = { change_development_level = 2 }
+	2666.1.1 = {
+		holder = clermont1
+	}
+}
+c_clermont = {
+	2666.1.1 = {
+		holder = clermont1
+	}
+}
+c_frankfield = {
+	2666.1.1 = {
+		holder = clermont1
+	}
+}
+c_elgin = {
+	2666.1.1 = {
+		holder = clermont1
+	}
+}
+c_moranbah = {
+	2666.1.1 = {
+		holder = clermont1
+	}
+}
+
+### KINGDOM of the CENTRAL HIGHLANDS
+k_central_highlands = {
+	2666.1.1 = { change_development_level = 1 }
+}
+d_bauhinia = {
+	2666.1.1 = { change_development_level = 2 }
+	2666.1.1 = {
+		holder = minerva0
+		liege = e_capricornia
+	}
+}
+c_springsure = {
+	2666.1.1 = {
+		holder = minerva0
+	}
+}
+c_rolleston = {
+	2666.1.1 = {
+		holder = minerva0
+	}
+}
+c_carnevon = {
+	2666.1.1 = {
+		holder = minerva0
+	}
+}
+c_orion = {
+	2666.1.1 = {
+		holder = minerva0
+	}
+}
+c_comet = {
+	2666.1.1 = {
+		holder = minerva0
+	}
+}
+
+d_peak_downs = {
+	2666.1.1 = { change_development_level = 2 }
+	2666.1.1 = {
+		holder = gemhands0
+		liege = e_capricornia
+	}
+}
+c_emerald = {
+	2666.1.1 = { change_development_level = 3 }
+	2666.1.1 = {
+		holder = gemhands0
+		liege = e_capricornia
+	}
+}
+c_willows = {
+	2666.1.1 = {
+		holder = gemhands0
+	}
+}
+c_capella = {
+	2666.1.1 = {
+		holder = gemhands0
+	}
+}
+c_jellinbah = {
+	2666.1.1 = {
+		holder = gemhands0
+	}
+}
+
+### KINGDOM of FITZROY
+k_fitzroy = {
+	2666.1.1 = { change_development_level = 4 }
+}
+
+d_banana = {
+	2666.1.1 = {
+		government = high_republic_government
+		succession_laws = { kleptocracy_elective_succession_law }
+		holder = bender0
+		liege = e_capricornia
+	}
+}
+c_biloela = {
+	2666.1.1 = {
+		holder = bender0
+	}
+}
+c_wowan = {
+	2666.1.1 = {
+		holder = bender0
+	}
+}
+c_moura = {
+	2666.1.1 = {
+		holder = bender0
+	}
+}
+c_theodore = {
+	2666.1.1 = {
+		holder = bender0
+	}
+}
+
+d_duaringa = {
+	2666.1.1 = {
+		holder = banana_0
+		liege = e_capricornia
+	}
+}
+c_duaringa = {
+	2666.1.1 = {
+		holder = banana_0
+	}
+}
+c_kokotungo = {
+	2666.1.1 = {
+		holder = banana_0
+	}
+}
+c_dawson_range = {
+	2666.1.1 = {
+		holder = banana_0
+	}
+}
+c_bauhinia = {
+	2666.1.1 = {
+		holder = banana_0
+	}
+}
+c_rhydding = {
+	2666.1.1 = {
+		holder = banana_0
+	}
+}
+c_bluff = {
+	2666.1.1 = {
+		holder = banana_0
+	}
+}
+
+c_glenroy = {
+	2666.1.1 = {
+		holder = banana_0
+	}
+}
+
+d_jericho = {
+	2666.1.1 = {
+		holder = jericho0
+		liege = e_capricornia
+	}
+}
+c_jericho = {
+	2666.1.1 = {
+		holder = jericho0
+		liege = e_capricornia
+	}
+}
+c_surbiton = {
+	2666.1.1 = {
+		holder = jericho0
+	}
+}
+c_sedgeford = {
+	2666.1.1 = {
+		holder = jericho0
+	}
+}
+
+
+d_broadsound = {
+	2666.1.1 = {
+		holder = broadsound0
+		liege = e_capricornia
+	}
+}
+c_nebo = {
+	2666.1.1 = {
+		holder = broadsound0
+	}
+}
+c_lotus_creek = {
+	2666.1.1 = {
+		holder = broadsound0
+	}
+}
+c_tierawoomba = {
+	2666.1.1 = {
+		holder = broadsound0
+	}
+}
+
+
+
+### interior ###
+
+c_adavale = {
+	2666.1.1 = {
+		holder = adavale0
+		#liege = d_iningai
+	}
+}
+c_bayrick = {
+	2666.1.1 = {
+		holder = adavale0
+		#liege = d_iningai
+	}
+}
+c_langlo = {
+	2666.1.1 = {
+		holder = adavale0
+		#liege = d_iningai
+	}
+}
+c_idalia = {
+	2666.1.1 = {
+		holder = adavale0
+		#liege = d_iningai
+	}
+}
+c_isisford = {
+	2666.1.1 = {
+		holder = adavale0
+		#liege = d_iningai
+	}
+}
+
+d_kargoolnah = {
+	2666.1.1 = {
+		holder = kargool0
+	}
+}
+c_blackall = {
+	2666.1.1 = {
+		holder = kargool0
+	}
+}
+c_tambo = {
+	2666.1.1 = {
+		holder = kargool0
+	}
+}
+c_yandarlo = {
+	2666.1.1 = {
+		holder = kargool0
+	}
+}
+
+c_winton_qld = {
+	2666.1.1 = {
+		holder = winton_0
+		liege = d_iningai
+	}
+}
+c_tablederry = {
+	2666.1.1 = {
+		holder = winton_0
+		liege = d_iningai
+	}
+}
+c_torrens_creek = {
+	2666.1.1 = {
+		holder = winton_0
+		liege = d_iningai
+	}
+}
+
+d_iningai = {
+	2664.1.1 = {
+		holder = iningai0
+	}
+}
+c_barcaldine = {
+	2664.1.1 = {
+		holder = iningai0
+	}
+}
+c_aramac = {
+	2664.1.1 = {
+		holder = iningai0
+	}
+}
+c_muttaburra = {
+	2664.1.1 = {
+		holder = iningai0
+	}
+}
+c_stonehenge = {
+	2664.1.1 = {
+		holder = iningai0
+	}
+}
+c_longreach = {
+	2664.1.1 = {
+		holder = iningai0
+	}
+}
+
+### KINGDOM of DAWSON
+k_dawson = {
+	2666.1.1 = { change_development_level = 5 }
+}
+
+d_pioneer = {
+	2666.1.1 = { change_development_level = 7 }
+	2666.1.1 = {
+		holder = alexandrine1
+	}
+}
+c_mackay = {
+	2666.1.1 = { change_development_level = 10 }
+	2666.1.1 = {
+		holder = alexandrine1
+	}
+}
+c_sarina = {
+	2666.1.1 = {
+		holder = alexandrine1
+	}
+}
+
+
+
+d_whitsunday = {
+	2666.1.1 = { change_development_level = 7 }
+}
+c_bowen = {
+	2666.1.1 = {
+		holder = whitsunday_0
+	}
+}
+c_collinsville = {
+	2666.1.1 = {
+		holder = collinsville0
+	}
+}
+c_starvation = {
+	2666.1.1 = {
+		holder = starvation0
+	}
+}
+
+c_proserpine = {
+	2666.1.1 = {
+		holder = mackay_0
+		liege = d_pioneer
+	}
+}
+
+d_rockhampton = {
+	2666.1.1 = { change_development_level = 7 }
+	2666.1.1 = {
+		government = high_republic_government
+		holder = butcher1
+	}
+}
+c_rockhampton = {
+	2666.1.1 = { change_development_level = 10 }
+	2666.1.1 = {
+		holder = butcher1
+		
+	}
+}
+c_port_alma = {
+	2666.1.1 = {
+		holder = butcher1
+		
+	}
+}
+c_curtis = {
+	2666.1.1 = {
+		holder = butcher1
+		
+	}
+}
+
+
+
+d_murchison = {
+	2666.1.1 = {
+		holder = murchinson0
+		
+	}
+}
+c_marlborough = {
+	2666.1.1 = {
+		holder = murchinson0
+		
+	}
+}
+c_st_lawrence = {
+	2666.1.1 = {
+		holder = murchinson0
+		
+	}
+}
+
+c_morinish = {
+	2666.1.1 = {
+		holder = murchinson0
+		
+	}
+}
+
+d_livingstone_qld = {
+	2666.1.1 = {
+		holder = livingstone0
+		
+	}
+}
+c_shoalwater = {
+	2666.1.1 = {
+		holder = livingstone0
+		
+	}
+}
+c_stanage = {
+	2666.1.1 = {
+		holder = livingstone0
+		
+	}
+}
+
+c_yeppoon = {
+	2666.1.1 = {
+		holder = rockhampton_0
+		liege = d_rockhampton
+	}
+}
+
+

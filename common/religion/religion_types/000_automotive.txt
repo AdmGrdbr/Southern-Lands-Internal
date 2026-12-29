@@ -1,0 +1,307 @@
+﻿automotive_religion = {
+
+	religion_details = {
+		family = rf_pagan
+		graphical_faith = pagan_gfx
+	}
+
+	doctrine = anachronous_hostility_doctrine 
+
+	doctrine = unreformed_faith_doctrine
+
+	#Main Group
+	doctrine = doctrine_polytheist
+	doctrine = doctrine_no_head
+	doctrine = doctrine_gender_male_dominated
+	doctrine = doctrine_pluralism_righteous
+	doctrine = doctrine_theocracy_lay_clergy
+
+	#Marriage
+	doctrine = doctrine_monogamy
+	doctrine = doctrine_divorce_allowed
+	doctrine = doctrine_bastardry_legitimization
+	doctrine = doctrine_consanguinity_cousins
+
+	#Crimes
+	doctrine = doctrine_homosexuality_shunned
+	doctrine = doctrine_adultery_men_shunned
+	doctrine = doctrine_adultery_women_shunned
+	doctrine = doctrine_kinslaying_extended_family_crime
+	doctrine = doctrine_deviancy_shunned
+	doctrine = doctrine_witchcraft_shunned
+
+	#Clerical Functions
+	doctrine = doctrine_clerical_function_taxation
+	doctrine = doctrine_clerical_gender_male_only
+	doctrine = doctrine_clerical_marriage_allowed
+	doctrine = doctrine_clerical_succession_temporal_appointment
+	doctrine = doctrine_pilgrimage_encouraged
+	doctrine = doctrine_funeral_cremation
+	#Coronation tradition
+	doctrine = doctrine_anointment_permitted
+	
+	doctrine = doctrine_building_temple_fire
+	
+	traits = {
+		virtues = { stubborn trusting diligent }
+		sins = { fickle paranoid lazy }
+	}
+
+	custom_faith_icons = {
+		custom_faith_1 custom_faith_2 custom_faith_3 custom_faith_4 custom_faith_5 custom_faith_6 custom_faith_7 custom_faith_8 custom_faith_9 custom_faith_10 dualism_custom_1 zoroastrian_custom_1 zoroastrian_custom_2 buddhism_custom_1 buddhism_custom_2 buddhism_custom_3 buddhism_custom_4 taoism_custom_1 yazidi_custom_1 sunni_custom_2 sunni_custom_3 sunni_custom_4 muhakkima_1 muhakkima_2 muhakkima_4 muhakkima_5 muhakkima_6 judaism_custom_1 custom_faith_fp1_fenrir custom_faith_fp1_irminsul custom_faith_fp1_jormungandr custom_faith_fp1_odins_ravens custom_faith_fp1_runestone_moon custom_faith_fp1_thors_hammer custom_faith_fp1_valknut custom_faith_fp1_yggdrasil custom_faith_boromian_circles custom_faith_lotus custom_faith_aum_tibetan custom_faith_pentagram custom_faith_pentagram_inverted custom_faith_burning_bush custom_faith_allah custom_faith_gankyil custom_faith_eye_of_providence custom_faith_dove custom_faith_ichthys custom_faith_lamb custom_faith_black_sheep custom_faith_ankh custom_faith_chi_rho custom_faith_hamsa custom_faith_cool_s
+	}
+
+	holy_order_names = {
+		{ name = "holy_order_warboys" }
+	}
+	holy_order_maa = { horse_archers }
+	
+	localization = {
+		# High God
+		HighGodName = automotive_high_god_name
+		HighGodNamePossessive = automotive_high_god_name_possessive
+		HighGodName2 = automotive_high_god_name
+		HighGodName3 = automotive_high_god_name
+		HighGodNameSheHe = CHARACTER_SHEHE_HE
+		HighGodHerselfHimself = CHARACTER_HIMSELF
+		HighGodHerHis = CHARACTER_HERHIS_HIS
+		HighGodNameAlternate = automotive_high_god_name_alternate
+		HighGodNameAlternatePossessive = automotive_high_god_name_alternate_possessive
+
+		# Creator
+		CreatorName = automotive_creator_god_name
+		CreatorNamePossessive = automotive_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_IT
+		CreatorHerHis = CHARACTER_HERHIS_ITS
+		CreatorHerHim = CHARACTER_HERHIM_IT
+
+		#HealthGod
+		HealthGodName = automotive_health_god_name
+		HealthGodNamePossessive = automotive_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_HE
+		HealthGodHerHis = CHARACTER_HERHIS_HIS
+		HealthGodHerHim = CHARACTER_HERHIM_HIM
+		
+		#FertilityGod
+		FertilityGodName = automotive_fertility_god_name
+		FertilityGodNamePossessive = automotive_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_SHE
+		FertilityGodHerHis = CHARACTER_HERHIS_HER
+		FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+		#WealthGod
+		WealthGodName = automotive_wealth_god_name
+		WealthGodNamePossessive = automotive_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_HE
+		WealthGodHerHis = CHARACTER_HERHIS_HIS
+		WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#HouseholdGod
+		HouseholdGodName = automotive_household_god_name
+		HouseholdGodNamePossessive = automotive_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_HE
+		HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+		HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FateGod
+		FateGodName = automotive_fate_god_name
+		FateGodNamePossessive = automotive_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_HE
+		FateGodHerHis = CHARACTER_HERHIS_HIS
+		FateGodHerHim = CHARACTER_HERHIM_HIM
+
+		#KnowledgeGod
+		KnowledgeGodName = automotive_knowledge_god_name
+		KnowledgeGodNamePossessive = automotive_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WarGod
+		WarGodName = automotive_war_god_name
+		WarGodNamePossessive = automotive_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_HE
+		WarGodHerHis = CHARACTER_HERHIS_HIS
+		WarGodHerHim = CHARACTER_HERHIM_HIM
+
+		#TricksterGod
+		TricksterGodName = automotive_trickster_god_name
+		TricksterGodNamePossessive = automotive_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_IT
+		TricksterGodHerHis = CHARACTER_HERHIS_ITS
+		TricksterGodHerHim = CHARACTER_HERHIM_IT
+
+		#NightGod
+		NightGodName = automotive_night_god_name
+		NightGodNamePossessive = automotive_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_HE
+		NightGodHerHis = CHARACTER_HERHIS_HIS
+		NightGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WaterGod
+		WaterGodName = automotive_water_god_name
+		WaterGodNamePossessive = automotive_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_IT
+		WaterGodHerHis = CHARACTER_HERHIS_ITS
+		WaterGodHerHim = CHARACTER_HERHIM_IT
+
+		#DeathDeity
+		DeathDeityName = automotive_death_deity_name
+		DeathDeityNamePossessive = automotive_death_deity_name_possessive
+		DeathDeitySheHe = CHARACTER_SHEHE_HE
+		DeathDeityHerHis = CHARACTER_HERHIS_HIS
+		DeathDeityHerHim = CHARACTER_HERHIM_HIM
+		
+		#WitchGod
+		WitchGodName = witchgodname_automotive
+		WitchGodNamePossessive = witchgodname_automotive_possessive
+		WitchGodHerHis = CHARACTER_HERHIS_HIS
+		WitchGodSheHe = CHARACTER_SHEHE_HE
+		WitchGodHerHim = CHARACTER_HERHIM_HIM
+		WitchGodMistressMaster = master
+		WitchGodMotherFather = father
+
+		#Pantheon
+		PantheonTerm = automotive_pantheon
+		PantheonTerm2 = automotive_pantheon
+		PantheonTerm3 = automotive_pantheon
+		PantheonTermHasHave = pantheon_term_have
+		
+		# Devil
+		DevilName = automotive_devil_name
+		DevilNamePossessive = automotive_devil_name_possessive
+		DevilSheHe = CHARACTER_SHEHE_HE
+		DevilHerHis = CHARACTER_HERHIS_HIS
+		DevilHerselfHimself = CHARACTER_HIMSELF
+		
+		# Worship Place
+		HouseOfWorship = automotive_house_of_worship
+		HouseOfWorship2 = automotive_house_of_worship
+		HouseOfWorship3 = automotive_house_of_worship
+		HouseOfWorshipPlural = automotive_house_of_worship_plural
+		ReligiousSymbol = automotive_religious_symbol
+		ReligiousSymbol2 = automotive_religious_symbol
+		ReligiousSymbol3 = automotive_religious_symbol
+		ReligiousText = automotive_religious_text
+		ReligiousText2 = automotive_religious_text
+		ReligiousText3 = automotive_religious_text
+		ReligiousHeadName = automotive_religious_head_title
+		ReligiousHeadTitleName = automotive_religious_head_title_name
+		DevoteeMale = automotive_devotee_male
+		DevoteeMalePlural = automotive_devotee_male_plural
+		DevoteeFemale = automotive_devotee_female
+		DevoteeFemalePlural = automotive_devotee_female_plural
+		DevoteeNeuter = automotive_devotee_neuter
+		DevoteeNeuterPlural = automotive_devotee_neuter_plural
+		PriestMale = automotive_priest
+		PriestMalePlural = automotive_priest_plural
+		PriestFemale = automotive_priest
+		PriestFemalePlural = automotive_priest_plural
+		PriestNeuter = automotive_priest
+		PriestNeuterPlural = automotive_priest_plural
+		AltPriestTermPlural = automotive_priest_plural
+		BishopMale = automotive_bishop
+		BishopMalePlural = automotive_priest_plural
+		BishopFemale = automotive_bishop
+		BishopFemalePlural = automotive_bishop_plural
+		BishopNeuter = automotive_bishop
+		BishopNeuterPlural = automotive_bishop_plural
+		DivineRealm = automotive_divine_realm
+		DivineRealm2 = automotive_divine_realm
+		DivineRealm3 = automotive_divine_realm
+		PositiveAfterLife = automotive_positive_afterlife
+		PositiveAfterLife2 = automotive_positive_afterlife
+		PositiveAfterLife3 = automotive_positive_afterlife
+		NegativeAfterLife = automotive_negative_afterlife
+		NegativeAfterLife2 = automotive_negative_afterlife
+		NegativeAfterLife3 = automotive_negative_afterlife
+		GoodGodNames = { 
+			automotive_high_god_name 
+			automotive_high_god_name_alternate 
+			automotive_health_god_name 
+			automotive_fertility_god_name 
+			automotive_wealth_god_name 
+			automotive_household_god_name 
+			automotive_knowledge_god_name 
+			automotive_war_god_name 
+			automotive_night_god_name
+			automotive_creator_god_name 
+			automotive_trickster_god_name
+		}
+		EvilGodNames = { 
+			automotive_devil_name
+		}
+		GHWName = automotive_ghw
+		GHWNamePlural = automotive_ghws
+		
+		
+	}	
+
+	# faiths = {
+	# 	offroader = {
+	# 		color = { 73 64 48 }
+	# 		icon = roadtrain
+	# 		reformed_icon = roadtrain
+	# 		doctrine = unreformed_faith_doctrine
+						
+	# 		holy_site = perth
+	# 		holy_site = nullarbor
+	# 		holy_site = alice_springs
+	# 		holy_site = port_hedland
+	# 		holy_site = port_augusta
+
+	# 		doctrine = tenet_pursuit_of_power
+	# 		doctrine = tenet_armed_pilgrimages
+	# 		doctrine = tenet_great_musters
+			
+	# 		holy_order_names = {
+	# 			{ name = "holy_order_transaustralian" }
+	# 			{ name = "holy_order_indian_pacific" }
+	# 		}
+	# 	}
+
+	# 	hooner = {
+	# 		color = { 104 98 89 }
+	# 		icon = hooner
+	# 		reformed_icon = hooner
+	# 		holy_site = alice_springs
+	# 		holy_site = deniliquin
+	# 		holy_site = canberra
+	# 		holy_site = bathurst
+			
+	# 		doctrine = tenet_search_for_paradise
+	# 		doctrine = tenet_wild_colonial_boys
+	# 		doctrine = tenet_inner_journey
+			
+	# 		doctrine = doctrine_pilgrimage_forbidden
+			
+	# 		holy_order_names = {
+	# 			{ name = "holy_order_road_warriors" }
+	# 			{ name = "holy_order_car_meet" }
+	# 		}
+			
+	# 	}
+		
+	# 	roadtrain = {
+	# 		color = { 73 64 48 }
+	# 		icon = roadtrain
+	# 		reformed_icon = roadtrain
+	# 		doctrine = unreformed_faith_doctrine
+						
+	# 		holy_site = perth
+	# 		holy_site = nullarbor
+	# 		holy_site = alice_springs
+	# 		holy_site = port_hedland
+	# 		holy_site = port_augusta
+
+	# 		doctrine = tenet_pursuit_of_power
+	# 		doctrine = tenet_armed_pilgrimages
+	# 		doctrine = tenet_great_musters
+			
+	# 		holy_order_names = {
+	# 			{ name = "holy_order_transaustralian" }
+	# 			{ name = "holy_order_indian_pacific" }
+	# 		}
+	# 	}
+	# }
+}

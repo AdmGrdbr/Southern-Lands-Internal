@@ -1,0 +1,51 @@
+﻿##########
+###pearl
+##########
+produces_commodity_pearl = {
+	OR = {
+		any_sub_realm_barony = {
+			title_province = {
+				has_building_or_higher = pearl_farm_01
+			}
+		}
+	}
+	
+}
+
+imports_commodity_pearl = {
+	#TODO we might want to keep this on the title instead
+	has_variable = imports_commodity_pearl
+}
+
+exports_commodity_pearl = {
+	#TODO we might want to keep this on the title instead
+	has_variable = exports_commodity_pearl
+}
+
+can_export_commodity_pearl = {
+	OR = {
+		produces_commodity_pearl = yes
+		AND = {
+			imports_commodity_pearl = yes
+			government_has_mechanic = administrative
+			#highest_held_title_tier >= tier_duchy
+			
+			#let's see what happens if hops are limited to 5
+			NOT = {
+				has_character_modifier = import_commodity_pearl_modifier_distance_5
+			}
+		}
+	}
+	#check this later
+	#NOT = {
+	#	exports_commodity_pearl = yes
+	#}
+}
+
+can_import_commodity_pearl = {
+	produces_commodity_pearl = no
+	
+	#check this later
+	#imports_commodity_pearl = no
+}
+

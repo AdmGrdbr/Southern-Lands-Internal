@@ -1,0 +1,1711 @@
+﻿
+#Big Cities (Common Use)
+#general
+
+sydney = { 
+	county = c_sydney
+
+	character_modifier = {
+		name = holy_site_sydney_effect_name
+		build_gold_cost = -0.10
+		different_culture_opinion = 5
+		different_faith_opinion = 5
+	}
+}
+north_sydney = { 
+	county = c_north_sydney
+
+	character_modifier = {
+		name = holy_site_north_sydney_effect_name
+		health = 0.2
+	}
+}
+
+melbourne = { 
+	county = c_melbourne
+
+	character_modifier = {
+		name = holy_site_melbourne_effect_name
+		tyranny_gain_mult = -0.25
+		different_culture_opinion = 5
+		different_faith_opinion = 5
+	}
+}
+
+brisbane = {
+	county = c_brisbane
+	character_modifier = {
+		name = holy_site_brisbane_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+adelaide = { 
+	county = c_north_adelaide
+
+	character_modifier = {
+		name = holy_site_adelaide_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+south_adelaide = {
+	county = c_south_adelaide
+
+	character_modifier = {
+		name = holy_site_south_adelaide_effect_name
+		supply_limit_mult = 0.20
+		monthly_court_grandeur_change_add = 0.5
+	}
+}
+
+perth = { 
+	county = c_perth
+
+	character_modifier = {
+		name = holy_site_perth_effect_name
+		build_speed = -0.10
+		same_culture_opinion = 5
+	}
+}
+
+gold_coast = { 
+	county = c_gold_coast
+
+	character_modifier = {
+		name = holy_site_gold_coast_effect_name
+		stress_loss_mult = 0.3
+	}
+}
+
+newcastle = { 
+	county = c_newcastle
+
+	character_modifier = {
+		name = holy_site_newcastle_effect_name
+		stewardship_per_piety_level = 1
+	}
+}
+
+canberra = { 
+	county = c_south_canberra
+
+	character_modifier = {
+		name = holy_site_canberra_effect_name
+		diplomacy_per_piety_level = 1
+	}
+}
+
+wollongong = { 
+	county = c_wollongong
+
+	character_modifier = {
+		name = holy_site_wollongong_effect_name
+		
+	}
+}
+
+geelong = {
+	county = c_geelong
+	barony = b_geelong
+	
+	character_modifier = {
+		name = holy_site_geelong_effect_name
+		naval_movement_speed_mult = 0.05
+		development_growth_factor = 0.1
+	}
+}
+
+hobart = { 
+	county = c_hobart
+
+	character_modifier = {
+		name = holy_site_hobart_effect_name
+		development_growth_factor = 0.1
+		monthly_county_control_growth_factor = 0.05
+	}
+}
+
+townsville = {
+	county = c_townsville
+	character_modifier = {
+		name = holy_site_townsville_effect_name
+		negate_health_penalty_add = 1.5
+		stress_loss_mult = 0.05
+	}
+}
+
+cairns = {
+	county = c_cairns
+
+	character_modifier = {
+		name = holy_site_cairns_effect_name
+		jungle_supply_limit_mult = 0.1
+		naval_movement_speed_mult = 0.05
+	}
+}
+
+darwin = {
+	county = c_darwin
+	character_modifier = {
+		name = holy_site_darwin_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+ballarat = {
+	county = c_ballarat
+	character_modifier = {
+		name = holy_site_ballarat_effect_name
+		monthly_prestige_gain_per_knight_mult = 0.02
+		knight_effectiveness_mult = 0.1
+	}
+}
+bendigo = {
+	county = c_bendigo
+
+	character_modifier = {
+		name = holy_site_bendigo_effect_name
+		fertility = 0.1
+		close_relative_opinion = 10
+	}
+}
+albury = { 
+	county = c_albury
+
+	character_modifier = {
+		name = holy_site_albury_effect_name
+		character_travel_speed_mult = 0.25
+		stewardship = 1
+	}
+}
+
+deniliquin = { 
+	county = c_deniliquin
+
+	character_modifier = {
+		name = holy_site_deniliquin_effect_name
+		archer_cavalry_damage_mult = 0.1
+		light_cavalry_damage_mult = 0.1
+		heavy_cavalry_damage_mult = 0.1
+		movement_speed = 0.01
+	}
+}
+
+# Gothic
+
+port_arthur = { 
+	county = c_port_arthur
+
+	character_modifier = {
+		name = holy_site_port_arthur_effect_name
+		monthly_piety_from_buildings_mult = 0.2
+		monthly_prestige_from_buildings_mult = 0.2
+	}
+}
+
+launceston = { 
+	county = c_launceston
+
+	character_modifier = {
+		name = holy_site_launceston_effect_name
+		supply_duration = 0.30
+	}
+}
+
+smithton = { 
+	county = c_smithton
+
+	character_modifier = {
+		name = holy_site_smithton_effect_name
+		prowess_per_piety_level = 1
+	}
+}
+
+devonport = { 
+	county = c_devonport
+
+	character_modifier = {
+		name = holy_site_devonport_effect_name
+		mountains_advantage = 5
+	}
+}
+
+boulia = { 
+	county = c_boulia
+
+	character_modifier = {
+		name = holy_site_boulia_effect_name
+		learning_per_piety_level = 1
+	}
+}
+
+brewarrina = { 
+	county = c_brewarrina
+
+	character_modifier = {
+		name = holy_site_brewarrina_effect_name
+		drylands_development_growth_factor = 0.2
+	}
+}
+
+# Islam
+
+mildura = { 
+	county = c_mildura
+
+	character_modifier = {
+		name = holy_site_mildura_effect_name
+		development_growth_factor = 0.2
+	}
+}
+
+bourke = { 
+	county = c_bourke
+
+	character_modifier = {
+		name = holy_site_mildura_effect_name
+		tax_mult = 0.2
+	}
+}
+
+paramatta = { 
+	county = c_paramatta
+
+	character_modifier = {
+		name = holy_site_mildura_effect_name
+		opinion_of_different_culture = 10
+		different_culture_opinion = 10
+	}
+}
+
+marree = { 
+	county = c_south_dhirari
+	barony = b_marree
+
+	character_modifier = {
+		name = holy_site_marree_effect_name
+		stewardship_per_piety_level = 1
+	}
+}
+
+broken_hill = { 
+	county = c_broken_hill
+
+	character_modifier = {
+		name = holy_site_broken_hill_effect_name
+		desert_advantage = 5
+	}
+}
+
+birdsville = { 
+	county = c_birdsville
+
+	character_modifier = {
+		name = holy_site_birdsville_effect_name
+		character_travel_safety = 10
+		character_travel_speed = 10
+	}
+}
+
+coburg = {
+	county = c_coburg
+	#based on pentridge, could change to reflect Sydney road
+	character_modifier = {
+		name = holy_site_coburg_effect_name
+		garrison_size = 0.10
+		dread_baseline_add = 10
+	}
+}
+
+hume = {
+	county = c_hume
+
+	character_modifier = {
+		name = holy_site_hume_effect_name
+		movement_speed = 0.05
+		diplomatic_range_mult = 0.10
+	}
+}
+
+sorrento = {
+	county = c_sorrento
+
+	character_modifier = {
+		name = holy_site_sorrento_effect_name
+		short_reign_duration_mult = -0.1
+		embarkation_cost_mult = -0.1
+		}
+}
+
+
+#commonwealth
+
+port_macquarie = { 
+	county = c_port_macquarie
+
+	character_modifier = {
+		name = holy_site_port_macquarie_effect_name
+		stewardship = 1
+	}
+}
+
+bathurst = { 
+	county = c_bathurst
+
+	character_modifier = {
+		name = holy_site_bathurst_effect_name
+		travel_danger = -15
+	}
+}
+
+#universal
+
+bowral = { 
+	county = c_bowral
+
+	character_modifier = {
+		name = holy_site_bowral_effect_name
+		learning_per_piety_level = 1
+	}
+}
+
+#anubian
+
+gosford = { 
+	county = c_gosford
+
+	character_modifier = {
+		name = holy_site_gosford_effect_name
+		monthly_piety_gain_mult = 0.1
+	}
+}
+
+#dreamtime
+
+uluru = { 
+	county = c_mutitjulu
+
+	character_modifier = {
+		name = holy_site_uluru_effect_name
+		monthly_piety_gain_mult = 0.1
+	}
+}
+
+parachilna = { 
+	county = c_parachilna
+
+	character_modifier = {
+		name = holy_site_parachilna_effect_name
+		same_culture_opinion = 15
+	}
+}
+
+meningie = { 
+	county = c_meningie
+
+	character_modifier = {
+		name = holy_site_meningie_effect_name
+		same_culture_opinion = 15
+	}
+}
+
+murray_bridge = { 
+	county = c_murray_bridge
+
+	character_modifier = {
+		name = holy_site_murray_bridge_effect_name
+		same_culture_opinion = 15
+	}
+}
+
+wentworth = { 
+	county = c_wentworth
+
+	character_modifier = {
+		name = holy_site_wentworth_effect_name
+		same_faith_opinion = 10
+	}
+}
+
+kingscote = { 
+	county = c_kingscote
+
+	character_modifier = {
+		name = holy_site_kingscote_effect_name
+		army_maintenance_mult = -0.05
+		prowess_per_prestige_level = 1
+	}
+}
+
+goondiwindi = { 
+	county = c_goondiwindi
+
+	character_modifier = {
+		name = holy_site_goondiwindi_effect_name
+		close_relative_opinion = 10
+		same_faith_opinion = 10
+	}
+}
+
+terry_hie_hie = { 
+	county = c_gravesend
+	barony = b_terry_hie_hie
+
+	character_modifier = {
+		name = holy_site_terry_hie_hie_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+myall_creek = { 
+	county = c_bingara
+
+	character_modifier = {
+		name = holy_site_myall_creek_effect_name
+		plains_advantage = 5
+		hills_advantage = 5
+	}
+}
+
+derby_kim = { 
+	county = c_derby_kim
+
+	character_modifier = {
+		name = holy_site_derby_kim_effect_name
+		health = 0.1
+		holy_order_hire_cost_mult = -0.1
+	}
+}
+
+east_wunambul = { 
+	county = c_east_wunambul
+
+	character_modifier = {
+		name = holy_site_derby_kim_effect_name
+		drylands_development_growth_factor = 0.10
+		plains_development_growth_factor = 0.10
+	}
+}
+
+mornington_tableland = { 
+	county = c_mornington_tableland
+
+	character_modifier = {
+		name = holy_site_mornington_tableland_effect_name
+		diplomacy = 1
+		learning = 1
+		same_faith_opinion = 10
+	}
+}
+
+wyndham = { 
+	county = c_wyndham_nt
+
+	character_modifier = {
+		name = holy_site_wyndham_effect_name
+		monthly_piety_gain_mult = 0.1
+		steppe_advantage = 2
+	}
+}
+
+
+tiwi_islands = { 
+	county = c_tiwi_islands
+
+	character_modifier = {
+		name = holy_site_tiwi_islands_effect_name
+		diplomacy_per_piety_level = 1
+		close_relative_opinion = 5
+	}
+}
+
+wadeye = { 
+	county = c_wadeye
+
+	character_modifier = {
+		name = holy_site_wadeye_effect_name
+		stewardship = 1
+		dynasty_opinion = 10
+	}
+}
+
+yalata = { 
+	county = c_yalata
+
+	character_modifier = {
+		name = holy_site_wadeye_effect_name
+		stewardship = 1
+		learning = 1
+	}
+}
+
+#memorial
+
+gilgandra = { 
+	county = c_gilgandra
+
+	character_modifier = {
+		name = holy_site_gilgandra_effect_name
+		army_maintenance_mult = -0.1
+	}
+}
+
+dubbo = { 
+	county = c_dubbo
+
+	character_modifier = {
+		name = holy_site_dubbo_effect_name
+		men_at_arms_maintenance = -0.1
+		monthly_prestige_gain_mult = 0.1
+	}
+}
+
+orange = { 
+	county = c_orange
+
+	character_modifier = {
+		name = holy_site_orange_effect_name
+		knight_effectiveness_mult = 0.1
+		monthly_piety_gain_per_knight_mult = 0.01
+	}
+}
+
+lithgow = { 
+	county = c_lithgow
+
+	character_modifier = {
+		name = holy_site_lithgow_effect_name
+		knight_effectiveness_mult = 0.1
+		monthly_piety_gain_per_knight_mult = 0.01
+	}
+}
+
+kurtjar = { 
+	county = c_kurtjar
+
+	character_modifier = {
+		name = holy_site_kurtjar_effect_name
+		negate_health_penalty_add = 0.1
+		monthly_prestige_gain_mult = 0.05
+	}
+}
+
+mapoon = { 
+	county = c_mapoon
+
+	character_modifier = {
+		name = holy_site_mapoon_effect_name
+		forest_advantage = 2
+		jungle_advantage = 2
+	}
+}
+
+mareeba = { 
+	county = c_mareeba
+
+	character_modifier = {
+		name = holy_site_mapoon_effect_name
+		movement_speed = 0.1
+		stewardship = 1
+	}
+}
+
+galiwin_ku = { 
+	county = c_galiwin_ku
+
+	character_modifier = {
+		name = holy_site_galiwin_ku_effect_name
+		same_culture_opinion = 5
+		monthly_piety_gain_mult = 0.1
+	}
+}
+
+ngukurr = { 
+	county = c_ngukurr
+
+	character_modifier = {
+		name = holy_site_ngukurr_effect_name
+		different_culture_opinion = 10
+		opinion_of_different_culture = 10
+		max_learn_language_schemes_add = 1
+	}
+}
+
+jabiru = { 
+	county = c_jabiru
+
+	character_modifier = {
+		name = holy_site_jabiru_effect_name
+		forest_advantage = 2
+		prowess = 1
+	}
+}
+
+bay_of_fires = { 
+	county = c_scamander
+
+	character_modifier = {
+		name = holy_site_bay_of_fires_effect_name
+		stewardship = 1
+		learning = 1
+	}
+}
+
+truwanna = { 
+	county = c_truwanna
+
+	character_modifier = {
+		name = holy_site_truwanna_effect_name
+		different_culture_opinion = 10
+		embarkation_cost_mult = -0.1
+	}
+}
+
+trawtha_makuminya = { 
+	county = c_river_derwent
+
+	character_modifier = {
+		name = holy_site_trawtha_makuminya_effect_name
+		forest_development_growth_factor = 0.2
+	}
+}
+
+warreen_cave = { 
+	county = c_west_valleys
+
+	character_modifier = {
+		name = holy_site_warreen_cave_effect_name
+		mountains_advantage = 2
+		monthly_piety_gain_mult = 0.05
+	}
+}
+
+enngonia = { 
+	county = c_enngonia
+
+	character_modifier = {
+		name = holy_site_enngonia_effect_name
+		monthly_diplomacy_lifestyle_xp_gain_mult = 0.10
+		monthly_prestige_gain_mult = 0.05
+	}
+}
+
+culgoa = { 
+	county = c_narkoola
+
+	character_modifier = {
+		name = holy_site_culgoa_effect_name
+		drylands_development_growth_factor = 0.1
+		steppe_development_growth_factor = 0.1
+	}
+}
+
+
+#Christianity
+
+penola = { 
+	county = c_penola
+
+	character_modifier = {
+		name = holy_site_penola_effect_name
+		learning_per_piety_level = 1
+	}
+}
+
+spalding = { 
+	county = c_spalding
+
+	character_modifier = {
+		name = holy_site_spalding_effect_name
+		steppe_development_growth_factor = 0.2
+	}
+}
+
+port_augusta = { 
+	county = c_port_augusta
+
+	character_modifier = {
+		name = holy_site_port_augusta_effect_name
+		learning = 1
+		health = 0.1
+	}
+}
+
+queenscliff = { 
+	county = c_portarlington
+
+	character_modifier = {
+		name = holy_site_queenscliff_effect_name
+		monthly_prestige_gain_mult = 0.1
+	}
+}
+
+ulladulla = { 
+	county = c_ulladulla
+
+	character_modifier = {
+		name = holy_site_ulladulla_effect_name
+		naval_movement_speed_mult = 0.2
+		embarkation_cost_mult = -0.25
+	}
+}
+
+port_fairy = { 
+	county = c_port_fairy
+
+	character_modifier = {
+		name = holy_site_port_fairy_effect_name
+		naval_movement_speed_mult = 0.2
+		embarkation_cost_mult = -0.25
+	}
+}
+
+armidale = { 
+	county = c_armidale
+
+	character_modifier = {
+		name = holy_site_armidale_effect_name
+		monthly_piety_gain_mult = 0.05
+		learning = 1
+	}
+}
+
+#environmentalist
+
+jenolan = { 
+	county = c_oberon
+	barony = b_jenolan
+
+	character_modifier = {
+		name = holy_site_jenolan_effect_name
+		intrigue_per_piety_level = 1
+		mountains_advantage = 5
+	}
+}
+
+jindabyne = { 
+	county = c_jindabyne
+
+	character_modifier = {
+		name = holy_site_jindabyne_effect_name
+		prowess = 3
+	}
+}
+
+murray_source = { 
+	county = c_alpine_way
+
+	character_modifier = {
+		name = holy_site_murray_source_effect_name
+		fertility = 0.15
+	}
+}
+
+bright = { 
+	county = c_bright
+
+	character_modifier = {
+		name = holy_site_bright_effect_name
+		same_faith_opinion = 10
+	}
+}
+
+gloucester = { 
+	county = c_gloucester
+
+	character_modifier = {
+		name = holy_site_gloucester_effect_name
+		prowess = 3
+	}
+}
+
+katoomba = { 
+	county = c_katoomba
+
+	character_modifier = {
+		name = holy_site_katoomba_effect_name
+		learning_per_piety_level = 1
+	}
+}
+
+broome = {
+	county = c_broome
+
+	character_modifier = {
+		name = holy_site_broome_effect_name
+		different_culture_opinion = 10
+		embarkation_cost_mult = -0.1
+	}
+}
+
+torquay = {
+	county = c_geelong
+	barony = b_torquay
+
+	character_modifier = {
+		name = holy_site_torquay_effect_name
+		guest_opinion = 10
+		cultural_head_acceptance_gain_mult = 0.10
+	}
+}
+
+phillip_island = {
+	county = c_western_port
+
+	character_modifier = {
+		name = holy_site_phillip_island_effect_name
+		development_growth_factor = 0.1
+		stress_loss_mult = 0.1
+	}
+}
+
+whitsunday = {
+	county = c_proserpine
+
+	character_modifier = {
+		name = holy_site_whitsunday_effect_name
+		naval_movement_speed_mult = 0.05
+		prowess = 1
+	}
+}
+
+capricorn_group = {
+	county = c_curtis
+
+	character_modifier = {
+		name = holy_site_capricorn_group_effect_name
+		learning_per_piety_level = 1
+	}
+}
+
+
+#buddhist
+
+wisemans_ferry = { 
+	county = c_wisemans_ferry
+
+	character_modifier = {
+		name = holy_site_wisemans_ferry_effect_name
+		learning = 1
+		clergy_opinion = 5
+	}
+}
+
+gundegai = { 
+	county = c_gundegai
+
+	character_modifier = {
+		name = holy_site_gundegai_effect_name
+		close_relative_opinion = 10
+		diplomacy = 1
+	}
+}
+
+winton_qld = { 
+	county = c_winton_qld
+
+	character_modifier = {
+		name = holy_site_winton_qld_effect_name
+		monthly_diplomacy_lifestyle_xp_gain_mult = 0.10
+		monthly_piety_gain_mult = 0.05
+	}
+}
+
+halls_creek = { 
+	county = c_halls_creek
+
+	character_modifier = {
+		name = holy_site_halls_creek_effect_name
+		prowess = 2
+		desert_advantage = 5
+	}
+}
+
+newcastle_waters = { 
+	county = c_newcastle_waters
+
+	character_modifier = {
+		name = holy_site_newcastle_waters_effect_name
+		steppe_advantage = 5
+		desert_advantage = 5
+	}
+}
+
+collinsville = {
+	county = c_burra
+	barony = b_collinsville
+
+	character_modifier = {
+		name = holy_site_collinsville_effect_name
+		monthly_income = 1
+	}
+}
+
+inverell = {
+	county = c_inverell
+
+	character_modifier = {
+		name = holy_site_inverell_effect_name
+		owned_legend_spread_mult = 0.05
+		monthly_prestige_gain_mult = 0.05
+	}
+}
+
+goulburn = {
+	county = c_goulburn
+
+	character_modifier = {
+		name = holy_site_goulburn_effect_name
+		build_speed = -0.1
+		monthly_court_grandeur_change_add = 0.1
+	}
+}
+
+hamilton = {
+	county = c_hamilton_vic
+
+	character_modifier = {
+		name = holy_site_hamilton_effect_name
+		domain_tax_mult = 0.1
+	}
+}
+		
+#unionist
+
+barcaldine = { 
+	county = c_barcaldine
+
+	character_modifier = {
+		name = holy_site_barcaldine_effect_name
+		learning_per_piety_level = 1
+		
+	}
+}
+
+rockhampton = { 
+	county = c_rockhampton
+
+	character_modifier = {
+		name = holy_site_rockhampton_effect_name
+		martial_per_piety_level = 1
+		
+	}
+}
+
+toowoomba = { 
+	county = c_toowoomba
+
+	character_modifier = {
+		name = holy_site_rockhampton_effect_name
+		prowess = 1
+		stewardship = 1
+		
+	}
+}
+
+#neopagan
+
+kadina = {
+	county = c_kadina
+
+	character_modifier = {
+		name = holy_site_kadina_effect_name
+		same_culture_opinion = 10
+		same_faith_opinion = 10
+	}
+}
+
+kapunda = {
+	county = c_light_river
+		barony = b_kapunda
+
+	character_modifier = {
+		name = holy_site_kapunda_effect_name
+		development_growth_factor = 0.1
+		prowess = 3
+	}
+}
+
+##Bushranger
+
+glenrowan = {
+	county = c_wangaratta
+		barony = b_glenrowan
+
+	character_modifier = {
+		name = holy_site_glenrowan_effect_name
+		heavy_infantry_toughness_mult = 0.2
+		dread_baseline_add = 10
+	}
+}
+
+euroa = {
+	county = c_euroa
+
+	character_modifier = {
+		name = holy_site_euroa_effect_name
+		raid_speed = 0.25
+		domain_tax_different_faith_mult = 0.1
+	}
+}
+
+stringybark_creek = {
+	county = c_mansfield
+
+	character_modifier = {
+		name = holy_site_stringybark_creek_effect_name
+		tyranny_loss_mult = 0.2
+	}
+}
+
+jerilderie = {
+	county = c_jerilderie
+
+	character_modifier = {
+		name = holy_site_jerilderie_effect_name
+		county_opinion_add = 20
+		same_faith_opinion = 5
+	}
+}
+
+moondyne = {
+	county = c_swan
+		barony = b_todyay
+
+	character_modifier = {
+		name = holy_site_moondyne_effect_name
+		owned_scheme_secrecy_add = 10
+		personal_scheme_phase_duration_add = minor_scheme_phase_duration_bonus_value
+	}
+}
+
+moondyne_cave = {
+	county = c_augusta
+
+	character_modifier = {
+		name = holy_site_moondyne_cave_effect_name
+		spouse_opinion = 10
+		prowess = 1
+	}
+}
+
+fremantle = {
+	county = c_fremantle
+
+	character_modifier = {
+		name = holy_site_fremantle_effect_name
+		garrison_size = 0.10
+		dread_baseline_add = 10
+	}
+}
+
+westonia = {
+	county = c_westonia
+		
+	character_modifier = {
+		name = holy_site_westonia_effect_name
+		monthly_income = 0.25
+		supply_limit_mult = 0.1
+	}
+}
+
+denmark = {
+	county = c_denmark
+		
+	character_modifier = {
+		name = holy_site_denmark_effect_name
+		character_travel_speed_mult = 0.25
+		supply_limit_mult = 0.1
+	}
+}
+
+uralla = {
+	county = c_uralla
+
+	character_modifier = {
+		name = holy_site_uralla_effect_name
+		personal_scheme_phase_duration_add = minor_scheme_phase_duration_bonus_value
+		raid_speed = 0.10
+	}
+}
+
+#Jandamarra
+
+fitzroy_crossing = {
+	county = c_fitzroy_crossing
+		barony = b_fitzroy_crossing
+
+	character_modifier = {
+		name = holy_site_fitzroy_crossing_effect_name
+		desert_development_growth_factor = 0.1
+		desert_advantage = 5
+	}
+}
+
+derby = {
+	county = c_derby_kim
+		barony = b_derby_kim
+
+	character_modifier = {
+		name = holy_site_derby_effect_name
+		levy_reinforcement_rate = 0.1
+		supply_limit_mult = 0.1
+	}
+}
+
+bandilngan = {
+	county = c_south_worrorra
+		barony = b_mount_humbert
+
+	character_modifier = {
+		name = holy_site_bandilngan_effect_name
+		drylands_advantage = 5
+		hills_advantage = 5
+	}
+}
+
+dimalurru = {
+	county = c_fitzroy_crossing
+		barony = b_leopold_downs
+
+	character_modifier = {
+		name = holy_site_dimalurru_effect_name
+		same_culture_opinion = 10
+		same_faith_opinion = 10
+	}
+}
+
+##Excavator
+
+karratha = {
+	county = c_karratha
+
+	character_modifier = {
+		name = holy_site_karratha_effect_name
+		desert_development_growth_factor = 0.1
+	}
+}
+
+##Jewish
+
+frayland = {
+	county = c_victoria_river
+
+	character_modifier = {
+		name = holy_site_frayland_effect_name
+		levy_reinforcement_rate = 0.1
+		title_creation_cost_mult = -0.1
+	}
+}
+
+##Neodreaming
+
+eden = {
+	county = c_eden
+
+	character_modifier = {
+		name = holy_site_eden_effect_name
+		coastal_sea_travel_danger = -0.1
+		embarkation_cost_mult = -0.1
+	}
+}
+
+bremer_bay = {
+	county = c_jerramungup
+	barony = b_bremer_bay
+
+	character_modifier = {
+		name = holy_site_bremer_bay_effect_name
+		fertility = 0.2
+		hostile_raid_time = 0.2
+	}
+}
+
+ningaloo = {
+	county = c_exmouth
+	barony = b_ningaloo
+
+	character_modifier = {
+		name = holy_site_ningaloo_effect_name
+		coastal_advantage = 1
+		development_growth_factor = 0.1
+	}
+}
+
+wilsons_promontory = {
+	county = c_wilsons_promontory
+
+	character_modifier = {
+		name = holy_site_wilsons_promontory_effect_name
+		mountains_supply_limit_mult = 0.2
+		coastal_sea_travel_danger = -0.1
+	}
+}
+
+twelve_apostles = {
+	county = c_port_campbell
+
+	character_modifier = {
+		name = holy_site_twelve_apostles_effect_name
+		monthly_piety_gain_mult = 0.1
+		courtier_and_guest_opinion = 10
+	}
+}
+
+glen_innes = {
+	county = c_glen_innes
+
+	character_modifier = {
+		name = holy_site_glen_innes_effect_name
+		short_reign_duration_mult = -0.25
+		dynasty_opinion = 10
+	}
+}
+
+cervantes = {
+	county = c_cervantes
+
+	character_modifier = {
+		name = holy_site_cervantes_effect_name
+		desert_levy_size = 0.10
+		hostile_county_attrition = 0.10
+	}
+}
+
+
+katherine = {
+	county = c_katherine
+	character_modifier = {
+		name = holy_site_katherine_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+north_victoria_river = {
+	county = c_north_victoria_river
+	character_modifier = {
+		name = holy_site_north_victoria_river_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+torres_strait_islands = {
+	county = c_torres_strait_islands
+	character_modifier = {
+		name = holy_site_torres_strait_islands_effect_name
+		monthly_piety_gain_mult = 0.1
+	}
+}
+east_torres_islands = {
+	county = c_east_torres_islands
+	character_modifier = {
+		name = holy_site_east_torres_islands_effect_name
+		monthly_piety_gain_mult = 0.1
+	}
+}
+port_hedland = {
+	county = c_port_hedland
+	character_modifier = {
+		name = holy_site_port_hedland_effect_name
+		stewardship_per_piety_level = 1
+	}
+}
+port_pirie = {
+	county = c_port_pirie
+	character_modifier = {
+		name = holy_site_port_pirie_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+clermont = {
+	county = c_clermont
+	character_modifier = {
+		name = holy_site_clermont_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+alice_springs = {
+	county = c_alice_springs
+	character_modifier = {
+		name = holy_site_alice_springs_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+pine_gap = {
+	county = c_alice_springs
+	character_modifier = {
+		name = holy_site_pine_gap_effect_name
+		tyranny_loss_mult = 0.2
+		intrigue_per_piety_level = 1
+	}
+}
+nullarbor = {
+	county = c_cook
+	barony = b_nullarbor
+	character_modifier = {
+		name = holy_site_nullarbor_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+tamworth = {
+	county = c_tamworth
+	character_modifier = {
+		name = holy_site_tamworth_effect_name
+		diplomacy = 2
+	}
+}
+
+cobar = {
+	county = c_cobar
+	character_modifier = {
+		name = holy_site_cobar_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+griffith = {
+	county = c_griffith
+	character_modifier = {
+		name = holy_site_griffith_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+charters_towers = {
+	county = c_charters_towers
+	character_modifier = {
+		name = holy_site_charters_towers_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+serpentine = {
+	county = c_mount_coolon
+	barony = b_serpentine
+	character_modifier = {
+		name = holy_site_serpentine_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+logan = {
+	county = c_logan
+	character_modifier = {
+		name = holy_site_logan_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+longreach = {
+	county = c_longreach
+	character_modifier = {
+		name = holy_site_charters_towers_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+bunbury = {
+	county = c_bunbury
+	character_modifier = {
+		name = holy_site_bunbury_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+charleville = {
+	county = c_charleville
+	character_modifier = {
+		name = holy_site_charleville_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+cunnamulla = {
+	county = c_cunnamulla
+	character_modifier = {
+		name = holy_site_cunnamulla_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+wagga_wagga = {
+	county = c_wagga_wagga
+	character_modifier = {
+		name = holy_site_wagga_wagga_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+wellington = {
+	county = c_wellington
+	character_modifier = {
+		name = holy_site_wellington_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+wartaka = {
+	county = c_wartaka
+	character_modifier = {
+		name = holy_site_wartaka_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+yarwun = {
+	county = c_curtis
+	barony = b_yarwun
+	character_modifier = {
+		name = holy_site_yarwun_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+snowy_river = {
+	county = c_orbost
+	character_modifier = {
+		name = holy_site_snowy_river_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+lobethal = {
+	county = c_south_adelaide
+	barony = b_woodside
+	character_modifier = {
+		name = holy_site_lobethal_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+bethany = {
+	county = c_light_river
+	barony = b_kapunda
+	character_modifier = {
+		name = holy_site_bethany_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+paradise = {
+	county = c_north_adelaide
+	barony = b_salisbury
+	character_modifier = {
+		name = holy_site_paradise_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+coober_pedy = {
+	county = c_coober_pedy
+	character_modifier = {
+		name = holy_site_coober_pedy_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+gilgunnia = {
+	county = c_nymagee
+	barony = b_wirchilleba
+	character_modifier = {
+		name = holy_site_gilgunnia_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+black_mountain = {
+	county = c_noosa_heads
+	barony = b_kin_kin
+	character_modifier = {
+		name = holy_site_black_mountain_effect_name
+		monthly_prestige_gain_mult = 0.1
+		prowess = 1
+	}
+}
+
+ipswich = {
+	county = c_ipswich
+	character_modifier = {
+		name = holy_site_ipswitch_effect_name
+		stewardship_per_piety_level = 1
+	}
+}
+
+moranbah = {
+	county = c_moranbah
+	character_modifier = {
+		name = holy_site_moranbah_effect_name
+		learning = 1
+		clergy_opinion = 5
+	}
+}
+
+kalgoorlie = {
+	county = c_kalgoorlie
+	character_modifier = {
+		name = holy_site_kalgoorlie_effect_name
+		domain_tax_mult = 0.02
+	}
+}
+
+gibson_reserve = {
+	county = c_gibson_reserve
+	character_modifier = {
+		name = holy_site_gibson_reserve_effect_name
+		character_travel_speed_mult = 0.25
+		stewardship = 1
+	}
+}
+
+jerdacuttup = {
+	county = c_jerdacuttup
+	character_modifier = {
+		name = holy_site_jerdacuttup_effect_name
+		defender_advantage = 5
+		character_travel_speed_mult = 0.1
+	}
+}
+
+kalbarri = {
+	county = c_kalbarri
+	character_modifier = {
+		name = holy_site_kalbarri_effect_name
+		character_travel_speed_mult = 0.1
+		desert_advantage = 3
+	}
+}
+
+paraburdoo = {
+	county = c_paraburdoo
+	character_modifier = {
+		name = holy_site_paraburdoo_effect_name
+		stewardship = 1
+		desert_advantage = 5
+	}
+}
+
+boulder = {
+	county = c_boulder
+	character_modifier = {
+		name = holy_site_boulder_effect_name
+		monthly_lifestyle_xp_gain_mult = 0.15
+	}
+}
+
+carnavon = {
+	county = c_carnavon
+	character_modifier = {
+		name = holy_site_carnavon_effect_name
+		monthly_county_control_growth_factor = 0.1
+	}
+}
+
+esperance = {
+	county = c_esperance
+	character_modifier = {
+		name = holy_site_esperance_effect_name
+		domain_tax_mult = 0.01
+		knight_effectiveness_mult = 0.1
+	}
+}
+
+byron_bay = {
+	county = c_ballina
+	barony = b_byron_bay
+	character_modifier = {
+		name = holy_site_byron_bay_effect_name
+		health = 0.05
+		fertility = 0.10
+	}
+}
+
+bellingen = {
+	county = c_bellingen
+	character_modifier = {
+		name = holy_site_bellingen_effect_name
+		stewardship = 1
+		monthly_piety_gain_mult = 0.05
+	}
+}
+
+tanami_track = {
+	county = c_tanami_track
+	character_modifier = {
+		name = holy_site_tanami_track_effect_name
+		desert_development_growth_factor = 0.10
+		drylands_development_growth_factor = 0.10
+		learn_language_scheme_phase_duration_add = medium_scheme_phase_duration_bonus_value
+	}
+}
+
+martu = {
+	county = c_martu
+	character_modifier = {
+		name = holy_site_martu_effect_name
+		desert_development_growth_factor = 0.10
+		fertility = 0.1
+	}
+}
+
+bunyip = {
+	county = c_cardinia
+	barony = b_bunyip
+	character_modifier = {
+		name = holy_site_bunyip_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+swan_hill = {
+	county = c_swan_hill
+	character_modifier = {
+		name = holy_site_swan_hill_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+york = {
+	county = c_york
+	barony = b_york
+
+	character_modifier = {
+		name = holy_site_york_effect_name
+		supply_limit_mult = 0.10
+		hills_development_growth_factor = 0.10
+	}
+}
+
+horsham = {
+	county = c_horsham
+	character_modifier = {
+		name = holy_site_horsham_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+port_lincoln = {
+	county = c_port_lincoln
+	character_modifier = {
+		name = holy_site_port_lincoln_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+balladonia = {
+	county = c_balladonia
+	barony = b_rawlinna_wa
+	character_modifier = {
+		name = holy_site_balladonia_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}
+
+geraldton = {
+	county = c_geraldton
+	barony = b_geraldton
+	character_modifier = {
+		name = holy_site_geraldton_effect_name
+		monthly_piety_gain_mult = 0.2
+	}
+}

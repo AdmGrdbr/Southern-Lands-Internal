@@ -1,0 +1,59 @@
+﻿
+d_laamp_duffy = { # ## AUS DEBUG
+	2665.1.1 = {
+		liege = 0
+		holder = adventurer_duffy # 
+		government = landless_adventurer_government
+		succession_laws = {
+			landless_adventurer_succession_law
+			equal_law
+		}
+		effect = {
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+			# let the title keep the equal law on inheritance
+			set_variable = { name = can_keep_realm_law value = flag:equal_law }
+		}
+	}
+	2665.2.2 = {
+		effect = {
+			destroy_landless_title_no_dlc_effect = { DATE = 2665.2.2 }
+		}
+	}
+}
+
+d_laamp_ngahuia = {
+	2650.7.14 = {
+		liege = 0
+		holder = whangarei_01
+		government = landless_adventurer_government
+		succession_laws = {
+			landless_adventurer_government
+			equal_law
+		}
+		effect = {
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+			set_variable = { name = can_keep_realm_law value = flag:equal_law }
+		}
+	}
+	2650.7.15 = { effect = { destroy_landless_title_no_dlc_effect = { DATE = 2650.7.14 } } }
+}
+
+d_laamp_billy_boys = {
+	2650.7.14 = {
+		liege = 0
+		holder = wellerman_0
+		government = landless_adventurer_government
+		succession_laws = {
+			landless_adventurer_government
+			equal_law
+		}
+		effect = {
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+			set_variable = { name = can_keep_realm_law value = flag:equal_law }
+		}
+	}
+	2650.7.15 = { effect = { destroy_landless_title_no_dlc_effect = { DATE = 2650.7.14 } } }
+}

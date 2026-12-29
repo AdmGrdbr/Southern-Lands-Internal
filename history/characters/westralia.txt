@@ -1,0 +1,199 @@
+﻿### Bookmark Characterinos
+
+river_stirrest = {
+    name = "River"
+    dynasty = stirrest
+    rite = dominionist
+    culture = perthling
+
+    trait = chaste
+    trait = brave
+    trait = impatient
+    trait = education_martial_3 #Skilled Tactician
+
+    trait = physique_good_1 #Hale
+    trait = beauty_bad_1 #Homely
+    sexuality = asexual
+
+    2650.1.1 = { birth = yes }
+}
+
+eucalypia_marginata = {
+    name = "Eucalypia"
+    dynasty = marginata
+    female = yes
+    rite = greatwalk
+    culture = warrenine
+
+    trait = humble
+    trait = callous
+    trait = eccentric
+    trait = education_diplomacy_4 #Gray Eminence
+
+    trait = witch
+
+    2632.1.1 = { birth = yes }
+}
+## # AUS TODO 3 Sons 2 Daughters
+
+yabringer_warda = {
+    name = "Yabringer"
+    dynasty = warda
+    rite = kundaam
+    culture = noongar
+
+    trait = diligent
+    trait = wrathful
+    trait = stubborn
+    trait = education_learning_3 #Astute Intellectual
+
+    trait = one_eyed
+    
+    2602.1.1 = { birth = yes }
+}
+# # AUS TODO 1 Son 3 Daughters 3 dead sons
+
+kim_keller = {
+    name = "Kim"
+    dynasty = keller
+    rite = moondyne
+    culture = scarper
+
+    trait = deceitful
+    trait = ambitious
+    trait = just
+    trait = education_intrigue_3 #Intricate Webweaver
+
+    trait = irritable
+    trait = strong
+    
+    2628.1.1 = { birth = yes }
+}
+# # AUS TODO 2 Sons 6(!) Daughters
+
+swan_river0 = {
+    name = "Duncan"
+    dynasty = castellan
+    rite = dominionist
+    culture = perthling
+
+    trait = just
+    trait = stubborn
+    trait = diligent
+    trait = education_stewardship_4
+
+    trait = eunuch_1
+    trait = shrewd
+
+    2624.1.1 = { birth = yes }
+}
+# # AUS TODO 1 Son 1 Daughter (twins)
+
+####
+
+wheatbelt0 = {
+	name = "Sunny"
+    dynasty = sandalwood
+	rite = kundaam
+    culture = noongar
+    2631.1.1 = { birth = yes }
+}
+leeuwin0 = {
+    name = "Gregory"
+    dynasty = franssen
+	rite = kundaam
+    culture = noongar
+    2635.1.1 = { birth = yes }
+}
+
+central_wa0 = {
+	name = "Theodore"
+    dynasty = quixotes
+	rite = dominionist
+    culture = scarper
+    2631.1.1 = { birth = yes }
+}
+
+batavia0 = {
+	name = "Isabella"
+    female = yes
+    dynasty = batavia
+	rite = mariners
+    culture = coralline
+	
+	trait = honest
+	trait = impatient
+	trait = arrogant
+	
+	trait = education_martial_2
+	
+    2631.1.1 = { birth = yes }
+}
+eastern_wa0 = {
+	name = "Yelverton"
+	rite = moondyne
+    culture = avonian
+	dynasty = maltby
+	
+	trait = zealous
+	trait = gregarious
+	trait = paranoid
+	
+    2631.1.1 = { birth = yes }
+}
+
+southern_wa0 = {
+    name = "Frederick"
+    dynasty = hollander
+    culture = warrenine
+	rite = greatwalk
+    2601.6.16 = { birth = yes }
+}
+
+summers0 = {
+    name = "Holiday" 
+	female = yes
+    dynasty = summers
+    rite = greatwalk
+    culture = warrenine
+
+    trait = trusting
+    trait = content
+	trait = gregarious
+
+    diplomacy = 6
+    martial = 6
+    stewardship = 6
+    intrigue = 6
+    learning = 5
+    prowess = 6
+
+    trait = education_diplomacy_2
+
+    2635.7.1 = {
+        birth = yes
+    }
+}
+
+goomaling0 = {
+    name = "Hillman"
+    dynasty = lefroy
+    culture = avonian
+	rite = moondyne
+    2617.10.10 = { birth = yes }
+}
+
+dalwallinu = {
+    name = "Dale"
+    dynasty = mortlock
+    culture = avonian
+	rite = dominionist
+    2628.3.15 = { birth = yes }
+}
+midland0 = {
+    name = "Ragnar"
+    dynasty = mortlock
+    culture = scarper
+	rite = dominionist
+    2631.5.18 = { birth = yes }
+}

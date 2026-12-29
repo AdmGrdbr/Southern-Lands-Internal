@@ -1,0 +1,121 @@
+﻿ifs_override_doctrine_group = {
+	category = "not_creatable"
+
+    doctrine_types = {
+	    ifs_override_doctrine
+	}
+}
+
+doctrine_holy_building = {
+	category = "clergy"
+	
+
+}
+
+doctrine_christian_communion = {
+    category = "main_group"
+
+}
+special_tolerance = {
+	category = "main_group"
+
+}
+regional_tolerance = {
+    category = "main_group"
+
+}
+
+
+is_universal_faith = {
+	category = "special"
+	
+	is_available_on_create = {
+		has_doctrine = special_doctrine_is_universal_faith
+	}
+
+}
+
+is_dreamtime_faith = {
+	category = "special"
+	
+	is_available_on_create = {
+		has_doctrine = special_doctrine_is_dreamtime_faith
+	}
+
+}
+
+## Anachronous
+
+is_memorial_faith = {
+	category = "special"
+	
+	is_available_on_create = {
+		has_doctrine = special_doctrine_is_memorial_faith
+	}
+
+}
+
+is_unionist_faith = {
+	category = "special"
+	
+	is_available_on_create = {
+		has_doctrine = special_doctrine_is_unionist_faith
+	}
+
+}
+
+is_commonwealth_faith = {
+	category = "special"
+	
+	is_available_on_create = {
+		has_doctrine = special_doctrine_is_commonwealth_faith
+	}
+
+}
+
+## Folklore
+is_stockmen_faith = {
+	category = "special"
+	
+	is_available_on_create = {
+		has_doctrine = special_doctrine_is_stockmen_faith
+	}
+
+}
+
+is_automotive_faith = {
+	category = "special"
+	
+	is_available_on_create = {
+		has_doctrine = special_doctrine_is_automotive_faith
+	}
+
+}
+
+is_excavator_faith = {
+	category = "special"
+	
+	is_available_on_create = {
+		has_doctrine = special_doctrine_is_excavator_faith
+	}
+
+}
+
+is_bushranger_faith = {
+	category = "special"
+	
+	is_available_on_create = {
+		has_doctrine = special_doctrine_is_bushranger_faith
+	}
+
+}
+
+is_environmentalist_faith = {
+	category = "special"
+	
+	is_available_on_create = {
+		has_doctrine = special_doctrine_is_environmentalist_faith
+	}
+
+}
+

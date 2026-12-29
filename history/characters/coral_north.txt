@@ -1,0 +1,347 @@
+﻿hightower1 = {
+    name = "Margritte"
+    female = yes
+    dynasty = alexandrine
+
+	trait = callous
+	trait = ambitious
+	trait = diligent
+	
+	trait = education_martial_3
+	
+	father = alexandrine2
+
+    rite = pyroclast
+    culture = burdekin
+    2643.3.7 = { 
+		birth = yes
+		add_unpressed_claim = title:e_capricornia
+	}
+	2664.1.1 = {
+		effect = {
+			set_relation_rival = { target = character:clermont1 reason = rival_historical }
+		}
+	}
+}
+
+tower_0 = {
+    name = "Wyndham"
+    dynasty = towers
+    rite = returned
+    culture = atherton
+    2650.1.1 = { birth = yes }
+}
+
+flinder0 = {
+    name = "Belisarius"
+    dynasty = wheeler
+
+	trait = callous
+	trait = ambitious
+	trait = brave
+	
+	trait = education_martial_3
+
+    rite = hooner
+    culture = flinder
+    2630.3.17 = { 
+		birth = yes
+	}
+}
+
+
+## duke_level_lords
+
+forger0 = {
+    name = "Lawrence"
+    dynasty = forger
+    rite = anthozoan
+    culture = townie
+    2650.1.1 = { birth = yes } 
+}
+townsville0 = {
+    name = "Pandora"
+    dynasty = saccharin
+    female = yes
+    rite = anthozoan
+    culture = townie
+    2650.1.1 = { birth = yes }    
+}
+burdekin0 = {
+    name = "Lynette"
+    dynasty = cassady
+    female = yes
+    rite = anthozoan
+    culture = burdekin
+    2650.1.1 = { birth = yes }    
+}
+
+saccharin1 = {
+    name = "Jewel"
+    dynasty = saccharin
+    female = yes
+    rite = anthozoan
+    culture = cannie
+    2650.1.1 = { birth = yes }
+}
+stormer1 = {
+    name = "Marton"
+    dynasty = stormer
+    rite = anthozoan
+    culture = cannie
+    2620.1.1 = { birth = yes }
+}
+cooktown0 = {
+    name = "Johann"
+    dynasty = stormer
+    rite = returned
+    culture = cannie
+    father = stormer1
+    2650.1.1 = { birth = yes }
+}
+
+mareeba0 = {
+    name = "Venture"
+    dynasty = kormoran
+    rite = returned
+    culture = atherton
+    2650.1.1 = { birth = yes }
+}
+
+atherton0 = {
+    name = "Falconer"
+    dynasty = kormoran
+    rite = returned
+    culture = atherton
+    2643.7.7 = { birth = yes }
+}
+
+koowarta1 = {
+    name = "Jon" 
+	female = no
+
+    dynasty = koowarta
+    rite = nganwi
+    culture = wik
+
+    trait = compassionate
+	trait = brave
+	trait = greedy
+	
+	diplomacy = 6
+	martial = 6
+	intrigue = 6
+
+    trait = education_stewardship_2
+
+    2611.5.6 = {
+        birth = yes
+    }
+}
+
+yama1 = {
+    name = "Greg" 
+	female = no
+
+    dynasty = yama
+    rite = lutheran
+    culture = kawadji
+
+    trait = vengeful
+	trait = brave
+	trait = content
+
+    trait = education_martial_1
+
+    2611.5.6 = {
+        birth = yes
+    }
+}
+
+mabo0 = {
+    name = "Eddie" 
+	female = no
+
+    dynasty = mabo
+    rite = coming_of_the_light
+    culture = torres_strait_islander
+
+    trait = calm
+	trait = brave
+	trait = humble
+	
+	trait = erudite
+	trait = peasant_leader
+
+    trait = education_diplomacy_4
+
+    1936.6.29 = {
+        birth = yes
+    }
+	
+	1992.1.21 = {
+        death = { death_reason = death_cancer }
+    }
+}
+
+mabo1 = {
+    name = "Eddie" 
+	female = no
+
+    dynasty = mabo
+    rite = coming_of_the_light
+    culture = torres_strait_islander
+
+    trait = calm
+	trait = brave
+	trait = humble
+
+    trait = education_diplomacy_2
+
+    2639.2.10 = {
+        birth = yes
+    }
+}
+
+##cairns yidinji
+
+yidinji1 = {
+    name = "Geia" 
+	female = yes
+
+    dynasty = walubara
+    rite = anthozoan
+    culture = yidinji
+
+    trait = diligent
+	trait = brave
+	trait = stubborn
+
+    trait = education_martial_3
+
+    2605.6.29 = {
+        birth = yes
+    }
+}
+
+yidinji2 = {
+    name = "Colt" 
+	female = no
+
+    dynasty = walubara
+    rite = anthozoan
+    culture = yidinji
+
+    trait = greedy
+	trait = calm
+	trait = stubborn
+	
+	mother = yidinji1
+
+    trait = education_martial_2
+
+    2640.2.13 = {
+        birth = yes
+    }
+}
+
+yidinji3 = {
+    name = "Maria" 
+	female = yes
+
+    dynasty = walubara
+    rite = anthozoan
+    culture = yidinji
+
+    trait = diligent
+	trait = cynical
+	trait = content
+	
+	mother = yidinji1
+
+    trait = education_intrigue_1
+
+    2642.6.20 = {
+        birth = yes
+    }
+}
+
+yidinji4 = {
+    name = "Alick" 
+	female = no
+
+    dynasty = walubara
+    rite = anthozoan
+    culture = yidinji
+	
+	mother = yidinji1
+
+    trait = education_martial_1
+
+    2627.1.15 = {
+        birth = yes
+    }
+}
+
+#cairns
+
+cairns0 = {
+    name = "Greg" 
+	female = no
+
+    dynasty = tully
+    rite = anthozoan
+    culture = cannie
+
+    trait = vengeful
+	trait = brave
+	trait = content
+
+    trait = education_martial_1
+
+    2626.5.6 = {
+        birth = yes
+    }
+}
+
+hann0 = {
+    name = "Charlotte"
+    female = yes
+    dynasty = farnorth
+    culture = atherton
+	rite = returned
+    2634.3.9 = {
+        birth = yes
+    }
+}
+
+gugu_badhun0 = {
+    name = "Gregory"
+    dynasty = twinriver 
+    culture = burdekin
+	rite = speewah
+    2639.9.10 = {
+        birth = yes
+    }
+}
+
+etheridge0 = {
+    name = "Einasleigh"
+    female = yes
+    dynasty = farnorth
+    culture = atherton
+	rite = returned
+    2628.4.5 = {
+        birth = yes
+    }
+}
+
+kurtjar0 = {
+    name = "Frederick"
+    dynasty = ungorri
+    culture = kurtjar
+	rite = nganwi
+    2637.7.17 = {
+        birth = yes
+    }
+}

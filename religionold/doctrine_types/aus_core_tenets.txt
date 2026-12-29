@@ -1,0 +1,2151 @@
+﻿
+###
+# MOD TENETS
+###
+
+tenet_animal_sacrifice = {
+    icon = core_tenet_gruesome_festivals
+
+    piety_cost = {
+        # If you've already got human sacrifice, this is a nice and easy jump.
+        if = {
+            limit = { 
+                has_doctrine = tenet_human_sacrifice
+            }
+            value = faith_tenet_cost_low
+        }
+        # Otherwise, follow the same pricing tiers as tenet_human_sacrifice.
+        else_if = {
+            limit = {
+                has_doctrine = pagan_hostility_doctrine
+            }
+            value = faith_tenet_cost_mid
+        }
+        else = {
+            value = faith_tenet_cost_massive
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_human_sacrifice }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    
+    can_pick = {
+        custom_description = {
+            text = incompatible_tenet_dharmic_pacifism_trigger
+            NOT = { doctrine:tenet_dharmic_pacifism = { is_in_list = selected_doctrines } }
+        }
+    }
+
+    parameters = {
+        animal_sacrifice_enabled = yes
+    }
+}
+
+
+
+tenet_universal_syncretism = {
+    icon = core_tenet_pacifism
+
+    piety_cost = {
+        value = faith_tenet_cost_high
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_universal_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    is_shown = {
+        NOT = {	religion_tag = universal_religion }
+    }
+    can_pick = {
+        custom_description = {
+            text = incompatible_tenet_other_syncretism_trigger
+            NOR = {
+                doctrine:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_jewish_syncretism = { is_in_list = selected_doctrines }
+                #doctrine:tenet_universal_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_stockmen_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_automotive_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_excavator_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_bushranger_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_environmentalist_syncretism = { is_in_list = selected_doctrines }
+                
+                doctrine:tenet_memorial_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unionist_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_commonwealth_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_dreamtime_syncretism = { is_in_list = selected_doctrines }
+            }
+        }
+    }
+    parameters = {
+        hostility_override_special_doctrine_is_universal_faith = 0
+        universal_syncretic_actor_opinion_active = yes
+        opinion_of_universal_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+    }
+    traits = {
+        virtues = { compassionate }
+        sins = { callous }
+    }
+}
+## Indigenous Syncretic
+tenet_dreamtime_syncretism = {
+    icon = core_tenet_dreamtime_syncretism 
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_dreamtime_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    is_shown = {
+        NOT = { religion_tag = dreamtime_religion }
+    }
+    can_pick = {
+        custom_description = {
+            text = incompatible_tenet_other_syncretism_trigger
+            NOR = {
+                doctrine:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_jewish_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_universal_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_stockmen_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_automotive_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_excavator_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_bushranger_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_environmentalist_syncretism = { is_in_list = selected_doctrines }
+                
+                doctrine:tenet_memorial_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unionist_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_commonwealth_syncretism = { is_in_list = selected_doctrines }
+
+                #doctrine:tenet_dreamtime_syncretism = { is_in_list = selected_doctrines }
+            }
+        }
+    }
+    parameters = {
+        hostility_override_special_doctrine_is_dreamtime_faith = 1
+        unreformed_syncretic_actor_opinion_active = yes
+        doctrine_parameter_dreamtime_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        dreamtime_syncretic_conversion_malus_active = yes
+        can_use_dreamtime_artefacts = yes
+    }
+    traits = {
+        virtues = { temperate }
+        sins = { arbitrary }
+    }
+}
+## Folkloric Syncretic
+tenet_stockmen_syncretism = {
+    icon = core_tenet_stockmen_syncretism 
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_stockmen_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    is_shown = {
+        NOT = { religion_tag = stockmen_religion }
+    }
+    can_pick = {
+        custom_description = {
+            text = incompatible_tenet_other_syncretism_trigger
+            NOR = {
+                doctrine:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_jewish_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_universal_syncretism = { is_in_list = selected_doctrines }
+
+                #doctrine:tenet_stockmen_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_automotive_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_excavator_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_bushranger_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_environmentalist_syncretism = { is_in_list = selected_doctrines }
+                
+                doctrine:tenet_memorial_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unionist_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_commonwealth_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_dreamtime_syncretism = { is_in_list = selected_doctrines }
+            }
+        }
+    }
+    parameters = {
+        hostility_override_special_doctrine_is_stockmen_faith = 1
+        opinion_of_stockmen_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        stockmen_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { brave }
+        sins = { craven }
+    }
+}
+    
+tenet_automotive_syncretism = {
+    icon = core_tenet_stockmen_syncretism 
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_automotive_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    is_shown = {
+        NOT = { religion_tag = automotive_religion }
+    }
+    can_pick = {
+        custom_description = {
+            text = incompatible_tenet_other_syncretism_trigger
+            NOR = {
+                doctrine:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_jewish_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_universal_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_stockmen_syncretism = { is_in_list = selected_doctrines }
+                #doctrine:tenet_automotive_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_excavator_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_bushranger_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_environmentalist_syncretism = { is_in_list = selected_doctrines }
+                
+                doctrine:tenet_memorial_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unionist_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_commonwealth_syncretism = { is_in_list = selected_doctrines }
+  
+                doctrine:tenet_dreamtime_syncretism = { is_in_list = selected_doctrines }
+            }
+        }
+    }
+    parameters = {
+        hostility_override_special_doctrine_is_automotive_faith = 1
+        opinion_of_automotive_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        automotive_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { impatient }
+        sins = { content }
+    }
+}
+
+tenet_excavator_syncretism = {
+    icon = core_tenet_stockmen_syncretism 
+    
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_excavator_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    is_shown = {
+        NOT = { religion_tag = excavator_religion }
+    }
+    can_pick = {
+        custom_description = {
+            text = incompatible_tenet_other_syncretism_trigger
+            NOR = {
+                doctrine:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_jewish_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_universal_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_stockmen_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_automotive_syncretism = { is_in_list = selected_doctrines }
+                #doctrine:tenet_excavator_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_bushranger_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_environmentalist_syncretism = { is_in_list = selected_doctrines }
+                
+                doctrine:tenet_memorial_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unionist_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_commonwealth_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_dreamtime_syncretism = { is_in_list = selected_doctrines }
+            }
+        }
+    }
+    parameters = {
+        hostility_override_special_doctrine_is_excavator_faith = 1
+        opinion_of_excavator_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        excavator_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { stubborn }
+        sins = { fickle }
+    }
+}
+
+tenet_bushranger_syncretism = {
+    icon = core_tenet_stockmen_syncretism 
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_bushranger_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        NOT = { religion_tag = bushranger_religion }
+    }
+    can_pick = {
+        custom_description = {
+            text = incompatible_tenet_other_syncretism_trigger
+            NOR = {
+                doctrine:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_jewish_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_universal_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_stockmen_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_automotive_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_excavator_syncretism = { is_in_list = selected_doctrines }
+                #doctrine:tenet_bushranger_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_environmentalist_syncretism = { is_in_list = selected_doctrines }
+                
+                doctrine:tenet_memorial_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unionist_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_commonwealth_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_dreamtime_syncretism = { is_in_list = selected_doctrines }
+            }
+        }
+    }
+    parameters = {
+        hostility_override_special_doctrine_is_bushranger_faith = 1
+        opinion_of_bushranger_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        bushranger_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { ambitious }
+        sins = { honest }
+    }
+}
+
+tenet_environmentalist_syncretism = {
+    icon = core_tenet_stockmen_syncretism 
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_environmentalist_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        NOT = { religion_tag = environmentalist_religion }
+    }
+    can_pick = {
+        custom_description = {
+            text = incompatible_tenet_other_syncretism_trigger
+            NOR = {
+                doctrine:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_jewish_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_universal_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_stockmen_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_automotive_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_excavator_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_bushranger_syncretism = { is_in_list = selected_doctrines }
+                #doctrine:tenet_environmentalist_syncretism = { is_in_list = selected_doctrines }
+                
+                doctrine:tenet_memorial_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unionist_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_commonwealth_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_dreamtime_syncretism = { is_in_list = selected_doctrines }
+            }
+        }
+    }
+    parameters = {
+        hostility_override_special_doctrine_is_environmentalist_faith = 1
+        opinion_of_environmentalist_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        environmentalist_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { content }
+        sins = { gluttonous }
+    }
+}
+## Anachronous Syncretic	
+tenet_commonwealth_syncretism = {
+    icon = core_tenet_stockmen_syncretism 
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_commonwealth_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        NOT = { religion_tag = commonwealth_religion }
+    }
+    can_pick = {
+        custom_description = {
+            text = incompatible_tenet_other_syncretism_trigger
+            NOR = {
+                doctrine:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_jewish_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_universal_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_stockmen_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_automotive_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_excavator_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_bushranger_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_environmentalist_syncretism = { is_in_list = selected_doctrines }
+                
+                doctrine:tenet_memorial_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unionist_syncretism = { is_in_list = selected_doctrines }
+                #doctrine:tenet_commonwealth_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_dreamtime_syncretism = { is_in_list = selected_doctrines }
+            }
+        }
+    }
+    parameters = {
+        hostility_override_special_doctrine_is_commonwealth_faith = 1
+        opinion_of_commonwealth_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        commonwealth_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { calm }
+        sins = { fickle }
+    }
+}
+
+tenet_memorial_syncretism = {
+    icon = core_tenet_stockmen_syncretism 
+    piety_cost = {
+        if = {
+            limit = { doctrine:doctrine_pluralism_pluralistic = {is_in_list = selected_doctrines} }
+            value = faith_tenet_cost_low
+        }
+        else_if = {
+            limit = { doctrine:doctrine_pluralism_fundamentalist = {is_in_list = selected_doctrines} }
+            value = faith_tenet_cost_high
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_memorial_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        NOT = { religion_tag = memorial_religion }
+    }
+    can_pick = {
+        custom_description = {
+            text = incompatible_tenet_other_syncretism_trigger
+            NOR = {
+                doctrine:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_jewish_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_universal_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_stockmen_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_automotive_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_excavator_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_bushranger_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_environmentalist_syncretism = { is_in_list = selected_doctrines }
+                
+                #doctrine:tenet_memorial_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unionist_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_commonwealth_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_dreamtime_syncretism = { is_in_list = selected_doctrines }
+            }
+        }
+    }
+    parameters = {
+        hostility_override_special_doctrine_is_memorial_faith = 1
+        opinion_of_memorial_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        memorial_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { stubborn }
+        sins = { craven }
+    }
+}
+
+tenet_unionist_syncretism = {
+    icon = core_tenet_communal_identity
+    piety_cost = {
+        value = faith_tenet_cost_low
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_unionist_syncretism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        NOT = { religion_tag = unionist_religion }
+    }
+    can_pick = {
+        custom_description = {
+            text = incompatible_tenet_other_syncretism_trigger
+            NOR = {
+                doctrine:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_jewish_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_universal_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_stockmen_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_automotive_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_excavator_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_bushranger_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_environmentalist_syncretism = { is_in_list = selected_doctrines }
+                
+                doctrine:tenet_memorial_syncretism = { is_in_list = selected_doctrines }
+                #doctrine:tenet_unionist_syncretism = { is_in_list = selected_doctrines }
+                doctrine:tenet_commonwealth_syncretism = { is_in_list = selected_doctrines }
+
+                doctrine:tenet_dreamtime_syncretism = { is_in_list = selected_doctrines }
+            }
+        }
+    }
+    parameters = {
+        hostility_override_special_doctrine_is_unionist_faith = 1
+        opinion_of_unionist_syncretic_recipient_opinion_active = 30 #Sync this to syncretic_mutual_opinion_bonus_value
+        unionist_syncretic_conversion_malus_active = yes
+        #can_use_christian_artefacts = yes
+    }
+    traits = {
+        virtues = { diligent }
+        sins = { lazy }
+    }
+}
+
+###mod tenets###
+tenet_social_ownership = {
+    icon = core_tenet_vows_of_poverty
+    piety_cost = {
+        if = {
+            limit = {
+                religion_tag = unionist_religion
+            }
+            value = faith_tenet_cost_low
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_social_ownership }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        OR = {
+            religion_tag = unionist_religion
+        }
+    }
+
+    can_pick = {
+        always = yes
+    }
+
+    parameters = {
+        holy_wars_forbidden = yes
+        piety_from_long_peace = 1
+    }
+
+    traits = {
+        virtues = { calm }
+        sins = { wrathful }
+    }
+    
+    character_modifier = {
+        development_growth_factor = 0.1
+        monthly_stewardship_lifestyle_xp_gain_mult = 0.2
+        ai_war_chance = -0.25
+        ai_war_cooldown = 5
+    }
+}
+
+## AUS TODO unused?
+tenet_inward_perfection = {
+    icon = core_tenet_astrology
+    
+    name = tenet_inward_perfection_name
+    desc = tenet_inward_perfection_desc
+
+
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = neopagan_religion
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_high
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_inward_perfection }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+    can_pick = {
+        always = yes
+    }
+
+    traits = {
+        virtues = {
+            lifestyle_reveler
+            lifestyle_hunter
+            lifestyle_blademaster
+            lifestyle_mystic
+            lifestyle_physician
+            scholar
+            architect
+        }
+        sins = {
+            content
+            lazy
+        }
+    }
+    
+    character_modifier = {
+        prestige_level_impact_mult = 0.5
+        #hostile_scheme_power_add = 10
+        #personal_scheme_power_add = 10
+    }
+}
+
+tenet_fair_go = {
+    icon = core_tenet_communal_identity
+    piety_cost = {
+        if = {
+            limit = {
+                religion_tag = unionist_religion
+            }
+            value = faith_tenet_cost_low
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_fair_go }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    can_pick = {
+        always = yes
+    }
+
+    parameters = {
+        mendicant_preachers_conversion_active = yes
+        unlocks_incite_revolts_interaction = yes
+        #strike_enabled = yes
+    }
+    character_modifier = {
+        ai_war_chance = 0.5
+        ai_war_cooldown = -0.25
+        tyranny_gain_mult = 0.50
+        county_opinion_add = 15
+    }
+    traits = {
+        virtues = { diligent }
+        sins = { lazy }
+    }
+}
+    
+tenet_direct_action = {
+    icon = core_tenet_direct_action
+    piety_cost = {
+        if = {
+            limit = {
+                religion_tag = unionist_religion
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_high
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_direct_action }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        OR = {
+            religion_tag = unionist_religion
+        }
+    }
+
+    parameters = {
+        great_holy_wars_active = yes
+        ghw_no_hof_conversion_buffs_active = yes
+        bonus_holy_war_piety_active = yes
+        pilgrimage_decision_active = yes
+    }
+}
+
+tenet_inter_faith_services = {
+    #WIP - Allows for inter-faith services events
+    icon = core_tenet_aniconism
+
+    piety_cost = {
+        value = faith_tenet_cost_high
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_inter_faith_services }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    can_pick = {
+        always = yes
+    }
+
+    parameters = {
+        inter_faith_services_active = yes
+        hostility_others = 1
+        hostility_same_family = 1
+        hostility_same_religion = 0
+    }
+}
+
+## AUS TODO unused?
+tenet_sacramental_herbs = {
+    icon = core_tenet_weed
+    
+    name = {
+        first_valid = {
+            #desc = tenet_mary_jane_name
+            desc = tenet_sacramental_herbs_name
+        }
+    }
+
+    piety_cost = {
+        if = {
+            limit = {
+                religion_tag = environmentalist_religion
+            }
+            value = faith_tenet_cost_low
+        }
+        else_if = {
+            limit = {
+                religion_tag = islam_religion
+            }
+            value = faith_tenet_cost_massive
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+    }
+
+    traits = { 
+        virtues = {hashishiyah}
+    }
+
+    character_modifier = {
+        stress_loss_mult = 0.33
+    }
+
+    parameters = {
+        tenet_sacramental_herbs_active = yes
+    }
+}
+
+tenet_melodic_transmission = {
+    icon = core_tenet_alexandrian_catechism
+    piety_cost = {
+        value = faith_tenet_cost_mid
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_melodic_transmission }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    
+    name = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    religion_tag = hinduism_religion
+                }
+                desc = tenet_bhajanam_name
+            }
+            desc = tenet_melodic_transmission_name
+        }
+    }
+
+
+    is_shown = {
+        always = yes
+    }
+
+    parameters = {
+        poetry_slam_enabled = yes #this is my funny name for the poetry competition
+        compose_epic_religious_enabled = yes
+        mendicant_preachers_conversion_active = yes #rename?
+    }
+    
+    traits = {
+        virtues = {
+            lifestyle_poet = 2
+        }
+    }
+}
+
+tenet_westminster_system = {
+    icon = core_tenet_pentarchy
+    piety_cost = {
+        value = faith_tenet_cost_mid
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_westminster_system }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    parameters = {
+        parliament_representative = yes 
+        seek_indulgences_active = yes
+    }
+    
+    traits = {
+        virtues = {
+            education_diplomacy_1 = 1
+            education_diplomacy_2 = 1
+            education_diplomacy_3 = 1
+            education_diplomacy_4 = 2
+        }
+    }
+}
+
+tenet_laidback_churchgoers = {
+    icon = core_tenet_sacred_childbirth
+    is_shown = {
+        religion_tag = christianity_religion
+    }
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_laidback_churchgoers }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    can_pick = {
+        always = yes
+    }
+
+    traits = {
+        virtues = { compassionate }
+        sins = { zealous }
+    }
+    
+    parameters = {
+        jus_ad_bellum_holy_wars_active = yes
+    }
+
+    character_modifier = {
+        tyranny_gain_mult = -0.5
+        same_faith_opinion = 10
+    }
+}
+
+tenet_waterhole_children = {
+    icon = core_tenet_eastern_syncretism
+    is_shown = {
+        religion_tag = dreamtime_religion
+    }
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_waterhole_children }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    can_pick = {
+        always = yes
+    }
+
+    traits = {
+        virtues = { pregnant }
+        sins = { infertile }
+    }
+    
+    parameters = {
+        waterhole_fertility = yes
+        safer_childbirths_active = yes
+        piety_from_childbirth_active = yes
+    }
+
+    character_modifier = {
+        fertility = -0.6
+        
+    }
+}
+
+tenet_sea_change = {
+    icon = core_tenet_sea_change
+
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = hinduism_religion
+                }
+            }
+            value = faith_tenet_cost_high
+        }
+        else_if = {
+            limit = {
+                OR = {
+                    has_doctrine = pagan_hostility_doctrine
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else_if = {
+            limit = {
+                has_doctrine = abrahamic_hostility_doctrine
+            }
+            value = faith_tenet_cost_mid
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_sea_change }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    
+    can_pick = {
+        always = yes
+    }
+
+    parameters = {
+        maritime_mercantilism_coastal_holdings = yes
+    }
+
+    character_modifier = {
+        naval_movement_speed_mult = 0.25
+        coastal_advantage = 5
+        embarkation_cost_mult = -0.25
+    }
+}
+
+### AUS TODO unused?
+tenet_just_exchange = {
+    icon = core_tenet_legal_pronouncements
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_just_exchange }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        religion_tag = christianity_religion
+    }
+
+    can_pick = {
+        always = yes
+    }
+
+    traits = {
+        virtues = { just = 1 }
+        sins = { arbitrary = 1 }
+    }
+    parameters = {
+        bargain_death_enabled = yes
+    }
+}
+
+tenet_charity_work = {
+    name = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    religion_tag = nanakpanthi_religion
+                }
+                desc = tenet_seva_name
+            }
+            triggered_desc = {
+                trigger = {
+                    religion_tag = judaism_religion
+                }
+                desc = tenet_tikkun_olam_name
+            }
+            triggered_desc = {
+                trigger = {
+                        religion_tag = christianity_religion
+                }
+                desc = tenet_social_gospel_name
+            }
+            desc = tenet_charity_work_name
+        }
+    }
+    desc = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    religion_tag = nanakpanthi_religion
+                }
+                desc = tenet_seva_desc
+            }
+            desc = tenet_charity_work_desc
+        }
+    }
+
+    icon = core_tenet_vows_of_poverty
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_charity_work }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    parameters = {
+        mendicant_preachers_conversion_active = yes
+    }
+
+    character_modifier = {
+        county_opinion_add = 25
+        domain_tax_same_faith_mult = -0.1
+        levy_reinforcement_rate = 0.25
+    }
+}
+
+tenet_meritocracy = {
+    icon = core_tenet_communal_identity
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = christianity_religion
+                }
+            }
+            value = faith_tenet_cost_high
+        }
+        else_if = {
+            limit = {
+                OR = {
+                    religion_tag = commonwealth_religion
+                    #religion_tag = australiana_religion
+                    religion_tag = unionist_religion
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_meritocracy }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    parameters = {
+        legalism_reduced_faction_virtues = yes
+        legalism_increased_faction_sins = yes
+        meritocracy_execution_active = yes
+        can_recruit_prisoners_easily = yes
+    }
+    traits = {
+        virtues = { ambitious = 2 }
+        sins = { lazy = 2 }
+    }
+}
+
+tenet_land_of_plenty = {
+    icon = core_tenet_pastoral_isolation
+
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = stockmen_religion
+                    religion_tag = environmentalist_religion
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_land_of_plenty }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    character_modifier = {
+        drylands_development_growth_factor = 0.15
+        plains_development_growth_factor = 0.15
+        steppe_development_growth_factor = 0.15
+        farmlands_development_growth_factor = -0.30
+        floodplains_development_growth_factor = -0.30
+        monthly_county_control_growth_factor = -0.2
+    }
+}
+
+tenet_wild_colonial_boys = {
+
+    name = {
+        first_valid = {
+            desc = tenet_wild_colonial_boys
+        }
+    }
+    icon = core_tenet_vows_of_poverty
+    piety_cost = {
+        value = faith_tenet_cost_mid
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_wild_colonial_boys }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    parameters = {
+        clergy_can_fight = yes
+        can_raid_even_if_feudal = yes
+        unlock_voluntary_laampdom_faith = yes
+    }
+    character_modifier = {
+        raid_speed = 0.50
+        prowess = 4
+        domain_tax_mult = -0.25
+    }
+}
+
+tenet_great_musters = {
+    icon = core_tenet_pastoral_isolation
+    name = {
+        first_valid = {
+            desc = tenet_great_musters_name
+        }
+    }
+    piety_cost = {
+        value = faith_tenet_cost_mid
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_great_musters }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    parameters = {
+        pilgrimage_decision_active = yes
+        unlock_voluntary_laampdom_faith = yes
+    }
+    character_modifier = {
+        drylands_tax_mult = 0.1
+        steppe_tax_mult = 0.1
+        desert_tax_mult = 0.1
+        movement_speed = 0.1
+    }
+}
+
+tenet_hallowed_mines = {
+    icon = core_tenet_cthonic_redoubts
+    name = {
+        first_valid = {
+            desc = tenet_hallowed_mines
+        }
+    }
+    piety_cost = {
+        value = faith_tenet_cost_mid
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_hallowed_mines }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    parameters = {
+        pilgrimage_decision_active = yes
+    }
+    character_modifier = {
+        health = -0.1
+        church_holding_build_speed = 0.33
+        church_holding_build_gold_cost = -0.50
+        church_holding_holding_build_speed = 0.33
+        church_holding_holding_build_gold_cost = -0.50
+        domain_tax_mult = 0.2
+    }
+    
+    traits = {
+        virtues = { pneumonic = 2 cancer = 2 }
+    }
+}
+
+tenet_call_of_the_deep = {
+    icon = core_tenet_cthonic_redoubts
+
+    can_pick = {
+        always = yes
+    }
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+        if = {
+            limit = { has_doctrine = tenet_call_of_the_deep }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    parameters = {
+        sacred_mining = yes
+        mining_traits_more_pious = yes
+    }
+
+    character_modifier = {
+        stewardship = 1
+        learning = 2
+    }
+
+    traits = {
+        virtues = { diligent lifestyle_miner }
+    }
+}
+
+tenet_search_for_paradise = {
+    icon = core_tenet_sun_worship
+
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = stockmen_religion
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_search_for_paradise }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    
+    parameters = {
+        pilgrimage_decision_active = yes
+        search_for_paradise = yes
+        can_raid_even_if_feudal = yes
+        unlock_voluntary_laampdom_faith = yes
+    }
+
+    traits = {
+        virtues = { lifestyle_hunter }
+    }
+}
+
+tenet_taboo = {
+    icon = core_tenet_rite
+    piety_cost = {
+        value = faith_tenet_cost_high
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_taboo }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    traits = {
+        virtues = {
+            honest
+        }
+    }
+
+    parameters = {
+        taboo_active = yes
+    }
+}
+
+tenet_hidden_artefacts = {
+    icon = core_tenet_false_conversion_sanction
+
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = dreamtime_religion
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_high
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_hidden_artefacts }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    parameters = {
+        fervor_per_holy_site = 0.5
+    }
+    
+    character_modifier = {
+        monthly_piety_from_buildings_mult = 0.5
+        clergy_opinion = -5
+        church_holding_build_speed = -0.33
+        church_holding_holding_build_speed = -0.33
+    }
+}
+
+tenet_sacred_images = {
+    icon = core_tenet_ancestor_worship
+
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = dreamtime_religion
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_high
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_hidden_artefacts }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    parameters = {
+        sacred_images_active = yes
+        fervor_per_holy_site = 0.5
+    }
+    
+    character_modifier = {
+        monthly_piety_from_buildings_mult = 0.25
+        church_holding_build_speed = -0.33
+        church_holding_holding_build_speed = -0.33
+    }
+}
+
+### AUS TODO rarely used
+tenet_into_the_fire = {
+    icon = core_tenet_ritual_hospitality
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = christianity_religion
+                    religion_tag = judaism_religion
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_into_the_fire }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    can_pick = {
+        always = yes
+    }
+
+    character_modifier = {
+        different_faith_opinion = -10
+        same_faith_opinion = 15
+    }
+
+    parameters = {
+        destroying_artifacts_is_pious = yes
+        bonus_holy_war_piety_active = yes
+    }
+}
+
+tenet_faith_healing = {
+    icon = core_tenet_pentarchy
+    name = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    OR = { 
+                        religion_tag = christianity_religion
+                    }
+                }
+                desc = tenet_gifts_of_the_spirit_name
+            }
+            desc = tenet_faith_healing_name
+        }
+    }
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_faith_healing }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    parameters = {
+        #deliverance_ministry_enabled = yes
+        lay_on_hands_enabled = yes
+        pilgrimage_decision_active = yes
+    }
+
+    traits = {
+        virtues = {
+            miraculously_cured
+        }
+    }
+
+}
+
+
+tenet_sola_fide = {
+    icon = core_tenet_consolamentum
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_sola_fide }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        OR = { 
+            religion_tag = christianity_religion
+        }
+    }
+
+    traits = {
+        virtues = {
+            zealous = 2
+            forgiving = { monthly_piety = 0.5 }
+            compassionate = { monthly_piety = 0.5 }
+        }
+
+        sins = {
+            cynical = 2
+            vengeful = { monthly_piety = -0.5 }
+            sadistic = { monthly_piety = -0.5 }
+            lustful = { monthly_piety = -0.5 }
+        }
+    }
+}
+
+
+tenet_sola_gratia = {
+    icon = core_tenet_consolamentum
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_sola_gratia }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        OR = { 
+            religion_tag = christianity_religion
+        }
+    }
+    
+    character_modifier = { 
+        build_gold_cost = -0.05
+        development_growth_factor = -0.05
+        monthly_lifestyle_xp_gain_mult = 0.05
+        stress_gain_mult = 0.1
+    }
+}
+
+tenet_baptism = {
+    icon = core_tenet_communion
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = christianity_religion
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_baptism }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+
+        if = {
+            limit = { NOT = { has_doctrine = abrahamic_hostility_doctrine } }
+            multiply = 1.5
+            round = yes
+        }
+    }
+
+    traits = {
+        virtues = {
+            baptised
+        }
+    }
+    
+    character_modifier = {
+        health = 0.15
+        negate_health_penalty_add = 0.15
+    }
+
+    parameters = {
+        baptism_enabled = yes
+    }
+}
+
+## AUS TODO unused
+tenet_backburning = {
+    icon = core_tenet_backburning
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = neopagan_religion
+                    religion_tag = dreamtime_religion
+                    religion_tag = environmentalist_religion
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_backburning }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    character_modifier = {
+    }
+
+    parameters = {
+        backburning_enabled = yes
+    }
+}
+
+tenet_greed_is_good = {
+    icon = core_tenet_vows_of_poverty
+    name = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    religion_tag = christianity_religion
+                }
+                desc = tenet_prosperity_gospel_name
+            }
+            desc = tenet_greed_is_good_name
+        }
+    }
+    desc = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    religion_tag = christianity_religion
+                }
+                desc = tenet_prosperity_gospel_desc
+            }
+            desc = tenet_greed_is_good_desc
+        }
+    }
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = excavator_religion
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_greed_is_good }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    character_modifier = {
+        stewardship_per_prestige_level = 1
+        stewardship_per_piety_level = 1
+        opinion_of_liege = -10
+        liege_opinion = -10
+        general_opinion = -5
+    }
+    
+    traits = {
+        virtues = { greedy }
+        sins = { generous }
+    }
+
+    parameters = {
+        gold_for_piety = yes
+    }
+}
+
+tenet_spiritly_lights = {
+    icon = core_tenet_adorcism
+
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = christianity_religion
+                    religion_tag = judaism_religion
+                    religion_tag = islam_religion
+                }
+            }
+            value = faith_tenet_cost_high
+        }
+        else_if = {
+            limit = {
+                OR = {
+                    has_doctrine = pagan_hostility_doctrine
+                    has_doctrine = indigenous_hostility_doctrine
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_astrology }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    parameters = {
+        spirit_possession_active = yes
+        #spiritly_lights_active = yes
+        the_beauty_around_us_active = yes
+    }
+
+    traits = {
+        virtues = { possessed = 1 }
+    }
+}
+
+tenet_bone_pointing = {
+    icon = core_tenet_bonepointing
+
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = christianity_religion
+                    religion_tag = judaism_religion
+                    religion_tag = islam_religion
+                }
+            }
+            value = faith_tenet_cost_high
+        }
+        else_if = {
+            limit = {
+                OR = {
+                    has_doctrine = pagan_hostility_doctrine
+                    has_doctrine = indigenous_hostility_doctrine
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_bone_pointing }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    
+    can_pick = {
+        custom_description = {
+            text = incompatible_with_crimes_trigger
+            NOR = {
+                doctrine:doctrine_witchcraft_crime = { is_in_list = selected_doctrines }
+            }
+        }
+    }
+    
+    traits = {
+        virtues = { just }
+        sins = { arbitrary }
+    }
+
+    parameters = {
+        human_sacrifice_active = yes
+    }
+
+    character_modifier = {
+        monthly_piety_gain_per_dread_add = 0.01
+        #hostile_scheme_power_mult = 0.25
+        tyranny_gain_mult = 0.5
+    }
+}
+
+tenet_lest_we_forget = {
+    icon = core_tenet_vows_of_poverty
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = memorial_religion
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_lest_we_forget }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    
+    traits = {
+        virtues = { one_eyed one_legged wounded_1}
+    }
+}
+
+### AUS TODO unused
+tenet_salvager = {
+    icon = core_tenet_rite
+
+    piety_cost = {
+        value = faith_tenet_cost_mid
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_salvager }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+    
+    name = tenet_salvager_name
+
+    desc = tenet_salvager_desc
+
+    parameters = {
+        salvage_expeditions_active = yes
+    }
+}
+### AUS TODO unused
+tenet_holy_tournaments = {
+    icon = core_tenet_pursuit_of_power
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_holy_tournaments }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        NOT = {
+            has_doctrine = tenet_pursuit_of_power
+        }
+    }
+
+
+    name = tenet_holy_tournaments_name
+    desc = tenet_holy_tournaments_desc
+
+    parameters = {
+        conquest_cb_enabled = yes
+        can_train_for_tournaments = yes
+        piety_from_tournaments = yes
+        cheaper_tournaments = yes
+    }
+
+    character_modifier = {
+        monthly_piety_gain_mult = -0.2
+    }
+
+    traits = {
+        virtues = {
+            athletic
+            strong
+        }
+        sins = {
+            lazy
+        }
+    }
+}
+### AUS TODO unused
+# AUS TODO fix up
+tenet_flicker_of_youth = {
+    icon = core_tenet_sacred_childbirth
+    piety_cost = {
+        value = faith_tenet_cost_mid
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_flicker_of_youth }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    can_pick = {
+        custom_description = {
+            text = incompatible_tenet_pacifism_trigger
+            NOT = { doctrine:tenet_pacifism = { is_in_list = selected_doctrines } }
+        }
+        custom_description = {
+            text = incompatible_tenet_dharmic_pacifism_trigger
+            NOT = { doctrine:tenet_dharmic_pacifism = { is_in_list = selected_doctrines } }
+        }
+        custom_description = {
+            text = incompatible_tenet_warmonger_trigger
+            NOT = { doctrine:tenet_warmonger = { is_in_list = selected_doctrines } }
+        }
+    }
+
+    parameters = {
+        warmonger = yes
+        #unlock_maa_hijos_e_hijas = yes
+        age_based_piety_prestige = yes
+    }
+    
+    character_modifier = {
+        diplomacy = 2
+        learning = 2
+        short_reign_duration_mult = -1
+    }
+}
+
+# AUS TODO fix up
+tenet_lightkeeper = {
+    icon = core_tenet_monasticism
+
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_lightkeeper }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    can_pick = {
+        always = yes
+    }
+
+    parameters = {
+        can_build_lighthouses = yes	
+    }
+}
+
+    
+tenet_moiety = {
+    icon = core_tenet_communal_identity
+    piety_cost = {
+        if = {
+            limit = {
+                OR = {
+                    religion_tag = dreamtime_religion
+                }
+            }
+            value = faith_tenet_cost_low
+        }
+        else = {
+            value = faith_tenet_cost_mid
+        }
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_moiety }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+    
+    character_modifier = {
+        dynasty_opinion = 10
+    }
+
+    parameters = {
+        moiety_dynastic_marriage_active = yes
+        moiety_cadet_branches_active = yes
+    }
+}
+
+tenet_heroic_stand = {
+    icon = core_tenet_warmonger
+
+    name = {
+        first_valid = {
+            desc = tenet_heroic_stand_name
+        }
+    }
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    parameters = {
+        heroic_stand_enabled = yes
+        prowess_from_religious_traits = yes
+    }
+
+    traits = {
+        virtues = { lifestyle_blademaster }
+        sins = { sadistic }
+    }
+
+    character_modifier = {
+        prowess = 4
+    }
+
+    piety_cost = faith_tenet_cost_mid
+}
+
+
+tenet_sky_burials = {
+    icon = core_tenet_sky_burials
+
+    piety_cost = {
+        value = faith_tenet_cost_low
+
+        # Multiplier for keeping same tenet
+        if = {
+            limit = { has_doctrine = tenet_sky_burials }
+            multiply = faith_unchanged_doctrine_cost_mult
+        }
+    }
+
+    is_shown = {
+        OR = {
+            has_doctrine = pagan_hostility_doctrine
+            has_doctrine = eastern_hostility_doctrine
+        }
+    }
+
+    parameters = {
+        sky_burials_active = yes
+        can_build_towers_of_silence_active = yes
+    }
+
+    character_modifier = {
+        negate_health_penalty_add = 0.25
+    }
+}
+
+
+tenet_charms_of_power = {
+	icon = core_tenet_communal_identity
+
+	piety_cost = {
+		if = {
+			limit = {
+				OR = {
+					religion_tag = christianity_religion
+                    religion_tag = judaism_religion
+				}
+			}
+			value = faith_tenet_cost_low
+		}
+		else = {
+			value = faith_tenet_cost_high
+		}
+
+		# Multiplier for keeping same tenet
+		if = {
+				limit = { has_doctrine = tenet_charms_of_power }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+	can_pick = {
+		always = yes
+	}
+
+	parameters = {
+			charms_of_power_active = yes
+			piety_from_gifts_active = yes
+		}
+}

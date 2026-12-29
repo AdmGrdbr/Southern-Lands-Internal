@@ -1,0 +1,87 @@
+﻿## HINDUISM
+
+vaishnava_faith = {
+    name = vaishnavism
+    desc = vaishnavism_desc
+    faith = vaishnava_faith
+    color = { 1.0 0.3 0.3 }
+    icon = hinduism
+
+	holy_sites = {
+		paramatta
+		melbourne
+		broken_hill
+		brisbane
+		canberra
+	}
+    #holy_site = fiji
+
+	tenets = {
+		tenet_reincarnation
+		tenet_bhakti
+		tenet_esotericism
+	}
+
+}
+
+shaivism = {
+    name = shaivism
+    desc = shaivism_desc
+    faith = shaiva_faith
+    color = { 0.9 0.2 0.3 }
+    icon = shaivism
+	    
+	holy_sites = {
+		paramatta
+		melbourne
+		broken_hill
+		brisbane
+		canberra
+	}
+    #holy_site = fiji
+
+	tenets = {
+		tenet_reincarnation
+		tenet_monasticism
+		tenet_ritual_hospitality
+	}
+
+}
+
+hare_krishna = {
+    name = hare_krishna
+    desc = hare_krishna_desc
+    faith = hare_krishna_faith
+    color = { 102 204 255 }
+    icon = hare_krishna
+    
+	holy_sites = {
+		paramatta
+		melbourne
+		broken_hill
+		brisbane
+		canberra
+	}
+    #holy_site = fiji #TODO AUS
+      
+	tenets = {
+		tenet_melodic_transmission
+		tenet_reincarnation
+		tenet_ritual_celebrations
+	}
+
+    doctrines = {
+    	doctrine_spiritual_head
+    	doctrine_gender_equal
+    	doctrine_pluralism_righteous
+    	doctrine_divorce_approval
+    	doctrine_bastardry_legitimization
+    	doctrine_consanguinity_aunt_nephew_and_uncle_niece
+    	doctrine_homosexuality_crime
+    	doctrine_kinslaying_any_dynasty_member_crime
+    	doctrine_witchcraft_crime
+    	doctrine_clerical_gender_either
+    	doctrine_clerical_marriage_disallowed
+    	doctrine_clerical_succession_spiritual_appointment
+    }
+}

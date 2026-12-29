@@ -1,0 +1,791 @@
+### e_acterria
+
+k_capital_territory = {
+	2666.1.1 = { change_development_level = 12 }
+	2666.1.1 = {
+		government = meritocratic_government
+	}
+	# 2666.1.1 = {
+	# 	effect = {
+	# 		set_variable = {
+	# 			name = administrative_ui_special_title
+	# 			value = title:d_governor_general_aus
+	# 		}
+	# 	}
+	# } ## Manual Setting
+
+	2552.5.2 = {
+		holder = kingsley1
+	}
+	2589.5.2 = {
+		holder = CBR_49
+	}
+	2620.10.4 = {
+		holder = CBR_40
+	}
+	2639.6.24 = {
+		holder = CBR_39
+	}
+}
+
+
+d_governor_general_aus = {
+	#20th Century
+		1901.1.1 = {
+			holder = govg_j_hope
+		}
+		1903.1.9 = {
+			holder = govg_h_tennyson
+		}
+		1904.1.21 = {
+			holder = govg_h_northcote
+		}
+		1908.9.9 = {
+			holder = govg_w_ward
+		}
+		1911.7.31 = {
+			holder = govg_t_dennan
+		}
+		1914.5.18 = {
+			holder = govg_r_fergusan
+		}
+		1920.10.6 = {
+			holder = govg_h_forster
+		}
+		1925.10.8 = {
+			holder = govg_j_baird
+		}
+		1931.1.21 = {
+			holder = govg_i_isaacs
+		}
+		1936.1.23 = {
+			holder = govg_a_gowrie
+		}
+		1945.1.30 = {
+			holder = govg_prince_henry
+		}
+		1947.3.11 = {
+			holder = govg_w_mckell
+		}
+		1958.5.8 = {
+			holder = govg_w_slim
+		}
+		1960.2.2 = {
+			holder = govg_w_morrison
+		}
+		1961.8.3 = {
+			holder = govg_w_sidney
+		}
+		1965.5.7 = {
+			holder = govg_r_casey
+		}
+		1969.4.30 = {
+			holder = govg_p_hasluck
+		}
+		1974.7.11 = {
+			holder = govg_j_kerr
+		}
+		1977.12.8 = {
+			holder = govg_z_cowen
+		}
+		1982.7.29 = {
+			holder = govg_n_stephen
+		}
+		1989.2.16 = {
+			holder = govg_b_hayden
+		}
+		1996.2.16 = {
+			holder = govg_w_deane
+		}
+	#21st Centuryb 
+		2001.6.29 = {
+			holder = govg_p_hollingworth
+		}
+		2003.5.28 = {
+			holder = govg_m_jeffery
+		}
+		2008.9.5 = {
+			holder = govg_q_bryce
+		}
+		2014.3.28 = {
+			holder = govg_p_cosgrove
+		}
+		2019.7.1 = {
+			holder = govg_d_hurley
+		}
+		2024.7.1 = {
+			holder = govg_s_mostyn
+		}
+		2029.7.1 = {
+			holder = 0
+		}	
+	#27th Century
+	2666.1.1 = {
+		government = meritocratic_government
+		liege = k_capital_territory
+		holder = govgen0
+		effect = {
+			add_title_law = single_heir_succession_law # Regency inherited separately
+			set_variable = {
+				name = ceremonial_title
+				value = title:k_capital_territory
+			}
+		}
+	}
+}
+
+
+d_canberra = {
+	2666.1.1 = { change_development_level = 15 }
+	2578.5.2 = {
+		holder = CBR_49
+	}
+	2620.10.4 = {
+		holder = CBR_40
+	}
+	2639.6.24 = {
+		holder = CBR_39
+	}
+}
+c_south_canberra = {
+	2666.1.1 = { change_development_level = 25 }
+	2578.5.2 = {
+		holder = CBR_49
+	}
+	2620.10.4 = {
+		holder = CBR_40
+	}
+	2639.6.24 = {
+		holder = CBR_39
+	}
+}
+c_north_canberra = {
+	2666.1.1 = { change_development_level = 22 }
+	2635.1.1 = {
+		holder = CBR_12
+		liege = d_canberra
+	}
+}
+c_queanbeyan = {
+	2578.5.2 = {
+		holder = CBR_49
+	}
+	2620.10.4 = {
+		holder = CBR_40
+	}
+	2639.6.24 = {
+		holder = CBR_39
+	}
+}
+c_namadgi = {
+	2610.1.1 = {
+		holder = spears3
+		liege = d_canberra
+	}
+	2645.3.16 = {
+		holder = spears5
+		liege = d_canberra
+	}
+}
+
+d_hilltops = {
+	2666.4.25 = {
+		government = feudal_government ## manual
+	}
+	2620.1.1 = {
+		holder = YOUNG_page2
+	}
+	2649.4.23 = {
+		holder = CBR_51
+	}
+	2663.3.7 = {
+		holder = CBR_52
+		liege = k_capital_territory
+	}
+}
+c_young = {
+	2620.1.1 = {
+		holder = YOUNG_page2
+	}
+	2649.4.23 = {
+		holder = CBR_51
+	}
+	2663.3.7 = {
+		holder = CBR_52
+	}
+}
+c_jugiong = {
+	2620.1.1 = {
+		holder = YOUNG_page2
+	}
+	2649.4.23 = {
+		holder = CBR_51
+	}
+	2663.3.7 = {
+		holder = CBR_52
+	}
+}
+c_binalong = {
+	2640.1.1 = {
+		holder = yeadon3
+		liege = d_upper_lachlan
+	}
+	2648.9.1 = {
+		holder = yeadon5
+		liege = d_hilltops
+	}
+}
+c_murringo = {
+	2620.1.1 = {
+		holder = YOUNG_page2
+	}
+	2649.4.23 = {
+		holder = CBR_51
+	}
+	2663.3.7 = {
+		holder = CBR_52
+	}
+}
+c_boorowa = {
+	2640.1.1 = {
+		holder = yeadon3
+		liege = d_upper_lachlan
+	}
+	2648.9.1 = {
+		holder = yeadon5
+		liege = d_hilltops
+	}
+}
+
+d_upper_lachlan = {
+	2666.4.25 = {
+		government = meritocratic_government # TEST
+	}
+	2600.1.1 = {
+		holder = white1
+		liege = 0
+	}
+	2613.1.13 = {
+		holder = CBR_65
+		liege = k_capital_territory
+	}
+	2637.5.28 = {
+		holder = white5
+		liege = k_capital_territory
+	}
+}
+c_crookwell = {
+	2600.1.1 = {
+		holder = white1
+	}
+	2613.1.13 = {
+		holder = CBR_65
+	}
+	2637.5.28 = {
+		holder = white5
+	}
+}
+c_gunning = {
+	# 2666.4.25 = {
+	# 	government = administrative_government ## manual
+	# }
+	2600.1.1 = {
+		holder = white1
+	}
+	2613.1.13 = {
+		holder = CBR_65
+	}
+	2637.5.28 = {
+		holder = CBR_66
+		liege = d_upper_lachlan
+	}
+}
+c_taralga = {
+	2600.1.1 = {
+		holder = white1
+	}
+	2613.1.13 = {
+		holder = CBR_65
+	}
+	2637.5.28 = {
+		holder = CBR_66
+		liege = d_upper_lachlan
+	}
+}
+c_bigga = {
+	2640.1.1 = {
+		holder = yeadon3
+		liege = d_upper_lachlan
+	}
+	2648.9.1 = {
+		holder = yeadon13
+		liege = d_upper_lachlan
+	}
+}
+c_tuena = {
+	2640.1.1 = {
+		holder = yeadon3
+		liege = d_upper_lachlan
+	}
+	2648.9.1 = {
+		holder = yeadon13
+		liege = d_upper_lachlan
+	}
+}
+
+
+d_mulwaree = {
+	2666.4.25 = {
+		government = meritocratic_government # TEST
+	}
+	2600.1.1 = {
+		holder = white1
+		liege = 0
+	}
+	2613.1.13 = {
+		holder = CBR_64
+		liege = k_capital_territory
+	}
+	2648.2.1 = {
+		holder = white17
+		liege = k_capital_territory
+	}
+}
+c_goulburn = {
+	2600.1.1 = {
+		holder = white1
+	}
+	2613.1.13 = {
+		holder = CBR_64
+	}
+	2648.2.1 = {
+		holder = white17
+	}
+}
+c_tarago = {
+	# 2666.4.25 = {
+	# 	government = administrative_government ## manual
+	# }
+	2640.1.1 = {
+		holder = yeadon3
+		liege = d_mulwaree
+	}
+	2648.9.1 = {
+		holder = yeadon20
+		liege = d_mulwaree
+	}
+}
+c_bungendore = {
+	# 2666.4.25 = {
+	# 	government = administrative_government ## manual
+	# }
+	2640.1.1 = {
+		holder = yeadon3
+		liege = d_mulwaree
+	}
+	2648.9.1 = {
+		holder = yeadon20
+		liege = d_mulwaree
+	}
+}
+c_braidwood = {
+	2600.1.1 = {
+		holder = white1
+	}
+	2613.1.13 = {
+		holder = CBR_64
+	}
+	2648.2.1 = {
+		holder = white17
+		liege = d_mulwaree
+	}
+}
+c_shoalhaven_river = {
+	2600.1.1 = {
+		holder = white1
+	}
+	2613.1.13 = {
+		holder = CBR_64
+	}
+	2648.2.1 = {
+		holder = CBR_68
+		liege = d_mulwaree
+	}
+}
+c_marulan = {
+	2600.1.1 = {
+		holder = white1
+	}
+	2613.1.13 = {
+		holder = CBR_64
+	}
+	2648.2.1 = {
+		holder = CBR_68
+		liege = d_mulwaree
+	}
+}
+
+
+d_yass_valley = {
+	2666.4.25 = {
+		government = meritocratic_government
+	}
+	2666.1.1 = { change_development_level = 10 }
+	2645.3.16 = {
+		holder = spears12
+		liege = k_capital_territory
+	}
+}
+c_yass = {
+	2578.5.2 = {
+		holder = CBR_49
+	}
+	2620.10.4 = {
+		holder = CBR_40
+	}
+	2639.6.24 = {
+		holder = CBR_39
+	}
+	2645.3.16 = {
+		holder = spears12
+	}
+}
+c_wee_jasper = {
+	# 2666.4.25 = {
+	# 	# AUS DEBUG # government = meritocratic_government
+	# }
+	2610.1.1 = {
+		holder = spears3
+		liege = d_canberra
+	}
+	2645.3.16 = {
+		holder = spears12
+		liege = k_capital_territory
+	}
+}
+c_burrinjuck = {
+	2615.1.1 = {
+		holder = CBR_51
+	}
+	2663.3.7 = {
+		holder = CBR_52
+	}
+}
+
+### KINGDOM of SNOWY MONARO
+k_snowy_monaro = {
+	2666.1.1 = { change_development_level = 10 }
+}
+
+d_monaro = {
+	2666.4.25 = {
+		government = tribal_government ## manual
+	}
+	2600.1.1 = {
+		holder = COOMA_hope1
+		liege = k_capital_territory
+	}
+	2608.1.26 = {
+		holder = COOMA_hope3
+	}
+	2656.10.4 = {
+		holder = CBR_21
+	}
+}
+c_cooma = {
+	2600.1.1 = {
+		holder = COOMA_hope1
+	}
+	2608.1.26 = {
+		holder = COOMA_hope3
+	}
+	2656.10.4 = {
+		holder = CBR_21
+	}
+}
+c_numeralla = {
+	2600.1.1 = {
+		holder = COOMA_hope1
+	}
+	2608.1.26 = {
+		holder = COOMA_hope3
+	}
+	2656.10.4 = {
+		holder = COOMA_hope5
+		liege = d_monaro
+	}
+}
+c_jerangle = {
+	2600.1.1 = {
+		holder = COOMA_hope1
+	}
+	2608.1.26 = {
+		holder = COOMA_hope3
+	}
+	2656.10.4 = {
+		holder = COOMA_hope5
+		liege = d_monaro
+	}
+}
+c_bredbo = {
+	2600.1.1 = {
+		holder = COOMA_hope1
+	}
+	2608.1.26 = {
+		holder = COOMA_hope3
+	}
+	2656.10.4 = {
+		holder = CBR_21
+	}
+}
+c_michelago = {
+	2627.1.1 = {
+		holder = CBR_40
+	}
+	2639.6.24 = {
+		holder = CBR_39
+	}
+}
+
+d_upper_snowy = {
+	2601.1.1 = {
+		holder = JINDABYNE_honeyeater1
+	}
+	2601.12.3 = {
+		holder = JINDABYNE_honeyeater3
+	}
+	2651.5.1 = {
+		holder = JINDABYNE_honeyeater5
+	}
+}
+c_jindabyne = {
+	2601.1.1 = {
+		holder = JINDABYNE_honeyeater1
+	}
+	2601.12.3 = {
+		holder = JINDABYNE_honeyeater3
+	}
+	2651.5.1 = {
+		holder = JINDABYNE_honeyeater5
+	}
+}
+c_dalgety = {
+	2601.1.1 = {
+		holder = JINDABYNE_honeyeater1
+	}
+	2601.12.3 = {
+		holder = JINDABYNE_honeyeater3
+	}
+	2651.5.1 = {
+		holder = JINDABYNE_honeyeater5
+	}
+}
+c_nimmo = {
+	2601.1.1 = {
+		holder = JINDABYNE_honeyeater1
+	}
+	2601.12.3 = {
+		holder = JINDABYNE_honeyeater3
+	}
+	2651.5.1 = {
+		holder = CBR_15
+		liege = d_upper_snowy
+	}
+}
+c_adaminaby = {
+	2601.1.1 = {
+		holder = JINDABYNE_honeyeater1
+	}
+	2601.12.3 = {
+		holder = JINDABYNE_honeyeater3
+	}
+	2651.5.1 = {
+		holder = CBR_15
+		liege = d_upper_snowy
+	}
+}
+
+
+d_wellesley = {
+	2600.1.1 = {
+		holder = COOMA_hope1
+	}
+	2608.1.26 = {
+		holder = COOMA_hope12
+	}
+	2645.8.24 = {
+		holder = COOMA_hope14
+	}
+}
+c_bombala = {
+	2600.1.1 = {
+		holder = COOMA_hope1
+	}
+	2608.1.26 = {
+		holder = COOMA_hope12
+	}
+	2645.8.24 = {
+		holder = COOMA_hope14
+	}
+}
+c_nimmitabel = {
+	2600.1.1 = {
+		holder = COOMA_hope1
+	}
+	2608.1.26 = {
+		holder = COOMA_hope12
+	}
+	2645.8.24 = {
+		holder = COOMA_hope14
+	}
+	2646.1.1 = {
+		holder = CBR_56
+		liege = d_wellesley
+	}
+}
+c_ironmungy = {
+	2600.1.1 = {
+		holder = COOMA_hope1
+	}
+	2608.1.26 = {
+		holder = COOMA_hope12
+	}
+	2645.8.24 = {
+		holder = COOMA_hope15
+	}
+}
+
+### KINGDOM of HEAVEN
+# k_heaven = {
+
+# }
+d_heaven = {
+	2666.1.1 = { change_development_level = 10 }
+	2650.1.1 = {
+		holder = CBR_24
+	}
+	2654.10.23 = {
+		holder = CBR_32
+	}
+}
+c_eden = {
+	2650.1.1 = {
+		holder = CBR_24
+	}
+	2654.10.23 = {
+		holder = CBR_32
+	}
+}
+c_mallacoota = {
+	2650.1.1 = {
+		holder = CBR_24
+	}
+	2654.10.23 = {
+		holder = CBR_32
+	}
+}
+c_croajingolong = {
+	2650.1.1 = {
+		holder = CBR_24
+	}
+	2654.10.23 = {
+		holder = CBR_33
+		liege = d_heaven
+	}
+}
+c_genoa = {
+	2650.1.1 = {
+		holder = CBR_24
+	}
+	2654.10.23 = {
+		holder = CBR_32
+	}
+}
+c_egan_peaks = {
+	2650.1.1 = {
+		holder = CBR_24
+	}
+	2654.10.23 = {
+		holder = CBR_30
+		liege = d_heaven
+	}
+}
+
+d_eurobodalla = {
+	2666.1.1 = { change_development_level = 12 }
+}
+c_narooma = {
+	2630.1.1 = {
+		holder = CBR_58
+	}
+	2651.10.5 = {
+		holder = CBR_38
+	}
+	2652.1.1 = {
+		holder = CBR_36
+		liege = d_bega_valley
+	}
+}
+c_moruya = {
+	2643.1.1 = {
+		holder = CONJOLA_crest2
+	}
+	2665.8.20 = {
+		holder = CBR_67
+		liege = 0
+	}
+}
+c_araluen = {
+	2643.1.1 = {
+		holder = CONJOLA_crest2
+	}
+	2665.8.20 = {
+		holder = CBR_67
+		liege = 0
+	}
+}
+c_cobargo = {
+	2630.1.1 = {
+		holder = CBR_58
+	}
+	2651.10.5 = {
+		holder = CBR_38
+	}
+	2652.1.1 = {
+		holder = CBR_36
+		liege = d_bega_valley
+	}
+}
+
+d_bega_valley = {
+	2630.1.1 = {
+		holder = CBR_58
+	}
+	2651.10.5 = {
+		holder = CBR_38
+	}
+}
+c_bega = {
+	2630.1.1 = {
+		holder = CBR_58
+	}
+	2651.10.5 = {
+		holder = CBR_38
+	}
+}
+c_bermagui = {
+	2630.1.1 = {
+		holder = CBR_58
+	}
+	2651.10.5 = {
+		holder = CBR_38
+	}
+}
+c_bemboka = {
+	2630.1.1 = {
+		holder = CBR_58
+	}
+	2651.10.5 = {
+		holder = CBR_38
+	}
+}

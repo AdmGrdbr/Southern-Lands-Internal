@@ -1,0 +1,472 @@
+﻿
+## e_capricornia ##
+### alexandrine dynasty ###
+
+alexandra_father = {
+    name = "Phil"
+    rite = pyroclast
+    culture = mackie
+    dynasty = alexandrine #This is to prevent the family tree from fucking up
+
+    martial = 10
+    diplomacy = 10
+    intrigue = 10
+    stewardship = 10
+    learning = 10
+    
+    2580.10.10 = { birth = yes }
+
+	2603.1.1 = {
+		add_spouse = alexandra_mother
+	}
+
+	2620.1.1 ={ 
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+alexandra_mother = {
+    name = "Helen"
+    rite = pyroclast
+    culture = rockie
+	
+	female = yes
+
+    martial = 10
+    diplomacy = 10
+    intrigue = 10
+    stewardship = 10
+    learning = 10
+    
+    2579.10.13 = { birth = yes }
+	
+	2603.1.1 = {
+		add_spouse = alexandra_father
+	}
+
+	2620.1.1 ={ 
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+alexandra_thegreat = {
+    name = "Alexandra"
+    dynasty = alexandrine
+    female = yes
+    rite = pyroclast
+    culture = mackie
+
+    martial = 15
+    diplomacy = 15
+    intrigue = 15
+    stewardship = 15
+    learning = 15
+	
+	trait = ambitious
+	trait = compassionate
+	trait = stubborn
+	
+	father = alexandra_father
+	mother = alexandra_mother
+	
+	trait = education_martial_4
+
+	trait = intellect_good_3
+	
+    sexuality = bisexual
+	disallow_random_traits = yes
+    
+    2606.7.20 = { birth = yes }
+	2626.1.1={ give_nickname=nick_the_great	}
+	2626.1.1 = {
+		effect = {
+			set_relation_lover = { reason = lover_history target = character:alexandra_lover_hester }
+		}
+	}
+	#2626.1.1 = {
+	#	add_spouse = alexandra_lover_hester
+	#}
+	2661.1.2={ death=yes }
+}
+
+alexandra_lover_hester = {
+    name = "Hester"
+    dynasty = clermont
+	female = yes
+    rite = pyroclast
+    culture = fitzroyne
+    sexuality = bisexual
+	
+	trait = lustful
+	trait = just
+	trait = ambitious
+
+    2607.2.16 = { birth = yes }
+	2638.1.5 = {
+		death = yes #Probably like illness or something, put in a death_reason later
+	}
+}
+
+alexandrine1 = {
+    name = "Calypso"
+    female = yes
+    dynasty = alexandrine
+    rite = pyroclast
+    culture = fitzroyne
+	
+	trait = education_diplomacy_2
+	
+	mother = alexandrine3
+
+    2647.1.1 = {
+        birth = yes
+		add_unpressed_claim = title:e_capricornia
+    }
+}
+
+alexandrine2 = {
+    name = "Glenn"
+    dynasty = alexandrine
+    rite = pyroclast
+    culture = fitzroyne
+	
+	trait = fecund
+	
+	trait = education_diplomacy_2
+	
+	father = alexandra_father
+	mother = alexandra_mother
+
+    2604.5.4 = {
+        birth = yes
+    }
+	
+	2659.6.7 ={ 
+		death = {
+			death_reason = death_maimed
+		}
+	}
+}
+
+alexandrine3 = {
+    name = "Ivy"
+    dynasty = alexandrine
+    rite = pyroclast
+    culture = fitzroyne
+	
+	trait = education_stewardship_2
+	
+	female = yes
+	
+	father = alexandra_father
+	mother = alexandra_mother
+
+    2600.5.5 = {
+        birth = yes
+    }
+	
+	2661.6.7 ={ 
+		death = {
+			death_reason = death_maimed
+		}
+	}
+}
+
+alexandrine4 = {
+    name = "Charlotte"
+    female = yes
+    dynasty = alexandrine
+    rite = pyroclast
+    culture = mackie
+	#dna = dna_charlotte
+	
+	father = alexandrine2
+	
+	trait = education_learning_2
+	
+	trait = shy
+	trait = just
+	trait = trusting
+
+    2649.12.12 = {
+        birth = yes
+		add_unpressed_claim = title:e_capricornia
+    }
+}
+
+clermont1 = {
+	name = "Amber"
+	female = yes
+	dynasty = clermont
+	rite = pyroclast
+	culture = fitzroyne
+	dna = dna_amber
+	
+	mother = alexandra_lover_hester
+	
+	2636.1.1 = {
+		birth = yes
+		add_unpressed_claim = title:e_capricornia
+	}
+}
+
+
+bender0 = {
+    name = "Abram"
+    dynasty = beak
+    rite = pyroclast
+    culture = fitzroyne
+	
+	trait = deceitful
+	trait = ambitious
+	trait = temperate
+	
+    2626.2.20 = { birth = yes }
+}
+banana_0 = {
+    name = "Tomer"
+    dynasty = bender
+    rite= pyroclast
+    culture = fitzroyne
+    2650.1.1 = { 
+        birth = yes 
+    }
+}
+
+### coastal cities ###
+
+## Mackay
+
+mackay_0 = {
+    name = "Conway"
+    dynasty = waters
+    rite= intertidal
+    culture = mackie
+    
+	trait = zealous
+	trait = arrogant
+	trait = temperate
+	
+	2625.12.15 = {
+        birth = yes
+    }
+	
+	2662.1.1 = {
+		add_unpressed_claim = title:c_mackay
+    }
+}
+
+whitsunday_0 = {
+    name = "Kai"
+    dynasty = waters
+    rite = anthozoan
+    culture = mackie
+	
+	trait = content
+	trait = chaste
+	trait = impatient
+	
+    2650.1.1 = {
+        birth = yes
+    }
+	
+}
+
+waters0 = {
+    name = "Cordelia"
+    dynasty = waters
+    rite = anthozoan
+	female = yes
+    culture = mackie
+    2651.8.14 = {
+        birth = yes
+    }
+}
+
+## Rockhampton ##
+
+butcher1 = {
+    name = "Frank"
+    dynasty = butcher
+    rite = elizabethan
+    culture = rockie
+	
+	trait = zealous
+	trait = vengeful
+	trait = temperate
+	
+	trait = education_martial_4
+	
+	#trait = monk
+	
+    2646.1.16 = { birth = yes }
+    2666.1.1 = {
+        effect = {
+			house = {
+				add_house_modifier = {
+					modifier = wagyu_domicile_house_modifier
+				}
+			}
+		}
+    }
+}
+rockhampton_0 = {
+
+    name = "Brook"
+    dynasty = keppel
+    rite = pyroclast
+    culture = rockie
+    2650.1.1 = { birth = yes }
+}
+
+livingstone0 = {
+    name = "Poppy"
+    female = yes
+    dynasty_house = fowler
+    rite = anthozoan
+    culture = rockie
+    2635.2.21 = { birth = yes }
+}
+fowler0 = {
+    name = "Luca"
+    dynasty_house = fowler
+    rite = anthozoan
+    culture = rockie
+	
+	mother = livingstone0
+	
+    2650.2.11 = { birth = yes }
+	2665.1.1 = {
+        effect = {
+			create_betrothal = character:waters0
+		}
+	}
+}
+murchinson0 = {
+    name = "Tammy"
+    female = yes
+    dynasty_house = fowler
+    rite = intertidal
+    culture = rockie
+    2650.1.1 = { birth = yes }
+}
+
+broadsound0 = {
+    name = "Lotus"
+    dynasty = keppel
+    female = yes
+    rite = intertidal
+    culture = fitzroyne
+    2650.1.1 = { birth = yes }
+}
+
+
+winton_0 = {
+    name = "Matilda"
+    dynasty = harper
+    female = yes
+
+    rite = ballader
+    culture = artesian
+    
+    2650.1.1 = {
+        birth = yes
+    }
+}
+jericho0 = {
+    name = "Joshua"
+    rite = speewah
+    culture = cooper
+    dynasty = garfield
+    2650.1.1 = { birth = yes }
+}
+iningai0 = {
+    name = "Gregory"
+    rite = striker
+    culture = cooper
+    dynasty = farway
+    2630.1.1 = { birth = yes }
+}
+adavale0 = {
+    name = "Constance"
+    rite = striker
+    culture = cooper
+    dynasty = farway
+    father = iningai0
+    2650.1.1 = { birth = yes }
+}
+kargool0 = {
+    name = "Alison"
+    rite = striker
+    culture = cooper
+    dynasty = farway
+    father = iningai0
+    2650.1.1 = { birth = yes }
+}
+gemhands0 = {
+    name = "Gideon"
+	dynasty = gemhands
+    rite = pyroclast
+    culture = fitzroyne
+	
+	trait = education_stewardship_2
+	
+    2633.4.4 = { birth = yes }
+}
+
+mountyman0 = {
+    name = "Wyatt"
+	dynasty = mountyman
+    rite = speewah
+    culture = burdekin
+	
+	trait = education_martial_2
+	
+    2652.10.9 = { birth = yes }
+}
+
+twinriver0 = {
+    name = "Magnolia"
+	dynasty = twinriver
+    rite = speewah
+    culture = burdekin
+	female = yes
+	
+	trait = education_diplomacy_3
+	
+    2635.4.2 = { birth = yes }
+}
+
+collinsville0 = {
+    name = "Charles"
+    dynasty = gapper
+    culture = mackie
+	rite = intertidal
+    2637.3.14 = { birth = yes }
+}
+
+starvation0 = {
+    name = "Ernest"
+    dynasty = gapper
+    culture = mackie
+	rite = intertidal
+    2633.5.16 = { birth = yes }
+}
+
+minerva0 = {
+    name = "Edward"
+    culture = fitzroyne
+	rite = pyroclast
+	dynasty = rolleston
+	trait = cynical
+	trait = lustful
+	trait = arbitrary
+	
+	trait = education_martial_3
+	
+    2633.4.19 = { birth = yes }
+}

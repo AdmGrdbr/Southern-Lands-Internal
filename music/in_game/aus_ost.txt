@@ -1,0 +1,240 @@
+#### MOOD TRACKS
+
+mood_Advance_Australia_Fair = {
+	music = "file:/music/AUS_OST/Advance_Australia_Fair.wav"
+	name = "Advance Australia Fair"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+}
+
+mood_Overlanders_Instrumental = {
+	music = "file:/music/AUS_OST/Overlanders_Instrumental.wav"
+	name = "Overlanders (Instrumental)"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+}
+
+mood_Back_In_Black = {
+	music = "file:/music/AUS_OST/Back_In_Black.wav"
+	name = "Back In Black"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+}
+
+mood_Highway_To_Hell = {
+	music = "file:/music/AUS_OST/Highway_To_Hell.wav"
+	name = "Highway To Hell"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+}
+
+mood_Thunderstruck = {
+	music = "file:/music/AUS_OST/Thunderstruck.wav"
+	name = "Thunderstruck"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+}
+
+mood_Click_Go_The_Shears = {
+	music = "file:/music/AUS_OST/Click_Go_The_Shears.wav"
+	name = "Click Go The Shears"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+}
+
+mood_Waltzing_Matilda = {
+	music = "file:/music/AUS_OST/Waltzing_Matilda.wav"
+	name = "Waltzing Matilda"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+}
+
+mood_Traditional_Didgeridoo_Rhythms = {
+	music = "file:/music/AUS_OST/Traditional_Didgeridoo_Rhythms.wav"
+	name = "Traditional Didgeridoo Rhythms"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+	is_valid = {
+		culture_has_aboriginal_heritage_pillar_trigger = yes
+	}
+}
+
+mood_Yigi_Yigi = {
+	music = "file:/music/AUS_OST/Yigi_Yigi.wav"
+	name = "Yigi Yigi"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+	is_valid = {
+		culture_has_aboriginal_heritage_pillar_trigger = yes
+	}
+}
+
+mood_Down_Under = {
+	music = "file:/music/AUS_OST/Down_Under.wav"
+	name = "Down Under"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+}
+
+mood_Land_Down_Under = {
+	music = "file:/music/AUS_OST/Land_Down_Under.wav"
+	name = "Land Down Under"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+}
+
+mood_South_Australia = {
+	music = "file:/music/AUS_OST/South_Australia.wav"
+	name = "South Australia"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+	is_valid = {
+		culture_is_vaguely_sa_trigger = yes
+	}
+}
+
+mood_Australia = {
+	music = "file:/music/AtESL_OST/Australia.wav"
+	name = "Australia"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+}
+
+mood_Australian_Outback = {
+	music = "file:/music/AUS_OST/Australian_Outback.wav"
+	name = "Australian Outback"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+	is_valid = {
+		culture_has_aboriginal_heritage_pillar_trigger = yes
+	}
+}
+
+mood_Chimes_Of_The_Abyss = {
+	music = "file:/music/AUS_OST/Chimes_Of_The_Abyss.wav"
+	name = "Chimes Of The Abyss"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+}
+
+mood_Wild_In_Australia = {
+	music = "file:/music/AUS_OST/Wild_In_Australia.wav"
+	name = "Wild In Australia"	
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+	is_valid = {
+		culture_has_aboriginal_heritage_pillar_trigger = yes
+	}
+}
+
+mood_Adelaide_Race_Day = {
+	music = "file:/music/AUS_OST/Adelaide_Race_Day.wav"
+	name = "Adelaide Race Day"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+	is_valid = {
+		culture_is_vaguely_sa_trigger = yes
+	}
+}
+
+mood_Australian_Aboriginal_Music = {
+	music = "file:/music/AUS_OST/Australian_Aboriginal_Music.wav"
+	name = "Australian Aboriginal Music"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+	is_valid = {
+		culture_has_aboriginal_heritage_pillar_trigger = yes
+	}
+}
+
+mood_Out_Of_Body = {
+	music = "file:/music/AUS_OST/Out_Of_Body.wav"
+	name = "Out of Body"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+	is_valid = {
+		culture_has_aboriginal_heritage_pillar_trigger = yes
+	}
+}
+
+mood_Stockyards = {
+	music = "file:/music/AUS_OST/Stockyards.wav"
+	name = "Stockyards"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+}
+
+mood_Witches_Dance = {
+	music = "file:/music/AUS_OST/Witches_Dance.wav"
+	name = "Witches Dance"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+	is_valid = {
+		culture_has_aboriginal_heritage_pillar_trigger = yes
+	}
+}
+
+mood_Boonaroo = {
+	music = "file:/music/AUS_OST/Boonaroo.wav"
+	name = "Boonaroo"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+	is_valid = {
+		OR = {
+		faiths_are_in_east_australia_unionist_group = yes
+		faiths_are_in_west_australia_unionist_group = yes
+		}
+	}
+}
+
+mood_Mystic_Australia = {
+	music = "file:/music/AUS_OST/Mystic_Australia.wav"
+	name = "Traditional Didgeridoo Rhythms"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+	is_valid = {
+		culture_has_aboriginal_heritage_pillar_trigger = yes
+	}
+}
+
+mood_Outback_Call = {
+	music = "file:/music/AUS_OST/Outback_Call.wav"
+	name = "Traditional Didgeridoo Rhythms"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+	is_valid = {
+		culture_has_aboriginal_heritage_pillar_trigger = yes
+	}
+}
+
+mood_Bush_Trek = {
+	music = "file:/music/AUS_OST/Bush_Trek.wav"
+	name = "Traditional Didgeridoo Rhythms"
+	mood = yes
+	can_be_interrupted = yes 
+ 	is_prioritized_mood = yes
+}
