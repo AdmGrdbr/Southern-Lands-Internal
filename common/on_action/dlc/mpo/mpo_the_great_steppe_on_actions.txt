@@ -328,7 +328,7 @@ mpo_the_great_steppe_yearly_pulse_random = {
 				is_at_war = no
 				government_has_flag = government_is_nomadic
 			}
-			save_scope_as = nomad_capital_ruler
+			save_temporary_scope_as = nomad_capital_ruler
 			if = {
 				limit = {
 					primary_title.tier = tier_county
@@ -338,35 +338,41 @@ mpo_the_great_steppe_yearly_pulse_random = {
 						domain_size > domain_limit
 						this = top_liege
 						any_held_title = {
-							title_tier = county
+							tier = tier_county
 							is_landless_type_title = no
 							this != scope:nomad_capital_ruler.capital_county
 							OR = {
 								any_neighboring_county = {
-									holder.top_liege != scope:nomad_capital_ruler
+									holder.top_liege != scope:nomad_capital_ruler.top_liege
+								}
+								is_coastal_county = yes
+							}
+							NOT = {
+								any_neighboring_county = {
+									this = scope:nomad_capital_ruler.capital_county
+								}
+							}
+						}
+					}
+					alternative_limit = {
+						primary_title.tier = tier_county
+						domain_size > domain_limit
+						this = top_liege
+						any_held_title = {
+							tier = tier_county
+							is_landless_type_title = no
+							this != scope:nomad_capital_ruler.capital_county
+							OR = {
+								any_neighboring_county = {
+									holder.top_liege != scope:nomad_capital_ruler.top_liege
 								}
 								is_coastal_county = yes
 							}
 						}
 					}
 					random_held_title = {
-						title_tier = county
 						limit = {
-							is_landless_type_title = no
-							this != scope:nomad_capital_ruler.capital_county
-							OR = {
-								any_neighboring_county = {
-									holder.top_liege != scope:nomad_capital_ruler
-								}
-								is_coastal_county = yes
-							}
-							NOT = {
-								any_neighboring_county = {
-									holder.top_liege = scope:nomad_capital_ruler
-								}
-							}
-						}
-						alternative_limit = {
+							tier = tier_county
 							is_landless_type_title = no
 							this != scope:nomad_capital_ruler.capital_county
 							OR = {
@@ -425,14 +431,9 @@ mpo_the_great_steppe_yearly_pulse_random = {
 							scope:new_herder = { destroy_title = prev }
 						}
 					}
-					if = {
-						limit = {
-							scope:nomad_capital_ruler = { can_have_tributaries_trigger = yes }
-						}
-						start_tributary_interaction_effect = {
-							TRIBUTARY = scope:new_herder
-							SUZERAIN = scope:nomad_capital_ruler
-						}
+					start_tributary_interaction_effect = {
+						TRIBUTARY = scope:new_herder
+						SUZERAIN = scope:nomad_capital_ruler
 					}
 					scope:nomad_capital_ruler = {
 						add_prestige = minor_prestige_loss
@@ -481,120 +482,41 @@ mpo_the_great_steppe_yearly_pulse_random = {
 				# Start Overrun Kingdom Wars
 				if = {
 					limit = {
-						exists = scope:nomad_capital_ruler
-						mpo_nomad_invasion_war_ai_trigger = { NOMAD = scope:nomad_capital_ruler }
-					}
-					ai_start_best_war = {
-						cb = {
-							mpo_nomad_invasion_cb
+						NOT = {
+							has_realm_law = uncrowned
 						}
-						is_valid = {
-							scope:target_character = {
-								in_diplomatic_range = root
-								current_military_strength < root.eighty_percent_of_current_military_strength
-								OR = {
-									gold < root.fifty_percent_of_current_gold
-									current_military_strength <= root.fifty_percent_of_current_military_strength
-									any_character_war = {
-										OR = {
-											is_attacker = scope:target_character
-											attacker_war_score < 0
-										}
-										OR = {
-											is_defender = scope:target_character
-											defender_war_score < 0
-										}
-										#Not too close to being finished
-										attacker_war_score <= 80
-										defender_war_score <= 80
-										NOR = {
-											using_cb = mpo_nomad_duchy_invasion_cb
-											using_cb = mpo_nomad_invasion_cb
-										}
-									}
-									any_character_war = {
-										count >= 3
-										#Not too close to being finished
-										attacker_war_score <= 80
-										defender_war_score <= 80
-										NOR = {
-											using_cb = mpo_nomad_duchy_invasion_cb
-											using_cb = mpo_nomad_invasion_cb
-										}
-									}
-								}
-								any_sub_realm_county = {
-									title_province = {
-										squared_distance = {
-											target = root.capital_province
-											value <= squared_distance_almost_massive
-										}
+						OR = {
+							# Havsaran zud? Leave the steppe!
+							capital_county ?= {
+								any_county_situation = {
+									any_situation_sub_region = {
+										sub_region_current_phase = situation_steppe_havsarsan_zud_season
+										situation_sub_region_has_county = root.capital_county
 									}
 								}
 							}
+							AND = {
+								is_landed = no
+								domicile.herd >= 10000
+							}
 						}
-					}
-				}
-				#Start Overrun Duchy Wars
-				else_if = {
-					limit = {
-						exists = scope:nomad_capital_ruler
-						mpo_nomad_duchy_invasion_war_ai_trigger = { NOMAD = scope:nomad_capital_ruler }
 					}
 					random = {
 						chance = 50
-						add_character_flag = nomad_duchy_invasion_all_target_override
 						ai_start_best_war = {
 							cb = {
-								mpo_nomad_duchy_invasion_cb
+								mpo_nomad_invasion_cb
 							}
 							is_valid = {
 								scope:target_character = {
-									in_diplomatic_range = root
-									current_military_strength < root.seventy_percent_of_current_military_strength
+									current_military_strength < scope:nomad_capital_ruler.current_military_strength
 									OR = {
-										gold <= root.fifty_percent_of_current_gold
-										current_military_strength <= root.forty_percent_of_current_military_strength
-										any_character_war = {
-											OR = {
-												is_attacker = scope:target_character
-												attacker_war_score < 0
-											}
-											OR = {
-												is_defender = scope:target_character
-												defender_war_score < 0
-											}
-											#Not too close to being finished
-											attacker_war_score <= 80
-											defender_war_score <= 80
-											NOR = {
-												using_cb = mpo_nomad_duchy_invasion_cb
-												using_cb = mpo_nomad_invasion_cb
-											}
-										}
-										any_character_war = {
-											count >= 3
-											#Not too close to being finished
-											attacker_war_score <= 80
-											defender_war_score <= 80
-											NOR = {
-												using_cb = mpo_nomad_duchy_invasion_cb
-												using_cb = mpo_nomad_invasion_cb
-											}
-										}
-									}
-									any_sub_realm_county = {
-										title_province = {
-											squared_distance = {
-												target = root.capital_province
-												value <= squared_distance_huge
-											}
-										}
+										gold < scope:nomad_capital_ruler.gold
+										current_military_strength <= scope:nomad_capital_ruler.fifty_percent_of_current_military_strength
 									}
 								}
 							}
 						}
-						remove_character_flag = nomad_duchy_invasion_all_target_override
 					}
 				}
 				# Big nomads should expand a lot
@@ -624,10 +546,10 @@ mpo_the_great_steppe_yearly_pulse_random = {
 							}
 							is_valid = {
 								scope:target_character = {
-									current_military_strength < root.current_military_strength
+									current_military_strength < scope:nomad_capital_ruler.current_military_strength
 									OR = {
-										gold < root.gold
-										current_military_strength <= root.fifty_percent_of_current_military_strength
+										gold < scope:nomad_capital_ruler.gold
+										current_military_strength <= scope:nomad_capital_ruler.fifty_percent_of_current_military_strength
 									}
 								}
 							}

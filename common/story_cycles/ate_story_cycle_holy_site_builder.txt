@@ -1,0 +1,142 @@
+﻿# story_holy_site_builder = {
+
+# 	on_setup = {
+# 		story_owner = {
+# 			save_scope_as = holy_site_builder
+# 		}
+# 		if = {
+# 			limit = {
+# 				story_owner = {
+# 					is_independent_ruler = yes
+# 				}
+# 			}
+# 			set_variable = {
+# 				name = independent_ruler
+# 				value = scope:story.story_owner
+# 			}
+# 		}
+# 		else = {
+# 			set_variable = {
+# 				name = vassal_ruler
+# 				value = scope:story.story_owner
+# 			}
+# 		}
+# 	}
+
+# 	on_end = {
+# 		debug_log = "Holy site building story ended"
+# 		debug_log_date = yes
+# 	}
+
+# 	on_owner_death = {
+# 		if = {
+# 			limit = {
+# 				exists = story_owner.player_heir
+# 			}
+# 			story_owner = {
+# 				player_heir = {
+# 					save_scope_as = new_story_owner
+# 				}
+# 			}
+# 			scope:story = {
+# 				make_story_owner = scope:new_story_owner
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				story_owner = {
+# 					has_variable = independent_ruler
+# 					has_variable = chosen_holy_site_var
+# 				}
+# 			}
+# 			scope:story = {
+# 				make_story_owner = scope:story.story_owner.var:chosen_holy_site_var.top_liege
+# 			}
+# 		}
+# 		# else_if = {
+# 		# 	limit = {
+# 		# 		story_owner = {
+# 		# 			has_variable = independent_ruler
+# 		# 			has_variable = chosen_demo_site_var
+# 		# 		}
+# 		# 	}
+# 		# 	scope:story = {
+# 		# 		make_story_owner = scope:story.story_owner.var:chosen_demo_site_var.top_liege
+# 		# 	}
+# 		# }
+# 		else_if = {
+# 			limit = {
+# 				story_owner = {
+# 					has_variable = vassal_ruler
+# 					has_variable = chosen_holy_site_var
+# 				}
+# 			}
+# 			scope:story = {
+# 				make_story_owner = scope:story.story_owner.var:chosen_holy_site_var.holder
+# 			}
+# 		}
+# 		# else_if = {
+# 		# 	limit = {
+# 		# 		story_owner = {
+# 		# 			has_variable = vassal_ruler
+# 		# 			has_variable = chosen_demo_site_var
+# 		# 		}
+# 		# 	}
+# 		# 	scope:story = {
+# 		# 		make_story_owner = scope:story.story_owner.var:chosen_demo_site_var.holder
+# 		# 	}
+# 		# }
+# 		story_owner = {
+# 			if = {
+# 				limit = {
+# 					is_independent_ruler = yes
+# 				}
+# 				set_variable = {
+# 					name = independent_ruler
+# 					value = yes
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					is_independent_ruler = no
+# 				}
+# 				set_variable = {
+# 					name = vassal_ruler
+# 					value = yes
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	# effect_group = {
+# 	# 	triggered_effect = {
+# 	# 		trigger = {
+# 	# 			OR = {
+# 	# 				exists = var:chosen_holy_site_var
+# 	# 				exists = var:chosen_demo_site_var
+# 	# 			}
+# 	# 			OR = {
+# 	# 				var:chosen_holy_site_var ?= {
+# 	# 					county = {
+# 	# 						NOT = {
+# 	# 							is_constructing_holy_building = yes
+# 	# 						}
+# 	# 					}
+# 	# 				}
+# 	# 				var:chosen_demo_site_var ?= {
+# 	# 					county = {
+# 	# 						NOT = {
+# 	# 							is_constructing_holy_building = yes
+# 	# 						}
+# 	# 					}
+# 	# 				}
+# 	# 			}
+# 	# 		}
+# 	# 		effect = { 
+# 	# 			story_owner = {
+# 	# 				trigger_event = holy_site.5
+# 	# 			}
+# 	# 		}
+# 	# 	}
+# 	# }
+# }

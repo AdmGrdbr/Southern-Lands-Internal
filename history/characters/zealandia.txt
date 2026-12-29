@@ -7,7 +7,7 @@
 auckland_00 = {
     name = "Josiah"
     dynasty = fidde
-    rite = zealandic_governance
+    religion = zealandic_governance
     culture = jaffa
 	dna = dna_josiah_fidde
 
@@ -32,7 +32,7 @@ auckland_00 = {
 auckland_01 = {
 	name = "Hosannah"
 	dynasty = fidde
-	rite = zealandic_governance
+	religion = zealandic_governance
 	culture = jaffa
 	female = yes
 	
@@ -44,7 +44,7 @@ auckland_01 = {
 auckland_02 = {
 	name = "Gideon"
 	dynasty = fidde
-	rite = zealandic_governance
+	religion = zealandic_governance
 	culture = jaffa
 	
 	mother = auckland_03 
@@ -55,7 +55,7 @@ auckland_02 = {
 auckland_03 = {
 	name = "Lotan"
 	dynasty = fidde
-	rite = zealandic_governance
+	religion = zealandic_governance
 	culture = jaffa
 	female = yes
 	
@@ -66,7 +66,7 @@ auckland_03 = {
 }
 franklin_ward_00 = {
 	name = "Edward"
-	rite = english_church
+	religion = english_church
 	culture = jaffa
 	
 	2629.7.7 = { birth = yes }
@@ -74,21 +74,21 @@ franklin_ward_00 = {
 rodney_ward_00 = {
 	name = "George"
 	#dynasty = brydges
-	rite = english_church
+	religion = english_church
 	culture = jaffa
 	
 	2400.1.1 = { birth = yes }
 }
 pukekohe_00 = {
 	name = "Henry"
-	rite = zealandic_governance
+	religion = zealandic_governance
 	culture = jaffa
 	
 	2650.2.6 = { birth = yes }
 }
 waiuku_00 = {
 	name = "Hector"
-	rite = zealandic_governance
+	religion = zealandic_governance
 	culture = jaffa
 	
 	2641.3.19 = { birth = yes }
@@ -100,28 +100,28 @@ waiuku_00 = {
 
 opotiki_00 = {
 	name = "Tama"
-	rite = ringatu
+	religion = ringatu
 	culture = te_arawa
 	
 	2633.7.28 = { birth = yes } 
 }
 whakatane_00 = {
 	name = "Nikora"
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = te_arawa
 	
 	2645.11.6 = { birth = yes }
 }
 rotorua_00 = {
 	name = "Petera"
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = te_arawa
 	
 	2629.3.6 = { birth = yes }
 }
 matamata_piako_00 = {
 	name = "Kaitoa"
-	rite = patupaiarehe
+	religion = patupaiarehe
 	culture = te_arawa
 	
 	2639.9.3 = { birth = yes }
@@ -129,7 +129,7 @@ matamata_piako_00 = {
 
 tauranga_00 = {
 	name = "Hōri Tūpaea"
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = te_arawa
 
 	2640.1.1 = { birth = yes }
@@ -137,7 +137,7 @@ tauranga_00 = {
 
 te_urewa_00 = {
 	name = "Makurata"
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = te_arawa
 	female = yes 
 	
@@ -152,7 +152,7 @@ te_urewa_00 = {
 canterbury_00 = {
     name = "Sigmund"
     dynasty = rumble
-    rite = english_church
+    religion = english_church
     culture = cantabrian
 	dna = dna_sigmund_rumble
 	
@@ -178,7 +178,7 @@ canterbury_00 = {
 canterbury_01 = {
 	name = "Heimir"
 	dynasty = rumble
-	rite = english_church
+	religion = english_church
 	culture = cantabrian
 	
 	# Personality
@@ -205,7 +205,7 @@ canterbury_01 = {
 canterbury_02 = {
 	name = "Alvis"
 	dynasty = rumble
-	rite = english_church
+	religion = english_church
 	culture = cantabrian
 	
 	# Personality
@@ -229,7 +229,7 @@ canterbury_02 = {
 
 kaikoura_00 = {
 	name = "Māui"
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = ngai_tahu
 	
 	2625.5.26 = { birth = yes }
@@ -239,7 +239,7 @@ hurunui_00 = {
 	name = "Amuri"
 	female = yes
 	dynasty = cheviot
-	rite = english_church
+	religion = english_church
 	culture = cantabrian
 	
 	2640.1.1 = { birth = yes } #TODORANDOM
@@ -248,7 +248,7 @@ hurunui_00 = {
 selwyn_00 = {
 	name = "George"
 	dynasty = norwester
-	rite = english_church
+	religion = english_church
 	culture = cantabrian
 	
 	2640.1.1 = { birth = yes } #TODORANDOM
@@ -257,7 +257,7 @@ selwyn_00 = {
 ashburton_00 = {
 	name = "Bingham"
 	dynasty = ashvegas
-	rite = english_church
+	religion = english_church
 	culture = cantabrian
 	
 	2640.1.1 = { birth = yes } #TODORANDOM
@@ -267,7 +267,7 @@ timaru_00 = {
 	name = "Caroline"
 	female = yes
 	dynasty = wellerman
-	rite = english_church
+	religion = english_church
 	culture = cantabrian
 	
 	2640.1.1 = { birth = yes } #TODORANDOM
@@ -276,7 +276,7 @@ timaru_00 = {
 waimate_00 = {
 	name = "Bennett"
 	dynasty = wallaby
-	rite = english_church
+	religion = english_church
 	culture = cantabrian
 	
 	2640.1.1 = { birth = yes } #TODORANDOM	
@@ -285,7 +285,7 @@ waimate_00 = {
 mackenzie_00 = {
 	name = "James"
 	dynasty = wilderman
-	rite = english_church
+	religion = english_church
 	culture = cantabrian
 	
 	2640.1.1 = { birth = yes } #TODORANDOM	
@@ -294,7 +294,7 @@ mackenzie_00 = {
 waitaki_00 = {
 	name = "Angus"
 	dynasty = molesworth
-	rite = english_church
+	religion = english_church
 	culture = cantabrian
 	
 	2640.1.1 = { birth = yes } #TODORANDOM	
@@ -303,7 +303,7 @@ waitaki_00 = {
 waimakariri_00 = {
 	name = "Alpin"
 	dynasty = eyre
-	rite = english_church
+	religion = english_church
 	culture = cantabrian
 	
 	2640.1.1 = { birth = yes } #TODORANDOM
@@ -319,7 +319,7 @@ gisbourne_00 = {
     name = "Kauri"
 	dna = dna_kauri_pewhairangi
     dynasty = pewhairangi
-    rite = ratana
+    religion = ratana
     culture = takitimu
 	
 	# Personality
@@ -340,7 +340,7 @@ gisbourne_00 = {
 gisbourne_01 = {
 	name = "Māia"
 	dynasty = pewhairangi
-	rite = ringatu
+	religion = ringatu
 	culture = takitimu
 	
 	# Personality
@@ -370,7 +370,7 @@ gisbourne_01 = {
 gisbourne_02 = {
 	name = "Maanaki"
 	dynasty = pewhairangi
-	rite = ratana
+	religion = ratana
 	culture = takitimu
 	
 	# Personality
@@ -402,7 +402,7 @@ gisbourne_02 = {
 
 hastings_00 = {
 	name = "Joseph"
-	rite = meriner
+	religion = meriner
 	culture = hawkish
 	
 	2625.5.26 = { birth = yes }
@@ -412,7 +412,7 @@ taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitan
     name = "Kahurangi"
 	dna = dna_kahurangi_taua
     dynasty = taua
-    rite = te_ao_maori
+    religion = te_ao_maori
     culture = takitimu
 	
 	# Personality
@@ -431,42 +431,42 @@ taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitan
 }
 ruataniwha_00 = {
     name = "Lusing"
-    rite = english_church
+    religion = english_church
     culture = takitimu
 
     2635.8.22 = { birth = yes }
 }
 ruahine_00 = {
     name = "Babat"
-    rite = te_ao_maori
+    religion = te_ao_maori
     culture = takitimu
 
     2636.11.7 = { birth = yes }
 }
 poukawa_00 = {
 	name = "John"
-	rite = english_church
+	religion = english_church
 	culture = hawkish
 	
 	2635.10.8 = { birth = yes }
 }
 tutira_00 = {
 	name = "Hugh"
-	rite = english_church
+	religion = english_church
 	culture = hawkish
 	
 	2649.6.10 = { birth = yes }
 }
 kaweka_00 = {
 	name = "Richard"
-	rite = english_church
+	religion = english_church
 	culture = hawkish
 	
 	2637.5.19 = { birth = yes }
 }
 maraekakaho_00 = {
 	name = "Ninian"
-	rite = english_church
+	religion = english_church
 	culture = hawkish
 	
 	2639.12.25 = { birth = yes }
@@ -479,7 +479,7 @@ maraekakaho_00 = {
 ruapehu_00 = {
 	name = "Victoria"
 	dynasty = pratt
-	rite = ratana
+	religion = ratana
 	culture = nakian
 	dna = dna_victoria_pratt
 	female = yes
@@ -500,70 +500,70 @@ ruapehu_00 = {
 
 tararua_00 = {
 	name = "Gintaelangi"
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = takitimu
 	
 	2634.3.13 = { birth = yes }
 }
 horowhenua_00 = {
 	name = "Brian"
-	rite = english_church
+	religion = english_church
 	culture = wellingtonian
 	
 	2633.7.25 = { birth = yes }
 }
 manawatu_00 = {
 	name = "John"
-	rite = english_church
+	religion = english_church
 	culture = wellingtonian
 	
 	2649.1.20 = { birth = yes }
 }
 kere_kere_00 = {
 	name = "Sweeny"
-	rite = english_church
+	religion = english_church
 	culture = wellingtonian
 	
 	2638.8.20 = { birth = yes }
 }
 miranui_00 = {
 	name = "Laurence"
-	rite = english_church
+	religion = english_church
 	culture = wellingtonian
 	
 	2634.8.8 = { birth = yes }
 }
 feilding_00 = {
 	name = "Ewan"
-	rite = english_church
+	religion = english_church
 	culture = wellingtonian
 	
 	2646.1.6 = { birth = yes }
 }
 upper_manawatu_00 = {
 	name = "Thomas"
-	rite = english_church
+	religion = english_church
 	culture = wellingtonian
 	
 	2639.3.29 = { birth = yes }
 }
 upper_hutt_00 = {
 	name = "Malmure"
-	rite = carillon_bells
+	religion = carillon_bells
 	culture = wellingtonian
 	
 	2650.4.13 = { birth = yes }
 }
 ngamatea_00 = {
  	name = "Torquil"
-	rite = english_church
+	religion = english_church
 	culture = hawkish
 	
 	2637.8.26 = { birth = yes }
 }
 whanganui_00 = {
 	name = "Bodhi"
-	rite = ringoffire
+	religion = ringoffire
 	culture = nakian
 	
 	2644.8.17 = { birth = yes }
@@ -572,7 +572,7 @@ whanganui_00 = {
 dannevirke_00 = {
     name = "Ditlev"
     #dynasty = monrad
-    rite = patupaiarehe
+    religion = patupaiarehe
     culture = skandi
     female = no
     2650.1.1 = { birth = yes }
@@ -586,7 +586,7 @@ dannevirke_00 = {
 nelson_00 = {
     name = "Marjorie"
     #dynasty = stirrest
-    rite = isolated_rite
+    religion = isolated_rite
     culture = tasmannic
     female = yes
 
@@ -596,7 +596,7 @@ nelson_00 = {
 tasman_00 = {
 	name = "Cain"
     #dynasty = rutheford
-    rite = isolated_rite
+    religion = isolated_rite
     culture = tasmannic
 
     2650.1.1 = { birth = yes }
@@ -605,7 +605,7 @@ tasman_00 = {
 marlborough_00 = {
 	name = "Churchill"
 	#dynasty = beaverton
-	rite = isolated_rite
+	religion = isolated_rite
     culture = tasmannic
 
     2650.1.1 = { birth = yes }
@@ -619,7 +619,7 @@ marlborough_00 = {
 whangarei_00 = {
 	name = "Huritata"
 	dynasty = mahuta
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = ngapuhi
 	dna = dna_huriata_mahuta
 	
@@ -643,7 +643,7 @@ whangarei_00 = {
 whangarei_01 = {
 	name = "Ngahuia"
 	dynasty = whaea
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = ngapuhi
 	female = yes
 	
@@ -661,7 +661,7 @@ whangarei_01 = {
 whangarei_02 = {
 	name = "Anahera"
 	dynasty = whaea
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = ngapuhi
 	female = yes
 	
@@ -679,7 +679,7 @@ whangarei_02 = {
 whangarei_03 = {
 	name = "Whetu"
 	dynasty = whaea
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = ngapuhi
 	female = yes
 	
@@ -689,14 +689,14 @@ whangarei_03 = {
 
 far_north_00 = {
 	name = "Ata"
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = ngapuhi
 	
 	2647.4.10 = { birth = yes }
 }
 kaipara_00 = {
 	name = "Timoti"
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = ngapuhi
 	
 	2635.8.18 = { birth = yes }
@@ -708,28 +708,28 @@ kaipara_00 = {
 
 clutha_00 = {
 	name = "Jesse"
-	rite = presbyterian
+	religion = presbyterian
 	culture = scorse
 	
 	2648.9.12 = { birth = yes }
 }
 dunedin_00 = {
 	name = "Brent"
-	rite = presbyterian
+	religion = presbyterian
 	culture = scorse
 	
 	2649.6.29 = { birth = yes }
 }
 cromwell_00 = {
 	name = "Lindsay"
-	rite = southman
+	religion = southman
 	culture = scorse
 	
 	2637.3.6 = { birth = yes }
 }
 queenstown_lakes_00 = {
 	name = "Victoria"
-	rite = southman
+	religion = southman
 	culture = scorse
 	female = yes
 	
@@ -738,7 +738,7 @@ queenstown_lakes_00 = {
 
 central_otago_00 = {
 	name = "Theoden"
-	rite = southman
+	religion = southman
 	culture = scorse
 	
 	2640.1.1 = { birth = yes }
@@ -752,7 +752,7 @@ central_otago_00 = {
 invercargill_00 = {
 	name = "Brenda"
 	dynasty = wilburn
-	rite = presbyterian
+	religion = presbyterian
 	culture = scorse
 	dna = dna_brenda_wilburn
 	female = yes
@@ -778,7 +778,7 @@ invercargill_00 = {
 invercargill_01 = {
 	name = "Brendan"
 	dynasty = wilburn
-	rite = presbyterian
+	religion = presbyterian
 	culture = scorse
 	
 	trait = craven
@@ -799,7 +799,7 @@ invercargill_01 = {
 invercargill_02 = {
 	name = "James"
 	dynasty = seawolf
-	rite = presbyterian
+	religion = presbyterian
 	culture = scorse
 	
 	mother = invercargill_03
@@ -809,7 +809,7 @@ invercargill_02 = {
 invercargill_03 = {
 	name = "Adela"
 	dynasty = seawolf
-	rite = presbyterian
+	religion = presbyterian
 	culture = scorse
 	female = yes
 	
@@ -818,7 +818,7 @@ invercargill_03 = {
 # Rakiura past rulers
 rakiura_00 = {
 	name = "William"
-	rite = presbyterian
+	religion = presbyterian
 	culture = scorse
 	
 	trait = wrathful
@@ -833,7 +833,7 @@ rakiura_00 = {
 }
 gore_00 = {
 	name = "Al"
-	rite = presbyterian
+	religion = presbyterian
 	culture = scorse
 	
 	2648.2.8 = { birth = yes }
@@ -844,7 +844,7 @@ gore_00 = {
 taranaki_00 = {
     name = "Richard"
     #dynasty = stirrest
-    rite = ringoffire
+    religion = ringoffire
     culture = nakian
 
     2650.1.1 = { birth = yes }
@@ -853,7 +853,7 @@ taranaki_00 = {
 south_taranaki_00 = {
     name = "Gildroy"
     dynasty = grant
-    rite = ringoffire
+    religion = ringoffire
     culture = nakian
 
     2650.1.1 = { birth = yes }
@@ -865,70 +865,70 @@ south_taranaki_00 = {
 
 taharua_valley_00 = {
  	name = "Arthur"
-	rite = english_church
+	religion = english_church
 	culture = hawkish
 	
 	2634.5.24 = { birth = yes }
 }
 hunua_00 = {
 	name = "Gilbert"
-	rite = zealandic_governance
+	religion = zealandic_governance
 	culture = jaffa
 	
 	2630.2.17 = { birth = yes }
 }
 mangatangi_00 = {
 	name = "Malsnectan"
-	rite = isolated_rite
+	religion = catholic
 	culture = jaffa
 	
 	2631.10.13 = { birth = yes }
 }
 te_kauwhata_00 = {
 	name = "Gilpatrick"
-	rite = isolated_rite
+	religion = catholic
 	culture = jaffa
 	
 	2629.11.12 = { birth = yes }
 }
 port_waikato_00 = {
 	name = "Macbeth"
-	rite = anglo_catholic_rite
+	religion = episcopalian
 	culture = jaffa
 	
 	2647.10.28 = { birth = yes }
 }
 taupo_00 = {
 	name = "Aroha"
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = tainui
 	
 	2639.5.4 = { birth = yes }
 }
 thames_valley_00 = {
 	name = "Archer"
-	rite = patupaiarehe
+	religion = patupaiarehe
 	culture = jaffa
 	
 	2634.7.17 = { birth = yes }
 }
 thames_coromandel_00 = {
 	name = "Bilbo"
-	rite = patupaiarehe
+	religion = patupaiarehe
 	culture = jaffa
 	
 	2641.8.18 = { birth = yes }
 }
 otorohanga_00 = {
 	name = "Maia"
-	rite = te_ao_maori
+	religion = te_ao_maori
 	culture = tainui
 	
 	2635.10.7 = { birth = yes }
 }
 waikato_00 = {
 	name = "Anaru"
-	rite = patupaiarehe
+	religion = patupaiarehe
 	culture = tainui
 	
 	2638.8.30 = { birth = yes }
@@ -937,7 +937,7 @@ waikato_00 = {
 waitomo_00 = {
 	name = "Kiniwē"
 	#dynasty = Ngāti Raukawa?
-	rite = patupaiarehe
+	religion = patupaiarehe
 	culture = tainui
 
 	2640.1.1 = { birth = yes }
@@ -952,7 +952,7 @@ wellington_00 = {
     name = "Gloria"
 	dna = dna_gloria_braddock
     dynasty = braddock
-    rite = carillon_bells
+    religion = carillon_bells
     culture = wellingtonian
 	female = yes
 	
@@ -975,7 +975,7 @@ wellington_00 = {
 wellington_01 = {
 	name = "Hector"
 	dynasty = braddock
-	rite = carillon_bells
+	religion = carillon_bells
 	culture = wellingtonian
 	
 	2595.4.24 = { birth = yes }
@@ -984,7 +984,7 @@ wellington_01 = {
 wellington_02 = {
 	name = "Arthur"
 	dynasty = braddock
-	rite = carillon_bells
+	religion = carillon_bells
 	culture = wellingtonian
 	
 	2631.3.3 = { birth = yes}
@@ -995,7 +995,7 @@ wellington_02 = {
 
 wairarapa_00 = {
 	name = "Alan"
-	rite = carillon_bells
+	religion = carillon_bells
 	culture = wellingtonian
 	
 	2647.1.25 = { birth = yes }
@@ -1004,7 +1004,7 @@ wairarapa_00 = {
 chatham_00 = {
     name = "Tame"
     dynasty = Horomona_Rehe
-    rite = te_ture_a_nunuku
+    religion = te_ture_a_nunuku
     culture = moriori
 
     2650.1.1 = { birth = yes }
@@ -1017,7 +1017,7 @@ chatham_00 = {
 grey_00 = {
 	name = "Ashley"
 	dynasty = nz_gray
-	rite = antipodal
+	religion = antipodal
 	culture = tasmannic
 	female = yes
 	
@@ -1026,14 +1026,14 @@ grey_00 = {
 northwestland_00 = {
 	name = "Preston"
 	dynasty = nz_northwest
-	rite = antipodal
+	religion = antipodal
 	culture = tasmannic
 	
 	2625.6.18 = { birth = yes }
 }
 buller_00 = {
 	name = "Lachlan"
-	rite = isolated_rite
+	religion = isolated_rite
 	culture = tasmannic
 	
 	2634.10.14 = { birth = yes }
@@ -1048,7 +1048,7 @@ buller_00 = {
 ratana_00 = {
  name = "Tahupotiki Wiremu"
  dynasty = dynn_ratana
- rite = ratana
+ religion = ratana
  culture = tainui	# AUS TODO replace tainui in every one of these entries if/when we change maori cultures to whatever the whanganuian is
  
  1873.1.25 = { birth = yes }
@@ -1058,7 +1058,7 @@ ratana_00 = {
 ratana_01 = {
 	name = "Haami Tokouru"
 	dynasty = dynn_ratana
-	rite = ratana
+	religion = ratana
 	culture = tainui
 	
 	father = ratana_00
@@ -1069,7 +1069,7 @@ ratana_01 = {
 ratana_02 = {
 	name = "Matiu"
 	dynasty = dynn_ratana
-	rite = ratana
+	religion = ratana
 	culture = tainui
 	
 	father = ratana_00
@@ -1080,7 +1080,7 @@ ratana_02 = {
 ratana_03 = {
 	name = "Puhi o Aotea"
 	dynasty = ratahi
-	rite = ratana
+	religion = ratana
 	culture = tainui
 	female = yes
 	
@@ -1090,7 +1090,7 @@ ratana_03 = {
 ratana_04 = {
 	name = "Maata"
 	dynasty = hura
-	rite = ratana
+	religion = ratana
 	culture = tainui
 	female = yes
 	
@@ -1114,7 +1114,7 @@ ratana_05 = {
 ratana_06 = {
 	name = "Rehimana Harerangi"
 	dynasty = meihana
-	rite = ratana
+	religion = ratana
 	culture = tainui
 	
 	1934.5.31 = { birth = yes }
@@ -1123,7 +1123,7 @@ ratana_06 = {
 ratana_07 = {
 	name = "Andre"
 	dynasty = meihana
-	rite = ratana
+	religion = ratana
 	culture = tainui
 	
 	father = ratana_06
@@ -1134,7 +1134,7 @@ ratana_07 = {
 ratana_08 = {
 	name = "Huia"
 	dynasty = kawiti
-	rite = ratana
+	religion = ratana
 	culture = tainui
 	
 	2594.7.21 = { birth = yes }
@@ -1143,7 +1143,7 @@ ratana_08 = {
 ratana_09 = {
 	name = "Ngaire Huia"
 	dynasty = kawiti
-	rite = ratana
+	religion = ratana
 	culture = tainui
 	female = yes
 	
@@ -1155,7 +1155,7 @@ ratana_09 = {
 ringatu_00 = {
 	name = "Te Kooti Arikirangi"
 	dynasty = te_turuki
-	rite = ringatu
+	religion = ringatu
 	culture = tainui
 	
 	1814.1.1 = { birth = yes }
@@ -1163,7 +1163,7 @@ ringatu_00 = {
 }
 ringatu_01 = {
 	name = "Ahikā"
-	rite = ringatu
+	religion = ringatu
 	culture = tainui
 	
 	2626.5.15 = { birth = yes  }
@@ -1171,7 +1171,7 @@ ringatu_01 = {
 # Fianz leader
 fianz_00 = {
 	name = "Abdallah"
-	rite = fianziyya
+	religion = fianziyya
 	culture = jaffa
 	
 	2622.8.22 = { birth = yes }
@@ -1181,7 +1181,7 @@ fianz_00 = {
 wellerman_0 = {
 	name = "Billy"
 	dynasty = wellerman
-	rite = tongue_law
+	religion = tongue_law
 	culture = scorse
 	
 	# trait = ambitious

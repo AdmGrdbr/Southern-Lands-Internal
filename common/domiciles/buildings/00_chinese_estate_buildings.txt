@@ -130,7 +130,7 @@
 @east_asian_manor_domicile_build_gold_cost = -0.05
 @east_asian_manor_holding_build_gold_cost_minor = -0.03
 @east_asian_manor_holding_build_gold_cost = -0.05
-@east_asian_manor_rite_creation_piety_cost_mult = -0.05
+@east_asian_manor_faith_creation_piety_cost_mult = -0.05
 @east_asian_manor_character_travel_safety = 2
 
 ### NOTE: If updating, adding, or changing buildings, ensure the following effects are updated too:
@@ -2343,7 +2343,7 @@ east_asian_estate_living_quarters_01 = {
 			if = {
 				limit = { has_character_modifier = raid_insight_living_quarters }
 				multiply = 0.75
-				desc = raid_insight_living_quarters
+				desc = raid_insight_quarters
 			}
 		}
 	}
@@ -2380,7 +2380,7 @@ east_asian_estate_living_quarters_02 = {
 			if = {
 				limit = { has_character_modifier = raid_insight_living_quarters }
 				multiply = 0.75
-				desc = raid_insight_living_quarters
+				desc = raid_insight_quarters
 			}
 		}
 	}
@@ -2423,7 +2423,7 @@ east_asian_estate_living_quarters_03 = {
 			if = {
 				limit = { has_character_modifier = raid_insight_living_quarters }
 				multiply = 0.75
-				desc = raid_insight_living_quarters
+				desc = raid_insight_quarters
 			}
 		}
 	}
@@ -2465,7 +2465,7 @@ east_asian_estate_living_quarters_04 = {
 			if = {
 				limit = { has_character_modifier = raid_insight_living_quarters }
 				multiply = 0.75
-				desc = raid_insight_living_quarters
+				desc = raid_insight_quarters
 			}
 		}
 	}
@@ -3555,7 +3555,7 @@ east_asian_estate_wine_cellar_01 = {
 			limit = {
 				scope:owner.culture ?= {
 					OR = {
-						has_cultural_pillar = heritage_southron
+						#has_cultural_pillar = heritage_byzantine
 						has_cultural_tradition = tradition_culinary_art
 					}
 				}
@@ -3597,7 +3597,7 @@ east_asian_estate_wine_cellar_02 = {
 			limit = {
 				scope:owner.culture ?= {
 					OR = {
-						has_cultural_pillar = heritage_southron
+						#has_cultural_pillar = heritage_byzantine
 						has_cultural_tradition = tradition_culinary_art
 					}
 				}
@@ -3639,7 +3639,7 @@ east_asian_estate_wine_cellar_03 = {
 			limit = {
 				scope:owner.culture ?= {
 					OR = {
-						has_cultural_pillar = heritage_southron
+						#has_cultural_pillar = heritage_byzantine
 						has_cultural_tradition = tradition_culinary_art
 					}
 				}
@@ -4045,7 +4045,6 @@ east_asian_estate_reception_hall_01 = {
 	parameters = {
 		legitimacy_counter = yes
 		reception_hall_legitimacy_loss_01 = yes
-		estate_increase_house_member_investment_cap_1 = yes
 	}
 
 	ai_value = {
@@ -4086,7 +4085,7 @@ east_asian_estate_reception_hall_02 = {
 	parameters = {
 		legitimacy_counter = yes
 		reception_hall_legitimacy_loss_02 = yes
-		estate_increase_house_member_investment_cap_2 = yes
+		estate_increase_house_member_investment_cap_1 = yes
 	}
 
 	ai_value = {
@@ -4128,7 +4127,7 @@ east_asian_estate_reception_hall_03 = {
 	parameters = {
 		legitimacy_counter = yes
 		reception_hall_legitimacy_loss_03 = yes
-		estate_increase_house_member_investment_cap_3 = yes
+		estate_increase_house_member_investment_cap_2 = yes
 	}
 
 	ai_value = {
@@ -4167,7 +4166,7 @@ east_asian_estate_reception_hall_04 = {
 	parameters = {
 		legitimacy_counter = yes
 		reception_hall_legitimacy_loss_04 = yes
-		estate_increase_house_member_investment_cap_4 = yes
+		estate_increase_house_member_investment_cap_3 = yes
 	}
 
 	ai_value = {
@@ -4209,7 +4208,7 @@ east_asian_estate_reception_hall_05 = {
 	parameters = {
 		legitimacy_counter = yes
 		reception_hall_legitimacy_loss_05 = yes
-		estate_increase_house_member_investment_cap_5 = yes
+		estate_increase_house_member_investment_cap_4 = yes
 	}
 
 	ai_value = {
@@ -4231,7 +4230,7 @@ east_asian_estate_cabinet_of_curiosities_01 = {
 	slot_type = internal
 	previous_building = east_asian_estate_main_01
 
-	can_construct = {
+	can_construct_potential = {
 		dynasty ?= { has_dynasty_perk = ep3_administrative_legacy_4 }
 	}
 
@@ -5108,7 +5107,6 @@ east_asian_estate_health_01 = {
 	
 	parameters = {
 		estate_increase_safe_treatment_success_1 = yes
-estate_increase_physician_aptitude_1 = yes
 	}
 	
 	ai_value = {
@@ -5155,7 +5153,7 @@ east_asian_estate_health_02 = {
 	
 	parameters = {
 		estate_increase_safe_treatment_success_1 = yes
-		estate_increase_physician_aptitude_2 = yes
+		estate_increase_physician_aptitude = yes
 	}
 	
 	ai_value = {
@@ -5197,7 +5195,7 @@ east_asian_estate_health_03 = {
 	
 	parameters = {
 		estate_increase_safe_treatment_success_1 = yes
-		estate_increase_physician_aptitude_3 = yes
+		estate_increase_physician_aptitude = yes
 	}
 	
 	ai_value = {
@@ -5239,7 +5237,7 @@ east_asian_estate_health_04 = {
 	
 	parameters = {
 		estate_increase_safe_treatment_success_2 = yes
-		estate_increase_physician_aptitude_4 = yes
+		estate_increase_physician_aptitude_2 = yes
 	}
 	
 	ai_value = {
@@ -5281,7 +5279,7 @@ east_asian_estate_health_05 = {
 	
 	parameters = {
 		estate_increase_safe_treatment_success_2 = yes
-		estate_increase_physician_aptitude_5 = yes
+		estate_increase_physician_aptitude_2 = yes
 	}
 	
 	ai_value = {
@@ -5323,7 +5321,7 @@ east_asian_estate_health_06 = {
 	
 	parameters = {
 		estate_increase_safe_treatment_success_2 = yes
-		estate_increase_physician_aptitude_6 = yes
+		estate_increase_physician_aptitude_3 = yes
 	}
 	
 	ai_value = {
@@ -5348,7 +5346,7 @@ east_asian_estate_silk_01 = {
 	can_construct = {
 		custom_tooltip = {
 			OR = {
-				house ?= { has_house_modifier = ep3_unlocked_silk }
+				house = { has_house_modifier = ep3_unlocked_silk }
 				culture = { has_cultural_parameter = unlocks_silk_buildings_parameter }
 			}
 			text = has_unlocked_estate_silk
@@ -5375,7 +5373,7 @@ east_asian_estate_silk_01 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -5446,7 +5444,7 @@ east_asian_estate_silk_02 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -5518,7 +5516,7 @@ east_asian_estate_silk_03 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -5590,7 +5588,7 @@ east_asian_estate_silk_04 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -5662,7 +5660,7 @@ east_asian_estate_silk_05 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -5734,7 +5732,7 @@ east_asian_estate_silk_06 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -6575,7 +6573,6 @@ east_asian_estate_watchtower_01 = {
 	}
 
 	parameters = {
-estate_increase_bodyguard_aptitude_1 = yes
 		raids_less_likely_to_make_prisoners_1 = yes
 		house_head_can_ask_for_knight = yes
 	}
@@ -6621,7 +6618,7 @@ east_asian_estate_watchtower_02 = {
 
 	parameters = {
 		raids_less_likely_to_make_prisoners_1 = yes
-		estate_increase_bodyguard_aptitude_2 = yes
+		estate_increase_bodyguard_aptitude_1 = yes
 		house_head_can_ask_for_knight = yes
 	}
 	
@@ -6661,7 +6658,7 @@ east_asian_estate_watchtower_03 = {
 	parameters = {
 		raids_less_likely_to_make_prisoners_2 = yes
 		estate_unlock_bolster_security_decision = yes
-		estate_increase_bodyguard_aptitude_3 = yes
+		estate_increase_bodyguard_aptitude_1 = yes
 		house_head_can_ask_for_knight = yes
 		house_head_can_ask_for_maa = yes
 	}
@@ -6713,7 +6710,7 @@ east_asian_estate_watchtower_04 = {
 		raids_less_likely_to_make_prisoners_2 = yes
 		house_head_can_ask_for_maa = yes
 		estate_unlock_bolster_security_decision = yes
-		estate_increase_bodyguard_aptitude_4 = yes
+		estate_increase_bodyguard_aptitude_2 = yes
 		house_head_can_ask_for_knight = yes
 	}
 
@@ -6764,7 +6761,7 @@ east_asian_estate_watchtower_05 = {
 		raids_less_likely_to_make_prisoners_3 = yes
 		house_head_can_ask_for_maa = yes
 		estate_unlock_bolster_security_decision = yes
-		estate_increase_bodyguard_aptitude_5 = yes
+		estate_increase_bodyguard_aptitude_2 = yes
 		house_head_can_ask_for_knight = yes
 	}
 
@@ -6816,7 +6813,7 @@ east_asian_estate_watchtower_06 = {
 		estate_unlock_patrol_decision = yes
 		house_head_can_ask_for_maa = yes
 		estate_unlock_bolster_security_decision = yes
-		estate_increase_bodyguard_aptitude_6 = yes
+		estate_increase_bodyguard_aptitude_2 = yes
 		house_head_can_ask_for_knight = yes
 	}
 
@@ -6874,7 +6871,7 @@ east_asian_estate_garden_01 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -6908,7 +6905,7 @@ east_asian_estate_garden_01 = {
 								has_cultural_tradition = tradition_sacred_groves
 							}
 						}
-						rite ?= { rite_has_tenet = tenet_sanctity_of_nature }
+						faith ?= { has_doctrine = tenet_sanctity_of_nature }
 					}
 				}
 			}
@@ -6955,7 +6952,7 @@ east_asian_estate_garden_02 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -6989,7 +6986,7 @@ east_asian_estate_garden_02 = {
 								has_cultural_tradition = tradition_sacred_groves
 							}
 						}
-						rite ?= { rite_has_tenet = tenet_sanctity_of_nature }
+						faith ?= { has_doctrine = tenet_sanctity_of_nature }
 					}
 				}
 			}
@@ -7040,7 +7037,7 @@ east_asian_estate_garden_03 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -7074,7 +7071,7 @@ east_asian_estate_garden_03 = {
 								has_cultural_tradition = tradition_sacred_groves
 							}
 						}
-						rite ?= { rite_has_tenet = tenet_sanctity_of_nature }
+						faith ?= { has_doctrine = tenet_sanctity_of_nature }
 					}
 				}
 			}
@@ -7123,13 +7120,13 @@ east_asian_estate_garden_leisure_04 = {
 	}
 
 	parameters = {
-		increased_gardener_aptitude_4 = yes
+		increased_gardener_aptitude_3 = yes
 	}
 
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -7163,7 +7160,7 @@ east_asian_estate_garden_leisure_04 = {
 								has_cultural_tradition = tradition_sacred_groves
 							}
 						}
-						rite ?= { rite_has_tenet = tenet_sanctity_of_nature }
+						faith ?= { has_doctrine = tenet_sanctity_of_nature }
 					}
 				}
 			}
@@ -7210,13 +7207,13 @@ east_asian_estate_garden_leisure_05 = {
 	}
 
 	parameters = {
-		increased_gardener_aptitude_5 = yes
+		increased_gardener_aptitude_3 = yes
 	}
 
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -7250,7 +7247,7 @@ east_asian_estate_garden_leisure_05 = {
 								has_cultural_tradition = tradition_sacred_groves
 							}
 						}
-						rite ?= { rite_has_tenet = tenet_sanctity_of_nature }
+						faith ?= { has_doctrine = tenet_sanctity_of_nature }
 					}
 				}
 			}
@@ -7297,13 +7294,13 @@ east_asian_estate_garden_leisure_06 = {
 	}
 
 	parameters = {
-		increased_gardener_aptitude_6 = yes
+		increased_gardener_aptitude_3 = yes
 	}
 
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -7337,7 +7334,7 @@ east_asian_estate_garden_leisure_06 = {
 								has_cultural_tradition = tradition_sacred_groves
 							}
 						}
-						rite ?= { rite_has_tenet = tenet_sanctity_of_nature }
+						faith ?= { has_doctrine = tenet_sanctity_of_nature }
 					}
 				}
 			}
@@ -7387,13 +7384,13 @@ east_asian_estate_garden_fruit_04 = {
 	}
 
 	parameters = {
-		increased_gardener_aptitude_4 = yes
+		increased_gardener_aptitude_3 = yes
 	}
 
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -7427,7 +7424,7 @@ east_asian_estate_garden_fruit_04 = {
 								has_cultural_tradition = tradition_sacred_groves
 							}
 						}
-						rite ?= { rite_has_tenet = tenet_sanctity_of_nature }
+						faith ?= { has_doctrine = tenet_sanctity_of_nature }
 					}
 				}
 			}
@@ -7475,13 +7472,13 @@ east_asian_estate_garden_fruit_05 = {
 	}
 
 	parameters = {
-		increased_gardener_aptitude_5 = yes
+		increased_gardener_aptitude_3 = yes
 	}
 
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -7515,7 +7512,7 @@ east_asian_estate_garden_fruit_05 = {
 								has_cultural_tradition = tradition_sacred_groves
 							}
 						}
-						rite ?= { rite_has_tenet = tenet_sanctity_of_nature }
+						faith ?= { has_doctrine = tenet_sanctity_of_nature }
 					}
 				}
 			}
@@ -7563,13 +7560,13 @@ east_asian_estate_garden_fruit_06 = {
 	}
 
 	parameters = {
-		increased_gardener_aptitude_6 = yes
+		increased_gardener_aptitude_3 = yes
 	}
 
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -7603,7 +7600,7 @@ east_asian_estate_garden_fruit_06 = {
 								has_cultural_tradition = tradition_sacred_groves
 							}
 						}
-						rite ?= { rite_has_tenet = tenet_sanctity_of_nature }
+						faith ?= { has_doctrine = tenet_sanctity_of_nature }
 					}
 				}
 			}
@@ -8667,7 +8664,7 @@ east_asian_estate_storage_01 = {
 	}
 
 	parameters = {
-		house_head_can_ask_for_building_support = yes
+		house_head_can_ask_building_support = yes
 	}
 	
 	ai_value = {
@@ -8710,7 +8707,7 @@ east_asian_estate_storage_02 = {
 	}
 
 	parameters = {
-		house_head_can_ask_for_building_support = yes
+		house_head_can_ask_building_support = yes
 	}
 	
 	ai_value = {
@@ -8754,7 +8751,7 @@ east_asian_estate_storage_warehouse_03 = {
 	}
 
 	parameters = {
-		house_head_can_ask_for_building_support = yes
+		house_head_can_ask_building_support = yes
 	}
 	
 	ai_value = {
@@ -8796,7 +8793,7 @@ east_asian_estate_storage_warehouse_04 = {
 	}
 
 	parameters = {
-		house_head_can_ask_for_building_support = yes
+		house_head_can_ask_building_support = yes
 	}
 	
 	ai_value = {
@@ -8838,7 +8835,7 @@ east_asian_estate_storage_warehouse_05 = {
 	}
 
 	parameters = {
-		house_head_can_ask_for_building_support = yes
+		house_head_can_ask_building_support = yes
 	}
 	
 	ai_value = {
@@ -8880,7 +8877,7 @@ east_asian_estate_storage_warehouse_06 = {
 	}
 
 	parameters = {
-		house_head_can_ask_for_building_support = yes
+		house_head_can_ask_building_support = yes
 	}
 	
 	ai_value = {
@@ -9124,7 +9121,7 @@ east_asian_estate_grazing_land_01 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -9207,7 +9204,7 @@ east_asian_estate_grazing_land_02 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -9294,7 +9291,7 @@ east_asian_estate_grazing_land_03 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -9380,7 +9377,7 @@ east_asian_estate_grazing_land_04 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -9450,7 +9447,7 @@ east_asian_estate_grazing_land_05 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -9520,7 +9517,7 @@ east_asian_estate_grazing_land_06 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -9587,7 +9584,7 @@ east_asian_estate_horse_pasture_04 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -9652,7 +9649,7 @@ east_asian_estate_horse_pasture_05 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -9717,7 +9714,7 @@ east_asian_estate_horse_pasture_06 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -9784,7 +9781,7 @@ east_asian_estate_camel_pasture_04 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -9849,7 +9846,7 @@ east_asian_estate_camel_pasture_05 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1
@@ -9914,7 +9911,7 @@ east_asian_estate_camel_pasture_06 = {
 	on_complete = {
 		if = {
 			limit = {
-				scope:owner ?= {
+				scope:owner = {
 					is_alive = yes
 				}
 				years_from_game_start >= 1

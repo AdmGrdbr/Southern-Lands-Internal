@@ -1,0 +1,19 @@
+pdxmesh = {
+    name = "f_headgear_southern_lands_corker_hat_bogan_mesh"
+    file = "f_headgear_southern_lands_corker_hat_bogan.mesh"
+
+    meshsettings = {
+        name = "f_headgear_southern_lands_corker_hat_boganShape"
+        index = 0
+        texture_diffuse = "m_headgear_southern_lands_corker_hat_bogan_diffuse.dds"
+        texture_normal = "m_headgear_southern_lands_corker_hat_bogan_normal.dds"
+        texture_specular = "m_headgear_southern_lands_corker_hat_bogan_properties.dds"
+        shader = "portrait_attachment"
+        shader_file = "gfx/FX/jomini/portrait.shader"
+    }
+}
+
+entity = {
+    name = "f_headgear_southern_lands_corker_hat_bogan_entity"
+    pdxmesh = "f_headgear_southern_lands_corker_hat_bogan_mesh"
+}

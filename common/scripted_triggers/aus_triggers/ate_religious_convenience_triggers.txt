@@ -106,6 +106,7 @@ has_correct_holy_building = { #Use for 00_special_building requirements only
 				}
 				scope:holder.faith = {
 					has_doctrine = tenet_inter_faith_services
+					has_doctrine = tenet_lightkeeper
 				}
 			}
 			OR = {

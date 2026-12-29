@@ -1,0 +1,37 @@
+﻿high_republic_ruler = {
+	allow_children = no
+	allow_same_tier_candidates = yes
+	default_candidates = { holder_close_extended_family holder_house_member landed_vassal_close_extended_family landed_vassal_house_member unlanded_noble_close_extended_family unlanded_noble_house_member holder_councilor holder_court_position direct_subject }
+
+	candidate_score = {
+		value = {
+			# Base - Based on skills
+			add = {
+				value = martial
+				add = diplomacy
+				add = stewardship
+				add = intrigue
+				add = learning
+				multiply = 1
+				desc = sum_of_skills_desc
+			}
+			# HR Primary title goes to winner of the Top Liege's primary 
+			if = {
+				limit = {
+					exists = top_liege.primary_title
+					top_liege.primary_title = {
+						any_title_heir = { this = root }
+						place_in_line_of_succession = {
+							target = root
+							value = 1
+						}
+					}
+				}
+				add = {
+					value = 10000
+					desc = game_concept_primary_heir
+				}
+			}
+		}
+	}
+}

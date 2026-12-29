@@ -1,0 +1,180 @@
+﻿story_ride_eternal = {
+	# by ProbablyPixel
+	
+	on_setup = {
+		story_owner = { # Start conquest of all of Mongolia
+			start_wars_for_mongolia_effect = yes
+		}
+		set_variable = {
+			name = succession_counter
+			value = 0
+		}
+	}
+#
+	on_end = {
+		debug_log = "Mongol story ended on:"
+		debug_log_date = yes
+		set_global_variable = {
+			name = mongol_story_has_ended
+			value = yes
+		}
+	}
+#
+	on_owner_death = {
+		# Weighted random chance to end the story/break up the Empire
+		random = {
+			chance = 0
+			modifier = { # If the empire is very successful, increase the chance
+				add = 30
+				world_steppe_owned_percent_value >= 50
+			}
+			modifier = { # If the empire is EXTREMELY successful, increase the chance
+				add = 30
+				world_steppe_owned_percent_value >= 90
+			}
+			modifier = {
+				add = 20
+				var:succession_counter > 0
+			}
+			modifier = {
+				add = 30
+				var:succession_counter > 1
+			}
+			modifier = {
+				add = 30
+				var:succession_counter > 2
+			}
+			modifier = { # Guaranteed if there have been four successions
+				add = 20
+				var:succession_counter > 3
+			}
+			end_story = yes
+		}
+		change_variable = {
+			name = succession_counter
+			add = 1
+		}
+		# Handle story succession
+		story_owner = {	save_scope_as = old_khan } # for news events
+		if = {
+			limit = {
+				exists = story_owner.primary_heir
+			}
+			make_story_owner = story_owner.primary_heir
+			save_scope_as = new_khan # for news events
+
+			every_player = {
+				trigger_event = {
+					id = ride_eternal.1001
+					days = 1
+				}
+			}
+			scope:new_khan = { # Delayed firing of spawning new event troops
+				trigger_event = {
+					id = ride_eternal.0100
+					days = 1
+				}
+			}
+		}
+		else = {
+			end_story = yes
+		}
+	}
+
+
+
+	# #Start a new war if none is ongoing
+	# effect_group = {
+	# 	days = { 30 60 }
+
+	# 	trigger = {
+	# 		story_owner = {
+	# 			is_at_war = no
+	# 			gold > 0
+	# 			any_held_title = {
+	# 				is_independent_ruler = yes
+	# 			}
+	# 		}
+	# 	}
+
+	# 	triggered_effect = {
+	# 		trigger = {
+	# 			story_owner = {
+	# 				is_ai = yes
+	# 			}
+	# 		}
+	# 		effect = {
+	# 			story_owner = {
+	# 				ride_eternal_eval_targets_declare_war_effect = yes
+	# 				save_scope_as = owner
+	# 			}
+	# 		}
+	# 	}
+	# }
+
+	# # Create the empire and close the story
+	# effect_group = {
+	# 	days = { 30 60 }
+
+	# 	trigger = {
+	# 		story_owner = {
+	# 			save_temporary_scope_as = temp_seljuk
+	# 			OR = {
+	# 				any_county_in_region = {
+	# 					region = world_steppe
+	# 					percent >= 0.51
+	# 					holder.top_liege = scope:temp_seljuk
+	# 				}
+	# 				any_held_title = {
+	# 					count = 3
+	# 					tier = tier_kingdom
+	# 					any_this_title_or_de_jure_above = {
+	# 						this = title:e_automotive
+	# 					}
+	# 				}
+	# 				any_held_title = {
+	# 					tier = tier_empire
+	# 					any_this_title_or_de_jure_above = {
+	# 						this = title:e_automotive
+	# 					}
+	# 				}
+	# 			}
+	# 		}
+	# 	}
+
+	# 	triggered_effect = {
+	# 		trigger = {
+	# 			story_owner = {
+	# 				is_ai = yes
+	# 			}
+	# 		}
+	# 		effect = {
+	# 			story_owner = {
+	# 				save_scope_as = owner
+
+	# 				create_title_and_vassal_change = {
+	# 					type = created
+	# 					save_scope_as = title_change
+	# 					add_claim_on_loss = no
+	# 				}
+
+	# 				title:e_automotive = {
+	# 					change_title_holder = {
+	# 						holder = scope:owner
+	# 						change = scope:title_change
+	# 					}
+	# 					save_scope_as = title_e_automotive
+	# 				}
+
+	# 				resolve_title_and_vassal_change = scope:title_change
+
+	# 				set_primary_title_to = scope:title_e_automotive
+
+	# 			}
+
+	# 			end_story = yes
+	# 		}
+	# 	}
+	# }
+
+}

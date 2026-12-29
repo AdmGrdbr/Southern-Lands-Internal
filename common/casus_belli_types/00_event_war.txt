@@ -1426,19 +1426,19 @@ hungarian_migration_cb = {
 	}
 
 	on_invalidated = {
-		# if = {
-		# 	limit = { exists = scope:attacker.player_heir }
-		# 	scope:attacker.player_heir = {
-		# 		if = {
-		# 			limit = {
-		# 				culture = culture:mogyer
-		# 				faith = { has_doctrine_parameter = unreformed }
-		# 			}
-		# 			#Give scope:attacker back their ability to declare a migration in the event of invalidation.
-		# 			add_character_flag = undertaking_hungarian_migration
-		# 		}
-		# 	}
-		# }
+		if = {
+			limit = { exists = scope:attacker.player_heir }
+			scope:attacker.player_heir = {
+				if = {
+					limit = {
+						culture = culture:mogyer
+						faith = { has_doctrine_parameter = unreformed }
+					}
+					#Give scope:attacker back their ability to declare a migration in the event of invalidation.
+					add_character_flag = undertaking_hungarian_migration
+				}
+			}
+		}
 	}
 
 	on_invalidated_desc = msg_invasion_war_invalidated_message
@@ -2636,20 +2636,17 @@ raiktor_conquest_cb = {
 
 		scope:attacker = {
 			add_prestige = mongol_invasion_cb_prestige_white_peace
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				ambitious = medium_stress_impact_gain
 				arrogant = medium_stress_impact_gain
 			}
 		}
 
 		scope:defender = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				arrogant = medium_stress_impact_gain
 			}
 		}
-
-		# EP3: note gold gained from military assistance/join war contracts and their war contribution threshold
-		laamp_as_mercenary_payout_tooltip_effect = yes
 	}
 
 	on_defeat_desc = {
@@ -2664,12 +2661,9 @@ raiktor_conquest_cb = {
 	
 	on_defeat = {
 		scope:attacker = { show_pow_release_message_effect = yes }
-	
-		scope:defender = { 
-			mandala_peacemaker_perk_serenity_effect = yes
-			#EP2 accolade glory gain for winning against higher ranked enemy
-			accolade_defender_war_end_glory_gain_high_effect = yes
-		}
+
+		#EP2 accolade glory gain for winning against higher ranked enemy
+		scope:defender = { accolade_defender_war_end_glory_gain_high_effect = yes }
 
 		# Prestige loss for the attacker
 		scope:attacker = {
@@ -3257,7 +3251,7 @@ diarch_vassalisation_cb = {
 				value = minor_prestige_value
 				multiply = -1.0
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				ambitious = medium_stress_impact_gain
 				arrogant = medium_stress_impact_gain
 			}
@@ -3273,7 +3267,7 @@ diarch_vassalisation_cb = {
 		}
 		
 		scope:defender = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				arrogant = medium_stress_impact_gain
 			}
 		}
@@ -3529,7 +3523,7 @@ remove_regent_cb = {
 				value = minor_prestige_value
 				multiply = -1.0
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				ambitious = medium_stress_impact_gain
 				arrogant = medium_stress_impact_gain
 			}
@@ -3557,7 +3551,7 @@ remove_regent_cb = {
 					}
 				}
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				arrogant = medium_stress_impact_gain
 			}
 		}

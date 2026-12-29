@@ -1,0 +1,93 @@
+﻿l_english:
+# l_spanish:
+# l_german:
+# l_french:
+# l_russian:
+# l_simp_chinese:
+# l_korean:
+
+ #holding loc
+
+ #building types
+ HOLY_SITE_CORRECT_BUILDING_ENABLED:1 "The [faith|E] of the holder considers this the correct building of worship for the [holy_site|E]"
+ NOT_HOLY_SITE_CORRECT_BUILDING_ENABLED:1 "The [faith|E] of the holder must consider this the correct building of worship for the [holy_site|E]"
+
+ NOT_special_building_perrys_victory_trigger:0 "Only Lakeshore, Veteranic, Americanist or Buckeye rulers may make use of this building."
+ NOT_holy_site_christian_spiritist_trigger: "The holder must be Christian or Spiritist."
+ NOT_holy_site_modernist_trigger: "The holder must be Modernist."
+ NOT_holy_site_catholic_or_holy_site_trigger: "The holder must be Catholic or or consider this a [holy_site|E]"
+
+ building_type_holy_site_ruins:0 "Holy Site Ruins"
+ building_type_holy_site_ruins_desc:0 "Once drawing the devoted to worship within it's sacred spaces, the majestic building that once crowned this [holy_site|E] now lies reduced to rubble, with only scattered groups of pilgrims maintaining the memory of this place."
+ building_holy_site_ruins:0 "$building_type_holy_site_ruins$"
+ building_holy_site_ruins_desc:0 "$building_type_holy_site_ruins_desc$"
+
+
+ building_type_terrace_farms_01:0 "Agricultural Terraces"
+ building_type_terrace_farms_01_desc:0 "With large and intricate earthworks, it is possible to do significant amounts of farming even on the shallow soil of the steepest mountains."
+ building_terrace_farms_01:0 "Agricultural Terraces I"
+ building_terrace_farms_01_desc:0 "$building_type_terrace_farms_01_desc$"
+ building_terrace_farms_02:0 "Agricultural Terraces II"
+ building_terrace_farms_02_desc:0 "$building_type_terrace_farms_01_desc$"
+ building_terrace_farms_03:0 "Agricultural Terraces III"
+ building_terrace_farms_03_desc:0 "$building_type_terrace_farms_01_desc$"
+ building_terrace_farms_04:0 "Agricultural Terraces IV"
+ building_terrace_farms_04_desc:0 "$building_type_terrace_farms_01_desc$"
+ building_terrace_farms_05:0 "Agricultural Terraces V"
+ building_terrace_farms_05_desc:0 "$building_type_terrace_farms_01_desc$"
+ building_terrace_farms_06:0 "Agricultural Terraces VI"
+ building_terrace_farms_06_desc:0 "$building_type_terrace_farms_01_desc$"
+ building_terrace_farms_07:0 "Agricultural Terraces VII"
+ building_terrace_farms_07_desc:0 "$building_type_terrace_farms_01_desc$"
+ building_terrace_farms_08:0 "Agricultural Terraces VIII"
+ building_terrace_farms_08_desc:0 "$building_type_terrace_farms_01_desc$"
+
+
+ building_type_coffee_house_01:0 "Coffee Quartier"
+ building_type_coffee_house_01_desc:0 "A central hub of the local community, coffee houses act as a hub for scholars, merchants and nobles to exchange deals, ideas and schemes over energizing, precious cups of coffee."
+ building_coffee_house_01:0 "Small Coffee House"
+ building_coffee_house_01_desc:0 "Squeezed into a back alley off the central square, the strong aroma of coffee fills the cramped space within, patrons quickly downing their drinks to make room for more."
+ building_coffee_house_02:0 "Resident Artists"
+ building_coffee_house_02_desc:0 "A ramshackle selection of old buildings have been incorporated into the coffee house, with poets, artists and other creative types taking up residence to perform and practice their skills. Although meager accommodation, the steady supply of stimulating coffee fuels the artists through long hours of creation and arguments on the meaning of art and beauty."
+ building_coffee_house_03:0 "Gaming Dens"
+ building_coffee_house_03_desc:0 "Scattered tables have been set-up along the alleyways of the quartier, with loud and boistourus groups of patrons playing a variety of card and board games as they drink their coffee. These groups can be heard laughing and arguing loudly over extensive rules and obscure grievances for hours at a time, only stopping to order more coffee and, occasionally, hide their games from local magistrates."
+ building_coffee_house_04:0 "Barista Guild"
+ building_coffee_house_04_desc:0 "As the quartier grows, the local council has made fit to ensure the quality of coffee going forward by instituting a new barista guild. Trained in the arts of roasting and brewing, these artisans ensure old traditions are maintained, such as misnaming customers to fend away evil spirits from their drinks."
+ building_coffee_house_05:0 "Library Hall"
+ building_coffee_house_05_desc:0 "A large building within the quartier has been converted to a library hall, filled with books and rare scrolls available to the more curious and learned customers to peruse whilst sipping their coffee. Newsreaders hold court here, reading out and commentating on the latest events and ideas as the curious and amused look on, occasionally roaring with jeers and laughter when rival newsreaders get into arguments that make the card players look tame."
+ building_coffee_house_06:0 "Freelancers Workshop"
+ building_coffee_house_06_desc:0 "Stretching out around the coffee houses that make up the quartier, these workshops come equipped with all the amenities one could desire, with many freelancing artisans and merchants ensconced at tables and benches plying their trade, carefully ensuring to buy another coffee drink every few hours to maintain their good standing with the barista guild."
+ building_coffee_house_07:0 "Coffee Exchange"
+ building_coffee_house_07_desc:0 "A grand and imposing building with intricate decorative designs along its facade, this hub of trade and deals sees local merchants, artisans and scholars arguing over exotic coffee blends and priceless artifacts from all along the Coffee Current. Locals boast that if something exists, you can buy it somewhere here within the walls of the exchange."
+ building_coffee_house_08:0 "VIP Section"
+ building_coffee_house_08_desc:0 "The VIP Section, exclusively set aside for only the richest merchants and most important local nobles and dignitaries, sits atop the entrance to the quartier, the crown jewel of the whole complex. The well-to-do are known to pay exorbitant amounts on their elaborate drinks in order to be seen drinking them at the window's overlooking the central square, knowing the price is more for the experience than the coffee itself."
+
+ building_type_lighthouse_01:0 "Lighthouse"
+ building_type_lighthouse_01_desc:1 "Keepers man these coastal towers in order to maintain their lights, guiding both ships and souls."
+ building_lighthouse_01:0 "Simple Lighthouse"
+ building_lighthouse_01_desc:0 "A simple tower with a pyre atop it manned by a lightkeeper."
+ building_lighthouse_02:0 "Dedicated Spotters"
+ building_lighthouse_02_desc:0 "Spotters are employed to watch the seas for danger around the clock."
+ building_lighthouse_03:0 "Glass Enclosure"
+ building_lighthouse_03_desc:0 "Glass panes and a roof have been installed on the tower to ensure that the flame does not go out during storms."
+ building_lighthouse_04:0 "Signalmen"
+ building_lighthouse_04_desc:0 "using a series of stained glass panes, signalmen can warn sailors of various dangers."
+ building_lighthouse_05:0 "Oil Lanterns"
+ building_lighthouse_05_desc:0 "By using oil lamps keepers can ensure that lighthouses can keep a more consistent light going."
+ building_lighthouse_06:0 "Town Signal"
+ building_lighthouse_06_desc:0 "A secondary light placed in the window of the lighthouse facing town can be used to signal approaching danger."
+ building_lighthouse_07:0 "Light Beams"
+ building_lighthouse_07_desc:0 "By making use of curved mirrors and lenses we are able to cast the light much farther than we could otherwise."
+ building_lighthouse_08:0 "Rotating Beams"
+ building_lighthouse_08_desc:0 "By using pulleys and clockwork mechanisms we are able to rotate the light beams around, better signaling where the lighthouse is."
+
+ building_type_grand_lighthouse_01:0 "Grand Lighthouse"
+ building_type_grand_lighthouse_01_desc:0 "A larger lighthouse and acommpanying religious complex maintained by Keepers."
+ building_grand_lighthouse_01:0 "Grand Lighthouse"
+ building_grand_lighthouse_01_desc:0 "$building_type_grand_lighthouse_01_desc$"
+
+ building_type_holy_site_shrine:0 "Holy Shrine"
+ building_type_holy_site_shrine_desc:0 "Set around a sacred site, this small shrine allows a trickle of pilgrims to pay homage to the divine. \n\nA pious or enterprising ruler could surely expand the shrine or restore a local holy building to bring further devotion to this holy place..."
+ building_holy_site_shrine:0 "Holy Shrine"
+ building_holy_site_shrine_desc:0 "$building_type_holy_site_shrine_desc$"
+

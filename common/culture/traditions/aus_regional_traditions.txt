@@ -808,9 +808,9 @@ tradition_cosmopolitan_elitism = {
 			any_culture_county = {
 				any_county_province = {
 					OR = {
-						 has_building_or_higher = castle_04
-						 has_building_or_higher = city_04
-						 has_building_or_higher = temple_04
+						 has_building_or_higher = castle_05
+						 has_building_or_higher = city_05
+						 #has_building_or_higher = temple_05
 					}
 				}
 			}

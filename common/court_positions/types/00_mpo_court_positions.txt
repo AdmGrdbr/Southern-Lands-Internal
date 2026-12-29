@@ -154,10 +154,23 @@ court_astrologer_court_position = { ### MPO
 				desc = education_learning
 			}
 		}
+		# Yeke Jarquchi
+		if = {
+			limit = {
+				liege.court_position:yeke_jarquchi_court_position ?= {
+					has_variable = performing_improve_court
+				}
+			}
+			add = {
+				value = liege.court_position:yeke_jarquchi_court_position.yeke_jarquchi_improve_court_value
+				desc = yeke_jarquchi_improve_court_aptitude_desc
+			}
+		}
 		
 		add = kurultai_task_value
+		add = court_position_aptitude_traveling_friends_value
+		add = court_position_aptitude_family_business_value
 		add = court_position_aptitude_low_penalty_value
-		add = general_aptitude_bonus
 	}
 
 	is_shown = {
@@ -187,8 +200,30 @@ court_astrologer_court_position = { ### MPO
 	revoke_cost = { # root is the liege, no other scopes are passed here!
 		prestige =  {
 			value = major_court_position_prestige_revoke_cost
-						if = {
-				limit = { free_court_position_revoke_trigger = { POS = court_astrologer } }
+			# Set to 0 via obligation hook
+			if = {
+				limit = { 
+					court_position_obligation_hook_salary_trigger = {
+						POS = court_astrologer
+						LIEGE = root
+					}
+				}
+				multiply = 0
+			}
+			# Avoid AI prestige issues
+			if = {
+				limit = {
+					exists = this
+					is_ai = yes
+				}
+				multiply = 0
+			}
+			# Special case for events
+			if = {
+				limit = {
+					exists = this
+					has_character_flag = free_revoke_cost
+				}
 				multiply = 0
 			}
 		}
@@ -241,7 +276,6 @@ court_astrologer_court_position = { ### MPO
 
 	on_court_position_received = {
 		basic_gained_court_position_effect = yes
-		pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = court_astrologer_court_position }
 	}
 	on_court_position_revoked = {
 		basic_revoked_court_position_effect = yes
@@ -251,10 +285,6 @@ court_astrologer_court_position = { ### MPO
 	}
 
 	# Scripted value to determine whether an AI will hire/fire a position or not. Hires over 0, fires under -50. Look in _court_positions.info for more extensive documentation!
-	ai_position_score = {
-		value = 100
-		add = court_position_debt_considerations_value
-	}
 	ai_candidate_score = {
 		value = 100
 		add = scope:base_value
@@ -268,6 +298,8 @@ court_astrologer_court_position = { ### MPO
 			}
 			add = 1000
 		}
+		
+		add = court_position_debt_considerations_value
     }
 }
 
@@ -439,9 +471,11 @@ boyan_court_position = { ### MPO
 			}
 		}
 
+		add = court_position_aptitude_boon_voyager_trait
 		add = aptitude_commander_trait_value
+		add = court_position_aptitude_traveling_friends_value
+		add = court_position_aptitude_family_business_value
 		add = court_position_aptitude_low_penalty_value
-		add = general_aptitude_bonus
 	}
 
 	is_shown = {
@@ -457,10 +491,10 @@ boyan_court_position = { ### MPO
 	is_shown_character = {
 		scope:employee = {
 			is_courtier_of = scope:liege
-			court_position_employee_shown_trigger = yes
+			is_imprisoned = no
 		}
 	}
-
+	
 	valid_character = {
 		scope:employee = {
 			liege = scope:liege # To ensure invalidation if they leave court
@@ -471,8 +505,30 @@ boyan_court_position = { ### MPO
 	revoke_cost = { # root is the liege, no other scopes are passed here!
 		prestige =  {
 			value = major_court_position_prestige_revoke_cost
-						if = {
-				limit = { free_court_position_revoke_trigger = { POS = boyan } }
+			# Set to 0 via obligation hook
+			if = {
+				limit = { 
+					court_position_obligation_hook_salary_trigger = {
+						POS = boyan
+						LIEGE = root
+					}
+				}
+				multiply = 0
+			}
+			# Avoid AI prestige issues
+			if = {
+				limit = {
+					exists = this
+					is_ai = yes
+				}
+				multiply = 0
+			}
+			# Special case for events
+			if = {
+				limit = {
+					exists = this
+					has_character_flag = free_revoke_cost
+				}
 				multiply = 0
 			}
 		}
@@ -480,25 +536,51 @@ boyan_court_position = { ### MPO
 
 	salary = {
 		gold = {
-			value = 0
+			value = tiny_court_position_salary # Update X_salary_tooltip if script_value is changed
+			# Set to 0 with Dynasty Perk Inner Circle
 			if = {
-				limit = {
-					scope:liege = {
-						has_treasury = no
-					}
+				limit = { court_position_inner_circle_salary_trigger = { POS = boyan } }
+				multiply = {
+					value = 0.0
+					desc = inner_circle_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
 				}
-				add = boyan_total_salary_value
 			}
-		}
-		treasury = {
-			value = 0
-			if = {
+			# Halved with obligation hook
+			else_if = {
 				limit = {
-					scope:liege = {
-						has_treasury = yes
+					court_position_obligation_hook_salary_trigger = {
+						POS = boyan
+						LIEGE = scope:liege
 					}
 				}
-				add = boyan_total_salary_value
+				multiply = {
+					value = 0.5
+					desc = obligation_hook_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Halved salary
+			if = {
+				limit = {
+					court_position_halved_salary_trigger = { POS = boyan }
+				}
+				multiply = {
+					value = 0.5
+					desc = court_position_halved_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			#You're working with LAAMPS now
+			if = {
+				limit = { 
+					scope:liege ?= { government_has_flag = government_is_landless_adventurer }
+				}
+				multiply = {
+					value = 0
+					desc = court_position_laamps_free
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
 			}
 		}
 		prestige = {
@@ -556,7 +638,6 @@ boyan_court_position = { ### MPO
 
 	on_court_position_received = {
 		basic_gained_court_position_effect = yes
-pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = boyan_court_position }
 	}
 	on_court_position_revoked = {
 		basic_revoked_court_position_effect = yes
@@ -566,10 +647,6 @@ pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = boyan_court
 	}
 
 	# Scripted value to determine whether an AI will hire/fire a position or not. Hires over 0, fires under -50. Look in _court_positions.info for more extensive documentation!
-	ai_position_score = {
-		value = 100
-		add = court_position_debt_considerations_value
-	}
 	ai_candidate_score = {
 		value = 100
 		add = scope:base_value
@@ -583,6 +660,8 @@ pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = boyan_court
 			}
 			add = 1000
 		}
+		
+		add = court_position_debt_considerations_value
     }
 }
 
@@ -637,11 +716,11 @@ siege_engineer_court_position = { ### MPO
 		# Positive
 		if = {
 			limit = {
-				has_trait = erudite
+				has_trait = scholar
 			}
 			add = {
 				value = 15
-				desc = court_position_erudite_trait
+				desc = court_position_scholar_trait
 			}
 		}
 		if = {
@@ -694,10 +773,11 @@ siege_engineer_court_position = { ### MPO
 		add = {
 			value = aptitude_military_engineer_value
 			multiply = 2
-			desc = court_position_military_engineer_trait
 		}
+		add = court_position_aptitude_boon_voyager_trait
+		add = court_position_aptitude_traveling_friends_value
+		add = court_position_aptitude_family_business_value
 		add = court_position_aptitude_low_penalty_value
-		add = general_aptitude_bonus
 	}
 
 	is_shown = {
@@ -713,7 +793,7 @@ siege_engineer_court_position = { ### MPO
 	is_shown_character = {
 		scope:employee = {
 			is_courtier_of = scope:liege
-			court_position_employee_shown_trigger = yes
+			is_imprisoned = no
 		}
 	}
 	
@@ -727,8 +807,30 @@ siege_engineer_court_position = { ### MPO
 	revoke_cost = { # root is the liege, no other scopes are passed here!
 		prestige =  {
 			value = major_court_position_prestige_revoke_cost
-						if = {
-				limit = { free_court_position_revoke_trigger = { POS = siege_engineer } }
+			# Set to 0 via obligation hook
+			if = {
+				limit = { 
+					court_position_obligation_hook_salary_trigger = {
+						POS = siege_engineer
+						LIEGE = root
+					}
+				}
+				multiply = 0
+			}
+			# Avoid AI prestige issues
+			if = {
+				limit = {
+					exists = this
+					is_ai = yes
+				}
+				multiply = 0
+			}
+			# Special case for events
+			if = {
+				limit = {
+					exists = this
+					has_character_flag = free_revoke_cost
+				}
 				multiply = 0
 			}
 		}
@@ -736,39 +838,106 @@ siege_engineer_court_position = { ### MPO
 
 	salary = {
 		gold = {
-			value = 0
+			value = tiny_court_position_salary # Update X_salary_tooltip if script_value is changed
+			# Set to 0 with Dynasty Perk Inner Circle
 			if = {
-				limit = {
-					scope:liege = {
-						has_treasury = no
-					}
+				limit = { court_position_inner_circle_salary_trigger = { POS = siege_engineer } }
+				multiply = {
+					value = 0.0
+					desc = inner_circle_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
 				}
-				add = siege_engineer_total_salary_value
 			}
-		}
-		treasury = {
-			value = 0
-			if = {
+			# Halved with obligation hook
+			else_if = {
 				limit = {
-					scope:liege = {
-						has_treasury = yes
+					court_position_obligation_hook_salary_trigger = {
+						POS = siege_engineer
+						LIEGE = scope:liege
 					}
 				}
-				add = siege_engineer_total_salary_value
+				multiply = {
+					value = 0.5
+					desc = obligation_hook_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Halved salary
+			if = {
+				limit = {
+					court_position_halved_salary_trigger = { POS = siege_engineer }
+				}
+				multiply = {
+					value = 0.5
+					desc = court_position_halved_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			#You're working with LAAMPS now
+			if = {
+				limit = { 
+					scope:liege ?= { government_has_flag = government_is_landless_adventurer }
+				}
+				multiply = {
+					value = 0
+					desc = court_position_laamps_free
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
 			}
 		}
 		prestige = {
-			value = siege_engineer_prestige_salary_value
-		}
-		round = no
-	}
-
-	received_salary = {
-		gold = {
-			value = siege_engineer_total_salary_value
-		}
-		prestige = {
-			value = siege_engineer_prestige_salary_value
+			value = minor_court_position_salary # Update X_salary_tooltip if script_value is changed
+			# Set to 0 with Dynasty Perk Inner Circle
+			if = {
+				limit = { court_position_inner_circle_salary_trigger = { POS = siege_engineer } }
+				multiply = {
+					value = 0.0
+					desc = inner_circle_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			if = {
+				limit = { 
+					court_position_obligation_hook_salary_trigger = {
+						POS = siege_engineer
+						LIEGE = scope:liege
+					}
+				}
+				multiply = {
+					value = 0.5
+					desc = obligation_hook_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Halved salary
+			if = {
+				limit = {
+					court_position_halved_salary_trigger = { POS = siege_engineer }
+				}
+				multiply = {
+					value = 0.5
+					desc = court_position_halved_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Increased salary
+			if = {
+				limit = {
+					court_position_increased_salary_trigger = { POS = siege_engineer }
+				}
+				multiply = {
+					value = 1.5
+					desc = court_position_increased_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			#You're working with LAAMPS now
+			if = {
+				limit = { 
+					scope:liege ?= { is_landless_adventurer = yes }
+				}
+				multiply = 0
+			}
 		}
 		round = no
 	}
@@ -799,7 +968,6 @@ siege_engineer_court_position = { ### MPO
 
 	on_court_position_received = {
 		basic_gained_court_position_effect = yes
-		pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = siege_engineer_court_position }
 	}
 	on_court_position_revoked = {
 		basic_revoked_court_position_effect = yes
@@ -809,10 +977,6 @@ siege_engineer_court_position = { ### MPO
 	}
 
 	# Scripted value to determine whether an AI will hire/fire a position or not. Hires over 0, fires under -50. Look in _court_positions.info for more extensive documentation!
-ai_position_score = {
-		value = 100
-		add = court_position_debt_considerations_value
-	}
 	ai_candidate_score = {
 		value = 100
 		add = scope:base_value
@@ -826,6 +990,8 @@ ai_position_score = {
 			}
 			add = 1000
 		}
+		
+		add = court_position_debt_considerations_value
     }
 }
 
@@ -936,8 +1102,10 @@ yurtchi_court_position = { ### MPO
 			}
 		}
 		
+		add = court_position_aptitude_boon_voyager_trait
+		add = court_position_aptitude_traveling_friends_value
+		add = court_position_aptitude_family_business_value
 		add = court_position_aptitude_low_penalty_value
-		add = general_aptitude_bonus
 	}
 
 	is_shown = {
@@ -953,8 +1121,8 @@ yurtchi_court_position = { ### MPO
 	is_shown_character = {
 		scope:employee = {
 			is_courtier_of = scope:liege
+			is_imprisoned = no
 			government_has_flag = government_is_nomadic
-			court_position_employee_shown_trigger = yes
 		}
 	}
 	
@@ -968,48 +1136,137 @@ yurtchi_court_position = { ### MPO
 	revoke_cost = { # root is the liege, no other scopes are passed here!
 		prestige =  {
 			value = major_court_position_prestige_revoke_cost
-						if = {
-				limit = { free_court_position_revoke_trigger = { POS = yurtchi } }
+			# Set to 0 via obligation hook
+			if = {
+				limit = { 
+					court_position_obligation_hook_salary_trigger = {
+						POS = yurtchi
+						LIEGE = root
+					}
+				}
 				multiply = 0
 			}
-					}
+			# Avoid AI prestige issues
+			if = {
+				limit = {
+					exists = this
+					is_ai = yes
+				}
+				multiply = 0
+			}
+			# Special case for events
+			if = {
+				limit = {
+					exists = this
+					has_character_flag = free_revoke_cost
+				}
+				multiply = 0
+			}
+		}
 	}
 
 	salary = {
 		gold = {
-			value = 0
+			value = tiny_court_position_salary # Update X_salary_tooltip if script_value is changed
+			# Set to 0 with Dynasty Perk Inner Circle
 			if = {
-				limit = {
-					scope:liege = {
-						has_treasury = no
-					}
-									}
-				add = yurtchi_total_salary_value
+				limit = { court_position_inner_circle_salary_trigger = { POS = yurtchi } }
+				multiply = {
+					value = 0.0
+					desc = inner_circle_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
 			}
-		}
-		treasury = {
-			value = 0
-			if = {
+			# Halved with obligation hook
+			else_if = {
 				limit = {
-					scope:liege = {
-						has_treasury = yes
+					court_position_obligation_hook_salary_trigger = {
+						POS = yurtchi
+						LIEGE = scope:liege
 					}
 				}
-				add = yurtchi_total_salary_value
+				multiply = {
+					value = 0.5
+					desc = obligation_hook_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Halved salary
+			if = {
+				limit = {
+					court_position_halved_salary_trigger = { POS = yurtchi }
+				}
+				multiply = {
+					value = 0.5
+					desc = court_position_halved_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			#You're working with LAAMPS now
+			if = {
+				limit = { 
+					scope:liege ?= { government_has_flag = government_is_landless_adventurer }
+				}
+				multiply = {
+					value = 0
+					desc = court_position_laamps_free
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
 			}
 		}
 		prestige = {
-			value = yurtchi_prestige_salary_value
-		}
-		round = no
-	}
-
-	received_salary = {
-		gold = {
-			value = yurtchi_total_salary_value
-		}
-		prestige = {
-			value = yurtchi_prestige_salary_value
+			value = minor_court_position_salary # Update X_salary_tooltip if script_value is changed
+			# Set to 0 with Dynasty Perk Inner Circle
+			if = {
+				limit = { court_position_inner_circle_salary_trigger = { POS = yurtchi } }
+				multiply = {
+					value = 0.0
+					desc = inner_circle_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			if = {
+				limit = { 
+					court_position_obligation_hook_salary_trigger = {
+						POS = yurtchi
+						LIEGE = scope:liege
+					}
+				}
+				multiply = {
+					value = 0.5
+					desc = obligation_hook_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Halved salary
+			if = {
+				limit = {
+					court_position_halved_salary_trigger = { POS = yurtchi }
+				}
+				multiply = {
+					value = 0.5
+					desc = court_position_halved_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Increased salary
+			if = {
+				limit = {
+					court_position_increased_salary_trigger = { POS = yurtchi }
+				}
+				multiply = {
+					value = 1.5
+					desc = court_position_increased_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			#You're working with LAAMPS now
+			if = {
+				limit = { 
+					scope:liege ?= { is_landless_adventurer = yes }
+				}
+				multiply = 0
+			}
 		}
 		round = no
 	}
@@ -1051,7 +1308,6 @@ yurtchi_court_position = { ### MPO
 
 	on_court_position_received = {
 		basic_gained_court_position_effect = yes
-		pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = yurtchi_court_position }
 	}
 	on_court_position_revoked = {
 		basic_revoked_court_position_effect = yes
@@ -1061,10 +1317,6 @@ yurtchi_court_position = { ### MPO
 	}
 
 	# Scripted value to determine whether an AI will hire/fire a position or not. Hires over 0, fires under -50. Look in _court_positions.info for more extensive documentation!
-	ai_position_score = {
-		value = 100
-		add = court_position_debt_considerations_value
-	}
 	ai_candidate_score = {
 		value = 100
 		add = scope:base_value
@@ -1078,6 +1330,8 @@ yurtchi_court_position = { ### MPO
 			}
 			add = 1000
 		}
+		
+		add = court_position_debt_considerations_value
     }
 }
 
@@ -1104,10 +1358,10 @@ cherbi_court_position = { ### MPO
 		localization_key = cherbi_court_position_fallback
 	}
 
-	court_position_asset = {
-		animation = personality_bold
-		background = "gfx/interface/illustrations/event_scenes/mpo_hunt_steppe.dds"
-	}
+	# court_position_asset = {
+	# 	animation = personality_bold
+	# 	background = "gfx/interface/illustrations/event_scenes/mpo_hunt_steppe.dds"
+	# }
 
 	opinion = {
 		value = regular_court_position_opinion
@@ -1258,8 +1512,10 @@ cherbi_court_position = { ### MPO
 			}
 		}
 		
+		add = court_position_aptitude_boon_voyager_trait
+		add = court_position_aptitude_traveling_friends_value
+		add = court_position_aptitude_family_business_value
 		add = court_position_aptitude_low_penalty_value
-		add = general_aptitude_bonus
 	}
 
 	is_shown = {
@@ -1275,8 +1531,8 @@ cherbi_court_position = { ### MPO
 	is_shown_character = {
 		scope:employee = {
 			is_courtier_of = scope:liege
+			is_imprisoned = no
 			government_has_flag = government_is_nomadic
-			court_position_employee_shown_trigger = yes
 		}
 	}
 	
@@ -1290,48 +1546,137 @@ cherbi_court_position = { ### MPO
 	revoke_cost = { # root is the liege, no other scopes are passed here!
 		prestige =  {
 			value = major_court_position_prestige_revoke_cost
-						if = {
-				limit = { free_court_position_revoke_trigger = { POS = cherbi } }
+			# Set to 0 via obligation hook
+			if = {
+				limit = { 
+					court_position_obligation_hook_salary_trigger = {
+						POS = cherbi
+						LIEGE = root
+					}
+				}
 				multiply = 0
 			}
-					}
+			# Avoid AI prestige issues
+			if = {
+				limit = {
+					exists = this
+					is_ai = yes
+				}
+				multiply = 0
+			}
+			# Special case for events
+			if = {
+				limit = {
+					exists = this
+					has_character_flag = free_revoke_cost
+				}
+				multiply = 0
+			}
+		}
 	}
 
 	salary = {
 		gold = {
-			value = 0
+			value = tiny_court_position_salary # Update X_salary_tooltip if script_value is changed
+			# Set to 0 with Dynasty Perk Inner Circle
 			if = {
-				limit = {
-					scope:liege = {
-						has_treasury = no
-					}
-									}
-				add = cherbi_total_salary_value
+				limit = { court_position_inner_circle_salary_trigger = { POS = cherbi } }
+				multiply = {
+					value = 0.0
+					desc = inner_circle_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
 			}
-		}
-		treasury = {
-			value = 0
+			# Halved with obligation hook
+			else_if = {
+				limit = {
+					court_position_obligation_hook_salary_trigger = {
+						POS = cherbi
+						LIEGE = scope:liege
+					}
+				}
+				multiply = {
+					value = 0.5
+					desc = obligation_hook_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Halved salary
 			if = {
 				limit = {
-					scope:liege = {
-						has_treasury = yes
-					}
-									}
-				add = cherbi_total_salary_value
+					court_position_halved_salary_trigger = { POS = cherbi }
+				}
+				multiply = {
+					value = 0.5
+					desc = court_position_halved_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			#You're working with LAAMPS now
+			if = {
+				limit = { 
+					scope:liege ?= { government_has_flag = government_is_landless_adventurer }
+				}
+				multiply = {
+					value = 0
+					desc = court_position_laamps_free
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
 			}
 		}
 		prestige = {
-			value = cherbi_prestige_salary_value
-		}
-		round = no
-	}
-
-	received_salary = {
-		gold = {
-			value = cherbi_total_salary_value
-		}
-		prestige = {
-			value = cherbi_prestige_salary_value
+			value = minor_court_position_salary # Update X_salary_tooltip if script_value is changed
+			# Set to 0 with Dynasty Perk Inner Circle
+			if = {
+				limit = { court_position_inner_circle_salary_trigger = { POS = cherbi } }
+				multiply = {
+					value = 0.0
+					desc = inner_circle_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			if = {
+				limit = { 
+					court_position_obligation_hook_salary_trigger = {
+						POS = cherbi
+						LIEGE = scope:liege
+					}
+				}
+				multiply = {
+					value = 0.5
+					desc = obligation_hook_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Halved salary
+			if = {
+				limit = {
+					court_position_halved_salary_trigger = { POS = cherbi }
+				}
+				multiply = {
+					value = 0.5
+					desc = court_position_halved_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Increased salary
+			if = {
+				limit = {
+					court_position_increased_salary_trigger = { POS = cherbi }
+				}
+				multiply = {
+					value = 1.5
+					desc = court_position_increased_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			#You're working with LAAMPS now
+			if = {
+				limit = { 
+					scope:liege ?= { is_landless_adventurer = yes }
+				}
+				multiply = 0
+			}
 		}
 		round = no
 	}
@@ -1378,7 +1723,6 @@ cherbi_court_position = { ### MPO
 
 	on_court_position_received = {
 		basic_gained_court_position_effect = yes
-pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = cherbi_court_position }
 	}
 	on_court_position_revoked = {
 		basic_revoked_court_position_effect = yes
@@ -1388,10 +1732,6 @@ pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = cherbi_cour
 	}
 
 	# Scripted value to determine whether an AI will hire/fire a position or not. Hires over 0, fires under -50. Look in _court_positions.info for more extensive documentation!
-ai_position_score = {
-		value = 100
-		add = court_position_debt_considerations_value
-	}
 	ai_candidate_score = {
 		value = 100
 		add = scope:base_value
@@ -1405,6 +1745,8 @@ ai_position_score = {
 			}
 			add = 1000
 		}
+		
+		add = court_position_debt_considerations_value
     }
 }
 
@@ -1431,7 +1773,7 @@ yeke_jarquchi_court_position = { ### MPO
 		# }
 		animation = debating
 		background = "gfx/interface/illustrations/event_scenes/mpo_hunt_steppe.dds"
-		localization_key = yeke_jarquchi_court_position
+		localization_key = yeke_jarquchi_court_position_fallback
 	}
 	
 	# court_position_asset = {
@@ -1443,11 +1785,10 @@ yeke_jarquchi_court_position = { ### MPO
 	# 	localization_key = yeke_jarquchi_court_position_turkic
 	# }
 
-	court_position_asset = {
-		animation = debating
-		background = "gfx/interface/illustrations/event_scenes/mpo_hunt_steppe.dds"
-localization_key = yeke_jarquchi_court_position_fallback
-	}
+	# court_position_asset = {
+	# 	animation = debating
+	# 	background = "gfx/interface/illustrations/event_scenes/mpo_hunt_steppe.dds"
+	# }
 
 	opinion = {
 		value = regular_court_position_opinion
@@ -1557,8 +1898,10 @@ localization_key = yeke_jarquchi_court_position_fallback
 			}
 		}
 		
+		add = court_position_aptitude_boon_voyager_trait
+		add = court_position_aptitude_traveling_friends_value
+		add = court_position_aptitude_family_business_value
 		add = court_position_aptitude_low_penalty_value
-		add = general_aptitude_bonus_exclude_other_court_position
 	}
 
 	is_shown = {
@@ -1574,8 +1917,8 @@ localization_key = yeke_jarquchi_court_position_fallback
 	is_shown_character = {
 		scope:employee = {
 			is_courtier_of = scope:liege
+			is_imprisoned = no
 			government_has_flag = government_is_nomadic
-			court_position_employee_shown_trigger = yes
 		}
 	}
 	
@@ -1589,48 +1932,137 @@ localization_key = yeke_jarquchi_court_position_fallback
 	revoke_cost = { # root is the liege, no other scopes are passed here!
 		prestige =  {
 			value = major_court_position_prestige_revoke_cost
-						if = {
-				limit = { free_court_position_revoke_trigger = { POS = yeke_jarquchi } }
+			# Set to 0 via obligation hook
+			if = {
+				limit = { 
+					court_position_obligation_hook_salary_trigger = {
+						POS = yeke_jarquchi
+						LIEGE = root
+					}
+				}
 				multiply = 0
 			}
-					}
+			# Avoid AI prestige issues
+			if = {
+				limit = {
+					exists = this
+					is_ai = yes
+				}
+				multiply = 0
+			}
+			# Special case for events
+			if = {
+				limit = {
+					exists = this
+					has_character_flag = free_revoke_cost
+				}
+				multiply = 0
+			}
+		}
 	}
 
 	salary = {
 		gold = {
-			value = 0
+			value = tiny_court_position_salary # Update X_salary_tooltip if script_value is changed
+			# Set to 0 with Dynasty Perk Inner Circle
 			if = {
-				limit = {
-					scope:liege = {
-						has_treasury = no
-					}
-									}
-				add = yeke_jarquchi_total_salary_value
+				limit = { court_position_inner_circle_salary_trigger = { POS = yeke_jarquchi } }
+				multiply = {
+					value = 0.0
+					desc = inner_circle_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
 			}
-		}
-		treasury = {
-			value = 0
+			# Halved with obligation hook
+			else_if = {
+				limit = {
+					court_position_obligation_hook_salary_trigger = {
+						POS = yeke_jarquchi
+						LIEGE = scope:liege
+					}
+				}
+				multiply = {
+					value = 0.5
+					desc = obligation_hook_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Halved salary
 			if = {
 				limit = {
-					scope:liege = {
-						has_treasury = yes
-					}
-									}
-				add = yeke_jarquchi_total_salary_value
+					court_position_halved_salary_trigger = { POS = yeke_jarquchi }
+				}
+				multiply = {
+					value = 0.5
+					desc = court_position_halved_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			#You're working with LAAMPS now
+			if = {
+				limit = { 
+					scope:liege ?= { government_has_flag = government_is_landless_adventurer }
+				}
+				multiply = {
+					value = 0
+					desc = court_position_laamps_free
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
 			}
 		}
 		prestige = {
-			value = yeke_jarquchi_prestige_salary_value
-		}
-		round = no
-	}
-
-	received_salary = {
-		gold = {
-			value = yeke_jarquchi_total_salary_value
-		}
-		prestige = {
-			value = yeke_jarquchi_prestige_salary_value
+			value = minor_court_position_salary # Update X_salary_tooltip if script_value is changed
+			# Set to 0 with Dynasty Perk Inner Circle
+			if = {
+				limit = { court_position_inner_circle_salary_trigger = { POS = yeke_jarquchi } }
+				multiply = {
+					value = 0.0
+					desc = inner_circle_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			if = {
+				limit = { 
+					court_position_obligation_hook_salary_trigger = {
+						POS = yeke_jarquchi
+						LIEGE = scope:liege
+					}
+				}
+				multiply = {
+					value = 0.5
+					desc = obligation_hook_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Halved salary
+			if = {
+				limit = {
+					court_position_halved_salary_trigger = { POS = yeke_jarquchi }
+				}
+				multiply = {
+					value = 0.5
+					desc = court_position_halved_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Increased salary
+			if = {
+				limit = {
+					court_position_increased_salary_trigger = { POS = yeke_jarquchi }
+				}
+				multiply = {
+					value = 1.5
+					desc = court_position_increased_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			#You're working with LAAMPS now
+			if = {
+				limit = { 
+					scope:liege ?= { is_landless_adventurer = yes }
+				}
+				multiply = 0
+			}
 		}
 		round = no
 	}
@@ -1675,7 +2107,6 @@ localization_key = yeke_jarquchi_court_position_fallback
 
 	on_court_position_received = {
 		basic_gained_court_position_effect = yes
-pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = yeke_jarquchi_court_position }
 	}
 	on_court_position_revoked = {
 		basic_revoked_court_position_effect = yes
@@ -1685,10 +2116,6 @@ pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = yeke_jarquc
 	}
 
 	# Scripted value to determine whether an AI will hire/fire a position or not. Hires over 0, fires under -50. Look in _court_positions.info for more extensive documentation!
-ai_position_score = {
-		value = 100
-		add = court_position_debt_considerations_value
-	}
 	ai_candidate_score = {
 		value = 100
 		add = scope:base_value
@@ -1702,7 +2129,9 @@ ai_position_score = {
 			}
 			add = 1000
 		}
-		    }
+		
+		add = court_position_debt_considerations_value
+    }
 }
 
 foreign_emissary_court_position = { ### MPO
@@ -1823,8 +2252,10 @@ foreign_emissary_court_position = { ### MPO
 			}
 		}
 		
+		add = court_position_aptitude_boon_voyager_trait
+		add = court_position_aptitude_traveling_friends_value
+		add = court_position_aptitude_family_business_value
 		add = court_position_aptitude_low_penalty_value
-		add = general_aptitude_bonus
 	}
 
 	is_shown = {
@@ -1840,8 +2271,8 @@ foreign_emissary_court_position = { ### MPO
 	is_shown_character = {
 		scope:employee = {
 			is_courtier_of = scope:liege
+			is_imprisoned = no
 			government_has_flag = government_is_nomadic
-			court_position_employee_shown_trigger = yes
 		}
 	}
 	
@@ -1855,42 +2286,83 @@ foreign_emissary_court_position = { ### MPO
 	revoke_cost = { # root is the liege, no other scopes are passed here!
 		prestige =  {
 			value = major_court_position_prestige_revoke_cost
-						if = {
-				limit = { free_court_position_revoke_trigger = { POS = foreign_emissary } }
+			# Set to 0 via obligation hook
+			if = {
+				limit = { 
+					court_position_obligation_hook_salary_trigger = {
+						POS = foreign_emissary
+						LIEGE = root
+					}
+				}
 				multiply = 0
 			}
-					}
+			# Avoid AI prestige issues
+			if = {
+				limit = {
+					exists = this
+					is_ai = yes
+				}
+				multiply = 0
+			}
+			# Special case for events
+			if = {
+				limit = {
+					exists = this
+					has_character_flag = free_revoke_cost
+				}
+				multiply = 0
+			}
+		}
 	}
 
 	salary = {
 		gold = {
-			value = 0
+			value = minor_court_position_salary # Update X_salary_tooltip if script_value is changed
+			# Set to 0 with Dynasty Perk Inner Circle
+			if = {
+				limit = { court_position_inner_circle_salary_trigger = { POS = foreign_emissary } }
+				multiply = {
+					value = 0.0
+					desc = inner_circle_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Halved with obligation hook
+			else_if = {
+				limit = {
+					court_position_obligation_hook_salary_trigger = {
+						POS = foreign_emissary
+						LIEGE = scope:liege
+					}
+				}
+				multiply = {
+					value = 0.5
+					desc = obligation_hook_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Halved salary
 			if = {
 				limit = {
-					scope:liege = {
-						has_treasury = no
-					}
-									}
-				add = foreign_emissary_total_salary_value
+					court_position_halved_salary_trigger = { POS = foreign_emissary }
+				}
+				multiply = {
+					value = 0.5
+					desc = court_position_halved_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
 			}
-		}
-		treasury = {
-			value = 0
+			#You're working with LAAMPS now
 			if = {
-				limit = {
-					scope:liege = {
-						has_treasury = yes
-					}
-									}
-				add = foreign_emissary_total_salary_value
+				limit = { 
+					scope:liege ?= { government_has_flag = government_is_landless_adventurer }
+				}
+				multiply = {
+					value = 0
+					desc = court_position_laamps_free
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
 			}
-		}
-		round = no
-	}
-
-	received_salary = {
-		gold = {
-			value = foreign_emissary_total_salary_value
 		}
 		round = no
 	}
@@ -1931,7 +2403,6 @@ foreign_emissary_court_position = { ### MPO
 
 	on_court_position_received = {
 		basic_gained_court_position_effect = yes
-pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = foreign_emissary_court_position }
 	}
 	on_court_position_revoked = {
 		basic_revoked_court_position_effect = yes
@@ -1941,10 +2412,6 @@ pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = foreign_emi
 	}
 
 	# Scripted value to determine whether an AI will hire/fire a position or not. Hires over 0, fires under -50. Look in _court_positions.info for more extensive documentation!
-ai_position_score = {
-		value = 100
-		add = court_position_debt_considerations_value
-	}
 	ai_candidate_score = {
 		value = 100
 		add = scope:base_value
@@ -1958,7 +2425,9 @@ ai_position_score = {
 			}
 			add = 1000
 		}
-		    }
+		
+		add = court_position_debt_considerations_value
+    }
 }
 
 keeper_of_the_horses_court_position = { ### MPO
@@ -2097,8 +2566,10 @@ keeper_of_the_horses_court_position = { ### MPO
 			}
 		}
 		
+		add = court_position_aptitude_boon_voyager_trait
+		add = court_position_aptitude_traveling_friends_value
+		add = court_position_aptitude_family_business_value
 		add = court_position_aptitude_low_penalty_value
-		add = general_aptitude_bonus
 	}
 
 	is_shown = {
@@ -2114,7 +2585,7 @@ keeper_of_the_horses_court_position = { ### MPO
 	is_shown_character = {
 		scope:employee = {
 			is_courtier_of = scope:liege
-			court_position_employee_shown_trigger = yes
+			is_imprisoned = no
 		}
 	}
 	
@@ -2128,22 +2599,55 @@ keeper_of_the_horses_court_position = { ### MPO
 	revoke_cost = { # root is the liege, no other scopes are passed here!
 		prestige =  {
 			value = major_court_position_prestige_revoke_cost
-						if = {
-				limit = { free_court_position_revoke_trigger = { POS = keeper_of_the_horses } }
+			# Set to 0 via obligation hook
+			if = {
+				limit = { 
+					court_position_obligation_hook_salary_trigger = {
+						POS = keeper_of_the_horses
+						LIEGE = root
+					}
+				}
 				multiply = 0
 			}
-					}
+			# Avoid AI prestige issues
+			if = {
+				limit = {
+					exists = this
+					is_ai = yes
+				}
+				multiply = 0
+			}
+			# Special case for events
+			if = {
+				limit = {
+					exists = this
+					has_character_flag = free_revoke_cost
+				}
+				multiply = 0
+			}
+		}
 	}
 
 	salary = {
 		gold = {
-			value = 0
+			value = tiny_court_position_salary # Update X_salary_tooltip if script_value is changed
+			# Set to 0 with Dynasty Perk Inner Circle
 			if = {
+				limit = { court_position_inner_circle_salary_trigger = { POS = keeper_of_the_horses } }
+				multiply = {
+					value = 0.0
+					desc = inner_circle_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			# Halved with obligation hook
+			else_if = {
 				limit = {
-					scope:liege = {
-						has_treasury = no
+					court_position_obligation_hook_salary_trigger = {
+						POS = keeper_of_the_horses
+						LIEGE = scope:liege
 					}
-									}
+				}
 				add = keeper_of_the_horses_total_salary_value
 			}
 		}
@@ -2154,7 +2658,24 @@ keeper_of_the_horses_court_position = { ### MPO
 					scope:liege = {
 						has_treasury = yes
 					}
-									}
+					court_position_halved_salary_trigger = { POS = keeper_of_the_horses }
+				}
+				multiply = {
+					value = 0.5
+					desc = court_position_halved_salary
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			#You're working with LAAMPS now
+			if = {
+				limit = { 
+					scope:liege ?= { government_has_flag = government_is_landless_adventurer }
+				}
+				multiply = {
+					value = 0
+					desc = court_position_laamps_free
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
 				add = keeper_of_the_horses_total_salary_value
 			}
 		}
@@ -2210,7 +2731,6 @@ keeper_of_the_horses_court_position = { ### MPO
 
 	on_court_position_received = {
 		basic_gained_court_position_effect = yes
-pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = keeper_of_the_horses_court_position }
 	}
 	on_court_position_revoked = {
 		basic_revoked_court_position_effect = yes
@@ -2220,10 +2740,6 @@ pam_celestial_hierarchy_hire_fulfillment_effect = { COURT_POSITION = keeper_of_t
 	}
 
 	# Scripted value to determine whether an AI will hire/fire a position or not. Hires over 0, fires under -50. Look in _court_positions.info for more extensive documentation!
-ai_position_score = {
-		value = 100
-		add = court_position_debt_considerations_value
-	}
 	ai_candidate_score = {
 		value = 100
 		add = scope:base_value
@@ -2237,5 +2753,7 @@ ai_position_score = {
 			}
 			add = 1000
 		}
+		
+		add = court_position_debt_considerations_value
     }
 }

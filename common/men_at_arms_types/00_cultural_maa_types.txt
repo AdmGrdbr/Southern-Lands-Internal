@@ -1199,10 +1199,12 @@ palace_guards = {
 
 # shenbigong = {
 # 	type = archers
+	
 # 	damage = 44
 # 	toughness = 18
 # 	pursuit = 0
 # 	screen = 0
+	
 # 	terrain_bonus = {
 # 		hills = { damage = 10 toughness = 4 }
 # 		mountains = { damage = 8 toughness = 2 }
@@ -1211,21 +1213,25 @@ palace_guards = {
 # 		desert = { toughness = -8 }
 # 		steppe = { toughness = -8 }
 # 	}
+	
 # 	counters = {
 # 		heavy_infantry = 1.25
 # 		heavy_cavalry = 1.25
 # 		pikemen = 1
 # 		peasant_militia = 2
 # 	}
+	
 # 	buy_cost = { gold = shenbigong_recruitment_cost }
 # 	low_maintenance_cost = { gold = shenbigong_low_maint_cost }
 # 	high_maintenance_cost = { gold = shenbigong_high_maint_cost }
 # 	provision_cost = @provisions_cost_infantry_expensive
+	
 # 	stack = 100
 # 	ai_quality = {
 # 		value = counter_synergy_ai_weight_crossbowmen
 # 		add = @cultural_maa_extra_ai_score
 # 	}
+
 # 	icon = shenbigong
 # }
 
@@ -1260,3 +1266,41 @@ guanch_vaulter = {
 	icon = skirmishers
 }
 
+#After the End - Southern Lands#
+
+all_black_order = {
+	type = skirmishers
+	
+	damage = 45
+	toughness = 20
+	pursuit = 20
+	screen = 0
+	
+	can_recruit = {
+		valid_for_maa_trigger = { PARAMETER = unlock_maa_all_black_order }
+		NOT = {
+			culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+		}
+	}
+	
+	terrain_bonus = {
+		farmlands = { damage = 6 toughness = 4 }
+		plains = { damage = 6 toughness = 4 }
+		hills = { damage = 6 toughness = 4 }
+	}
+	
+	counters = {
+		pikemen = 1
+		peasant_militia = 2
+		heavy_cavalry = 1
+	}
+	
+	buy_cost = { gold = varangian_veterans_recruitment_cost }
+	low_maintenance_cost = { gold = varangian_veterans_low_maint_cost }
+	high_maintenance_cost = { gold = varangian_veterans_high_maint_cost }
+	provision_cost = @provisions_cost_infantry_cheap
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = all_black_order
+}

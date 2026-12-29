@@ -1,0 +1,659 @@
+﻿# ###############################################################################
+# # 
+# # Miscellaneous events
+# # 
+# # 
+# ###############################################################################
+
+namespace = RICEborrowedmisc
+
+
+
+# Activity is no longer valid because host converted
+RICEborrowedmisc.0010 = {
+	type = character_event
+	title = RICEmisc.0010.t 
+	desc = {
+		triggered_desc = {
+			trigger = {
+				root = scope:host
+			}
+			desc = RICEmisc.0010.desc.host
+		}
+		desc = RICEmisc.0010.desc.not_host
+	}
+	theme = faith
+	override_background = { reference = terrain } 
+
+	left_portrait = {
+		character = root 
+		animation = bored
+	}
+
+	immediate = {
+		scope:activity.activity_host = { save_scope_as = host }
+		capital_province = {
+			save_scope_as = home
+		}
+	}
+
+	option = {
+		name = RICEmisc.0010.a
+		current_travel_plan = {
+			if = {
+				limit = { can_cancel = yes }
+				cancel_travel_plan = yes
+			}
+		}
+	}
+}
+
+# Generic hot springs visit
+RICEborrowedmisc.0012 = {
+	type = activity_event
+	title =  RICEmisc.0012.t
+	desc = {
+		desc = RICEmisc.0012.desc
+		triggered_desc = {
+			trigger = {
+				location = {
+					has_building_with_flag = hot_springs
+				}
+			}
+			desc =  RICEmisc.0012.desc.hot_springs
+		}
+		triggered_desc = {
+			trigger = {
+				location = {
+					has_building_with_flag = mineral_springs
+				}
+			}
+			desc =  RICEmisc.0012.desc.mineral_springs
+		}
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					scope:activity = {
+						has_activity_option = {
+							category = special_type
+							option = RICE_hot_springs_visit_type_public
+						}
+					}
+				}
+				desc =  RICEmisc.0012.desc.public
+			}
+			triggered_desc = {
+				trigger = {
+					scope:activity = {
+						has_activity_option = {
+							category = special_type
+							option = RICE_hot_springs_visit_type_private
+						}
+					}
+				}
+				desc =  RICEmisc.0012.desc.private
+			}
+		}
+		desc = RICEmisc.0012.desc.conclusion
+	}
+	theme = friendly
+	override_background  = { reference = relaxing_room }
+	
+	right_portrait = {
+		character = root
+		animation = personality_content
+	}
+
+	immediate = {
+		#if = {
+		#	limit = { has_character_flag = RICE_siwa_springs_private } # Doesn't make sense for a public visit
+			add_character_flag = is_naked
+		#}
+
+		if = {
+			limit = {
+				scope:activity = {
+					has_activity_option = {
+						category = special_type
+						option = RICE_hot_springs_visit_type_public
+					}
+				}
+			}
+			set_variable = {
+				name = RICE_hot_springs_visit_special_type
+				value = flag:public
+				days = 1
+			}
+		}
+		else = {			
+			set_variable = {
+				name = RICE_hot_springs_visit_special_type
+				value = flag:private
+				days = 1
+			}
+		}
+
+	}
+	
+	option = { # Ok
+		name =  RICEmisc.0012.a
+		if = {
+			limit = {
+				scope:activity = {
+					has_activity_option = {
+						category = special_type
+						option = RICE_hot_springs_visit_type_private
+					}
+				}
+			}
+			stress_impact = {
+				base = major_stress_impact_loss
+				lazy = minor_stress_impact_loss
+				calm = minor_stress_impact_loss
+			}	
+		}
+		else_if = {
+			limit = {
+				scope:activity = {
+					has_activity_option = {
+						category = special_type
+						option = RICE_hot_springs_visit_type_public
+					}
+				}
+			}
+			add_prestige = 50
+			stress_impact = {
+				base = medium_stress_impact_loss
+				lazy = minor_stress_impact_loss
+				calm = minor_stress_impact_loss
+			}
+		}
+		
+		if = {
+			limit = {
+				location = {
+					has_building_with_flag = hot_springs
+				}
+			}
+			stress_impact = {
+				base = medium_stress_impact_loss
+			}
+		}
+		
+		if = {
+			limit = {
+				location = {
+					has_building_with_flag = mineral_springs
+				}
+			}
+			add_character_modifier = {
+				modifier = mineral_spring_healing_medium
+				years = 5
+			}
+		}
+		else = {
+			add_character_modifier = {
+				modifier = mineral_spring_healing_minor
+				years = 5
+			}
+		}
+		
+		scope:activity = {
+			every_attending_character = {
+				limit = { this != scope:host }
+				custom = EVERY_ACTIVITY_PARTICIPANT_EFFECT
+				stress_impact = {
+					base = minor_stress_impact_loss
+				}
+			}	
+			hidden_effect = { skip_activity_phase = yes }
+		}
+	}
+	
+	option = { # I wish I could stay longer...!
+		name =  RICEmisc.0012.b
+		if = {
+			limit = {
+				scope:activity = {
+					has_activity_option = {
+						category = special_type
+						option = RICE_hot_springs_visit_type_private
+					}
+				}
+			}
+			stress_impact = {
+				base = major_stress_impact_loss
+				lazy = minor_stress_impact_loss
+				calm = minor_stress_impact_loss
+			}	
+		}
+		else_if = {
+			limit = {
+				scope:activity = {
+					has_activity_option = {
+						category = special_type
+						option = RICE_hot_springs_visit_type_public
+					}
+				}
+			}
+			add_prestige = 50
+			stress_impact = {
+				base = medium_stress_impact_loss
+				lazy = minor_stress_impact_loss
+				calm = minor_stress_impact_loss
+			}
+		}
+		
+		if = {
+			limit = {
+				location = {
+					has_building_with_flag = hot_springs
+				}
+			}
+			stress_impact = {
+				base = massive_stress_impact_loss
+			}
+		}
+		
+		if = {
+			limit = {
+				location = {
+					has_building_with_flag = mineral_springs
+				}
+			}
+			add_character_modifier = {
+				modifier = mineral_spring_healing_major
+				years = 5
+			}
+		}
+		else = {
+			add_character_modifier = {
+				modifier = mineral_spring_healing_minor
+				years = 5
+			}
+		}
+		
+		current_travel_plan ?= {
+			delay_travel_plan = { days = 60 }
+		}
+		scope:activity = {
+			every_attending_character = {
+				limit = { this != scope:host }
+				custom = EVERY_ACTIVITY_PARTICIPANT_EFFECT
+				stress_impact = {
+					base = minor_stress_impact_loss
+				}
+			}	
+			 progress_activity_phase_after = {
+				days = 60
+			 }
+		}
+	}
+	
+}
+
+# Prepare to send Volga Bee products
+RICEborrowedmisc.0020 = {
+	type = character_event
+	title = mordvin.0020.t
+	desc = {
+		desc = mordvin.0020.desc
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					scope:actor = {
+						var:RICE_bee_gift = flag:honey
+					}
+				}
+				desc = mordvin.0020.desc.honey
+			}
+			triggered_desc = {
+				trigger = {
+					scope:actor = {
+						var:RICE_bee_gift = flag:beeswax
+					}
+				}
+				desc = mordvin.0020.desc.beeswax
+			}
+			triggered_desc = {
+				trigger = {
+					scope:actor = {
+						var:RICE_bee_gift = flag:honey_and_beeswax
+					}
+				}
+				desc = mordvin.0020.desc.honey_and_beeswax
+			}
+		}
+	}
+	theme = feast_activity
+	override_background = garden
+	
+	left_portrait = scope:actor
+	right_portrait = scope:recipient
+
+	immediate = {
+		if = {
+			limit = {
+				scope:actor = {
+					var:RICE_bee_gift = flag:honey
+				}	
+			}	
+			show_as_tooltip = {			
+				scope:actor = {
+					remove_short_term_gold = RICE_mordvin_honey_cost	
+					add_prestige = 25
+				}
+			}
+			scope:recipient = {
+				add_character_modifier = {
+					modifier = RICE_honey
+					years = 10
+				}
+				add_opinion = {
+					target = scope:actor
+					modifier = RICE_opinion_honey
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				scope:actor = {
+					var:RICE_bee_gift = flag:beeswax
+				}	
+			}	
+			show_as_tooltip = {		
+				scope:actor = {
+					remove_short_term_gold = RICE_mordvin_beeswax_cost
+					add_prestige = 75	
+				}
+			}
+			scope:recipient = {
+				add_character_modifier = {
+					modifier = RICE_beeswax
+					years = 10
+				}
+				add_opinion = {
+					target = scope:actor
+					modifier = RICE_opinion_beeswax
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				scope:actor = {
+					var:RICE_bee_gift = flag:honey_and_beeswax
+				}
+			}
+			show_as_tooltip = {
+				scope:actor = {
+					remove_short_term_gold = RICE_mordvin_honey_and_beeswax_cost
+					add_prestige = 100		
+				}
+			}
+			scope:recipient = {
+				add_character_modifier = {
+					modifier = RICE_honey_and_beeswax
+					years = 10
+				}
+				add_opinion = {
+					target = scope:actor
+					modifier = RICE_opinion_honey_and_beeswax
+				}	
+			}
+		}
+	}
+
+	option = { # OK
+		name = mordvin.0020.a
+	}
+
+	after = {
+		scope:recipient = {
+			trigger_event = RICEborrowedmisc.0021
+		}
+	}
+
+}
+
+
+
+# Gift target receives Volga bee products
+RICEborrowedmisc.0021 = {
+	type = letter_event
+	opening = {
+		desc = mordvin.0021.opening
+	}
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					scope:actor = {
+						var:RICE_bee_gift = flag:honey
+					}
+				}
+				desc = mordvin.0021.desc.honey
+			}
+			triggered_desc = {
+				trigger = {
+					scope:actor = {
+						var:RICE_bee_gift = flag:beeswax
+					}
+				}
+				desc = mordvin.0021.desc.beeswax
+			}
+			triggered_desc = {
+				trigger = {
+					scope:actor = {
+						var:RICE_bee_gift = flag:honey_and_beeswax
+					}
+				}
+				desc = mordvin.0021.desc.honey_and_beeswax
+			}
+		}
+		desc = mordvin.0021.desc
+	}
+	
+	sender = scope:actor
+	
+	immediate = {
+		show_as_tooltip = {
+			if = {
+				limit = {
+					scope:actor = {
+						var:RICE_bee_gift = flag:honey
+					}	
+				}				
+				scope:actor = {
+					remove_short_term_gold = RICE_mordvin_honey_cost	
+					add_prestige = 25
+				}
+				scope:recipient = {
+					add_character_modifier = {
+						modifier = RICE_honey
+						years = 10
+					}
+					add_opinion = {
+						target = scope:actor
+						modifier = RICE_opinion_honey
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					scope:actor = {
+						var:RICE_bee_gift = flag:beeswax
+					}	
+				}			
+				scope:actor = {
+					remove_short_term_gold = RICE_mordvin_beeswax_cost
+					add_prestige = 75	
+				}
+				scope:recipient = {
+					add_character_modifier = {
+						modifier = RICE_beeswax
+						years = 10
+					}
+					add_opinion = {
+						target = scope:actor
+						modifier = RICE_opinion_beeswax
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					scope:actor = {
+						var:RICE_bee_gift = flag:honey_and_beeswax
+					}
+				}
+				scope:actor = {
+					remove_short_term_gold = RICE_mordvin_honey_and_beeswax_cost
+					add_prestige = 100		
+				}
+				scope:recipient = {
+					add_character_modifier = {
+						modifier = RICE_honey_and_beeswax
+						years = 10
+					}
+					add_opinion = {
+						target = scope:actor
+						modifier = RICE_opinion_honey_and_beeswax
+					}	
+				}
+			}
+		}	
+	}
+
+	option = {
+		name = mordvin.0021.a
+	}
+
+	
+	after = {		
+		if = {
+			limit = { scope:actor = { has_variable = RICE_bee_gift } }
+			scope:actor = { 
+				remove_variable = RICE_bee_gift
+			}
+		}
+	}
+}
+
+
+
+
+# Purchase Volga bee products
+RICEborrowedmisc.0022 = {
+	type = character_event
+	title = mordvin.0022.t
+	desc = {
+		desc = mordvin.0022.desc
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					var:RICE_bee_product_type = flag:honey
+				}
+				desc = mordvin.0022.desc.honey
+			}
+			triggered_desc = {
+				trigger = {
+					var:RICE_bee_product_type = flag:beeswax
+				}
+				desc = mordvin.0022.desc.beeswax
+			}
+			triggered_desc = {
+				trigger = {
+					var:RICE_bee_product_type = flag:honey_and_beeswax
+				}
+				desc = mordvin.0022.desc.honey_and_beeswax
+			}
+		}
+	}
+	theme = feast_activity
+	override_background = garden
+	
+	left_portrait = root
+
+	immediate = {
+		if = {
+			limit = {
+				var:RICE_bee_product_type = flag:honey
+			}
+			remove_short_term_gold = RICE_mordvin_honey_cost
+		}
+		else_if = {
+			limit = {
+				var:RICE_bee_product_type = flag:beeswax
+			}
+			remove_short_term_gold = RICE_mordvin_beeswax_cost
+		}
+		else_if = {
+			limit = {
+				var:RICE_bee_product_type = flag:honey_and_beeswax	
+			}
+			remove_short_term_gold = RICE_mordvin_honey_and_beeswax_cost
+		}
+	}
+
+	option = { # OK
+		name = mordvin.0022.a
+		if = {
+			limit = {
+				var:RICE_bee_product_type = flag:honey
+			}
+			add_character_modifier = {
+				modifier = RICE_honey
+				years = 10
+			}
+		}
+		else_if = {
+			limit = {
+				var:RICE_bee_product_type = flag:beeswax
+			}
+			add_character_modifier = {
+				modifier = RICE_beeswax
+				years = 10
+			}
+		}
+		else_if = {
+			limit = {
+				var:RICE_bee_product_type = flag:honey_and_beeswax	
+			}
+			add_character_modifier = {
+				modifier = RICE_honey_and_beeswax
+				years = 10
+			}
+		}
+	}
+
+	after = {		
+		if = {
+			limit = { has_variable = RICE_bee_product_type }
+			remove_variable = RICE_bee_product_type
+		}
+	}
+
+}
+
+# Volga Beekeeper tribute
+RICEborrowedmisc.0023 = {
+	type = character_event
+	title = mordvin.0023.t
+	desc = mordvin.0023.desc
+	theme = feast_activity
+	override_background = garden
+	
+	right_portrait = {
+		character = root
+		animation = personality_callous
+	}
+
+	immediate = {
+		add_gold = { RICE_beekeeper_extra_tribute_min_value RICE_beekeeper_extra_tribute_max_value }
+		RICE_extract_beekeeper_tribute_effect = yes
+	}
+
+	option = { # OK
+		name = mordvin.0023.a
+	}
+
+}

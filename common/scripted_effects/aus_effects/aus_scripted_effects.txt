@@ -1,0 +1,55 @@
+﻿##################################################
+# Misc Effects
+
+apply_deep_desert_debuff_effect = {
+	if = {
+		limit = {
+			geographical_region = custom_deep_desert
+			OR = {
+				terrain = desert
+				terrain = desert_mountains
+			}
+		}
+		add_province_modifier = deep_desert_modifier
+	}
+}
+
+hre_elector_list_save_effect = {
+	ordered_in_global_list = {
+		variable = hre_elector_list
+		max = 7
+		check_range_bounds = no
+		order_by = tier
+		save_temporary_scope_as = hre_elector_title
+		title:e_riverina = {
+			if = {
+				limit = { NOT = { has_variable = hre_elector_1 } } 
+				set_variable = { name = hre_elector_1 value = scope:hre_elector_title }
+			}
+			else_if = {
+				limit = { NOT = { has_variable = hre_elector_2 } } 
+				set_variable = { name = hre_elector_2 value = scope:hre_elector_title }
+			}
+			else_if = {
+				limit = { NOT = { has_variable = hre_elector_3 } } 
+				set_variable = { name = hre_elector_3 value = scope:hre_elector_title }
+			}
+			else_if = {
+				limit = { NOT = { has_variable = hre_elector_4 } } 
+				set_variable = { name = hre_elector_4 value = scope:hre_elector_title }
+			}
+			else_if = {
+				limit = { NOT = { has_variable = hre_elector_5 } } 
+				set_variable = { name = hre_elector_5 value = scope:hre_elector_title }
+			}
+			else_if = {
+				limit = { NOT = { has_variable = hre_elector_6 } } 
+				set_variable = { name = hre_elector_6 value = scope:hre_elector_title }
+			}
+			else_if = {
+				limit = { NOT = { has_variable = hre_elector_7 } } 
+				set_variable = { name = hre_elector_7 value = scope:hre_elector_title }
+			}
+		}
+	}
+}

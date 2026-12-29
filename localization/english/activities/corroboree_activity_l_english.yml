@@ -1,0 +1,92 @@
+﻿l_english:
+ activity_corroboree_host_desc:0 "$EFFECT_LIST_BULLET$ Hosts will gain a modifer whose effects differ depending on their [intent|E]\n$EFFECT_LIST_BULLET$ Host will gain [opinion|E] with guests"
+ activity_corroboree:0 "Corroboree"
+ activity_corroboree_name:0 "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Corroboree"
+ 
+ activity_corroboree_selection_tooltip:0 "Summon guests for a festive [GetActivityType( 'activity_corroboree' ).GetName]"
+ activity_corroboree_desc:0 "A Corroboree is a traditional festival of the [ROOT.Char.GetCulture.GetNameNoTooltip]. It's celebrations involve dancing, gift-giving, playing games and allocating time for resolving community disagreements."
+ activity_corroboree_conclusion_desc:0 "The attendants depart, the obligations of our community resolved, The spiritual forces of the world appeased and the traditions of our culture, the oldest in the world, have been fufilled. Another Corroboree has come to an end."
+ activity_corroboree_province_desc:0 ""
+ activity_corroboree_guest_desc:0 ""
+ 
+ corroboree_type_spiritual: "Spiritual"
+ corroboree_type_spiritual_desc:0 "\n$EFFECT_LIST_BULLET$ Gain a larger amount of [piety_i|E] [piety|E]\n$EFFECT_LIST_BULLET$ Gain a small amount of [prestige_i|E] [prestige|E]\n$EFFECT_LIST_BULLET$ Lose a small amount of [stress_loss_i|E] [stress|E]\n$EFFECT_LIST_BULLET$ Gain a [modifier|E]\n\n#weak This Corroboree gathering has more spiritual overtones, in which we revere our connection to the land, to our gods, our elders past and present, in the great channel of tradition all the way back to the ancient dreamtime.#!"
+ corroboree_type_festivity: "Festive"
+ corroboree_type_festivity_desc:0 "\n$EFFECT_LIST_BULLET$ Lose much more [stress_loss_i|E] [stress|E] compared to the other options\n$EFFECT_LIST_BULLET$ Gain [prestige_i|E] [prestige|E]\n$EFFECT_LIST_BULLET$ Gain [legitimacy_i|E] [legitimacy|E]\n$EFFECT_LIST_BULLET$ Gain a small amount of [piety_i|E] [piety|E]\n$EFFECT_LIST_BULLET$ Gain a small amount of [dynasty_prestige_i|E] [dynasty_prestige|E]\n$EFFECT_LIST_BULLET$ Gain [opinion|E] with Guests\n$EFFECT_LIST_BULLET$ Gain a [modifier|E] \n\n#weak This Corroboree gathering has more festive overtones, in which we celebrate the great joys of life and tell our stories and songs around the great fire, binding our communities together in harmony#!"
+ corroboree_type_warlike: "Warlike"
+ corroboree_type_warlike_desc:0 "\n$EFFECT_LIST_BULLET$ Gain a [modifier|E]\n$EFFECT_LIST_BULLET$ Gain a small amount of [prestige_i|E] [prestige|E]\n$EFFECT_LIST_BULLET$ Gain a small amount of [legitimacy_i|E] [legitimacy|E] \n\n#weak This Corroboree gathering has more warlike overtones, in which we invoke the protection of the spirits and awaken the courage of the people, as we prepare to strike out against our common enemies#!"
+ 
+ 
+ corroboree.0001.t:0 "The Call"
+ corroboree.0001.desc:0 "I have called for a corroboree to gather my community. Across our country, the mobs converge on [location.GetName]."
+ corroboree.0001.a:0 "Coo-ee!"
+ 
+ corroboree.0002.t:0 "The Song and Dance"
+ corroboree.0002.desc:0 "The fire roars, and the attendants gather in its warm, orange glow. Slowly the beat of clapsticks rises, the dancers respond with the stomping of their feet, circling around the blaze. Voices add to the music, chanting the stories of the [ROOT.Char.GetCulture.GetNameNoTooltip] and [ROOT.Char.GetFaith.HighGodName]. The guests begin to mingle, talk and sing. Children run and play. The people of our community chat and spin yarns."
+ corroboree.0002.a:0 "Let the Festivities begin!"
+
+ corroboree.0003.t:0 "The Song and Dance"
+ corroboree.0003.desc:0 "I can feel the weight of our ancient spirituality on me tonight. The Dreaming is close, our ancestors watch us from beyond death with mirth and recognition. The men and women divide themselves into groups to conduct their Business; rituals in which the young boys and girls are initated into society and adulthood. Together we appease the Law, the very Law our ancestors were given so long ago."
+ corroboree.0003.a:0 "It is a good law."
+ 
+ corroboree.0004.t:0 "The Song and Dance"
+ corroboree.0004.desc:0 "The jovial character of the Corroboree is lost, instead there is a tension that builds beneath the surface, ready to burst. Our dances are sharp and violent, we carry our weapons as we perform. The trespasses of our enemies are made known, and we swear to make it right by our law."
+ corroboree.0004.a:0 "Let's get to work."
+
+ corroboree.0005.t:0 "Missing the Corroboree"
+ corroboree.0005.desc:0 "Your absence at the Corroborees have become noted. The leaders of the clans and families whisper that you transgress the law, that you do not care for the community - or the culture. The Corroboree is not just a social gathering, it is a commitment to past, present and future, a commitment to the living land and the people as but one part of it. It is a commitment you have not fufilled."
+ corroboree.0005.flavor:0 "You haven't attended or hosted the Corroboree [activity|E] in some time."
+ corroboree.0005.a:0 "Maybe its time."
+
+ corroboree.0006.t:0 "The Song and Dance"
+ corroboree.0006.desc:0 "You have arrived in [location.GetName], where [host.GetName] has organised a Corroboree. Around you the clans arrive, you see some names you know and some that you don't, but you know each belongs here - together."
+
+ corroboree.1001.t:0 "Forming a confederation"
+ corroboree.1001.desc:0 "Beside the fire is [recipient.GetTitledFirstName], whose forces are respectable and troubles are similar to your own. To broach the heavy topic of confederation, perhaps you should offer a gift to persuade them."
+ corroboree.1001.a:0 "They understand the need."
+ corroboree.1001.a.tt:0 "You suggest confederation without any gift"
+ corroboree.1001.b:0 "An offer of Herd, perhaps"
+ corroboree.1001.c:0 "Surely they respect me enough"
+ corroboree.1001.d:0 "I'll remind them of their favours"
+ corroboree.1001.e:0 "Perhaps someone else..."
+
+ corroboree.1002.t:0 "An offer of confederation"
+ corroboree.1002.desc:0 "Approaching you beside the fire is [actor.GetTitledFirstName], whose forces are respectable and troubles are similar to your own. They suggest that a confederation is the best course in these trying times."
+ corroboree.1002.herd:0 " To convince you, they offer a generous portion of their herd."
+ corroboree.1002.prestige:0 " If you do, perhaps some of their fame may become yours."
+ corroboree.1002.hook:0 " They are quick to suggest that certain favours you owe might be forgiven."
+ 
+
+ corroboree.1002.yes:0 "Our forces shall stand united!"
+ corroboree.1002.no:0 "I can't help you, [actor.GetFirstName]."
+
+
+
+
+
+ standard_corroboree_modifier:0 "Standard Corroboree"
+ standard_corroboree_modifier_desc:0 "This Character hosted a Corroboree."
+ 
+ culture_parameter_can_host_corroboree:0 "Ruler are able to host and participate in Corroborees"
+ 
+ aus_corroboree_begin_phase:0 "Corroboree"
+ aus_corroboree_begin_phase_desc:0 "The Meeting at a Corroboree"
+ 
+ corroboree_festive_modifier:0 "Hosted festive Corroboree"
+ corroboree_festive_modifier_desc:0 "This character hosted a Festive Corroboree"
+ corroboree_spiritual_modifier:0 "Hosted spiritual Corroboree"
+ corroboree_spiritual_modifier_desc:0 "This character hosted a spiritual Corroboree"
+ corroboree_warlike_modifier:0 "Hosted warlike Corroboree"
+ corroboree_warlike_modifier_desc:0 "This character hosted a warlike Corroboree"
+ corroboree_attend_festive_modifier:0 "Attended festive Corroboree"
+ corroboree_attend_festive_modifier_desc:0 "This character attended a festive Corroboree"
+ corroboree_attend_spiritual_modifier:0 "Attended spiritual Corroboree"
+ corroboree_attend_spiritual_modifier_desc:0 "This character attended a spiritual Corroboree"
+ corroboree_attend_warlike_modifier:0 "Attended warlike Corroboree"
+ corroboree_attend_warlike_modifier_desc:0 "This character attended a warlike Corroboree"
+ 
+ attend_corroboree_intent_desc:0 "Attend the Corroboree, revel in its purpose and celebrate your cultural continuity." 
+ attend_corroboree_intent:0 "Attend Corroboree"
+
+ start_confederation_intent:0 "Start Confederation"
+ start_confederation_intent_desc:0 "Aim to form a Confederation with like-minded guests." 

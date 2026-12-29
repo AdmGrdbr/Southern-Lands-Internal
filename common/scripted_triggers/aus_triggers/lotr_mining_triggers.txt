@@ -1,0 +1,294 @@
+﻿
+can_mine_trigger = {
+	NOR = {
+		has_trait = wounded_2
+		has_trait = wounded_3
+		has_trait = infirm
+		has_trait = maimed
+		has_trait = blind
+	}
+	has_contagious_deadly_disease_trigger = no
+}
+
+miner_lifestyle_track_less_trigger = {
+	has_trait = lifestyle_miner
+	has_trait_xp = {
+		trait = lifestyle_miner
+		track = $TRACK$
+		value < $LESS_THAN$
+	}
+}
+
+miner_lifestyle_track_greater_equal_trigger = {
+	has_trait = lifestyle_miner
+	has_trait_xp = {
+		trait = lifestyle_miner
+		track = $TRACK$
+		value >= $GREATER_EQUAL$
+	}
+}
+
+# Murderising
+
+mining_murder_target_trigger = {
+	OR = {
+		# Intent
+		AND = {
+			has_activity_intent = murder_attendee_intent
+			intent_target ?= { mining_valid_accidental_murder_target_trigger = yes }
+		}
+		# Schemes
+		scope:activity = {
+			any_attending_character = {
+				this != root
+				mining_valid_accidental_murder_target_trigger = yes
+				OR = {
+					# Rival
+					has_relation_rival = root
+					# Scheme
+					any_targeting_scheme = { mining_murder_scheme_target_trigger = yes }
+				}
+				save_temporary_scope_as = murder_target_temp
+			}
+		}
+		# Is trying to murder
+		var:mining_murder_attempt ?= {
+			mining_valid_accidental_murder_target_trigger = yes
+			save_temporary_scope_as = murder_target_temp
+		}
+	}
+	# Not put off murder already
+	NAND = {
+		exists = scope:murder_target_temp
+		var:mining_murder_defer ?= scope:murder_target_temp
+	}
+}
+
+mining_valid_accidental_murder_target_trigger = {
+	is_alive = yes
+	NOT = { has_character_flag = not_slaying }
+	is_participant_in_activity = scope:activity
+}
+
+mining_murder_scheme_target_trigger = {
+	scheme_type = murder
+	OR = {
+		scheme_owner = root
+		any_scheme_agent_character = { this = root }
+	}
+	scheme_progress > 3
+}
+
+mining_murder_intent_target_trigger = {
+	has_activity_intent = murder_attendee_intent
+	exists = intent_target
+	intent_target = { mining_valid_accidental_murder_target_trigger = yes }
+	save_temporary_scope_as = murder_target_temp
+}
+
+mining_valid_murder_accomplice_trigger = {
+	this != root
+	is_adult = yes
+	is_participant_in_activity = scope:activity
+	save_temporary_scope_as = murderer_temp
+}
+
+mining_elective_accomplice_trigger = {
+	mining_accomplice_general_trigger = {
+		MURDERER = $MURDERER$
+		TARGET = $TARGET$
+	}
+	save_temporary_scope_as = elector_temp
+	$MURDERER$ = {
+		has_election_vote_of = {
+			who = scope:elector_temp
+			title = $TARGET$.primary_title
+		}
+	}
+}
+
+mining_claimant_faction_trigger = {
+	faction_is_type = claimant_faction
+	exists = special_character
+	special_character = $MURDERER$
+	exists = special_title
+	special_title = $TARGET$.primary_title
+}
+
+mining_murder_risk_trigger = {
+	is_adult = yes
+	OR = {
+		# Scheme
+		is_scheming_against = {
+			target = root
+			type = murder
+		}
+		# Intent
+		AND = {
+			mining_murder_intent_target_trigger = yes
+			intent_target = root
+		}
+		AND = {
+			exists = var:mining_murder_attempt
+			var:mining_murder_attempt = root
+		}
+	}
+}
+
+mining_potential_murder_risk_trigger = {
+	is_adult = yes
+	NOT = {
+		has_any_good_relationship_with_character_trigger = { CHARACTER = root }
+	}
+	OR = {
+		# Rival
+		has_relation_rival = root
+		# Feud
+		house_has_feud_relation_with_trigger = { TARGET = root }
+		# Heir
+		AND = {
+			this = root.player_heir
+			NOT = {
+				has_any_good_relationship_with_character_trigger = { CHARACTER = root.player_heir }
+			}
+			opinion = {
+				target = root
+				value <= 20
+			}
+			NOR = {
+				has_trait = craven
+				has_trait = honest
+				has_trait = content
+			}
+		}
+		AND = {
+			exists = var:mining_murder_attempt
+			var:mining_murder_attempt = root
+		}
+	}
+	can_start_scheme = {
+		type = murder
+		target_character = root
+	}
+	trigger_if = {
+		limit = {
+			OR = {
+				is_close_family_of = root
+				is_consort_of = root
+			}
+		}
+		OR = {
+			has_relation_rival = root
+			NOR = {
+				has_trait = compassionate
+				has_trait = just
+			}
+		}
+	}
+	opinion = {
+		target = root
+		value <= -25
+	}
+}
+
+mining_accomplice_general_trigger = {
+	is_ai = yes
+	is_participant_in_activity = scope:activity
+	NOR = {
+		this = $TARGET$
+		this = $MURDERER$
+		has_any_good_relationship_with_character_trigger = { CHARACTER = $TARGET$ }
+	}
+	OR = {
+		has_any_good_relationship_with_character_trigger = { CHARACTER = $MURDERER$ }
+		has_relation_rival = root
+		NOR = {
+			has_trait = craven
+			has_trait = honest
+			has_trait = content
+		}
+	}
+}
+
+####
+
+valid_mining_activity_location = {
+	OR = {
+		has_province_modifier = mining_gold_province_modifier
+		has_province_modifier = mining_iron_province_modifier
+		has_province_modifier = mining_coal_province_modifier
+		has_province_modifier = mining_gems_province_modifier
+		has_province_modifier = mining_base_province_modifier
+	}
+}
+
+mining_common_any_province = {
+	OR = {
+		mining_common_coal_province = yes
+		mining_common_iron_province = yes
+		mining_common_gold_province = yes
+		mining_common_gems_province = yes
+	}
+}
+
+mining_common_gold_province = {
+	geographical_region = mineral_gold_region
+}
+mining_common_iron_province = {
+	geographical_region = mineral_iron_region
+}
+mining_common_coal_province = {
+	geographical_region = mineral_coal_region
+}
+
+mining_common_gems_province = {
+	OR = {
+		geographical_region = mineral_opal_region
+		geographical_region = mineral_diamond_region
+	}
+}
+mining_common_diamond_province = {
+	geographical_region = mineral_diamond_region
+}
+
+mining_common_lead_province = {
+	always = no
+}
+
+mining_common_silver_province = {
+	always = no
+}
+mining_common_tin_province = {
+	always = no
+}
+mining_common_copper_province = {
+	always = no
+}
+
+mining_common_ruby_province = {
+	always = no
+}
+
+mining_common_sapphire_province = {
+	always = no
+}
+
+mining_common_emerald_province = {
+	always = no
+}
+
+mining_common_amethyst_province = {
+	always = no
+}
+
+mining_common_onyx_province = {
+	always = no
+}
+
+mining_common_peridot_province = {
+	always = no
+}
+
+mining_common_quartz_province = {
+	always = no
+}

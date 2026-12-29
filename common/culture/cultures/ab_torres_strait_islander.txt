@@ -1,0 +1,39 @@
+﻿torres_strait_islander = {
+    color = {  0 103 71  }
+    created = 10.1.1
+    history_loc_override = aboriginal_history_loc
+	    
+    ethos = ethos_spiritual
+    heritage = heritage_torres_strait
+    language = language_yumplatok
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_torres_strait_islander
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+	    
+    traditions = {
+		tradition_fishermen
+		tradition_zealous_people
+		tradition_artisans
+		tradition_pearl_diving
+	}
+        
+	coa_gfx = { #placeholder
+		arnhem_group_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		african_clothing_gfx
+		western_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = african
+        
+	}
+}

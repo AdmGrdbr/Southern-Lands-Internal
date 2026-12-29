@@ -94,7 +94,7 @@ tamaki = {
 akarana = {
     trigger = {
         scope:culture = { has_cultural_pillar = heritage_maori }
-        capital_county = title:c_nz_auckland
+        capital_county = title:c_auckland
 	}
 }
 
@@ -114,8 +114,8 @@ hauauru = {
     trigger = {
         scope:culture = { has_cultural_pillar = heritage_maori }
         OR = {
-            has_primary_title = title:k_waikato
-            capital_county.kingdom = title:k_waikato
+            has_primary_title = title:k_waitako
+            capital_county.kingdom = title:k_waitako
         }
 	}
 }

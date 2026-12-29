@@ -1,0 +1,95 @@
+﻿l_english:
+ 
+ trait_trait_totem_kangaroo:0 "Kangaroo Totem"
+ trait_totem_kangaroo_desc:0 "At birth, this character became associated with a local Kangaroo"
+ trait_totem_kangaroo_character_desc:0 "At birth, this character became associated with a local Kangaroo"
+
+ trait_trait_totem_wallaby:0 "Wallaby Totem"
+ trait_totem_wallaby_desc:0 "At birth, this character became associated with a local Wallaby"
+ trait_totem_wallaby_character_desc:0 "At birth, this character became associated with a local Wallaby"
+ 
+ trait_trait_totem_snake:0 "Snake Totem"
+ trait_totem_snake_desc:0 "At birth, this character became associated with a local Snake"
+ trait_totem_snake_character_desc:0 "At birth, this character became associated with a local Snake"
+ 
+ trait_trait_totem_lizard:0 "Lizard Totem"
+ trait_totem_lizard_desc:0 "At birth, this character became associated with a local Lizard"
+ trait_totem_lizard_character_desc:0 "At birth, this character became associated with a local Lizard"
+
+ trait_trait_totem_bird:0 "Bird Totem"
+ trait_totem_bird_desc:0 "At birth, this character became associated with a local bird"
+ trait_totem_bird_character_desc:0 "At birth, this character became associated with a local bird"
+
+ trait_trait_totem_fish:0 "Fish Totem"
+ trait_totem_fish_desc:0 "At birth, this character became associated with a local fish"
+ trait_totem_fish_character_desc:0 "At birth, this character became associated with a local fish"
+
+ trait_trait_totem_dingo:0 "Dingo Totem"
+ trait_totem_dingo_desc:0 "At birth, this character became associated with a local dingo"
+ trait_totem_dingo_character_desc:0 "At birth, this character became associated with a local dingo"
+
+ trait_trait_totem_tree:0 "Tree Totem"
+ trait_totem_tree_desc:0 "At birth, this character became associated with a local tree"
+ trait_totem_tree_character_desc:0 "At birth, this character became associated with a local tree"
+
+ trait_trait_totem_insect:0 "Insect Totem"
+ trait_totem_insect_desc:0 "At birth, this character became associated with a local insect"
+ trait_totem_insect_character_desc:0 "At birth, this character became associated with a local insect"
+
+ trait_trait_totem_emu:0 "Emu Totem"
+ trait_totem_emu_desc:0 "At birth, this character became associated with a local emu"
+ trait_totem_emu_character_desc:0 "At birth, this character became associated with a local emu"
+
+ trait_taboo_desc:0 "This character has violated the laws of their faith, and is shunned from society."
+ trait_taboo_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] has violated the laws of [ROOT.Char.GetFaith.GetAdjective], and is shunned from society."
+ trait_taboo:0 "Taboo"
+
+
+ trait_baptised:0 "Baptised"
+ trait_baptised_desc:0 "This character has been anonited in holy water."
+
+
+ trait_lifestyle_miner:0 "Miner"
+ trait_lifestyle_miner_desc:0 "Descending into the depths, this character seeks treasures from the heart of the earth."
+ trait_lifestyle_miner_character_desc:0 "Descending into the depths, [ROOT.GetCharacter.GetFirstNameNoTooltip] seeks treasures from the heart of the earth."
+ trait_track_hewer:0 "Hewer"
+ trait_track_hewer_desc:0 "With pickaxe in hand and song in throat, the riches of the earth are laid bare."
+ trait_track_prospector:0 "Prospector"
+ trait_track_prospector_desc:0 "Surveying new caverns and tunnels, this character has a talent for finding new gems and ores."
+ trait_track_prospector_character_desc:0 "Surveying new caverns and tunnels, [ROOT.GetCharacter.GetFirstNameNoTooltip] has a talent for finding new gems and ores."
+
+ trait_freemason:1 "Freemason"
+ trait_lifestyle_freemason:1 "Freemason"
+ trait_track_lifestyle_freemason:0 "Freemason"
+ trait_track_lifestyle_freemason_desc:0 "This one seeks to climb the degrees of Freemasonry and learn the unknown secrets."
+ trait_freemason_desc:0 "This one seeks to climb the degrees of Freemasonry and learn the unknown secrets."
+ trait_freemason_1: "Entered Apprentice"
+ trait_freemason_1_desc:0 "This Freemason has been introduced to the basic Masonic secrets of ritual, belief and morality."
+ trait_freemason_1_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] has been introduced to the basic Masonic secrets of ritual, belief and morality."
+ trait_freemason_2: "Fellow Craft"
+ trait_freemason_2_desc:0 "This Freemason pursues a greater level of understanding in philosophy, enlightenment and wisdom."
+ trait_freemason_2_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] pursues a greater level of understanding in philosophy, enlightenment and wisdom."
+ trait_freemason_3: "Master Mason"
+ trait_freemason_3_desc:0 "This Freemason has achieved an advanced level of wisdom and morality, privy to secrets that few will ever know."
+ trait_freemason_3_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] has achieved an advanced level of wisdom and morality, privy to secrets that few will ever know."
+ 
+ ## Borrowed from LOTR
+ #Lifestyle Traits
+ trait_lifestyle_mariner:0 "Mariner"
+ trait_track_lifestyle_mariner:0 "Mariner"
+ trait_track_lifestyle_mariner_desc:0 "The sea is always right!"
+
+ trait_mariner_1:0 "Sailor"
+ trait_mariner_1_desc:0 "An amateur seafarer, the Sailor enjoys spending their time learning to sail and command a ship."
+ trait_mariner_1_character_desc:0 "An amateur seafarer, [ROOT.GetCharacter.GetFirstNameNoTooltip] enjoys spending [ROOT.GetCharacter.GetHerHis] time learning to sail and command a ship."
+
+ trait_mariner_2:0 "Mariner"
+ trait_mariner_2_desc:0 "A seasoned seafarer, the Mariner knows more than a little of the ways of the sea, ships, and those who sail them."
+ trait_mariner_2_character_desc:0 "A seasoned seafarer, [ROOT.GetCharacter.GetFirstNameNoTooltip] knows more than a little of the ways of the sea, ships, and those who sail them."
+
+ trait_mariner_3:0 "Master Mariner"
+ trait_mariner_3_desc:0 "A veteran of a hundred voyages, the Master Mariner is unmatched in their command of ship and crew, deftly braving storms that would doom lesser sailors."
+ trait_mariner_3_character_desc:0 "A veteran of a hundred voyages, [ROOT.GetCharacter.GetFirstNameNoTooltip] is unmatched in [ROOT.GetCharacter.GetHerHis] command of ship and crew, deftly braving storms that would doom lesser sailors."
+
+ court_position_lifestyle_mariner:0 "[GetTrait('lifestyle_mariner').GetName( ROOT.Char )]"
+ culture_parameter_sailor_traits_more_xp:0 "[characters|E] gain more [GetTrait('lifestyle_mariner').GetName(GetNullCharacter)] [trait_level_track_xp|E]"

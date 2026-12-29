@@ -12,21 +12,21 @@ become_tributary_interaction = {
 	desc = become_tributary_interaction_desc
 
 	is_shown = {
-		scope:recipient = {
-			is_independent_ruler = yes # while it's possible for tributaries to have their own tributaries, it should not be possible to create a tributary relationship with a non-independent ruler
-			NOR = {
-				this = scope:actor
-				this = scope:actor.suzerain
-				top_suzerain ?= scope:actor
-			}
-			can_have_tributaries_trigger = yes
-		}
 		scope:actor = {
 			trigger_if = {
 				limit = { is_ai = yes }
 				current_military_strength < scope:recipient.one_and_a_half_times_current_military_strength
 				primary_title.tier < scope:recipient.primary_title.tier
 			}
+		}
+		scope:recipient = {
+			is_independent_ruler = yes # while it's possible for tributaries to have their own tributaries, it should not be possible to create a tributary relationship with a non-independent ruler
+			NOR = {
+				this = scope:actor
+				this = scope:actor.suzerain
+				top_suzerain = scope:actor
+			}
+			can_have_tributaries_trigger = yes
 		}
 	}
 
@@ -54,7 +54,7 @@ become_tributary_interaction = {
 			limit = {
 				scope:recipient = { government_has_flag = government_is_mandala }
 				scope:actor = {
-					OR = {
+					OR = { 
 						government_has_flag = government_is_tribal
 						government_has_flag = government_is_mandala
 					}
@@ -70,10 +70,28 @@ become_tributary_interaction = {
 			}
 		}
 		scope:actor = {
-			is_available_allow_travelling = yes
+			is_physically_able = yes
+			is_travelling = no
+			NOT = { exists = involved_activity }
 			is_confederation_member = no
 			is_at_war = no
 		}
+		# trigger_if = {
+		# 	limit = { scope:recipient = title:h_china.holder }
+		# 	scope:actor = {
+		# 		custom_tooltip = {
+		# 			text = neighbor_is_china
+		# 			is_tributary = no
+		# 			is_independent_ruler = yes
+		# 			OR = {
+		# 				has_variable = wants_to_become_tributary_of_china
+		# 				any_neighboring_and_across_water_top_liege_realm_owner = {
+		# 					primary_title = title:h_china
+		# 				}
+		# 			}
+		# 		}
+		# 	}
+		# }
 	}
 
 	needs_confirmation = {
@@ -93,7 +111,7 @@ become_tributary_interaction = {
 	send_option = {
 		flag = normal_obligations
 		localization = normal_tributary_obligations
-		starts_enabled = { always = yes }
+		starts_enabled = { always = yes	}
 	}
 
 	# High starting obligations
@@ -151,72 +169,6 @@ become_tributary_interaction = {
 	}
 
 	on_accept = {
-		#Non-mandala existing suzerains get really pissed
-		if = {
-			limit = {
-				scope:actor.suzerain ?= {
-					NOR = {
-						government_has_flag = government_is_mandala
-						this = scope:actor
-					}
-				}
-			}
-			scope:actor.suzerain = {
-				if = {
-					limit = {
-						has_relation_rival = scope:actor
-					}
-					scope:actor = {
-						set_relation_nemesis = {
-							reason = rival_disloyal_tributary
-							target = scope:actor.suzerain
-						}
-					}
-					
-				}
-				else = {
-					scope:actor = {
-						set_relation_rival = {
-							reason = rival_disloyal_tributary
-							target = scope:actor.suzerain
-						}
-					}
-				}
-				add_opinion = {
-					modifier = betrayal_opinion
-					target = scope:actor
-					opinion = -75
-				}
-				
-				if = {
-					limit = {
-						NOT = {
-							any_claim = {
-								this = scope:actor.primary_title
-							}
-						}
-					}
-					add_unpressed_claim = scope:actor.primary_title
-				}
-			}
-		}
-		#Mandala suzerain is a little annoyed
-		else_if = {
-			limit = {
-				scope:actor.suzerain ?= {
-					NOT = {
-						this = scope:actor
-					}
-				}
-			}
-			scope:actor.suzerain = {
-				add_opinion = {
-					modifier = betrayal_opinion
-					target = scope:actor
-					opinion = -30
-				}
-			}
-		}
 		if = {
 			limit = { scope:recipient = { highest_held_title_tier < tier_hegemony } }
 			scope:actor = {
@@ -265,10 +217,9 @@ become_tributary_interaction = {
 	}
 
 	is_available = {
-		is_landed = yes # Landless have no realm to render tribute from;
-		top_liege ?= this # You have to be independent - This check exists to prevent a lot of edge-cases where you can change liege
-		is_confederation_member = no
 		NOT = { government_has_flag = cannot_be_vassal_or_liege }
+		top_liege = this # You have to be independent - This check exists to prevent a lot of edge-cases where you can change liege
+		is_confederation_member = no
 	}
 
 	ai_targets = {
@@ -328,13 +279,13 @@ become_tributary_interaction = {
 			add = -100
 		}
 		# Different faith, no pluralism
-		modifier = {
+		modifier = { 
 			desc = offer_vassalization_interaction_aibehavior_differentfaith_tt
 			trigger = {
 				scope:actor = {
 					NOR = { # Of two different faiths AND the potential vassal's faith is not pluralistic.
 						faith = scope:recipient.faith
-						rite = { rite_has_doctrine = doctrine_pluralism_pluralistic }
+						faith = { has_doctrine = doctrine_pluralism_pluralistic }
 					}
 				}
 			}
@@ -365,7 +316,7 @@ become_tributary_interaction = {
 			}
 		}
 		# Cultural Acceptance
-		modifier = {
+		modifier = { 
 			scope:actor = {
 				NOT = { # cultural condition below doesn't have to apply if both actor and recipient have nomadic_philosophy
 					has_trait = nomadic_philosophy
@@ -386,7 +337,7 @@ become_tributary_interaction = {
 			desc = cultural_acceptance_interaction_reason
 		}
 		# Same language
-		modifier = {
+		modifier = { 
 			add = 5
 			desc = speaks_same_language_interaction_reason
 			trigger = {
@@ -478,7 +429,7 @@ become_tributary_interaction = {
 						any_neighboring_top_liege_realm_owner = {
 							has_unruined_mandala_capital_trigger = yes
 							government_has_flag = government_is_mandala
-							NOR = {
+							NOR = { 
 								this = scope:recipient
 								this = scope:actor
 							}
@@ -487,14 +438,14 @@ become_tributary_interaction = {
 						any_neighboring_top_suzerain_realm_owner = {
 							has_unruined_mandala_capital_trigger = yes
 							government_has_flag = government_is_mandala
-							NOR = {
+							NOR = { 
 								this = scope:recipient
 								this = scope:actor
 							}
 							save_temporary_scope_as = suzerain_comparison
 						}
 					}
-				}
+				}	
 				always = yes
 			}
 			trigger_else = { always = no }
@@ -528,7 +479,7 @@ become_tributary_interaction = {
 			add = tgp_sea_legacy_tributary_acceptance_value
 		}
 		# I am higher rank than you
-		modifier = {
+		modifier = { 
 			desc = tributary_interaction_aibehavior_recipient_tier_tt
 			trigger = {
 				scope:actor = {
@@ -537,13 +488,13 @@ become_tributary_interaction = {
 			}
 			add = {
 				value = scope:actor.highest_held_title_tier
-				subtract = scope:recipient.highest_held_title_tier
+				subtract = scope:recipient.highest_held_title_tier 
 				multiply = 50
 				multiply = -1
 			}
 		}
 		# Same Faith and Actor is a god King
-		modifier = {
+		modifier = { 
 			desc = embrace_as_tributary_interaction_same_faith
 			scope:recipient = {
 				faith = scope:actor.faith
@@ -554,12 +505,16 @@ become_tributary_interaction = {
 			}
 		}
 		# Different faith, no pluralism.
-		modifier = {
+		modifier = { 
 			desc = offer_vassalization_interaction_aibehavior_differentfaith_tt
 			trigger = {
-				NOR = { # Of two different faiths AND the potential tributary's faith is not pluralistic
-					scope:recipient.faith = scope:actor.faith
-					scope:recipient.rite = { rite_has_doctrine = doctrine_pluralism_pluralistic }
+				scope:recipient = {
+					faith = {
+						NOR = { # Of two different faiths AND the potential tributary's faith is not pluralistic
+							this = scope:actor.faith
+							has_doctrine = doctrine_pluralism_pluralistic
+						}
+					}
 				}
 			}
 			add = {
@@ -589,12 +544,29 @@ become_tributary_interaction = {
 			}
 		}
 		# Different religion Family - We prefer god kings to be vaguely within our own world view
-		modifier = {
+		modifier = { 
 			desc = embrace_as_tributary_interaction_other_religion_family
-			scope:actor = {
-				NOR = {
-					government_has_flag = government_is_wanua
-					faith = { faith_is_in_same_rf = { FAITH = scope:recipient.faith } }
+			scope:actor = { 	
+				NOT = { government_has_flag = government_is_wanua }
+			}
+			scope:recipient.faith.religion = {
+				switch = {
+					trigger = is_in_family
+					rf_pagan = {
+						scope:actor.faith.religion = { NOT = { is_in_family = rf_pagan } }
+					}
+					rf_eastern = {
+						scope:actor.faith.religion = { NOT = { is_in_family = rf_eastern } }
+					}
+					rf_abrahamic = {
+						scope:actor.faith.religion = { NOT = { is_in_family = rf_abrahamic } }
+					}
+					rf_indigenous = {
+						scope:actor.faith.religion = { NOT = { is_in_family = rf_indigenous } }
+					}
+					rf_anachronous = {
+						scope:actor.faith.religion = { NOT = { is_in_family = rf_anachronous } }
+					}
 				}
 			}
 			add = -25
@@ -616,7 +588,7 @@ become_tributary_interaction = {
 					limit = {
 						scope:recipient = {
 							OR = {
-								government_has_mechanic = administrative
+								government_allows = administrative
 								government_is_japanese_trigger = yes
 								government_has_flag = government_is_nomadic
 							}
@@ -638,25 +610,25 @@ become_tributary_interaction = {
 			}
 		}
 		#Far away
-		modifier = {
+		modifier = { 
 			desc = offer_vassalization_interaction_aibehavior_remoterealm_tt
 			trigger = {
-				# Distance leads: every recipient list here is a neighbour list, so most candidates fail it before the border scan below runs
-				trigger_if = { #Islands we can get farther away
-					limit = {
-						scope:actor.capital_county = { is_coastal_county = yes }
-					}
-					scope:actor.capital_province = { squared_distance = { target = scope:recipient.capital_province value >= squared_distance_huge } }
-				}
-				trigger_else = { #Inland is harder
-					scope:actor.capital_province = { squared_distance = { target = scope:recipient.capital_province value >= squared_distance_major } }
-				}
 				scope:recipient = {
 					NOT = {
 						any_land_neighboring_realm_with_tributaries_owner = {
 							this = scope:actor
 						}
 					}
+				}
+				trigger_if = { #Islands we can get farther away
+					limit = {
+						scope:actor.capital_county = { is_coastal_county = yes }
+						any_sub_realm_county = { is_coastal_county = yes }
+					}
+					scope:actor.capital_province = { squared_distance = { target = scope:recipient.capital_province value >= squared_distance_huge } }
+				}
+				trigger_else = { #Inland is harder
+					scope:actor.capital_province = { squared_distance = { target = scope:recipient.capital_province value >= squared_distance_major } }
 				}
 			}
 			add = -250
@@ -818,7 +790,7 @@ become_tributary_interaction = {
 		# OPINION INFLUENCE
 		opinion_modifier = { # Compare Opinion modifier.
 			trigger = {
-				NOT = {
+				NOT = { 
 					scope:recipient = { government_has_flag = government_is_mandala }
 				}
 			}
@@ -852,43 +824,31 @@ demand_tributary_interaction = {
 
 	desc = demand_tributary_interaction_desc
 
-	is_available = {
-		trigger_if = {
-			limit = { is_ai = yes }
-			highest_held_title_tier > 1 # at least a count-level ruler
-			is_independent_ruler = yes
-
-			# Hegemonic Tributary AIs never proactively demand tributaries, they wait for offers instead
-			NOT = { highest_held_title_tier >= tier_hegemony }
-		}
-	}
-
 	is_shown = {
-		scope:puppet_or_actor ?= {
+		scope:actor = {
+			NOT = {
+				this = scope:recipient
+				top_suzerain = scope:recipient.top_suzerain # ensures the actor and recipient is not already in the same "suzerain bloc"
+			}
 			can_get_tributaries_peacefully_trigger = yes
-			is_landed = yes # Landless have no realm to render tribute from
+
+			highest_held_title_tier < tier_hegemony # hegemonies get tributaries from exacting tribute
+
 			#Mandala Embraces; not Demand
 			trigger_if = {
-				limit = {
-					scope:puppet_or_actor ?= { government_has_flag = government_is_mandala }
+				limit = { 
+					scope:actor = { government_has_flag = government_is_mandala }
 				}
 				always = no
 			}
 			trigger_else = { can_get_tributaries_peacefully_trigger = yes }
-
-			highest_held_title_tier < tier_hegemony # hegemonies get tributaries from exacting tribute
-
-			NOT = {
-				this = scope:recipient
-				top_suzerain ?= scope:recipient.top_suzerain # ensures the actor and recipient is not already in the same "suzerain bloc"
-			}
 			#Should be neighboring to increase growth organically
 			any_land_neighboring_realm_with_tributaries_owner = {
 				this = scope:recipient
 			}
 			trigger_if = {
 				limit = {
-					scope:actor = { is_ai = yes }
+					is_ai = yes
 				}
 				current_military_strength >= scope:recipient.one_and_a_half_times_current_military_strength
 				primary_title.tier >= scope:recipient.primary_title.tier
@@ -896,12 +856,10 @@ demand_tributary_interaction = {
 		}
 		scope:recipient = {
 			highest_held_title_tier >= tier_county
-			is_landed = yes # A tributary must hold land
 			is_independent_ruler = yes # target cannot be a vassal
 			NOR = {
 				government_has_flag = cannot_be_vassal_or_liege
 				government_has_flag = government_is_mandala
-				government_has_flag = government_is_holy_order # Monastic and military holy orders cannot become tributaries
 			}
 		}
 		# Temujin cannot make Jamukha his subject once he leaves him
@@ -914,9 +872,11 @@ demand_tributary_interaction = {
 	}
 
 	is_valid_showing_failures_only = {
-		scope:puppet_or_actor = {
-			NOT = { has_truce = scope:recipient }
-			is_available_allow_travelling = yes
+		scope:actor = {
+			NOT = { has_truce = scope:actor }
+			is_physically_able = yes
+			is_travelling = no
+			NOT = { exists = involved_activity }
 		}
 		scope:recipient = {
 			is_tributary = no
@@ -926,63 +886,45 @@ demand_tributary_interaction = {
 				NOT = {
 					has_opinion_modifier = {
 						modifier = tributary_demanded_opinion
-						target = scope:puppet_or_actor
+						target = scope:actor
 					}
 				}
 			}
 			is_confederation_member = no
 		}
-		scope:puppet_or_actor = {
+		scope:actor = {
 			custom_tooltip = {
 				text = mpo_interaction_not_neighbouring_tt
-				any_land_neighboring_realm_with_tributaries_owner = {
+				any_land_neighboring_realm_with_tributaries_owner = { 
 					this = scope:recipient
 				}
-			}
-		}
-		trigger_if = {
-			limit = { scope:is_puppet_action ?= yes }
-			scope:puppet_or_actor = {
-				prestige >= minor_prestige_value
 			}
 		}
 	}
 
 	cost = {
-		prestige = {
-			value = minor_prestige_value
-			if = {
-				limit = { scope:is_puppet_action ?= yes }
-				multiply = 0
-			}
-		}
+		prestige = minor_prestige_value
 	}
 
 	greeting = positive
 	notification_text = DEMAND_TRIBUTARY_INTERACTION_NOTIFICATION
 
 	on_accept = {
-		if = {
-			limit = { scope:is_puppet_action ?= yes }
-			scope:puppet_or_actor = {
-				add_prestige = { value = { add = minor_prestige_value max = prestige multiply = -1 } }
-			}
-		}
 		start_tributary_interaction_effect = {
 			TRIBUTARY = scope:recipient
-			SUZERAIN = scope:puppet_or_actor
+			SUZERAIN = scope:actor
 		}
-		scope:puppet_or_actor = {
+		scope:actor = {
 			trigger_event = char_interaction.0362
 		}
 		scope:recipient = {
 			add_opinion = {
 				modifier = tributary_demanded_opinion # this opinion also acts as a built-in cooldown
-				target = scope:puppet_or_actor
+				target = scope:actor
 			}
 		}
 		consume_all_criminal_reasons_effect = {
-			LIEGE = scope:puppet_or_actor
+			LIEGE = scope:actor
 			CRIMINAL = scope:recipient
 		}
 	}
@@ -991,11 +933,11 @@ demand_tributary_interaction = {
 		scope:recipient = {
 			add_opinion = {
 				modifier = tributary_demanded_opinion # this opinion also acts as a built-in cooldown
-				target = scope:puppet_or_actor
+				target = scope:actor
 			}
 			custom_tooltip = demand_tributary_interaction_cooldown_tt
 		}
-		scope:puppet_or_actor = {
+		scope:actor = {
 			trigger_event = char_interaction.0363
 			if = {
 				limit = { highest_held_title_tier >= tier_hegemony }
@@ -1006,11 +948,19 @@ demand_tributary_interaction = {
 
 	ai_maybe = yes
 
+	ai_potential = {
+		highest_held_title_tier > 1 # at least a count-level ruler
+		is_independent_ruler = yes
+
+		# Hegemonic Tributary AIs never proactively demand tributaries, they wait for offers instead
+		NOT = { highest_held_title_tier >= tier_hegemony }
+	}
+
 	ai_targets = {
 		ai_recipients = neighboring_rulers_including_tributary_borders
 		max = 5
 	}
-
+	
 	ai_frequency_by_tier = {
 		barony = 0
 		county = 12
@@ -1035,39 +985,39 @@ demand_tributary_interaction = {
 		}
 
 		ai_military_threat_modifier_with_cbs = {
-			SENDER = scope:puppet_or_actor
+			SENDER = scope:actor
 			RECEIVER = scope:recipient
 			MULTIPLIER = -1
 		}
 
 		modifier = {
-			scope:recipient = { is_obedient_to = scope:puppet_or_actor }
+			scope:recipient = { is_obedient_to = scope:actor }
 			add = 40
 			desc = obedient_interaction_reason
 		}
 
 		modifier = { # Generally don't try to tributarize those of higher rank than you
 			trigger = {
-				"scope:recipient.tier_difference(scope:puppet_or_actor)" > 1
+				"scope:recipient.tier_difference(scope:actor)" > 1
 			}
 			add = -20
 		}
 
 		modifier = { # Generally don't try to tributarize those of higher dominance than you
 			trigger = {
-				scope:recipient.dominance_value > scope:puppet_or_actor.dominance_value
+				scope:recipient.dominance_value > scope:actor.dominance_value
 			}
 			add = -30
 		}
 
 		modifier = { # Remote Realm.
 			trigger = {
-				scope:puppet_or_actor = {
+				scope:actor = {
 					NOT = {
 						any_neighboring_top_liege_realm_owner = { this = scope:recipient }
 					}
 				}
-				scope:puppet_or_actor.capital_province = { squared_distance = { target = scope:recipient.capital_province value >= squared_distance_major } }
+				scope:actor.capital_province = { squared_distance = { target = scope:recipient.capital_province value >= squared_distance_major } }
 			}
 			add = -25
 		}
@@ -1095,14 +1045,14 @@ demand_tributary_interaction = {
 
 		modifier = { # Hegemonic Tributaries are gentler and kinder
 			trigger = {
-				scope:puppet_or_actor ?= { highest_held_title_tier >= tier_hegemony }
+				scope:actor = { highest_held_title_tier >= tier_hegemony }
 			}
 			add = 100
 			desc = tributary_interaction_aibehavior_actor_hegemon_tier_tt
 		}
 
 		modifier = { # Special case for Confucian-style governments towards China
-			 scope:puppet_or_actor ?= {
+			 scope:actor = {
 				primary_title = title:h_china
 			 }
 			government_has_flag = government_is_meritocratic
@@ -1113,7 +1063,7 @@ demand_tributary_interaction = {
 		modifier = { # Perk boost
 			desc = offer_vassalization_true_ruler_perk_tt
 			trigger = {
-				scope:puppet_or_actor ?= { has_perk = true_ruler_perk }
+				scope:actor = { has_perk = true_ruler_perk }
 			}
 			add = true_ruler_value
 		}
@@ -1122,7 +1072,7 @@ demand_tributary_interaction = {
 		modifier = {
 			desc = tributary_yurt_02_domicile_building
 			trigger = {
-				scope:puppet_or_actor.domicile ?= { has_domicile_parameter = nomad_yurt_increased_tributary_acceptance_lvl_1 }
+				scope:actor.domicile ?= { has_domicile_parameter = nomad_yurt_increased_tributary_acceptance_lvl_1 }
 			}
 			add = 5
 		}
@@ -1130,7 +1080,7 @@ demand_tributary_interaction = {
 		modifier = {
 			desc = tributary_yurt_02_domicile_building
 			trigger = {
-				scope:puppet_or_actor.domicile ?= { has_domicile_parameter = nomad_yurt_increased_tributary_acceptance_lvl_2 }
+				scope:actor.domicile ?= { has_domicile_parameter = nomad_yurt_increased_tributary_acceptance_lvl_2 }
 			}
 			add = 10
 		}
@@ -1138,7 +1088,7 @@ demand_tributary_interaction = {
 		modifier = {
 			desc = tributary_yurt_02_domicile_building
 			trigger = {
-				scope:puppet_or_actor.domicile ?= { has_domicile_parameter = nomad_yurt_increased_tributary_acceptance_lvl_3 }
+				scope:actor.domicile ?= { has_domicile_parameter = nomad_yurt_increased_tributary_acceptance_lvl_3 }
 			}
 			add = 15
 		}
@@ -1164,14 +1114,13 @@ demand_tributary_interaction = {
 		}
 
 		modifier = {
-			exists = scope:puppet_or_actor
-			is_obedient_to = scope:puppet_or_actor
+			is_obedient_to = scope:actor
 			add = 40
 			desc = obedient_interaction_reason
 		}
 
 		modifier = {
-			scope:puppet_or_actor ?= { is_gurkhan = yes }
+			scope:actor = { is_gurkhan = yes }
 			scope:recipient = { government_has_flag = government_is_nomadic }
 			add = 20
 			desc = gurkhan_interaction_reason
@@ -1196,7 +1145,7 @@ demand_tributary_interaction = {
   		# if the actor is a major threat to the recipient they're more likely to accept
 		ai_military_threat_modifier_with_cbs = {
 			SENDER = scope:recipient
-			RECEIVER = scope:puppet_or_actor
+			RECEIVER = scope:actor
 			MULTIPLIER = 1
 		}
 
@@ -1219,9 +1168,9 @@ demand_tributary_interaction = {
 		modifier = { # Recipient has higher Dominance than the actor
 			desc = demand_tributary_interaction_aibehavior_dominance_tt
 			trigger = {
-				scope:puppet_or_actor ?= { government_has_flag = government_is_nomadic }
+				scope:actor = { government_has_flag = government_is_nomadic }
 				scope:recipient = { government_has_flag = government_is_nomadic }
-				scope:recipient.dominance_value > scope:puppet_or_actor.dominance_value
+				scope:recipient.dominance_value > scope:actor.dominance_value
 			}
 			add = -20
 		}
@@ -1229,9 +1178,9 @@ demand_tributary_interaction = {
 		modifier = { # Actor has higher Dominance than the recipient
 			desc = demand_tributary_interaction_aibehavior_dominance_tt
 			trigger = {
-				scope:puppet_or_actor ?= { government_has_flag = government_is_nomadic }
+				scope:actor = { government_has_flag = government_is_nomadic }
 				scope:recipient = { government_has_flag = government_is_nomadic }
-				scope:puppet_or_actor.dominance_value > scope:recipient.dominance_value
+				scope:actor.dominance_value > scope:recipient.dominance_value
 			}
 			add = 20
 		}
@@ -1239,7 +1188,7 @@ demand_tributary_interaction = {
 		modifier = { # Actor is a Meritocratic Khanate trying to tributarize a Nomad
 			desc = demand_tributary_interaction_steppe_admin
 			trigger = {
-				scope:puppet_or_actor ?= { government_has_flag = government_is_steppe_admin }
+				scope:actor = { government_has_flag = government_is_steppe_admin }
 				scope:recipient = { government_has_flag = government_is_nomadic }
 			}
 			add = 60 # This offsets base reluctance
@@ -1249,7 +1198,7 @@ demand_tributary_interaction = {
 		modifier = {
 			desc = AI_FILTHY_HORSE_LORD_REASON
 			trigger = {
-				scope:puppet_or_actor ?= { government_has_flag = government_is_nomadic }
+				scope:actor = { government_has_flag = government_is_nomadic }
 				scope:recipient = {
 					NOT = { government_has_flag = government_is_nomadic }
 				}
@@ -1269,10 +1218,9 @@ demand_tributary_interaction = {
 		modifier = { # Rivalry modifier.
 			desc = offer_vassalization_interaction_aibehavior_rival_tt
 			trigger = {
-				exists = scope:puppet_or_actor
 				scope:recipient = {
-					has_relation_rival = scope:puppet_or_actor
-					NOT = { has_relation_nemesis = scope:puppet_or_actor }
+					has_relation_rival = scope:actor
+					NOT = { has_relation_nemesis = scope:actor }
 				}
 			}
 			add = -100
@@ -1280,9 +1228,8 @@ demand_tributary_interaction = {
 		modifier = { # Nemesis modifier.
 			desc = offer_vassalization_interaction_aibehavior_nemesis_tt
 			trigger = {
-				exists = scope:puppet_or_actor
 				scope:recipient = {
-					has_relation_nemesis = scope:puppet_or_actor
+					has_relation_nemesis = scope:actor
 				}
 			}
 			add = -200
@@ -1290,9 +1237,8 @@ demand_tributary_interaction = {
 		modifier = { # Same Dynasty modifier.
 			desc = offer_vassalization_interaction_aibehavior_dynasty_tt
 			trigger = {
-				exists = scope:puppet_or_actor
 				scope:recipient = {
-					dynasty = scope:puppet_or_actor.dynasty
+					dynasty = scope:actor.dynasty
 				}
 			}
 			add = 10
@@ -1300,14 +1246,16 @@ demand_tributary_interaction = {
 		modifier = { # Different faith, no pluralism.
 			desc = offer_vassalization_interaction_aibehavior_differentfaith_tt
 			trigger = {
-				scope:puppet_or_actor ?= {
+				scope:actor = {
 					NOT = { # faith condition below doesn't have to apply if both actor and recipient have nomadic_philosophy
 						has_trait = nomadic_philosophy
 						scope:recipient = { has_trait = nomadic_philosophy }
 					}
-					NOR = { # Of two different faiths AND the potential vassal's rite is not pluralistic
-						faith = scope:recipient.faith
-						rite = { rite_has_doctrine = doctrine_pluralism_pluralistic }
+					faith = {
+						NOR = { # Of two different faiths AND the potential vassal's faith is not pluralistic
+							this = scope:recipient.faith
+							has_doctrine = doctrine_pluralism_pluralistic
+						}
 					}
 				}
 			}
@@ -1315,7 +1263,7 @@ demand_tributary_interaction = {
 				value = -25
 				if = {
 					limit = {
-						scope:puppet_or_actor.faith ?= {
+						scope:actor.faith = {
 							faith_hostility_level = {
 								target = scope:recipient.faith
 								value >= faith_hostile_level
@@ -1326,7 +1274,7 @@ demand_tributary_interaction = {
 				}
 				if = {
 					limit = {
-						scope:puppet_or_actor.faith ?= {
+						scope:actor.faith = {
 							faith_hostility_level = {
 								target = scope:recipient.faith
 								value >= faith_evil_level
@@ -1341,11 +1289,11 @@ demand_tributary_interaction = {
 		modifier = { # Encircled
 			desc = offer_vassalization_interaction_aibehavior_encircled_tt
 			trigger = {
-				exists = scope:puppet_or_actor
 				scope:recipient = {
 					NOT = {
 						any_neighboring_top_suzerain_realm_owner = {
-							this != scope:puppet_or_actor
+							exists = this
+							NOT = { this = scope:actor }
 						}
 					}
 					NOT = {
@@ -1357,7 +1305,7 @@ demand_tributary_interaction = {
 		}
 
 		modifier = { # Cultural Acceptance
-			scope:puppet_or_actor ?= {
+			scope:actor = {
 				NOT = { # cultural condition below doesn't have to apply if both actor and recipient have nomadic_philosophy
 					has_trait = nomadic_philosophy
 					scope:recipient = { has_trait = nomadic_philosophy }
@@ -1370,7 +1318,7 @@ demand_tributary_interaction = {
 			add = {
 				add = -10
 				if = {
-					limit = { scope:puppet_or_actor.culture ?= { has_cultural_pillar = ethos_bellicose } }
+					limit = { scope:actor.culture = { has_cultural_pillar = ethos_bellicose } }
 					add = -10
 				}
 			}
@@ -1381,7 +1329,7 @@ demand_tributary_interaction = {
 			add = 5
 			desc = speaks_same_language_interaction_reason
 			trigger = {
-				scope:puppet_or_actor ?= {
+				scope:actor = {
 					knows_language_of_culture = scope:recipient.culture
 				}
 			}
@@ -1391,28 +1339,28 @@ demand_tributary_interaction = {
 		modifier = {
 			desc = "LOW_LEGITIMACY_REASON"
 			add = -15
-			scope:puppet_or_actor ?= {
+			scope:actor = {
 				has_legitimacy_flag = slightly_reduced_tributarization_acceptance
 			}
 		}
 		modifier = {
 			desc = "LOW_LEGITIMACY_REASON"
 			add = -25
-			scope:puppet_or_actor ?= {
+			scope:actor = {
 				has_legitimacy_flag = reduced_tributarization_acceptance
 			}
 		}
 		modifier = {
 			desc = "LOW_LEGITIMACY_REASON"
 			add = -50
-			scope:puppet_or_actor ?= {
+			scope:actor = {
 				has_legitimacy_flag = very_reduced_tributarization_acceptance
 			}
 		}
 		modifier = {
 			desc = "LOW_LEGITIMACY_REASON"
 			add = -75
-			scope:puppet_or_actor ?= {
+			scope:actor = {
 				has_legitimacy_flag = massively_reduced_tributarization_acceptance
 			}
 		}
@@ -1421,37 +1369,36 @@ demand_tributary_interaction = {
 		modifier = {
 			desc = "HIGH_LEGITIMACY_REASON"
 			add = 25
-			scope:puppet_or_actor ?= {
+			scope:actor = {
 				has_legitimacy_flag = increased_tributarization_acceptance
 			}
 		}
 		modifier = {
 			desc = "HIGH_LEGITIMACY_REASON"
 			add = 50
-			scope:puppet_or_actor ?= {
+			scope:actor = {
 				has_legitimacy_flag = very_increased_tributarization_acceptance
 			}
 		}
 		modifier = {
 			desc = "HIGH_LEGITIMACY_REASON"
 			add = 75
-			scope:puppet_or_actor ?= {
+			scope:actor = {
 				has_legitimacy_flag = extra_increased_tributarization_acceptance
 			}
 		}
 
 		# OPINION INFLUENCE
 		opinion_modifier = { # Compare Opinion modifier.
-			trigger = { exists = scope:puppet_or_actor }
 			who = scope:recipient
-			opinion_target = scope:puppet_or_actor
+			opinion_target = scope:actor
 			multiplier = 1
 		}
 
 		#Severed head acceptance
 		modifier = {
 			add = 200
-			scope:puppet_or_actor ?= {
+			scope:actor = {
 				has_variable = severed_head_vassalization
 				var:severed_head_vassalization = {
 					this = scope:recipient
@@ -1476,71 +1423,19 @@ cease_paying_tribute_interaction = {
 
 	desc = cease_paying_tribute_interaction_desc
 
-	is_available = {
-		trigger_if = {
-			limit = { is_ai = yes }
-			suzerain ?= {
-				is_migrating = no
-
-				OR = {
-					AND = {
-						NOT = { root = { government_has_flag = government_is_herder } }
-						trigger_if = { # Obedience is a hard blocker, but only if suzerain is landed
-							limit = {
-								is_landed = yes
-							}
-							root = { is_obedient = no }
-						}
-					}
-					NOT = { # disconnected tributaries can always do this, even herders
-						any_land_neighboring_realm_with_tributaries_owner = {
-							this = root
-						}
-					}
-					is_landed = no
-				}
-				trigger_if = {
-					limit = {
-						any_character_situation = {
-							situation_type = dynastic_cycle
-						}
-					}
-					OR = {
-						root.subject_standing <= 0
-						any_character_situation = {
-							situation_type = dynastic_cycle
-							OR = {
-								situation_current_phase = situation_dynastic_cycle_phase_instability
-								situation_current_phase = situation_dynastic_cycle_phase_instability_conquest
-							}
-						}
-					}
-				}
-			}
-			is_at_war = no
-			trigger_if = {
-				limit = {
-					suzerain = {
-						highest_held_title_tier >= tier_hegemony
-					}
-				}
-				subject_standing < 20
-			}
-			is_migrating = no
-		}
-	}
-
 	is_shown = {
-		scope:puppet_or_actor ?= {
+		scope:actor = {
 			this != scope:recipient
-			suzerain ?= scope:recipient
+			suzerain = scope:recipient
 			is_tributary = yes
 		}
 	}
 
 	is_valid_showing_failures_only = {
-		scope:puppet_or_actor = {
-			is_available_allow_travelling = yes
+		scope:actor = {
+			is_physically_able = yes
+			is_travelling = no
+			NOT = { exists = involved_activity }
 			trigger_if = {
 				limit = {
 					OR = {
@@ -1559,45 +1454,35 @@ cease_paying_tribute_interaction = {
 				subject_can_break_tributary = yes
 			}
 		}
-		trigger_if = {
-			limit = { scope:is_puppet_action ?= yes }
-			scope:puppet_or_actor = {
-				prestige >= cease_paying_tribute_interaction_cost_value
-			}
-		}
 	}
 
 	cost = {
 		prestige = {
-			value = cease_paying_tribute_interaction_cost_value
+			value = 0
 			if = {
-				limit = { scope:is_puppet_action ?= yes }
-				multiply = 0
+				limit = {
+					scope:actor = {
+						OR = {
+							any_land_neighboring_realm_with_tributaries_owner = {
+								this = scope:recipient
+							}
+							scope:recipient = {
+								is_landed = no
+							}
+						}
+					}
+				}
+				add = minor_prestige_value
 			}
 		}
 	}
 
 	auto_accept = yes
 	on_accept = {
-		if = {
-			limit = { scope:is_puppet_action ?= yes }
-			scope:puppet_or_actor = {
-				if = {
-					limit = { cease_paying_tribute_interaction_cost_value > 0 }
-					add_prestige = {
-						value = {
-							add = cease_paying_tribute_interaction_cost_value
-							max = prestige
-							multiply = -1
-						}
-					}
-				}
-			}
-		}
-		scope:puppet_or_actor = {
+		scope:actor = {
 			end_tributary = yes
 			if = {
-				limit = {
+				limit = { 
 					scope:recipient = { government_has_flag = government_is_mandala }
 				}
 				add_opinion = {
@@ -1606,7 +1491,7 @@ cease_paying_tribute_interaction = {
 					opinion = -100
 				}
 			}
-
+			
 		}
 		scope:recipient = {
 			# Losing legitimacy if you are the Chinese Hegemon in the Dynastic Cycle Instability phase
@@ -1635,7 +1520,7 @@ cease_paying_tribute_interaction = {
 						months = 6
 					}
 				}
-
+				
 			}
 
 			if = {
@@ -1651,7 +1536,58 @@ cease_paying_tribute_interaction = {
 
 			add_opinion = {
 				modifier = tributary_ceased_payments_opinion
-				target = scope:puppet_or_actor
+				target = scope:actor
+			}
+		}
+	}
+
+	ai_potential = {
+		is_at_war = no
+		is_migrating = no
+		trigger_if = {
+			limit = {
+				suzerain = {
+					highest_held_title_tier >= tier_hegemony
+				}
+			}
+			subject_standing < 20
+		}
+		suzerain = {
+			is_migrating = no
+
+			OR = {
+				is_landed = no
+				NOT = { # disconnected tributaries can always do this, even herders
+					any_land_neighboring_realm_with_tributaries_owner = {
+						this = root
+					}
+				}
+				AND = {
+					NOT = { root = { government_has_flag = government_is_herder } }
+					trigger_if = { # Obedience is a hard blocker, but only if suzerain is landed
+						limit = { 
+							is_landed = yes
+						}
+						root = { is_obedient = no }
+					}
+				}
+			}
+			trigger_if = {
+				limit = {
+					any_character_situation = {
+						situation_type = dynastic_cycle
+					}
+				}
+				OR = {
+					root.subject_standing <= 0
+					any_character_situation = {
+						situation_type = dynastic_cycle
+						OR = {
+							situation_current_phase = situation_dynastic_cycle_phase_instability
+							situation_current_phase = situation_dynastic_cycle_phase_instability_conquest
+						}
+					}
+				}
 			}
 		}
 	}
@@ -1684,7 +1620,7 @@ cease_paying_tribute_interaction = {
 
 		# if the actor is sufficiently scared of the recipient they're way less likely to do this
 		ai_military_threat_modifier = {
-			SENDER = scope:puppet_or_actor
+			SENDER = scope:actor
 			RECEIVER = scope:recipient
 			MULTIPLIER = -2
 		}
@@ -1704,7 +1640,7 @@ cease_paying_tribute_interaction = {
 				}
 				desc = obedience_value_reason
 			}
-
+	
 			modifier = {
 				scope:recipient = {
 					has_variable = temp_tributary_protection
@@ -1712,16 +1648,16 @@ cease_paying_tribute_interaction = {
 				add = -150
 				desc = temp_tributary_protection_reason
 			}
-
+	
 			modifier = {
 				dominance_value > suzerain.dominance_value
 				add = 30
 				desc = cease_tribute_higher_dominance_reason
 			}
-
+	
 			modifier = {
-				suzerain = {
-					any_memory = {
+				suzerain = { 
+					any_memory = { 
 						has_memory_type = nomad_showed_weakness_in_war
 						memory_age_years < 5
 					}
@@ -1729,9 +1665,9 @@ cease_paying_tribute_interaction = {
 				add = 30
 				desc = cease_tribute_showed_weakness_in_war_reason
 			}
-
+	
 			modifier = {
-				any_memory = {
+				any_memory = { 
 					has_memory_type = suzerain_defended_me_in_war
 					has_memory_participant = root.suzerain
 					memory_age_years < 10
@@ -1739,10 +1675,10 @@ cease_paying_tribute_interaction = {
 				add = -100
 				desc = cease_tribute_defended_me_in_war_reason
 			}
-
+	
 			modifier = {
-				suzerain = {
-					any_memory = {
+				suzerain = { 
+					any_memory = { 
 						has_memory_type = had_chaotic_kurultai_succession
 						memory_age_years < 5
 					}
@@ -1752,11 +1688,11 @@ cease_paying_tribute_interaction = {
 			}
 		#General Modifiers
 			#Is the Tributary Connected?
-			modifier = {
+			modifier = { 
 				scope:recipient = {
 					trigger_if = { #Mandalas, China, Wanua, and Meritocratic realms can keep overseas tributaries, if they are coastal.
 						limit = {
-							scope:puppet_or_actor = {
+							scope:actor = {
 								OR = {
 									government_has_flag = government_is_mandala
 									government_has_flag = government_is_celestial
@@ -1775,7 +1711,7 @@ cease_paying_tribute_interaction = {
 					}
 					NOT = {
 						any_land_neighboring_realm_with_tributaries_owner = {
-							this = scope:puppet_or_actor
+							this = scope:actor
 						}
 					}
 				}
@@ -1783,7 +1719,7 @@ cease_paying_tribute_interaction = {
 				desc = cease_tribute_disconnected_suzerain
 			}
 			#Is the suzerain landless?
-			modifier = {
+			modifier = { 
 				scope:recipient = {
 					is_landed = no
 					is_migrating = no
@@ -1867,7 +1803,7 @@ cease_paying_tribute_interaction = {
 			#I am a Tribal!
 			modifier = {
 				scope:recipient = { government_has_flag = government_is_mandala }
-				scope:puppet_or_actor = { government_has_flag = government_is_tribal }
+				scope:actor = { government_has_flag = government_is_tribal }
 				add = -20
 				desc = actor_is_a_tribal_government
 			}
@@ -1898,16 +1834,16 @@ cease_paying_tribute_interaction = {
 			#Tributary Realm Size
 			subject_realm_size_add_weight_modifier = {
 				DEVARAJA = scope:recipient
-				SUBJECT = scope:puppet_or_actor
+				SUBJECT = scope:actor
 			}
 
 			##Radience of other potential Suzerains is not calculated here since they can directly ask the tributary to switch over to them.
 
 			#Pacing for Mandala Suzerains
 			modifier = {
-				scope:recipient = {
+				scope:recipient = { 
 					government_has_flag = government_is_mandala
-					has_variable = tributary_recently_ceased
+					has_variable = tributary_recently_ceased 
 				}
 				factor = 0.1
 			}
@@ -1935,18 +1871,18 @@ cease_paying_tribute_interaction = {
 			# I am higher rank than you
 			modifier = {
 				desc = tributary_interaction_aibehavior_actor_tier_tt
-				scope:puppet_or_actor = { highest_held_title_tier > scope:recipient.highest_held_title_tier }
+				scope:actor = { highest_held_title_tier > scope:recipient.highest_held_title_tier }
 				add = {
-					value = scope:puppet_or_actor.highest_held_title_tier
-					subtract = scope:recipient.highest_held_title_tier
+					value = scope:actor.highest_held_title_tier
+					subtract = scope:recipient.highest_held_title_tier 
 					multiply = 50
 				}
 			}
 			# I have a Capital Temple Complex of my own (I am also a God King)
-			modifier = {
+			modifier = { 
 				desc = tributary_interaction_aibehavior_actor_capital_complex
 				scope:recipient = { government_has_flag = government_is_mandala }
-				scope:puppet_or_actor = {
+				scope:actor = {
 					government_has_flag = government_is_mandala
 					capital_province = {
 						has_building_with_flag = mandala_capital_building
@@ -1962,11 +1898,11 @@ cease_paying_tribute_interaction = {
 				desc = mandala_ai_godking_modifier
 			}
 			# Same Faith and Recipient is a God King
-			modifier = {
+			modifier = { 
 				desc = tributary_interaction_aibehavior_recipient_same_faith
 				scope:recipient = {
 					government_has_flag = government_is_mandala
-					faith = scope:puppet_or_actor.faith
+					faith = scope:actor.faith
 					capital_province = {
 						has_building_with_flag = mandala_capital_building
 						has_ruined_great_building = no
@@ -1975,38 +1911,55 @@ cease_paying_tribute_interaction = {
 				add = -10
 			}
 			# Different religion Family - We prefer god kings to be vaguely within our own world view
-			modifier = {
+			modifier = { 
 				desc = tributary_interaction_aibehavior_recipient_other_religion_family
-				scope:puppet_or_actor = {
-					NOR = {
-						government_has_flag = government_is_wanua
-						faith = { faith_is_in_same_rf = { FAITH = scope:recipient.faith } }
+				scope:actor = { 	
+					NOT = { government_has_flag = government_is_wanua }
+				}
+				scope:recipient.faith.religion = {
+					switch = {
+						trigger = is_in_family
+						rf_pagan = {
+							scope:actor.faith.religion = { NOT = { is_in_family = rf_pagan } }
+						}
+						rf_eastern = {
+							scope:actor.faith.religion = { NOT = { is_in_family = rf_eastern } }
+						}
+						rf_abrahamic = {
+							scope:actor.faith.religion = { NOT = { is_in_family = rf_abrahamic } }
+						}
+						rf_indigenous = {
+							scope:actor.faith.religion = { NOT = { is_in_family = rf_indigenous } }
+						}
+						rf_anachronous = {
+							scope:actor.faith.religion = { NOT = { is_in_family = rf_anachronous } }
+						}
 					}
 				}
 				add = 25
 			}
-		###
+		###	
 		# Rivalry modifier.
 		modifier = {
 			desc = embrace_tributarization_interaction_aibehavior_rival_tt
 			scope:recipient = {
-				has_relation_rival = scope:puppet_or_actor
-				NOT = { has_relation_nemesis = scope:puppet_or_actor }
+				has_relation_rival = scope:actor
+				NOT = { has_relation_nemesis = scope:actor }
 			}
 			add = 30
 		}
 		# Nemesis modifier.
-		modifier = {
+		modifier = { 
 			desc = embrace_tributarization_interaction_aibehavior_nemesis_tt
-			scope:recipient = { has_relation_nemesis = scope:puppet_or_actor }
+			scope:recipient = { has_relation_nemesis = scope:actor }
 			add = 50
 		}
 		# OPINION INFLUENCE
 		opinion_modifier = { # Compare Opinion modifier.
-			who = scope:puppet_or_actor
+			who = scope:actor
 			opinion_target = scope:recipient
 			multiplier = -1
-		}
+		}	
 	}
 }
 
@@ -2023,11 +1976,11 @@ release_tributary_interaction = {
 
 	is_shown = {
 		scope:recipient = {
-			this != scope:puppet_or_actor
-			suzerain ?= scope:puppet_or_actor
+			this != scope:actor
+			suzerain = scope:actor
 			OR = { # AI should only ever consider releasing unruly subjects
 				scope:actor = { is_ai = no }
-				NOT = { is_obedient_to = scope:puppet_or_actor }
+				NOT = { is_obedient_to = scope:actor }
 			}
 		}
 	}
@@ -2039,32 +1992,26 @@ release_tributary_interaction = {
 		#		subject_standing = 0
 		#	}
 		#}
-		trigger_if = {
-			limit = { scope:is_puppet_action ?= yes }
-			scope:puppet_or_actor = {
-				prestige >= release_tributary_interaction_prestige_cost_value
-			}
-		}
-		trigger_if = {
-			limit = { scope:is_puppet_action ?= yes }
-			scope:puppet_or_actor = {
-				piety >= release_tributary_interaction_piety_cost_value
-			}
-		}
 	}
 
 	cost = {
 		prestige = {
-			value = release_tributary_interaction_prestige_cost_value
+			value = minor_prestige_value
 			if = {
-				limit = { scope:is_puppet_action ?= yes }
+				limit = { 
+					scope:actor = { government_has_flag = government_is_mandala }
+				}
 				multiply = 0
 			}
 		}
 		piety = {
-			value = release_tributary_interaction_piety_cost_value
+			value = medium_piety_value
 			if = {
-				limit = { scope:is_puppet_action ?= yes }
+				limit = {
+					scope:actor = { 
+						NOT = { government_has_flag = government_is_mandala }
+					}
+				}
 				multiply = 0
 			}
 		}
@@ -2072,56 +2019,30 @@ release_tributary_interaction = {
 
 	auto_accept = yes
 	on_accept = {
-		if = {
-			limit = { scope:is_puppet_action ?= yes }
-			scope:puppet_or_actor = {
-				if = {
-					limit = { release_tributary_interaction_prestige_cost_value > 0 }
-					add_prestige = {
-						value = {
-							add = release_tributary_interaction_prestige_cost_value
-							max = prestige
-							multiply = -1
-						}
-					}
-				}
-				if = {
-					limit = { release_tributary_interaction_piety_cost_value > 0 }
-					add_piety = {
-						value = {
-							add = release_tributary_interaction_piety_cost_value
-							max = piety
-							multiply = -1
-						}
-					}
-				}
-			}
-		}
 		scope:recipient = {
 			end_tributary = yes
 			save_scope_as = tributary_loc
-			scope:puppet_or_actor = { save_scope_as = suzerain_loc }
+			scope:actor = { save_scope_as = suzerain_loc }
 			add_truce_both_ways = {
-				character = scope:puppet_or_actor
+				character = scope:actor
 				years = 5
-				override = yes
 				name = TRUCE_TRIBUTARY_STOPPED
 			}
 			add_opinion = {
-				target = scope:puppet_or_actor
-				modifier = tributary_released_opinion
-				opinion = 25
-			}
-			if = {
-				limit = {
-					scope:puppet_or_actor = { government_has_flag = government_is_mandala }
-				}
-				set_variable = {
-					name = recent_mandala_suzerain
-					value = scope:puppet_or_actor
-					years = 5
-				}
-			}
+                target = scope:actor
+                modifier = tributary_released_opinion
+                opinion = 25
+            }
+            if = {
+            	limit = { 
+            		scope:actor = { government_has_flag = government_is_mandala }
+            	}
+            	set_variable = {
+            		name = recent_mandala_suzerain
+            		value = scope:actor
+            		years = 5
+            	}
+            }
 			trigger_event = char_interaction.0380
 		}
 	}
@@ -2139,20 +2060,14 @@ release_as_tributary_interaction = {
 
 	desc = release_as_tributary_interaction_desc
 
-	is_available = {
-		trigger_if = {
-			limit = { is_ai = yes }
-			vassal_count > vassal_limit
-			this = top_liege
-		}
-		OR = {
-			government_has_flag = government_is_nomadic
-			government_has_flag = government_is_wanua
-			government_has_flag = government_is_mandala
-		}
-	}
-
 	is_shown = {
+		scope:actor = {
+			OR = {
+				government_has_flag = government_is_nomadic
+				government_has_flag = government_is_mandala
+				government_has_flag = government_is_wanua
+			}
+		}
 		scope:recipient = {
 			is_vassal_of = scope:actor
 			highest_held_title_tier >= tier_county
@@ -2204,6 +2119,16 @@ release_as_tributary_interaction = {
 		}
 	}
 
+	ai_potential = {
+		OR = {
+			government_has_flag = government_is_nomadic
+			government_has_flag = government_is_mandala
+			government_has_flag = government_is_wanua
+		}	
+		this = top_liege
+		vassal_count > vassal_limit
+	}
+
 	ai_targets = {
 		ai_recipients = vassals
 	}
@@ -2251,7 +2176,7 @@ exact_tribute_interaction = {
 	ai_max_reply_days = 9
 	can_send_despite_rejection = yes
 	popup_on_receive = yes
-	common_interaction = no
+	common_interaction = yes
 
 	interface_priority = 4
 
@@ -2309,7 +2234,9 @@ exact_tribute_interaction = {
 						is_tributary = no
 						custom_tooltip = {
 							text = exact_tribute_interaction_hegemony_not_neighbor_tt
-							any_neighboring_realm_with_tributaries_owner = { this = scope:actor }
+							any_neighboring_and_across_water_top_liege_realm_owner = {
+								this = scope:actor
+							}
 						}
 					}
 				}
@@ -2330,9 +2257,24 @@ exact_tribute_interaction = {
 				custom_tooltip = {
 					text = exact_tribute_interaction_no_tribute_tt
 					OR = {
-						tribute_mission_decision_generic_trigger = yes
-						tribute_mission_decision_concubine_trigger = { OVERLORD = scope:actor }
-						tribute_mission_decision_eunuch_trigger = { OVERLORD = scope:actor }
+						has_gold_tribute_trigger = yes
+						has_herd_tribute_trigger = yes
+						has_artifact_tribute_trigger = yes
+						AND = {
+							any_courtier_or_guest = {
+								can_become_concubine_of_character_valid_trigger = { CHARACTER = scope:actor }
+							}
+							scope:actor = { 
+								allowed_more_concubines = yes
+								is_adult = yes
+							}
+						}
+						AND = {
+							has_eunuch_tribute_trigger = yes
+							scope:actor = { 
+								culture = { has_cultural_parameter = can_appoint_chief_eunuch }
+							}
+						}
 					}
 				}
 			}
@@ -2344,7 +2286,7 @@ exact_tribute_interaction = {
 			#Is already engaged
 			custom_tooltip = {
 				text = exact_tribute_interaction_already_engaged_tt
-				NOR = {
+				NOR = { 
 					var:requested_tribute_mission ?= scope:actor
 					has_variable = tribute_mission_type
 				}
@@ -2377,16 +2319,16 @@ exact_tribute_interaction = {
 	send_option = {
 		flag = artifact
 		is_valid = {
-			scope:recipient = {
+			scope:recipient = { 
 				custom_tooltip = {
 					text = exact_tribute_interaction_no_suitable_artifact_tt
-					has_artifact_tribute_trigger = yes
+					has_artifact_tribute_trigger = yes 
 				}
 			}
 		}
 		localization = request_artifact_tribute
 	}
-
+	
 	#Request Concubine
 	send_option = {
 		flag = concubine
@@ -2395,7 +2337,7 @@ exact_tribute_interaction = {
 				is_adult = yes
 				can_have_concubines_trigger = { CHAR = scope:actor }
 			}
-			scope:recipient = {
+			scope:recipient = { 
 				custom_tooltip = {
 					text = exact_tribute_interaction_no_suitable_concubine_tt
 					any_courtier_or_guest = {
@@ -2412,22 +2354,22 @@ exact_tribute_interaction = {
 		flag = eunuch
 		is_valid = {
 			trigger_if = {
-				limit = {
-					scope:actor = {
+				limit = { 
+					scope:actor = { 
 						can_employ_court_eunuchs_trigger = { CHAR = scope:actor }
 					}
 				}
-				scope:recipient = {
+				scope:recipient = { 
 					custom_tooltip = {
 						text = exact_tribute_interaction_no_suitable_eunuchs_tt
-						has_eunuch_tribute_trigger = yes
+						has_eunuch_tribute_trigger = yes 
 					}
 				}
 			}
 			trigger_else = {
 				scope:actor = {
 					can_employ_court_eunuchs_trigger = { CHAR = scope:actor }
-				}
+				} 
 			}
 		}
 		localization = request_eunuch_tribute
@@ -2458,7 +2400,7 @@ exact_tribute_interaction = {
 					set_variable = {
 						name = requested_tribute_mission_type_gold
 						years = requested_tribute_mission_deadline_years
-					}
+					}	
 					custom_tooltip = exact_tribute_interaction_gold_tt
 				}
 				scope:herd ?= {
@@ -2474,7 +2416,7 @@ exact_tribute_interaction = {
 						years = requested_tribute_mission_deadline_years
 					}
 					custom_tooltip = exact_tribute_interaction_artifact_tt
-					random_character_artifact = {
+					random_character_artifact = { 
 						limit = { is_suitable_artifact_tribute_trigger = yes }
 						scope:recipient = {
 							set_variable = {
@@ -2496,7 +2438,9 @@ exact_tribute_interaction = {
 								GIVER = scope:recipient
 								CHARACTER = scope:actor
 							}
-							tribute_mission_is_available_concubine_trigger = yes
+							is_adult = yes
+							has_any_disease_trigger = no
+							has_easily_mocked_physical_attribute_trigger = no
 						}
 						add_to_list = potential_concubine_tribute_list
 						random_in_list = {
@@ -2554,10 +2498,10 @@ exact_tribute_interaction = {
 					}
 					custom_tooltip = exact_tribute_interaction_eunuch_tt
 					every_courtier = {
-						limit = {
+						limit = { 
 							tribute_mission_is_available_eunuch_trigger = yes
 							NAND = {
-								rite = { rite_has_doctrine = doctrine_theocracy_temporal }
+								faith = { has_doctrine = doctrine_theocracy_temporal }
 								this = scope:actor.cp:councillor_court_chaplain
 							}
 							has_any_disease_trigger = no
@@ -2675,6 +2619,10 @@ exact_tribute_interaction = {
 		}
 	}
 
+	ai_potential = {
+		always = yes
+	}
+
 	ai_will_do = {
 		base = 50
 		modifier = {
@@ -2697,7 +2645,7 @@ exact_tribute_interaction = {
 			}
 			desc = TRIBUTARY_GREED_REASON
 		}
-
+	
 	}
 
 	ai_accept = {
@@ -3063,6 +3011,10 @@ exact_tribute_player_interaction = {
 		}
 	}
 
+	ai_potential = {
+		always = yes
+	}
+
 	ai_will_do = {
 		base = 50
 		modifier = {
@@ -3126,21 +3078,6 @@ offer_courtier_interaction = {
 					}
 				}
 				add_to_list = characters
-			}
-		}
-	}
-
-	is_available = {
-		trigger_if = {
-			limit = { is_ai = yes }
-			OR = {
-				is_tributary = yes
-				num_of_relation_friend > 0
-				num_of_relation_lover > 0
-			}
-			OR = {
-				ai_greed <= 25
-				is_obedient = yes
 			}
 		}
 	}
@@ -3346,6 +3283,18 @@ offer_courtier_interaction = {
 		}
 	}
 
+	ai_potential = {
+		OR = {
+			ai_greed <= 25
+			is_obedient = yes
+		}
+		OR = {
+			is_tributary = yes
+			num_of_relation_friend > 0
+			num_of_relation_lover > 0
+		}
+	}
+
 	ai_will_do = {
 		base = 0
 
@@ -3387,8 +3336,9 @@ offer_courtier_interaction = {
 		modifier = {
 			factor = 0
 			scope:actor = {
-				NOT = {
-					government_has_flag = government_is_in_steppe
+				NOR = {
+					government_has_flag = government_is_nomadic
+					government_has_flag = government_is_herder
 				}
 			}
 			scope:secondary_actor = {
@@ -3464,25 +3414,6 @@ offer_courtier_interaction = {
 	on_accept = {
 		if = {
 			limit = {
-				scope:recipient = {
-					has_opinion_modifier = {
-						target = scope:actor
-						modifier = offer_courtier_opinion
-					}
-				}
-				scope:actor = { is_ai = no }
-			}
-			custom_tooltip = ALREADY_OFFERED_COURTIER_WARNING
-		}
-
-		scope:actor = {
-			send_interface_toast = {
-				type = event_toast_effect_good
-				title = msg_courtier_offer_accepted_title
-				right_icon = scope:recipient
-				left_icon = scope:secondary_actor
-		if = {
-			limit = {
 				scope:actor = {
 					has_title = title:e_minister_of_personnel
 				}
@@ -3533,6 +3464,13 @@ offer_courtier_interaction = {
 			}
 		}
 		else = {
+			scope:secondary_actor = {
+				add_opinion = {
+					target = scope:recipient
+					modifier = annoyed_opinion
+					opinion = 10
+				}
+			}
 			scope:recipient = {
 				add_courtier = scope:secondary_actor
 				scope:secondary_actor = {
@@ -3556,10 +3494,8 @@ offer_courtier_interaction = {
 				}
 				add_opinion = {
 					target = scope:actor
-					modifier = offer_courtier_opinion
+					modifier = grateful_opinion
 					opinion = 10
-}
-					}
 				}
 			}
 		}
@@ -3693,14 +3629,6 @@ demand_courtier_interaction = {
 		}
 	}
 
-	is_available = {
-		trigger_if = {
-			limit = { is_ai = yes }
-			any_tributary = { }
-			ai_greed >= 0
-		}
-	}
-
 	is_shown = {
 		scope:actor != scope:recipient
 		scope:recipient = {
@@ -3716,12 +3644,12 @@ demand_courtier_interaction = {
 				is_tributary_of = scope:actor
 				AND = { # Celestial has this available towards vassals
 					scope:actor = { government_has_flag = government_is_celestial }
-					liege ?= scope:actor
+					liege = scope:actor
 				}
 				AND = { # The minister of personnel can use it against every ruler in the realm
 					scope:actor = { has_title = title:e_minister_of_personnel }
 					is_ruler = yes
-					top_liege ?= scope:actor.top_liege
+					top_liege = scope:actor.top_liege
 					# Except the top liege
 					top_liege != this
 				}
@@ -3899,6 +3827,11 @@ demand_courtier_interaction = {
 		}
 	}
 
+	ai_potential = {
+		ai_greed >= 0
+		any_tributary = { }
+	}
+
 	ai_will_do = {
 		base = 0
 
@@ -3980,13 +3913,6 @@ demand_courtier_interaction = {
 	}
 
 	on_accept = {
-		scope:actor = {
-			send_interface_toast = {
-				type = event_toast_effect_good
-				title = msg_courtier_demand_accepted_title
-				right_icon = scope:recipient
-				left_icon = scope:secondary_actor
-
 		if = {
 			limit = {
 				scope:actor = {
@@ -4050,7 +3976,7 @@ demand_courtier_interaction = {
 				}
 				add_opinion = {
 					target = scope:recipient
-							modifier = offer_courtier_opinion
+					modifier = pleased_opinion
 					opinion = 20
 				}
 				# Use Hook
@@ -4064,8 +3990,6 @@ demand_courtier_interaction = {
 					target = scope:actor
 					modifier = upset_opinion
 					opinion = -15
-						}
-					}
 				}
 			}
 		}
@@ -4129,21 +4053,8 @@ demand_concubine_interaction = {
 					is_physically_able_adult = yes
 					is_ruler = no
 					could_marry_character_trigger = { CHARACTER = scope:actor }
-NOT = { has_character_flag = has_been_offered_as_concubine }
 				}
 				add_to_list = characters
-			}
-		}
-	}
-
-	is_available = {
-		allowed_concubines = yes
-		trigger_if = {
-			limit = { is_ai = yes }
-			any_tributary = { }
-			OR = {
-				ai_honor <= 0
-				has_trait = lustful
 			}
 		}
 	}
@@ -4151,7 +4062,8 @@ NOT = { has_character_flag = has_been_offered_as_concubine }
 	is_shown = {
 		scope:actor != scope:recipient
 		scope:actor = {
-						NOR = { # We expect scope:actor to Exact Tribute for this purpose when Merit- or Mandala-based instead
+			allowed_concubines = yes
+			NOR = { # We expect scope:actor to Exact Tribute for this purpose when Merit- or Mandala-based instead
 				government_has_flag = government_has_merit
 				government_has_flag = government_is_mandala
 			}
@@ -4183,7 +4095,6 @@ NOT = { has_character_flag = has_been_offered_as_concubine }
 					is_physically_able_adult = yes
 					is_ruler = no
 					could_marry_character_trigger = { CHARACTER = scope:actor }
-					NOT = { has_character_flag = has_been_offered_as_concubine }
 				}
 			}
 		}
@@ -4302,6 +4213,14 @@ NOT = { has_character_flag = has_been_offered_as_concubine }
 			}
 			desc = AI_RIVAL_REASON
 		}
+	}
+
+	ai_potential = {
+		OR = {
+			has_trait = lustful
+			ai_honor <= 0
+		}
+		any_tributary = { }
 	}
 
 	ai_will_do = {
@@ -4432,20 +4351,13 @@ offer_tributary_status_interaction = { #Embrace as Tributary
  
 	desc = offer_tributary_status_interaction_desc
 
-	is_available = {
-		government_allows = ask_for_tribute #Mandala Government
-		trigger_if = {
-			limit = { is_ai = yes }
-			is_independent_ruler = yes
-		}
-		is_landed = yes
-	}
-
 	is_shown = {
 		scope:actor = {
-						NOT = {
+			government_allows = ask_for_tribute #Mandala Government
+			is_landed = yes
+			NOT = {
 				this = scope:recipient
-				top_suzerain ?= scope:recipient.top_suzerain # ensures the actor and recipient is not already in the same "suzerain bloc"
+				top_suzerain = scope:recipient.top_suzerain # ensures the actor and recipient is not already in the same "suzerain bloc"
 			}
 		}
 		scope:recipient = {
@@ -4518,7 +4430,7 @@ offer_tributary_status_interaction = { #Embrace as Tributary
 							}
 						}
 					}
-					multiply = scope:actor.activity_cost_scale_by_era
+					multiply = activity_cost_scale_by_era
 				}	
 				#Mandala Godking AI
 				if = {
@@ -4625,6 +4537,10 @@ offer_tributary_status_interaction = { #Embrace as Tributary
 	}
 
 	ai_maybe = yes
+
+	ai_potential = {
+		is_independent_ruler = yes
+	}
 
 	ai_targets = {
 		ai_recipients = neighboring_rulers_including_tributary_borders
@@ -4886,9 +4802,13 @@ offer_tributary_status_interaction = { #Embrace as Tributary
 		modifier = { # Different faith, no pluralism.
 			desc = offer_vassalization_interaction_aibehavior_differentfaith_tt
 			trigger = {
-										NOR = { # Of two different faiths AND the potential tributary's faith is not pluralistic
-							scope:recipient.faith = scope:actor.faith
-scope:recipient.rite = { rite_has_doctrine = doctrine_pluralism_pluralistic }
+				scope:recipient = {
+					faith = {
+						NOR = { # Of two different faiths AND the potential tributary's faith is not pluralistic
+							this = scope:actor.faith
+							has_doctrine = doctrine_pluralism_pluralistic
+						}
+					}
 				}
 			}
 			add = {
@@ -4922,9 +4842,26 @@ scope:recipient.rite = { rite_has_doctrine = doctrine_pluralism_pluralistic }
 			desc = embrace_as_tributary_interaction_other_religion_family
 			trigger = {
 				scope:recipient = { 	
-					NOR = {
-						faith = { faith_is_in_same_rf = { FAITH = scope:actor.faith } }
-						government_has_flag = government_is_wanua
+					NOT = { government_has_flag = government_is_wanua }
+				}
+				scope:actor.faith.religion = {
+					switch = {
+						trigger = is_in_family
+						rf_pagan = {
+							scope:recipient.faith.religion = { NOT = { is_in_family = rf_pagan } }
+						}
+						rf_eastern = {
+							scope:recipient.faith.religion = { NOT = { is_in_family = rf_eastern } }
+						}
+						rf_abrahamic = {
+							scope:recipient.faith.religion = { NOT = { is_in_family = rf_abrahamic } }
+						}
+						rf_indigenous = {
+							scope:recipient.faith.religion = { NOT = { is_in_family = rf_indigenous } }
+						}
+						rf_anachronous = {
+							scope:recipient.faith.religion = { NOT = { is_in_family = rf_anachronous } }
+						}
 					}
 				}
 			}
@@ -4953,8 +4890,7 @@ scope:recipient.rite = { rite_has_doctrine = doctrine_pluralism_pluralistic }
 					limit = {
 						scope:recipient = {
 							OR = {
-								government_has_mechanic = administrative
-								government_is_japanese_trigger = yes
+								government_allows = administrative
 								government_has_flag = government_is_nomadic
 							}
 						}
@@ -5281,11 +5217,10 @@ reassert_tributary_interaction = {
 
 	desc = reassert_tributary_interaction_desc
 
-	is_available = {
+	is_shown = {
+		scope:actor = {
 			government_has_flag = government_is_mandala
 		}
-
-	is_shown = {
 		scope:recipient = {
 			is_tributary_of = scope:actor
 			is_ai = yes
@@ -5317,7 +5252,7 @@ reassert_tributary_interaction = {
 	cost = {
 		piety = {
 			value = minor_piety_value
-			multiply = scope:actor.activity_cost_scale_by_era
+			multiply = activity_cost_scale_by_era
 			#Mandala Godking AI
 			if = {
 				limit = {
@@ -6031,6 +5966,10 @@ reassert_tributary_interaction = {
 
 	ai_maybe = yes
 
+	ai_potential = {
+		government_has_flag = government_is_mandala
+	}
+
 	ai_targets = {
 		ai_recipients = tributaries
 	}
@@ -6136,4 +6075,3 @@ reassert_tributary_interaction = {
 		}
 	}
 }
-

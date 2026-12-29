@@ -104,7 +104,7 @@ populism_elective = { #populism
 				add = influence_level
 				multiply = 3 #influence_level
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -113,7 +113,7 @@ populism_elective = { #populism
 				add = influence
 				multiply = 0.075 #tooltip_vote_strength_influence_reserve
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -256,7 +256,7 @@ oligarchy_elective = { #Oligarchy
 				add = influence_level
 				multiply = 3 #influence_level
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -265,7 +265,7 @@ oligarchy_elective = { #Oligarchy
 				add = influence
 				multiply = 0.075 #tooltip_vote_strength_influence_reserve
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -478,7 +478,7 @@ plutocracy_elective = { #Plutocracy
 				add = influence_level
 				multiply = 3 #influence_level
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -487,7 +487,7 @@ plutocracy_elective = { #Plutocracy
 				add = influence
 				multiply = 0.075 #tooltip_vote_strength_influence_reserve
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -633,7 +633,7 @@ paternalism_elective = { #Paternalism
 				add = influence_level
 				multiply = 3 #influence_level
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -642,7 +642,7 @@ paternalism_elective = { #Paternalism
 				add = influence
 				multiply = 0.075 #tooltip_vote_strength_influence_reserve
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -864,7 +864,7 @@ stratocracy_elective = { #Stratocracy
 				add = influence_level
 				multiply = 3 #influence_level
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -873,7 +873,7 @@ stratocracy_elective = { #Stratocracy
 				add = influence
 				multiply = 0.075 #tooltip_vote_strength_influence_reserve
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -1090,7 +1090,7 @@ theodemocracy_elective = { #theodemocracy
 				add = influence_level
 				multiply = 3 #influence_level
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -1099,7 +1099,7 @@ theodemocracy_elective = { #theodemocracy
 				add = influence
 				multiply = 0.075 #tooltip_vote_strength_influence_reserve
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -1348,7 +1348,7 @@ technocracy_elective = { #technocracy
 				add = influence_level
 				multiply = 3 #influence_level
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -1357,7 +1357,7 @@ technocracy_elective = { #technocracy
 				add = influence
 				multiply = 0.075 #tooltip_vote_strength_influence_reserve
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -1647,7 +1647,7 @@ kleptocracy_elective = { #Kleptocracy
 				add = influence_level
 				multiply = 3 #influence_level
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {
@@ -1656,7 +1656,7 @@ kleptocracy_elective = { #Kleptocracy
 				add = influence
 				multiply = 0.075 #tooltip_vote_strength_influence_reserve
 			}
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		
 		modifier = {

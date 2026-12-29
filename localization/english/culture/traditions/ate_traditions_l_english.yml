@@ -1,0 +1,38 @@
+﻿l_english:
+ tradition_cowboys_name:0 "Cowboys"
+ tradition_cowboys_desc:1 "This [culture|E] has a long and proud tradition of horseback riding, ranching, and livestock wrangling in the plains and deserts of Australia."
+ culture_parameter_unlock_maa_cowboys:1 "[characters|E] of this [culture|E] can recruit [GetMaA('cowboy').GetName] as [men_at_arms|E]"
+ culture_parameter_unlock_rodeos:0 "[characters|E] of this [culture|E] can organize rodeos."
+
+ tradition_initiation_rites_name:0 "Initiation Rites"
+ tradition_initiation_rites_desc:0 "In certain indigenous groups, special rites play a crucial role in the transition of teenage boys into the adult, warrior life. The initiation process often involves a series of tests, challenges, and rituals that assess the young boys' physical, emotional, and spiritual preparedness."
+ tradition_initiation_rites_enabled:0 "[culture|E] must belong to an Aboriginal [heritage|E]"
+ culture_parameter_initiation_rites_enabled:0 "Teenaged children are expected to take an initiation rite as they approach adulthood."
+ initiation_rites_enabled_name:0 "Teenaged children are expected to take an initiation rite as they approach adulthood."
+ 
+
+ tradition_bbqs_name:0 "Barbeques"
+ tradition_bbqs_desc:1 "This [culture|E] has a tradition of slow cooking large cuts of meat over flame and smoke, and gathering as a community to enjoy that feast."
+ culture_parameter_has_bbq_feasts:0 "[characters|E] of this [culture|E] can hold barbeques."
+
+ tradition_coffee_making_name:0 "Coffee Makers"
+ tradition_coffee_making_desc:1 "In this [culture|E], the preparation-and consumption of beverages made from coffee beans is a key part of one's daily routine."
+ culture_parameter_can_drink_coffee:0 "[characters|E] of this [culture|E] can drink coffee."
+ culture_parameter_can_build_coffee_houses:0 "[characters|E] of this [culture|E] can build coffeehouses in their county capitals."
+
+ tradition_trail_runners_name:0 "Trail Runners"
+ tradition_trail_runners_desc:0 "This [culture|E] is well accustomed to traversing difficult terrain, to the point that it is a source of pride and sportsmanship."
+ culture_parameter_unlock_hike_activity:0 "Unlocks the [GetActivityType('activity_hike').GetName] [activity|E]"
+ culture_parameter_unlock_competitive_hike_intent:0 "Unlocks the '$hike_competitive_intent$' [intent|E]"
+ culture_parameter_hikes_grant_prestige:0 "[GetActivityType('activity_hike').GetName] grants [prestige|E]"
+
+ tradition_sericulture_name:0 "Silk Weavers"
+ tradition_sericulture_desc:0 "This culture has extensive knowledge around sericulture, the production of silk for exquisite garments, a process that is a jealously guarded secret from outsiders."
+ culture_head_has_silk_house_modifier:0 "The [house|E] of your [cultural_head|E] must have the [GetModifier('sericulture_domicile_house_modifier').GetNameWithTooltip] to unlock this tradition"
+ culture_parent_silk_tradition:0 "Your [culture|E] is derived from a culture that has this tradition"
+ culture_in_silk_region_desc:0 "The [culture|E] does not have #V 40%#! of its [counties|E] in the [GetGeographicalRegion('ghw_region_parana').GetName] [region|E]"
+
+ culture_parameter_unlock_sericulture_county:0 "[silk|E] production buildings may be built in county capitals of this culture"
+ culture_parameter_unlock_sericulture_domicile:0 "Rulers of this culture with estates can construct the [silk|E] [building|E] chain in their [estate|E]"
+
+

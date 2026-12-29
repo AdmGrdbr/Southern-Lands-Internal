@@ -2,7 +2,7 @@
     name = "Djalu" 
 
     dynasty = yunupingu
-    rite = magaya
+    religion = magaya
     culture = yolngu
 
     trait = generous
@@ -25,7 +25,7 @@
 darwin0 = {
     name = "Charles"
     culture = topender
-	rite = nackeroo
+	religion = nackeroo
 	dynasty = beagle
 	
 	father = beagle0
@@ -46,7 +46,7 @@ darwin0 = {
 beagle0 = {
     name = "Charles"
     culture = topender
-	rite = nackeroo
+	religion = nackeroo
 	dynasty = beagle
 	
 	father = beagle1
@@ -64,7 +64,7 @@ beagle0 = {
 beagle1 = {
     name = "Franco"
     culture = topender
-	rite = nackeroo
+	religion = nackeroo
 	dynasty = beagle
 	
     2580.1.1 = { birth = yes }
@@ -76,7 +76,7 @@ beagle1 = {
 beagle2 = {
     name = "Artemis"
     culture = topender
-	rite = nackeroo
+	religion = nackeroo
 	dynasty = beagle
 	
 	female = yes
@@ -89,7 +89,7 @@ beagle2 = {
 beagle3 = {
     name = "Gale"
     culture = topender
-	rite = nackeroo
+	religion = nackeroo
 	dynasty = beagle
 	
 	female = yes
@@ -102,7 +102,7 @@ beagle3 = {
 beagle5 = {
     name = "Bert"
     culture = topender
-	rite = nackeroo
+	religion = nackeroo
 	dynasty = beagle
 	
 	father = beagle4
@@ -115,7 +115,7 @@ beagle5 = {
 beagle4 = {
     name = "Maxim"
     culture = topender
-	rite = nackeroo
+	religion = nackeroo
 	dynasty = beagle
 	
 	trait = zealous
@@ -138,7 +138,7 @@ broome0 = {
     name = "Napoleon"
     dynasty = upfield
     culture = topender
-	rite = indigenous
+	religion = indigenous
     2626.1.1 = { birth = yes }
 }
 
@@ -146,7 +146,7 @@ kokalango0 = {
     name = "Rrurrambu" 
 
     dynasty = kokalango
-    rite = magaya
+    religion = magaya
     culture = yolngu
 
     trait = content
@@ -171,7 +171,7 @@ Madarrpa0 = {
     name = "Marrirra" 
 
     dynasty = madarrpa
-    rite = magaya
+    religion = magaya
     culture = yolngu
 
     trait = zealous
@@ -198,7 +198,7 @@ wharfinger0 = {
 	father = wharfinger1
 
     dynasty = wharfinger
-    rite = wunggur
+    religion = wunggur
     culture = wororra
 
     trait = compassionate
@@ -216,7 +216,7 @@ wharfinger1 = {
     name = "Trevor" 
 
     dynasty = wharfinger
-    rite = wunggur
+    religion = wunggur
     culture = wororra
 
     trait = brave
@@ -241,7 +241,7 @@ miluwindi0 = {
 	father = miluwindi1
 
     dynasty = miluwindi
-    rite = jandamarran
+    religion = jandamarran
     culture = bunuba
     trait = zealous
     trait = brave
@@ -261,7 +261,7 @@ nyikina-mangala0 = {
     female = yes
     dynasty = loongkoonan 
     culture = nyikina_mangala
-    rite = indigenous
+    religion = indigenous
     2642.3.4 = {
         birth = yes
     }
@@ -270,7 +270,7 @@ bardi-jawi0 = {
     name = "Norman"
     dynasty = djamar
     culture = bardi_jawi
-    rite = indigenous
+    religion = indigenous
     2645.1.1 = {
         birth = yes
     }
@@ -279,7 +279,7 @@ karajarri0 = {
     name = "John_Dodo"
     dynasty = la_grange
     culture = karajarri
-    rite = indigenous
+    religion = indigenous
     2645.1.1 = {
         birth = yes
     }
@@ -289,7 +289,7 @@ ngarinyin0 = {
     name = "Robin"
     dynasty = bandaiyan
     culture = ngarinyin
-    rite = wunggur
+    religion = wunggur
     2633.9.19 = {
         birth = yes
     }
@@ -298,7 +298,7 @@ ngarinyin0 = {
 balanggarra0 = {
     name = "Drysdale"
     culture = wororra
-    rite = indigenous
+    religion = indigenous
     2645.1.1 = {
         birth = yes
     }
@@ -307,7 +307,7 @@ balanggarra0 = {
 # jamindjung0 = {
 #     name = "Hanley"
 #     culture = jamindjung
-#     rite = indigenous
+#     religion = indigenous
 #     2645.1.1 = {
 #         birth = yes
 #     }
@@ -315,7 +315,7 @@ balanggarra0 = {
 # wagiman0 = {
 #     name = "Tindale"
 #     culture = wagiman
-#     rite = indigenous
+#     religion = indigenous
 #     2645.1.1 = {
 #         birth = yes
 #     }
@@ -323,7 +323,7 @@ balanggarra0 = {
 # malak-malak0 = {
 #     name = "Tyerraty"
 #     culture = malak_malak
-#     rite = indigenous
+#     religion = indigenous
 #     2645.1.1 = {
 #         birth = yes
 #     }
@@ -331,7 +331,7 @@ balanggarra0 = {
 # maung0 = {
 #     name = "Lazarus"
 #     culture = maung
-#     rite = indigenous
+#     religion = indigenous
 #     2645.1.1 = {
 #         birth = yes
 #     }
@@ -340,7 +340,7 @@ balanggarra0 = {
 #     name = "Yamirr"
 #     female = yes
 #     culture = iwaidja
-#     rite = indigenous
+#     religion = indigenous
 #     2645.1.1 = {
 #         birth = yes
 #     }
@@ -348,7 +348,7 @@ balanggarra0 = {
 # anindilyakwa0 = {
 #     name = "Bakala"
 #     culture = anindilyakwa
-#     rite = indigenous
+#     religion = indigenous
 #     2645.1.1 = {
 #         birth = yes
 #     }
@@ -356,7 +356,7 @@ balanggarra0 = {
 # yugul-mangi0 = {
 #     name = "Djambu"
 #     culture = yugul_mangi
-#     rite = indigenous
+#     religion = indigenous
 #     2645.1.1 = {
 #         birth = yes
 #     }
@@ -365,7 +365,7 @@ balanggarra0 = {
 #     name = "Larrakia"
 #     female = yes
 #     culture = alawa
-#     rite = indigenous
+#     religion = indigenous
 #     2645.1.1 = {
 #         birth = yes
 #     }
@@ -375,7 +375,7 @@ gudanji0 = {
     name = "Angie"
     dynasty = kakaringa
     culture = gudanji
-    rite = indigenous
+    religion = indigenous
     2645.1.1 = {
         birth = yes
     }
@@ -385,7 +385,7 @@ miluwindi1 = {
     name = "Barber" 
 
     dynasty = miluwindi
-    rite = jandamarran
+    religion = jandamarran
     culture = bunuba
 
     trait = humble
@@ -412,7 +412,7 @@ miluwindi2 = {
 	female = yes
 
     dynasty = miluwindi
-    rite = jandamarran
+    religion = jandamarran
     culture = bunuba
 
     trait = education_stewardship_2
@@ -431,7 +431,7 @@ nt_walker0 = {
 	female = yes
 
     dynasty = nt_walker
-    rite = indigenous
+    religion = indigenous
     culture = warlpiri
 
     trait = stubborn
@@ -449,7 +449,7 @@ maynard0 = {
     name = "Jaji" 
 
     dynasty = maynard
-    rite = jandamarran
+    religion = jandamarran
     culture = warlpiri
 
     trait = chaste
@@ -468,7 +468,7 @@ utemorrah0 = {
 	female = yes
 
     dynasty = utemorrah
-    rite = wunggur
+    religion = wunggur
     culture = wororra
 
     trait = wrathful
@@ -486,7 +486,7 @@ questro0 = {
     name = "Appian" 
 
     dynasty = questro
-    rite = indigenous
+    religion = indigenous
     culture = miriuwung_gajerrong
 
     trait = generous
@@ -506,7 +506,7 @@ vincent_lingiari = {
     name = "Appian" 
 
     dynasty = lingiari
-    rite = indigenous
+    religion = indigenous
     culture = ngumpit
 
     trait = stubborn
@@ -534,7 +534,7 @@ blanche_nangi = {
     name = "Blanche_Nangi" 
 
     dynasty = lingiari
-    rite = indigenous
+    religion = indigenous
     culture = ngumpit
 
     trait = education_diplomacy_3
@@ -556,7 +556,7 @@ lingiari0 = {
     name = "Joseph" 
 
     dynasty = lingiari
-    rite = indigenous
+    religion = indigenous
     culture = ngumpit
 
     trait = vengeful
@@ -574,7 +574,7 @@ nagor0 = {
     name = "Ryder" 
 
     dynasty = nagor
-    rite = ngalyod
+    religion = ngalyod
     culture = murrinh_patha
 
     trait = gregarious
@@ -597,7 +597,7 @@ libby0 = {
 	female = yes
 
     dynasty = libby
-    rite = ngalyod
+    religion = ngalyod
     culture = wagiman
 
     trait = deceitful
@@ -618,7 +618,7 @@ libby1 = {
 	mother = libby0
 
     dynasty = libby
-    rite = ngalyod
+    religion = ngalyod
     culture = wagiman
 	
 	mother = libby0
@@ -638,7 +638,7 @@ quilty0 = {
     name = "Edric" 
 
     dynasty = quilty
-    rite = ngalyod
+    religion = ngalyod
     culture = jamindjung
 	
 	trait = gluttonous
@@ -654,7 +654,7 @@ quilty1 = {
     name = "Gordon" 
 
     dynasty = quilty
-    rite = ngalyod
+    religion = ngalyod
     culture = jamindjung
 	
 	father = quilty0
@@ -668,7 +668,7 @@ quilty2 = {
     name = "Jaxon" 
 
     dynasty = quilty
-    rite = ngalyod
+    religion = ngalyod
     culture = jamindjung
 	
 	father = quilty0
@@ -682,7 +682,7 @@ dalier0 = {
     name = "Mildred" 
 
     dynasty = dalier
-    rite = ngalyod
+    religion = ngalyod
     culture = malak_malak
 	
 	trait = compassionate
@@ -700,7 +700,7 @@ nadjamerrek0 = {
     name = "Bobby" 
 
     dynasty = nadjamerrek
-    rite = ngalyod
+    religion = ngalyod
     culture = bininj
 	
 	trait = brave
@@ -719,7 +719,7 @@ lamilami0 = {
 	female = yes
 
     dynasty = lamilami
-    rite = ngalyod
+    religion = ngalyod
     culture = maung
 	
 	trait = humble
@@ -737,7 +737,7 @@ rioli0 = {
     name = "Francis"
 
     dynasty = rioli
-    rite = palaneri
+    religion = palaneri
     culture = tiwi
 	
 	trait = brave
@@ -755,7 +755,7 @@ ngadalwuli0 = {
     name = "Cyrus"
 
     dynasty = ngadalwuli
-    rite = ngalyod
+    religion = ngalyod
     culture = iwaidja
 	
 	trait = calm
@@ -773,7 +773,7 @@ alyandabu0 = {
     name = "Lyman"
 
     dynasty = alyandabu 
-    rite = ngalyod
+    religion = ngalyod
     culture = kungarakany
 	
 	trait = brave
@@ -792,7 +792,7 @@ paspaley_1 = { # Michael Paspaley
     dynasty = paspaley
     dna = dna_paspaley_1
 
-    rite = "orthodox"
+    religion = "orthodox"
     culture = "topender"
 
     trait = ambitious
@@ -821,7 +821,7 @@ paspaley2 = { # Nick Paspaley
     name = "Nick"
     dynasty = paspaley
     
-    rite = "orthodox"
+    religion = "orthodox"
     culture = "topender"
 
     2610.8.28 = {
@@ -837,7 +837,7 @@ paspaley3 = { # IRL Theodosis Paspaley
     name = "Theodosis"
     dynasty = paspaley
     
-    rite = "orthodox"
+    religion = "orthodox"
     culture = "hellenic"
 
     1860.8.28 = {
@@ -854,7 +854,7 @@ paspaley4 = { # IRL Nicholas Paspaley
     dynasty = paspaley
     father = paspaley3
     
-    rite = "orthodox"
+    religion = "orthodox"
     culture = "hellenic"
 
     1913.11.14 = {
@@ -871,7 +871,7 @@ paspaley6 = { # IRL Michael Paspaley
     dynasty = paspaley
     father = paspaley3
     
-    rite = "orthodox"
+    religion = "orthodox"
     culture = "hellenic"
 
     1911.11.14 = {
@@ -888,7 +888,7 @@ paspaley5 = { # IRL Nicholas Paspaley Jnr
     dynasty = paspaley
     father = paspaley4
     
-    rite = "orthodox"
+    religion = "orthodox"
     culture = "hellenic"
 
     1948.11.14 = {
@@ -904,7 +904,7 @@ stevehatton = {
     name = "Steve"
     dynasty = hatton
 
-    rite = "episcopalian"
+    religion = "episcopalian"
     culture = "topender"
 
     1948.1.28 = {
@@ -920,7 +920,7 @@ marshallperron = {
     name = "Marshall"
     dynasty = perron
     
-    rite = "nackeroo"
+    religion = "nackeroo"
     culture = "topender"
 
     1942.2.5 = {
@@ -936,7 +936,7 @@ shanestone = {
     name = "Shane"
     dynasty = stone2
 
-    rite = "episcopalian"
+    religion = "episcopalian"
     culture = "topender"
 
     1950.9.25 = {
@@ -954,7 +954,7 @@ crocodiledundee = {
 
     trait = peasant_leader
 
-    rite = "ballader"
+    religion = "ballader"
     culture = "topender"
 
     1954.10.1 = {
@@ -973,7 +973,7 @@ dennisburke = {
 
     trait = education_martial_4
 
-    rite = "nackeroo"
+    religion = "nackeroo"
     culture = "topender"
 
     1948.9.22 = {
@@ -994,7 +994,7 @@ grooteisland1 = {
     trait = content
     trait = education_diplomacy_3
 
-    rite = "anglican"
+    religion = "anglican"
     culture = "anindilyakwa"
 
     2610.5.21 = {
@@ -1006,7 +1006,7 @@ yugulmangiguy1 = {
     name = "Gary"
     dynasty = nt_roberts     
     culture = "yugul_mangi"
-    rite = "magaya"
+    religion = "magaya"
     father = yugulmangiguy3
 
     trait = twin
@@ -1020,7 +1020,7 @@ yugulmangiguy2 = {
     name = "Larry"
     dynasty = nt_roberts   
     culture = yugul_mangi
-    rite = magaya
+    religion = magaya
     father = yugulmangiguy3
 
     trait = twin
@@ -1034,7 +1034,7 @@ yugulmangiguy3 = {
     name = "Harry"
     dynasty = nt_roberts
     culture = yugul_mangi
-    rite = magaya
+    religion = magaya
 
     2604.3.20 = {
         birth = yes

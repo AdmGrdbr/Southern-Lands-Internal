@@ -1,0 +1,942 @@
+﻿
+domicile_private_plantation_replacement_effect = {
+	#Coffee
+	if = {
+		limit = {
+			domicile ?= {
+				has_domicile_building = private_plantation_02_coffee
+			}
+		}
+		if = {
+			limit = {
+				domicile.domicile_location ?= {
+					building_plantation_sugar_cane_requirement_terrain = yes
+				}
+			}
+			domicile = {
+				remove_domicile_building_no_refund = private_plantation_02_coffee
+				add_domicile_building = private_plantation_01
+				add_domicile_building = private_plantation_02_sugar_cane
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				has_domicile_building = private_plantation_03_coffee
+			}
+		}
+		if = {
+			limit = {
+				domicile.domicile_location ?= {
+					building_plantation_sugar_cane_requirement_terrain = yes
+				}
+			}
+			domicile = {
+				remove_domicile_building_no_refund = private_plantation_03_coffee
+				add_domicile_building = private_plantation_01
+				add_domicile_building = private_plantation_02_sugar_cane
+				add_domicile_building = private_plantation_03_sugar_cane
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				has_domicile_building = private_plantation_04_coffee
+			}
+		}
+		if = {
+			limit = {
+				domicile.domicile_location ?= {
+					building_plantation_sugar_cane_requirement_terrain = yes
+				}
+			}
+			domicile = {
+				remove_domicile_building_no_refund = private_plantation_04_coffee
+				add_domicile_building = private_plantation_01
+				add_domicile_building = private_plantation_02_sugar_cane
+				add_domicile_building = private_plantation_03_sugar_cane
+				add_domicile_building = private_plantation_04_sugar_cane
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				has_domicile_building = private_plantation_05_coffee
+			}
+		}
+		if = {
+			limit = {
+				domicile.domicile_location ?= {
+					building_plantation_sugar_cane_requirement_terrain = yes
+				}
+			}
+			domicile = {
+				remove_domicile_building_no_refund = private_plantation_05_coffee
+				add_domicile_building = private_plantation_01
+				add_domicile_building = private_plantation_02_sugar_cane
+				add_domicile_building = private_plantation_03_sugar_cane
+				add_domicile_building = private_plantation_04_sugar_cane
+				add_domicile_building = private_plantation_05_sugar_cane
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				has_domicile_building = private_plantation_06_coffee
+			}
+		}
+		if = {
+			limit = {
+				domicile.domicile_location ?= {
+					building_plantation_sugar_cane_requirement_terrain = yes
+				}
+			}
+			domicile = {
+				remove_domicile_building_no_refund = private_plantation_06_coffee
+				add_domicile_building = private_plantation_01
+				add_domicile_building = private_plantation_02_sugar_cane
+				add_domicile_building = private_plantation_03_sugar_cane
+				add_domicile_building = private_plantation_04_sugar_cane
+				add_domicile_building = private_plantation_05_sugar_cane
+				add_domicile_building = private_plantation_06_sugar_cane
+			}
+		}
+	}
+	#Sugar Cane
+	else_if = {
+		limit = {
+			domicile ?= {
+				has_domicile_building = private_plantation_02_sugar_cane
+			}
+		}
+		if = {
+			limit = {
+				domicile.domicile_location ?= {
+					building_plantation_coffee_requirement_terrain = yes
+				}
+			}
+			domicile = {
+				remove_domicile_building_no_refund = private_plantation_02_sugar_cane
+				add_domicile_building = private_plantation_01
+				add_domicile_building = private_plantation_02_coffee
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				has_domicile_building = private_plantation_03_sugar_cane
+			}
+		}
+		if = {
+			limit = {
+				domicile.domicile_location ?= {
+					building_plantation_coffee_requirement_terrain = yes
+				}
+			}
+			domicile = {
+				remove_domicile_building_no_refund = private_plantation_03_sugar_cane
+				add_domicile_building = private_plantation_01
+				add_domicile_building = private_plantation_02_coffee
+				add_domicile_building = private_plantation_03_coffee
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				has_domicile_building = private_plantation_04_sugar_cane
+			}
+		}
+		if = {
+			limit = {
+				domicile.domicile_location ?= {
+					building_plantation_coffee_requirement_terrain = yes
+				}
+			}
+			domicile = {
+				remove_domicile_building_no_refund = private_plantation_04_sugar_cane
+				add_domicile_building = private_plantation_01
+				add_domicile_building = private_plantation_02_coffee
+				add_domicile_building = private_plantation_03_coffee
+				add_domicile_building = private_plantation_04_coffee
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				has_domicile_building = private_plantation_05_sugar_cane
+			}
+		}
+		if = {
+			limit = {
+				domicile.domicile_location ?= {
+					building_plantation_coffee_requirement_terrain = yes
+				}
+			}
+			domicile = {
+				remove_domicile_building_no_refund = private_plantation_05_sugar_cane
+				add_domicile_building = private_plantation_01
+				add_domicile_building = private_plantation_02_coffee
+				add_domicile_building = private_plantation_03_coffee
+				add_domicile_building = private_plantation_04_coffee
+				add_domicile_building = private_plantation_05_coffee
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				has_domicile_building = private_plantation_06_sugar_cane
+			}
+		}
+		if = {
+			limit = {
+				domicile.domicile_location ?= {
+					building_plantation_coffee_requirement_terrain = yes
+				}
+			}
+			domicile = {
+				remove_domicile_building_no_refund = private_plantation_06_sugar_cane
+				add_domicile_building = private_plantation_01
+				add_domicile_building = private_plantation_02_coffee
+				add_domicile_building = private_plantation_03_coffee
+				add_domicile_building = private_plantation_04_coffee
+				add_domicile_building = private_plantation_05_coffee
+				add_domicile_building = private_plantation_06_coffee
+			}
+		}
+	}
+}
+
+# domicile_private_grove_replacement_effect = {
+# 	#Olives
+# 	if = {
+# 		limit = {
+# 			domicile ?= {
+# 				has_domicile_building = olive_02
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				domicile.domicile_location ?= {
+# 					building_plantation_wine_requirement_terrain = yes
+# 				}
+# 			}
+# 			domicile = {
+# 				remove_domicile_building_no_refund = olive_02
+# 				add_domicile_building = private_grove_01
+# 				add_domicile_building = vineyard_02
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			domicile ?= {
+# 				has_domicile_building = olive_03
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				domicile.domicile_location ?= {
+# 					building_plantation_wine_requirement_terrain = yes
+# 				}
+# 			}
+# 			domicile = {
+# 				remove_domicile_building_no_refund = olive_03
+# 				add_domicile_building = private_grove_01
+# 				add_domicile_building = vineyard_02
+# 				add_domicile_building = vineyard_03
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			domicile ?= {
+# 				has_domicile_building = olive_04
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				domicile.domicile_location ?= {
+# 					building_plantation_wine_requirement_terrain = yes
+# 				}
+# 			}
+# 			domicile = {
+# 				remove_domicile_building_no_refund = olive_04
+# 				add_domicile_building = private_grove_01
+# 				add_domicile_building = vineyard_02
+# 				add_domicile_building = vineyard_03
+# 				add_domicile_building = vineyard_04
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			domicile ?= {
+# 				has_domicile_building = olive_05
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				domicile.domicile_location ?= {
+# 					building_plantation_wine_requirement_terrain = yes
+# 				}
+# 			}
+# 			domicile = {
+# 				remove_domicile_building_no_refund = olive_05
+# 				add_domicile_building = private_grove_01
+# 				add_domicile_building = vineyard_02
+# 				add_domicile_building = vineyard_03
+# 				add_domicile_building = vineyard_04
+# 				add_domicile_building = vineyard_05
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			domicile ?= {
+# 				has_domicile_building = olive_06
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				domicile.domicile_location ?= {
+# 					building_plantation_wine_requirement_terrain = yes
+# 				}
+# 			}
+# 			domicile = {
+# 				remove_domicile_building_no_refund = olive_06
+# 				add_domicile_building = private_grove_01
+# 				add_domicile_building = vineyard_02
+# 				add_domicile_building = vineyard_03
+# 				add_domicile_building = vineyard_04
+# 				add_domicile_building = vineyard_05
+# 				add_domicile_building = vineyard_06
+# 			}
+# 		}
+# 	}
+# 	#Wine
+# 	else_if = {
+# 		limit = {
+# 			domicile ?= {
+# 				has_domicile_building = vineyard_02
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				domicile.domicile_location ?= {
+# 					building_plantation_wine_requirement_terrain = yes
+# 				}
+# 			}
+# 			domicile = {
+# 				remove_domicile_building_no_refund = vineyard_02
+# 				add_domicile_building = private_grove_01
+# 				add_domicile_building = olive_02
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			domicile ?= {
+# 				has_domicile_building = vineyard_03
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				domicile.domicile_location ?= {
+# 					building_plantation_wine_requirement_terrain = yes
+# 				}
+# 			}
+# 			domicile = {
+# 				remove_domicile_building_no_refund = vineyard_03
+# 				add_domicile_building = private_grove_01
+# 				add_domicile_building = olive_02
+# 				add_domicile_building = olive_03
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			domicile ?= {
+# 				has_domicile_building = vineyard_04
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				domicile.domicile_location ?= {
+# 					building_plantation_wine_requirement_terrain = yes
+# 				}
+# 			}
+# 			domicile = {
+# 				remove_domicile_building_no_refund = vineyard_04
+# 				add_domicile_building = private_grove_01
+# 				add_domicile_building = olive_02
+# 				add_domicile_building = olive_03
+# 				add_domicile_building = olive_04
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			domicile ?= {
+# 				has_domicile_building = vineyard_05
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				domicile.domicile_location ?= {
+# 					building_plantation_wine_requirement_terrain = yes
+# 				}
+# 			}
+# 			domicile = {
+# 				remove_domicile_building_no_refund = vineyard_05
+# 				add_domicile_building = private_grove_01
+# 				add_domicile_building = olive_02
+# 				add_domicile_building = olive_03
+# 				add_domicile_building = olive_04
+# 				add_domicile_building = olive_05
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			domicile ?= {
+# 				has_domicile_building = vineyard_06
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				domicile.domicile_location ?= {
+# 					building_plantation_wine_requirement_terrain = yes
+# 				}
+# 			}
+# 			domicile = {
+# 				remove_domicile_building_no_refund = vineyard_06
+# 				add_domicile_building = private_grove_01
+# 				add_domicile_building = olive_02
+# 				add_domicile_building = olive_03
+# 				add_domicile_building = olive_04
+# 				add_domicile_building = olive_05
+# 				add_domicile_building = olive_06
+# 			}
+# 		}
+# 	}
+# }
+
+domicile_silk_replacement_effect = {
+	if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = beehive_02
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = beehive_02
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = silk_02
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = beehive_03
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = beehive_03
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = silk_02
+			add_domicile_building = silk_03
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = beehive_04
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = beehive_04
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = silk_02
+			add_domicile_building = silk_03
+			add_domicile_building = silk_04
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = beehive_05
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = beehive_05
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = silk_02
+			add_domicile_building = silk_03
+			add_domicile_building = silk_04
+			add_domicile_building = silk_05
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = beehive_06
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = beehive_06
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = silk_02
+			add_domicile_building = silk_03
+			add_domicile_building = silk_04
+			add_domicile_building = silk_05
+			add_domicile_building = silk_06
+		}
+	}	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = venom_02
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = venom_02
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = silk_02
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = venom_03
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = venom_03
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = silk_02
+			add_domicile_building = silk_03
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = venom_04
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = venom_04
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = silk_02
+			add_domicile_building = silk_03
+			add_domicile_building = silk_04
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = venom_05
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = venom_05
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = silk_02
+			add_domicile_building = silk_03
+			add_domicile_building = silk_04
+			add_domicile_building = silk_05
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = venom_06
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = venom_06
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = silk_02
+			add_domicile_building = silk_03
+			add_domicile_building = silk_04
+			add_domicile_building = silk_05
+			add_domicile_building = silk_06
+		}
+	}
+}
+
+domicile_beehive_replacement_effect = {
+	if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = silk_02
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = silk_02
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = beehive_02
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = silk_03
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = silk_03
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = beehive_02
+			add_domicile_building = beehive_03
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = silk_04
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = silk_04
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = beehive_02
+			add_domicile_building = beehive_03
+			add_domicile_building = beehive_04
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = silk_05
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = silk_05
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = beehive_02
+			add_domicile_building = beehive_03
+			add_domicile_building = beehive_04
+			add_domicile_building = beehive_05
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = silk_06
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = silk_06
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = beehive_02
+			add_domicile_building = beehive_03
+			add_domicile_building = beehive_04
+			add_domicile_building = beehive_05
+			add_domicile_building = beehive_06
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = venom_02
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = venom_02
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = beehive_02
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = venom_03
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = venom_03
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = beehive_02
+			add_domicile_building = beehive_03
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = venom_04
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = venom_04
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = beehive_02
+			add_domicile_building = beehive_03
+			add_domicile_building = beehive_04
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = venom_05
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = venom_05
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = beehive_02
+			add_domicile_building = beehive_03
+			add_domicile_building = beehive_04
+			add_domicile_building = beehive_05
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = venom_06
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = venom_06
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = beehive_02
+			add_domicile_building = beehive_03
+			add_domicile_building = beehive_04
+			add_domicile_building = beehive_05
+			add_domicile_building = beehive_06
+		}
+	}
+}
+
+domicile_venom_replacement_effect = {
+	if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = silk_02
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = silk_02
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = venom_02
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = silk_03
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = silk_03
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = venom_02
+			add_domicile_building = venom_03
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = silk_04
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = silk_04
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = venom_02
+			add_domicile_building = venom_03
+			add_domicile_building = venom_04
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = silk_05
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = silk_05
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = venom_02
+			add_domicile_building = venom_03
+			add_domicile_building = venom_04
+			add_domicile_building = venom_05
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = silk_06
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = silk_06
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = venom_02
+			add_domicile_building = venom_03
+			add_domicile_building = venom_04
+			add_domicile_building = venom_05
+			add_domicile_building = venom_06
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = beehive_02
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = beehive_02
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = venom_02
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = beehive_03
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = beehive_03
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = venom_02
+			add_domicile_building = venom_03
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = beehive_04
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = beehive_04
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = venom_02
+			add_domicile_building = venom_03
+			add_domicile_building = venom_04
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = beehive_05
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = beehive_05
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = venom_02
+			add_domicile_building = venom_03
+			add_domicile_building = venom_04
+			add_domicile_building = venom_05
+		}
+	}
+	else_if = {
+		limit = {
+			domicile ?= {
+				OR = {
+					has_domicile_building_or_higher = beehive_06
+				}
+			}
+		}
+		domicile = {
+			remove_domicile_building_no_refund = beehive_06
+			add_domicile_building = private_insectarium_01
+			add_domicile_building = venom_02
+			add_domicile_building = venom_03
+			add_domicile_building = venom_04
+			add_domicile_building = venom_05
+			add_domicile_building = venom_06
+		}
+	}
+}
+
+add_merchant_xp_effect = {
+	save_scope_value_as = {
+		name = merchant_xp_gain
+		value = $VALUE$
+	}
+	# Double-check if you have the merchant trait - If not, let's make sure you get it
+	if = {
+		limit = {
+			NOT = { has_trait = merchant }
+		}
+		add_trait = merchant
+	}
+	# If you have the trait, let's increase your XP for it
+	else_if = {
+		limit = {
+			has_trait = merchant
+		}
+		add_trait_xp = {
+			trait = merchant
+			value = scope:merchant_xp_gain
+		}
+	}
+}

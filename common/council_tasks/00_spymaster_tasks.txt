@@ -126,31 +126,31 @@
 
 	council_owner_modifier = {
 		name = task_disrupt_schemes_modifier
-		enemy_scheme_secrecy_add = -100
+		scheme_discovery_chance_mult = 1.0
 		scale = { value = scope:councillor.spymaster_disrupt_schemes_scheme_discovery_modifier divide = 200 }
 	}
 
 	council_owner_modifier = {
 		name = task_disrupt_schemes_court_of_shadows_modifier
-		enemy_scheme_secrecy_add = -100
+		scheme_discovery_chance_mult = 1.0
 		scale = { value = scope:councillor.spymaster_disrupt_schemes_court_of_shadows_scheme_discovery_modifier_scale divide = 200 }
 	}
 
 	council_owner_modifier = {
 		name = task_disrupt_schemes_erudition_legacy_5_modifier #NOT USED?
-		enemy_scheme_secrecy_add = -100
+		scheme_discovery_chance_mult = 1.0
 		scale = { value = scope:councillor.spymaster_disrupt_schemes_erudition_legacy_5_discovery_modifier_scale divide = 200 }
 	}
 
 	council_owner_modifier = {
 		name = task_disrupt_schemes_erudition_legacy_5_modifier #TO EDIT
-		enemy_scheme_secrecy_add = -100
+		scheme_discovery_chance_mult = 1.0
 		scale = { value = scope:councillor.spymaster_disrupt_schemes_family_business_discovery_modifier_scale divide = 200 }
 	}
 
 	council_owner_modifier = {
 		name = determination_spymaster_task_disrupt_schemes_modifier
-		enemy_scheme_secrecy_add = -100
+		scheme_discovery_chance_mult = 1.0
 		scale = { value = scope:councillor.spymaster_disrupt_schemes_determination_discovery_modifier_scale divide = 200 }
 	}
 
@@ -446,28 +446,6 @@ task_find_secrets = {
 				add = {
 					value = scope:councillor.spymaster_find_secrets_perk_monthly_increase
 					desc = ESPIONAGE_PERK_BONUS_VALUE
-				}
-			}
-			if = { # PAM Confession tenet
-				limit = {
-					scope:councillor_liege.cp:councillor_court_chaplain ?= {
-						faith = scope:councillor_liege.faith 
-						rite = { rite_has_parameter = tenet_confession_priests_secrets }
-						# PAM Confession: a confessor betrays what he hears only for a ruler he approves of
-						OR = {
-							opinion = {
-								target = scope:councillor_liege
-								value > 0
-							}
-							scope:councillor_liege = {
-								has_strong_hook = scope:councillor_liege.cp:councillor_court_chaplain
-							}
-						}
-					}
-				}
-				add = {
-					value = scope:councillor_liege.cp:councillor_court_chaplain.chaplain_find_secrets_confession_bonus
-					desc = CONFESSION_TENET_BONUS_VALUE
 				}
 			}
 		}

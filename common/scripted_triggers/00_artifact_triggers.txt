@@ -16,7 +16,7 @@ artifact_value_trigger = {
 	}
 	trigger_else_if = {
 		limit = {
-			$MIN$ >= 50
+			$MIN$ > 50
 			$MAX$ < 70
 		}
 		artifact_medium_rarity_trigger = yes
@@ -25,48 +25,23 @@ artifact_value_trigger = {
 		artifact_high_rarity_trigger = yes
 	}
 }
-
-# Artifact access helpers. These preserve the normal faith/rite checks while
-# also allowing the matching personal syncretism effect.
-# EXPECTS: character scope, as used by artifact template can_equip/can_benefit.
-christian_artifact_access_trigger = {
-	OR = {
-		christianity_or_syncretic_with_christianity_trigger = { CHARACTER = root }
-		has_personal_tenet_flag = can_use_christian_artifacts
-	}
-}
-
-islamic_artifact_access_trigger = {
-	OR = {
-		islam_or_syncretic_with_islam_trigger = { CHARACTER = root }
-		has_personal_tenet_flag = can_use_islamic_artifacts
-	}
-}
-
-jewish_artifact_access_trigger = {
-	OR = {
-		judaism_or_syncretic_with_judaism_trigger = { CHARACTER = root }
-		has_personal_tenet_flag = can_use_jewish_artifacts
-	}
-}
-
 artifact_is_worthy_to_improve_trigger = {
-			has_none_of_variables = {
-		name = ai_to_ai_destroy_in_sieges
-		name = unwanted_artifact
-		name = cursed_artifact
-		name = 1025_treasure_map
+	NOR = {
+		has_variable = ai_to_ai_destroy_in_sieges
+		has_variable = unwanted_artifact
+		has_variable = cursed_artifact
+		has_variable = 1025_treasure_map
 	}
 }
 artifact_can_be_gift_base_trigger = {
-			has_none_of_variables = {
-		name = ai_to_ai_destroy_in_sieges
-		name = unwanted_artifact
-		name = cursed_artifact
-		name = 1025_treasure_map
-		name = ungiftable
-		name = is_tribute_mission_artifact
-		name = artifact_prevent_transfer # not enforced in all script but make life easier for modders.
+	NOR = {
+		has_variable = ai_to_ai_destroy_in_sieges
+		has_variable = unwanted_artifact
+		has_variable = cursed_artifact
+		has_variable = 1025_treasure_map
+		has_variable = ungiftable
+		has_variable = is_tribute_mission_artifact
+		has_variable = artifact_prevent_transfer # not enforced in all script but make life easier for modders.
 	}
 }
 # e.g. a formal tribute gift 
@@ -111,13 +86,6 @@ artifact_can_be_gift_to_trigger = {
 					has_royal_court = yes
 				}
 			}
-		}
-		trigger_if = {
-			limit = {
-				is_holy_relic_for = artifact_owner.faith
-			}
-			# Only gift holy relics to people of own faith
-			$RECIPIENT$.faith = artifact_owner.faith
 		}
 		trigger_if = {
 			limit = {
@@ -2094,10 +2062,48 @@ book_topic_witch_curse_sorcery_trigger = {
 }
 
 # Saintly Bones
-saintly_bones_faith_trigger = {
-	OR = {
-		faith.religion = scope:artifact.var:saint_bone_faith.religion
-		rite = { rite_has_parameter = christian_syncretic_actor }
+saintly_bones_faith_trigger = { # christianity is of the right kind
+	trigger_if = {
+		limit = {
+			OR = {
+				scope:artifact.var:saint_bone_faith = faith:catholic
+				scope:artifact.var:saint_bone_faith = faith:orthodox
+			}
+		}
+		OR = {
+			faith = faith:catholic
+			faith = faith:orthodox
+			faith = { has_doctrine = tenet_christian_syncretism }
+		}
+	}
+	# trigger_else_if = {
+	# 	limit = {
+	# 		OR = {
+	# 			scope:artifact.var:saint_bone_faith = faith:nestorian
+	# 			scope:artifact.var:saint_bone_faith = faith:coptic
+	# 			scope:artifact.var:saint_bone_faith = faith:armenian_apostolic
+	# 		}
+	# 	}
+	# 	OR = {
+	# 		faith = faith:nestorian
+	# 		faith = faith:coptic
+	# 		faith = faith:armenian_apostolic
+	# 	}
+	# }
+	# trigger_else_if = {
+	# 	limit = { scope:artifact.var:saint_bone_faith = faith:insular_celtic }
+	# 	faith = faith:insular_celtic
+	# }
+	trigger_else = {
+		OR = {
+			faith = faith:catholic
+			faith = faith:orthodox
+			#faith = faith:nestorian
+			#faith = faith:coptic
+			#faith = faith:armenian_apostolic
+			#faith = faith:insular_celtic
+			faith = { has_doctrine = tenet_christian_syncretism }
+		}
 	}
 }
 
@@ -2356,7 +2362,7 @@ portrait_should_wield_crossbow_trigger = {
 }
 
 artifact_war_claimable_artifact_trigger = {
-	artifact_owner ?= { # Claimed artifacts can sit unowned, and there is nobody to war for them
+	artifact_owner = {
 		is_ruler = yes
 		target_is_same_character_or_above = scope:defender
 	}

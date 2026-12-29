@@ -3,7 +3,7 @@ joe_smith = {
     name = "Joe" 
 
     dynasty = smith_red
-    rite = roadtrain
+    religion = roadtrain
     culture = sandgroper
 
     martial = 10
@@ -56,7 +56,7 @@ joe_smith = {
 rob_steel = {
     name = "Rob"
     dynasty = steel
-    rite = ironband
+    religion = ironband
     culture = coralline
 
     trait = patient
@@ -75,7 +75,7 @@ goldsworthy0 = {
     name = "Maxillian" 
 
     dynasty = goldsworthy
-    rite = ironband
+    religion = ironband
     culture = sandgroper
 
     trait = greedy
@@ -91,7 +91,7 @@ mervyn0 = {
     name = "Bobbie" 
 
     dynasty = mervyn
-    rite = ironband
+    religion = ironband
     culture = sandgroper
 
     trait = just
@@ -107,7 +107,7 @@ whaleback0 = {
     name = "Bruce" 
 
     dynasty = whaleback
-    rite = ironband
+    religion = ironband
     culture = sandgroper
 
     trait = arrogant
@@ -124,7 +124,7 @@ pathfinder0 = {
 	female = yes
 
     dynasty = pathfinder
-    rite = spirit_proof
+    religion = spirit_proof
     culture = watjarri
 
     trait = honest
@@ -139,7 +139,7 @@ pathfinder0 = {
 gascoyne0 = {
 	name = "Archie"
     dynasty = bamber
-	rite = ironband
+	religion = ironband
     culture = coralline
     2631.1.1 = { birth = yes }
 }
@@ -147,21 +147,21 @@ gascoyne0 = {
 murchison0 = {
 	name = "Beauford"
     dynasty = roderick
-	rite = spirit_proof
+	religion = spirit_proof
     culture = coralline
     2631.1.1 = { birth = yes }
 }
 southmurc0 = {
 	name = "Oliver"
     dynasty = roderick
-	rite = spirit_proof
+	religion = spirit_proof
     culture = saltlaker
     2631.1.1 = { birth = yes }
 }
 
 # kalbarri0 = {
 # 	name = "Zuytdorp"
-# 	rite = spirit_proof
+# 	religion = spirit_proof
 #     culture = sandgroper
 #     2631.1.1 = { birth = yes }
 # }
@@ -169,7 +169,7 @@ southmurc0 = {
 watjarri0 = {
 	name = "River"
     dynasty = askap
-	rite = spirit_proof
+	religion = spirit_proof
     culture = watjarri
     2631.1.1 = { birth = yes }
 }
@@ -177,7 +177,7 @@ watjarri0 = {
 martu0 = {
 	name = "Sonny"
     dynasty = garimara
-	rite = tjukurpa
+	religion = tjukurpa
     culture = martu
     2631.1.1 = { birth = yes }
 }
@@ -186,7 +186,7 @@ roebourne0 = {
 	name = "Delilah"
     female = yes
     dynasty = surveyor
-	rite = ironband
+	religion = ironband
     culture = sandgroper
     2631.1.1 = { birth = yes }
 }
@@ -194,7 +194,7 @@ roebourne0 = {
 # 	name = "Lisa"
 #     female = yes
 #     dynasty = cossack
-# 	rite = ironband
+# 	religion = ironband
 #     culture = sandgroper
 #     2610.1.1 = { birth = yes }
 # }
@@ -202,34 +202,34 @@ roebourne0 = {
 # 	name = "Kaiser"
 #     female = yes
 #     dynasty = mauritius
-# 	rite = ironband
+# 	religion = ironband
 #     culture = sandgroper
 #     2630.1.1 = { birth = yes }
 # }
 # newman0 = {
 #     name = "Edward"
-# 	rite = ironband
+# 	religion = ironband
 #     culture = sandgroper
 #     2630.1.1 = { birth = yes }
 # }
 exmouth0 = {
     name = "Janszoon"
     dynasty = mauritius
-	rite = ironband
+	religion = ironband
     culture = sandgroper
     2630.1.1 = { birth = yes }
 }
 shark_bay0 = {
     name = "Duyfken"
     dynasty = mauritius
-	rite = ironband
+	religion = ironband
     culture = sandgroper
     2630.1.1 = { birth = yes }   
 }
 upper_gascoyne0 = {
     name = "Nicolas"
     dynasty = cossack
-	rite = ironband
+	religion = ironband
     culture = sandgroper
     2630.1.1 = { birth = yes }   
 }   
@@ -238,7 +238,7 @@ east_pilbara = {
 	name = "Indiana"
     female = yes
     dynasty = dunn
-	rite = tjukurpa
+	religion = tjukurpa
     culture = martu
     2631.1.1 = { birth = yes }
 }
@@ -246,7 +246,7 @@ laverton0 = {
 	name = "Lyla"
     female = yes
     dynasty = canning
-	rite = tjukurpa
+	religion = tjukurpa
     culture = wangkatha
     2631.1.1 = { birth = yes }
 }
@@ -255,7 +255,7 @@ kalaamaya0 = {
 	name = "Imogen"
     female = yes
     dynasty = giles
-	rite = spirit_proof
+	religion = spirit_proof
     culture = saltlaker
     2631.1.1 = { birth = yes }
 }
@@ -263,7 +263,7 @@ kalaamaya0 = {
 boulder0 = {
 	name = "Spencer"
     dynasty = stone
-	rite = lasseterite
+	religion = lasseterite
     culture = saltlaker
     2631.1.1 = { birth = yes }
 }
@@ -271,7 +271,7 @@ kalgoorlie0 = {
 	name = "Ruby"
     dynasty = stone
     female = yes
-	rite = lasseterite
+	religion = lasseterite
     culture = saltlaker
     2631.1.1 = { birth = yes }
 }
@@ -279,7 +279,7 @@ leonora0 = {
 	name = "Eden"
     dynasty = stone
     female = yes
-	rite = lasseterite
+	religion = lasseterite
     culture = saltlaker
     2631.1.1 = { birth = yes }
 }
@@ -287,20 +287,20 @@ pini0 = {
 	name = "Lara"
     female = yes
     dynasty = dunn
-	rite = tjukurpa
+	religion = tjukurpa
     culture = nana
     2631.1.1 = { birth = yes }
 }
 carnegie0 = {
 	name = "Gunbarrel"
     dynasty = windidda
-	rite = tjukurpa
+	religion = tjukurpa
     culture = martu
     2636.1.1 = { birth = yes }
 }
 nyamal0 = {
     name = "Karriwarna"
-    rite = walker
+    religion = walker
     culture = nyamal
     dynasty = coppin
     2620.7.17 = { birth = yes }

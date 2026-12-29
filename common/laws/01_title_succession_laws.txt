@@ -1,8 +1,6 @@
-﻿	# Default Feudal Elective
-feudal_elective_succession_law = {
-	law_group_type = title_succession_laws
-	index = 0
-
+﻿title_succession_laws = {
+	# Default Feudal Elective
+	feudal_elective_succession_law = {
 		can_have = {
 			government_has_flag = government_is_feudal
 			highest_held_title_tier >= tier_duchy
@@ -33,22 +31,19 @@ feudal_elective_succession_law = {
 	}
 
 	# HRE Succession
-princely_elective_succession_law = {
-	law_group_type = title_succession_laws
-	index = 1
-
+	princely_elective_succession_law = {
 		can_have = {
 			OR = {
 				government_has_flag = government_is_feudal
 				government_has_flag = government_is_clan
 			}
-			highest_held_title_tier >= tier_empire
+			highest_held_title_tier = tier_empire
 		}
 		can_pass = {
 			can_change_title_law_trigger = yes
 		}
 		can_title_have = {
-			this = title:e_riverina
+			this = title:e_hre
 			can_title_have_law_general_trigger = yes
 		}
 		succession = {
@@ -71,9 +66,6 @@ princely_elective_succession_law = {
 
 	# Witenagemot
 	saxon_elective_succession_law = {
-	law_group_type = title_succession_laws
-	index = 2
-
 		can_have = {
 			OR = {
 				government_has_flag = government_is_feudal
@@ -105,9 +97,6 @@ princely_elective_succession_law = {
 
 	# Thing
 	scandinavian_elective_succession_law = {
-	law_group_type = title_succession_laws
-	index = 3
-
 		can_have = {
 			OR = {
 				government_has_flag = government_is_feudal
@@ -139,9 +128,6 @@ princely_elective_succession_law = {
 
 	# Tanistry
 	gaelic_elective_succession_law = {
-	law_group_type = title_succession_laws
-	index = 4
-
 		can_have = {
 			OR = {
 				government_has_flag = government_is_feudal
@@ -179,9 +165,6 @@ princely_elective_succession_law = {
 
 	# Jirga elective
 	tribal_elective_succession_law = { #FOR FP3
-	law_group_type = title_succession_laws
-	index = 5
-
 		can_have = {
 			OR = {
 				government_has_flag = government_is_feudal
@@ -213,9 +196,6 @@ princely_elective_succession_law = {
 
 	# Player Heir
 	temporal_head_of_faith_succession_law = {
-	law_group_type = title_succession_laws
-	index = 6
-
 		can_title_have = {
 			is_temporal_head_of_faith_trigger = yes
 		}
@@ -235,9 +215,6 @@ princely_elective_succession_law = {
 
 	# Noble Family Succession
 	noble_family_succession_law = {
-	law_group_type = title_succession_laws
-	index = 7
-
 		can_title_have = {
 			is_noble_family_title = yes
 		}
@@ -257,9 +234,6 @@ princely_elective_succession_law = {
 	# Law of the Land Title Succession
 	# Applied in on_title_gain when a county title's capital province has required heir government types defined and the new holder does not meet the requirement. 
 	law_of_the_land_succession_law = {
-	law_group_type = title_succession_laws
-	index = 8
-
 		can_title_have = {
 			tier = tier_county
 			title_province = {
@@ -282,9 +256,6 @@ princely_elective_succession_law = {
 	}
 	#Confederation elective
 	confederation_elective_succession_law = {
-	law_group_type = title_succession_laws
-	index = 9
-
 		can_title_have = {
 			tier >= tier_kingdom
 		}
@@ -319,9 +290,6 @@ princely_elective_succession_law = {
 	
 	# Celestial Ministry Succession
 	celestial_ministry_appointment_succession_law = {
-	law_group_type = title_succession_laws
-	index = 10
-
 		can_have = {
 			government_has_flag = government_is_celestial
 		}
@@ -352,9 +320,6 @@ princely_elective_succession_law = {
 	
 	# Celestial Grand Marshal Succession
 	celestial_grand_marshal_appointment_succession_law = {
-	law_group_type = title_succession_laws
-	index = 11
-
 		can_have = {
 			government_has_flag = government_is_celestial
 		}
@@ -382,3 +347,285 @@ princely_elective_succession_law = {
 		flag = appointment_type_succession
 		flag = appointment_with_level_requirement
 	}
+
+	# High Republics
+	oligarchy_elective_succession_law = {
+		can_have = {
+			government_has_flag = government_is_high_republic
+			highest_held_title_tier >= tier_duchy
+			is_independent_ruler = yes
+		}
+		can_pass = { always = no }
+		can_remove_from_title = { always = no }
+		can_title_have = {
+			can_title_have_law_general_trigger = yes
+		}
+		succession = {
+			order_of_succession = election
+			election_type = oligarchy_elective
+		}
+		flag = elective_succession_law
+		flag = republican_succession_law
+		title_allegiance_opinion = 10
+		revoke_cost = { }
+		pass_cost = {
+			prestige = change_title_succession_law_prestige_cost
+		}
+		ai_will_do = {
+			if = {
+				limit = {
+					OR = {
+						NOT = {
+							primary_heir.dynasty = this.dynasty
+						}
+					}
+				}
+				value = 2
+			}
+		}
+	}
+	populism_elective_succession_law = {
+		can_have = {
+			government_has_flag = government_is_high_republic
+			highest_held_title_tier >= tier_duchy
+			is_independent_ruler = yes
+		}
+		can_pass = { always = no }
+		can_remove_from_title = { always = no }
+		can_title_have = {
+			can_title_have_law_general_trigger = yes
+		}
+		#on_pass = {
+		#	primary_title = {
+		#		add_title_law = populism_elective_succession_law
+		#	}
+		#}
+		succession = {
+			order_of_succession = election
+			election_type = populism_elective
+		}
+		flag = elective_succession_law
+		flag = republican_succession_law
+		flag = populism_succession_law
+		title_allegiance_opinion = 10
+		revoke_cost = {  }
+		pass_cost = { prestige = change_title_succession_law_prestige_cost }
+		ai_will_do = {
+			if = {
+				limit = {
+					OR = {
+						diplomacy >= high_skill_rating
+						has_education_diplomacy_trigger = yes
+					}
+				}
+				value = 2
+			}
+		}
+	}	
+	plutocracy_elective_succession_law = {
+		can_have = {
+			government_has_flag = government_is_high_republic
+			highest_held_title_tier >= tier_duchy
+			is_independent_ruler = yes
+		}
+		can_pass = { always = no }
+		can_remove_from_title = { always = no }
+		can_title_have = {
+			can_title_have_law_general_trigger = yes
+		}
+		succession = {
+			order_of_succession = election
+			election_type = plutocracy_elective
+		}
+		flag = elective_succession_law
+		flag = republican_succession_law
+		title_allegiance_opinion = 10
+		revoke_cost = { }
+		pass_cost = {
+			prestige = change_title_succession_law_prestige_cost
+		}
+		ai_will_do = {
+			if = {
+				limit = {
+					OR = {
+						stewardship >= high_skill_rating
+						has_education_stewardship_trigger = yes
+					}
+				}
+				value = 2
+			}
+		}
+	}
+	paternalism_elective_succession_law = {
+		can_have = {
+			government_has_flag = government_is_high_republic
+			highest_held_title_tier >= tier_duchy
+			#TODO add min crown authority or repubnlican equivalent
+			is_independent_ruler = yes
+		}
+		can_pass = { always = no }
+		can_remove_from_title = { always = no }
+		can_title_have = {
+			can_title_have_law_general_trigger = yes
+		}
+		succession = {
+			order_of_succession = election
+			election_type = paternalism_elective
+		}
+		flag = elective_succession_law
+		flag = republican_succession_law
+		title_allegiance_opinion = -25
+		revoke_cost = {
+			  
+		}
+		pass_cost = {
+			prestige = change_title_succession_law_prestige_cost
+		}
+	}
+	stratocracy_elective_succession_law = {
+		can_have = {
+			government_has_flag = government_is_high_republic
+			highest_held_title_tier >= tier_duchy
+			is_independent_ruler = yes
+		}
+		can_pass = { always = no }
+		can_remove_from_title = { always = no }
+		can_title_have = {
+			can_title_have_law_general_trigger = yes
+		}
+		succession = {
+			order_of_succession = election
+			election_type = stratocracy_elective
+		}
+		flag = elective_succession_law
+		flag = republican_succession_law
+		title_allegiance_opinion = 10
+		revoke_cost = {
+			  
+		}
+		pass_cost = {
+			prestige = change_title_succession_law_prestige_cost
+		}
+		ai_will_do = {
+			if = {
+				limit = {
+					OR = {
+						martial >= high_skill_rating
+						has_education_martial_trigger = yes
+					}
+				}
+				value = 2
+			}
+		}
+	}
+	kleptocracy_elective_succession_law = {
+		can_have = {
+			government_has_flag = government_is_high_republic
+			highest_held_title_tier >= tier_duchy
+			is_independent_ruler = yes
+		}
+		can_pass = { always = no }
+		can_remove_from_title = { always = no }
+		can_title_have = {
+			can_title_have_law_general_trigger = yes
+		}
+		succession = {
+			order_of_succession = election
+			election_type = kleptocracy_elective
+		}
+		flag = elective_succession_law
+		flag = republican_succession_law
+		title_allegiance_opinion = 10
+		revoke_cost = {
+			  
+		}
+		pass_cost = {
+			prestige = change_title_succession_law_prestige_cost
+		}
+		ai_will_do = {
+			if = {
+				limit = {
+					OR = {
+						intrigue >= high_skill_rating
+						has_education_intrigue_trigger = yes
+					}
+				}
+				value = 2
+			}
+		}
+	}
+	theodemocracy_elective_succession_law = {
+		can_have = {
+			government_has_flag = government_is_high_republic
+			highest_held_title_tier >= tier_duchy
+			is_independent_ruler = yes
+		}
+		can_pass = { always = no }
+		can_remove_from_title = { always = no }
+		can_title_have = {
+			can_title_have_law_general_trigger = yes
+		}
+		succession = {
+			order_of_succession = election
+			election_type = theodemocracy_elective
+		}
+		flag = elective_succession_law
+		flag = republican_succession_law
+		title_allegiance_opinion = 10
+		revoke_cost = {
+			  
+		}
+		pass_cost = {
+			prestige = change_title_succession_law_prestige_cost
+		}
+		ai_will_do = {
+			if = {
+				limit = {
+					OR = {
+						learning >= high_skill_rating
+						has_education_learning_trigger = yes
+					}
+				}
+				value = 2
+			}
+		}
+	}
+	technocracy_elective_succession_law = {
+		can_have = {
+			government_has_flag = government_is_high_republic
+			highest_held_title_tier >= tier_duchy
+			is_independent_ruler = yes
+		}
+		can_pass = { always = no }
+		can_remove_from_title = { always = no }
+		can_title_have = {
+			can_title_have_law_general_trigger = yes
+		}
+		succession = {
+			order_of_succession = election
+			election_type = technocracy_elective
+		}
+		flag = elective_succession_law
+		flag = republican_succession_law
+		title_allegiance_opinion = 10
+		revoke_cost = {
+			  
+		}
+		pass_cost = {
+			prestige = change_title_succession_law_prestige_cost
+		}
+		ai_will_do = {
+			if = {
+				limit = {
+					OR = {
+						learning >= high_skill_rating
+						has_education_learning_trigger = yes
+					}
+				}
+				value = 2
+			}
+		}
+	}
+}
+
+

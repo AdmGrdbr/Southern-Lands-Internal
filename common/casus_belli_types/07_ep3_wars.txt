@@ -38,7 +38,7 @@
 	ai_score_mult = {
 		value = ep3_laamp_invasion_ai_targeting_value
 		
-		multiply = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
+		add = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
 	}
 
 	valid_to_start = {
@@ -414,7 +414,7 @@
 				value = miniscule_prestige_value #Less for counties
 				multiply = -1.0
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				ambitious = medium_stress_impact_gain
 				arrogant = medium_stress_impact_gain
 			}
@@ -430,7 +430,7 @@
 		}
 
 		scope:defender = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				arrogant = medium_stress_impact_gain
 			}
 		}
@@ -569,7 +569,7 @@ ep3_laamp_adventurer_duchy_invasion = {
 	ai_score_mult = {
 		value = ep3_laamp_invasion_ai_targeting_value
 		
-		multiply = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
+		add = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
 	}
 
 	valid_to_start = {
@@ -855,7 +855,7 @@ ep3_laamp_adventurer_duchy_invasion = {
 								AND = {
 									duchy = scope:target
 									holder = {
-										government_has_mechanic = administrative
+										government_allows = administrative
 									}
 								}
 							}
@@ -988,7 +988,7 @@ ep3_laamp_adventurer_duchy_invasion = {
 				value = minor_prestige_value
 				multiply = -1.0
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				ambitious = medium_stress_impact_gain
 				arrogant = medium_stress_impact_gain
 			}
@@ -1004,7 +1004,7 @@ ep3_laamp_adventurer_duchy_invasion = {
 		}
 
 		scope:defender = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				arrogant = medium_stress_impact_gain
 			}
 		}
@@ -1156,7 +1156,7 @@ ep3_laamp_adventurer_kingdom_invasion = {
 	ai_score_mult = {
 		value = ep3_laamp_invasion_ai_targeting_value
 		
-		multiply = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
+		add = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
 	}
 
 	valid_to_start = {
@@ -1576,7 +1576,7 @@ ep3_laamp_adventurer_kingdom_invasion = {
 				value = medium_prestige_value #More for kingdoms
 				multiply = -1.0
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				ambitious = medium_stress_impact_gain
 				arrogant = medium_stress_impact_gain
 			}
@@ -1592,7 +1592,7 @@ ep3_laamp_adventurer_kingdom_invasion = {
 		}
 
 		scope:defender = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				arrogant = medium_stress_impact_gain
 			}
 		}
@@ -1741,7 +1741,7 @@ ep3_laamp_adventurer_empire_invasion = {
 	ai_score_mult = {
 		value = ep3_laamp_invasion_ai_targeting_value
 		
-		multiply = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
+		add = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
 	}
 
 	valid_to_start = {
@@ -2168,7 +2168,7 @@ ep3_laamp_adventurer_empire_invasion = {
 				value = major_prestige_value #More for empires
 				multiply = -1.0
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				ambitious = medium_stress_impact_gain
 				arrogant = medium_stress_impact_gain
 			}
@@ -2184,7 +2184,7 @@ ep3_laamp_adventurer_empire_invasion = {
 		}
 
 		scope:defender = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				arrogant = medium_stress_impact_gain
 			}
 		}
@@ -2695,7 +2695,7 @@ ep3_laamp_raid_contract_cb = {
 	on_white_peace = {
 		scope:attacker = { 
 			show_pow_release_message_effect = yes
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				ambitious = medium_stress_impact_gain
 				arrogant = medium_stress_impact_gain
 			}
@@ -2714,7 +2714,7 @@ ep3_laamp_raid_contract_cb = {
 			LOSER_ALLY_FAME_SCALE = 1
 		}
 		scope:defender = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				arrogant = medium_stress_impact_gain
 			}
 		}
@@ -2755,9 +2755,20 @@ ep3_laamp_raid_contract_cb = {
 		}
 
 		scope:attacker = {
-			add_prestige = {
-				value = 0
-				subtract = scope:attacker.tier_scaled_prestige_value
+			switch = {
+				trigger = scope:attacker.primary_title.tier
+				tier_county = {
+					add_prestige = { value = minor_prestige_loss }
+				}
+				tier_duchy = {
+					add_prestige = { value = medium_prestige_loss }
+				}
+				tier_kingdom = {
+					add_prestige = { value = major_prestige_loss }
+				}
+				tier_empire = {
+					add_prestige = { value = massive_prestige_loss }
+				}
 			}
 			random_character_active_contract = {
 				task_contract_type = laamp_raid_contract
@@ -2775,8 +2786,20 @@ ep3_laamp_raid_contract_cb = {
 			}
 		}
 		scope:defender = {
-			add_prestige = {
-				value = tier_scaled_prestige_value
+			switch = {
+				trigger = scope:attacker.primary_title.tier
+				tier_county = {
+					add_prestige = { value = minor_prestige_gain }
+				}
+				tier_duchy = {
+					add_prestige = { value = medium_prestige_gain }
+				}
+				tier_kingdom = {
+					add_prestige = { value = major_prestige_gain }
+				}
+				tier_empire = {
+					add_prestige = { value = massive_prestige_gain }
+				}
 			}
 		}
 
@@ -3028,7 +3051,7 @@ crusading_claim_cb = {
 			if = {
 				limit = {
 					top_liege = this
-					government_has_mechanic = administrative
+					government_allows = administrative
 					primary_title = { is_in_list = target_titles }
 				}
 				every_held_title = {
@@ -3679,7 +3702,7 @@ imperial_expedition_cb = {
 
 	combine_into_one = yes
 	should_show_war_goal_subview = yes
-
+	
 	attacker_score_from_occupation_scale = 150
 	attacker_score_from_battles_scale = 150
 	defender_score_from_battles_scale = 150
@@ -3698,7 +3721,7 @@ imperial_expedition_cb = {
 			text = imperial_expedition_cb.tt.requires_expedition_charge
 			has_variable = imperial_expedition_charged
 		}
-
+		
 		# Struggle constraint
 		custom_tooltip = {
 			text = struggle_involvement_cb_check_failure
@@ -3749,8 +3772,8 @@ imperial_expedition_cb = {
 	}
 	ai_score_mult = {
 		value = 1
-
-		multiply = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
+		
+		add = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
 	}
 
 	valid_to_start = {
@@ -3940,7 +3963,7 @@ imperial_expedition_cb = {
 
 	on_victory = {
 		scope:attacker = { show_pow_release_message_effect = yes }
-
+		
 		# Legitimacy
 		add_legitimacy_attacker_victory_effect = yes
 
@@ -4082,11 +4105,11 @@ imperial_expedition_cb = {
 
 	on_defeat = {
 		scope:attacker = { show_pow_release_message_effect = yes }
-
+		
 		# Legitimacy
 		add_legitimacy_attacker_defeat_effect = yes
 
-		scope:defender = {
+		scope:defender = { 
 			mandala_peacemaker_perk_serenity_effect = yes
 			#EP2 accolade glory gain for winning against higher ranked enemy
 			accolade_defender_war_end_glory_gain_high_effect = yes
@@ -4140,7 +4163,7 @@ imperial_expedition_cb = {
 	use_de_jure_wargoal_only = yes
 
 	attacker_wargoal_percentage = 0.8
-
+	
 	max_defender_score_from_occupation = 150
 	max_attacker_score_from_occupation = 150
 
@@ -4159,7 +4182,8 @@ ep3_pillaging_foray = {
 	should_show_war_goal_subview = yes
 	allow_hostages = no
 	mutually_exclusive_titles = { always = yes }
-
+	interface_priority = 110
+	
 	attacker_score_from_occupation_scale = 150
 	attacker_score_from_battles_scale = 150
 	defender_score_from_battles_scale = 150
@@ -4202,8 +4226,8 @@ ep3_pillaging_foray = {
 
 	ai_score_mult = {
 		value = fp2_border_raid_ai_targeting_value
-
-		multiply = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
+		
+		add = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
 	}
 
 	valid_to_start = {
@@ -4223,7 +4247,7 @@ ep3_pillaging_foray = {
 	}
 
 	on_invalidated_desc = msg_county_conquest_war_invalidated_message
-
+	
 	on_invalidated = {}
 
 	cost = {
@@ -4308,10 +4332,10 @@ ep3_pillaging_foray = {
 				change_influence = medium_influence_gain
 			}
 		}
-
+		
 		#EP2 accolade glory gain for winning against higher ranked enemy
 		scope:attacker = { accolade_attacker_war_end_glory_gain_low_effect = yes }
-
+		
 		every_in_list = {
 			list = target_titles
 			save_scope_as = raid_county
@@ -4438,7 +4462,7 @@ ep3_pillaging_foray = {
 				value = miniscule_prestige_value
 				multiply = -1.0
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				ambitious = medium_stress_impact_gain
 				arrogant = medium_stress_impact_gain
 			}
@@ -4461,7 +4485,7 @@ ep3_pillaging_foray = {
 		}
 
 		scope:defender = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				arrogant = medium_stress_impact_gain
 			}
 		}
@@ -5933,15 +5957,14 @@ ep3_laamp_peasant_war = {
 						location = scope:new_capital.title_province
 						template = peasant_faction_leader_template
 						faith = scope:new_capital.faith
-rite = scope:new_capital.rite
 						culture = scope:new_capital.culture
 						gender_female_chance = {
 							if = {
-								limit = { scope:new_capital.rite = { rite_has_doctrine = doctrine_gender_male_dominated } }
+								limit = { scope:new_capital.faith = { has_doctrine = doctrine_gender_male_dominated } }
 								add = 0
 							}
 							else_if = {
-								limit = { scope:new_capital.rite = { rite_has_doctrine = doctrine_gender_female_dominated } }
+								limit = { scope:new_capital.faith = { has_doctrine = doctrine_gender_female_dominated } }
 								add = 100
 							}
 							else = {
@@ -5949,9 +5972,6 @@ rite = scope:new_capital.rite
 							}
 						}
 						save_scope_as = peasant_leader
-					}
-					scope:peasant_leader = {
-						set_character_rite = scope:new_capital.rite
 					}
 					add_to_variable_list = {
 						name = war_met_peasant_leaders_list
@@ -6042,15 +6062,14 @@ rite = scope:new_capital.rite
 						location = scope:new_capital.title_province
 						template = peasant_faction_leader_template
 						faith = scope:new_capital.faith
-rite = scope:new_capital.rite
 						culture = scope:new_capital.culture
 						gender_female_chance = {
 							if = {
-								limit = { scope:new_capital.rite = { rite_has_doctrine = doctrine_gender_male_dominated } }
+								limit = { scope:new_capital.faith = { has_doctrine = doctrine_gender_male_dominated } }
 								add = 0
 							}
 							else_if = {
-								limit = { scope:new_capital.rite = { rite_has_doctrine = doctrine_gender_female_dominated } }
+								limit = { scope:new_capital.faith = { has_doctrine = doctrine_gender_female_dominated } }
 								add = 100
 							}
 							else = {
@@ -6250,14 +6269,14 @@ rite = scope:new_capital.rite
 			clear_variable_list = war_supported_counties_list
 			clear_variable_list = war_met_peasant_leaders_list
 			remove_variable = ep3_laamp_peasant_war_remain_laamp
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				ambitious = medium_stress_impact_gain
 				arrogant = medium_stress_impact_gain
 			}
 		}
 
 		scope:defender = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				arrogant = medium_stress_impact_gain
 			}
 		}
@@ -6373,7 +6392,7 @@ admin_barbarian_conquest_cb = {
 
 	allowed_against_character = {
 		scope:defender = {
-			government_has_mechanic = administrative
+			government_allows = administrative
 		}
 		scope:attacker = {
 			ALL_FALSE = {
@@ -6396,7 +6415,7 @@ admin_barbarian_conquest_cb = {
 		multiply = struggle_wars_prioritise_struggle_targets_value
 		multiply = muslim_invasions_prefer_nonmuslims_ai_score_value
 
-		multiply = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
+		add = frankokratia_leader_protection_value #Set back to 0. Declaring war on the frankokratia leader can really ruin the whole thing
 	}
 
 	valid_to_start = {

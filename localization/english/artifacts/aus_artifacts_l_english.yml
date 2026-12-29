@@ -1,0 +1,83 @@
+﻿l_english:
+### AUS TODO
+ metal_stainless_steel:0 "stainless steel"
+ feature_blade_metal_stainless_steel:0 "$metal_stainless_steel$"
+ feature_head_metal_stainless_steel:0 "$metal_stainless_steel$"
+ feature_handle_metal_stainless_steel:0 "$metal_stainless_steel$"
+ feature_blade_stainless_steel:0 "stainless steel"
+
+ wood_gumwood:0 "gumwood"
+ wood_eucalyptus:0 "eucalyptus"
+ wood_paperbark:0 "paperbark"
+ wood_banksia:0 "banksia"
+ wood_bottletree:0 "bottletree"
+ wood_bloodwood:0 "bloodwood"
+
+ feature_generic_material_wood_gumwood:0 "$wood_gumwood$"
+ feature_generic_material_wood_eucalyptus:0 "$wood_eucalyptus$"
+ feature_generic_material_wood_paperbark:0 "$wood_paperbark$"
+ feature_generic_material_wood_banksia:0 "$wood_banksia$"
+ feature_generic_material_wood_bottletree:0 "$wood_bottletree$"
+ feature_generic_material_wood_bloodwood:0 "$wood_bloodwood$"
+
+ feature_shaft_wood_gumwood:0 "$wood_gumwood$"
+ feature_shaft_wood_eucalyptus:0 "$wood_eucalyptus$"
+ feature_shaft_wood_paperbark:0 "$wood_paperbark$"
+ feature_shaft_wood_banksia:0 "$wood_banksia$"
+ feature_shaft_wood_bottletree:0 "$wood_bottletree$"
+ feature_shaft_wood_bloodwood:0 "$wood_bloodwood$"
+
+ feature_bow_wood_gumwood:0 "$wood_gumwood$"
+ feature_bow_wood_eucalyptus:0 "$wood_eucalyptus$"
+ feature_bow_wood_paperbark:0 "$wood_paperbark$"
+ feature_bow_wood_banksia:0 "$wood_banksia$"
+ feature_bow_wood_bottletree:0 "$wood_bottletree$"
+ feature_bow_wood_bloodwood:0 "$wood_bloodwood$"
+
+ #hsb_ivory:0 "whale ivory"
+
+## fund_inspiration.6001-6006 trinkets from your adventurer
+#  morin_khuur_ornament_name:0 "Coin Guitar Pick"
+#  morin_khuur_ornament_description:1 "A copper guitar pick, fashioned from an antique coin. Sent to [owner.GetTitledFirstNameNoTooltip] by [inspiration_owner.GetTitledFirstNameNoTooltip] during [inspiration_owner.GetHerHis] adventures."
+#  animal_ring_name:0 "Gaudy Jaguar Ring"
+#  animal_ring_description:1 "Jewel-encrusted and in far too many colors, you are likelier to be able to blind your courtiers with it than impress with your sense of fashion. Sent to [owner.GetTitledFirstNameNoTooltip] by [inspiration_owner.GetTitledFirstNameNoTooltip] during [inspiration_owner.GetHerHis] adventures."
+#  ostrich_shell_necklace_name:0 "Necklace of Coral Beads"
+#  ostrich_shell_necklace_description:1 "A delicate piece of jewelry, made of black coral, larimar, and amber. Sent to [owner.GetTitledFirstNameNoTooltip] by [inspiration_owner.GetTitledFirstNameNoTooltip] during [inspiration_owner.GetHerHis] adventures."
+#  pilgrimage_figurine_name:0 "Soapstone Santa Teresa Figure"
+#  pilgrimage_figurine_description:1 "A figurine of Teresa Urrea, a Mexican mystic venerated throughout the Sonoran Desert, and who inspired resistance against abuses and tyranny by the Mayo and Yaqui. "La Santa de Cábora" has been depicted with outstretched arms. Sent to [owner.GetTitledFirstNameNoTooltip] by [inspiration_owner.GetTitledFirstNameNoTooltip] during [inspiration_owner.GetHerHis] adventures."
+#  saint_margaret_fingernails_name:0 "Hair of an Unknown Soldier"
+#  saint_margaret_fingernails_description:1 "The hair of an unknown individual, abandoned after a fierce battle. Saved as a remembrance of what can be lost. Sent to [owner.GetTitledFirstNameNoTooltip] by [inspiration_owner.GetTitledFirstNameNoTooltip] during [inspiration_owner.GetHerHis] adventures."
+#  seahorse_brooch_name:0 "Silver Balangandã"
+#  seahorse_brooch_description:1 "A fine piece of jewelry, consisting of a loop holding a variety of charms depicting fruit, animals, and tools, symbolizing various virtues and spiritual forces. Sent to [owner.GetTitledFirstNameNoTooltip] by [inspiration_owner.GetTitledFirstNameNoTooltip] during [inspiration_owner.GetHerHis] adventures."
+
+#  #fund_inspiration.6500- trinkets from your adventurer
+#  kurgan_ornament_name:0 "Aluminum Tumbler"
+#  kurgan_ornament_description:0 "An ancient, dented cup looted by [inspiration_owner.GetTitledFirstName] from an antediluvian grave."
+#  kurgan_saddle_name:0 "Ruined Rifle"
+#  kurgan_saddle_description:1 "A hunting rifle swiped by [inspiration_owner.GetTitledFirstName] from an antediluvian grave. Hundreds of years old, the passage of time has damaged the device between all hope of repair, from rust and decay. Still, it was clearly a great weapon once, and perhaps we can still learn something of these weapons of old."
+
+
+#  feature_book_title_learning_freud:0 "$artifact_name_prefix_artifact_scope$ The Interpretation of Dreams"
+
+#  feature_book_topic_lunatic_pickle:0 "[Artifact.GetOwner.Custom('ArtifactArticleWealth')|U] manuscript of a few dozen pages of strangely spelled and formatted Old American. It is apparently the biography of a man who held written language in contempt. Likely created as practice, though whether by a brilliant or incompetent copier is hard to gauge."
+
+ artifact_book_topic_travels_pacific:0 "The Pacific"
+ artifact_book_topic_travels_indonesia:0 "Indonesia"
+ artifact_book_topic_travels_zealandia:0 "Zealandia"
+ artifact_book_topic_travels_australia:0 "Australia"
+
+# Game start additional unique artifacts
+ #artifact_mephisto
+
+ artifact_madjebebe_ochre_name:0 "Madjebebe Ochre"
+ artifact_madjebebe_ochre_desc:0 "This primeval ochre artefact, excavated from the Madjebebe site in Arnhem Land is seen as proof of Aborignial Culture existant fifty millenia ago, at least."
+ 
+ artifact_letters_patent_name:0 "Letters Patent"
+ #artifact_letters_patent_desc:0 ""
+ 
+
+ artifact_jerilderie_letter:0 "Jerilderie Letter"
+ artifact_kelly_holy_armour:0 "Holy Kellyan Armour"
+ artifact_banner_union_jack:0 "Union Jack Banner"
+ artifact_victoria_cross:0 "Victoria Cross"
+ artifact_sikh_kirpan:0 "Sikh Kirpan"

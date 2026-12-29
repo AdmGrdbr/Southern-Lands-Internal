@@ -99,7 +99,7 @@ ach_coronation.0001 = {
 								has_trait = cynical
 								OR = {
 									scope:priest ?= { is_important_hof_trigger = yes }
-									rite = { rite_has_parameter = theocratic_coronation } # To give something to complain about
+									faith = { has_doctrine_parameter = theocratic_coronation } # To give something to complain about
 								}
 							}
 							desc = {
@@ -109,7 +109,7 @@ ach_coronation.0001 = {
 										desc = ach_coronation.0001.ending.host_cynical_hof
 									}
 									triggered_desc = {
-										trigger = { rite = { rite_has_parameter = theocratic_coronation } }
+										trigger = { faith = { has_doctrine_parameter = theocratic_coronation } }
 										desc = ach_coronation.0001.ending.host_cynical
 									}
 								}
@@ -238,13 +238,22 @@ ach_coronation.0001 = {
 		involved_activity = {
 			activity_host = { save_scope_as = host }
 			var:officiator ?= { save_scope_as = priest }
+			if = {
+				limit = {
+					has_activity_option = {
+						category = special_type
+						option = coronation_type_anointment
+					}
+				}
+				scope:host.faith.religious_head = { save_scope_as = priest }
+			}
 		}
-		# Send out the religious authority's fanfare
+		# Send out the papal fanfare
 		if = {
 			limit = {
-				# Is the authority that approved the anointment
-				scope:activity.var:anointment_authority ?= this
-				# The authority actually matters for the ceremony
+				# Is the host's religious head
+				scope:host.faith.religious_head ?= this
+				# The HoF actually matters for the ceremony
 				scope:activity = {
 					has_activity_option = {
 						category = special_type
@@ -808,7 +817,7 @@ ach_coronation.0010 = {
 					title = ach_coronation.0010.a.tt.success
 					left_icon = scope:hof
 					remove_trait = excommunicated
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = major_stress_loss
 						arrogant = minor_stress_loss
 						zealous = major_stress_loss
@@ -847,7 +856,7 @@ ach_coronation.0010 = {
 					if = {
 						limit = { is_ai = yes }
 					}
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = minor_stress_gain
 						shy = minor_stress_loss # Honestly? Thank HighGod
 					}
@@ -890,7 +899,7 @@ ach_coronation.0010 = {
 						opinion = -30
 					}
 					add_prestige = minor_prestige_loss
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = medium_stress_gain
 						arrogant = minor_stress_gain
 						zealous = minor_stress_gain
@@ -1266,7 +1275,7 @@ ach_coronation.0011 = {
 			add_prestige = minor_prestige_loss
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			sadistic = medium_stress_loss
 			trusting = medium_stress_gain
 			compassionate = medium_stress_gain
@@ -1363,7 +1372,7 @@ ach_coronation.0011 = {
 			coronation_weaken_detractors_opinion_effect = yes
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			wrathful = medium_stress_loss
 			arbitrary = medium_stress_loss
 			paranoid = major_stress_loss
@@ -1478,7 +1487,7 @@ ach_coronation.0011 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			trusting = medium_stress_gain
 			paranoid = medium_stress_loss
 		}
@@ -1541,7 +1550,7 @@ ach_coronation.0011 = {
 			opinion = 10
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			# This is somewhat worrying
 			base = minor_stress_gain
 			# Doesn't actually care
@@ -1624,7 +1633,7 @@ scripted_effect get_random_coronation_object = {
 			trigger = {
 				faith = {
 					NOR = {
-						has_doctrine_parameter = unreformed_syncretic_actor
+						has_doctrine_parameter = unreformed_syncretic_actor_opinion_active
 						has_doctrine_parameter = unreformed
 					}
 				}
@@ -1864,7 +1873,7 @@ ach_coronation.0012 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			fickle = minor_stress_gain
 		}
 
@@ -1921,7 +1930,7 @@ ach_coronation.0012 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			fickle = minor_stress_gain
 		}
 
@@ -2006,7 +2015,7 @@ ach_coronation.0012 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			craven = minor_stress_loss
 			fickle = minor_stress_loss
 		}
@@ -2091,7 +2100,7 @@ ach_coronation.0012 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			arrogant = medium_stress_loss
 		}
 
@@ -2154,7 +2163,7 @@ ach_coronation.0012 = {
 		}
 		add_prestige = minor_prestige_gain
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			impatient = minor_stress_loss
 			lazy = minor_stress_loss
 			arrogant = minor_stress_loss
@@ -2427,7 +2436,6 @@ ach_coronation.0013 = {
 			template = drunken_peasant_character
 			culture = root.location.county.culture
 			faith = root.location.county.faith
-			rite = root.location.county.rite
 			save_scope_as = peasant
 			after_creation = { # To make sure they fit the event window
 				if = {
@@ -2445,7 +2453,6 @@ ach_coronation.0013 = {
 			template = drunken_peasant_character
 			culture = root.location.county.culture
 			faith = root.location.county.faith
-			rite = root.location.county.rite
 			save_scope_as = peasant_2
 			after_creation = {
 				if = {
@@ -2564,7 +2571,7 @@ ach_coronation.0013 = {
 
 		coronation_weaken_detractors_opinion_effect = yes
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			arrogant = minor_stress_gain # Talking to peasants
 			shy = minor_stress_gain # Talking to anyone
 		}
@@ -2664,7 +2671,7 @@ ach_coronation.0013 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			forgiving = minor_stress_gain
 			just = minor_stress_loss
 			wrathful = minor_stress_loss
@@ -2717,7 +2724,7 @@ ach_coronation.0013 = {
 
 		highlight_portrait = scope:peasant
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			forgiving = medium_stress_gain
 			compassionate = minor_stress_gain
 			calm = miniscule_stress_gain
@@ -2782,7 +2789,7 @@ ach_coronation.0013 = {
 		highlight_portrait = scope:peasant
 		highlight_portrait = scope:peasant_2
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = medium_stress_loss
 			gregarious = minor_stress_loss
 			lifestyle_reveler = minor_stress_loss
@@ -2822,7 +2829,7 @@ ach_coronation.0013 = {
 				modifier = ach_positive_rumors_modifier
 				years = 5
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = minor_stress_loss
 			}
 		}
@@ -2831,7 +2838,7 @@ ach_coronation.0013 = {
 				modifier = ach_negative_rumors_modifier
 				years = 5
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = minor_stress_loss
 				vengeful = medium_stress_gain
 				wrathful = minor_stress_gain
@@ -3174,7 +3181,6 @@ ach_coronation.0014 = {
 			template = soldier_friend_character
 			culture = scope:first.culture
 			faith = scope:first.faith
-			rite = scope:first.rite
 			save_scope_as = guard
 		}
 		create_character = {
@@ -3182,7 +3188,6 @@ ach_coronation.0014 = {
 			template = servant_character
 			culture = root.location.county.culture
 			faith = root.location.county.faith
-			rite = root.location.county.rite
 			save_scope_as = peasant
 		}
 
@@ -3345,7 +3350,7 @@ ach_coronation.0014 = {
 				factor = 2
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			sadistic = medium_stress_impact_loss
 			callous = minor_stress_impact_loss
 			honest = minor_stress_impact_gain
@@ -3462,7 +3467,6 @@ ach_coronation.0015 = {
 			template = diseased_peasant_character
 			culture = root.location.county.culture
 			faith = root.location.county.faith
-			rite = root.location.county.rite
 			save_scope_as = filthy_peasant
 		}
 		create_character = {
@@ -3470,7 +3474,6 @@ ach_coronation.0015 = {
 			template = servant_character
 			culture = root.location.county.culture
 			faith = root.location.county.faith
-			rite = root.location.county.rite
 			save_scope_as = peasant
 		}
 		
@@ -3569,7 +3572,7 @@ ach_coronation.0015 = {
 							left_icon = root
 							right_icon = scope:host
 
-							stress_and_fulfillment_impact = {
+							stress_impact = {
 								base = medium_stress_impact_gain
 								irritable = medium_stress_impact_gain
 							}
@@ -3697,7 +3700,7 @@ ach_coronation.0015 = {
 						left_icon = root
 						type = event_toast_effect_bad
 
-						stress_and_fulfillment_impact = {
+						stress_impact = {
 							base = medium_stress_impact_gain
 							irritable = medium_stress_impact_gain
 						}
@@ -3715,7 +3718,7 @@ ach_coronation.0015 = {
 
 							show_as_tooltip = {
 								scope:host = {
-									stress_and_fulfillment_impact = {
+									stress_impact = {
 										base = medium_stress_impact_gain
 										irritable = medium_stress_impact_gain
 									}
@@ -3738,7 +3741,7 @@ ach_coronation.0015 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			callous = minor_stress_impact_gain # Doesn't care
 			shy = minor_stress_impact_gain # Talk to people!?
 		}
@@ -3849,7 +3852,7 @@ ach_coronation.0015 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			arrogant = medium_stress_impact_gain # "Peasant blood? On *my* hands?"
 			sadistic = medium_stress_impact_gain # "No wait this is great let's just watch"
 			compassionate = major_stress_impact_loss # "Mass casualty events are bad :(((" ~ local buzzkill
@@ -3992,7 +3995,7 @@ ach_coronation.0015 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			compassionate = medium_stress_impact_gain
 			arrogant = minor_stress_impact_loss # Loves calling guards on the commons
 			# Loves seeing guards beat people
@@ -4057,7 +4060,7 @@ ach_coronation.0015 = {
 
 					show_as_tooltip = {
 						scope:host = {
-							stress_and_fulfillment_impact = {
+							stress_impact = {
 								base = medium_stress_impact_gain
 								irritable = medium_stress_impact_gain
 							}
@@ -4072,7 +4075,7 @@ ach_coronation.0015 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			arrogant = minor_stress_impact_loss
 			callous = minor_stress_impact_loss
 			sadistic = medium_stress_impact_loss
@@ -4125,8 +4128,10 @@ scripted_trigger ach_coronation_0016_eligible_artifact = {
 	NOR = {
 		artifact_slot_type = helmet
 		artifact_slot_type = regalia
+		has_variable = banner_house
+		has_variable = banner_dynasty
+		has_variable = 1025_treasure_map
 	}
-	artifact_can_be_gift_to_trigger = { RECIPIENT = scope:host }
 	artifact_durability > 10
 }
 
@@ -4155,7 +4160,7 @@ scripted_effect liege_reward_effect = {
 			}
 			else_if = {
 				limit = {
-					government_has_flag = government_has_influence
+					government_allows = administrative
 					top_liege = involved_activity.activity_host
 				}
 				change_influence = medium_influence_gain
@@ -4225,7 +4230,7 @@ scripted_effect liege_reward_effect = {
 		coronation_seize_advantages = {
 			if = {
 				limit = {
-					government_has_flag = government_has_influence
+					government_allows = administrative
 					top_liege = involved_activity.activity_host
 				}
 				change_influence = medium_influence_gain
@@ -4279,7 +4284,7 @@ ach_coronation.0016 = {
 
 	trigger = {
 		is_physically_able = yes
-		involved_activity ?= {
+		involved_activity = {
 			activity_host = {
 				this != root
 				is_ai = yes
@@ -4298,7 +4303,7 @@ ach_coronation.0016 = {
 				is_in_guest_subset = { name = detractor }
 			}
 			trigger_else = {
-				involved_activity ?= {
+				involved_activity = {
 					is_target_in_variable_list = {
 						name = major_detractor
 						target = root 
@@ -4337,7 +4342,6 @@ ach_coronation.0016 = {
 				}
 			}
 			ordered_character_artifact = { # Try and give away the worst one first
-				limit = { artifact_can_be_gift_to_trigger = { RECIPIENT = scope:host } }
 				order_by = {
 					value = 1
 					if = {
@@ -4619,7 +4623,7 @@ ach_coronation.0016 = {
 				add = 50
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_gain
 			ambitious = medium_stress_impact_gain
 			content = medium_stress_impact_loss
@@ -4774,7 +4778,7 @@ ach_coronation.0016 = {
 				add = 50
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = minor_stress_impact_gain
 			avaricious = minor_stress_impact_gain
 			disloyal = medium_stress_impact_gain
@@ -4823,7 +4827,7 @@ ach_coronation.0016 = {
 				add = 50
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			generous = minor_stress_impact_loss
 			greedy = minor_stress_impact_gain
 			avaricious = minor_stress_impact_gain
@@ -4867,7 +4871,7 @@ ach_coronation.0016 = {
 				add = -25
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = minor_stress_impact_loss
 			disloyal = minor_stress_impact_loss
 			loyal = minor_stress_impact_gain
@@ -5233,7 +5237,7 @@ ach_coronation.0017 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			# Doesn't care that much, but can be doing this cynically
 			cynical = minor_stress_impact_gain
 			# Doesn't like the attention
@@ -5257,7 +5261,7 @@ ach_coronation.0017 = {
 			modifier = ach_focusing_on_prayer_modifier
 			years = 5
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			# Is annoyed by it
 			base = medium_stress_impact_gain
 			# Does *not* want to pray, actually
@@ -5320,7 +5324,7 @@ ach_coronation.0017 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			# No Zealot impact because the player can interpret this either way
 			arrogant = medium_stress_impact_gain # You *do* deserve it more
 			humble = medium_stress_impact_loss
@@ -5367,7 +5371,6 @@ scripted_trigger ach_coronation_0018_eligible_family_member_trigger = {
 scripted_trigger ach_coronation_0018_grantable_title_trigger = {
 	tier = tier_county
 	this != scope:host.capital_county
-	is_landless_type_title = no
 }
 
 scripted_effect ach_coronation_0018_choose_title_effect = {
@@ -5736,14 +5739,14 @@ ach_coronation.0018 = {
 				desc = ach_coronation.0018.a.tt_failure
 				send_interface_toast = {
 					title = ach_coronation.0018.a.tt_failure
-					stress_and_fulfillment_impact = {
+					stress_impact = {   
 						base = medium_stress_impact_gain
 						arrogant = minor_stress_impact_gain
 					}
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_gain
 			arrogant = minor_stress_impact_gain
 			lazy = medium_stress_impact_gain
@@ -5877,7 +5880,7 @@ ach_coronation.0018 = {
 				desc = ach_coronation.0018.a.tt_failure
 				send_interface_toast = {
 					title = ach_coronation.0018.a.tt_failure
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = minor_stress_impact_gain
 						arrogant = minor_stress_impact_gain
 					}
@@ -5885,7 +5888,7 @@ ach_coronation.0018 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			# Work is hard
 			base = minor_stress_impact_gain
 			# But not for some
@@ -5969,7 +5972,7 @@ ach_coronation.0018 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			gregarious = minor_stress_impact_loss
 			# Sitting around and talking sucks, actually
 			impatient = minor_stress_impact_gain
@@ -6041,7 +6044,7 @@ ach_coronation.0018 = {
 			years = 5
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			diligent = minor_stress_impact_loss
 			# Super down for not talking
 			shy = minor_stress_impact_loss
@@ -6065,7 +6068,7 @@ ach_coronation.0018 = {
 
 		highlight_portrait = root
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = medium_stress_impact_loss
 			# Wants to do something
 			diligent = minor_stress_impact_gain
@@ -6353,13 +6356,6 @@ ach_coronation.0020 = {
 
 	trigger = {
 		involved_activity = {
-			activity_host = {
-				any_held_title = {
-					tier = tier_county
-					this != prev.capital_county
-					is_landless_type_title = no
-				}
-			}
 			any_attending_character = {
 				ach_coronation_0018_eligible_family_member_trigger = yes
 			}
@@ -6712,9 +6708,11 @@ ach_coronation.0022 = {
 				# Ongoing plague
 				any_sub_realm_county = {
 					count >= 3
-					any_county_province_epidemic = {
+					any_county_province = {
+						any_province_epidemic = {
 							count >= 1
 							outbreak_intensity > minor
+						}
 					}
 				}
 			}
@@ -6740,9 +6738,11 @@ ach_coronation.0022 = {
 					# Ongoing plague
 					any_sub_realm_county = {
 						count >= 10
-						any_county_province_epidemic = {
+						any_county_province = {
+							any_province_epidemic = {
 								count >= 1
 								outbreak_intensity > minor
+							}
 						}
 					}
 				}
@@ -6755,9 +6755,11 @@ ach_coronation.0022 = {
 					# Ongoing plague
 					any_sub_realm_county = {
 						count >= 3
-						any_county_province_epidemic = {
+						any_county_province = {
+							any_province_epidemic = {
 								count >= 1
 								outbreak_intensity > major
+							}
 						}
 					}
 				}
@@ -6786,9 +6788,11 @@ ach_coronation.0022 = {
 					limit = {
 						any_sub_realm_county = {
 							count >= 4
-							any_county_province_epidemic = {
+							any_county_province = {
+								any_province_epidemic = {
 									count >= 1
 									outbreak_intensity = apocalyptic
+								}
 							}
 						}
 					}
@@ -6909,6 +6913,7 @@ ach_coronation.0022 = {
 				}
 			}
 		}
+		custom_tooltip = available_because_intent_tt
 		flavor = ach_coronation.0022.a.coronation_disrupt_loyalists.flavor
 		reason = activity_intent
 		skill = diplomacy
@@ -7017,7 +7022,7 @@ ach_coronation.0022 = {
 	option = { # It's not our goodly Host's fault!
 		name = ach_coronation.0022.a.offer_support
 		trigger = { has_activity_intent = coronation_offer_support }
-		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
 		flavor = ach_coronation.0022.a.offer_support.flavor
 
 		add_piety = medium_piety_loss
@@ -7091,7 +7096,7 @@ ach_coronation.0022 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			fickle = minor_stress_impact_gain
 		}
 		ai_chance = {
@@ -7145,7 +7150,7 @@ ach_coronation.0022 = {
 		}
 		
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			cynical = medium_stress_impact_gain
 			zealous = medium_stress_impact_loss
 			compassionate = minor_stress_impact_loss
@@ -7190,7 +7195,7 @@ ach_coronation.0022 = {
 			years = 4
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			gregarious = miniscule_stress_impact_gain
 		}
 
@@ -7256,7 +7261,7 @@ scripted_trigger ach_coronation_0023_eligible_clergy_trigger = {
 scripted_effect ach_coronation_0023_generic_acceptance_effect = {
 	if = {
 		limit = {
-			rite = { NOT = { rite_has_doctrine = doctrine_pluralism_pluralistic } }
+			faith = { NOT = { has_doctrine = doctrine_pluralism_pluralistic } }
 		}
 		# Fundamentalists won't be happy about this
 		every_vassal = {
@@ -7274,7 +7279,7 @@ scripted_effect ach_coronation_0023_generic_acceptance_effect = {
 		add_piety = medium_piety_loss
 		if = {
 			limit = { has_trait = zealous }
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				zealous = medium_stress_impact_gain
 			}
 		}
@@ -7287,7 +7292,7 @@ scripted_effect ach_coronation_0023_generic_acceptance_effect = {
 		}
 	}
 
-	stress_and_fulfillment_impact = {
+	stress_impact = {
 		trusting = medium_stress_loss # Trusts this strange foreigner implicitly
 		paranoid = medium_stress_loss # Is very happy to have less incompetent guards
 	}
@@ -7302,8 +7307,8 @@ ach_coronation.0023 = {
 			triggered_desc = {
 				trigger = {
 					exists = scope:clergy
-					scope:clergy.rite = {
-						NOT = { rite_has_doctrine = doctrine_pluralism_pluralistic }
+					scope:clergy.faith = {
+						NOT = { has_doctrine = doctrine_pluralism_pluralistic }
 					}
 				}
 				desc = ach_coronation.0023.desc.clergy.angry
@@ -7333,8 +7338,8 @@ ach_coronation.0023 = {
 		trigger = { exists = scope:clergy }
 		triggered_animation = {
 			trigger = {
-				scope:clergy.rite = {
-					NOT = { rite_has_doctrine = doctrine_pluralism_pluralistic }
+				scope:clergy.faith = {
+					NOT = { has_doctrine = doctrine_pluralism_pluralistic }
 				}
 			}
 			animation = disapproval
@@ -7440,7 +7445,6 @@ ach_coronation.0023 = {
 			template = bp1_yearly_2021_martial_person_template
 			location = root.location
 			faith = scope:foreign_ruler.faith
-			rite = scope:foreign_ruler.rite
 			culture = scope:foreign_ruler.culture
 			trait = loyal
 			save_scope_as = foreign_warrior
@@ -7534,12 +7538,12 @@ ach_coronation.0023 = {
 			}
 			# Faith modifiers
 			modifier = { 
-				rite = { NOT = { rite_has_doctrine = doctrine_pluralism_pluralistic } }
+				faith = { NOT = { has_doctrine = doctrine_pluralism_pluralistic } }
 				NOT = { has_trait = cynical }
 				add = -50
 			}
 			modifier = { 
-				rite = { NOT = { rite_has_doctrine = doctrine_pluralism_pluralistic } }
+				faith = { NOT = { has_doctrine = doctrine_pluralism_pluralistic } }
 				has_trait = zealous
 				factor = 0
 			}
@@ -7593,12 +7597,12 @@ ach_coronation.0023 = {
 			}
 			# Faith modifiers
 			modifier = { 
-				rite = { NOT = { rite_has_doctrine = doctrine_pluralism_pluralistic } }
+				faith = { NOT = { has_doctrine = doctrine_pluralism_pluralistic } }
 				NOT = { has_trait = cynical }
 				add = -50
 			}
 			modifier = { 
-				rite = { NOT = { rite_has_doctrine = doctrine_pluralism_pluralistic } }
+				faith = { NOT = { has_doctrine = doctrine_pluralism_pluralistic } }
 				has_trait = zealous
 				factor = 0
 			}
@@ -7623,12 +7627,12 @@ ach_coronation.0023 = {
 			base = 100
 			# Faith modifiers
 			modifier = { 
-				rite = { NOT = { rite_has_doctrine = doctrine_pluralism_pluralistic } }
+				faith = { NOT = { has_doctrine = doctrine_pluralism_pluralistic } }
 				NOT = { has_trait = cynical }
 				add = -50
 			}
 			modifier = { 
-				rite = { NOT = { rite_has_doctrine = doctrine_pluralism_pluralistic } }
+				faith = { NOT = { has_doctrine = doctrine_pluralism_pluralistic } }
 				has_trait = zealous
 				factor = 0
 			}
@@ -7640,7 +7644,7 @@ ach_coronation.0023 = {
 
 		if = {
 			limit = {
-				rite = { NOT = { rite_has_doctrine = doctrine_pluralism_pluralistic } }
+				faith = { NOT = { has_doctrine = doctrine_pluralism_pluralistic } }
 			}
 			every_vassal = {
 				limit = {
@@ -7749,10 +7753,10 @@ ach_coronation.0025 = {
 				}
 			}
 			# And a willing host
-			activity_host = { drinks_alcohol_trigger = yes }
+			activity_host = { faith_forbids_alcohol_trigger = no }
 		}
 		# And a willing you
-		drinks_alcohol_trigger = yes
+		faith_forbids_alcohol_trigger = no
 	}
 
 	immediate = {
@@ -7833,7 +7837,7 @@ ach_coronation.0025 = {
             CHAR = root
         }
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = medium_stress_impact_loss
 			temperate = medium_stress_impact_gain # Doesn't partake
 		}
@@ -7952,7 +7956,7 @@ ach_coronation.0025 = {
         				}
 					}
 
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = medium_stress_impact_loss
 						temperate = medium_stress_impact_gain # Doesn't partake
 					}
@@ -8005,7 +8009,7 @@ ach_coronation.0025 = {
 						}
 					}
 
-					stress_and_fulfillment_impact = { # Disappointment
+					stress_impact = { # Disappointment
 						drunkard = minor_stress_impact_gain
 						lifestyle_reveler = minor_stress_impact_gain
 					}
@@ -8037,7 +8041,7 @@ ach_coronation.0025 = {
 		flavor = ach_coronation.0025.c.flavor
 
 		# Stress loss
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_loss
 			drunkard = minor_stress_impact_gain
 			lifestyle_reveler = minor_stress_impact_gain
@@ -8202,7 +8206,7 @@ ach_coronation.0026 = {
 						opinion = 15
 					}
 
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = minor_stress_loss
 					}
 				}
@@ -8299,7 +8303,7 @@ scripted_trigger can_be_hashishiyah_ignoring_region_trigger = {
 		has_trait = temperate
 	}
 	NAND = {
-		rite = { trait_is_sin_rite = hashishiyah }
+		faith = { trait_is_sin = hashishiyah }
 		has_trait = zealous
 	}
 }
@@ -8416,6 +8420,7 @@ ach_coronation.0027 = {
 	}
 
 	immediate = {
+		play_music_cue = "middleeasterncourt_cue"
 		involved_activity = {
 			random_attending_character = {
 				limit = {
@@ -8457,7 +8462,6 @@ ach_coronation.0027 = {
 							save_scope_as = stoner
 							culture = root.culture
 							faith = root.faith
-							rite = root.rite
 							location = root.location
 							template = knight
 							trait = hashishiyah
@@ -8469,7 +8473,6 @@ ach_coronation.0027 = {
 							save_scope_as = stoner
 							culture = root.culture
 							faith = root.faith
-							rite = root.rite
 							location = root.location
 							template = diplomacy_court_position_holder_template
 							trait = hashishiyah
@@ -8478,8 +8481,8 @@ ach_coronation.0027 = {
 					}
 					scope:stoner = {
 						add_to_activity = root.involved_activity
-					add_character_flag = created_character_ach_coronation_0027
 					}
+					add_character_flag = created_character_ach_coronation_0027
 				}
 			}
 
@@ -8531,26 +8534,26 @@ ach_coronation.0027 = {
 
 		if = {
 			limit = {
-				rite = { trait_is_sin_rite = hashishiyah }
+				faith = { trait_is_sin = hashishiyah }
 			}
 			add_piety = major_piety_loss
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				zealous = major_stress_impact_gain
 				cynical = minor_stress_impact_loss
 			}
 		}
 		else_if = {
 			limit = {
-				rite = { trait_is_virtue_rite = hashishiyah }
+				faith = { trait_is_virtue = hashishiyah }
 			}
 			add_piety = minor_piety_gain
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				cynical = medium_stress_impact_gain
 				zealous = minor_stress_impact_loss
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = minor_stress_impact_gain
 			avaricious = minor_stress_impact_gain
 			temperate = medium_stress_impact_gain
@@ -8655,26 +8658,26 @@ ach_coronation.0027 = {
 
 		if = {
 			limit = {
-				rite = { trait_is_sin_rite = hashishiyah }
+				faith = { trait_is_sin = hashishiyah }
 			}
 			add_piety = minor_piety_loss
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				zealous = medium_stress_impact_gain
 				cynical = minor_stress_impact_loss
 			}
 		}
 		else_if = {
 			limit = {
-				rite = { trait_is_virtue_rite = hashishiyah }
+				faith = { trait_is_virtue = hashishiyah }
 			}
 			add_piety = minor_piety_gain
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				cynical = medium_stress_impact_gain
 				zealous = minor_stress_impact_loss
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = medium_stress_impact_loss
 			temperate = medium_stress_impact_gain
 			shy = minor_stress_impact_gain
@@ -8685,7 +8688,7 @@ ach_coronation.0027 = {
 			base = 100
 			modifier = {
 				NOT = { has_trait = cynical }
-				rite = { trait_is_virtue_rite = hashishiyah }
+				faith = { trait_is_virtue = hashishiyah }
 				factor = 2
 			}
 			modifier = {
@@ -8727,26 +8730,26 @@ ach_coronation.0027 = {
 
 		if = {
 			limit = {
-				rite = { trait_is_sin_rite = hashishiyah }
+				faith = { trait_is_sin = hashishiyah }
 			}
 			add_piety = medium_piety_gain
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				cynical = minor_stress_impact_gain
 				zealous = medium_stress_impact_loss
 			}
 		}
 		else_if = {
 			limit = {
-				rite = { trait_is_virtue_rite = hashishiyah }
+				faith = { trait_is_virtue = hashishiyah }
 			}
 			add_piety = medium_piety_loss
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				zealous = minor_stress_impact_gain
 				cynical = medium_stress_impact_loss
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			gregarious = minor_stress_impact_gain
 			lifestyle_reveler = minor_stress_impact_gain
 			hashishiyah = major_stress_impact_gain
@@ -8756,12 +8759,12 @@ ach_coronation.0027 = {
 			base = 50
 			modifier = {
 				has_trait = zealous
-				rite = { trait_is_sin_rite = hashishiyah }
+				faith = { trait_is_sin = hashishiyah }
 				factor = 4
 			}
 			modifier = {
 				has_trait = cynical
-				rite = { trait_is_virtue_rite = hashishiyah }
+				faith = { trait_is_virtue = hashishiyah }
 				factor = 4
 			}
 		}
@@ -8791,18 +8794,18 @@ ach_coronation.0027 = {
 
 		if = {
 			limit = {
-				rite = { trait_is_sin_rite = hashishiyah }
+				faith = { trait_is_sin = hashishiyah }
 			}
 			add_piety = minor_piety_gain
 		}
 		else_if = {
 			limit = {
-				rite = { trait_is_virtue_rite = hashishiyah }
+				faith = { trait_is_virtue = hashishiyah }
 			}
 			add_piety = minor_piety_loss
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			lifestyle_reveler = minor_stress_impact_gain
 			gregarious = minor_stress_impact_gain
 			temperate = minor_stress_impact_loss
@@ -8831,16 +8834,13 @@ ach_coronation.0027 = {
 	}
 
 	after = {
-scope:stoner = {
 		if = {
-			limit = { has_character_flag = created_character_ach_coronation_0027 }
-				if = {
-					limit = { has_relation_friend = root }
-					remove_character_flag = created_character_ach_coronation_0027
+			limit = {
+				has_character_flag = created_character_ach_coronation_0027
+				scope:stoner = { NOT = { has_relation_friend = root } }
 			}
-else = {
-			hidden_effect = { silent_disappearance_effect = yes }
-}
+			hidden_effect = {
+				scope:stoner = { silent_disappearance_effect = yes }
 			}
 		}
 	}
@@ -9093,7 +9093,7 @@ ach_coronation.0028 = {
 			add_trait = drunkard
 		}
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			drunkard = medium_stress_impact_loss
 			lifestyle_reveler = minor_stress_impact_loss
 			gregarious = minor_stress_impact_loss
@@ -9246,7 +9246,7 @@ ach_coronation.0028 = {
 			}
 		}
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			honest = massive_stress_impact_gain
 			just = medium_stress_impact_gain
 			temperate = minor_stress_impact_gain
@@ -9283,7 +9283,7 @@ ach_coronation.0028 = {
 
 		add_legitimacy = minor_legitimacy_loss
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			temperate = minor_stress_impact_loss
 			drunkard = medium_stress_impact_gain
 			lifestyle_reveler = minor_stress_impact_gain
@@ -9576,7 +9576,7 @@ ach_coronation.0029 = {
 	option = { # Is Temperance not a virtue?
 		name = {
 			trigger = {
-				rite = { trait_is_virtue_rite = temperate }
+				faith = { trait_is_virtue = temperate }
 				NOR = {
 					has_trait = gluttonous
 					has_trait = cynical
@@ -9588,7 +9588,7 @@ ach_coronation.0029 = {
 
 		if = {
 			limit = {
-				rite = { trait_is_virtue_rite = temperate }
+				faith = { trait_is_virtue = temperate }
 				NOR = {
 					has_trait = gluttonous
 					has_trait = cynical

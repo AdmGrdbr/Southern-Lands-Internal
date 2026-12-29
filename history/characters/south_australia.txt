@@ -1,7 +1,7 @@
 ﻿archbishop1 = {
     name = "Geoffery" 
 	
-    rite = episcopalian
+    religion = episcopalian
     culture = melburnian
 
     trait = ambitious
@@ -21,7 +21,7 @@ garden1 = {
     name = "Leo" 
 
     dynasty = garden
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     sexuality = heterosexual
@@ -56,7 +56,7 @@ garden2 = {
     name = "Alana" 
     female = yes
 
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     sexuality = heterosexual
@@ -87,7 +87,7 @@ garden3 = {
     name = "Lincoln" 
 
     dynasty = garden
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     father = garden1
@@ -125,7 +125,7 @@ garden4 = {
     name = "Erin" 
     female = yes
 
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     sexuality = heterosexual
@@ -156,7 +156,7 @@ garden5 = {
     name = "Gabriel" 
 
     dynasty = garden
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     father = garden3
@@ -194,7 +194,7 @@ garden6 = {
     name = "Molly" 
     female = yes
 
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     sexuality = heterosexual
@@ -225,7 +225,7 @@ garden7 = {
     name = "Max" 
 
     dynasty = garden
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     father = garden3
@@ -263,7 +263,7 @@ garden8 = {
     name = "Audrey" 
     female = yes
 
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     sexuality = heterosexual
@@ -294,7 +294,7 @@ garden9 = {
     name = "Finn" 
 
     dynasty = garden
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     father = garden1
@@ -343,7 +343,7 @@ garden10 = {
 
 	dynasty = garden
 
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     sexuality = heterosexual
@@ -374,7 +374,7 @@ garden11 = {
     name = "Charlie" 
 
     dynasty = garden
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     father = garden9
@@ -414,7 +414,7 @@ garden12 = {
 	
 	dynasty = garden
 
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     sexuality = heterosexual
@@ -447,7 +447,7 @@ garden13 = {
 	
 	dynasty = garden
 
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     father = garden9
@@ -483,7 +483,7 @@ garden14 = {
 	
 	dynasty = garden
 
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     father = garden1
@@ -517,7 +517,7 @@ garden15 = {
     name = "Archie" 
 
     dynasty = garden
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     father = garden1
@@ -555,7 +555,7 @@ garden16 = {
     name = "Zoe" 
     female = yes
 
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 	
 	dynasty = garden
@@ -590,7 +590,7 @@ garden17 = {
 	
 	dynasty = garden
 
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     father = garden15
@@ -626,7 +626,7 @@ garden18 = {
 	
 	dynasty = garden
 
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     father = garden15
@@ -660,7 +660,7 @@ garden19 = {
     name = "Flynn" 
 
     dynasty = garden
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     father = garden15
@@ -700,7 +700,7 @@ garden20 = {
 	
 	dynasty = garden
 
-    rite = episcopalian
+    religion = episcopalian
     culture = adelaidean
 
     sexuality = homosexual
@@ -733,7 +733,7 @@ port_pirie1 = {
 	
 	dynasty = bronze
 
-    rite = episcopalian
+    religion = episcopalian
     culture = croweater
 
     sexuality = homosexual
@@ -764,7 +764,7 @@ port_pirie2 = {
 	
 	mother = port_pirie1
 
-    rite = josephite
+    religion = josephite
     culture = croweater
 
     trait = calm
@@ -789,7 +789,7 @@ augusta0 = {
 	name = "Louis"
     dynasty = yatala
 	culture = croweater
-    rite = josephite
+    religion = josephite
     2646.1.1 = {
         birth = yes
     }
@@ -800,7 +800,7 @@ dalhousie0 = {
     female = yes
     dynasty = yatala
 	culture = croweater
-    rite = josephite
+    religion = josephite
     2646.1.1 = {
         birth = yes
     }
@@ -810,7 +810,7 @@ quorn0 = {
     name = "Hugo"
     dynasty = flinders
 	culture = croweater
-    rite = josephite
+    religion = josephite
     2633.12.10 = {
         birth = yes
     }
@@ -820,7 +820,7 @@ kangaroo_island0 = {
 	name = "Nicolas"
     dynasty = investigator
 	culture = kangaroo_islander
-    rite = fleet_blessed
+    religion = fleet_blessed
     2646.1.1 = {
         birth = yes
     }
@@ -831,7 +831,7 @@ whyalla0 = {
     female = yes
     dynasty = hummock
 	culture = croweater
-    rite = josephite
+    religion = josephite
     2646.1.1 = {
         birth = yes
     }
@@ -841,7 +841,7 @@ marion_bay0 = {
 	name = "Luis"
     dynasty = fergusson
 	culture = kernow
-    rite = kernewek
+    religion = kernewek
     2646.1.1 = { birth = yes }
 }
 
@@ -850,7 +850,7 @@ warooka0 = {
     female = yes
     dynasty = fergusson
 	culture = kernow
-    rite = kernewek
+    religion = kernewek
     2646.1.1 = { birth = yes }
 }
 maitland0 = {
@@ -858,20 +858,20 @@ maitland0 = {
     female = yes
     dynasty = yorke
 	culture = kernow
-    rite = kernewek
+    religion = kernewek
     2646.1.1 = { birth = yes }
 }
 port_victoria0 = {
 	name = "Victor"
     dynasty = yorke
 	culture = kernow
-    rite = kernewek
+    religion = kernewek
     2646.1.1 = { birth = yes }
 }
 clinton0 = {
 	name = "Bill"
     dynasty = hardwicke
 	culture = kernow
-    rite = kernewek
+    religion = kernewek
     2646.1.1 = { birth = yes }
 }

@@ -1,0 +1,158 @@
+﻿## Counties
+# county_nature_burial = {
+# 	icon = family_positive
+# 	monthly_county_control_growth_add = 0.15
+# }
+
+# inter_faith_service_held = {
+# 	icon = learning_positive
+# 	county_opinion_add = 20
+# 	monthly_county_control_growth_add = 0.2
+# }
+
+
+used_lay_on_hands_modifier= {
+	icon = piety_positive
+	monthly_piety = 0.15
+}
+
+
+laid_on_hands_modifier= {
+	icon = health_positive
+	health = 0.25
+}
+
+
+# ## Characters
+# character_hosted_nature_burial = {
+# 	icon = family_positive
+# 	monthly_piety_gain_mult = 0.05
+# 	monthly_prestige_gain_mult = 0.05
+# }
+
+# coffee_cooldown = {
+# 	icon = county_modifier_control_positive
+# }
+
+# stress_coffee_boost = {
+# 	icon = drink_positive
+# 	monthly_lifestyle_xp_gain_mult = 0.05
+# }
+
+# stress_coffee_buzz = {
+# 	icon = drink_positive
+# 	monthly_lifestyle_xp_gain_mult = 0.10
+# 	diplomacy = 1
+# 	stewardship = 1
+# 	learning = 1
+# }
+
+# stress_coffee_high = {
+# 	icon = drink_positive
+# 	monthly_lifestyle_xp_gain_mult = 0.20
+# 	diplomacy = 1
+# 	martial = 1
+# 	stewardship = 2
+# 	intrigue = 1
+# 	learning = 1
+# }
+
+# stress_coffee_addict = {
+# 	icon = stress_positive
+# 	general_opinion = -5
+# }
+
+# stress_coffee_headache = {
+# 	icon = stress_negative
+# 	stress_gain_mult = 0.10
+# 	diplomacy = -1
+# 	stewardship = -1
+# 	learning = -1
+# }
+
+# stress_coffee_crash = {
+# 	icon = stress_negative
+# 	monthly_lifestyle_xp_gain_mult = -0.05
+# 	stress_gain_mult = 0.10
+# 	diplomacy = -1
+# 	martial = -1
+# 	stewardship = -2
+# 	intrigue = -1
+# 	learning = -1
+# }
+
+# stress_coffee_jitters = {
+# 	icon = health_negative
+# 	stress_gain_mult = 0.30
+# 	health = medium_health_penalty
+# 	general_opinion = -10
+# }
+
+
+ate_herbs_we_once_forged_men = {
+	icon = magic_positive
+	learning = 2
+	diplomacy = -1
+	#personal_scheme_power_add = 0.1
+}
+
+ate_herbs_we_once_forged_abominations = {
+	icon = magic_positive
+	diplomacy = 2
+	learning = -1
+	monthly_piety = 0.1
+}
+
+ate_herbs_i_am_become_death = {
+	icon = magic_positive
+	diplomacy = 2
+	martial = -1
+	courtier_and_guest_opinion = 15
+}
+
+ate_herbs_sticks_and_stones = {
+	icon = magic_positive
+	martial = 3
+	learning = -1
+	health = -0.5
+}
+
+ate_herbs_fault_in_our_stars = {
+	icon = magic_positive
+	intrigue = 2
+	stewardship = -1
+	religious_vassal_opinion = -10
+}
+
+ate_herbs_game_was_rigged = {
+	icon = magic_positive
+	stewardship = 2
+	intrigue = -1
+	#hostile_scheme_resistance_add = 20
+}
+
+ate_herbs_only_one_planet = {
+	icon = magic_positive
+	stewardship = 2
+	intrigue = -1
+}
+
+ate_herbs_job_creator = {
+	icon = magic_positive
+	character_capital_county_monthly_development_growth_add = 0.5
+	monthly_piety = -0.1
+}
+
+ate_herbs_divine_cleanliness = {
+	icon = magic_positive
+	health = 1
+	negate_health_penalty_add = -0.5
+	learning = 1
+}
+
+ate_herbs_not_afraid_of_being_dirty = {
+	icon = magic_positive
+	health = -0.5
+	negate_health_penalty_add = 0.25
+	prowess = 5
+}

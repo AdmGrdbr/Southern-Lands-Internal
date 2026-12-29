@@ -1,0 +1,225 @@
+﻿form_zealandia_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds"
+	}
+	decision_group_type = major
+	ai_check_interval = 12
+	desc = form_zealandia_decision_desc
+	is_shown = {
+		# is_ruler = yes
+		# is_landed = yes
+		# is_independent_ruler = yes
+		# highest_held_title_tier = tier_empire
+        # OR = {
+		# 	has_title = title:e_north_zealand
+		# 	has_title = title:e_south_zealand
+        # }
+		# NOT = { government_has_flag = government_is_tribal }
+		# NOT = {  #Can only do it once.
+		# 	is_target_in_global_variable_list = {
+		# 		name = unavailable_unique_decisions
+		# 		target = flag:form_zealandia_decision
+		# 	}
+		# }
+    }
+	is_valid = {
+		prestige_level >= 5
+		highest_held_title_tier = tier_empire
+		custom_tooltip = {
+			text = form_zealandia_decision_county_percentage_tt
+			any_county_in_region = {
+				region = world_zealandia
+				percent >= form_zealandia_county_percentage_value
+				holder.top_liege = {
+					OR = {
+						this = root
+						is_tributary_of_suzerain_or_above = root
+					}
+				}
+			}
+		}
+	}
+	is_valid_showing_failures_only = {
+		is_capable_adult = yes
+		is_imprisoned = no
+		is_independent_ruler = yes
+	}
+
+	effect = {
+		custom_tooltip = form_zealandia_decision_tooltip
+		#give_nickname = nick_bloody_legend
+		trigger_event = {
+			id = aus_form.3000
+		}
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:form_zealandia_decision
+		}
+	}
+	cost = { 
+		gold = { value = 300 } 
+		prestige = { value = 2000 }
+	}
+	ai_potential = {
+		always = yes
+	}
+	ai_will_do = {
+		base = 100
+	}
+}
+
+
+form_marlborough_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds"
+	}
+	decision_group_type = major
+	ai_check_interval = 12
+	desc = form_marlborough_decision_desc
+
+    is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		highest_held_title_tier <= tier_duchy
+		has_title = title:d_marlborough
+		#religion = religion:commonwealth_religion
+		NOT = {  #Can only do it once.
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:form_marlborough_decision
+			}
+		}
+    }
+    is_valid = {
+		OR = {
+			is_independent_ruler = yes
+			liege ?= { has_title = title:e_zealandia }
+		}
+		is_tributary = no
+		completely_controls = title:d_marlborough
+		has_title = title:c_nz_wairau
+		prestige_level >= 4
+	}
+	effect = {
+		form_nz_marlborough_decision_effects = yes
+		#trigger_event = aus_form.2004
+	}
+	cost = { 
+		gold = { value = 500 } 
+		prestige = { value = 750 }
+		piety = { value = 250 }
+	}
+	ai_potential = {
+		is_independent_ruler = yes
+	}
+	ai_will_do = {
+		base = 100
+	}
+}
+
+
+form_king_country_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds"
+	}
+	decision_group_type = major
+	ai_check_interval = 12
+	desc = form_king_country_decision_desc
+
+    is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		highest_held_title_tier <= tier_duchy
+		culture = { has_cultural_pillar = heritage_maori }
+		OR = {
+			has_title = title:d_otorohanga
+			has_title = title:d_waitomo
+			has_title = title:d_ruapehu
+			has_title = title:d_waipa
+		}
+		NOT = {  #Can only do it once.
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:form_king_country_decision
+			}
+		}
+    }
+    is_valid = {
+		is_independent_ruler = yes
+		# OR = {
+		# 	liege ?= { has_title = title:e_zealandia }
+		# }
+		is_tributary = no
+		completely_controls = title:d_otorohanga
+		completely_controls = title:d_waitomo
+		completely_controls = title:d_ruapehu
+		completely_controls = title:d_waipa
+		prestige_level >= 4
+	}
+	effect = {
+		form_nz_king_country_decision_effects = yes
+		#trigger_event = aus_form.2004
+	}
+	cost = { 
+		gold = { value = 500 } 
+		prestige = { value = 750 }
+		piety = { value = 250 }
+	}
+	ai_potential = {
+		is_independent_ruler = yes
+	}
+	ai_will_do = {
+		base = 100
+	}
+}
+
+
+form_united_tribes_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds"
+	}
+	decision_group_type = major
+	ai_check_interval = 12
+	desc = form_united_tribes_decision_desc
+
+    is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		highest_held_title_tier = tier_kingdom
+		culture = { has_cultural_pillar = heritage_maori }
+		#has_title = title:d_marlborough
+		#religion = religion:commonwealth_religion
+		NOT = {  #Can only do it once.
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:form_united_tribes_decision
+			}
+		}
+    }
+    is_valid = {
+		is_independent_ruler = yes
+		# OR = {
+		# 	liege ?= { has_title = title:e_zealandia }
+		# }
+		is_tributary = no
+		prestige_level >= 4
+	}
+	effect = {
+		#form_nz_king_country_decision_effects = yes
+		#trigger_event = aus_form.2004
+	}
+	cost = { 
+		gold = { value = 500 } 
+		prestige = { value = 750 }
+		piety = { value = 250 }
+	}
+	ai_potential = {
+		is_independent_ruler = yes
+	}
+	ai_will_do = {
+		base = 100
+	}
+}
+# ## todo unify PNG
+# ## todo unify WNG
+# ## todo unify Papua

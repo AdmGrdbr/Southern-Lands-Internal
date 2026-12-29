@@ -1,0 +1,219 @@
+﻿
+#AtE Additions
+natural_disaster_tornado_frequent_region_chance_per_year_value = 1 # Extra yearly chance for regions with more frequent tornadoes
+natural_disaster_tornado_stacked_region_chance_per_year_value = -0.5 # Lower yearly chance for regions with a recent tornado
+
+natural_disaster_hurricane_frequent_region_chance_per_year_value = 1 # Extra yearly chance for regions with more frequent hurricanes
+natural_disaster_hurricane_stacked_region_chance_per_year_value = -0.5 # Lower yearly chance for regions with a recent hurricane
+
+
+natural_disaster_bushfire_development_loss_value = {
+	value = development_level
+	divide = {
+		value = 6
+		if = {
+			limit = {
+				exists = scope:situation.var:severity
+			}
+			subtract = scope:situation.var:severity
+		}
+		if = {
+			limit = {
+				scope:situation.situation_participant_group:affected_ruler = {
+					any_situation_group_participant = {
+						has_character_modifier = tgp_burned_weather_modifier
+					}
+				}
+			}
+			multiply = 0.8
+		}
+	}
+	floor = yes
+	multiply = -1
+	min = -5
+	max = -1
+}
+
+natural_disaster_bushfire_epicenter_development_loss_value = {
+	value = development_level
+	divide = {
+		value = 7
+		if = {
+			limit = {
+				exists = scope:situation.var:severity
+			}
+			subtract = scope:situation.var:severity
+		}
+		if = {
+			limit = {
+				scope:situation.situation_participant_group:affected_ruler = {
+					any_situation_group_participant = {
+						has_character_modifier = tgp_burned_weather_modifier
+					}
+				}
+			}
+			multiply = 0.8
+		}
+	}
+	floor = yes
+	multiply = -1
+	min = -10
+	max = -1
+}
+
+natural_disaster_bushfire_control_loss_value = {
+	value = county_control
+	divide = {
+		value = 9
+		if = {
+			limit = {
+				exists = scope:situation.var:severity
+			}
+			subtract = scope:situation.var:severity
+		}
+	}
+	multiply = -1
+	max = -1
+}
+
+natural_disaster_bushfire_army_supply_loss_value = {
+	value = 0
+	scope:situation = {
+		switch = {
+			trigger = situation_type
+			natural_disaster_bushfire = { add = 0.25 }
+		}
+		multiply = { # Average 1.0; 0.83 at Severity 1, 1.17 at Severity 2 1.5 at Severity 3 
+			add = 0.5
+			multiply = {
+				add = var:severity
+				multiply = 0.33
+			}
+			min = 0.75
+		}
+	}
+}
+
+natural_disaster_bushfire_army_deplete_value = {
+	value = 0
+	scope:situation = {
+		switch = {
+			trigger = situation_type
+			natural_disaster_bushfire = { add = 0.15 }
+		}
+		multiply = { # Average 1.0; 0.83 at Severity 1, 1.17 at Severity 2 1.5 at Severity 3 
+			add = 0.5
+			multiply = {
+				add = var:severity
+				multiply = 0.33
+			}
+			min = 0.75
+		}
+	}
+}
+
+
+natural_disaster_volcanic_eruption_development_loss_value = {
+	value = development_level
+	divide = {
+		value = 6
+		if = {
+			limit = {
+				exists = scope:situation.var:severity
+			}
+			subtract = scope:situation.var:severity
+		}
+		if = {
+			limit = {
+				scope:situation.situation_participant_group:affected_ruler = {
+					any_situation_group_participant = {
+						has_character_modifier = tgp_burned_weather_modifier
+					}
+				}
+			}
+			multiply = 0.8
+		}
+	}
+	floor = yes
+	multiply = -1
+	min = -5
+	max = -1
+}
+
+natural_disaster_volcanic_eruption_epicenter_development_loss_value = {
+	value = development_level
+	divide = {
+		value = 7
+		if = {
+			limit = {
+				exists = scope:situation.var:severity
+			}
+			subtract = scope:situation.var:severity
+		}
+		if = {
+			limit = {
+				scope:situation.situation_participant_group:affected_ruler = {
+					any_situation_group_participant = {
+						has_character_modifier = tgp_burned_weather_modifier
+					}
+				}
+			}
+			multiply = 0.8
+		}
+	}
+	floor = yes
+	multiply = -1
+	min = -10
+	max = -1
+}
+
+natural_disaster_volcanic_eruption_control_loss_value = {
+	value = county_control
+	divide = {
+		value = 9
+		if = {
+			limit = {
+				exists = scope:situation.var:severity
+			}
+			subtract = scope:situation.var:severity
+		}
+	}
+	multiply = -1
+	max = -1
+}
+
+natural_disaster_volcanic_eruption_army_supply_loss_value = {
+	value = 0
+	scope:situation = {
+		switch = {
+			trigger = situation_type
+			natural_disaster_volcanic_eruption = { add = 0.25 }
+		}
+		multiply = { # Average 1.0; 0.83 at Severity 1, 1.17 at Severity 2 1.5 at Severity 3 
+			add = 0.5
+			multiply = {
+				add = var:severity
+				multiply = 0.33
+			}
+			min = 0.75
+		}
+	}
+}
+
+natural_disaster_volcanic_eruption_army_deplete_value = {
+	value = 0
+	scope:situation = {
+		switch = {
+			trigger = situation_type
+			natural_disaster_volcanic_eruption = { add = 0.15 }
+		}
+		multiply = { # Average 1.0; 0.83 at Severity 1, 1.17 at Severity 2 1.5 at Severity 3 
+			add = 0.5
+			multiply = {
+				add = var:severity
+				multiply = 0.33
+			}
+			min = 0.75
+		}
+	}
+}

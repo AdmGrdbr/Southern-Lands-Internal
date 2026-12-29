@@ -1,0 +1,49 @@
+﻿
+natural_disaster_tornado_maintenance_pulse = {
+	effect = {
+		random_list = {
+			0 = {
+				modifier = {
+					has_game_rule = natural_disaster_tornadoes_few
+					add = 10
+				}
+			}
+			10 = {
+				trigger = {
+					NOT = { has_game_rule = natural_disaster_tornadoes_disabled }
+				}
+				trigger_event = natural_disaster.9903
+			}
+		}
+	}
+}
+
+natural_disaster_hurricane_maintenance_pulse = {
+	effect = {
+		random_list = {
+			0 = {
+				modifier = {
+					has_game_rule = natural_disaster_hurricanes_few
+					add = 10
+				}
+			}
+			10 = {
+				trigger = {
+					NOT = { has_game_rule = natural_disaster_hurricanes_disabled }
+				}
+				trigger_event = natural_disaster.9904
+			}
+		}
+	}
+}
+
+natural_disaster_bushfire_maintenance_pulse_1 = {
+	events = {
+		#natural_disaster.9903
+	}
+}
+natural_disaster_volcanic_eruption_maintenance_pulse = {
+	events = {
+		#natural_disaster.9982
+	}
+}

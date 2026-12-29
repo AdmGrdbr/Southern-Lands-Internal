@@ -1,0 +1,872 @@
+﻿namespace = high_republic
+
+high_republic.1 = {
+	scope = none
+	hidden = yes
+
+	immediate = {
+		every_ruler = {
+			limit = {
+				government_has_flag = government_is_high_republic
+				highest_held_title_tier >= tier_county
+			}
+			trigger_event = {
+				id = high_republic.2
+			}
+		}
+	}
+}
+
+high_republic.2 = {
+	type = character_event
+	title = high_republic.2.t
+	desc = high_republic.2.desc
+	theme = realm
+	override_background = { reference = market }
+    right_portrait = root
+
+	trigger = {
+		highest_held_title_tier >= tier_duchy
+		government_has_flag = government_is_high_republic
+		primary_title = {
+			is_noble_family_title = no
+		}
+	}
+
+	option = { #Populism
+		name = high_republic.2.a
+		
+		#add_realm_law_skip_effects = populism_succession_election_law
+		
+		if = {
+			limit = {
+				is_independent_ruler = yes
+			}
+			primary_title = {
+				add_title_law = populism_elective_succession_law
+			}
+			every_held_title = {
+				limit = {
+					has_title_law_flag = republican_succession_law
+				}
+				clear_title_laws = yes
+				add_title_law = populism_elective_succession_law
+			}
+		}
+		
+		
+		ai_chance = {
+			base = 1
+			modifier = {
+				OR = {
+					has_realm_law_flag = populism_elective_succession_law
+					historical_succession_access_populism_succession_law_trigger = yes
+					any_held_title = {
+						has_title_law_flag = republican_succession_law
+						has_title_law_flag = populism_succession_law
+					}
+				}
+				add = 9999
+			}
+			modifier = {
+				OR = {
+					has_lifestyle = diplomacy_lifestyle
+					diplomacy >= high_skill_rating
+					has_education_diplomacy_trigger = yes
+				}
+				add = 4
+			}
+		}
+	}
+	
+	option = { #Plutocracy
+		name = high_republic.2.b
+		#add_realm_law_skip_effects = plutocracy_succession_election_law
+		
+		if = {
+			limit = {
+				is_independent_ruler = yes
+			}
+			primary_title = {
+				add_title_law = plutocracy_elective_succession_law
+			}
+			every_held_title = {
+				limit = {
+					has_title_law_flag = republican_succession_law
+				}
+				clear_title_laws = yes
+				add_title_law = plutocracy_elective_succession_law
+			}
+		}
+		
+		
+		ai_chance = {
+			base = 1
+			modifier = {
+				OR = {
+					has_realm_law_flag = plutocracy_elective_succession_law
+					historical_succession_access_plutocracy_succession_law_trigger = yes
+					any_held_title = {
+						has_title_law_flag = republican_succession_law
+						has_title_law_flag = plutocracy_succession_law
+					}
+				}
+				add = 9999
+			}
+
+			modifier = {
+				OR = {
+					has_lifestyle = stewardship_lifestyle
+					stewardship >= high_skill_rating
+					has_education_stewardship_trigger = yes
+				}
+				add = 8
+			}
+
+		}
+	}
+
+
+	option = { #Oligarchic
+		name = high_republic.2.c
+		#add_realm_law_skip_effects = oligarchy_succession_election_law
+		
+		if = {
+			limit = {
+				is_independent_ruler = yes
+			}
+			primary_title = {
+				add_title_law = oligarchy_elective_succession_law
+			}
+			every_held_title = {
+				limit = {
+					has_title_law_flag = republican_succession_law
+				}
+				clear_title_laws = yes
+				add_title_law = oligarchy_elective_succession_law
+			}
+		}
+		
+		
+		ai_chance = {
+			base = 1
+			modifier = {
+				OR = {
+					#has_realm_law_flag = oligarchy_elective_succession_law
+					historical_succession_access_oligarchy_succession_law_trigger = yes
+					any_held_title = {
+						has_title_law_flag = republican_succession_law
+						has_title_law_flag = oligarchy_succession_law
+					}
+				}
+				add = 9999
+			}
+
+		}
+
+	}
+	
+	option = { #Paternalism
+		name = high_republic.2.d
+		#add_realm_law_skip_effects = paternalism_succession_election_law
+		
+		if = {
+			limit = {
+				is_independent_ruler = yes
+			}
+			primary_title = {
+				add_title_law = paternalism_elective_succession_law
+			}
+			every_held_title = {
+				limit = {
+					has_title_law_flag = republican_succession_law
+				}
+				clear_title_laws = yes
+				add_title_law = paternalism_elective_succession_law
+			}
+		}
+		
+		
+		ai_chance = {
+			base = 1
+			modifier = {
+				OR = {
+					has_realm_law_flag = paternalism_elective_succession_law
+					historical_succession_access_paternalism_succession_law_trigger = yes
+					any_held_title = {
+						has_title_law_flag = republican_succession_law
+						has_title_law_flag = paternalism_succession_law
+					}
+				}
+				add = 9999
+			}
+
+		}
+	}
+	
+	option = { #Stratocracy
+		name = high_republic.2.e
+		#add_realm_law_skip_effects = stratocracy_succession_election_law
+		
+		if = {
+			limit = {
+				is_independent_ruler = yes
+			}
+			primary_title = {
+				add_title_law = stratocracy_elective_succession_law
+			}
+			every_held_title = {
+				limit = {
+					has_title_law_flag = republican_succession_law
+				}
+				clear_title_laws = yes
+				add_title_law = stratocracy_elective_succession_law
+			}
+		}
+		
+		
+		ai_chance = {
+			base = 1
+			modifier = {
+				OR = {
+					has_realm_law_flag = stratocracy_elective_succession_law
+					historical_succession_access_stratocracy_succession_law_trigger = yes
+					any_held_title = {
+						has_title_law_flag = republican_succession_law
+						has_title_law_flag = stratocracy_succession_law
+					}
+				}
+				add = 9999
+			}
+
+			modifier = {
+				OR = {
+					has_lifestyle = martial_lifestyle
+					martial >= high_skill_rating
+					has_education_martial_trigger = yes
+				}
+				add = 8
+			}
+		}
+	}
+	
+	option = { #kleptocracy
+		name = high_republic.2.f
+		#add_realm_law_skip_effects = kleptocracy_succession_election_law
+		
+		if = {
+			limit = {
+				is_independent_ruler = yes
+			}
+			primary_title = {
+				add_title_law = kleptocracy_elective_succession_law
+			}
+			every_held_title = {
+				limit = {
+					has_title_law_flag = republican_succession_law
+				}
+				clear_title_laws = yes
+				add_title_law = kleptocracy_elective_succession_law
+			}
+		}
+		
+		
+		ai_chance = {
+			base = 1
+			modifier = {
+				OR = {
+					has_realm_law_flag = kleptocracy_elective_succession_law
+					historical_succession_access_kleptocracy_succession_law_trigger = yes
+					any_held_title = {
+						has_title_law_flag = republican_succession_law
+						has_title_law_flag = kleptocracy_succession_law
+					}
+				}
+				add = 9999
+			}
+
+			modifier = {
+				OR = {
+					has_lifestyle = intrigue_lifestyle
+					intrigue >= high_skill_rating
+					has_education_intrigue_trigger = yes
+				}
+				add = 8
+			}
+
+		}
+	}
+	
+	option = { #theodemocracy
+		name = high_republic.2.g
+		#add_realm_law_skip_effects = theodemocracy_succession_election_law
+		
+		if = {
+			limit = {
+				is_independent_ruler = yes
+			}
+			primary_title = {
+				add_title_law = theodemocracy_elective_succession_law
+			}
+			every_held_title = {
+				limit = {
+					has_title_law_flag = republican_succession_law
+				}
+				clear_title_laws = yes
+				add_title_law = theodemocracy_elective_succession_law
+			}
+		}
+		
+		
+		ai_chance = {
+			base = 1
+			modifier = {
+				OR = {
+					has_realm_law_flag = theodemocracy_elective_succession_law
+					historical_succession_access_theodemocracy_succession_law_trigger = yes
+					any_held_title = {
+						has_title_law_flag = republican_succession_law
+						has_title_law_flag = theodemocracy_succession_law
+					}
+				}
+				add = 9999
+			}
+
+			modifier = {
+				OR = {
+					has_lifestyle = learning_lifestyle
+					learning >= high_skill_rating
+					has_education_learning_trigger = yes
+				}
+				add = 4
+			}
+
+		}
+	}
+	
+	option = { #technocracy
+		name = high_republic.2.h
+		#add_realm_law_skip_effects = technocracy_succession_election_law
+		if = {
+			limit = {
+				is_independent_ruler = yes
+			}
+			primary_title = {
+				add_title_law = technocracy_elective_succession_law
+			}
+			every_held_title = {
+				limit = {
+					has_title_law_flag = republican_succession_law
+				}
+				clear_title_laws = yes
+				add_title_law = technocracy_elective_succession_law
+			}
+		}
+		
+		
+		ai_chance = {
+			base = 1
+			modifier = {
+				OR = {
+					has_realm_law_flag = technocracy_elective_succession_law
+					historical_succession_access_technocracy_succession_law_trigger = yes
+					any_held_title = {
+						has_title_law_flag = republican_succession_law
+						has_title_law_flag = technocracy_succession_law
+					}
+				}
+				add = 9999
+			}
+
+			modifier = {
+				OR = {
+					has_lifestyle = learning_lifestyle
+					learning >= high_skill_rating
+					has_education_learning_trigger = yes
+				}
+				add = 4
+			}
+			modifier = {
+				has_realm_law_flag = technocracy_elective_succession_law
+				add = 9999
+			}
+		}
+	}
+
+}
+
+#exiled patrician family
+high_republic.3 = {
+	type = character_event
+	title = high_republic.3.t
+	desc = high_republic.3.desc
+	theme = realm
+	override_background = { reference = market }
+    right_portrait = root
+
+	trigger = {
+		liege = root # I.e. root is independent
+		government_has_flag = government_is_high_republic
+		government_allows = administrative
+		highest_held_title_tier < tier_kingdom
+		
+		is_landed = no
+	}
+	
+	immediate = {
+		save_scope_as = landless_patrician
+		#vassals should all go independent
+		every_vassal = {
+			limit = {
+				highest_held_title_tier >= tier_county
+			}
+			create_title_and_vassal_change = {
+				type = independency
+				save_scope_as = change
+				add_claim_on_loss = no
+			}
+			becomes_independent = { change = scope:change }
+			resolve_title_and_vassal_change = scope:change
+		}
+	}
+	
+	option = { #Give up
+		name = high_republic.3.a
+		
+		every_held_title = {
+			limit = {
+				is_noble_family_title = yes
+			}
+			save_temporary_scope_as = family_title
+			root = { destroy_title = scope:family_title }
+		}
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+
+	option = { #Move somewhere distant
+		name = high_republic.3.b
+
+		trigger = {
+			any_independent_ruler = {
+				government_has_flag = government_is_high_republic
+				government_allows = administrative
+				highest_held_title_tier >= tier_kingdom
+				#is_within_diplo_range = { CHARACTER = scope:landless_patrician }
+				capital_province ?= {
+					squared_distance = {
+						target = scope:landless_patrician.domicile.domicile_location
+						value < 2402500 #1550 pixels
+					}
+				}
+			}
+		}
+
+		random_independent_ruler = {
+			limit = {
+				government_has_flag = government_is_high_republic
+				government_allows = administrative
+				highest_held_title_tier >= tier_kingdom
+				#is_within_diplo_range = { CHARACTER = scope:landless_patrician }
+				capital_province ?= {
+					squared_distance = {
+						target = scope:landless_patrician.domicile.domicile_location
+						value < 2402500 #1550 pixels
+					}
+				}
+			}
+			save_scope_as = new_liege
+		}
+			
+		create_title_and_vassal_change = {
+			type = swear_fealty
+			save_scope_as = change
+		}
+		change_liege = {
+			liege = scope:new_liege
+			change = scope:change
+		}
+		
+		resolve_title_and_vassal_change = scope:change
+		
+		domicile = {
+			move_domicile = scope:new_liege.capital_province
+		}
+
+		ai_chance = {
+			base = 1
+		}
+	}
+	
+	option = { #Move somewhere closer
+		name = high_republic.3.c
+
+		trigger = {
+			any_independent_ruler = {
+				government_has_flag = government_is_high_republic
+				government_allows = administrative
+				highest_held_title_tier >= tier_kingdom
+				#is_within_diplo_range = { CHARACTER = scope:landless_patrician }
+				capital_province ?= {
+					squared_distance = {
+						target = scope:landless_patrician.domicile.domicile_location
+						value < 422500 #650 map-pixels. Roughly one France away (top to bottom).
+					}
+				}
+			}
+		}
+
+		random_independent_ruler = {
+			limit = {
+				government_has_flag = government_is_high_republic
+				government_allows = administrative
+				highest_held_title_tier >= tier_kingdom
+				#is_within_diplo_range = { CHARACTER = scope:landless_patrician }
+				capital_province ?= {
+					squared_distance = {
+						target = scope:landless_patrician.domicile.domicile_location
+						value < 422500 #650 map-pixels. Roughly one France away (top to bottom).
+					}
+				}
+			}
+			save_scope_as = new_liege
+		}
+			
+		create_title_and_vassal_change = {
+			type = swear_fealty
+			save_scope_as = change
+		}
+		change_liege = {
+			liege = scope:new_liege
+			change = scope:change
+		}
+		
+		resolve_title_and_vassal_change = scope:change
+		
+		domicile = {
+			move_domicile = scope:new_liege.capital_province
+		}
+
+		ai_chance = {
+			base = 1
+		}
+	}
+	
+	option = { #Move somewhere that accepts your faith
+		name = high_republic.3.d
+
+		trigger = {
+			any_independent_ruler = {
+				government_has_flag = government_is_high_republic
+				government_allows = administrative
+				highest_held_title_tier >= tier_kingdom
+				faith = {
+					faith_hostility_level = {
+						target = scope:landless_patrician.faith
+						value <= faith_astray_level
+					}
+				}
+			}
+		}
+
+		random_independent_ruler = {
+			limit = {
+				government_has_flag = government_is_high_republic
+				government_allows = administrative
+				highest_held_title_tier >= tier_kingdom
+				faith = {
+					faith_hostility_level = {
+						target = scope:landless_patrician.faith
+						value <= faith_astray_level
+					}
+				}
+			}
+			save_scope_as = new_liege
+		}
+			
+		create_title_and_vassal_change = {
+			type = swear_fealty
+			save_scope_as = change
+		}
+		change_liege = {
+			liege = scope:new_liege
+			change = scope:change
+		}
+		
+		resolve_title_and_vassal_change = scope:change
+		
+		domicile = {
+			move_domicile = scope:new_liege.capital_province
+		}
+
+		ai_chance = {
+			base = 1
+		}
+	}
+	
+	option = { #Move somewhere that accepts your culture
+		name = high_republic.3.e
+
+		trigger = {
+			any_independent_ruler = {
+				government_has_flag = government_is_high_republic
+				government_allows = administrative
+				highest_held_title_tier >= tier_kingdom
+				OR = {
+					culture = scope:landless_patrician.culture
+					culture = {
+						has_same_culture_heritage = scope:landless_patrician.culture
+					}
+					culture = {
+						has_same_culture_language = scope:landless_patrician.culture
+					}
+				}
+			}
+		}
+
+		random_independent_ruler = {
+			limit = {
+				government_has_flag = government_is_high_republic
+				government_allows = administrative
+				highest_held_title_tier >= tier_kingdom
+				OR = {
+					culture = scope:landless_patrician.culture
+					culture = {
+						has_same_culture_heritage = scope:landless_patrician.culture
+					}
+					culture = {
+						has_same_culture_language = scope:landless_patrician.culture
+					}
+				}
+			}
+			save_scope_as = new_liege
+		}
+			
+		create_title_and_vassal_change = {
+			type = swear_fealty
+			save_scope_as = change
+		}
+		change_liege = {
+			liege = scope:new_liege
+			change = scope:change
+		}
+		
+		resolve_title_and_vassal_change = scope:change
+		
+		domicile = {
+			move_domicile = scope:new_liege.capital_province
+		}
+
+		ai_chance = {
+			base = 1
+		}
+	}
+	
+	option = { #Move to another admin realm if it's close enough
+		name = high_republic.3.f
+
+		trigger = {
+			any_independent_ruler = {
+				NOT = {
+					government_has_flag = government_is_high_republic
+				}
+				government_allows = administrative
+				highest_held_title_tier >= tier_kingdom
+				#is_within_diplo_range = { CHARACTER = scope:landless_patrician }
+				capital_province ?= {
+					squared_distance = {
+						target = scope:landless_patrician.domicile.domicile_location
+						value < 422500 #650 map-pixels. Roughly one France away (top to bottom).
+					}
+				}
+			}
+		}
+
+		random_independent_ruler = {
+			limit = {
+				NOT = {
+					government_has_flag = government_is_high_republic
+				}
+				government_allows = administrative
+				highest_held_title_tier >= tier_kingdom
+				#is_within_diplo_range = { CHARACTER = scope:landless_patrician }
+				capital_province ?= {
+					squared_distance = {
+						target = scope:landless_patrician.domicile.domicile_location
+						value < 422500 #650 map-pixels. Roughly one France away (top to bottom).
+					}
+				}
+			}
+			save_scope_as = new_liege
+		}
+			
+		create_title_and_vassal_change = {
+			type = swear_fealty
+			save_scope_as = change
+		}
+		change_liege = {
+			liege = scope:new_liege
+			change = scope:change
+		}
+		
+		resolve_title_and_vassal_change = scope:change
+		
+		domicile = {
+			move_domicile = scope:new_liege.capital_province
+		}
+		
+		
+		change_to_administrative_effect = yes
+
+		ai_chance = {
+			base = 1
+		}
+	}
+	
+	option = { #Become an adventurer!
+		name = high_republic.3.g
+		
+		trigger = {
+			is_ai = yes
+			#TODO not working for players :(
+		}
+
+		if = {
+			limit = { is_ruler = yes }
+			primary_title = {
+				save_scope_as = old_title
+			}
+			depose = yes
+		}
+		create_landless_adventurer_title_effect = {
+			REASON = flag:voluntary
+			FLAVOR_CHAR = scope:recipient
+		}
+
+		#every_held_title = {
+		#	limit = {
+		#		is_noble_family_title = yes
+		#	}
+		#	save_temporary_scope_as = family_title
+		#	root = { destroy_title = scope:family_title }
+		#}		
+		destroy_title = scope:old_title
+		
+		add_gold = 150
+		add_prestige = 150
+
+		ai_chance = {
+			base = 1
+			modifier = {
+				OR = {
+					culture = { has_cultural_parameter = unlock_voluntary_laampdom }
+					faith = { has_doctrine_parameter = unlock_voluntary_laampdom_faith }
+				}
+				add = 5
+			}
+		}
+	}
+	
+}
+
+
+# #republican title but not a republic
+# high_republic.4 = {
+# 	type = character_event
+# 	title = high_republic.4.t
+# 	desc = high_republic.4.desc
+# 	theme = realm
+# 	override_background = { reference = market }
+#     right_portrait = root
+
+# 	trigger = {
+# 		#liege = root # I.e. root is independent
+# 		NOT = {
+# 			government_has_flag = government_is_high_republic
+# 		}
+# 		any_held_title = {
+# 			has_variable = high_republic_titular_title
+# 		}
+
+# 	}
+	
+# 	immediate = {
+
+# 	}
+	
+# 	option = { #We're not a republic anymore!
+# 		name = high_republic.4.a
+		
+# 		every_held_title = {
+# 			limit = {
+# 				OR = {
+# 					is_noble_family_title = yes
+# 					has_variable = high_republic_titular_title
+# 				}
+# 			}
+# 			save_temporary_scope_as = republican_title
+# 			root = { destroy_title = scope:republican_title }
+# 		}
+		
+# 		ai_chance = {
+# 			base = 10
+			
+# 			#if this is your main title now and you like republics, go for it!
+# 			modifier = {
+# 				primary_title = {
+# 					has_variable = high_republic_titular_title
+# 				}
+# 				OR = {
+# 					faith = { #either your faith allows it...
+# 						has_doctrine_parameter = can_form_republic
+# 					}
+# 					culture = { #...or your culture allows it...
+# 						has_cultural_parameter = can_form_republic
+# 					}
+# 				}
+# 				factor = 0
+# 			}
+# 		}
+
+		
+		
+# 	}
+
+# 	option = { #Restore the republic!
+# 		name = high_republic.4.b
+		
+# 		change_to_high_republic_effect = yes
+		
+# 		ai_chance = {
+# 			base = 1
+				
+# 			#this is your chance!
+# 			modifier = {
+# 				OR = {
+# 					faith = { #either your faith allows it...
+# 						has_doctrine_parameter = can_form_republic
+# 					}
+# 					culture = { #...or your culture allows it...
+# 						has_cultural_parameter = can_form_republic
+# 					}
+# 				}
+# 				add = 4
+# 			}
+			
+# 			#if you already had other high titles, you shouldn't become a republic
+# 			modifier = {
+# 				primary_title = {
+# 					NOT = {
+# 						has_variable = high_republic_titular_title
+# 					}
+# 				}
+# 				factor = 0
+# 			}
+			
+# 		}
+
+# 	}
+	
+# }

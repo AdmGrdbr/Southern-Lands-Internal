@@ -27,7 +27,7 @@ export_commodity_sugar_cane_ai_decision = {
 			highest_held_title_tier >= tier_county
 			
 			OR = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 				government_has_flag = government_is_high_republic
 			}
 			
@@ -196,7 +196,7 @@ export_commodity_sugar_cane_ai_decision = {
 					OR = {
 						government_has_flag = government_is_high_republic
 						AND = {
-							government_has_mechanic = administrative
+							government_allows = administrative
 							is_landed = no
 						}
 					}
@@ -296,7 +296,7 @@ import_commodity_sugar_cane_ai_decision = {
 			monthly_character_balance > 1
 			
 			OR = {
-				#government_has_mechanic = administrative
+				#government_allows = administrative
 				#only HR activelly import, maybe?
 				government_has_flag = government_is_high_republic
 			}
@@ -538,7 +538,7 @@ import_commodity_sugar_cane_ai_decision = {
 					OR = {
 						government_has_flag = government_is_high_republic
 						AND = {
-							government_has_mechanic = administrative
+							government_allows = administrative
 							is_landed = no
 						}
 					}

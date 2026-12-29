@@ -4,20 +4,23 @@
 #######################################
 ai_budget_manipulation_effect = {
 	# Tweaks to the War Chest AI budget - sometimes the AI will be brave enough to boom
-if = {
-		limit = { is_ai = yes }	
+	
 	if = { # Some special logic to make certain AI's save up gold to revoke titles in their desired domain
 		limit = {
-						is_at_war = no
+			is_ai = yes
+			is_at_war = no
 			is_playable_character = yes
-			trigger_if = {
-					limit = { has_treasury = yes }
+			OR = {
+				AND = {
+					has_treasury = no
+					gold >= 50
+					gold < minimum_ai_gold_value_for_tyranny_wars
+				}
+				AND = {
+					has_treasury = yes
 					treasury >= 50
 					treasury < minimum_ai_treasury_value_for_tyranny_wars
 				}
-trigger_else = {
-					gold >= 50
-					gold < minimum_ai_gold_value_for_tyranny_wars
 			}
 			NOR = {
 				has_character_flag = ai_revoke_recheck_cooldown
@@ -44,8 +47,10 @@ trigger_else = {
 			}
 			OR = {
 				primary_title.title_capital_county = {
-											holder != root
-										holder = {
+					NOT = {
+						holder = root
+					}
+					holder = {
 						current_military_strength < root.current_military_strength
 						is_vassal_or_below_of = root
 						NOR = {
@@ -64,8 +69,10 @@ trigger_else = {
 					primary_title.tier >= tier_kingdom
 					exists = primary_title.title_capital_county.de_jure_liege.holder
 					primary_title.title_capital_county.de_jure_liege = {
-													holder != root
-												holder = {
+						NOT = {
+							holder = root
+						}
+						holder = {
 							current_military_strength < root.current_military_strength
 							is_vassal_or_below_of = root
 							NOR = {
@@ -111,14 +118,16 @@ trigger_else = {
 				}
 			}
 			NOT = {
-				primary_title = title:e_hre
+				primary_title = title:e_riverina
 			}
 		}
 		if = {
 			limit = {
 				primary_title.title_capital_county = {
-											holder != root
-										holder = {
+					NOT = {
+						holder = root
+					}
+					holder = {
 						current_military_strength < root.current_military_strength
 						is_vassal_or_below_of = root
 						NOT = { vassal_contract_has_flag = vassal_contract_cannot_revoke_titles }
@@ -149,7 +158,8 @@ trigger_else = {
 	}
 	else_if = {
 		limit = {
-						is_playable_character = yes
+			is_ai = yes
+			is_playable_character = yes
 			primary_title.tier >= tier_duchy
 			years_from_game_start >= 3
 			NOR = {
@@ -163,27 +173,18 @@ trigger_else = {
 	
 	if = { # Conquerors are special; they don't care about states or eras - they just want to conquer, and put their resources towards just that.
 		limit = {
-			has_variable = conqueror
+			ai_has_conqueror_personality = yes
 		}
 		# For now they just buff the war chest, and nothing else
 		move_budget_gold = { gold = long_term_gold from = budget_long_term to = budget_war_chest }
 		move_budget_gold = { gold = short_term_gold from = budget_short_term to = budget_war_chest }
 		# Conquerors have no concern for the future; only here and now matters
 		move_budget_gold = { gold = long_term_gold from = budget_long_term to = budget_short_term }
-if = {
-				limit = {
-					has_treasury = yes
-				}
-				# For now they just buff the war chest, and nothing else
-				move_budget_treasury = { treasury = long_term_treasury from = budget_long_term to = budget_war_chest }
-				move_budget_treasury = { treasury = short_term_treasury from = budget_short_term to = budget_war_chest }
-				# Conquerors have no concern for the future; only here and now matters
-				move_budget_treasury = { treasury = long_term_treasury from = budget_long_term to = budget_short_term }
-			}
 	}
 	else_if = { # Adventurers only need short term gold.
 		limit = {
-			has_government = landless_adventurer_government
+			is_ai = yes
+			is_landless_adventurer = yes
 		}
 		move_budget_gold = { gold = long_term_gold from = budget_long_term to = budget_short_term }
 		move_budget_gold = { gold = war_chest_gold from = budget_war_chest to = budget_short_term }
@@ -191,17 +192,11 @@ if = {
 	else = {
 		if = {
 			limit = {
-								is_at_war = no # While at war, the War Chest should be preserved at all costs
+				is_ai = yes
+				is_at_war = no # While at war, the War Chest should be preserved at all costs
 				is_playable_character = yes
-trigger_if = {
-						limit = { has_treasury = yes }
-						treasury > 0
-						war_chest_treasury >= 10
-					}
-					trigger_else = {
 				gold > 0
 				war_chest_gold >= 10
-}
 				NOR = {
 					has_character_flag = ai_save_gold_for_revoke
 					any_targeting_faction = {
@@ -226,7 +221,7 @@ trigger_if = {
 			# Chance to make an AI boom its economy if they do not fall into an archetype
 			if = {
 				limit = {
-						ai_has_builder_or_pious_builder_personality = no
+					ai_has_economical_boom_personality = no
 					ai_has_warlike_personality = no
 					ai_has_cautious_personality = no
 					NOT = {
@@ -260,7 +255,7 @@ trigger_if = {
 				limit = {
 					OR = {
 						any_held_title = {
-								title_tier = county
+							tier = tier_county
 							title_province = { free_building_slots > 0 }
 						}
 						ai_should_focus_on_building_in_their_capital = yes
@@ -280,12 +275,6 @@ trigger_if = {
 						ai_has_cautious_personality = no
 					}
 					move_budget_gold = { gold = war_chest_gold from = budget_war_chest to = budget_short_term }
-						if = {
-							limit = {
-								has_treasury = yes
-							}
-							move_budget_treasury = { treasury = war_chest_treasury from = budget_war_chest to = budget_short_term }
-						}
 				}
 				else_if = { # Cautious AI's keep a half of their war chest as a buffer
 					limit = {
@@ -293,21 +282,9 @@ trigger_if = {
 							free_building_slots > 0
 						}
 						ai_has_cautious_personality = yes
-trigger_if = {
-								limit = { has_treasury = yes }
-								war_chest_treasury >= halved_ai_war_chest_treasury_maximum
-							}
-							trigger_else = {
 						war_chest_gold >= halved_ai_war_chest_gold_maximum
-}
 					}
 					move_budget_gold = { gold = excess_over_halved_ai_war_chest_gold from = budget_war_chest to = budget_short_term }
-if = {
-							limit = {
-								has_treasury = yes
-							}
-							move_budget_treasury = { treasury = excess_over_halved_ai_war_chest_treasury from = budget_war_chest to = budget_short_term }
-						}
 				}
 				
 				# Early Game - Building up Secondary Counties
@@ -316,34 +293,16 @@ if = {
 				# The else_if is intended, it's a continuation of the above logic
 				else_if = { # Economical boom AI's just go for it, hard
 					limit = {
-						ai_has_builder_or_pious_builder_personality = yes
+						ai_has_economical_boom_personality = yes
 					}
 					move_budget_gold = { gold = war_chest_gold from = budget_war_chest to = budget_short_term }
-if = {
-							limit = {
-								has_treasury = yes
-							}
-							move_budget_treasury = { treasury = war_chest_treasury from = budget_war_chest to = budget_short_term }
-						}
 				}
 				else_if = { # Cautious AI's will want a minimum war chest in absolute terms, based on tier
 					limit = {
-trigger_if = {
-								limit = { has_treasury = yes }
-								war_chest_treasury > cautious_ai_minimum_war_chest_treasury
-							}
-							trigger_else = {
 						war_chest_gold > cautious_ai_minimum_war_chest_gold
-}
 						ai_has_cautious_personality = yes
 					}
 					move_budget_gold = { gold = excess_over_cautious_ai_minimum_war_chest_gold from = budget_war_chest to = budget_short_term }
-if = {
-							limit = {
-								has_treasury = yes
-							}
-							move_budget_treasury = { treasury = excess_over_cautious_ai_minimum_war_chest_treasury from = budget_war_chest to = budget_short_term }
-						}
 				}
 				# Warlike AI's have a few conditions
 				# If they have a full war chest and have been at peace for 3 years, they'll stuff half their war chest into short term
@@ -352,22 +311,10 @@ if = {
 				else_if = {
 					limit = {
 						ai_has_warlike_personality = yes
-trigger_if = {
-								limit = { has_treasury = yes }
-								war_chest_treasury >= war_chest_treasury_maximum
-							}
-							trigger_else = {
 						war_chest_gold >= war_chest_gold_maximum
-}
 						days_of_continuous_peace >= 1825 # 5 years
 					}
 					move_budget_gold = { gold = excess_over_a_quarter_ai_war_chest_gold from = budget_war_chest to = budget_short_term }
-if = {
-							limit = {
-								has_treasury = yes
-							}
-							move_budget_treasury = { treasury = excess_over_a_quarter_ai_war_chest_gold from = budget_war_chest to = budget_short_term }
-						}
 				}
 				# If no personality archetype is present, AI's with the ai_boom flag, appropriate traits, or decent boldness will boom
 				else_if = {
@@ -382,15 +329,8 @@ if = {
 					if = { # If you have enough war chest gold and short term gold to build a holding, and doing so would be smart, do it!
 						limit = {
 							domain_size < domain_limit
-trigger_if = {
-									limit = { has_treasury = yes }
-									treasury >= main_building_tier_1_cost
-									long_term_treasury < main_building_tier_1_cost
-								}
-								trigger_else = {
 							gold >= main_building_tier_1_cost
 							long_term_gold < main_building_tier_1_cost
-}
 							NOT = {
 								government_has_flag = government_is_tribal
 							}
@@ -399,7 +339,7 @@ trigger_if = {
 								has_innovation = innovation_city_planning
 							}
 							any_held_title = {
-title_								tier = county
+								tier = tier_county
 								any_county_province = {
 									has_holding = no
 									barony_cannot_construct_holding = no
@@ -408,22 +348,9 @@ title_								tier = county
 						}
 						move_budget_gold = { gold = main_building_tier_1_cost from = budget_war_chest to = budget_long_term }
 						move_budget_gold = { gold = main_building_tier_1_cost from = budget_short_term to = budget_long_term }
-if = {
-								limit = {
-									has_treasury = yes
-								}
-								move_budget_treasury = { treasury = main_building_tier_1_cost from = budget_war_chest to = budget_long_term }
-								move_budget_treasury = { treasury = main_building_tier_1_cost from = budget_short_term to = budget_long_term }
-							}
 					}
 					else = {
 						move_budget_gold = { gold = war_chest_gold from = budget_war_chest to = budget_short_term }
-if = {
-								limit = {
-									has_treasury = yes
-								}
-								move_budget_treasury = { treasury = war_chest_treasury from = budget_war_chest to = budget_short_term }
-							}
 					}
 				}
 			}
@@ -433,20 +360,13 @@ if = {
 			# The else_if is intended, it's a continuation of the above logic
 			else_if = { # Economical boom AI's will empty their entire treasury to boom
 				limit = {
-					ai_has_builder_or_pious_builder_personality = yes
+					ai_has_economical_boom_personality = yes
 				}
 				if = { # If you have enough war chest gold and short term gold to build a holding, and doing so would be smart, do it!
 					limit = {
 						domain_size < domain_limit
-trigger_if = {
-								limit = { has_treasury = yes }
-								treasury >= main_building_tier_1_cost
-								long_term_treasury < main_building_tier_1_cost
-							}
-							trigger_else = {
 						gold >= main_building_tier_1_cost
 						long_term_gold < main_building_tier_1_cost
-}
 						NOT = {
 							government_has_flag = government_is_tribal
 						}
@@ -455,7 +375,7 @@ trigger_if = {
 							has_innovation = innovation_city_planning
 						}
 						any_held_title = {
-title_							tier = county
+							tier = tier_county
 							any_county_province = {
 								has_holding = no
 								barony_cannot_construct_holding = no
@@ -464,33 +384,14 @@ title_							tier = county
 					}
 					move_budget_gold = { gold = main_building_tier_1_cost from = budget_war_chest to = budget_long_term }
 					move_budget_gold = { gold = main_building_tier_1_cost from = budget_short_term to = budget_long_term }
-if = {
-							limit = {
-								has_treasury = yes
-							}
-							move_budget_treasury = { treasury = main_building_tier_1_cost from = budget_war_chest to = budget_long_term }
-							move_budget_treasury = { treasury = main_building_tier_1_cost from = budget_short_term to = budget_long_term }
-						}
 				}
 				else = {
 					move_budget_gold = { gold = war_chest_gold from = budget_war_chest to = budget_short_term }
-if = {
-							limit = {
-								has_treasury = yes
-							}
-							move_budget_treasury = { treasury = war_chest_treasury from = budget_war_chest to = budget_short_term }
-						}
 				}
 			}
 			else_if = { # Cautious AI's will only boom if they feel really, really safe
 				limit = {
-trigger_if = {
-							limit = { has_treasury = yes }
-							war_chest_treasury > cautious_ai_minimum_war_chest_treasury
-						}
-						trigger_else = {
 					war_chest_gold > cautious_ai_minimum_war_chest_gold
-}
 					ai_has_cautious_personality = yes
 					current_military_strength >= max_military_strength
 					days_of_continuous_peace >= 1825 # 5 years
@@ -502,23 +403,11 @@ trigger_if = {
 					}
 				}
 				move_budget_gold = { gold = excess_over_cautious_ai_minimum_war_chest_gold from = budget_war_chest to = budget_short_term }
-if = {
-						limit = {
-							has_treasury = yes
-						}
-						move_budget_treasury = { treasury = excess_over_cautious_ai_minimum_war_chest_treasury from = budget_war_chest to = budget_short_term }
-					}
 			}
 			else_if = { # Warlike AI's will invest half their war chest if it's full, and nothing is going on
 				limit = {
 					ai_has_warlike_personality = yes
-trigger_if = {
-							limit = { has_treasury = yes }
-							war_chest_treasury >= war_chest_treasury_maximum
-						}
-						trigger_else = {
 					war_chest_gold >= war_chest_gold_maximum
-}
 					NOT = {
 						government_has_flag = government_is_nomadic
 					}
@@ -528,14 +417,8 @@ trigger_if = {
 					days_of_continuous_peace >= 2555 # 7 years
 				}
 				move_budget_gold = { gold = halved_ai_war_chest_gold from = budget_war_chest to = budget_short_term }
-			if = {
-						limit = {
-							has_treasury = yes
-						}
-						move_budget_treasury = { treasury = halved_ai_war_chest_treasury from = budget_war_chest to = budget_short_term }
-					}
-				}
-				#else_if = { # Special logic for warlike AI's during the Iranian Intermezzo, they need to be more aggressive than usual
+			}
+			# else_if = { # Special logic for warlike AI's during the Iranian Intermezzo, they need to be more aggressive than usual
 			# 	limit = {
 			# 		has_trait = fp3_struggle_detractor
 			# 		ai_has_warlike_personality = yes
@@ -548,23 +431,10 @@ trigger_if = {
 			else_if = { # Warlike AI's will invest their long term gold into their war chest if it's not full
 				limit = {
 					ai_has_warlike_personality = yes
-						trigger_if = {
-							limit = { has_treasury = yes }
-							war_chest_treasury < war_chest_treasury_maximum
-							long_term_treasury >= 1
-						}
-						trigger_else = {
 					war_chest_gold < war_chest_gold_maximum
 					long_term_gold >= 1
-						}
 				}
 				move_budget_gold = { gold = long_term_gold from = budget_long_term to = budget_war_chest }
-					if = {
-						limit = {
-							has_treasury = yes
-						}
-						move_budget_treasury = { treasury = long_term_treasury from = budget_long_term to = budget_war_chest }
-					}
 			}
 			
 			# For AI's with no particular personality, warlike, booming, or cautious, we have them boom through a flag system
@@ -577,15 +447,8 @@ trigger_if = {
 				if = { # If you have enough war chest gold and short term gold to build a holding, and doing so would be smart, do it!
 					limit = {
 						domain_size < domain_limit
-							trigger_if = {
-								limit = { has_treasury = yes }
-								treasury >= main_building_tier_1_cost
-								long_term_treasury < main_building_tier_1_cost
-							}
-							trigger_else = {
 						gold >= main_building_tier_1_cost
 						long_term_gold < main_building_tier_1_cost
-}
 						NOT = {
 							government_has_flag = government_is_tribal
 						}
@@ -594,7 +457,7 @@ trigger_if = {
 							has_innovation = innovation_city_planning
 						}
 						any_held_title = {
-title_							tier = county
+							tier = tier_county
 							any_county_province = {
 								has_holding = no
 								barony_cannot_construct_holding = no
@@ -603,42 +466,17 @@ title_							tier = county
 					}
 					move_budget_gold = { gold = main_building_tier_1_cost from = budget_war_chest to = budget_long_term }
 					move_budget_gold = { gold = main_building_tier_1_cost from = budget_short_term to = budget_long_term }
-if = {
-							limit = {
-								has_treasury = yes
-							}
-							move_budget_treasury = { treasury = main_building_tier_1_cost from = budget_war_chest to = budget_long_term }
-							move_budget_treasury = { treasury = main_building_tier_1_cost from = budget_short_term to = budget_long_term }
-						}
 				}
 				else = {
 					move_budget_gold = { gold = war_chest_gold from = budget_war_chest to = budget_short_term }
-if = {
-							limit = {
-								has_treasury = yes
-							}
-							move_budget_gold = { gold = war_chest_treasury from = budget_war_chest to = budget_short_term }
-						}
 				}
 			}
 			else_if = {
 				limit = {
 					has_character_flag = ai_boom
-trigger_if = {
-							limit = { has_treasury = yes }
-							war_chest_treasury >= halved_ai_war_chest_treasury_maximum
-						}
-						trigger_else = {
 					war_chest_gold >= halved_ai_war_chest_gold_maximum
-}
 				}
 				move_budget_gold = { gold = excess_over_halved_ai_war_chest_gold from = budget_war_chest to = budget_short_term }
-if = {
-						limit = {
-							has_treasury = yes
-						}
-						move_budget_treasury = { treasury = excess_over_halved_ai_war_chest_treasury from = budget_war_chest to = budget_short_term }
-					}
 			}
 			
 			if = { # Some special logic to catch the rare instances where a non-Tribe ends up with a tribal main holding
@@ -648,31 +486,11 @@ if = {
 					}
 					capital_province = {
 						has_holding_type = tribal_holding
-					save_temporary_scope_as = target
-						}
-						save_temporary_scope_as = actor
-						trigger_if = {
-							limit = { has_treasury = yes }
-							long_term_treasury < feudalize_holding_interaction_cost
-						}
-						trigger_else = {
-					long_term_gold < feudalize_holding_interaction_cost
-}
 					}
-					save_scope_as = actor
-					capital_province = {
-						save_scope_as = target
+					long_term_gold < feudalize_holding_interaction_cost
 				}
 				move_budget_gold = { gold = feudalize_holding_interaction_cost from = budget_war_chest to = budget_long_term }
 				move_budget_gold = { gold = feudalize_holding_interaction_cost from = budget_short_term to = budget_long_term }
-if = {
-						limit = {
-							has_treasury = yes
-						}
-						move_budget_treasury = { treasury = feudalize_holding_interaction_cost from = budget_war_chest to = budget_long_term }
-						move_budget_treasury = { treasury = feudalize_holding_interaction_cost from = budget_short_term to = budget_long_term }
-					}
-				}
 			}
 		}
 	}

@@ -1,0 +1,35 @@
+﻿on_game_start = {
+	on_actions = {
+		on_game_start_hr_setup
+		
+	}
+}
+
+
+on_game_start_hr_setup = {
+	effect = {
+		every_independent_ruler = {
+			limit = {
+				government_has_flag = government_is_high_republic
+				NOT = {
+					any_owned_story = {
+						story_type = high_republic_manager
+					}
+				}
+			}
+			create_story = high_republic_manager
+		}
+	}
+}
+
+
+ate_high_republic_populist_election_type = {
+	trigger = {
+		historical_succession_access_populism_succession_law_trigger = yes
+	}
+	effect = {
+		primary_title = {
+			add_title_law = populism_elective_succession_law
+		}
+	}
+}

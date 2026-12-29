@@ -1,21 +1,21 @@
-﻿##### e_south_australia #####
+##### e_south_australia #####
 	#k_adelaide_plains
 		##d_adelaide
 			###c_gawler
 
 			916 = {		# b_gawler
 				culture = rosaditsch
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = castle_holding
 			}
 			917 = {		# b_williamstown
 				culture = rosaditsch
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			918 = {		# b_virginia
 				culture = rosaditsch
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 
@@ -23,22 +23,22 @@
 
 			887 = {		# b_north_adelaide
 				culture = adelaidean
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = castle_holding
 			}
 			899 = {		# b_pewsey_vale
 				culture = adelaidean
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			915 = {		# b_salisbury
 				culture = adelaidean
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			1640 = {		# b_adelaide_coast
 				culture = adelaidean
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = city_holding
 				1880.1.1 = {
 					special_building = fort_glanville
@@ -49,7 +49,7 @@
 
 			888 = {		# b_south_adelaide
 				culture = adelaidean
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = castle_holding
 				# 1836.12.28 = {
 				# 	duchy_capital_building = adelaide_cbd_01
@@ -60,27 +60,27 @@
 			}
 			889 = {		# b_port_noarlunga
 				culture = adelaidean
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = city_holding
 			}
 			890 = {		# b_mclaren_vale
 				culture = adelaidean
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			892 = {		# b_prospect_hill
 				culture = adelaidean
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			894 = {		# b_woodside
 				culture = adelaidean
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			1643 = {		# b_woodville
 				culture = adelaidean
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = city_holding
 			}
 
@@ -89,12 +89,12 @@
 
 			886 = {		# b_normanville
 				culture = malleer
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = castle_holding
 			}
 			891 = {		# b_myponga
 				culture = malleer
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 
@@ -102,17 +102,17 @@
 
 			882 = {		# b_victor_harbour
 				culture = malleer
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = castle_holding
 			}
 			884 = {		# b_deep_creek
 				culture = malleer
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			885 = {		# b_cape_jervis
 				culture = malleer
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 
@@ -121,22 +121,22 @@
 
 			938 = {		# b_auburn
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = castle_holding
 			}
 			943 = {		# b_balaklava
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			947 = {		# b_clare
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			948 = {		# b_kybunga
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 
@@ -144,17 +144,17 @@
 
 			935 = {		# b_light_river
 				culture = rosaditsch
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			936 = {		# b_kapunda
 				culture = rosaditsch
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			937 = {		# b_riverton
 				culture = rosaditsch
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = castle_holding
 			}
 
@@ -162,22 +162,22 @@
 
 			940 = {		# b_pinery
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			942 = {		# b_mallala
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = castle_holding
 			}
 			1641 = {		# b_two_wells
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			1642 = {		# b_dublin
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 
@@ -185,27 +185,27 @@
 
 			939 = {		# b_port_wakefield
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = castle_holding
 			}
 			941 = {		# b_inkerman
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			944 = {		# b_snowtown
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			946 = {		# b_diamond_lake
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			963 = {		# b_borlace
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 
@@ -215,27 +215,27 @@
 
 			900 = {		# b_penneshaw
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = none
 			}
 			901 = {		# b_cape_gantheaume
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = none
 			}
 			902 = {		# b_american_river
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = none
 			}
 			903 = {		# b_kingscote
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = castle_holding
 			}
 			913 = {		# b_seal_bay
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = none
 			}
 
@@ -243,27 +243,27 @@
 
 			905 = {		# b_castle_hill
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = tribal_holding
 			}
 			906 = {		# b_ravine_des_casoars
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = none
 			}
 			907 = {		# b_flinders_chase
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = none
 			}
 			908 = {		# b_west_end
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = none
 			}
 			909 = {		# b_cape_bouguer
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = none
 			}
 
@@ -271,27 +271,27 @@
 
 			904 = {		# b_middle_kangaroo
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = none
 			}
 			910 = {		# b_playford
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = none
 			}
 			911 = {		# b_south_coast
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = none
 			}
 			912 = {		# b_vivonne_bay
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = tribal_holding
 			}
 			914 = {		# b_parndana
 				culture = kangaroo_islander
-				rite = fleet_blessed
+				religion = fleet_blessed
 				holding = none
 			}
 
@@ -301,17 +301,17 @@
 
 			968 = {		# b_kellys_hill
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			969 = {		# b_kalkabury
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			972 = {		# b_clinton
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = castle_holding
 			}
 
@@ -319,27 +319,27 @@
 
 			960 = {		# b_kadina
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = castle_holding
 			}
 			961 = {		# b_moonta
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			962 = {		# b_bute
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			966 = {		# b_alford
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			967 = {		# b_thomas_plain
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 
@@ -347,17 +347,17 @@
 
 			954 = {		# b_merriton
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			964 = {		# b_port_broughton
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			965 = {		# b_youngs
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = castle_holding
 			}
 
@@ -366,27 +366,27 @@
 
 			2614 = {		# b_burra
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = castle_holding
 			}
 			2615 = {		# b_hallett
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			2616 = {		# b_whyte_yarcowie
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			2617 = {		# b_baldina
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			2618 = {		# b_collinsville
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = tribal_holding
 			}
 
@@ -394,22 +394,22 @@
 
 			945 = {		# b_redhill
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			949 = {		# b_brinkworth
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			950 = {		# b_yacka
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			952 = {		# b_crystal_brook
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = castle_holding
 			}
 
@@ -417,17 +417,17 @@
 
 			955 = {		# b_port_pirie
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = castle_holding
 			}
 			959 = {		# b_laura
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = tribal_holding
 			}
 			993 = {		# b_port_germein
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 
@@ -435,22 +435,22 @@
 
 			951 = {		# b_spalding
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = castle_holding
 			}
 			953 = {		# b_georgetown
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = tribal_holding
 			}
 			957 = {		# b_jamestown
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			958 = {		# b_gladstone
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 
@@ -459,22 +459,22 @@
 
 			970 = {		# b_maitland
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = castle_holding
 			}
 			973 = {		# b_ardrossan
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			980 = {		# b_blackpine_point
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			982 = {		# b_rob_davies
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 
@@ -482,27 +482,27 @@
 
 			984 = {		# b_leven_beach
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			985 = {		# b_foul_bay
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			986 = {		# b_spencer_point
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = tribal_holding
 			}
 			987 = {		# b_warrenben
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			988 = {		# b_thidna_park
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 
@@ -510,17 +510,17 @@
 
 			976 = {		# b_port_vincent
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			977 = {		# b_stansbury
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			979 = {		# b_minlaton
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = tribal_holding
 			}
 
@@ -528,17 +528,17 @@
 
 			971 = {		# b_balgowan
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			974 = {		# b_port_victoria
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = castle_holding
 			}
 			981 = {		# b_port_rickaby
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 
@@ -546,22 +546,22 @@
 
 			975 = {		# b_yorketown
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			978 = {		# b_hardwicke_bay
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 			983 = {		# b_warooka
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = tribal_holding
 			}
 			1639 = {		# b_port_moorowie
 				culture = kernow
-				rite = kernewek
+				religion = kernewek
 				holding = none
 			}
 
@@ -571,22 +571,22 @@
 
 			3460 = {		# b_morchard
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3461 = {		# b_hammond
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3464 = {		# b_yanyarrie
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3465 = {		# b_carrieton
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = tribal_holding
 			}
 
@@ -594,17 +594,17 @@
 
 			3320 = {		# b_booleroo_centre
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3321 = {		# b_tarcowie
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3459 = {		# b_melrose
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = tribal_holding
 			}
 
@@ -612,22 +612,22 @@
 
 			3237 = {		# b_orroroo
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = tribal_holding
 			}
 			3487 = {		# b_eurelia
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3488 = {		# b_johnburgh
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3490 = {		# b_dawson
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 
@@ -635,17 +635,17 @@
 
 			3238 = {		# b_peterborough
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = tribal_holding
 			}
 			3239 = {		# b_nackara
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 			3240 = {		# b_terowie
 				culture = croweater
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = none
 			}
 
@@ -654,17 +654,17 @@
 
 			3466 = {		# b_hawker
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = tribal_holding
 			}
 			3468 = {		# b_arkaba
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3484 = {		# b_worumba
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 
@@ -672,17 +672,17 @@
 
 			3467 = {		# b_kanyaka
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = tribal_holding
 			}
 			3470 = {		# b_barndioota
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3486 = {		# b_cradock
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 
@@ -690,22 +690,22 @@
 
 			3456 = {		# b_quorn
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = tribal_holding
 			}
 			3457 = {		# b_bruce
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3462 = {		# b_buckaringa
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3463 = {		# b_stephenson
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 
@@ -713,17 +713,17 @@
 
 			3485 = {		# b_holowiliena
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3489 = {		# b_belton
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3493 = {		# b_witchitie
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = tribal_holding
 			}
 
@@ -732,27 +732,27 @@
 
 			3314 = {		# b_point_lowly
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3315 = {		# b_port_augusta
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = castle_holding
 			}
 			3316 = {		# b_port_augusta_west
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = castle_holding
 			}
 			3451 = {		# b_tent_hill
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3454 = {		# b_wami_kata
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 
@@ -760,17 +760,17 @@
 
 			3319 = {		# b_mount_remarkable
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3322 = {		# b_willowie
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3458 = {		# b_wilmington
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = castle_holding
 			}
 
@@ -778,22 +778,22 @@
 
 			3453 = {		# b_yadlamalka
 				culture = eyrese
-				rite = lapidarian
+				religion = lapidarian
 				holding = castle_holding
 			}
 			3455 = {		# b_wilkatana
 				culture = eyrese
-				rite = lapidarian
+				religion = lapidarian
 				holding = none
 			}
 			3471 = {		# b_wallerberdina
 				culture = eyrese
-				rite = lapidarian
+				religion = lapidarian
 				holding = none
 			}
 			3473 = {		# b_kallioota
 				culture = eyrese
-				rite = lapidarian
+				religion = lapidarian
 				holding = none
 			}
 
@@ -802,27 +802,27 @@
 
 			3480 = {		# b_green_wells
 				culture = yura
-				rite = yura_muda
+				religion = yura_muda
 				holding = none
 			}
 			3481 = {		# b_blinman
 				culture = yura
-				rite = yura_muda
+				religion = yura_muda
 				holding = tribal_holding
 			}
 			3482 = {		# b_ikara
 				culture = yura
-				rite = yura_muda
+				religion = yura_muda
 				holding = none
 			}
 			3499 = {		# b_martins_well
 				culture = yura
-				rite = yura_muda
+				religion = yura_muda
 				holding = none
 			}
 			3500 = {		# b_fifteen_mile
 				culture = yura
-				rite = yura_muda
+				religion = yura_muda
 				holding = none
 			}
 
@@ -830,22 +830,22 @@
 
 			3469 = {		# b_flinderskette
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = tribal_holding
 			}
 			3472 = {		# b_cotabena
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3474 = {		# b_moralana
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3475 = {		# b_edeowie
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 
@@ -853,22 +853,22 @@
 
 			3476 = {		# b_brachina
 				culture = yura
-				rite = yura_muda
+				religion = yura_muda
 				holding = none
 			}
 			3477 = {		# b_motpena
 				culture = yura
-				rite = yura_muda
+				religion = yura_muda
 				holding = none
 			}
 			3478 = {		# b_moolooloo
 				culture = yura
-				rite = yura_muda
+				religion = yura_muda
 				holding = none
 			}
 			3479 = {		# b_nilpena
 				culture = yura
-				rite = yura_muda
+				religion = yura_muda
 				holding = tribal_holding
 			}
 
@@ -876,17 +876,17 @@
 
 			3483 = {		# b_prelinna
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = tribal_holding
 			}
 			3497 = {		# b_willippa
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3498 = {		# b_upalinna
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 
@@ -895,22 +895,22 @@
 
 			3310 = {		# b_barna
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3434 = {		# b_lake_gilles
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3435 = {		# b_gilles_downs
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = tribal_holding
 			}
 			3436 = {		# b_uno
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 
@@ -918,17 +918,17 @@
 
 			3449 = {		# b_yudnapinna
 				culture = eyrese
-				rite = lapidarian
+				religion = lapidarian
 				holding = none
 			}
 			3450 = {		# b_wartaka
 				culture = eyrese
-				rite = lapidarian
+				religion = lapidarian
 				holding = tribal_holding
 			}
 			3452 = {		# b_kootaberra
 				culture = eyrese
-				rite = lapidarian
+				religion = lapidarian
 				holding = none
 			}
 
@@ -936,27 +936,27 @@
 
 			3311 = {		# b_secret_rocks
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3312 = {		# b_murninnie
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3313 = {		# b_whyalla
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = castle_holding
 			}
 			3317 = {		# b_lincoln_gap
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 			3318 = {		# b_iron_baron
 				culture = croweater
-				rite = josephite
+				religion = josephite
 				holding = none
 			}
 

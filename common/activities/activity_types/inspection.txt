@@ -8,20 +8,29 @@
 		highest_held_title_tier >= tier_county
 		is_adult = yes
 		government_has_flag = government_is_settled
-				OR = {
-			has_perk = local_inspection_perk
-			government_has_mechanic = administrative
-			rite = { rite_has_parameter = inspections_unlocked_and_costs_piety }
+		#Every other activity must be blocked until an uncrowned AI crowns themselves
+		trigger_if = {
+			limit = {
+				is_ai = yes
+			}
+			NOT = {
+				has_realm_law = uncrowned
+			}
 		}
-is_landed = yes
+		OR = {
+			has_perk = local_inspection_perk
+			government_allows = administrative
+			faith = { has_doctrine_parameter = inspections_unlocked_and_costs_piety }
+		}
 		trigger_if = { # Small AI's pace themselves more
 			limit = {
 				is_ai = yes
 			}
 			sub_realm_size > 1
 		}
-		ai_activity_war_check = yes
-		ai_activity_coronation_check = yes
+		trigger_else = {
+			sub_realm_size >= 1
+		}
 	}
 
 	can_always_plan = no
@@ -40,40 +49,50 @@ is_landed = yes
 			}
 			has_perk = local_inspection_perk
 		}
-		trigger_else = {
-			# TGP/EP3 
-			trigger_if = { #I have both TGP/EP3 and BP3
+		trigger_else_if = { #I have both TGP/EP3 and BP3
 			limit = {
-								has_bp3_dlc_trigger = yes
+				OR = {
+					has_ep3_dlc_trigger = yes
+					has_tgp_dlc_trigger = yes
+				}
+				has_bp3_dlc_trigger = yes
 			}
 			custom_tooltip = {
 				text = neither_local_inspection_perk_nor_merit
 				OR = {
 					has_perk = local_inspection_perk
-					government_has_mechanic = administrative
-					rite = { rite_has_parameter = inspections_unlocked_and_costs_piety }
+					government_allows = administrative
+					faith = { has_doctrine_parameter = inspections_unlocked_and_costs_piety }
 				}
 			}
 		}
-		trigger_else = { #I have only TGP/EP3 - I am required to have a bureaucratic government form (i.e. admin based).
-			custom_tooltip = {
-text = neither_local_inspection_perk_nor_merit
+		trigger_else_if = { #I have only TGP/EP3 - I am required to have a bureaucratic government form (i.e. admin based).
+			limit = {
 				OR = {
-						government_has_mechanic = administrative
-						rite = { rite_has_parameter = inspections_unlocked_and_costs_piety }
+					has_ep3_dlc_trigger = yes
+					has_tgp_dlc_trigger = yes
 				}
-							}
-						}
+				has_bp3_dlc_trigger = no
+			}
+			OR = {
+				government_allows = administrative
+				faith = { has_doctrine_parameter = inspections_unlocked_and_costs_piety }
+			}
 		}
-		
+		trigger_else = {
+			always = no
+		}
 		is_available = yes
 		is_landed = yes
-			}
+		age >= 16
+	}
 
 	is_valid = {
 		scope:host = {
-			is_physically_able = yes
-					}
+			is_alive = yes
+			is_imprisoned = no
+			is_incapable = no
+		}
 	}
 
 	is_location_valid = {
@@ -160,14 +179,10 @@ text = neither_local_inspection_perk_nor_merit
 		invalidation_imprisoned_effect = yes
 		invalidation_incapable_effect = yes
 		invalidation_unlanded_effect = yes
-invalidation_host_isolated_effect = yes
 	}
 
 	on_complete = {
-if = {
-			limit = { this = scope:host }
-			pam_vows_of_poverty_host_completion_piety_effect = yes
-		}
+
 	}
 
 	on_enter_active_state = {
@@ -262,7 +277,7 @@ if = {
 				limit = {
 					has_treasury = no
 					NOR = {
-						rite = { rite_has_parameter = inspections_unlocked_and_costs_piety }
+						faith = { has_doctrine_parameter = inspections_unlocked_and_costs_piety }
 						has_character_flag = free_inspection
 					}
 				}
@@ -278,7 +293,7 @@ if = {
 				limit = {
 					has_treasury = yes
 					NOR = {
-						rite = { rite_has_parameter = inspections_unlocked_and_costs_piety }
+						faith = { has_doctrine_parameter = inspections_unlocked_and_costs_piety }
 						has_character_flag = free_inspection
 					}
 				}
@@ -292,7 +307,7 @@ if = {
 			value = 0
 			if = {
 				limit = {
-					rite = { rite_has_parameter = inspections_unlocked_and_costs_piety }
+					faith = { has_doctrine_parameter = inspections_unlocked_and_costs_piety }
 					NOT = { has_character_flag = free_inspection }
 				}
 				add = {
@@ -310,7 +325,7 @@ if = {
 				limit = {
 					has_treasury = no
 					NOR = {
-						rite = { rite_has_parameter = inspections_unlocked_and_costs_piety }
+						faith = { has_doctrine_parameter = inspections_unlocked_and_costs_piety }
 						has_character_flag = free_inspection
 					}
 				}
@@ -330,7 +345,7 @@ if = {
 				limit = {
 					has_treasury = yes
 					NOR = {
-						rite = { rite_has_parameter = inspections_unlocked_and_costs_piety }
+						faith = { has_doctrine_parameter = inspections_unlocked_and_costs_piety }
 						has_character_flag = free_inspection
 					}
 				}
@@ -348,7 +363,7 @@ if = {
 			value = 0
 			if = {
 				limit = {
-					rite = { rite_has_parameter = inspections_unlocked_and_costs_piety }
+					faith = { has_doctrine_parameter = inspections_unlocked_and_costs_piety }
 					NOT = { has_character_flag = free_inspection }
 				}
 				add = {
@@ -412,9 +427,6 @@ if = {
 				default = yes
 			}
 			inspection_small_fund = {
-is_valid = {
-					pam_vows_of_poverty_premium_activity_option_valid_trigger = yes
-				}
 				cost = {
 					gold = {
 						value = 0
@@ -425,7 +437,6 @@ is_valid = {
 							if = {
 								limit = {
 									NOT = { has_character_flag = free_inspection }
-									NOT = { rite = { rite_has_parameter = inspections_unlocked_and_costs_piety } }
 								}
 								add = {
 									value = 20
@@ -458,7 +469,6 @@ is_valid = {
 							if = {
 								limit = {
 									NOT = { has_character_flag = free_inspection }
-									NOT = { rite = { rite_has_parameter = inspections_unlocked_and_costs_piety } }
 								}
 								add = {
 									value = 20
@@ -479,43 +489,12 @@ is_valid = {
 									}
 									desc = inspection_small_fund
 								}
-							}
-						}
-					}
-					piety = {
-						value = 0
-						if = {
-							limit = {
-								rite = { rite_has_parameter = inspections_unlocked_and_costs_piety }
-								NOT = { has_character_flag = free_inspection }
-							}
-							add = {
-								value = 20
-								multiply = {
-									value = root.highest_held_title_tier
-									subtract = 1
-									divide = 2
-									min = 1
-								}
-								multiply = {
-									value = current_year
-									subtract = 2700
-									divide = 2
-									min = 100
-									max = 300
-									divide = 100
-									ceiling = yes
-								}
-								desc = inspection_small_fund
 							}
 						}
 					}
 				}
 			}
 			inspection_large_fund = {
-				is_valid = {
-					pam_vows_of_poverty_premium_activity_option_valid_trigger = yes
-				}
 				cost = {
 					gold = {
 						value = 0
@@ -526,7 +505,6 @@ is_valid = {
 							if = {
 								limit = {
 									NOT = { has_character_flag = free_inspection }
-									NOT = { rite = { rite_has_parameter = inspections_unlocked_and_costs_piety } }
 								}
 								add = {
 									value = 40
@@ -559,7 +537,6 @@ is_valid = {
 							if = {
 								limit = {
 									NOT = { has_character_flag = free_inspection }
-									NOT = { rite = { rite_has_parameter = inspections_unlocked_and_costs_piety } }
 								}
 								add = {
 									value = 40
@@ -580,34 +557,6 @@ is_valid = {
 									}
 									desc = inspection_large_fund
 								}
-							}
-						}
-					}
-					piety = {
-						value = 0
-						if = {
-							limit = {
-								rite = { rite_has_parameter = inspections_unlocked_and_costs_piety }
-								NOT = { has_character_flag = free_inspection }
-							}
-							add = {
-								value = 40
-								multiply = {
-									value = root.highest_held_title_tier
-									subtract = 1
-									divide = 2
-									min = 1
-								}
-								multiply = {
-									value = current_year
-									subtract = 2700
-									divide = 2
-									min = 100
-									max = 300
-									divide = 100
-									ceiling = yes
-								}
-								desc = inspection_large_fund
 							}
 						}
 					}
@@ -666,8 +615,6 @@ is_valid = {
 			}
 			add = -75
 		}
-
-		add = activity_general_ai_will_do_value
 	}
 
 	ai_check_interval = 60
@@ -730,8 +677,6 @@ is_valid = {
 	###################
 	# GRAPHICS
 	###################
-
-	header_background = "gfx/interface/illustrations/activity_header_backgrounds/activity_survey.dds"
 
 	# Travel
 	background = { # Bridge
@@ -1012,7 +957,7 @@ is_valid = {
 						activity_location.culture ?= { has_graphical_steppe_culture_group_trigger = yes }
 					}
 					AND = {
-						activity_host = { is_landless_adventurer = yes }
+						is_landless_adventurer = yes
 						activity_location.culture ?= { has_graphical_steppe_culture_group_trigger = yes }
 					}
 				}
@@ -1068,7 +1013,7 @@ is_valid = {
 				activity_location = {
 					OR = {
 						culture ?= { has_graphical_mena_culture_group_trigger = yes }
-						culture ?= { has_building_gfx = iranian_building_gfx }
+						#culture ?= { has_building_gfx = iranian_building_gfx }
 						steppe_building_gfx_use_mena_trigger = yes 
 					}
 				}

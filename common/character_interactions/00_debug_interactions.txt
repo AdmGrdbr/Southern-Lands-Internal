@@ -184,29 +184,6 @@ debug_give_animal_interaction = {
 	auto_accept = yes
 }
 
-debug_debug_test_story_interaction = {
-	category = interaction_debug_main
-	use_diplomatic_range = no
-	ignores_pending_interaction_block = yes
-	common_interaction = no
-	icon = icon_contract_modification_single
-	is_shown = {
-		debug_only = yes
-		scope:recipient = {
-			NOT = {
-				any_owned_story = { story_type = debug_test_story }
-			}	
-		}
-	}
-
-	on_auto_accept = {
-		scope:recipient = {
-			trigger_event = debug_story_test_event.0001
-		}
-	}
-	auto_accept = yes
-}
-
 #Change tournament score
 change_tournament_score = {
 	category = interaction_debug_main
@@ -1222,59 +1199,6 @@ learn_language_debug_interaction = {
 	auto_accept = yes
 }
 
-debug_learn_all_tenets_interaction = {
-	category = interaction_debug_main
-	desc = debug_learn_all_tenets_interaction_desc
-	use_diplomatic_range = no
-	ignores_pending_interaction_block = yes
-	icon = religious
-
-	interface_priority = -1
-
-	is_shown = {
-		debug_only = yes
-		scope:recipient = scope:actor
-		scope:actor = { is_playable_character = yes }
-	}
-
-	on_accept = {
-		custom_tooltip = debug_learn_all_tenets_interaction_tt
-		hidden_effect = {
-			scope:actor = { save_temporary_scope_as = debug_tenet_learner }
-			scope:debug_tenet_learner = {
-				every_character_tenet = {
-					save_temporary_scope_as = debug_known_tenet
-					scope:debug_tenet_learner = {
-						if = {
-							limit = {
-								NOT = { knows_tenet = scope:debug_known_tenet }
-							}
-							add_known_tenet = scope:debug_known_tenet
-						}
-						if = {
-							limit = {
-								faith.main_rite = {
-									has_tenet_status = {
-										tenet = scope:debug_known_tenet
-										status = unknown
-									}
-								}
-							}
-							faith = {
-								set_tenet_status = {
-									tenet = scope:debug_known_tenet
-									status = known
-								}
-							}
-						}
-					}
-				}
-			}
-		}
-	}
-	auto_accept = yes
-}
-
 #Start a duel or board game against another character
 start_bout_interaction = {
 	category = interaction_debug_main
@@ -1382,14 +1306,6 @@ add_artifact_interaction = {
 	send_option = {
 		flag = trinket
 		localization = add_artifact_interaction_trinket
-	}
-send_option = {
-		flag = badge
-		localization = add_artifact_interaction_badge
-	}
-	send_option = {
-		flag = brooch
-		localization = add_artifact_interaction_brooch
 	}
 	send_option = {
 		flag = crown
@@ -1576,53 +1492,6 @@ send_option = {
 							modifier = artifact_monthly_prestige_penalty_modifier
 						}
 					}
-scope:badge = {
-						hidden_effect_new_object = {
-							create_artifact = {
-								name = maria_conch_name
-								template = pilgrim_badge_template
-								description = placeholder
-								type = badge
-								visuals = santiago_badge
-								modifier = artifact_monthly_piety_gain_mult_1_modifier
-								save_scope_as = new_artifact_scope
-								history = {
-									type = purchased
-									recipient = scope:owner
-								}
-							}
-							scope:owner = {
-								faith = {
-									random_holy_site_barony = { save_scope_as = badge_location }
-								}
-							}
-						}
-						scope:new_artifact_scope = {
-							set_variable = debug_badge
-							set_variable = is_pilgrim_badge
-							set_variable = {
-								name = pilgrim_badge_location
-								value = scope:badge_location.title_province
-							}
-							random_list = {
-								10 = {
-									set_variable = protection_badge
-									set_artifact_description = maria_conch_description_protection
-								}
-								10 = {
-									set_variable = prosperity_badge
-									set_artifact_description = maria_conch_description_prosperity
-								}
-							}
-						}
-
-					}
-					scope:brooch = {
-						create_artifact_brooch_effect = {
-							OWNER = scope:owner
-							SMITH = scope:dummy_gender
-						}
-					}
 					scope:random_personal = {
 						custom_tooltip = add_random_artifact_interaction
 						random_list = {
@@ -1692,7 +1561,6 @@ take_artifact_interaction = {
 
 	target_type = artifact
 	target_filter = recipient_artifacts
-show_all_targets = no
 
 	is_shown = {
 		debug_only = yes
@@ -1748,6 +1616,8 @@ show_all_targets = no
 		scope:target = { set_owner = scope:new_owner }
 	}
 
+	auto_accept = yes
+
 	ai_accept = {
 		base = 100
 	}
@@ -1763,7 +1633,6 @@ add_artifact_claim_interaction = {
 
 	target_type = artifact
 	target_filter = recipient_artifacts
-show_all_targets = no
 
 	is_shown = {
 		scope:recipient = {
@@ -1803,7 +1672,6 @@ debug_destroy_artifact_interaction = {
 
 	target_type = artifact
 	target_filter = recipient_artifacts
-show_all_targets = no
 
 	is_shown = {
 		debug_only = yes
@@ -1971,7 +1839,6 @@ sponsor_inspiration_debug = {
 	use_diplomatic_range = no
 	ignores_pending_interaction_block = yes
 	auto_accept = yes
-	icon = inspiration
 
 	is_shown = {
 		debug_only = yes
@@ -1997,41 +1864,16 @@ sponsor_inspiration_debug = {
 	}
 }
 
-complete_inspiration_debug = {
-	category = interaction_debug_main
-	use_diplomatic_range = no
-	ignores_pending_interaction_block = yes
-	auto_accept = yes
-	icon = inspiration
-
-	is_shown = {
-		debug_only = yes
-		exists = scope:recipient.inspiration
-	}
-
-	is_valid_showing_failures_only = {
-		scope:recipient.inspiration.inspiration_progress < 100
-	}
-
-	is_valid = {
-		scope:recipient.inspiration.inspiration_progress < 100
-	}
-
-	on_accept = {
-		scope:recipient.inspiration = { change_inspiration_progress = 100 }
-	}
-}
-
 test_effect_localization_interaction = {
 	category = interaction_debug_main
 	use_diplomatic_range = no
 
 	is_shown = {
-always = no # Comment out this line to see this interaction
-		scope:actor = { is_ai = no }
 		debug_only = yes
-				scope:actor != scope:recipient
-			}
+		scope:actor = { is_ai = no }
+		scope:actor != scope:recipient
+		always = no # Comment out this line to see this interaction
+	}
 	on_accept = {
 		# Effects are shown under the actor and recipient entries
 		scope:actor = { add_prestige = 50 }
@@ -2254,13 +2096,9 @@ debug_change_every_county = {
 		flag = debug_change_every_county_lowest_opinion
 		localization = debug_change_every_county.b.b
 	}
-	send_option = { # Faith
-		flag = debug_change_every_county_convert_to_faith
+	send_option = { # Here goes anything else you may want to do in the future, just add another send_option and then an if on the accept
+		flag = debug_change_every_county_convert_to_fatih
 		localization = FAITH_CONVERSION_CONVERT
-	}
-	send_option = { # Culture
-		flag = debug_change_every_county_adopt_culture
-		localization = task_promote_culture
 	}
 	# send_option = { # Here goes anything else you may want to do in the future, just add another send_option and then an if on the accept
 	# 	flag = auto_formatter_complains_if_I_do_not_do_this
@@ -2268,18 +2106,25 @@ debug_change_every_county = {
 	# }
 
 	on_accept = { # In retrospect, this is pretty sloppy script, but it makes sense considering how old it is -h
-		scope:recipient = {
-			every_held_county = {
-				switch = {
-					trigger = yes
-					scope:debug_change_every_county_max_control = { change_county_control = 100 }
-					scope:debug_change_every_county_lowest_control = { change_county_control = -500 }
-					scope:debug_change_every_county_highest_opinion = { add_county_modifier = debug_max_popular_opinion_modifier }
-					scope:debug_change_every_county_lowest_opinion = { add_county_modifier = debug_min_popular_opinion_modifier }
-					scope:debug_change_every_county_convert_to_faith = { set_county_faith = scope:actor.faith }
-					scope:debug_change_every_county_adopt_culture = { set_county_culture = scope:actor.culture }
-				}
-			}
+		if = { # Set Control to Max (100)
+			limit = { scope:debug_change_every_county_max_control = yes }
+			scope:recipient = { every_held_county = { change_county_control = 100 } }
+		}
+		else_if = {
+			limit = { scope:debug_change_every_county_lowest_control = yes }
+			scope:recipient = { every_held_county = { change_county_control = -500 } }
+		}
+		else_if = {
+			limit = { scope:debug_change_every_county_highest_opinion = yes }
+			scope:recipient = { every_held_county = { add_county_modifier = debug_max_popular_opinion_modifier } } # Please ignore this violation of basic scripting decency, I do it for compactness
+		}
+		else_if = {
+			limit = { scope:debug_change_every_county_lowest_opinion = yes }
+			scope:recipient = { every_held_county = { add_county_modifier = debug_min_popular_opinion_modifier } }
+		}
+		else_if = {
+			limit = { scope:debug_change_every_county_convert_to_fatih = yes }
+			scope:recipient = { every_held_county = { set_county_faith = scope:actor.faith } }
 		}
 	}
 
@@ -2450,7 +2295,7 @@ debug_progress_all_active_schemes_interaction = {
 			any_scheme = { }
 		}
 	}
-	on_accept = { scope:recipient = { every_scheme = { add_scheme_progress = 1000 } } }
+	on_accept = { scope:recipient = { every_scheme = { add_scheme_progress = 100 } } }
 	auto_accept = yes
 	common_interaction = yes
 }
@@ -3172,14 +3017,13 @@ debug_add_to_contact_list_interaction = {
 	use_diplomatic_range = no
 	ignores_pending_interaction_block = yes
 	icon = icon_contract_modification_single
-is_available = {
-		has_government = landless_adventurer_government
-	}
-
 	is_shown = {
 		debug_only = yes
 		scope:recipient != scope:actor
-			}
+		scope:actor = {
+			has_government = landless_adventurer_government
+		}
+	}
 
 	is_valid_showing_failures_only = {
 		#not already on the list
@@ -3277,7 +3121,7 @@ create_task_contract_interaction = {
 						# Comment/de-comment as appropriate for what you want to fire.
 						#task_contract_type = laamp_base_0011
 						#task_contract_type = laamp_base_1011
-						#task_contract_type = laamp_base_2011
+						task_contract_type = laamp_base_2011
 						#task_contract_type = laamp_base_3011
 						task_contract_type = laamp_base_4011
 						#task_contract_type = laamp_base_6011
@@ -3345,13 +3189,12 @@ debug_move_domicile_interaction = {
 
 	interface_priority = -1
 
-	is_available = {
-		has_domicile = yes
-	}
-
 	is_shown = {
 		debug_only = yes
-			}
+		scope:actor = {
+			has_domicile = yes
+		}
+	}
 
 	auto_accept = yes
 
@@ -3652,7 +3495,6 @@ spawn_courtier_interaction = {
 					gender_female_chance = 50
 					culture = scope:recipient.culture
 					faith = scope:recipient.faith
-					rite = scope:recipient.rite
 					location = scope:recipient.location
 					dynasty = none
 					save_scope_as = new_courtier
@@ -3664,7 +3506,6 @@ spawn_courtier_interaction = {
 					gender_female_chance = recipient_soldier_female_chance
 					culture = scope:recipient.culture
 					faith = scope:recipient.faith
-					rite = scope:recipient.rite
 					location = scope:recipient.location
 					dynasty = none
 					save_scope_as = new_courtier
@@ -3709,7 +3550,6 @@ spawn_courtier_interaction = {
 					gender_female_chance = recipient_soldier_female_chance
 					culture = scope:recipient.culture
 					faith = scope:recipient.faith
-					rite = scope:recipient.rite
 					location = scope:recipient.location
 					dynasty = none
 					save_scope_as = new_courtier

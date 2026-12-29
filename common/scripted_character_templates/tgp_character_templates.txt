@@ -696,7 +696,7 @@ tgp_minister_scholar_template = {
 	after_creation = {
 		if = {
 			limit = {
-				NOT = { has_trait = erudite }
+				NOT = { has_trait = scholar }
 			}
 			random = {
 				chance = 30

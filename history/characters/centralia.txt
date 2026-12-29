@@ -3,7 +3,7 @@ kennedy0 = {
     name = "Joseph" 
 
     dynasty = kennedy
-    rite = anzus
+    religion = anzus
     culture = centralian
 
     trait = deceitful
@@ -34,7 +34,7 @@ kennedy1 = {
     name = "Goldie" 
     female = yes
     dynasty = kennedy
-    rite = altjira
+    religion = altjira
     culture = centralian
 
     trait = deceitful
@@ -57,7 +57,7 @@ asmodeus0 = {
     name = "Asmodeus" 
 
     dynasty = gwoya
-    rite = altjira
+    religion = altjira
     culture = anmatyerr
 
     trait = arbitrary
@@ -73,7 +73,7 @@ arrente0 = {
     name = "Harrison"
     dynasty = namatjira
     culture = arrente
-    rite = altyerre
+    religion = altyerre
     2645.1.1 = { birth = yes }
 }
 
@@ -81,14 +81,14 @@ barcoo1 = {
     name = "Thomas"
     dynasty = dagon
     culture = cooper
-    rite = striker
+    religion = striker
     2639.5.7 = { birth = yes }
 }
 hell_hole0 = {
     name = "George"
     dynasty = dagon
     culture = cooper
-    rite = striker
+    religion = striker
     2639.5.7 = { birth = yes }
 }
 
@@ -96,7 +96,7 @@ tjarurru1 = {
     name = "Arryn" 
 
     dynasty = tjarurru
-    rite = tjukurpa
+    religion = tjukurpa
     culture = tjarra
 
     trait = brave
@@ -129,7 +129,7 @@ tjarurru2 = {
     name = "Ned" 
 
     dynasty = tjarurru
-    rite = tjukurpa
+    religion = tjukurpa
     culture = tjarra
 
     trait = brave
@@ -162,7 +162,7 @@ tjarurru3 = {
     name = "Robb" 
 
     dynasty = tjarurru
-    rite = tjukurpa
+    religion = tjukurpa
     culture = tjarra
 	
 	father = tjarurru2
@@ -191,7 +191,7 @@ tjarurru4 = {
     name = "Taparti" 
 
     dynasty = tjarurru
-    rite = tjukurpa
+    religion = tjukurpa
     culture = tjarra
 	
 	father = tjarurru1
@@ -215,7 +215,7 @@ tjarurru5 = {
 	female = yes
 
     dynasty = tjarurru
-    rite = tjukurpa
+    religion = tjukurpa
     culture = tjarra
 	
 	father = tjarurru1
@@ -241,7 +241,7 @@ tjarurru6 = {
     name = "Whiley" 
 
     dynasty = tjarurru
-    rite = tjukurpa
+    religion = tjukurpa
     culture = tjarra
 
     trait = education_diplomacy_1
@@ -261,7 +261,7 @@ tjarurru7 = {
 	mother = tjarurru5
 
     dynasty = tjarurru
-    rite = tjukurpa
+    religion = tjukurpa
     culture = tjarra
 
     trait = education_martial_1
@@ -280,14 +280,14 @@ morgan_heathgate = {
     female = yes
     dynasty = heathgate
     culture = eyrese
-    rite = lapidarian
+    religion = lapidarian
     2640.1.1 = { birth = yes }
 }
 arabana0 = {
     name = "Mohammad"
     dynasty = fuzzly
     culture = eyrese
-    rite = ghanziyya
+    religion = ghanziyya
     2620.9.12 = { birth = yes }
 }
 dhirari0 = {
@@ -295,21 +295,21 @@ dhirari0 = {
     female = yes
     dynasty = fuzzly
     culture = eyrese
-    rite = ghanziyya
+    religion = ghanziyya
     2638.10.1 = { birth = yes }
 }
 cooper_pedy0 = {
     name = "Ron"
     dynasty = olympic
     culture = centralian
-    rite = lapidarian
+    religion = lapidarian
     2632.7.1 = { birth = yes }       
 }
 kokatha0 = {
     name = "Flint"
     dynasty = opalfield
     culture = eyrese
-    rite = lapidarian
+    religion = lapidarian
     2635.2.7 = { birth = yes }       
 }
 
@@ -319,7 +319,7 @@ petyarre1 = {
 	female = yes
 
     dynasty = petyarre
-    rite = altjira
+    religion = altjira
     culture = alyawarre
 
     trait = brave
@@ -337,7 +337,7 @@ kruse0 = {
     name = "Tommy" 
 
     dynasty = kruse
-    rite = ghanziyya
+    religion = ghanziyya
     culture = artesian
 
     2662.6.20 = {
@@ -349,7 +349,7 @@ minyardie0 = {
     name = "Curtis" 
 
     dynasty = minyardie
-    rite = tjukurpa
+    religion = tjukurpa
     culture = martu
 
     trait = education_learning_2
@@ -363,7 +363,7 @@ napaltjarri0 = {
     name = "Ningura" 
 
     dynasty = napaltjarri
-    rite = tingarri
+    religion = tingarri
     culture = pintupi
 
     trait = education_learning_3
@@ -377,7 +377,7 @@ goldstone0 = {
     name = "Earnest" 
 
     dynasty = goldstone
-    rite = min_min
+    religion = min_min
     culture = artesian
 	
 	trait = brave
@@ -394,7 +394,7 @@ nyirripi0 = {
     name = "Vincent"
     dynasty = nt_walker
     culture = warlpiri
-	rite = tingarri
+	religion = tingarri
     2610.6.14 = {
         birth = yes
     }
@@ -405,7 +405,7 @@ boulia0 = {
     dynasty = goldstone
     female = yes
     culture = artesian
-	rite = min_min
+	religion = min_min
     2620.1.3 = {
         birth = yes
     }
@@ -414,7 +414,7 @@ boulia0 = {
 luritja0 = {
     name = "Bundoo"
     culture = luritja
-    rite = tingarri
+    religion = tingarri
     dynasty = napaltjarri
     2595.1.15 = {
         birth = yes

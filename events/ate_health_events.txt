@@ -1,0 +1,1090 @@
+﻿#Events managing health concerns
+
+namespace = ate_health
+
+scripted_trigger health_event_is_worried_trigger = {
+	OR = {
+		ai_compassion >= medium_positive_ai_value
+		dread_modified_ai_boldness = {
+			dreaded_character = $CHARACTER$
+			value <= medium_negative_ai_value
+		}
+		has_relation_friend = $CHARACTER$
+		has_relation_lover = $CHARACTER$
+		opinion = {
+			target = $CHARACTER$
+			value >= high_positive_opinion
+		}
+	}
+	$CHARACTER$.health < fine_health
+}
+
+# #You contract red death
+# ate_health.1011 = {
+# 	type = character_event
+# 	title = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = { is_travelling = yes }
+# 				desc = health.travel.t
+# 			}
+# 			desc = ate_health.1011.t
+# 		}
+# 	}
+# 	desc = {
+# 		desc = ate_health.1011.desc
+# 		triggered_desc = {
+# 			trigger = {
+# 				court_physician_available_trigger = yes
+# 				liege_picks_treatment_trigger = no
+# 			}
+# 			desc = ate_health.1011.court_physician.desc
+# 		}
+# 	}
+# 	theme = healthcare
+# 	override_background = {
+# 		trigger = { is_travelling = yes }
+# 		reference = terrain
+# 	}
+# 	left_portrait = {
+# 		character = root
+# 		animation = fear
+# 	}
+# 	right_portrait = {
+# 		trigger = {
+# 			NOT = { root = scope:physician }
+# 			trigger_if = {
+# 				limit = { is_travelling = yes }
+# 				current_travel_plan = {
+# 					any_entourage_character = {
+# 						has_court_position = court_physician_court_position
+# 					}
+# 				}
+# 			}
+# 		}
+# 		character = scope:physician
+# 		triggered_animation = {
+# 			trigger = { scope:physician = { health_event_is_worried_trigger = { CHARACTER = root } } }
+# 			animation = worry
+# 		}
+# 		triggered_animation = {
+# 			trigger = { scope:physician = { ai_rationality >= 0 } } #Don't look rational if you're not
+# 			animation = personality_rational
+# 		}
+# 		animation = idle
+# 	}
+
+# 	override_background = {
+# 		trigger = { is_travelling = yes }
+# 		reference = terrain_travel
+# 	}
+
+# 	trigger = {
+# 		can_contract_disease_trigger = { DISEASE = red_death }
+# 	}
+
+# 	weight_multiplier = {
+# 		base = 1
+
+# 		modifier = {
+# 			health <= fine_health
+# 			factor = 1.1
+# 		}
+# 		modifier = {
+# 			health <= poor_health
+# 			factor = 1.1
+# 		}
+# 		modifier = {
+# 			is_adult = no
+# 			factor = 1.5
+# 		}
+# 		modifier = {
+# 			current_date < 1346.1.1
+# 			factor = 0
+# 		}
+# 	}
+
+# 	immediate = {
+# 		play_music_cue = "mx_cue_illness"
+# 		save_court_physician_as_effect = { SCOPE_NAME = physician }
+# 		contract_disease_effect = { DISEASE = red_death TREATMENT_EVENT = no } #Adds the trait, sends event "health.2101" about contagious disease to liege/host/imprisoner, sends event "health.2201" to those who care
+# 		#debug_log = "Attempted ate_health.1011 event"
+# 		#debug_log_scopes = yes
+# 	}
+
+# 	###NO COURT PHYSICIAN OPTIONS###
+# 	#Find physician
+# 	option = {
+# 		trigger = {
+# 			NOT = { exists = scope:physician }
+# 			is_landed = yes
+# 			is_imprisoned = no 
+# 			is_travelling = no 
+# 		}
+# 		name = health.3101.e
+# 		find_court_physician_effect = yes
+# 		ai_chance = { base = 5 }
+# 	}
+
+# 	#OK
+# 	option = {
+# 		trigger = {
+# 			exists = scope:physician
+# 			liege_picks_treatment_trigger = yes
+# 		}
+# 		name = ate_health.1011.a
+# 		ai_chance = { base = 1 }
+# 	}
+# 	### TRAVEL- GO HOME
+# 	option = {
+# 		name = health.travel.option.home
+# 		flavor = health.travel.option.home.flavor 
+# 		trigger = {
+# 			is_travelling = yes
+# 			current_travel_plan ={
+# 				travel_plan_owner = root
+# 				can_cancel = yes 
+# 			}
+# 			involved_activity ?= {
+# 				NOR = {
+# 					has_activity_type = activity_tour
+# 					is_required_special_guest = root
+# 				}
+# 			}
+# 		}
+# 		current_travel_plan = { cancel_travel_plan = yes }
+# 		ai_chance = { base = 1 }
+# 	}
+# 	###COURT PHYSICIAN OPTIONS###
+# 	#Safe treatment
+# 	option = {
+# 		trigger = {
+# 			exists = scope:physician
+# 			liege_picks_treatment_trigger = no
+# 			court_physician_available_when_traveling_trigger = yes
+# 		}
+# 		name = health.3101.a
+# 		safe_disease_treatment_effect = { PATIENT = root TREATMENT_PICKER = root }
+# 		ai_chance = { base = 10 }
+# 	}
+
+# 	#Risky treatment
+# 	option = {
+# 		trigger = {
+# 			exists = scope:physician
+# 			liege_picks_treatment_trigger = no
+# 			court_physician_available_when_traveling_trigger = yes
+# 		}
+# 		name = health.3101.b
+# 		risky_disease_treatment_effect = { PATIENT = root TREATMENT_PICKER = root }
+# 		ai_chance = { base = 1 }
+# 	}
+	
+# 	#Mystic treatment
+# 	option = {
+# 		trigger = {
+# 			court_physician_available_trigger = yes
+# 			liege_picks_treatment_trigger = no
+# 			scope:physician = { has_trait = lifestyle_mystic }
+# 		}
+# 		name = health.3101.c
+# 		mystic_disease_treatment_effect = { PATIENT = root TREATMENT_PICKER = root }
+# 		ai_chance = {
+# 			base = 0.5
+# 			modifier = {
+# 				add = -0.5
+# 				ai_zeal >= 0
+# 			}
+# 		}
+# 	}
+
+# 	#No treatment
+# 	option = {
+# 		name = {
+# 			text = {
+# 				first_valid = {
+# 					triggered_desc = {
+# 						trigger = { is_travelling = yes }
+# 						desc = health.travel.option.continue
+# 					}
+# 					desc = health.3101.d
+# 				}
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				exists = scope:physician
+# 				liege_picks_treatment_trigger = no
+# 				court_physician_available_when_traveling_trigger = yes
+# 			}
+# 			no_disease_treatment_effect = yes
+# 		}
+# 		ai_chance = { base = 0 }
+# 	}
+
+# 	#You're going to rot away in prison most likely
+# 	option = {
+# 		trigger = {
+# 			is_imprisoned = yes 
+# 		}
+# 		name = health.3101.f
+# 	}
+# }
+
+#You contract marsh fever
+ate_health.1012 = {
+	type = character_event
+	title = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { is_travelling = yes }
+				desc = health.travel.t
+			}
+			desc = ate_health.1012.t
+		}
+	}
+	desc = {
+		desc = ate_health.1012.desc
+		triggered_desc = {
+			trigger = {
+				court_physician_available_trigger = yes
+				liege_picks_treatment_trigger = no
+			}
+			desc = ate_health.1012.court_physician.desc
+		}
+	}
+	theme = healthcare
+	override_background = {
+		trigger = { is_travelling = yes }
+		reference = terrain
+	}
+	left_portrait = {
+		character = root
+		animation = sick
+	}
+	right_portrait = {
+		trigger = {
+			NOT = { root = scope:physician }
+			trigger_if = {
+				limit = { is_travelling = yes }
+				current_travel_plan = {
+					any_entourage_character = {
+						has_court_position = court_physician_court_position
+					}
+				}
+			}
+		}
+		character = scope:physician
+		triggered_animation = {
+			trigger = { scope:physician = { health_event_is_worried_trigger = { CHARACTER = root } } }
+			animation = worry
+		}
+		triggered_animation = {
+			trigger = { scope:physician = { ai_rationality >= 0 } } #Don't look rational if you're not
+			animation = personality_rational
+		}
+		animation = idle
+	}
+
+	override_background = {
+		trigger = { is_travelling = yes }
+		reference = terrain_travel
+	}
+
+	trigger = {
+		can_contract_disease_trigger = { DISEASE = marsh_fever }
+	}
+
+	weight_multiplier = {
+		base = 1
+
+		modifier = {
+			health <= fine_health
+			factor = 1.1
+		}
+		modifier = {
+			health <= poor_health
+			factor = 1.1
+		}
+		modifier = {
+			is_adult = no
+			factor = 1.5
+		}
+	}
+
+	immediate = {
+		play_music_cue = "mx_cue_illness"
+		save_court_physician_as_effect = { SCOPE_NAME = physician }
+		contract_disease_effect = { DISEASE = marsh_fever TREATMENT_EVENT = no } #Adds the trait, sends event "health.2101" about contagious disease to liege/host/imprisoner, sends event "health.2201" to those who care
+		#debug_log = "Attempted ate_health.1012 event"
+		#debug_log_scopes = yes
+	}
+
+		###NO COURT PHYSICIAN OPTIONS###
+	#Find physician
+	option = {
+		trigger = {
+			NOT = { exists = scope:physician }
+			is_landed = yes
+			is_imprisoned = no 
+			is_travelling = no 
+		}
+		name = health.3101.e
+		find_court_physician_effect = yes
+		ai_chance = { base = 5 }
+	}
+
+	#OK
+	option = {
+		trigger = {
+			exists = scope:physician
+			liege_picks_treatment_trigger = yes
+		}
+		name = ate_health.1012.a
+		ai_chance = { base = 1 }
+	}
+	### TRAVEL- GO HOME
+	option = {
+		name = health.travel.option.home
+		flavor = health.travel.option.home.flavor 
+		trigger = {
+			is_travelling = yes
+			current_travel_plan ={
+				travel_plan_owner = root
+				can_cancel = yes 
+			}
+			involved_activity ?= {
+				NOR = {
+					has_activity_type = activity_tour
+					is_required_special_guest = root
+				}
+			}
+		}
+		current_travel_plan = { cancel_travel_plan = yes }
+		ai_chance = { base = 1 }
+	}
+	###COURT PHYSICIAN OPTIONS###
+	#Safe treatment
+	option = {
+		trigger = {
+			exists = scope:physician
+			liege_picks_treatment_trigger = no
+			court_physician_available_when_traveling_trigger = yes
+		}
+		name = health.3101.a
+		safe_disease_treatment_effect = { PATIENT = root TREATMENT_PICKER = root }
+		ai_chance = { base = 10 }
+	}
+
+	#Risky treatment
+	option = {
+		trigger = {
+			exists = scope:physician
+			liege_picks_treatment_trigger = no
+			court_physician_available_when_traveling_trigger = yes
+		}
+		name = health.3101.b
+		risky_disease_treatment_effect = { PATIENT = root TREATMENT_PICKER = root }
+		ai_chance = { base = 1 }
+	}
+	
+	#Mystic treatment
+	option = {
+		trigger = {
+			court_physician_available_trigger = yes
+			liege_picks_treatment_trigger = no
+			scope:physician = { has_trait = lifestyle_mystic }
+		}
+		name = health.3101.c
+		mystic_disease_treatment_effect = { PATIENT = root TREATMENT_PICKER = root }
+		ai_chance = {
+			base = 0.5
+			modifier = {
+				add = -0.5
+				ai_zeal >= 0
+			}
+		}
+	}
+
+	#No treatment
+	option = {
+		name = {
+			text = {
+				first_valid = {
+					triggered_desc = {
+						trigger = { is_travelling = yes }
+						desc = health.travel.option.continue
+					}
+					desc = health.3101.d
+				}
+			}
+		}
+		if = {
+			limit = {
+				exists = scope:physician
+				liege_picks_treatment_trigger = no
+				court_physician_available_when_traveling_trigger = yes
+			}
+			no_disease_treatment_effect = yes
+		}
+		ai_chance = { base = 0 }
+	}
+
+	#You're going to rot away in prison most likely
+	option = {
+		trigger = {
+			is_imprisoned = yes 
+		}
+		name = health.3101.f
+	}
+}
+
+#You contract influenza
+ate_health.1013 = {
+	type = character_event
+	title = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { is_travelling = yes }
+				desc = health.travel.t
+			}
+			desc = ate_health.1013.t
+		}
+	}
+	desc = {
+		desc = ate_health.1013.desc
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					court_physician_available_trigger = yes
+					liege_picks_treatment_trigger = no
+					scope:epidemic = {
+						NOT = {
+							has_variable = weak_influenza
+							has_variable = strong_influenza
+						}
+					}
+				}
+				desc = ate_health.1013.court_physician.desc
+			}
+			triggered_desc = { 
+				trigger = {
+					court_physician_available_trigger = yes
+					liege_picks_treatment_trigger = no
+					scope:epidemic = {
+						has_variable = weak_influenza
+					}
+				}
+				desc = ate_health.1013.court_physician.desc_weak
+			}
+			triggered_desc = { 
+				trigger = {
+					court_physician_available_trigger = yes
+					liege_picks_treatment_trigger = no
+					scope:epidemic = {
+						has_variable = strong_influenza
+					}
+				}
+				desc = ate_health.1013.court_physician.desc_strong
+			}
+		}
+	}
+	theme = healthcare
+	override_background = {
+		trigger = { is_travelling = yes }
+		reference = terrain
+	}
+	left_portrait = {
+		character = root
+		animation = fear
+	}
+	right_portrait = {
+		trigger = {
+			NOT = { root = scope:physician }
+			trigger_if = {
+				limit = { is_travelling = yes }
+				current_travel_plan = {
+					any_entourage_character = {
+						has_court_position = court_physician_court_position
+					}
+				}
+			}
+		}
+		character = scope:physician
+		triggered_animation = {
+			trigger = { scope:physician = { health_event_is_worried_trigger = { CHARACTER = root } } }
+			animation = worry
+		}
+		triggered_animation = {
+			trigger = { scope:physician = { ai_rationality >= 0 } } #Don't look rational if you're not
+			animation = personality_rational
+		}
+		animation = idle
+	}
+
+	override_background = {
+		trigger = { is_travelling = yes }
+		reference = terrain_travel
+	}
+
+	trigger = {
+		can_contract_disease_trigger = { DISEASE = influenza }
+	}
+
+	weight_multiplier = {
+		base = 1
+
+		modifier = {
+			health <= fine_health
+			factor = 1.1
+		}
+		modifier = {
+			health <= poor_health
+			factor = 1.1
+		}
+		modifier = {
+			is_adult = no
+			factor = 1.5
+		}
+		modifier = {
+			current_date < 1346.1.1
+			factor = 0
+		}
+	}
+
+	immediate = {
+		play_music_cue = "mx_cue_illness"
+		save_court_physician_as_effect = { SCOPE_NAME = physician }
+		contract_disease_effect = { DISEASE = influenza TREATMENT_EVENT = no } #Adds the trait, sends event "health.2101" about contagious disease to liege/host/imprisoner, sends event "health.2201" to those who care
+		#debug_log = "Attempted ate_health.1013 event"
+		#debug_log_scopes = yes
+		if = {
+			limit = {
+				scope:epidemic = {
+					has_variable = weak_influenza
+				}
+			}
+			add_character_modifier = {
+				modifier = weak_influenza
+			}
+		}
+		else_if = {
+			limit = {
+				scope:epidemic = {
+					has_variable = strong_influenza
+				}
+				NOR = {
+					has_trait = physique_good
+					has_trait = athletic
+					has_trait = strong
+					has_trait = giant
+					has_trait = education_martial_prowess_2
+					has_trait = education_martial_prowess_3
+					has_trait = education_martial_prowess_4
+				}
+			}
+			add_character_modifier = {
+				modifier = strong_influenza
+			}
+		}
+		if = {
+			limit = {
+				scope:epidemic = {
+					has_variable = strong_influenza
+				}
+				OR = {
+					has_trait = physique_good
+					has_trait = athletic
+					has_trait = strong
+					has_trait = giant
+					has_trait = education_martial_prowess_2
+					has_trait = education_martial_prowess_3
+					has_trait = education_martial_prowess_4
+				}
+			}
+			add_character_modifier = {
+				modifier = knights_fever
+			}
+		}
+	}
+
+	###NO COURT PHYSICIAN OPTIONS###
+	#Find physician
+	option = {
+		trigger = {
+			NOT = { exists = scope:physician }
+			is_landed = yes
+			is_imprisoned = no 
+			is_travelling = no 
+		}
+		name = health.3101.e
+		find_court_physician_effect = yes
+		ai_chance = { base = 5 }
+	}
+
+	#OK
+	option = {
+		trigger = {
+			exists = scope:physician
+			liege_picks_treatment_trigger = yes
+		}
+		name = ate_health.1013.a
+		ai_chance = { base = 1 }
+	}
+	### TRAVEL- GO HOME
+	option = {
+		name = health.travel.option.home
+		flavor = health.travel.option.home.flavor 
+		trigger = {
+			is_travelling = yes
+			current_travel_plan ={
+				travel_plan_owner = root
+				can_cancel = yes 
+			}
+			involved_activity ?= {
+				NOR = {
+					has_activity_type = activity_tour
+					is_required_special_guest = root
+				}
+			}
+		}
+		current_travel_plan = { cancel_travel_plan = yes }
+		ai_chance = { base = 1 }
+	}
+	###COURT PHYSICIAN OPTIONS###
+	#Safe treatment
+	option = {
+		trigger = {
+			exists = scope:physician
+			liege_picks_treatment_trigger = no
+			court_physician_available_when_traveling_trigger = yes
+		}
+		name = health.3101.a
+		safe_disease_treatment_effect = { PATIENT = root TREATMENT_PICKER = root }
+		ai_chance = { base = 10 }
+	}
+
+	#Risky treatment
+	option = {
+		trigger = {
+			exists = scope:physician
+			liege_picks_treatment_trigger = no
+			court_physician_available_when_traveling_trigger = yes
+		}
+		name = health.3101.b
+		risky_disease_treatment_effect = { PATIENT = root TREATMENT_PICKER = root }
+		ai_chance = { base = 1 }
+	}
+	
+	#Mystic treatment
+	option = {
+		trigger = {
+			court_physician_available_trigger = yes
+			liege_picks_treatment_trigger = no
+			scope:physician = { has_trait = lifestyle_mystic }
+		}
+		name = health.3101.c
+		mystic_disease_treatment_effect = { PATIENT = root TREATMENT_PICKER = root }
+		ai_chance = {
+			base = 0.5
+			modifier = {
+				add = -0.5
+				ai_zeal >= 0
+			}
+		}
+	}
+
+	#No treatment
+	option = {
+		name = {
+			text = {
+				first_valid = {
+					triggered_desc = {
+						trigger = { is_travelling = yes }
+						desc = health.travel.option.continue
+					}
+					desc = health.3101.d
+				}
+			}
+		}
+		if = {
+			limit = {
+				exists = scope:physician
+				liege_picks_treatment_trigger = no
+				court_physician_available_when_traveling_trigger = yes
+			}
+			no_disease_treatment_effect = yes
+		}
+		ai_chance = { base = 0 }
+	}
+
+	#You're going to rot away in prison most likely
+	option = {
+		trigger = {
+			is_imprisoned = yes 
+		}
+		name = health.3101.f
+	}
+}
+
+#For recovery pulses and scripted effects
+
+# #Recover from red_death
+# ate_health.1111 = {
+# 	type = character_event
+# 	title = ate_health.1111.t
+# 	desc = ate_health.1111.desc
+# 	theme = recovery
+# 	override_background = {
+# 		trigger = { is_travelling = yes }
+# 		reference = terrain
+# 	}
+# 	left_portrait = {
+# 		character = root
+# 		animation = personality_content
+# 	}
+
+# 	trigger = {
+# 		has_trait = red_death
+# 	}
+
+
+# 	immediate = {
+# 		play_music_cue = "mx_cue_peace_ensues"
+# 		hidden_effect = {
+# 			recover_from_disease_effect = { DISEASE = red_death } #Removes the trait, sends event "health.2202" to those who care & liege/host/imprisoner, adds immunity flag
+# 			remove_disease_treatment_effect = yes
+# 			if = {
+# 				limit = { is_ai = no }
+# 				add_achievement_global_variable_effect = {
+# 					VARIABLE = ce1_not_today_achievement_unlocked
+# 					VALUE = yes
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = ate_health.1111.a
+# 		custom_tooltip = ate_health.1111.a.tt
+# 		show_as_tooltip = { #show the trait actually shows up in the tooltip
+# 			remove_trait_force_tooltip = red_death
+# 		}
+# 	}
+# }
+
+#Recover from marsh fever
+ate_health.1112 = {
+	type = character_event
+	title = ate_health.1112.t
+	desc = ate_health.1112.desc
+	theme = recovery
+	override_background = {
+		trigger = { is_travelling = yes }
+		reference = terrain
+	}
+	left_portrait = {
+		character = root
+		animation = personality_content
+	}
+
+	trigger = {
+		has_trait = marsh_fever
+	}
+
+	immediate = {
+		play_music_cue = "mx_cue_peace_ensues"
+		hidden_effect = {
+			recover_from_disease_effect = { DISEASE = marsh_fever } #Removes the trait, sends event "health.2202" to those who care & liege/host/imprisoner, adds immunity flag
+			remove_disease_treatment_effect = yes
+		}
+	}
+
+	option = {
+		name = ate_health.1112.a
+		custom_tooltip = ate_health.1112.a.tt
+		show_as_tooltip = { #show the trait actually shows up in the tooltip
+			remove_trait_force_tooltip = marsh_fever
+		}
+	}
+}
+
+#Recover from influenza
+ate_health.1113 = {
+	type = character_event
+	title = ate_health.1113.t
+	desc = {
+		desc = ate_health.1113.desc
+		triggered_desc = {
+			trigger = {
+				has_character_modifier = weak_influenza
+			}
+			desc = ate_health.1113.desc_weak
+		}
+		triggered_desc = {
+			trigger = {
+				has_character_modifier = strong_influenza
+			}
+			desc = ate_health.1113.desc_strong
+		}
+		triggered_desc = {
+			trigger = {
+				has_character_modifier = knights_fever
+			}
+			desc = ate_health.1113.desc_knights_fever
+		}
+	}
+	
+	theme = recovery
+	override_background = {
+		trigger = { is_travelling = yes }
+		reference = terrain
+	}
+	left_portrait = {
+		character = root
+		animation = personality_content
+	}
+
+	trigger = {
+		has_trait = influenza
+	}
+
+	immediate = {
+		play_music_cue = "mx_cue_peace_ensues"
+		hidden_effect = {
+			recover_from_disease_effect = { DISEASE = influenza } #Removes the trait, sends event "health.2202" to those who care & liege/host/imprisoner, adds immunity flag
+			remove_disease_treatment_effect = yes
+		}
+	}
+
+	option = {
+		name = ate_health.1113.a
+		trigger = {
+			NOT = {
+				has_character_modifier = knights_fever
+			}
+		}
+		show_as_tooltip = { #show the trait actually shows up in the tooltip
+			remove_trait_force_tooltip = influenza
+		}
+		if = {
+			limit = {
+				has_character_modifier = weak_influenza
+			}
+			remove_character_modifier = weak_influenza
+		}
+		if = {
+			limit = {
+				has_character_modifier = strong_influenza
+			}
+			remove_character_modifier = strong_influenza
+		}
+		if = {
+			limit = {
+				has_character_modifier = knights_fever
+			}
+			remove_character_modifier = knights_fever
+			add_character_modifier = {
+				modifier = knights_fever_lingering
+				days = 150
+			}
+		}
+	}
+
+	option = {
+		name = ate_health.1113.b
+		trigger = {
+			has_character_modifier = knights_fever
+		}
+		show_as_tooltip = { #show the trait actually shows up in the tooltip
+			remove_trait_force_tooltip = influenza
+		}
+		remove_character_modifier = knights_fever
+		add_character_modifier = {
+			modifier = knights_fever_lingering
+			days = 120
+		}
+	}
+}
+
+#red death contagion
+# ate_health.1201 = {
+# 	hidden = yes
+
+# 	trigger = {
+# 		has_trait = red_death
+# 	}
+
+# 	immediate = {
+# 		save_scope_as = disease_spreader
+
+# 		save_health_court_owner_effect = { SCOPE_NAME = contagion_court_owner }
+
+# 		#debug_log = "Attempted ate_health.1201 event"
+# 		#debug_log_scopes = yes
+
+# 		if = {
+# 			limit = { exists = scope:contagion_court_owner }
+
+# 			scope:contagion_court_owner = {
+# 				save_court_physician_as_effect = { SCOPE_NAME = physician }
+# 			}
+
+# 			#Add everyone in the same court (ruler, prisoners, guests) and friendly scheme targets/owners to list
+# 			create_contagion_list_effect = { SICK_CHARACTER = root CONTAGION_COURT_OWNER = scope:contagion_court_owner }
+
+			
+# 			random_list = {
+# 				20 = { #Contagion successful
+# 					random_in_list = {
+# 						list = contagion_list
+# 						weight = {
+# 							base = 100
+# 							modifier = { #Proximity increases likelihood of contagion
+# 								is_imprisoned = yes
+# 								root = { is_imprisoned = yes }
+# 								add = 100
+# 							}
+# 							modifier = { #Proximity increases likelihood of contagion
+# 								is_imprisoned = no
+# 								root = { is_imprisoned = no }
+# 								add = 100
+# 							}
+# 							modifier = {
+# 								add = -50
+# 								has_perk = wash_your_hands_perk
+# 							}
+# 							modifier = {
+# 								add = -50
+# 								AND = {
+# 									OR = {
+# 										liege ?= {
+# 											any_court_position_holder ?= {
+# 												type = wet_nurse_court_position
+# 												NOT = { has_trait = red_death }
+# 												has_relation_nursed_child = root
+# 											}
+# 										}
+# 										root = {
+# 											any_court_position_holder ?= {
+# 												type = wet_nurse_court_position
+# 												NOT = { has_trait = red_death }
+# 												has_relation_nursed_child = root
+# 											}
+# 										}
+# 									}
+# 									root = { is_adult = no }
+# 								}
+# 							}
+# 						}
+# 						contract_disease_notify_effect = { DISEASE = red_death }
+# 					}
+# 				}
+# 				0 = { #Contagion prevented by physician
+# 					modifier = {
+# 						has_good_disease_treatment_trigger = yes
+# 						add = 80
+# 					}
+# 					#No contagion this time!
+# 				}
+# 			}
+# 		}
+
+# 		#Next contagion
+# 		trigger_event = {
+# 			id = ate_health.1201
+# 			days = { red_death_contagion_min red_death_contagion_max }
+# 		}
+# 	}
+# }
+
+#influenza contagion
+ate_health.1203 = {
+	hidden = yes
+
+	trigger = {
+		has_trait = influenza
+	}
+
+	immediate = {
+		save_scope_as = disease_spreader
+
+		save_health_court_owner_effect = { SCOPE_NAME = contagion_court_owner }
+
+		#debug_log = "Attempted ate_health.1203 event"
+		#debug_log_scopes = yes
+
+		if = {
+			limit = { exists = scope:contagion_court_owner }
+
+			scope:contagion_court_owner = {
+				save_court_physician_as_effect = { SCOPE_NAME = physician }
+			}
+
+			#Add everyone in the same court (ruler, prisoners, guests) and friendly scheme targets/owners to list
+			create_contagion_list_effect = { SICK_CHARACTER = root CONTAGION_COURT_OWNER = scope:contagion_court_owner }
+
+			
+			random_list = {
+				20 = { #Contagion successful
+					random_in_list = {
+						list = contagion_list
+						weight = {
+							base = 100
+							modifier = { #Proximity increases likelihood of contagion
+								is_imprisoned = yes
+								root = { is_imprisoned = yes }
+								add = 100
+							}
+							modifier = { #Proximity increases likelihood of contagion
+								is_imprisoned = no
+								root = { is_imprisoned = no }
+								add = 100
+							}
+							modifier = {
+								add = -50
+								has_perk = wash_your_hands_perk
+							}
+							modifier = {
+								add = -50
+								AND = {
+									OR = {
+										liege ?= {
+											any_court_position_holder ?= {
+												type = wet_nurse_court_position
+												NOT = { has_trait = influenza }
+												has_relation_nursed_child = root
+											}
+										}
+										root = {
+											any_court_position_holder ?= {
+												type = wet_nurse_court_position
+												NOT = { has_trait = influenza }
+												has_relation_nursed_child = root
+											}
+										}
+									}
+									root = { is_adult = no }
+								}
+							}
+						}
+						contract_disease_notify_effect = { DISEASE = influenza }
+					}
+				}
+				0 = { #Contagion prevented by physician
+					modifier = {
+						has_good_disease_treatment_trigger = yes
+						add = 80
+					}
+					#No contagion this time!
+				}
+			}
+		}
+
+		#Next contagion
+		trigger_event = {
+			id = ate_health.1203
+			days = { influenza_contagion_min influenza_contagion_max }
+		}
+	}
+}

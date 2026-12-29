@@ -75,7 +75,7 @@ can_eventually_form_republic_trigger = {
 		AND = {
 			#...someone who admires presidentialism...
 			OR = {
-				has_trait = erudite
+				has_trait = scholar
 				has_trait = diplomat
 				#...and is not afraid of trying weird stuff...
 				has_trait = eccentric
@@ -136,7 +136,7 @@ can_form_republic_trigger = {
 		AND = {
 			#...someone who admires presidentialism...
 			OR = {
-				has_trait = erudite
+				has_trait = scholar
 				has_trait = diplomat
 			}
 			#...and is not afraid of trying weird stuff...

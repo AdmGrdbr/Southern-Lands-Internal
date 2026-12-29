@@ -8436,7 +8436,7 @@ feast_default.3006 = {
 						GENDER_CHARACTER = root
 						FAITH = root.faith
 					}
-					trait_is_criminal_in_rite_trigger = {
+					trait_is_criminal_in_faith_trigger = {
 						TRAIT = trait:adulterer
 						GENDER_CHARACTER = root
 						FAITH = root.faith
@@ -9488,14 +9488,14 @@ feast_default.5005 = {
 		flavor = feast_default.5005.c.flavor
 		trigger = {
 			OR = {
-				has_trait = erudite
+				has_trait = scholar
 				has_trait = education_learning_4
 				has_trait = education_learning_5
 				has_trait = intellect_good_2
 				has_trait = intellect_good_3
 			}
 		}
-		trait = erudite
+		trait = scholar
 		trait = education_learning_4
 		trait = intellect_good_2
 		trait = intellect_good_3
@@ -13261,7 +13261,7 @@ scripted_effect feast_default_3008_hat_man_effect = {
 	scope:hat_knocker = {
 		if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 			}
 			change_influence = medium_influence_gain
 		}

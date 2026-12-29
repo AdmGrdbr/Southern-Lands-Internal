@@ -1,0 +1,89 @@
+﻿name_list_illawarran = {
+
+	#compiled by Wave
+
+	male_names = {
+		Aca Adam Anthony Ash Austin
+		Benjamin
+		Craig
+		Dimitrij
+		Finn
+		Greg
+		Heinrich
+		Ivan
+		Jervis John
+		Krste Klaus
+		Levi
+		Michael Miloj Murray
+		Noah
+		Stanwell
+		Wallaroo Wayne
+		Zdravko
+	}
+	female_names = {
+		Agatha Anemone Angela
+		Catalina Coila Coraline
+		Darlene Dijana Dune
+		Emily
+		Frangipani Freya
+		Gwynne
+		Heidi
+		Kembla Kiora
+		Isolde
+		Lavender Lilly Lorikeet
+		Maja Minke Myrtle
+		Natalie Nicole
+		Robin Roza
+		Shell
+		Tern
+		Vincentia
+		Zora
+	}
+
+	cadet_dynasty_names = {
+		"dynn_Beach"
+		"dynn_Berry"
+		"dynn_Bloodwood"
+		"dynn_Clyde"
+		"dynn_French"
+		"dynn_Horsley"
+		"dynn_Ilievska"
+		"dynn_Shoalhaven"
+		"dynn_Stojanova"
+		"dynn_Waldron"
+		"dynn_Warlow"
+		"dynn_Woods"
+	}
+	dynasty_names = {
+		"dynn_Beach"
+		"dynn_Berry"
+		"dynn_Bloodwood"
+		"dynn_Clyde"
+		"dynn_French"
+		"dynn_Horsley"
+		"dynn_Ilievska"
+		"dynn_Shoalhaven"
+		"dynn_Stojanova"
+		"dynn_Waldron"
+		"dynn_Warlow"
+		"dynn_Woods"
+	}
+
+	dynasty_of_location_prefix = "dynnp_from"
+	bastard_dynasty_prefix = ""
+	patronym_suffix_male = ""
+	patronym_suffix_female = ""
+	
+	pat_grf_name_chance = 25
+	mat_grf_name_chance = 20
+	father_name_chance = 15
+	pat_grm_name_chance = 35
+	mat_grm_name_chance = 20
+	mother_name_chance = 10
+	
+	mercenary_names = {
+		{ name = "mercenary_company_dragons_of_saint_george" }
+		{ name = "mercenary_company_wollongong_wolves" }
+		{ name = "mercenary_company_illawarriors" }
+	}
+}

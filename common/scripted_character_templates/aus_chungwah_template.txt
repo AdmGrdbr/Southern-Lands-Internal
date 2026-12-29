@@ -1,0 +1,22 @@
+template_character_chungwah = {
+	age = { 21 60 }
+	faith = faith:xinyang
+	culture = culture:chinese
+	gender_female_chance = 25
+
+	# Traits
+	random_traits_list = {
+		count = 1
+		education_learning_3 = {}
+		education_learning_4 = {}
+		education_diplomacy_3 = {}
+		education_diplomacy_4 = {}
+		education_martial_3 = {}
+		education_martial_4 = {}
+		education_stewardship_3 = {}
+		education_stewardship_4 = {}
+		education_intrigue_3 = {}
+		education_intrigue_4 = {}
+	}
+	random_traits = yes
+}

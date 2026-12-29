@@ -1,0 +1,86 @@
+﻿# existing triggers
+# incompatible_tenet_aniconism_trigger
+# incompatible_tenet_armed_pilgrimages_trigger
+# incompatible_tenet_monasticism_trigger
+# incompatible_tenet_pacifism_trigger
+# incompatible_tenet_communion_trigger
+# incompatible_tenet_sacred_shadows_trigger
+# incompatible_tenet_dharmic_pacifism_trigger
+# incompatible_tenet_human_sacrifice_trigger
+# incompatible_tenet_gruesome_festivals_trigger
+# incompatible_tenet_mendicant_preachers_trigger
+# incompatible_tenet_hedonistic_trigger
+# incompatible_tenet_gnosticism_trigger
+# incompatible_tenet_eastern_syncretism_trigger
+# incompatible_tenet_other_syncretism_trigger
+# incompatible_tenet_false_conversion_sanction_trigger
+# incompatible_tenet_pentarchy_trigger
+# incompatible_tenet_sacrificial_ceremonies_trigger
+# incompatible_tenet_consolamentum_trigger
+# incompatible_tenet_pursuit_of_power_trigger
+# incompatible_tenet_shared_hof_pacifists_vs_warmongers
+# incompatible_tenet_shared_hof_criminal_witches_vs_adorcists
+# incompatible_tenet_shared_hof_hedonists_vs_ascetics
+# incompatible_tenet_shared_hof_cannibals_vs_non_cannibals
+# incompatible_tenet_shared_hof_world_vs_humsac_grufes
+# incompatible_tenet_shared_hof_monogamy_vs_polygamy
+# incompatible_tenet_shared_hof_world_vs_unrestricted_incest
+# incompatible_tenet_armed_pilgrimages_vs_forbidden_pilgrimages
+# incompatible_doctrine_mummification_trigger
+# incompatible_tenet_aniconism_trigger 
+# doctrine_pluralism_fundamentalist_trigger
+# doctrine_inverted_pluralism_fundamentalist_trigger
+# doctrine_pluralism_pluralistic_trigger
+# doctrine_inverted_pluralism_pluralistic_trigger
+# doctrine_unrestricted_consanguinity_trigger
+# doctrine_requires_theocratic_head_of_faith_trigger
+# doctrine_no_head_of_faith_trigger
+# doctrine_requires_head_of_faith_trigger
+
+incompatible_tenet_aniconism_trigger = {
+	third_not = INCOMPATIBLE_TENET_ANICONISM_TRIGGER
+}
+
+incompatible_tenet_pursuit_of_power_trigger = {
+	first_not = INCOMPATIBLE_TENET_PURSUIT_OF_POWER_TRIGGER
+	third_not = INCOMPATIBLE_TENET_PURSUIT_OF_POWER_TRIGGER
+}
+
+incompatible_tenet_sky_burials_trigger = {
+	first_not = INCOMPATIBLE_TENET_SKY_BURIALS_TRIGGER
+	third_not = INCOMPATIBLE_TENET_SKY_BURIALS_TRIGGER
+}
+
+incompatible_tenet_warmonger_trigger = {
+	first_not = INCOMPATIBLE_TENET_WARMONGER_TRIGGER
+	third_not = INCOMPATIBLE_TENET_WARMONGER_TRIGGER
+}
+
+# incompatible_tenet_shoreline_reverence_trigger = {
+# 	first_not = INCOMPATIBLE_TENET_SHORELINE_REVERENCE_TRIGGER
+# 	third_not = INCOMPATIBLE_TENET_SHORELINE_REVERENCE_TRIGGER
+# }
+
+# incompatible_tenet_jus_ad_bellum_trigger = {
+# 	first_not = INCOMPATIBLE_TENET_JUS_AD_BELLUM_TRIGGER
+# 	third_not = INCOMPATIBLE_TENET_JUS_AD_BELLUM_TRIGGER
+# }
+
+WITHIN_REASONABLE_BOUNDS = {
+	first_not = WITHIN_REASONABLE_BOUNDS
+	third_not = WITHIN_REASONABLE_BOUNDS
+}
+witchcaft_must_be_virtuous_trigger = {
+	first_not = WITCHCRAFT_MUST_BE_VIRTUOUS_TRIGGER
+	third_not = WITCHCRAFT_MUST_BE_VIRTUOUS_TRIGGER
+}
+
+doctrine_requires_temporal_head_of_faith_trigger = {
+	first_not = DOCTRINE_REQUIRES_TEMPORAL_HEAD_OF_FAITH_TRIGGER
+	third_not = DOCTRINE_REQUIRES_TEMPORAL_HEAD_OF_FAITH_TRIGGER
+}
+
+## Building Requirement Triggers
+holy_site_correct_building_trigger = {
+	global = HOLY_SITE_CORRECT_BUILDING_ENABLED
+}

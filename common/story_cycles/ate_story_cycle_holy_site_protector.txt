@@ -1,0 +1,70 @@
+﻿story_holy_site_protector = {
+
+	on_setup = {
+		if = {
+			limit = {
+				story_owner = {
+					is_independent_ruler = yes
+				}
+			}
+			set_variable = {
+				name = independent_ruler
+				value = scope:story.story_owner
+			}
+		}
+		else = {
+			set_variable = {
+				name = vassal_ruler
+				value = scope:story.story_owner
+			}
+		}
+	}
+
+	on_end = {
+		debug_log = "Holy site protector story ended"
+		debug_log_date = yes
+	}
+
+	on_owner_death = {
+		
+		if = {
+			limit = {
+				exists = story_owner.player_heir
+			}
+			story_owner = {
+				player_heir = {
+					save_scope_as = new_story_owner
+				}
+			}
+			scope:story = {
+				make_story_owner = scope:new_story_owner
+				if = {
+					limit = {
+						scope:new_story_owner = {
+							is_independent_ruler = yes
+						}
+					}
+					set_variable = {
+						name = independent_ruler
+						value = yes
+					}
+				}
+				else_if = {
+					limit = { 
+						scope:new_story_owner = {
+							is_independent_ruler = no
+						}
+					}
+					set_variable = {
+						name = vassal_ruler
+						value = yes
+					}
+				}
+			}
+		}
+		else = {
+			debug_log = "Holy site protector story ended"
+			end_story = yes
+		}
+	}
+}

@@ -1,0 +1,163 @@
+﻿ngapuhi = {
+	color = { 117 0 0 }
+	created = 10.1.1
+    history_loc_override = maori_history_loc
+
+	ethos = ethos_bellicose
+	heritage = heritage_maori
+	language = language_te_reo
+	martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_hereditary_hierarchy #Mana and whakapapa in one
+		tradition_defiant_ambushers #Major resistance fighters against the british during the New Zealand wars
+		tradition_maritime_way_of_life
+		tradition_tribe_unity #Initial proponent of the United Tribes of New Zealand
+		tradition_mystical_ancestors #Maori concept of Whakapapa
+	}
+
+	name_list = name_list_ngapuhi
+
+	coa_gfx = { burman_group_coa_gfx nz_coa_gfx maori_coa_gfx }
+	building_gfx = { southeast_asian_building_gfx }
+	clothing_gfx = { maori_clothing_gfx }
+	unit_gfx = { southeast_asian_unit_gfx }
+	house_coa_frame = house_frame_26
+	house_coa_mask_offset = { 0.0 0.0 }
+	house_coa_mask_scale = { 0.85 0.85 }
+
+	ethnicities = {
+		100 = asian_austronesian
+	}
+}
+
+te_arawa = {
+    color = {  212 0 0 }
+	created = 10.1.1
+    history_loc_override = maori_history_loc
+
+	ethos = ethos_communal
+	heritage = heritage_maori
+	language = language_te_reo
+	martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_malleable_subjects #Due to them fighting alongside the colonial government during the New Zealand Wars and general positive interactions with the Crown
+		tradition_wedding_ceremonies #Marriages was used to bind the various iwis of the Te Arawa together and stopped many wars
+		tradition_maritime_way_of_life #Te Arawa was known traders and fishermen during colonial periods
+		tradition_fishermen 
+		tradition_mystical_ancestors #Maori concept of Whakapapa
+	}
+
+	name_list = name_list_te_arawa
+
+	coa_gfx = { burman_group_coa_gfx nz_coa_gfx maori_coa_gfx }
+	building_gfx = { southeast_asian_building_gfx }
+	clothing_gfx = { maori_clothing_gfx }
+	unit_gfx = { southeast_asian_unit_gfx }
+	house_coa_frame = house_frame_26
+	house_coa_mask_offset = { 0.0 0.0 }
+	house_coa_mask_scale = { 0.85 0.85 }
+
+	ethnicities = {
+		100 = asian_austronesian
+	}
+}
+
+takitimu = {
+	color = { 255 46 46 }
+	created = 10.1.1
+    history_loc_override = maori_history_loc
+
+	ethos = ethos_spiritual
+	heritage = heritage_maori
+	language = language_te_reo
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_hereditary_hierarchy #Mana and whakapapa in one
+		tradition_mystical_ancestors #Maori concept of Whakapapa
+		tradition_strong_kinship #Takitimu are still ruled in clan governments at game start
+		tradition_zealous_people #Home of the Ratana and Ringatu faiths
+	}
+
+	name_list = name_list_takitimu
+
+	coa_gfx = { burman_group_coa_gfx nz_coa_gfx maori_coa_gfx }
+	building_gfx = { southeast_asian_building_gfx }
+	clothing_gfx = { maori_clothing_gfx }
+	unit_gfx = { southeast_asian_unit_gfx }
+	house_coa_frame = house_frame_26
+	house_coa_mask_offset = { 0.0 0.0 }
+	house_coa_mask_scale = { 0.85 0.85 }
+
+	ethnicities = {
+		100 = asian_austronesian
+	}
+}
+
+tainui = {
+	color = { 255 138 138 }
+	created = 10.1.1
+    history_loc_override = maori_history_loc
+
+	ethos = ethos_egalitarian
+	heritage = heritage_maori
+	language = language_te_reo
+	martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_ruling_caste #Created the Kingitanga movement and defended early pakeha colonists in Auckland against other Maori, calling them part of their tapu
+		tradition_hit_and_run #Guerilla tactics common during the New Zealand wars
+		tradition_noble_adoption #Maori concept of Whāngai common in pre-colonial times
+		tradition_seafaring
+		tradition_mystical_ancestors #Maori concept of Whakapapa
+	}
+
+	name_list = name_list_tainui
+
+	coa_gfx = { burman_group_coa_gfx nz_coa_gfx maori_coa_gfx }
+	building_gfx = { southeast_asian_building_gfx }
+	clothing_gfx = { maori_clothing_gfx }
+	unit_gfx = { southeast_asian_unit_gfx }
+	house_coa_frame = house_frame_26
+	house_coa_mask_offset = { 0.0 0.0 }
+	house_coa_mask_scale = { 0.85 0.85 }
+
+	ethnicities = {
+		100 = asian_austronesian
+	}
+}
+
+ngai_tahu = {
+	color = { 217 80 79 }
+	created = 10.1.1
+    history_loc_override = maori_history_loc
+
+	ethos = ethos_bellicose
+	heritage = heritage_maori
+	language = language_te_reo
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_eye_for_an_eye #revenge quite common in stories
+		tradition_RICE_whalers #tradition of whaling since atleast colonial times, converted to whale watching enterprises in modern times
+		tradition_mystical_ancestors #Maori concept of Whakapapa
+		tradition_fishermen #fishing industry was, and is, quite important to the iwi
+		tradition_hereditary_hierarchy #Mana and whakapapa in one
+	}
+
+	name_list = name_list_ngai_tahu
+
+	coa_gfx = { burman_group_coa_gfx nz_coa_gfx maori_coa_gfx }
+	building_gfx = { southeast_asian_building_gfx }
+	clothing_gfx = { maori_clothing_gfx }
+	unit_gfx = { southeast_asian_unit_gfx }
+	house_coa_frame = house_frame_26
+	house_coa_mask_offset = { 0.0 0.0 }
+	house_coa_mask_scale = { 0.85 0.85 }
+
+	ethnicities = {
+		100 = asian_austronesian
+	}
+}

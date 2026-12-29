@@ -392,11 +392,8 @@ local_rites.5 = {
 				}
 				save_scope_as = companion
 			}
-			if = {
-				limit = { exists = scope:companion }
-current_travel_plan ?= {
+			root.current_travel_plan ?= {
 				add_companion = scope:companion
-}
 			}
 		}
 	}
@@ -749,7 +746,7 @@ local_rites.3 = { #Destination - Making a Sacrifice
 	}
 
 	after = {
-		stress_and_fulfillment_impact = { #Not the main purpose of the trip but the ritual comes with some stress relief
+		stress_impact = { #Not the main purpose of the trip but the ritual comes with some stress relief
 			base = minor_stress_impact_loss
 			zealous = minor_stress_impact_loss
 			cynical = minor_stress_impact_gain

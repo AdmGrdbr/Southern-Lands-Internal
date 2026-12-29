@@ -1,0 +1,76 @@
+﻿banner_union_jack = {
+	can_equip = {
+		always = yes
+	}
+
+	# can this character benefit from the full modifiers of the artifact?
+	can_benefit = {
+		has_religion = religion:commonwealth_religion 
+	}
+
+	# if a given character does not pass the "can_benefit" trigger then this modifier will be applied instead.
+	fallback = {
+		court_grandeur_baseline_add = 6
+	}
+}
+
+victoria_cross = {
+	can_equip = {
+		always = yes
+	}
+
+	# can this character benefit from the full modifiers of the artifact?
+	can_benefit = {
+        OR = {
+		    has_religion = religion:commonwealth_religion 
+            has_religion = religion:memorial_religion
+        }
+    }
+
+	# if a given character does not pass the "can_benefit" trigger then this modifier will be applied instead.
+	fallback = {
+		court_grandeur_baseline_add = 6
+	}
+}
+
+kelly_holy_armour = {
+	can_equip = {
+		always = yes
+	}
+
+	# can this character benefit from the full modifiers of the artifact?
+	can_benefit = {
+		has_faith = faith:kellyan
+	}
+
+	# if a given character does not pass the "can_benefit" trigger then this modifier will be applied instead.
+	fallback = {
+		court_grandeur_baseline_add = 6
+	}
+}
+
+sikh_kirpan = {
+	can_equip = {
+		always = yes
+	}
+
+	# can this character benefit from the full modifiers of the artifact?
+	can_benefit = {
+		has_faith = faith:sikhism
+	}
+
+	# if a given character does not pass the "can_benefit" trigger then this modifier will be applied instead.
+	fallback = {
+		court_grandeur_baseline_add = 6
+	}
+}
+
+charm_of_power_template = {
+	can_benefit = {
+		scope:artifact = { exists = var:relic_religion }
+		faith.religion = scope:artifact.var:relic_religion
+	}
+	fallback = {
+		monthly_piety_gain_mult = -0.05
+	}
+}

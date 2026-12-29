@@ -8252,7 +8252,7 @@ agot_sailing.3100 = { # The First Test - Learning - Charting a Course
 				}
 				modifier = {
 					add = 10
-					has_trait = erudite
+					has_trait = scholar
 				}
 				modifier = {
 					add = 10
@@ -17373,25 +17373,25 @@ agot_sailing.6010 = { # Guest ending
 	}
 }
 
-# agot_sailing.6011 = {
-# 	hidden = yes
+agot_sailing.6011 = {
+	hidden = yes
 
-# 	immediate = {
-# 		character:dragon_vermax = { save_scope_as = vermax }
-# 		scope:activity.activity_location = { save_scope_as = treasure_location }
-# 		treasure_trove_artifacts = { LOCATION = scope:treasure_location }
-# 		if = {
-# 			limit = {
-# 				scope:first_mate = { is_alive = no }
-# 			}
-# 			set_first_mate = yes
-# 		}
-# 		trigger_event = {
-# 			id = agot_sailing.6014
-# 			days = 1
-# 		}
-# 	}
-# }
+	immediate = {
+		character:dragon_vermax = { save_scope_as = vermax }
+		scope:activity.activity_location = { save_scope_as = treasure_location }
+		treasure_trove_artifacts = { LOCATION = scope:treasure_location }
+		if = {
+			limit = {
+				scope:first_mate = { is_alive = no }
+			}
+			set_first_mate = yes
+		}
+		trigger_event = {
+			id = agot_sailing.6014
+			days = 1
+		}
+	}
+}
 
 agot_sailing.6012 = { # Player failure ending
 	type = activity_event

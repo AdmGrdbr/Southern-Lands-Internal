@@ -307,7 +307,7 @@ GetSuccessionHeirMotion = {
 					AND = {
 						OR = {
 							any_held_title = { is_noble_family_title = yes }
-							government_has_mechanic = administrative
+							government_allows = administrative
 						}
 						is_independent_ruler = no
 					}

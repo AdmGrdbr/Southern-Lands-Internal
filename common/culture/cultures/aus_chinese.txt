@@ -1,0 +1,35 @@
+chinese = {
+	color = { 0.45 0.0 0.0 }
+
+	name_order_convention = dynasty_always_first
+	ethos = ethos_communal
+	heritage = heritage_waler
+	language = language_chinese
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+
+	traditions = {
+		tradition_diasporic
+		tradition_family_entrepreneurship
+		tradition_city_keepers
+		tradition_ancient_miners
+	}
+
+	name_list = name_list_chinese
+
+	coa_gfx = { chinese_group_coa_gfx }
+	building_gfx = { iberian_building_gfx }
+	clothing_gfx = {
+		sydney_clothing_gfx
+		iberian_christian_clothing_gfx
+		western_clothing_gfx
+		mongol_clothing_gfx
+		indian_clothing_gfx
+	 }
+	unit_gfx = { chinese_unit_gfx }
+	house_coa_frame = house_china
+
+	ethnicities = {
+		100 = asian_han_chinese
+	}
+}

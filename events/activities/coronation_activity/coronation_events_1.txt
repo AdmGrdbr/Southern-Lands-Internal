@@ -128,7 +128,7 @@ coronation_events.1000 = {
 		}
 		if = {
         	limit = {
-        		government_has_mechanic = administrative
+        		government_allows = administrative
         		top_liege = scope:activity.activity_host
         	}
         	change_influence = medium_influence_gain
@@ -1751,7 +1751,7 @@ coronation_events.1012 = {
 		}
 		if = {
         	limit = {
-        		government_has_mechanic = administrative
+        		government_allows = administrative
         		top_liege = scope:activity.activity_host
         	}
         	change_influence = minor_influence_gain
@@ -1773,7 +1773,7 @@ coronation_events.1012 = {
 
 		if = {
         	limit = {
-        		government_has_mechanic = administrative
+        		government_allows = administrative
         		top_liege = scope:activity.activity_host
         	}
         	change_influence = minor_influence_gain
@@ -2905,7 +2905,7 @@ coronation_events.1016 = {
 					left_icon = root
 					if = {
         				limit = {
-        					government_has_mechanic = administrative
+        					government_allows = administrative
         					top_liege = scope:activity.activity_host
         				}
         				change_influence = minor_influence_loss
@@ -3215,7 +3215,7 @@ coronation_events.1017 = {
 			}
 			if = {
         		limit = {
-        			government_has_mechanic = administrative
+        			government_allows = administrative
         			top_liege = scope:activity.activity_host
         		}
         		change_influence = medium_influence_loss
@@ -4859,7 +4859,7 @@ coronation_events.1022 = {
 		else = {
 			if = {
         		limit = {
-        			government_has_mechanic = administrative
+        			government_allows = administrative
         			top_liege = scope:activity.activity_host
         		}
         		change_influence = medium_influence_gain
@@ -5189,7 +5189,7 @@ coronation_events.1023 = {
 		scope:detractor = {
 			if = {
 				limit = {
-					government_has_mechanic = administrative
+					government_allows = administrative
 					top_liege = scope:activity.activity_host
 				}
 				change_influence = medium_influence_loss
@@ -5313,7 +5313,7 @@ coronation_events.1023 = {
 
 		if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 				top_liege = scope:activity.activity_host
 			}
 			change_influence = minor_influence_gain
@@ -5601,7 +5601,7 @@ coronation_events.1024 = {
 				}
 				if = {
 					limit = {
-						government_has_mechanic = administrative
+						government_allows = administrative
 						top_liege = scope:activity.activity_host
 					}
 					change_influence = medium_influence_gain
@@ -5999,7 +5999,7 @@ coronation_events.1025 = {
         }
         if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 				top_liege = scope:activity.activity_host
 			}
 			change_influence = minor_influence_gain
@@ -6439,7 +6439,7 @@ coronation_events.1026 = {
 
         if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 				top_liege = scope:activity.activity_host
 			}
 			change_influence = minor_influence_gain
@@ -6562,7 +6562,7 @@ coronation_events.1026 = {
         }
         if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 				top_liege = scope:activity.activity_host
 			}
 			change_influence = minor_influence_gain
@@ -6884,7 +6884,7 @@ coronation_events.1027 = {
        	scope:highlighted_guest = {
        		if = {
 				limit = {
-					government_has_mechanic = administrative
+					government_allows = administrative
 					top_liege = scope:activity.activity_host
 				}
 				change_influence = minor_influence_gain
@@ -6931,7 +6931,7 @@ coronation_events.1027 = {
 
         if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 				top_liege = scope:activity.activity_host
 			}
 			change_influence = minor_influence_gain
@@ -7722,7 +7722,7 @@ coronation_events.1028 = {
         name = coronation_events.1028.d # Evade the question entirely
         if = {
         	limit = {
-        		government_has_mechanic = administrative
+        		government_allows = administrative
         		top_liege = scope:activity.activity_host
         	}
         	change_influence = minor_influence_gain
@@ -8453,7 +8453,7 @@ coronation_events.1031 = {
 	                is_ai = yes
 	                OR = {
 	                    has_trait = lifestyle_poet
-	                    has_trait = erudite
+	                    has_trait = scholar
 	                }
 	                NOT = {
 	                	this = root
@@ -9211,7 +9211,7 @@ coronation_events.1033 = {
         add_legitimacy = minor_legitimacy_gain
         if = {
         	limit = {
-        		government_has_mechanic = administrative
+        		government_allows = administrative
         		top_liege = scope:activity.activity_host
         	}
         	change_influence = minor_influence_gain

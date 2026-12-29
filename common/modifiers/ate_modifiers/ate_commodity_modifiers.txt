@@ -1,0 +1,21 @@
+﻿#commodities
+sericulture_domicile_house_modifier = {
+    icon = estate_positive
+    monthly_dynasty_prestige = 0.05
+}
+
+apiculture_domicile_house_modifier = {
+    icon = estate_positive
+    monthly_dynasty_prestige = 0.05
+}
+
+venom_domicile_house_modifier = {
+    icon = estate_positive
+    intrigue = 1
+	general_opinion = -10
+}
+
+wagyu_domicile_house_modifier = {
+    icon = commodity_wagyu
+    monthly_dynasty_prestige = 0.05
+}

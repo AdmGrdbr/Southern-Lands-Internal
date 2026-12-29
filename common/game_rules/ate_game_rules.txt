@@ -1,0 +1,159 @@
+﻿rule_apoc_disease = {
+	categories = {
+		difficulty health historicity after_the_end
+	}
+	default = apoc_disease_all
+
+	apoc_disease_all = {}
+	apoc_disease_random = {}
+	#apoc_disease_random_singular = {}
+
+}
+
+black_death_occurrence = {
+	
+	categories = {
+		difficulty health historicity after_the_end
+	}
+	
+	default = bd_occurrence_historical
+	bd_occurrence_historical = {}
+	#bd_occurrence_organic = {}
+	bd_occurrence_random = {}
+}
+
+black_death_frequency = {
+	
+	categories = {
+		difficulty health historicity after_the_end
+	}
+	
+	default = bd_frequency_never
+	bd_frequency_once = {}
+	bd_frequency_unlimited = {}
+	bd_frequency_never = {}
+}
+
+red_death_occurrence = {
+	
+	categories = {
+		difficulty health historicity after_the_end
+	}
+	
+	default = rd_occurrence_historical
+	rd_occurrence_historical = {}
+	#rd_occurrence_organic = {}
+	rd_occurrence_random = {}
+}
+
+red_death_frequency = {
+	
+	categories = {
+		difficulty health historicity after_the_end
+	}
+	
+	default = rd_frequency_once
+	rd_frequency_once = {}
+	rd_frequency_unlimited = {}
+	rd_frequency_never = {}
+}
+
+purple_death_occurrence = {
+
+	categories = {
+		difficulty health historicity after_the_end
+	}
+	default = pd_occurrence_historical
+	pd_occurrence_historical = {}
+	#pd_occurrence_organic = {}
+	pd_occurrence_random = {}
+}
+
+purple_death_frequency = {
+	
+	categories = {
+		difficulty health historicity after_the_end
+	}
+	
+	default = pd_frequency_never
+	pd_frequency_once = {}
+	pd_frequency_unlimited = {}
+	pd_frequency_never = {}
+}
+
+starting_disease_grace = {
+
+	categories = {
+		difficulty health after_the_end
+	}
+
+	default = disease_grace_3_months
+	disease_grace_none = {}
+	disease_grace_3_months = {}
+	disease_grace_1_year = {}
+	disease_grace_5_years = {}
+
+}
+
+
+# plorgus = {
+# 	default = plorgus_disabled
+	
+# 	plorgus_enabled = {
+	
+# 	}
+	
+# 	plorgus_disabled = {
+	
+# 	}
+# }
+
+# landless_maintenance = {
+# 	default = landless_maintenance_none
+	
+# 	landless_maintenance_remove = {
+	
+# 	}
+	
+# 	landless_maintenance_none = {
+	
+# 	}
+# }
+
+# max_laamps = {
+# 	default = max_laamps_200
+	
+# 	max_laamps_200 = {
+	
+# 	}
+	
+# 	max_laamps_100 = {
+	
+# 	}
+# }
+
+commodity_trade_routes = {
+	categories = { after_the_end }
+	default = commodity_trade_routes_enabled
+
+	commodity_trade_routes_enabled = {
+
+	}
+
+	commodity_trade_routes_disabled = {
+
+	}
+}
+
+hr_can_export_to_hr = {
+	categories = { after_the_end }
+	default = hr_can_export_to_hr_yes
+
+	hr_can_export_to_hr_yes = {
+
+	}
+
+	hr_can_export_to_hr_no = {
+
+	}
+}

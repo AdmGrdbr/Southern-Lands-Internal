@@ -1,10 +1,8 @@
-universal_religion = {
-    religion_details = {
-        family = rf_abrahamic
-        graphical_faith = "islamic_gfx"
-        piety_icon_group = eastern
-        doctrine_background_icon = core_tenet_banner_islam.dds
-    }
+﻿universal_religion = {
+	family = rf_abrahamic
+	graphical_faith = "islamic_gfx"
+	piety_icon_group = eastern
+	doctrine_background_icon = core_tenet_banner_islam.dds
 	#STANDARD DOCTRINES:
 
 	#Abrahamic hostiliy group
@@ -33,9 +31,9 @@ universal_religion = {
 	doctrine = doctrine_funeral_stoic
 	#Coronation tradition
 	doctrine = doctrine_anointment_permitted
-
+	
 	doctrine = doctrine_building_temple_other # ???
-
+	
 	traits = {
 		virtues = { patient compassionate just }
 		sins = { impatient callous arbitrary }
@@ -44,7 +42,7 @@ universal_religion = {
 	custom_faith_icons = {
 		custom_faith_1 custom_faith_2 custom_faith_3 custom_faith_4 custom_faith_5 custom_faith_6 custom_faith_7 custom_faith_8 custom_faith_9 custom_faith_10 dualism_custom_1 zoroastrian_custom_1 zoroastrian_custom_2 buddhism_custom_1 buddhism_custom_2 buddhism_custom_3 buddhism_custom_4 taoism_custom_1 yazidi_custom_1 sunni_custom_2 sunni_custom_3 sunni_custom_4 muhakkima_1 muhakkima_2 muhakkima_4 muhakkima_5 muhakkima_6 judaism_custom_1 custom_faith_fp1_fenrir custom_faith_fp1_irminsul custom_faith_fp1_jormungandr custom_faith_fp1_odins_ravens custom_faith_fp1_runestone_moon custom_faith_fp1_thors_hammer custom_faith_fp1_valknut custom_faith_fp1_yggdrasil custom_faith_boromian_circles custom_faith_lotus custom_faith_aum_tibetan custom_faith_pentagram custom_faith_pentagram_inverted custom_faith_burning_bush custom_faith_allah custom_faith_gankyil custom_faith_eye_of_providence custom_faith_dove custom_faith_ichthys custom_faith_lamb custom_faith_black_sheep custom_faith_ankh custom_faith_chi_rho custom_faith_hamsa custom_faith_cool_s
 	}
-
+	
 	holy_order_names = {
 		{ name = "holy_order_universal_order"}
 	}
@@ -55,7 +53,7 @@ universal_religion = {
 		HighGodName = universal_high_god_name
 		HighGodName2 = universal_high_god_name
 		HighGodName3 = universal_high_god_name
-
+		
 		HighGodNamePossessive = universal_high_god_name_possessive
 		HighGodNameSheHe = CHARACTER_SHEHE_HE
 		HighGodHerselfHimself = CHARACTER_HIMSELF
@@ -212,5 +210,76 @@ universal_religion = {
 
 		GHWName = ghw_great_holy_war
 		GHWNamePlural = ghw_great_holy_wars
+	}
+
+	faiths = {
+		bahai = {
+			color = { 198 59 136 }
+
+			holy_site = north_sydney
+			holy_site = perth
+			holy_site = melbourne
+			holy_site = bowral
+			holy_site = hobart
+			#holy_site = samoa
+
+			# Special Tolerance
+			doctrine = special_doctrine_progressive_revelation
+
+			icon = bahai
+			
+			doctrine = tenet_communion
+			doctrine = tenet_pacifism
+			doctrine = tenet_inter_faith_services
+			doctrine = ifs_override_doctrine # necessary for IFS to function properly
+
+			holy_order_names = {
+				{ name = "holy_order_bahai" }
+			}
+		}
+		
+		masonic = {
+			color = { 167 242 242 }
+			icon = masonic
+			religious_head = d_freemason_grand_lodge
+			
+			holy_site = brisbane
+			holy_site = sydney
+			holy_site = melbourne
+			holy_site = adelaide
+			holy_site = charters_towers
+
+			doctrine = tenet_sacred_shadows
+			doctrine = tenet_esotericism
+			doctrine = tenet_religious_legal_pronouncements
+			
+			# Special Tolerance
+			doctrine = special_doctrine_progressive_revelation
+
+
+			holy_order_names = {
+				{ name = "holy_order_knights_masonic" }
+				{ name = "holy_order_knights_templar" }
+			}
+		}
+		
+		buffalo = {
+			color = { 0 0 102 }
+			icon = buffalo
+			
+			holy_site = adelaide
+			holy_site = sydney
+			holy_site = canberra
+			holy_site = melbourne
+			holy_site = brisbane
+
+			# Special Tolerance
+			doctrine = special_doctrine_progressive_revelation
+
+			doctrine = tenet_charity_work
+			doctrine = tenet_commonwealth_syncretism
+			doctrine = tenet_sacred_shadows
+			
+		}
 	}
 }

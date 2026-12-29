@@ -1,0 +1,71 @@
+﻿
+is_in_range_for_trade = {
+	capital_province ?= {
+		squared_distance = {
+			target = root.capital_province
+			value <= commodity_trade_max_squared_distance_value
+		}
+	}
+}
+
+is_in_range_for_local_trade = {
+	#the other scope is scope:actor
+	
+	capital_province ?= {
+		save_temporary_scope_as = my_capital
+		root.capital_province ?= {
+			squared_distance = {
+				target = scope:my_capital
+				value <= squared_distance_huge # ~1 HRE away
+			}
+		}
+	}
+
+	root = {
+		in_diplomatic_range = prev
+	}
+
+}
+
+is_in_range_for_trade_interaction = {
+	#the other scope is scope:actor
+	
+	capital_province ?= {
+		save_temporary_scope_as = my_capital
+		scope:actor.capital_province ?= {
+			squared_distance = {
+				target = scope:my_capital
+				value <= commodity_trade_max_squared_distance_value
+			}
+		}
+	}
+	
+	#Not really needed anymore
+	#scope:actor = {
+	#	in_diplomatic_range = prev
+	#}
+
+}
+
+is_in_range_for_local_trade_interaction = {
+	#the other scope is scope:actor
+	
+	capital_province ?= {
+		save_temporary_scope_as = my_capital
+		scope:actor.capital_province ?= {
+			squared_distance = {
+				target = scope:my_capital
+				value <= squared_distance_huge # ~1 HRE away
+			}
+		}
+	}
+
+	root = {
+		in_diplomatic_range = prev
+	}
+
+}
+
+can_export_to_high_republic = {
+	has_game_rule = hr_can_export_to_hr_yes
+}

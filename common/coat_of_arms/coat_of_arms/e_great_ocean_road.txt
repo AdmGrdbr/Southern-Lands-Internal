@@ -1,0 +1,73 @@
+﻿e_great_ocean_road ={
+	pattern="pattern_horizontal_split_02.dds"
+	color1=white
+	color2=blue
+	color3=black
+	colored_emblem={
+		color1=yellow
+		color2=yellow
+		texture="ce_crown_head.dds"
+		instance={
+			position={ 0.500000 0.170000 }
+			scale={ 0.410000 0.410000 }
+			depth=1.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=black
+		texture="ce_tamgha_turkic_17.dds"
+		instance={
+			position={ 0.500000 0.620000 }
+			scale={ 0.840000 0.840000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		color2=black
+		texture="ce_ermine.dds"
+		instance={
+			position={ 0.500000 0.820000 }
+			depth=2.010000
+		}
+
+	}
+
+}
+
+c_port_campbell ={
+	pattern="pattern_solid.dds"
+	color1=blue
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 91 142 190 }
+		texture="ce_block_01.dds"
+		instance={
+			position={ 0.500000 0.830000 }
+			depth=2.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 167 109 49 }
+		texture="ce_mount.dds"
+		instance={
+			position={ 0.700000 0.140000 }
+			scale={ 0.400000 0.880000 }
+		}
+
+		instance={
+			position={ 0.320000 0.290000 }
+			scale={ 0.450000 1.000000 }
+			depth=1.010000
+		}
+
+	}
+
+}
+

@@ -1,0 +1,64 @@
+﻿l_english:
+ game_concept_religion_desc: "A $game_concept_religion$ can consist of many different denominations, called [faiths|E]. Religions, in turn, belong to one of four larger [religious_families|E]; [GetReligionFamily('rf_abrahamic').GetName], [GetReligionFamily('rf_eastern').GetName], [GetReligionFamily('rf_indigenous').GetName], [GetReligionFamily('rf_anachronous').GetName] or [GetReligionFamily('rf_pagan').GetName]."
+
+ game_concept_mining_success_chance: "Mining Success Chance"
+ game_concept_mining_success_chance_no_prefix: "Success Chance"
+ game_concept_mining_success_chance_desc: "When setting out on a [GetActivityType('activity_mining').GetName] there is always a risk that you come back empty handed.\n\nThe main factors in a successful expedition are:\n$BULLET_WITH_TAB$[GetTrait('lifestyle_miner').GetName( GetNullCharacter )] [trait_level_track_xp|E]\n$BULLET_WITH_TAB$[GetCourtPositionType('overseer_of_the_mines_court_position').GetName()] [aptitude|E]\n $BULLET_WITH_TAB$[buildings|E], [terrain|E], and [development|E]\n$BULLET_WITH_TAB$Outcomes of events occuring during the Expedition \n\n $game_concept_mining_success_chance$ can never be higher than #V 70%#!.\n\n#weak Successful mining expeditions result in greater volumes of ores and gems that can be sold for more [gold_i|E][gold|E], or the discovery of entirely new mineral_resources.#!"
+ 
+ game_concept_mineral_resource: "Mineral Resource"
+ game_concept_mineral_resources: "Mineral Resources"
+ game_concept_resource: "Resource"
+ game_concept_resources: "Resources"
+ game_concept_mineral_resource_desc: "Mineral Resources can be found in [baronies|E] with Hill, Mountain and Desert Mountain [terrain|E] when Prospecting as part of a [GetActivityType('activity_mining').GetName]. These vary from common and mundane materials like Quartz or Iron, to rare and valuable materials like Gold and Diamonds. The rarity of different types of these resources varies across different mountain ranges.\n\nMechanically, these Mineral Resources \n$BULLET_WITH_TAB$Provide a small [gold|E] income bonus to the [barony|E]\n$BULLET_WITH_TAB$Unlock that resource's unique Mine [building|E]\n$BULLET_WITH_TAB$Enable Mining that [barony|E] in a [GetActivityType('activity_mining').GetName]\n$BULLET_WITH_TAB$Give access to materials for crafting [artifacts|E]"
+
+ game_concept_muhim: "The Muhim"
+ game_concept_muhim_desc: "Given the nigh-impossibility of reaching the distant city of Mecca, Islamic leaders have determined that those who venture to the Marree Mosque (Australia's first Muslim place of worship, or at least the first still standing) may consider that part of their sacred duty fulfilled. It is not strictly required, but those who fail to at least try are often looked down upon as though it were."
+
+ game_concept_the_bad_times: "The Bad Times"
+ game_concept_the_bad_times_tm: "The Bad Times™"
+ game_concept_the_bad_times_desc: "For some Centuries after The Event, Austrolasia was overrun by warlords and bandits who delighted in the chaos the fall of society brought. It is believed that the rapaciousness of this era is why so little pre-event history remains. Little detail is known about The Bad Times is known, save that it was bad for almost all involved. Hence, the Name."
+
+ game_concept_anglocath_conference: "Anglo-Catholic Conference"
+ game_concept_anglocath_conference_desc: "Some time before the 27th Century, leaders of the two largest branches of Australia's largest religion met in the City of Churches and agreed to put aside their differences. Decried by Catholics as being a pretense of true orthodoxy, and reviled by Anglicans who see it as a papist scheme, the unifying gesture has instead created yet another division in Australia's Christian community."
+ 
+ game_concept_father_of_australia: "Father of Australia"
+ game_concept_father_of_australia_desc: "The Father of Australia is not the literal father of the continent (except in some paganish tellings), nor is he the actual object of worship for Commonwealthers (save some heretical offshoots). Rather, he is considered an exceptionally pious being, who did more to bring forth the state of Common-wealth than anyone else. He is the best example to follow for those wishing to do the same."
+
+ game_concept_the_outback: "The Outback"
+ game_concept_australian_outback: "The Australian Outback"
+ game_concept_australian_outback_desc: "$game_concept_australian_outback$ represents the endless red plains of the Australian Interior, and the climate conditions that shape it, and is divided into three regions: Western, Central and Eastern.\n\nThe different [steppe_seasons|E] depict these both positive and adverse events, offering opportunities for special actions only available during that time, and modifying the [county_fertility|E] of each region.\n\nOnly [GetGovernment( 'nomad_government' ).GetName] and [herder|E] [rulers|E] take part in this [situation|E] and the [gurkhan|E] represents the most powerful ruler in the entire region."
+
+ game_concept_mana: "Mana"
+ game_concept_mana_desc: "Mana is the supernatural energy that permeates the universe. Anyone or anything can have mana. As opposed to notions of magic or psychic force, mana is a an intentional force that can be cultivated, cared for, and increased. It represents power, authority, ownership, status, influence, dignity, and respect derived from the gods. To the Māori, a person's mana is derived from their [whakapapa|El] and their wealth, in addition to their generosity."
+ 
+ game_concept_tapu: "Tapu"
+ game_concept_tapu_desc: "Tapu is something that is sacred, sacrosanct, inviolable. Things or places which are tapu must be left alone, and may not be approached or interfered with. In some cases, they should not even be spoken of. A violation of tapu can have dire consequences, including the death of the offender through sickness or at the hands of someone affected by the offence."
+
+ game_concept_utu: "Utu"
+ game_concept_utu_desc: "Utu is the concept of reciprocation and balance. To retain [mana|El], one must give an appropriate response to both friendly and antagonistic actions. That is, to maitain balance, kind acts must be reciprocated, debts repaid, and, when called for, revenge must be enacted."
+ 
+ game_concept_whakapapa: "Whakapapa"
+ game_concept_whakapapa_desc: "Typically translated as 'Geneaology', Whakapapa is someone's or something's long list of ancestors, the genealogical descent of all living things all the way to the gods, linking them to the land, the sea, the sky, and the universe. All living things, including rocks and mountains, are believed to possess it. Reciting one's whakapapa proclaims one's identity among the Māori, places oneself in a wider context, and links oneself to land and tribal groupings and their [mana|El]."
+ 
+ game_concept_iwi: "Iwi"
+ game_concept_iwi_desc: "Typically translated as 'tribes', the Iwi represent a group of hapū, or sub-tribes, with a common culture and ancestry, and can be thought of as a people or nation within a wider [waka|El] and Māoridom as a whole."
+
+ game_concept_waka: "Waka"
+ game_concept_waka_desc: "Waka literally means 'canoe' or 'vehicle', and also refers to the ancestors of Māori by where and when they arrived in Aotearoa: a total of seven canoes departed from their semi-mythical homeland of Hawaiki, and each gave rise to a number of their own [iwi|El]."
+ 
+ game_concept_treaty_of_waitangi: "Treaty of Waitangi"
+ game_concept_treaty_of_waitangi_desc: "Though the Event has made it's details muddy and uncertain, it is generally agreed upon that the Treaty of Waitangi was drafted when the Pākehā first began settling Aotearoa – or when Zealandia and Tangaroa were wed – and was later signed by many Māori across both islands. But the Pākehā refused to follow the treaty, leading to a century of war and bloody struggle. The Pākehā eventually came out on top, smothering the Māori under their culture, institutions, and weapons. But, through the thankless work of the Māori and sympathetic Pākehā, the need to rectify this injustice became clear and both peoples began to walk down the arduous road of peace and harmony, despite their bitter, violent past. Until the Event."
+ 
+#  game_concept_harrying_widget_i: "@harrying_widget!"
+#  game_concept_harrying_widget: "@harrying_widget! Harrying of the South (WIP)"
+#  game_concept_harrying_widget_desc: "(WIP: you see nothing) Taswegians of the North and Tassies of the South have been locked in perpetual rivalry for hundreds of years. Such a contest won't end until one culture dominates the other, or they somehow find a way to bury the hatchet.\n\nAs the situation progresses, actions they and other characters take will govern the [harrying_resistance|E] and [harrying_pacification|E] levels of the region.\n\n#TS Higher #EMP Resistance#! will lead to:#!\n$EFFECT_LIST_BULLET$Lower [cultural_acceptance|E]\n$EFFECT_LIST_BULLET$Lower [county_control|E]\n$EFFECT_LIST_BULLET$A higher chance of [claimant_factions|E] or even a [civil_war|E].\n\n#TS Higher #EMP Pacification#! will lead to:#!\n$EFFECT_LIST_BULLET$Higher [cultural_acceptance|E]\n$EFFECT_LIST_BULLET$Rising [dread|E] for the ruler of England\n$EFFECT_LIST_BULLET$Access to the $embrace_english_culture_decision$ [decision|E]."
+# ## TODO
+
+#  game_concept_harrying_resistance: "Rivalry"
+#  game_concept_harrying_resistance_desc: "Rivalry measures the current level of antagonism between Tassies and Taswegians. Assuming Resistance is #BOL higher#! than [harrying_pacification|E], it bestows effects at the following levels:\n\n#S Resistance above #V 7#!#!\n$EFFECT_LIST_BULLET$Anglo-Saxon/Norman [cultural_acceptance|E]: [EmptyScope.ScriptValue('miniscule_cultural_acceptance_loss')|0V] per month\n\n#S Resistance above #V 10#!#!\n$EFFECT_LIST_BULLET$Anglo-Saxon/Norman [cultural_acceptance|E]: [EmptyScope.ScriptValue('minor_cultural_acceptance_loss')|0V] per month\n$EFFECT_LIST_BULLET$Slightly increased chance of [claimant_factions|E] against the ruler of England\n\n#S Resistance above #V 13#!#!\n$EFFECT_LIST_BULLET$Anglo-Saxon/Norman [cultural_acceptance|E]: [EmptyScope.ScriptValue('medium_cultural_acceptance_loss')|0V] per month\n$EFFECT_LIST_BULLET$Somewhat increased chance of [claimant_factions|E] against the ruler of England\n$EFFECT_LIST_BULLET$[county_control|E] in all [counties|E] reduced by [EmptyScope.ScriptValue('minor_discontent_loss')|0V] every #V 3#! months for every [vassal|E] of England\n\n#S Resistance above #V 16#!#!\n$EFFECT_LIST_BULLET$Anglo-Saxon/Norman [cultural_acceptance|E]: [EmptyScope.ScriptValue('major_cultural_acceptance_loss')|0V] per month\n$EFFECT_LIST_BULLET$Greatly increased chance of [claimant_factions|E] against the ruler of England\n$EFFECT_LIST_BULLET$[county_control|E] in all [counties|E] reduced by [EmptyScope.ScriptValue('medium_discontent_loss')|0V] every #V 3#! months for every [vassal|E] of England"
+# ## TODO
+
+#  game_concept_harrying_pacification: "Fidelity"
+#  game_concept_harrying_pacification_desc: "Fidelity tracks the level of Tasmanian identity - which is to say, the distrust of Mainlanders as opposed to each other. Assuming Fidelity is #BOL higher#! than [harrying_resistance|E], it bestows effects at the following levels:\n\n#S Pacification above #V 5#!#!\n$EFFECT_LIST_BULLET$Anglo-Saxon/Norman [cultural_acceptance|E]: +[EmptyScope.ScriptValue('miniscule_cultural_acceptance_gain')|0V] per month\n\n#S Pacification above #V 8#!#!\n$EFFECT_LIST_BULLET$Anglo-Saxon/Norman [cultural_acceptance|E]: +[EmptyScope.ScriptValue('minor_cultural_acceptance_gain')|0V] per month\n$EFFECT_LIST_BULLET$Adds [dread_i]#V 1#! [dread|E] to the ruler of England per month\n\n#S Pacification above #V 11#!#!\n$EFFECT_LIST_BULLET$Anglo-Saxon/Norman [cultural_acceptance|E]: +[EmptyScope.ScriptValue('medium_cultural_acceptance_gain')|0V] per month\n$EFFECT_LIST_BULLET$Adds [dread_i]#V 2#! [dread|E] to the ruler of England per month\n\n#S Pacification above #V 14#!#!\n$EFFECT_LIST_BULLET$Anglo-Saxon/Norman [cultural_acceptance|E]: +[EmptyScope.ScriptValue('major_cultural_acceptance_gain')|0V] per month\n$EFFECT_LIST_BULLET$Adds [dread_i]#V 3#! [dread|E] to the ruler of England per month\n$EFFECT_LIST_BULLET$Enables the #V $embrace_english_culture_decision$#! [decision|E]"
+# ## TODO
+ 

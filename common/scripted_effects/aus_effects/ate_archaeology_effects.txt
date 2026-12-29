@@ -1,0 +1,55 @@
+﻿
+#If we have the archaeology Pilgrimage, determine what reward we are getting
+give_archaeology_type_reward_effect = {
+	if = {
+		limit = { has_character_flag = perfect_archaeology_reward }
+		add_character_modifier = {
+			modifier = pilgrimage_perfect_archaeology_reward_modifier
+			years = 5
+		}
+
+	}
+	if = {
+		limit = { has_character_flag = high_archaeology_reward }
+		add_character_modifier = {
+			modifier = pilgrimage_high_archaeology_reward_modifier
+			years = 5
+		}
+	}
+	if = {
+		limit = { has_character_flag = mid_archaeology_reward }
+		add_character_modifier = {
+			modifier = pilgrimage_mid_archaeology_reward_modifier
+			years = 5
+		}
+	}
+	if = {
+		limit = { has_character_flag = low_archaeology_reward }
+		add_character_modifier = {
+			modifier = pilgrimage_low_archaeology_reward_modifier
+			years = 5
+		}
+	}
+}
+
+
+archaeology_type_option_effect = {
+	involved_activity = {
+		if = {
+			limit = { activity_has_archaeology_pilgrimage_type_trigger = yes }
+			custom_tooltip = pilgrimage_archaeology_type_tt_positive
+			activity_special_type_progression_major = yes
+		}
+	}
+}
+
+#VERY boosting - very rare - Checks if you have the archaeology type and updates the activity_special_type_progression variable
+very_archaeology_type_option_effect = {
+	involved_activity = {
+		if = {
+			limit = { activity_has_archaeology_pilgrimage_type_trigger = yes }
+			custom_tooltip = pilgrimage_archaeology_type_tt_very_positive
+			activity_special_type_progression_massive = yes
+		}
+	}
+}

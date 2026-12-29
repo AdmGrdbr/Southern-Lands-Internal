@@ -1,4 +1,4 @@
-﻿ifs_override_doctrine_group = {
+ifs_override_doctrine_group = {
 	category = "not_creatable"
 
     doctrine_types = {
@@ -9,20 +9,49 @@
 doctrine_holy_building = {
 	category = "clergy"
 	
+    doctrine_types = {
+        doctrine_building_cathedral
+        doctrine_building_mosque
+        doctrine_building_synagogue
+        #doctrine_building_gurdwara
+        doctrine_building_temple_fire
+        doctrine_building_temple_harmonic
+        doctrine_building_temple_pagan
+        doctrine_building_temple_civic
+        doctrine_building_temple_other
+        # doctrine_building_grove
+    }
 
 }
 
 doctrine_christian_communion = {
     category = "main_group"
-
+    doctrine_types = {
+        communion_anglican_doctrine
+        communion_catholic_doctrine
+        communion_divergent_doctrine
+        communion_indigenous_doctrine
+        communion_protestant_doctrine
+        communion_orthodox_doctrine
+        communion_radical_doctrine
+    }
 }
 special_tolerance = {
 	category = "main_group"
-
+	doctrine_types = {
+        special_doctrine_progressive_revelation
+        special_doctrine_shema_yisrael
+        special_doctrine_supreme_being
+        special_doctrine_ecumenical_christian
+        special_doctrine_apostate
+        special_doctrine_ik_onkar
+    }
 }
 regional_tolerance = {
     category = "main_group"
-
+	doctrine_types = {
+        special_doctrine_treaty_of_waitangi
+    }
 }
 
 
@@ -32,7 +61,9 @@ is_universal_faith = {
 	is_available_on_create = {
 		has_doctrine = special_doctrine_is_universal_faith
 	}
-
+    doctrine_types = {
+        special_doctrine_is_universal_faith
+    }
 }
 
 is_dreamtime_faith = {
@@ -41,7 +72,9 @@ is_dreamtime_faith = {
 	is_available_on_create = {
 		has_doctrine = special_doctrine_is_dreamtime_faith
 	}
-
+    doctrine_types = {
+        special_doctrine_is_dreamtime_faith
+    }
 }
 
 ## Anachronous
@@ -52,7 +85,9 @@ is_memorial_faith = {
 	is_available_on_create = {
 		has_doctrine = special_doctrine_is_memorial_faith
 	}
-
+    doctrine_types = {
+        special_doctrine_is_memorial_faith
+    }
 }
 
 is_unionist_faith = {
@@ -61,7 +96,9 @@ is_unionist_faith = {
 	is_available_on_create = {
 		has_doctrine = special_doctrine_is_unionist_faith
 	}
-
+    doctrine_types = {
+        special_doctrine_is_unionist_faith
+    }
 }
 
 is_commonwealth_faith = {
@@ -70,7 +107,9 @@ is_commonwealth_faith = {
 	is_available_on_create = {
 		has_doctrine = special_doctrine_is_commonwealth_faith
 	}
-
+    doctrine_types = {
+        special_doctrine_is_commonwealth_faith
+    }
 }
 
 ## Folklore
@@ -80,7 +119,9 @@ is_stockmen_faith = {
 	is_available_on_create = {
 		has_doctrine = special_doctrine_is_stockmen_faith
 	}
-
+    doctrine_types = {
+        special_doctrine_is_stockmen_faith
+    }
 }
 
 is_automotive_faith = {
@@ -89,7 +130,9 @@ is_automotive_faith = {
 	is_available_on_create = {
 		has_doctrine = special_doctrine_is_automotive_faith
 	}
-
+    doctrine_types = {
+        special_doctrine_is_automotive_faith
+    }
 }
 
 is_excavator_faith = {
@@ -98,7 +141,9 @@ is_excavator_faith = {
 	is_available_on_create = {
 		has_doctrine = special_doctrine_is_excavator_faith
 	}
-
+    doctrine_types = {
+        special_doctrine_is_excavator_faith
+    }
 }
 
 is_bushranger_faith = {
@@ -107,7 +152,9 @@ is_bushranger_faith = {
 	is_available_on_create = {
 		has_doctrine = special_doctrine_is_bushranger_faith
 	}
-
+    doctrine_types = {
+        special_doctrine_is_bushranger_faith
+    }
 }
 
 is_environmentalist_faith = {
@@ -116,6 +163,8 @@ is_environmentalist_faith = {
 	is_available_on_create = {
 		has_doctrine = special_doctrine_is_environmentalist_faith
 	}
-
+    doctrine_types = {
+        special_doctrine_is_environmentalist_faith
+    }
 }
 

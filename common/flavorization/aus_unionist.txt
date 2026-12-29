@@ -1,0 +1,172 @@
+﻿
+baron_feudal_male_unionist = {
+	type = character
+	gender = male
+	special = holder
+	tier = barony
+	priority = 50
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+baron_feudal_female_unionist = {
+	type = character
+	gender = female
+	special = holder
+	tier = barony
+	priority = 50
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+barony_feudal_unionist = {
+	type = title
+	tier = barony
+	priority = 50
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+count_feudal_male_unionist = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 160
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+count_feudal_female_unionist = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 160
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+county_feudal_unionist = {
+	type = title
+	tier = county
+	priority = 160
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+duke_feudal_male_unionist = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 260
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+duke_feudal_female_unionist = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 260
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+duchy_feudal_unionist = {
+	type = title
+	tier = duchy
+	priority = 270
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+
+king_feudal_male_unionist = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 46
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+king_feudal_female_unionist = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 46
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+kingdom_feudal_unionist = {
+	type = title
+	tier = kingdom
+	priority = 46
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+emperor_feudal_male_unionist = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	priority = 101
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+emperor_feudal_female_unionist = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 101
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}
+empire_feudal_unionist = {
+	type = title
+	tier = empire
+	priority = 101
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	religions = { unionist_religion }
+}

@@ -19,31 +19,28 @@
 high_republic_government = {
 	government_rules = {
 		create_cadet_branches = yes
-		inherit_from_dynastic_government = no
 		rulers_should_have_dynasty = yes
+		dynasty_named_realms = no 
+		legitimacy = yes
+		administrative = yes
 		landless_playable = yes
-		noble_families = yes
-		legitimacy = no
-		use_as_base_on_landed = yes
-		treasury = yes
-		treasury_vassal_development = yes
-		replace_gold_cost_by_treasury = yes
-		house_aspirations = yes
-		government_ignores_rightful_liege_penalties = yes
-
-		dynasty_named_realms = no
+		allow_out_of_realm_inheritance = no
 		use_as_base_on_landed = yes
 		use_as_base_on_rank_up = yes
-		admin_allows_holding_multiple_primary_tier_titles = yes
+		treasury = yes
+		sticky_government = yes
+		inherit_from_dynastic_government = no
+		noble_families = yes
+		replace_gold_cost_by_treasury = yes
 		disable_regnal_numbers = yes
+		allow_accolades = yes
 	}
 	
 	domicile_type = estate
 	royal_court = top_liege
-	mechanic_type = administrative
 	main_administrative_tier = county
 	min_appointment_tier = county
-	minimum_provincial_maa_tier = county
+	minimum_provincial_maa_tier = duchy
 
 	fallback = 10
 	
@@ -55,50 +52,46 @@ high_republic_government = {
 	
 	character_modifier = {
 		# LEVIES & TAXES
-		levy_size = -0.2
+		levy_size = -0.5
 		feudal_government_tax_contribution_mult = -0.5
 		feudal_government_levy_contribution_mult = -0.5
+		clan_government_tax_contribution_mult = -0.5
+		clan_government_levy_contribution_mult = -0.5
+		# MEN-AT-ARMS
+		#men_at_arms_cap = -2
+		#men_at_arms_limit = -2
 		# KNIGHTS
-		knight_limit = -1
+		knight_limit = -5
+		# VASSALS
+		#vassal_limit = 100
 		# DOMAIN
-		domain_limit_max = 5 # Raised further by manor
+		domain_limit = -1 #domain_limit_max = 1 # Raised further by manor
 		domain_tax_mult = 0.3
-		ignore_negative_opinion_of_culture = yes
-		# MERCENARIES
-		mercenary_hire_cost_mult = 2
+		# DIPLOMATIC
+		#diplomatic_range_mult = 2
 
 		# Vassals get Treasury income that is this percentage less than their taxes to their liege
 		monthly_treasury_from_liege_mult = -0.15
 	}
-
 	top_liege_character_modifier = {
 		# 85% of vassal income goes to the treasury
 		monthly_treasury_from_vassals = 0.85
+		men_at_arms_maintenance = 1.5
+		men_at_arms_recruitment_cost = 1
 	}
 
 	flags = {
 		government_is_high_republic
-		government_is_administrative  #Double-check this is functioning; was causing issues initially
+		government_is_administrative
+
+		# These flags only exist for loc and in-game descriptions
 		government_has_influence
 		government_has_treasury
-		government_has_powerful_families
-		government_uses_administrative_house_aspirations
-		# These flags only exist for loc and in-game descriptions
-		government_has_estate
 		government_has_title_men_at_arms
+		government_has_powerful_families
 		government_is_settled
 		government_uses_domicile_but_not_adventurer
 		government_uses_domain_limit
-		government_uses_admin_province_obligations
-		government_uses_imperial_bureaucracy
-		government_uses_salary_budget
-		government_uses_military_budget
-		government_uses_ministry_budget #Ranger added to test
-		government_has_county_tier_noble_families #ATE added from celestial
-	}
-	
-	can_get_government = {
-		has_tgp_dlc_trigger = yes
 	}
 	
 	mechanic_type = administrative
@@ -107,3 +100,68 @@ high_republic_government = {
 	
 	color = {214 2 19}
 }
+
+
+#######
+##Vanilla (non-DLC) govs
+#######
+
+# vanilla_high_republic_government = {
+# 	government_rules = {
+# 		create_cadet_branches = yes
+# 		rulers_should_have_dynasty = yes
+# 		dynasty_named_realms = no 
+# 		royal_court = yes
+# 		legitimacy = yes
+# 		#TODO test administrative features in imperial
+# 		#administrative = yes
+# 		#landless_playable = yes
+# 		#use_as_base_on_landed = yes
+# 		#use_as_base_on_rank_up = yes
+# 		#inherit_from_dynastic_government = no
+# 	}
+	
+# 	#TODO test administrative features in imperial
+# 	#domicile_type = estate
+# 	#flag = government_is_administrative
+# 	##
+# 	### These flags only exist for loc and in-game descriptions
+# 	#flag = government_has_influence
+# 	#flag = government_has_title_men_at_arms
+# 	#flag = government_has_powerful_families
+
+# 	primary_holding = castle_holding
+# 	valid_holdings = { city_holding }
+# 	required_county_holdings = { city_holding castle_holding church_holding }
+	
+# 	vassal_contract_group = vanilla_high_republic_vassal
+# 	#vassal_contract = {
+# 	#	feudal_government_taxes
+# 	#	feudal_government_levies
+# 	#	high_republic_gerrymandering
+# 	#	religious_rights_imperial #religious freedom by default
+# 	#	fortification_rights
+# 	#	coinage_rights
+# 	#	succession_rights
+# 	#	war_declaration_rights
+# 	#	council_rights
+# 	#	title_revocation_rights
+# 	#	#jizya_special_rights
+# 	#}
+	
+# 	#character_modifier = {
+# 	#	levy_size = -0.5
+# 	#	feudal_government_tax_contribution_mult = -0.5
+# 	#	feudal_government_levy_contribution_mult = -0.5
+# 	#	kinship_government_tax_contribution_mult = -0.5
+# 	#	kinship_government_levy_contribution_mult = -0.5
+# 	#	men_at_arms_cap = -2
+# 	#	men_at_arms_limit = -2
+# 	#	knight_limit = -5
+# 	#	#vassal_limit = 100
+# 	#}
+
+# 	# Use flags instead of has_government for moddability if possible (i.e., wherever not visible to the player).
+# 	flag = government_is_high_republic
+# 	color = {212 2 17}
+# }

@@ -1,0 +1,1178 @@
+﻿namespace = high_republic_event
+
+
+high_republic_event.0020 = {
+	type = character_event
+	title = high_republic_event.0020.t
+	desc = high_republic_event.0020.desc
+	theme = emperor
+	
+	override_background = {
+		trigger = {
+			scope:story_char = {
+				has_character_flag = ep3_new_emperor_afield
+				location = {
+					OR = {
+						terrain = desert
+						terrain = drylands
+						terrain = oasis
+						terrain = desert_mountains
+						terrain = floodplains
+					}
+				}
+			}
+		}
+		reference = ce1_legendary_oasis
+	}
+	override_background = {
+		trigger = {
+			scope:story_char = {
+				has_character_flag = ep3_new_emperor_afield
+				location = {
+					NOR = {
+						terrain = desert
+						terrain = drylands
+						terrain = oasis
+						terrain = desert_mountains
+						terrain = floodplains
+					}
+				}
+			}
+		}
+		reference = ce1_legendary_spring
+	}
+	left_portrait = {
+		character = scope:story_char
+		animation = acknowledging
+	}
+	lower_right_portrait = top_liege.primary_heir
+	trigger = {
+		exists = scope:story_char
+		scope:story_char = {
+			is_alive = yes
+		}
+		top_liege = {
+			this = scope:story_char
+		}
+	}
+	immediate = {
+		play_sound_effect = "event:/DLC/EP3/SFX/Stingers/Byzantine_Flavor/ep3_mx_sting_byzantineflavor_become_emperor"
+		save_scope_as = root_scope
+		if = {
+			limit = {
+				scope:story_char = {
+					OR = {
+						is_travelling = yes
+						is_in_army = yes
+					}
+					#Is not at sea
+					location = {
+						exists = holder
+					}
+				}
+			}
+			scope:story_char = {
+				add_character_flag = {
+					flag = ep3_new_emperor_afield
+					days = 30
+				}
+			}
+		}
+		scope:story_char = {
+			location = {
+				save_scope_as = emp_location
+			}
+		}
+	}
+	#My positive relation? This is amazing news!
+	option = {
+		name = high_republic_event.0020.a
+		trigger = {
+            NOT = {
+                 is_independent_ruler=yes
+            }
+			OR = {
+				has_relation_friend = scope:story_char
+				has_relation_potential_friend = scope:story_char
+				has_relation_lover = scope:story_char
+				has_relation_soulmate = scope:story_char
+				is_allied_to = scope:story_char
+				is_close_family_of = scope:story_char
+				house = scope:story_char.house
+				is_spouse_of = scope:story_char
+			}
+			NOR = {
+				has_relation_rival = scope:story_char
+				reverse_opinion = {
+					target = scope:story_char
+					value <= -25
+				}
+			}
+		}
+		if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 5
+				}
+			}
+			add_gold = medium_gold_value
+			change_influence = medium_influence_gain
+			custom_tooltip = ep3_succession_high_legitimacy_tooltip
+		}
+		else_if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 4
+				}
+			}
+			add_gold = medium_gold_value
+			change_influence = minor_influence_gain
+			custom_tooltip = ep3_succession_high_legitimacy_tooltip
+		}
+		else_if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 3
+				}
+			}
+			add_gold = minor_gold_value
+			reverse_add_opinion = {
+				modifier = pleased_opinion
+				target = scope:story_char
+				opinion = 5
+			}
+		}
+		else_if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 2
+				}
+			}
+			add_gold = minor_gold_value
+			scope:story_char = {
+				add_opinion = {
+					modifier = pleased_opinion
+					target = root
+					opinion = 10
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 1
+				}
+			}
+			scope:story_char = {
+				add_opinion = {
+					modifier = pleased_opinion
+					target = root
+					opinion = 15
+				}
+			}
+			add_gold = tiny_gold_value
+			custom_tooltip = ep3_succession_low_legitimacy_tooltip
+		}
+		else = {
+			scope:story_char = {
+				add_opinion = {
+					modifier = pleased_opinion
+					target = root
+					opinion = 20
+				}
+			}
+			add_gold = tiny_gold_value
+			change_influence = miniscule_influence_loss
+			custom_tooltip = ep3_succession_low_legitimacy_tooltip
+		}
+		hidden_effect = {
+			add_opinion = {
+				modifier = loyalty_opinion
+				target = scope:story_char
+				opinion = 10
+			}
+		}
+		if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level <= 1
+				}
+			}
+			stress_impact = {
+				base = minor_stress_impact_loss
+				greedy = miniscule_stress_impact_loss
+			}
+		}
+		else = {
+			stress_impact = {
+				base = medium_stress_impact_loss
+				greedy = miniscule_stress_impact_loss
+			}
+		}
+		
+		ai_chance = {
+			base = 100
+			ai_value_modifier = {
+				ai_boldness = -1
+				ai_honor = 1
+				ai_energy = 1
+			}
+			modifier = {
+				add = 50
+				has_trait = loyal
+			}
+			modifier = {
+				add = 50
+				has_trait = greedy
+			}
+			modifier = {
+				add = 50
+				scope:story_char = {
+					influence_level >= 3
+				}
+			}
+			modifier = {
+				add = 50
+				scope:story_char = {
+					influence_level >= 4
+				}
+			}
+			modifier = {
+				add = 25
+				scope:story_char = {
+					legitimacy_level >= 3
+				}
+			}
+			modifier = {
+				add = 25
+				scope:story_char = {
+					legitimacy_level >= 4
+				}
+			}
+			modifier = {
+				add = 25
+				scope:story_char = {
+					legitimacy_level >= 5
+				}
+			}
+			modifier = {
+				add = -25
+				scope:story_char = {
+					legitimacy_level <= 2
+				}
+			}
+			modifier = {
+				add = -25
+				scope:story_char = {
+					legitimacy_level <= 1
+				}
+			}
+			modifier = {
+				add = -25
+				scope:story_char = {
+					legitimacy_level <= 0
+				}
+			}
+			modifier = {
+				add = 50
+				opinion = {
+					target = scope:story_char
+					value >= 75
+				}
+			}
+			modifier = {
+				add = 25
+				opinion = {
+					target = scope:story_char
+					value >= 25
+				}
+			}
+			modifier = {
+				add = -25
+				opinion = {
+					target = scope:story_char
+					value < 0
+				}
+			}
+			modifier = {
+				add = -25
+				opinion = {
+					target = scope:story_char
+					value <= -25
+				}
+			}
+			modifier = {
+				add = -25
+				opinion = {
+					target = scope:story_char
+					value <= -75
+				}
+			}
+		}
+	}
+	#I am a detractor of this emperor
+	option = {
+		name = high_republic_event.0020.b
+		flavor = high_republic_event.0020.b.flavor
+        trigger = {
+            NOT = {
+                 is_independent_ruler=yes
+            }
+        }
+		if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 5
+				}
+			}
+			if = {
+				limit = {
+					scope:previous_holder = {
+						is_alive = yes
+						NOR = {
+							has_character_flag = abdicated_from_throne
+							this = root
+						}
+					}
+				}
+				scope:previous_holder = {
+					add_opinion = {
+						modifier = grateful_opinion
+						target = root
+						opinion = 80
+					}
+				}
+				if = {
+					limit = {
+						has_multiple_players = no
+						is_ai = no
+						scope:previous_holder = {
+							is_ruler = no
+							NOT = {
+								has_relation_rival = root
+							}
+						}
+					}
+					add_courtier = scope:previous_holder
+					scope:previous_holder = {
+						every_traveling_family_member = {
+							limit = {
+								NOT = {
+									this = scope:previous_holder
+								}
+							}
+							root = { add_courtier = prev }
+							hidden_effect = {
+								return_to_court = yes
+							}
+						}
+					}
+				}
+			}
+			change_influence = major_influence_loss
+			scope:story_char = {
+				add_opinion = {
+					modifier = opposition_opinion
+					target = root
+					opinion = -80
+				}
+			}
+			#Add modifier
+			add_character_modifier = {
+				modifier = ep3_head_of_opposition_modifier
+				years = 10
+			}
+			custom_tooltip = ep3_succession_high_legitimacy_tooltip
+		}
+		else_if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 4
+				}
+			}
+			if = {
+				limit = {
+					scope:previous_holder = {
+						is_alive = yes
+						NOR = {
+							has_character_flag = abdicated_from_throne
+							this = root
+						}
+					}
+				}
+				scope:previous_holder = {
+					add_opinion = {
+						modifier = grateful_opinion
+						target = root
+						opinion = 60
+					}
+				}
+				if = {
+					limit = {
+						has_multiple_players = no
+						is_ai = no
+						scope:previous_holder = {
+							is_ruler = no
+							NOT = {
+								has_relation_rival = root
+							}
+						}
+					}
+					add_courtier = scope:previous_holder
+					scope:previous_holder = {
+						every_traveling_family_member = {
+							limit = {
+								NOT = {
+									this = scope:previous_holder
+								}
+							}
+							root = { add_courtier = prev }
+							hidden_effect = {
+								return_to_court = yes
+							}
+						}
+					}
+				}
+			}
+			change_influence = medium_influence_loss
+			scope:story_char = {
+				add_opinion = {
+					modifier = opposition_opinion
+					target = root
+					opinion = -40
+				}
+			}
+			#Add modifier
+			add_character_modifier = {
+				modifier = ep3_head_of_opposition_modifier
+				years = 5
+			}
+			custom_tooltip = ep3_succession_high_legitimacy_tooltip
+		}
+		else_if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 3
+				}
+			}
+			if = {
+				limit = {
+					scope:previous_holder = {
+						is_alive = yes
+						NOR = {
+							has_character_flag = abdicated_from_throne
+							this = root
+						}
+					}
+				}
+				scope:previous_holder = {
+					add_opinion = {
+						modifier = grateful_opinion
+						target = root
+						opinion = 40
+					}
+				}
+				if = {
+					limit = {
+						has_multiple_players = no
+						is_ai = no
+						scope:previous_holder = {
+							is_ruler = no
+							NOT = {
+								has_relation_rival = root
+							}
+						}
+					}
+					add_courtier = scope:previous_holder
+					scope:previous_holder = {
+						every_traveling_family_member = {
+							root = { add_courtier = prev }
+							hidden_effect = {
+								return_to_court = yes
+							}
+						}
+					}
+				}
+			}
+			add_prestige = medium_prestige_gain
+			change_influence = miniscule_influence_gain
+			scope:story_char = {
+				add_opinion = {
+					modifier = opposition_opinion
+					target = root
+					opinion = -50
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 2
+				}
+			}
+			if = {
+				limit = {
+					scope:previous_holder = {
+						is_alive = yes
+						NOR = {
+							has_character_flag = abdicated_from_throne
+							this = root
+						}
+					}
+				}
+				scope:previous_holder = {
+					add_opinion = {
+						modifier = grateful_opinion
+						target = root
+						opinion = 20
+					}
+				}
+			}
+			add_prestige = minor_prestige_gain
+			change_influence = minor_influence_gain
+			scope:story_char = {
+				add_opinion = {
+					modifier = opposition_opinion
+					target = root
+					opinion = -40
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 1
+				}
+			}
+			if = {
+				limit = {
+					scope:previous_holder = {
+						is_alive = yes
+						NOR = {
+							has_character_flag = abdicated_from_throne
+							this = root
+						}
+					}
+				}
+				scope:previous_holder = {
+					add_opinion = {
+						modifier = grateful_opinion
+						target = root
+						opinion = 10
+					}
+				}
+			}
+			add_prestige = miniscule_prestige_gain
+			change_influence = medium_influence_gain
+			scope:story_char = {
+				add_opinion = {
+					modifier = opposition_opinion
+					target = root
+					opinion = -40
+				}
+			}
+			custom_tooltip = ep3_succession_low_legitimacy_tooltip
+		}
+		else = {
+			change_influence = medium_influence_gain
+			scope:story_char = {
+				add_opinion = {
+					modifier = opposition_opinion
+					target = root
+					opinion = -20
+				}
+			}
+			custom_tooltip = ep3_succession_low_legitimacy_tooltip
+		}
+		hidden_effect = {
+			add_opinion = {
+				modifier = contempt_opinion
+				target = scope:story_char
+				opinion = -20
+			}
+		}
+
+		if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 4
+				}
+			}
+			stress_impact = {
+				trusting = medium_stress_impact_gain
+				content = medium_stress_impact_gain
+				paranoid = medium_stress_impact_gain
+				craven = medium_stress_impact_gain
+				humble = medium_stress_impact_gain
+				loyal = medium_stress_impact_gain
+			}
+		}
+		else = {
+			stress_impact = {
+				loyal = medium_stress_impact_gain
+			}
+		}
+		ai_chance = {
+			base = 0
+			ai_value_modifier = {
+				ai_boldness = 1
+				ai_vengefulness = 1
+				ai_energy = 1
+			}
+			modifier = {
+				add = 50
+				has_trait = disloyal
+			}
+			modifier = {
+				add = -50
+				house ?= scope:story_char.house
+			}
+			modifier = {
+				add = -100
+				scope:story_char = {
+					has_hook = root
+				}
+			}
+			modifier = {
+				add = 25
+				scope:story_char = {
+					influence_level <= 1
+				}
+			}
+			modifier = {
+				add = -50
+				scope:story_char = {
+					influence_level >= 3
+				}
+			}
+			modifier = {
+				add = -50
+				scope:story_char = {
+					influence_level >= 4
+				}
+			}
+			modifier = {
+				add = -25
+				scope:story_char = {
+					legitimacy_level >= 3
+				}
+			}
+			modifier = {
+				add = -25
+				scope:story_char = {
+					legitimacy_level >= 4
+				}
+			}
+			modifier = {
+				add = -25
+				scope:story_char = {
+					legitimacy_level >= 5
+				}
+			}
+			modifier = {
+				add = 25
+				scope:story_char = {
+					legitimacy_level <= 2
+				}
+			}
+			modifier = {
+				add = 25
+				scope:story_char = {
+					legitimacy_level <= 1
+				}
+			}
+			modifier = {
+				add = 25
+				scope:story_char = {
+					legitimacy_level <= 0
+				}
+			}
+			modifier = {
+				add = -50
+				opinion = {
+					target = scope:story_char
+					value >= 75
+				}
+			}
+			modifier = {
+				add = -25
+				opinion = {
+					target = scope:story_char
+					value > 0
+				}
+			}
+			modifier = {
+				add = 25
+				opinion = {
+					target = scope:story_char
+					value <= -25
+				}
+			}
+			modifier = {
+				add = 25
+				opinion = {
+					target = scope:story_char
+					value <= -50
+				}
+			}
+			modifier = {
+				add = 25
+				opinion = {
+					target = scope:story_char
+					value <= -75
+				}
+			}
+			modifier = {
+				factor = 0
+				has_trait = loyal
+			}
+			modifier = {
+				factor = 0
+				scope:story_char = {
+					legitimacy_level >= 4
+				}
+				OR = {
+					has_trait = trusting
+					has_trait = content
+					has_trait = paranoid
+					has_trait = craven
+					has_trait = humble
+				}
+			}
+		}
+	}
+	#I am a supporter of this story_char
+	option = {
+		name = high_republic_event.0020.c
+        trigger = {
+            NOT = {
+                 is_independent_ruler=yes
+            }
+        }
+		flavor = {
+			first_valid = {
+				triggered_desc = {
+					trigger = {
+						scope:story_char = {
+							legitimacy_level >= 4
+						}
+					}
+					desc = high_republic_event.0020.c.flavor_high_legit
+				}
+				triggered_desc = {
+					trigger = {
+						scope:story_char = {
+							legitimacy_level <= 1
+						}
+					}
+					desc = high_republic_event.0020.c.flavor_low_legit
+				}
+				desc = high_republic_event.0020.c.flavor_med_legit
+			}
+		}
+		#High legitimacy: gain influence and a little opinion with emp
+		#Low legitimacy: lose opinion and gain big opinion with emp
+		
+		if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 5
+				}
+			}
+			change_influence = medium_influence_gain
+			custom_tooltip = ep3_succession_high_legitimacy_tooltip
+		}
+		else_if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 4
+				}
+			}
+			reverse_add_opinion = {
+				modifier = support_opinion
+				target = scope:story_char
+				opinion = 10
+			}
+			change_influence = minor_influence_gain
+			custom_tooltip = ep3_succession_high_legitimacy_tooltip
+		}
+		else_if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 3
+				}
+			}
+			change_influence = miniscule_influence_loss
+			reverse_add_opinion = {
+				modifier = support_opinion
+				target = scope:story_char
+				opinion = 10
+			}
+		}
+		else_if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 2
+				}
+			}
+			change_influence = minor_influence_loss
+			scope:story_char = {
+				add_opinion = {
+					modifier = support_opinion
+					target = root
+					opinion = 20
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level >= 1
+				}
+			}
+			scope:story_char = {
+				add_opinion = {
+					modifier = support_opinion
+					target = root
+					opinion = 30
+				}
+			}
+			change_influence = medium_influence_loss
+			custom_tooltip = ep3_succession_low_legitimacy_tooltip
+		}
+		else = {
+			scope:story_char = {
+				add_opinion = {
+					modifier = support_opinion
+					target = root
+					opinion = 50
+				}
+			}
+			change_influence = major_influence_loss
+			custom_tooltip = ep3_succession_low_legitimacy_tooltip
+		}
+		hidden_effect = {
+			add_opinion = {
+				modifier = loyalty_opinion
+				target = scope:story_char
+				opinion = 10
+			}
+		}
+		if = {
+			limit = {
+				scope:story_char = {
+					legitimacy_level <= 1
+				}
+			}
+			stress_impact = {
+				arrogant = medium_stress_impact_gain
+				paranoid = medium_stress_impact_gain
+				craven = medium_stress_impact_gain
+				ambitious = medium_stress_impact_gain
+				disloyal = medium_stress_impact_gain
+				fickle = medium_stress_impact_gain
+			}
+		}
+		else = {
+			stress_impact = {
+				disloyal = medium_stress_impact_gain
+			}
+		}
+		
+		ai_chance = {
+			base = 0
+			ai_value_modifier = {
+				ai_boldness = -1
+				ai_honor = 1
+				ai_energy = 1
+			}
+			modifier = {
+				add = 100
+				has_trait = loyal
+			}
+			modifier = {
+				add = 50
+				house ?= scope:story_char.house
+			}
+			modifier = {
+				add = 100
+				scope:story_char = {
+					has_hook = root
+				}
+			}
+			modifier = {
+				add = -25
+				scope:story_char = {
+					influence_level <= 1
+				}
+			}
+			modifier = {
+				add = 50
+				scope:story_char = {
+					influence_level >= 3
+				}
+			}
+			modifier = {
+				add = 50
+				scope:story_char = {
+					influence_level >= 4
+				}
+			}
+			modifier = {
+				add = 25
+				scope:story_char = {
+					legitimacy_level >= 3
+				}
+			}
+			modifier = {
+				add = 25
+				scope:story_char = {
+					legitimacy_level >= 4
+				}
+			}
+			modifier = {
+				add = 25
+				scope:story_char = {
+					legitimacy_level >= 5
+				}
+			}
+			modifier = {
+				add = -25
+				scope:story_char = {
+					legitimacy_level <= 2
+				}
+			}
+			modifier = {
+				add = -25
+				scope:story_char = {
+					legitimacy_level <= 1
+				}
+			}
+			modifier = {
+				add = -25
+				scope:story_char = {
+					legitimacy_level <= 0
+				}
+			}
+			modifier = {
+				add = 50
+				opinion = {
+					target = scope:story_char
+					value >= 75
+				}
+			}
+			modifier = {
+				add = 25
+				opinion = {
+					target = scope:story_char
+					value >= 25
+				}
+			}
+			modifier = {
+				add = -25
+				opinion = {
+					target = scope:story_char
+					value < 0
+				}
+			}
+			modifier = {
+				add = -25
+				opinion = {
+					target = scope:story_char
+					value <= -25
+				}
+			}
+			modifier = {
+				add = -25
+				opinion = {
+					target = scope:story_char
+					value <= -75
+				}
+			}
+			modifier = {
+				factor = 0
+				has_trait = disloyal
+			}
+			modifier = {
+				factor = 0
+				scope:story_char = {
+					legitimacy_level <= 1
+				}
+				OR = {
+					has_trait = disloyal
+					has_trait = arrogant
+					has_trait = craven
+					has_trait = paranoid
+					has_trait = ambitious
+					has_trait = fickle
+				}
+			}
+		}
+	}
+	#No opinion...
+	option = {
+		name = high_republic_event.0020.d
+        trigger = {
+            NOT = {
+                 is_independent_ruler=yes
+            }
+        }
+		ai_chance = {
+			base = 50
+			ai_value_modifier = {
+				ai_energy = -1
+				ai_sociability = -1
+			}
+		}
+	}
+    option = {
+		name = high_republic_event.0020.e
+        trigger = {
+           
+                is_independent_ruler=yes
+            
+        }
+		add_legitimacy=20
+        add_prestige=50
+		
+        #change_influence = {
+        #    value = miniscule_influence_gain
+        #    multiply = 3
+        #}
+		
+		# Special influence cost for being re-elected
+		save_scope_value_as = {
+			name = influence_ratio_lost_on_reelection
+			value = {
+				value = -0.5
+				#frequent elections diminish this cost
+				if = {
+					limit = {
+						has_realm_law_flag = has_election_span_0 
+					}
+					multiply = 0.5
+				}
+				else_if = {
+					limit = {
+						has_realm_law_flag = has_election_span_1 
+					}
+					multiply = 0.75
+				}
+			}
+		}
+		change_influence = {
+			value = {
+				value = influence
+				multiply = scope:influence_ratio_lost_on_reelection
+			}
+		}
+	}
+	#I'm too old for this...
+	option = {
+		name = high_republic_event.0020.f
+        trigger = {
+                is_independent_ruler=yes
+				primary_title = {
+					any_title_heir = {
+						count = 1
+						this = root.primary_heir
+					}
+				}
+        }
+		ai_chance = {
+			base = -100
+			ai_value_modifier = {
+				ai_energy = -1
+			}
+			modifier = {
+				add = 50
+				has_trait = incapable
+			}
+			modifier = {
+				add = 25
+				has_trait = infirm
+			}
+		}
+		add_legitimacy=20
+        add_prestige=50
+		
+        change_influence = {
+            value = miniscule_influence_gain
+            multiply = 3
+        }
+		
+		root.primary_heir = {
+			save_scope_as = my_heir
+		}
+
+		random_owned_story = {
+			limit = { story_type = high_republic_manager }
+			end_story = yes
+		}
+		depose = yes
+		
+		scope:my_heir = {
+			if = {
+				limit = {
+					NOT = {
+							any_owned_story = {
+										story_type = high_republic_manager
+									}
+						}
+				}
+				
+				create_story = high_republic_manager
+			}
+			set_variable = {
+				name = last_election_date_year
+				value = current_year
+			}
+			set_variable = {
+				name = election_date_year
+				value = var:last_election_date_year
+			}
+			
+			set_variable = {
+				name = election_date_month
+				value = current_month
+			}
+			set_variable = {
+				name = election_date_day
+				value = current_day
+			}
+			if = {
+				limit = { 
+					has_realm_law_flag = has_election_span_0 
+					NOT = {has_realm_law_flag = has_election_span_1}
+					NOT = {has_realm_law_flag = has_election_span_2}
+				}
+				change_variable = {
+					name = election_date_year
+					add = 5
+				}
+			}
+			else_if = {
+				limit = { 
+					has_realm_law_flag = has_election_span_1 
+					NOT = {has_realm_law_flag = has_election_span_0}
+					NOT = {has_realm_law_flag = has_election_span_2}
+				}
+				change_variable = {
+					name = election_date_year
+					add = 10
+				}
+			}
+			else_if = {
+				limit = { 
+					has_realm_law_flag = has_election_span_2 
+					NOT = {has_realm_law_flag = has_election_span_1}
+					NOT = {has_realm_law_flag = has_election_span_0}
+				}
+				change_variable = {
+					name = election_date_year
+					add = 20
+				}
+			}
+		}
+	}
+}

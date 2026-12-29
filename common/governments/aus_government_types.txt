@@ -1,0 +1,159 @@
+﻿# customary_government = {
+#	rulers_should_have_dynasty = yes
+#	affected_by_development = no
+#	regiments_prestige_as_gold = yes
+#	supply_limit_mult_for_others = -0.5
+#	primary_holding = tribal_holding
+#	required_county_holdings = { tribal_holding church_holding }
+#	royal_court = yes
+#	
+#	preferred_religions = { dreamtime_religion }
+#
+#	always_use_patronym = yes	
+#
+#	vassal_contract = { 
+#		tribal_government_obligations
+#		council_rights
+#	}
+#	
+#	character_modifier = {
+#		close_relative_opinion = 20
+#		dynasty_house_opinion = 10
+#		army_maintenance_mult = -0.5
+#
+#		feudal_government_vassal_opinion = -30
+#		clan_government_vassal_opinion = -20
+#		republic_government_vassal_opinion = -10
+#		
+#		character_travel_safety = 20
+#	
+#		ai_war_chance = -0.3
+#		monthly_piety = 0.2
+#	}
+#	
+#	flag = government_can_raid_rule
+#	# Use flags instead of has_government for moddability if possible (i.e., wherever not visible to the player).
+#	flag = government_is_customary
+#	color = hsv{ 155 0 0 }
+#}
+
+
+# nomadic_government = {
+#     government_rules = {
+# 		rulers_should_have_dynasty = yes
+# 		regiments_prestige_as_gold = yes
+# 		royal_court = yes
+# 		legitimacy = yes
+#     }
+#     preferred_religions = { 
+# 		stockmen_religion 
+# 		automotive_religion
+# 	}
+# 	primary_heritages = {
+# 		heritage_red_centre
+# 		heritage_sandgroper
+# 		heritage_squatter
+# 		heritage_western_desert
+# 		heritage_ngumpit
+# 		heritage_nunga
+# 		heritage_yamatji
+# 	}
+#     supply_limit_mult_for_others = -0.75
+# 	primary_holding = tribal_holding
+# 	required_county_holdings = { tribal_holding }
+	
+# 	valid_holdings = { castle_holding } # city_holding church_holding }
+    
+#     affected_by_development = no
+	
+# 	house_unity = clan_house_unity #let's test it
+
+# 	vassal_contract = { tribal_government_obligations }
+
+# 	ai = {
+# 		use_legends = yes
+# 	}
+
+# 	character_modifier = {
+# 		title_creation_cost_mult = -0.5
+# 		army_maintenance_mult = -0.5
+		
+#         feudal_government_vassal_opinion = -10
+# 		clan_government_vassal_opinion = -10
+# 		republic_government_vassal_opinion = -10
+		
+#         character_travel_safety = 10
+
+#         ai_war_chance = 0.8
+# 		monthly_prestige = 0.2
+# 	}	
+	
+#     flag = government_can_raid_rule
+# 	flag = government_has_house_unity
+# 	flag = government_is_nomadic
+# 	flag = government_is_tribal
+# 	color = { 255 204 51 }
+# }
+
+# agrarian_government = {
+#     government_rules = {
+# 		create_cadet_branches = yes
+# 		rulers_should_have_dynasty = yes
+# 		regiments_prestige_as_gold = yes
+# 		dynasty_named_realms = yes
+# 		royal_court = yes
+# 		legitimacy = yes
+#     }
+# 	fallback = 2
+#     preferred_religions = { 
+# 		stockmen_religion
+# 		excavator_religion
+# 	}
+# 	primary_heritages = {
+# 		heritage_squatter
+# 		heritage_jarrah
+# 		heritage_coraline
+# 		heritage_nyungan
+# 		heritage_murri
+# 		heritage_top_end
+# 		heritage_marrngu
+# 		heritage_pama
+# 		heritage_arnhem
+# 	}
+#     supply_limit_mult_for_others = -0.25
+# 	primary_holding = castle_holding
+# 	valid_holdings = { tribal_holding }
+# 	required_county_holdings = { castle_holding city_holding church_holding }
+
+# 	vassal_contract = {
+# 		feudal_government_taxes
+# 		feudal_government_levies
+# 		special_contract
+# 		religious_rights
+# 		fortification_rights
+# 		coinage_rights
+# 		succession_rights
+# 		war_declaration_rights
+# 		council_rights
+# 		title_revocation_rights
+# 	}
+
+# 	ai = {
+# 		use_legends = yes
+# 	}
+
+# 	character_modifier = {	
+# 		city_holding_build_gold_cost = 0.5	
+#         castle_holding_build_gold_cost = 0.5	
+#         church_holding_build_gold_cost = 0.5	
+# 		character_travel_safety = 10
+# 		ai_war_chance = 0.25
+# 		monthly_prestige = 0.2
+# 	}	
+	
+#     flag = government_can_raid_rule
+# 	flag = government_is_agrarian
+# 	flag = government_is_feudal
+
+# 	color = { 111 231 27 }
+# }

@@ -1,0 +1,289 @@
+﻿jaffa = {
+	color = { 230 237 255 }
+	created = 10.1.1
+    history_loc_override = pakeha_history_loc
+	
+	ethos = ethos_egalitarian
+	heritage = heritage_pakeha
+	language = language_kiwii
+	martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_xenophilic #Auckland's incredibly diverse demographics, both historically and contemporary
+		tradition_religion_blending #Auckland's incredibly diverse demographics, both historically and contemporary
+		tradition_culture_blending #Auckland's incredibly diverse demographics, both historically and contemporary
+		tradition_seafaring #Long history of naval economy
+		tradition_culinary_art # Foodie Capital of New Zealand
+	}
+	
+	name_list = name_list_jaffa
+	
+	coa_gfx = { scottish_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	house_coa_frame = house_frame_24
+	house_coa_mask_offset = { 0.0 0.055 }
+	house_coa_mask_scale = { 0.9 0.9 }
+
+	ethnicities = {
+		20 = caucasian_blond
+		10 = caucasian_ginger
+		30 = caucasian_brown_hair
+		20 = caucasian_dark_hair
+		10 = asian_han_chinese
+		10 = indian
+	}
+}
+
+nakian = {
+	color = { 139 173 254 }
+	created = 10.1.1
+    history_loc_override = pakeha_history_loc
+	
+	ethos = ethos_bellicose
+	heritage = heritage_pakeha
+	language = language_kiwii
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_collective_lands
+		tradition_agrarian #Volcanic soil and especially fertile land
+		tradition_highland_warriors #Te Papa-Kura-o-Taranaki
+		tradition_sacred_mountains #Te Papa-Kura-o-Taranaki
+	}
+	
+	name_list = name_list_northren_kiwi
+	
+	coa_gfx = { scottish_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	house_coa_frame = house_frame_24
+	house_coa_mask_offset = { 0.0 0.055 }
+	house_coa_mask_scale = { 0.9 0.9 }
+
+	ethnicities = {
+		25 = caucasian_blond
+		15 = caucasian_ginger
+		35 = caucasian_brown_hair
+		25 = caucasian_dark_hair
+	}
+}
+
+hawkish = {
+	color = { 48 109 253 }
+	created = 10.1.1
+    history_loc_override = pakeha_history_loc
+	
+	ethos = ethos_bellicose
+	heritage = heritage_pakeha
+	language = language_kiwii
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_agrarian #Hawke's Bay is known for its horticulture and wool production
+		tradition_brewery #Long history of wine making, second largest in NZ
+		tradition_parochialism #Great pride in local architecture during present day
+		tradition_quarrelsome #Region is postulated as one of the areas with more feus and squabbles amongst the various cultures at game start
+	}
+	
+	name_list = name_list_northren_kiwi
+	
+	coa_gfx = { scottish_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	house_coa_frame = house_frame_24
+	house_coa_mask_offset = { 0.0 0.055 }
+	house_coa_mask_scale = { 0.9 0.9 }
+
+	ethnicities = {
+		25 = caucasian_blond
+		15 = caucasian_ginger
+		35 = caucasian_brown_hair
+		25 = caucasian_dark_hair
+	}
+}
+
+wellingtonian = {
+	color = { 211 218 231 }
+	created = 10.1.1
+    history_loc_override = pakeha_history_loc
+	
+	ethos = ethos_egalitarian
+	heritage = heritage_pakeha
+	language = language_kiwii
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_cosmopolitan_elitism #think they're better than the rest of us!
+		tradition_cafe_culture #known for its coffee culture, the flat white is attributed to have been created here
+		tradition_storytellers #present day focus on film productions morphed into storytelling culture
+		tradition_maritime_mercantilism #historic merchant port, also fits location
+		tradition_reverence_for_veterans #location of the National War Memorial & the in-game Memorial Faith
+	}
+	
+	name_list = name_list_northren_kiwi
+	
+	coa_gfx = { scottish_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	house_coa_frame = house_frame_24
+	house_coa_mask_offset = { 0.0 0.055 }
+	house_coa_mask_scale = { 0.9 0.9 }
+
+	ethnicities = {
+		25 = caucasian_blond
+		15 = caucasian_ginger
+		35 = caucasian_brown_hair
+		25 = caucasian_dark_hair
+	}
+}
+
+tasmannic = {
+	color = { 43 50 110 }
+	created = 10.1.1
+    history_loc_override = pakeha_history_loc
+	
+	ethos = ethos_communal
+	heritage = heritage_pakeha
+	language = language_kiwii
+	martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_maritime_mercantilism #Nelson and surrounding areas are major trade ports and have long history of fishing and trading
+		tradition_mendicant_mystics #hotspot of alternative medicine and new age religons
+		tradition_mountaineers #culture is defined by the Southern Alps and their connection to them
+		tradition_artisans #Nelson is known for its local artisans and craftsmen
+	}
+
+	dlc_tradition = {
+		trait = tradition_fp2_ritualised_friendship
+		requires_dlc_flag = the_fate_of_iberia
+	}
+	
+	name_list = name_list_southren_kiwi
+	
+	coa_gfx = { scottish_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	house_coa_frame = house_frame_24
+	house_coa_mask_offset = { 0.0 0.055 }
+	house_coa_mask_scale = { 0.9 0.9 }
+
+	ethnicities = {
+		25 = caucasian_blond
+		15 = caucasian_ginger
+		35 = caucasian_brown_hair
+		25 = caucasian_dark_hair
+	}
+}
+
+cantabrian = {
+	color = { 254 219 139 }
+	
+	ethos = ethos_spiritual
+	heritage = heritage_pakeha
+	language = language_kiwii
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_city_keepers #Christchurch casts a long shadow, second larges city in NZ
+		tradition_RICE_master_whalers #Canterbury's first settlements where whaling towns, long history
+		tradition_gardening #Christchurch has the nickname "the garden city" due to its many gardens, parks and botanical gardens
+		tradition_religious_patronage #seat of Anglicanism, patrons of cathedrals
+		tradition_zealous_people #seat of Anglicanism, patrons of cathedrals
+	}
+	
+	name_list = name_list_southren_kiwi
+	
+	coa_gfx = { scottish_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	house_coa_frame = house_frame_24
+	house_coa_mask_offset = { 0.0 0.055 }
+	house_coa_mask_scale = { 0.9 0.9 }
+
+	ethnicities = {
+		25 = caucasian_blond
+		15 = caucasian_ginger
+		35 = caucasian_brown_hair
+		25 = caucasian_dark_hair
+	}
+}
+
+scorse = {
+	color = { 2 64 207 }
+	created = 10.1.1
+    history_loc_override = pakeha_history_loc
+	
+	ethos = ethos_stoic
+	heritage = heritage_pakeha
+	language = language_kiwii
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_armed_constabulary #historic armed constabulary combined with the frontier feel of Southland
+		tradition_sacred_hunts #hunting is extremely common and a cultural phenomenon in the area
+		tradition_trail_runners #hiking capital of NZ
+		tradition_pastoralists #long history of cattle grazing
+		tradition_tribe_unity #return to scottish roots of clans
+	}
+	
+	name_list = name_list_scorse
+	
+	coa_gfx = { scottish_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	house_coa_frame = house_frame_24
+	house_coa_mask_offset = { 0.0 0.055 }
+	house_coa_mask_scale = { 0.9 0.9 }
+
+	ethnicities = {
+		25 = caucasian_blond
+		15 = caucasian_ginger
+		35 = caucasian_brown_hair
+		25 = caucasian_dark_hair
+	}
+}
+
+skandi = {
+	color = { 220 160 160 }
+	created = 10.1.1
+    history_loc_override = pakeha_history_loc
+	
+	ethos = ethos_communal
+	heritage = heritage_pakeha
+	language = language_skandi
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_festivities
+		tradition_fp1_northern_stories
+		tradition_diasporic
+		tradition_cafe_culture
+		tradition_things
+	}
+	
+	name_list = name_list_danish
+	
+	coa_gfx = { danish_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { northern_clothing_gfx }
+	unit_gfx = { northern_unit_gfx }
+	house_coa_frame = house_frame_21
+	house_coa_mask_offset = { 0.0 0.055 }
+	house_coa_mask_scale = { 1.0 1.0 }
+
+	ethnicities = {
+		25 = caucasian_northern_blond
+		15 = caucasian_northern_ginger
+		35 = caucasian_northern_brown_hair
+		25 = caucasian_northern_dark_hair
+	}
+}

@@ -1,0 +1,635 @@
+﻿choose_elective_succession = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds"
+	}
+	decision_group_type = major
+	ai_check_interval = 12
+	desc = choose_elective_succession_desc
+
+	is_shown = {
+		is_independent_ruler = yes
+		is_landed = yes
+		government_has_flag = government_is_high_republic
+		highest_held_title_tier >= tier_duchy
+		# highest_held_title_tier >= tier_county
+		primary_title = {
+			NOR = {
+				has_title_law = populism_elective_succession_law
+				#has_title_law = equality_elective_succession_law
+				has_title_law = oligarchy_elective_succession_law
+				has_title_law = plutocracy_elective_succession_law
+				has_title_law = paternalism_elective_succession_law
+				has_title_law = stratocracy_elective_succession_law
+				has_title_law = kleptocracy_elective_succession_law
+				has_title_law = theodemocracy_elective_succession_law
+				has_title_law = technocracy_elective_succession_law
+				has_title_law = high_republic_appointment_succession_law
+				
+			}
+		}
+	}
+
+	is_valid = {
+		primary_title = {
+			NOR = {
+				has_title_law = populism_elective_succession_law
+				#has_title_law = equality_elective_succession_law
+				has_title_law = oligarchy_elective_succession_law
+				has_title_law = plutocracy_elective_succession_law
+				has_title_law = paternalism_elective_succession_law
+				has_title_law = stratocracy_elective_succession_law
+				has_title_law = kleptocracy_elective_succession_law
+				has_title_law = theodemocracy_elective_succession_law
+				has_title_law = technocracy_elective_succession_law
+				has_title_law = high_republic_appointment_succession_law
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_ruler = yes
+		is_available_adult = yes
+	}
+
+	effect = {
+		trigger_event = high_republic.2
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+
+}
+
+# convert_to_feudal = { #Converts you realm from High Republic to Feudal.
+	# Why do we even have this if the coup decision is also a thing
+
+#	picture = {
+#		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+#	}
+#	major = no
+#	desc = convert_to_feudal_desc
+#
+#
+#	is_shown = {
+#		government_has_flag = government_is_high_republic
+#		is_ruler = yes
+#		is_landed = yes
+#		is_ai = no
+#	}
+#
+#	is_valid = {
+#		prestige_level >= 3
+#		is_independent_ruler = yes
+#	}
+#
+#
+#	cost = {
+#		prestige = 300
+#	}
+#
+#	effect = {
+#		change_government = feudal_government
+#		primary_title = {
+#			add_title_law = confederate_partition_succession_law
+#			add_realm_law_skip_effects = single_heir_succession_law
+#		}
+#	}
+#}
+
+
+perform_a_coup_d_etat = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds"
+	}
+	desc = perform_a_coup_d_etat_desc
+	selection_tooltip = perform_a_coup_d_etat_tooltip
+	decision_group_type = major
+	ai_check_interval = 36
+
+	is_shown = {
+		government_has_flag = government_is_high_republic
+	}
+
+	is_valid = {
+		government_has_flag = government_is_high_republic
+		
+		OR = {
+			has_realm_law = executive_authority_4
+			AND = {
+				highest_held_title_tier = tier_duchy
+				has_realm_law = executive_authority_3
+				is_independent_ruler = yes
+			}
+			AND = {
+				highest_held_title_tier = tier_county
+				has_realm_law = executive_authority_2
+				is_independent_ruler = yes
+			}
+		}
+		
+		OR = {
+			prestige_level >= 4
+			AND = {
+				highest_held_title_tier = tier_duchy
+				prestige_level >= 3
+				is_independent_ruler = yes
+			}
+			AND = {
+				highest_held_title_tier = tier_county
+				prestige_level >= 2
+				is_independent_ruler = yes
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_ruler = yes
+		is_available_adult = yes
+	}
+
+	effect = {
+		
+		#remove_realm_law = executive_authority_4
+		if = {
+			limit = {
+				has_realm_law_flag = max_authority_level
+			}
+			change_government = feudal_government
+			add_realm_law_skip_effects = crown_authority_3
+		}
+		else = {
+			change_government = feudal_government
+			add_realm_law_skip_effects = crown_authority_2
+		}
+		
+		primary_title = {
+			clear_title_laws = yes
+		}
+
+		hidden_effect = {
+			remove_executive_authority_effect = yes
+			remove_metropolitan_authority_effect = yes
+		}
+		
+		every_vassal_or_below = {
+			limit = {
+				highest_held_title_tier >= tier_county
+			}
+			change_government = feudal_government
+			add_realm_law_skip_effects = crown_authority_2
+		}
+	}
+
+	cost = {
+		prestige = {
+			value = massive_prestige_value
+			if = {
+				limit = { highest_held_title_tier = tier_duchy }
+				value = major_prestige_value
+			}
+			if = {
+				limit = { highest_held_title_tier = tier_county }
+				value = medium_prestige_value
+			}
+		}
+	}
+	
+	ai_potential = {
+		is_at_war = no
+		highest_held_title_tier > tier_barony
+	}
+
+	ai_will_do = {
+		base = -25 #by default don't do it
+		
+		# modifier = {
+		# 	add = -25
+		# 	culture = {
+		# 		has_cultural_parameter = can_form_city_states
+		# 	}
+		# }
+		
+		ai_value_modifier = {
+			ai_rationality = -0.5
+		}
+		
+		ai_value_modifier = {
+			ai_vengefulness = 0.5
+		}
+		
+		ai_value_modifier = {
+			ai_boldness = 0.5
+		}
+
+		modifier = {
+			add = 25
+			has_trait = arbitrary
+		}
+		modifier = {
+			add = 50
+			has_trait = ambitious
+		}
+		
+		modifier = {
+			add = -25
+			has_trait = just
+		}
+		modifier = {
+			add = -50
+			has_trait = content
+		}
+		
+		modifier = {
+			add = 25
+			highest_held_title_tier >= tier_kingdom
+		}
+		
+		modifier = {
+			capital_county = {
+				development_level < 10
+			}
+			add = 50 #a province that poorly developed doesn't deserve to be a republic
+		}
+		#consolidated cities have more republican tradition
+		modifier = {
+			capital_county = {
+				development_level > 10
+			}
+			add = -10
+		}
+		modifier = {
+			capital_county = {
+				development_level > 20
+			}
+			add = -10
+		}
+		modifier = {
+			capital_county = {
+				development_level > 30
+			}
+			add = -10
+		}
+		modifier = {
+			capital_county = {
+				development_level > 40
+			}
+			add = -10
+		}
+		modifier = {
+			capital_county = {
+				development_level > 50
+			}
+			add = -10
+		}
+		modifier = {
+			capital_county = {
+				development_level > 60
+			}
+			add = -10
+		}
+		modifier = {
+			capital_county = {
+				development_level > 70
+			}
+			add = -10
+		}
+		
+		# having an army makes it easier to coup
+		modifier = {
+			current_military_strength > 5000
+			add = 10
+		}
+		modifier = {
+			current_military_strength > 10000
+			add = 10
+		}
+	}
+}
+
+adopt_republican_government = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	desc = adopt_republican_government_desc
+	selection_tooltip = adopt_republican_government_tooltip
+	decision_group_type = major
+	ai_check_interval = 36
+	is_shown = {
+		is_landed = yes
+		NOT = {
+			government_has_flag = government_is_high_republic
+		}
+		can_eventually_form_republic_trigger = yes
+	}
+
+	is_valid = {
+		can_form_republic_trigger = yes
+	}
+
+	is_valid_showing_failures_only = {
+		is_ruler = yes
+		is_available_adult = yes
+	}
+
+	effect = {
+		change_to_high_republic_effect = yes
+		add_realm_law_skip_effects = metropolitan_authority_0
+		
+		trigger_event = high_republic.2
+	}
+
+	cost = {
+		prestige = massive_prestige_value
+	}
+	
+	ai_potential = {
+		is_at_war = no
+		highest_held_title_tier > tier_barony
+	}
+
+	ai_will_do = {
+		base = -25 #by default don't do it
+		
+		# modifier = {
+		# 	add = 25
+		# 	culture = {
+		# 		has_cultural_parameter = can_form_city_states
+		# 	}
+		# }
+		
+		ai_value_modifier = {
+			ai_rationality = 0.5
+		}
+		
+		ai_value_modifier = {
+			ai_vengefulness = -0.5
+		}
+		
+		ai_value_modifier = {
+			ai_boldness = 0.5
+		}
+
+		modifier = {
+			add = 25
+			has_trait = arbitrary
+		}
+		modifier = {
+			add = 50
+			has_trait = humble
+		}
+		
+		modifier = {
+			add = -25
+			has_trait = arrogant
+		}
+		modifier = {
+			add = -50
+			has_trait = content
+		}
+		
+		modifier = {
+			capital_county = {
+				development_level < 10
+			}
+			add = -50 #a province that poorly developed doesn't deserve to be a republic
+		}
+		#consolidated cities have more republican tradition
+		modifier = {
+			capital_county = {
+				development_level > 10
+			}
+			add = 10
+		}
+		modifier = {
+			capital_county = {
+				development_level > 20
+			}
+			add = 10
+		}
+		modifier = {
+			capital_county = {
+				development_level > 30
+			}
+			add = 10
+		}
+		modifier = {
+			capital_county = {
+				development_level > 40
+			}
+			add = 10
+		}
+		modifier = {
+			capital_county = {
+				development_level > 50
+			}
+			add = 10
+		}
+		modifier = {
+			capital_county = {
+				development_level > 60
+			}
+			add = 10
+		}
+		modifier = {
+			capital_county = {
+				development_level > 70
+			}
+			add = 10
+		}
+	}
+}
+
+
+# A more lenient decision to convert if your liege is high_republic
+convert_to_high_republic_liege_converted_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	desc = convert_to_high_republic_liege_converted_decision_desc
+
+	ai_check_interval = 36
+	is_shown = {
+		OR = {
+			government_has_flag = government_is_tribal
+			government_has_flag = government_is_nomadic
+		}
+		liege = {
+			OR = {
+				government_has_flag = government_is_high_republic
+			}
+		}
+	}
+
+	is_valid = {
+		OR = {
+			has_realm_law = tribal_authority_1
+			has_realm_law = tribal_authority_2
+			has_realm_law = tribal_authority_3
+			has_realm_law = nomadic_authority_1
+			has_realm_law = nomadic_authority_2
+			has_realm_law = nomadic_authority_3
+		}
+		custom_description = {
+			text = faith_is_reformed
+			subject = root
+			faith = { NOT = { has_doctrine_parameter = unreformed } }
+		}
+		custom_description = {
+			text = recent_conversion_to_tribalism
+			NOT = { has_character_flag = just_converted_to_tribalism }
+		}
+	}
+
+	cost = {
+		prestige = 150
+	}
+
+	effect = {
+		trigger_event = convert_to_high_republic.0001
+		save_scope_as = actor
+		convert_whole_realm_to_high_republic_effect = yes
+		hidden_effect = {
+			every_vassal = {
+				trigger_event = {
+					id = convert_to_high_republic.0002
+					days = 3
+				}
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+
+}
+
+convert_whole_realm_to_high_republic_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	desc = convert_whole_realm_to_high_republic_decision_desc
+
+	ai_check_interval = 36
+
+	is_shown = {
+		always = no # OR = {
+		# 	government_has_flag = government_is_tribal
+		# 	#government_has_flag = government_is_nomadic
+		# }
+		# OR = {
+		# 	is_independent_ruler = yes
+		# 	AND = {
+		# 		is_independent_ruler = no
+		# 		liege = {
+		# 			NOR = {
+		# 				government_has_flag = government_is_feudal
+		# 				government_has_flag = government_is_clan
+		# 				government_has_flag = government_is_high_republic
+		# 			}
+		# 		}
+		# 	}
+		# }
+		# #your faith allows it...
+		# AND = {
+		# 	faith = {
+		# 		has_doctrine_parameter = can_form_republic
+		# 	}
+		# }
+		# #...or your culture allows it
+		# AND = {
+		# 	culture = {
+		# 		has_cultural_parameter = can_form_republic
+		# 	}
+		# }
+
+	}
+
+	is_valid = {
+		OR = {
+			has_realm_law = tribal_authority_3
+			has_realm_law = nomadic_authority_3
+		}
+		custom_description = {
+			text = faith_is_reformed
+			subject = root
+			faith = { NOT = { has_doctrine_parameter = unreformed } }
+		}
+		prestige_level >= 2
+		capital_province.county = {
+			development_level >= convert_to_feudalism_development_requirement
+		}
+
+		custom_description = { #You need to have 70% of all (non-regional/unique) tribal innovations!
+			text = has_all_tribal_innovations
+			subject = root.culture
+			culture = {
+				calc_true_if = {
+					amount >= 9
+					has_innovation = innovation_motte
+					has_innovation = innovation_catapult
+					has_innovation = innovation_barracks
+					has_innovation = innovation_mustering_grounds
+					has_innovation = innovation_bannus
+					has_innovation = innovation_quilted_armor
+					has_innovation = innovation_gavelkind
+					has_innovation = innovation_crop_rotation
+					has_innovation = innovation_city_planning
+					has_innovation = innovation_casus_belli
+					has_innovation = innovation_plenary_assemblies
+					has_innovation = innovation_ledger
+					has_innovation = innovation_development_01
+					has_innovation = innovation_currency_01
+				}
+			}
+		}
+	}
+
+	cost = {
+		prestige = 200
+	}
+
+	effect = {
+		trigger_event = convert_to_high_republic.0001
+		save_scope_as = actor
+		convert_whole_realm_to_high_republic_effect = yes
+		hidden_effect = {
+			every_vassal = {
+				trigger_event = {
+					id = convert_to_high_republic.0002
+					days = 3
+				}
+			}
+		}
+	}
+
+	ai_potential = {
+		OR = {
+			culture = {
+				OR = {
+					has_cultural_parameter = can_form_republic
+				}
+			}
+			faith = {
+				OR = {
+					has_doctrine_parameter = can_form_republic
+				}
+			}
+		}
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}

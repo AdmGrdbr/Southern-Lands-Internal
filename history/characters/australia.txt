@@ -4,7 +4,7 @@ hanover_george_3 = {
     name = "George"
     dynasty = hanover
     culture = sydneysider
-    rite = anglican
+    religion = anglican
     1738.5.24 = { birth = yes }
     1820.1.29 = { death = yes }
 }
@@ -13,7 +13,7 @@ hanover_george_4 = {
     name = "George"
     dynasty = hanover
     culture = sydneysider
-    rite = anglican
+    religion = anglican
     1762.8.12 = { birth = yes }
     1830.6.26 = { death = yes }
     father = hanover_george_3
@@ -22,7 +22,7 @@ hanover_william_4 = {
     name = "George"
     dynasty = hanover
     culture = sydneysider
-    rite = anglican
+    religion = anglican
     1765.8.21 = { birth = yes }
     1837.6.20 = { death = yes }
     father = hanover_george_3
@@ -31,7 +31,7 @@ hanover_edward = {
     name = "George"
     dynasty = hanover
     culture = sydneysider
-    rite = anglican
+    religion = anglican
 	1767.11.2 = { birth = yes }
     1820.1.23 = { death = yes }
     father = hanover_george_3
@@ -41,7 +41,7 @@ hanover_victoria = {
     female = yes
     dynasty = hanover
     culture = sydneysider
-    rite = anglican
+    religion = anglican
     1819.5.24 = { birth = yes }
     1901.1.22 = { death = yes }
     father = hanover_edward
@@ -51,7 +51,7 @@ hanover_edward_7 = {
     name = "Edward"
     dynasty = hanover
     culture = sydneysider
-    rite = anglican
+    religion = anglican
     1841.11.9 = { birth = yes}
     1910.5.6 = { death = yes }
     mother = hanover_victoria
@@ -61,7 +61,7 @@ windsor_george_5 = {
     name = "George"
     dynasty = windsor
     culture = sydneysider
-    rite = anglican
+    religion = anglican
     1865.6.3 = { birth = yes}
     1936.1.20 = { death = yes }
     father = hanover_edward_7
@@ -70,7 +70,7 @@ windsor_edward_8 = {
     name = "Edward"
     dynasty = windsor
     culture = sydneysider
-    rite = anglican
+    religion = anglican
     1894.6.23 = { birth = yes}
     1972.5.28 = { death = yes }
     father = windsor_george_5
@@ -79,7 +79,7 @@ windsor_george_6 = {
     name = "George"
     dynasty = windsor
 	culture = sydneysider
-    rite = anglican
+    religion = anglican
     1895.12.14 = {birth = yes}
     1952.2.6 = { death = yes }
     father = windsor_george_5
@@ -89,7 +89,7 @@ windsor_elizabeth_2 = {
     female = yes
     dynasty = windsor
 	culture = sydneysider
-    rite = anglican
+    religion = anglican
     1926.4.21 = {birth = yes}
     2022.9.8 = { death = yes }
     father = windsor_george_6
@@ -98,7 +98,7 @@ windsor_charles_3 = {
     name = "Charles"
     dynasty = windsor
 	culture = sydneysider
-    rite = anglican
+    religion = anglican
     1948.11.14 = { birth = yes }
     2030.8.21 = { death = yes }
     mother = windsor_elizabeth_2
@@ -109,7 +109,7 @@ windsor_charles_3 = {
 govg_j_hope = {
 	name = "John"
 	dynasty = hope
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1860.1.1 = {birth = yes}
 	1908.1.1 = {death = yes}
@@ -118,7 +118,7 @@ govg_j_hope = {
 govg_h_tennyson = {
 	name = "Hallam"
 	dynasty = tennyson
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1852.1.1 = {birth = yes}
 	1928.1.1 = {death = yes}
@@ -127,7 +127,7 @@ govg_h_tennyson = {
 govg_h_northcote = {
 	name = "Henry"
 	dynasty = northcote
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1846.1.1 = {birth = yes}
 	1911.1.1 = {death = yes}
@@ -136,7 +136,7 @@ govg_h_northcote = {
 govg_w_ward = {
 	name = "William"
 	dynasty = ward
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1867.1.1 = {birth = yes}
 	1932.1.1 = {death = yes}
@@ -145,7 +145,7 @@ govg_w_ward = {
 govg_t_dennan = {
 	name = "Thomas"
 	dynasty = dennan
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1874.1.1 = {birth = yes}
 	1954.1.1 = {death = yes}
@@ -154,7 +154,7 @@ govg_t_dennan = {
 govg_r_fergusan = {
 	name = "Ronald"
 	dynasty = fergusan
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1860.1.1 = {birth = yes}
 	1934.1.1 = {death = yes}
@@ -163,7 +163,7 @@ govg_r_fergusan = {
 govg_h_forster = {
 	name = "Henry"
 	dynasty = forster
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1866.1.1 = {birth = yes}
 	1936.1.1 = {death = yes}
@@ -172,7 +172,7 @@ govg_h_forster = {
 govg_j_baird = {
 	name = "John"
 	dynasty = stonehaven
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1874.1.1 = {birth = yes}
 	1941.1.1 = {death = yes}
@@ -181,7 +181,7 @@ govg_j_baird = {
 govg_i_isaacs = {
 	name = "Isaac"
 	dynasty = isaacs
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1855.1.1 = {birth = yes}
 	1948.1.1 = {death = yes}
@@ -190,7 +190,7 @@ govg_i_isaacs = {
 govg_a_gowrie = {
 	name = "Alexander"
 	dynasty = gowrie
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1872.1.1 = {birth = yes}
 	1955.1.1 = {death = yes}
@@ -199,7 +199,7 @@ govg_a_gowrie = {
 govg_prince_henry = {
 	name = "Henry"
 	dynasty = windsor
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1900.1.1 = {birth = yes}
 	1974.1.1 = {death = yes}
@@ -208,7 +208,7 @@ govg_prince_henry = {
 govg_w_mckell = {
 	name = "William"
 	dynasty = mckell
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1891.1.1 = {birth = yes}
 	1985.1.1 = {death = yes}
@@ -217,7 +217,7 @@ govg_w_mckell = {
 govg_w_slim = {
 	name = "William"
 	dynasty = slim
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1891.1.1 = {birth = yes}
 	1970.1.1 = {death = yes}
@@ -226,7 +226,7 @@ govg_w_slim = {
 govg_w_morrison = {
 	name = "William"
 	dynasty = dunrossil
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1893.1.1 = {birth = yes}
 	1961.1.1 = {death = yes}
@@ -235,7 +235,7 @@ govg_w_morrison = {
 govg_w_sidney = {
 	name = "William"
 	dynasty = sidney
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1909.1.1 = {birth = yes}
 	1991.1.1 = {death = yes}
@@ -244,7 +244,7 @@ govg_w_sidney = {
 govg_r_casey = {
 	name = "Richard"
 	dynasty = casey
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1890.1.1 = {birth = yes}
 	1976.1.1 = {death = yes}
@@ -253,7 +253,7 @@ govg_r_casey = {
 govg_p_hasluck = {
 	name = "Paul"
 	dynasty = hasluck
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1905.1.1 = {birth = yes}
 	1993.1.1 = {death = yes}
@@ -262,7 +262,7 @@ govg_p_hasluck = {
 govg_j_kerr = {
 	name = "John"
 	dynasty = kerr
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1914.1.1 = {birth = yes}
 	1991.1.1 = {death = yes}
@@ -271,7 +271,7 @@ govg_j_kerr = {
 govg_z_cowen = {
 	name = "Zelman"
 	dynasty = cowen
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1919.1.1 = {birth = yes}
 	2011.1.1 = {death = yes}
@@ -280,7 +280,7 @@ govg_z_cowen = {
 govg_n_stephen = {
 	name = "Ninian"
 	dynasty = stephen
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1923.1.1 = {birth = yes}
 	2017.1.1 = {death = yes}
@@ -289,7 +289,7 @@ govg_n_stephen = {
 govg_b_hayden = {
 	name = "Bill"
 	dynasty = hayden
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1933.1.1 = {birth = yes}
 	2023.1.1 = {death = yes}
@@ -298,7 +298,7 @@ govg_b_hayden = {
 govg_w_deane = {
 	name = "William"
 	dynasty = deane
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1931.1.1 = {birth = yes}
 	2031.1.1 = {death = yes}
@@ -308,7 +308,7 @@ govg_w_deane = {
 govg_p_hollingworth = {
 	name = "Peter"
 	dynasty = hollingworth
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1935.1.1 = {birth = yes}
 	2035.1.1 = {death = yes}
@@ -317,7 +317,7 @@ govg_p_hollingworth = {
 govg_m_jeffery = {
 	name = "Michael"
 	dynasty = jeffery
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1937.1.1 = {birth = yes}
 	2020.1.1 = {death = yes}
@@ -327,7 +327,7 @@ govg_q_bryce = {
 	name = "Quentin"
 	female = yes
 	dynasty = bryce
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1942.1.1 = {birth = yes}
 	2042.1.1 = {death = yes}
@@ -336,7 +336,7 @@ govg_q_bryce = {
 govg_p_cosgrove = {
 	name = "Peter"
 	dynasty = cosgrove
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1947.1.1 = {birth = yes}
 	2047.1.1 = {death = yes}
@@ -345,7 +345,7 @@ govg_p_cosgrove = {
 govg_d_hurley = {
 	name = "Dave"
 	dynasty = hurley
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1953.1.1 = {birth = yes}
 	1953.1.1 = {give_nickname = nick_the_governator}
@@ -356,7 +356,7 @@ govg_s_mostyn = {
 	name = "Sam"
 	female = yes
 	dynasty = mostyn
-	rite = elizabethan
+	religion = elizabethan
 	culture = canberran
 	1965.1.1 = {birth = yes}
 	2065.1.1 = {death = yes}
@@ -371,7 +371,7 @@ govgen0 = {
     intrigue = 10
     stewardship = 10
     learning = 10
-    rite = elizabethan
+    religion = elizabethan
     culture = canberran
 
 
@@ -389,7 +389,7 @@ govgen0 = {
 prem_e_barton = { 
 	name = "Edmund"
 	dynasty = barton
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = sydneysider
 	1849.1.1 = { birth = yes }
 	1849.1.1 = { give_nickname = nick_toby_tosspot }
@@ -398,7 +398,7 @@ prem_e_barton = {
 prem_a_deakin = { 
 	name = "Alfred"
 	dynasty = deakin
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = melburnian
 	1856.1.1 = { birth = yes }
 	1856.1.1 = { give_nickname = nick_the_affable }
@@ -407,7 +407,7 @@ prem_a_deakin = {
 prem_c_watson = { 
 	name = "Chris"
 	dynasty = watson
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = sydneysider #TODO Change to Scorse
 	1867.1.1 = { birth = yes }
 	1941.1.1 = { death = yes }
@@ -415,7 +415,7 @@ prem_c_watson = {
 prem_g_reid = { 
 	name = "George"
 	dynasty = reid_act
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = sydneysider
 	1845.1.1 = { birth = yes }
 	1845.1.1 = { give_nickname = nick_yes_no }
@@ -424,7 +424,7 @@ prem_g_reid = {
 prem_a_fisher = { 
 	name = "Andrew"
 	dynasty = fisher
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = sunnie
 	1862.1.1 = { birth = yes }
 	1928.1.1 = { death = yes }
@@ -432,7 +432,7 @@ prem_a_fisher = {
 prem_j_cook = { 
 	name = "Joseph"
 	dynasty = cook
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = sydneysider
 	1860.1.1 = { birth = yes }
 	1947.1.1 = { death = yes }
@@ -440,7 +440,7 @@ prem_j_cook = {
 prem_b_hughes = { 
 	name = "Billy"
 	dynasty = hughes
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = sydneysider
 	1862.1.1 = { birth = yes }
 	1862.1.1 = { give_nickname = nick_the_little_digger}
@@ -450,7 +450,7 @@ prem_b_hughes = {
 prem_s_bruce = { 
 	name = "Stanley"
 	dynasty = bruce
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = gippslander
 	1883.1.1 = { birth = yes }
 	1967.1.1 = { death = yes }
@@ -458,7 +458,7 @@ prem_s_bruce = {
 prem_j_scullin = { 
 	name = "James"
 	dynasty = scullin
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = melburnian
 	1876.1.1 = { birth = yes }
 	1953.1.1 = { death = yes }
@@ -466,7 +466,7 @@ prem_j_scullin = {
 prem_j_lyons = { 
 	name = "Joseph"
 	dynasty = lyons
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = taswegian
 	1879.1.1 = { birth = yes }
 	1879.1.1 = { give_nickname = nick_the_honest }
@@ -475,7 +475,7 @@ prem_j_lyons = {
 # prem_e_page = { #caretaker ministry 
 # 	name = "Earle"
 # 	dynasty = prem_page
-# 	rite = parliamentarian
+# 	religion = parliamentarian
 # 	culture = canberran
 # 	1880.1.1 = { birth = yes }
 # 	1961.1.1 = { death = yes }
@@ -483,7 +483,7 @@ prem_j_lyons = {
 prem_r_menzies = { 
 	name = "Robert"
 	dynasty = menzies
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = canberran
 	1894.1.1 = { birth = yes }
 	1938.1.1 = { give_nickname = nick_the_merciless }
@@ -492,7 +492,7 @@ prem_r_menzies = {
 prem_a_fadden = { 
 	name = "Arthur"
 	dynasty = fadden
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = darling
 	1894.1.1 = { birth = yes }
 	1973.1.1 = { death = yes }
@@ -500,7 +500,7 @@ prem_a_fadden = {
 prem_j_curtin = { 
 	name = "John"
 	dynasty = curtin
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = perthling
 	1885.1.1 = { birth = yes }
 	1885.1.1 = { give_nickname = nick_bumble }
@@ -509,7 +509,7 @@ prem_j_curtin = {
 # prem_f_forde = { #caretaker ministry 
 # 	name = "Frank"
 # 	dynasty = forde
-# 	rite = parliamentarian
+# 	religion = parliamentarian
 # 	culture = canberran
 # 	1890.1.1 = { birth = yes }
 # 	1983.1.1 = { death = yes }
@@ -517,7 +517,7 @@ prem_j_curtin = {
 prem_b_chifley = { 
 	name = "Ben"
 	dynasty = chifley
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = lachlanite
 	1885.1.1 = { birth = yes }
 	1951.1.1 = { death = yes }
@@ -525,7 +525,7 @@ prem_b_chifley = {
 prem_h_holt = { 
 	name = "Harold"
 	dynasty = holt
-	rite = fleet_blessed
+	religion = fleet_blessed
 	culture = melburnian
 	1908.1.1 = { birth = yes }
 	1967.12.17 = { death = { death_reason = death_went_for_a_dip } }
@@ -534,7 +534,7 @@ prem_h_holt = {
 # prem_j_mcewen = { #caretaker ministry  
 # 	name = "Jack"
 # 	dynasty = mcewen
-# 	rite = parliamentarian
+# 	religion = parliamentarian
 # 	culture = canberran
 # 	1900.1.1 = { birth = yes }
 # 	1900.1.1 = { give_nickname = nick_black_jack }
@@ -543,7 +543,7 @@ prem_h_holt = {
 prem_j_gorton = { 
 	name = "John"
 	dynasty = gorton
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = melburnian
 	1911.1.1 = { birth = yes }
 	1911.1.1 = { give_nickname = nick_the_jolly }
@@ -552,7 +552,7 @@ prem_j_gorton = {
 prem_w_mcmahon = { 
 	name = "William"
 	dynasty = mcmahon
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = sydneysider
 	1908.1.1 = { birth = yes }
 	1908.1.1 = { give_nickname = nick_the_leak }
@@ -561,7 +561,7 @@ prem_w_mcmahon = {
 prem_g_whitlam = { 
 	name = "Gough"
 	dynasty = whitlam
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = sydneysider
 	1916.1.1 = { birth = yes }
 	1916.1.1 = { give_nickname = nick_the_young_brolga }
@@ -570,7 +570,7 @@ prem_g_whitlam = {
 prem_m_fraser = { 
 	name = "Malcolm"
 	dynasty = fraser
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = melburnian
 	1930.1.1 = { birth = yes }
 	1930.1.1 = { give_nickname = nick_the_prefect }
@@ -579,7 +579,7 @@ prem_m_fraser = {
 prem_b_hawke = { 
 	name = "Bob"
 	dynasty = hawke
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = grampian
 	1929.1.1 = { birth = yes }
 	1950.1.1 = { give_nickname = nick_the_silver_bodgie }
@@ -588,7 +588,7 @@ prem_b_hawke = {
 prem_p_keating = { 
 	name = "Paul"
 	dynasty = keating
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = sydneysider
 	1944.1.1 = { birth = yes }
 	1944.1.1 = { give_nickname = nick_the_mortician }
@@ -597,7 +597,7 @@ prem_p_keating = {
 prem_andy = {
 	name = "Andy"
 	dynasty = priminista
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = canberran
 	1930.1.1 = { birth = yes }
 	2020.1.1 = { death = yes }
@@ -606,7 +606,7 @@ prem_andy = {
 prem_j_howard = { 
 	name = "John"
 	dynasty = howard
-	rite = parliamentarian
+	religion = parliamentarian
 	culture = sydneysider
 	1939.1.1 = { birth = yes }
 	1939.1.1 = { give_nickname = nick_the_honest }
@@ -615,7 +615,7 @@ prem_j_howard = {
 # prem_k_rudd = { 
 # 	name = "Kevin"
 # 	dynasty = rudd 
-# 	rite = parliamentarian
+# 	religion = parliamentarian
 # 	culture = canberran
 # 	1957.1.1 = { birth = yes }
 # 	1957.1.1 = {
@@ -627,7 +627,7 @@ prem_j_howard = {
 # 	name = "Julia"
 # 	female = yes
 # 	dynasty = gillard
-# 	rite = parliamentarian
+# 	religion = parliamentarian
 # 	culture = canberran
 # 	1961.1.1 = { birth = yes }
 # 	2051.1.1 = { death = yes }
@@ -635,7 +635,7 @@ prem_j_howard = {
 # prem_t_abbott = { 
 # 	name = "Tony"
 # 	dynasty = abbott
-# 	rite = parliamentarian
+# 	religion = parliamentarian
 # 	culture = canberran
 # 	1957.1.1 = { birth = yes }
 # 	1957.1.1 = { give_nickname = nick_the_mad_monk }
@@ -644,7 +644,7 @@ prem_j_howard = {
 # prem_m_turnbull = { 
 # 	name = "Malcolm"
 # 	dynasty = turnbull
-# 	rite = parliamentarian
+# 	religion = parliamentarian
 # 	culture = canberran
 # 	1954.1.1 = { birth = yes }
 # 	1954.1.1 = { give_nickname = nick_pr_mr_harbourside }
@@ -653,7 +653,7 @@ prem_j_howard = {
 # prem_s_morrison = { 
 # 	name = "Scomo"
 # 	dynasty = morrison_act
-# 	rite = parliamentarian
+# 	religion = parliamentarian
 # 	culture = canberran
 # 	trait = craven
 # 	1968.1.1 = { birth = yes }
@@ -663,7 +663,7 @@ prem_j_howard = {
 # prem_a_albanese = { 
 # 	name = "Albo"
 # 	dynasty = albonese
-# 	rite = parliamentarian
+# 	religion = parliamentarian
 # 	culture = canberran
 # 	1963.1.1 = { birth = yes }
 # 	1963.1.1 = { give_nickname = nick_the_overeasy }

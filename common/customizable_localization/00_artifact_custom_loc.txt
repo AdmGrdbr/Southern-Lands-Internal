@@ -525,21 +525,20 @@ ArtifactAdverbWealth = {
 			OR = {
 				AND = {
 					exists = scope:wealth
-					scope:wealth >= 15
-					scope:wealth < 25
+					scope:wealth >= 25
+					scope:wealth < 15
 
 				}
 				AND = {
 					exists = var:wealth
-					var:wealth >= 15
-					var:wealth < 25
+					var:wealth >= 25
+					var:wealth < 15
 				}
 			}
 		}
 		localization_key = adverb_wealth_fancy
 	}
 	text = {
-		trigger = { always = no }
 		localization_key = adverb_wealth_plain
 		fallback = yes
 	}
@@ -564,7 +563,7 @@ ArtifactPrefixGeneric = {
 				AND = {
 					exists = scope:owner.var:adventure_artifact_location
 					scope:owner = {
-						any_sub_realm_barony = { title_province = scope:owner.var:adventure_artifact_location }
+						any_sub_realm_barony = { this = scope:owner.var:adventure_artifact_location }
 					}
 				}
 			}
@@ -577,7 +576,7 @@ ArtifactPrefixGeneric = {
 			exists = scope:owner.var:adventure_artifact_location
 			scope:owner = {
 				NOT = {
-					any_sub_realm_barony = { title_province = scope:owner.var:adventure_artifact_location }
+					any_sub_realm_barony = { this = scope:owner.var:adventure_artifact_location }
 				}
 			}
 		}
@@ -1920,7 +1919,7 @@ ArtifactArmorDesc = {
 	}
 }
 
-InspiredPersonQuality = {
+InspiredPersonQuality  = {
 	type = character
 
 	text = {
@@ -1929,10 +1928,7 @@ InspiredPersonQuality = {
 				has_character_flag = local_artisan
 			}
 			inspiration = {
-OR = {
 				has_inspiration_type = weapon_inspiration
-has_inspiration_type = bow_inspiration
-				}
 			}
 			weapon_inspiration_average_skill_value >= high_inspiration_skill
 		}
@@ -1944,10 +1940,7 @@ has_inspiration_type = bow_inspiration
 				has_character_flag = local_artisan
 			}
 			inspiration = {
-OR = {
 				has_inspiration_type = weapon_inspiration
-has_inspiration_type = bow_inspiration
-				}
 			}
 			weapon_inspiration_average_skill_value >= medium_inspiration_skill
 			weapon_inspiration_average_skill_value < high_inspiration_skill
@@ -1960,10 +1953,7 @@ has_inspiration_type = bow_inspiration
 				has_character_flag = local_artisan
 			}
 			inspiration = {
-OR = {
 				has_inspiration_type = weapon_inspiration
-has_inspiration_type = bow_inspiration
-				}
 			}
 			weapon_inspiration_average_skill_value >= low_inspiration_skill
 			weapon_inspiration_average_skill_value < medium_inspiration_skill
@@ -1976,10 +1966,7 @@ has_inspiration_type = bow_inspiration
 				has_character_flag = local_artisan
 			}
 			inspiration = {
-OR = {
 				has_inspiration_type = weapon_inspiration
-has_inspiration_type = bow_inspiration
-				}
 			}
 			weapon_inspiration_average_skill_value < low_inspiration_skill
 		}
@@ -2402,10 +2389,10 @@ HornedMythicalCreature = { #For Horn Trinkets
 		localization_key = horned_mythical_creature_catoblepas
 	}
 	#Keewakw
-	text = {
-		trigger = { var:horned_mythical_creature ?= flag:keewakw }
-		localization_key = horned_mythical_creature_keewakw
-	}
+	# text = {
+	# 	trigger = { var:horned_mythical_creature ?= flag:keewakw }
+	# 	localization_key = horned_mythical_creature_keewakw
+	# }
 }
 
 #Call this effect (set_up_regional_mythical_creature_effect = yes) in the line before creating the artifact that sports this custom_loc
@@ -2855,14 +2842,7 @@ RegionalMythicalCreature = {
 				var:regional_mythical_creature_trinket ?= flag:bashee 
 			}
 			trigger_else = {
-				location = { 
-					OR = {
-						geographical_region = world_tibet
-						geographical_region = world_asia_china
-						geographical_region = world_asia_korea
-						geographical_region = world_asia_southeast
-					}
-				}
+				location = { geographical_region = world_tibet }
 			}
 		}
 		localization_key = mythical_creature_east_asia_bashee
@@ -2876,60 +2856,10 @@ RegionalMythicalCreature = {
 				var:regional_mythical_creature_trinket ?= flag:camphruch 
 			}
 			trigger_else = {
-				location = { 
-					geographical_region = world_asia_southeast
-				}
+				location = { geographical_region = world_tibet }
 			}
 		}
 		localization_key = mythical_creature_east_asia_camphruch
-	}
-
-	##Qilin - Chinese unicorn
-	text = {
-		trigger = {
-			trigger_if = {
-				limit = { exists = var:regional_mythical_creature_trinket }
-				var:regional_mythical_creature_trinket ?= flag:qilin 
-			}
-			trigger_else = {
-				location = { 
-					geographical_region = world_asia_china
-				}
-			}
-		}
-		localization_key = mythical_creature_east_asia_qilin
-	}
-
-	##Tengu - Winged, beaked or long-nosed mountain-dwelling beings, tricksters and martial teachers.
-	text = {
-		trigger = {
-			trigger_if = {
-				limit = { exists = var:regional_mythical_creature_trinket }
-				var:regional_mythical_creature_trinket ?= flag:tengu 
-			}
-			trigger_else = {
-				location = { 
-					geographical_region = world_asia_japan
-				}
-			}
-		}
-		localization_key = mythical_creature_east_asia_tengu
-	}
-
-	##Naga - Serpent deities of rivers and rain. In Khmer (Angkor) and Thai contexts, naga were protectors of water and fertility.
-	text = {
-		trigger = {
-			trigger_if = {
-				limit = { exists = var:regional_mythical_creature_trinket }
-				var:regional_mythical_creature_trinket ?= flag:naga
-			}
-			trigger_else = {
-				location = { 
-					geographical_region = world_asia_southeast
-				}
-			}
-		}
-		localization_key = mythical_creature_east_asia_naga
 	}
 
 	#West Steppe
@@ -3034,9 +2964,9 @@ RegionalMythicalCreature = {
 			}
 			trigger_else_if = {
 				limit = {
-location = {
 					NOR = {
-													geographical_region = world_europe_west_britannia
+						location = {
+							geographical_region = world_europe_west_britannia
 							geographical_region = world_europe_west
 							geographical_region = world_europe_north
 							geographical_region = world_europe_south
@@ -3048,10 +2978,6 @@ location = {
 							geographical_region = world_tibet
 							geographical_region = world_steppe_west
 							geographical_region = world_steppe_east
-geographical_region = world_asia_china
-							geographical_region = world_asia_japan
-							geographical_region = world_asia_korea
-							geographical_region = world_asia_southeast
 						}
 					}
 				}
@@ -3166,6 +3092,7 @@ RegionalMythicalCreatureLower = {
 					var:regional_mythical_creature_trinket ?= flag:tjelvar
 					var:regional_mythical_creature_trinket ?= flag:fin
 				}
+				var:regional_mythical_creature_trinket ?= flag:antero_vipunen 
 			}
 			trigger_else = {
 				location = { geographical_region = world_europe_north }
@@ -3470,7 +3397,7 @@ RegionalMythicalCreatureLower = {
 				var:regional_mythical_creature_trinket ?= flag:manaul 
 			}
 			trigger_else = {
-				location = { geographical_region = world_asia_southeast }
+				location = { geographical_region = world_tibet }
 			}
 		}
 		localization_key = mythical_creature_east_asia_manaul_lower
@@ -3484,14 +3411,7 @@ RegionalMythicalCreatureLower = {
 				var:regional_mythical_creature_trinket ?= flag:bashee 
 			}
 			trigger_else = {
-				location = { 
-					OR = {
-						geographical_region = world_tibet
-						geographical_region = world_asia_china
-						geographical_region = world_asia_korea
-						geographical_region = world_asia_southeast
-					}
-				}
+				location = { geographical_region = world_tibet }
 			}
 		}
 		localization_key = mythical_creature_east_asia_bashee_lower
@@ -3505,60 +3425,10 @@ RegionalMythicalCreatureLower = {
 				var:regional_mythical_creature_trinket ?= flag:camphruch 
 			}
 			trigger_else = {
-				location = { 
-					geographical_region = world_asia_southeast 
-				}
+				location = { geographical_region = world_tibet }
 			}
 		}
 		localization_key = mythical_creature_east_asia_camphruch_lower
-	}
-
-	##Qilin - Chinese unicorn
-	text = {
-		trigger = {
-			trigger_if = {
-				limit = { exists = var:regional_mythical_creature_trinket }
-				var:regional_mythical_creature_trinket ?= flag:qilin 
-			}
-			trigger_else = {
-				location = { 
-					geographical_region = world_asia_china
-				}
-			}
-		}
-		localization_key = mythical_creature_east_asia_qilin_lower
-	}
-
-	##Tengu - Winged, beaked or long-nosed mountain-dwelling beings, tricksters and martial teachers.
-	text = {
-		trigger = {
-			trigger_if = {
-				limit = { exists = var:regional_mythical_creature_trinket }
-				var:regional_mythical_creature_trinket ?= flag:tengu 
-			}
-			trigger_else = {
-				location = { 
-					geographical_region = world_asia_japan
-				}
-			}
-		}
-		localization_key = mythical_creature_east_asia_tengu_lower
-	}
-
-	##Naga - Serpent deities of rivers and rain. In Khmer (Angkor) and Thai contexts, naga were protectors of water and fertility.
-	text = {
-		trigger = {
-			trigger_if = {
-				limit = { exists = var:regional_mythical_creature_trinket }
-				var:regional_mythical_creature_trinket ?= flag:naga
-			}
-			trigger_else = {
-				location = { 
-					geographical_region = world_asia_southeast
-				}
-			}
-		}
-		localization_key = mythical_creature_east_asia_naga_lower
 	}
 
 	#West Steppe
@@ -3664,9 +3534,9 @@ RegionalMythicalCreatureLower = {
 			#Our fallback option
 			trigger_else_if = {
 				limit = {
-location = {
 					NOR = {
-													geographical_region = world_europe_west_britannia
+						location = {
+							geographical_region = world_europe_west_britannia
 							geographical_region = world_europe_west
 							geographical_region = world_europe_north
 							geographical_region = world_europe_south
@@ -3678,10 +3548,6 @@ location = {
 							geographical_region = world_tibet
 							geographical_region = world_steppe_west
 							geographical_region = world_steppe_east
-geographical_region = world_asia_china
-							geographical_region = world_asia_japan
-							geographical_region = world_asia_korea
-							geographical_region = world_asia_southeast
 						}
 					}
 				}
@@ -3924,10 +3790,10 @@ ArtifactMarcoPoloIntro = {
 	type = artifact
 	random_valid = yes
 	text = {
-		localization_key = marco_polo_quote_artifact_intro_1
+		localization_key = marco_polo_quote_intro_1
 	}
 	text = {
-		localization_key = marco_polo_quote_artifact_intro_2
+		localization_key = marco_polo_quote_intro_2
 	}
 
 }
@@ -3936,25 +3802,19 @@ ArtifactMarcoPoloDesc = {
 	type = artifact
 	random_valid = yes
 	text = {
-		localization_key = marco_polo_quote_artifact_desc_1
+		localization_key = marco_polo_quote_desc_1
 	}
 	text = {
-		localization_key = marco_polo_quote_artifact_desc_2
+		localization_key = marco_polo_quote_desc_2
 	}
 	text = {
-		localization_key = marco_polo_quote_artifact_desc_3
+		localization_key = marco_polo_quote_desc_3
 	}
 	text = {
-		localization_key = marco_polo_quote_artifact_desc_4
+		localization_key = marco_polo_quote_desc_4
 	}
 	text = {
-		localization_key = marco_polo_quote_artifact_desc_5
-}
-	text = {
-		localization_key = marco_polo_quote_artifact_desc_6
-	}
-	text = {
-		localization_key = marco_polo_quote_artifact_desc_7
+		localization_key = marco_polo_quote_desc_5
 	}
 
 }
@@ -3989,5 +3849,570 @@ ArtifactBowType = {
 		trigger = { scope:bow_type ?= flag:artifact_bow_type_bow }
 		localization_key = bow_bow_inspiration_description
 		fallback = yes
+	}
+}
+
+##AtE
+
+ArtifactCharmOfPowerName = {
+	type = character
+
+	text = {
+		trigger = {
+			scope:charm_type = 1
+		}
+		localization_key = artifact_charm_of_healing_name
+	}
+	text = {
+		trigger = {
+			scope:charm_type = 2
+		}
+		localization_key = artifact_charm_of_protection_name
+	}
+	text = {
+		trigger = {
+			scope:charm_type = 3
+		}
+		localization_key = artifact_charm_of_aligning_name
+	}
+	text = {
+		trigger = {
+			scope:charm_type = 4
+		}
+		localization_key = artifact_charm_of_balancing_name
+	}
+	text = {
+		trigger = {
+			scope:charm_type = 99
+		}
+		fallback = yes
+		localization_key = artifact_unassuming_charm_name
+	}
+}
+
+ArtifactCharmOfPowerDesc = {
+	type = character
+
+	text = {
+		trigger = {
+			scope:charm_type = 1
+		}
+		localization_key = artifact_charm_of_healing_desc
+	}
+	text = {
+		trigger = {
+			scope:charm_type = 2
+		}
+		localization_key = artifact_charm_of_protection_desc
+	}
+	text = {
+		trigger = {
+			scope:charm_type = 3
+		}
+		localization_key = artifact_charm_of_aligning_desc
+	}
+	text = {
+		trigger = {
+			scope:charm_type = 4
+		}
+		localization_key = artifact_charm_of_balancing_desc
+	}
+	text = {
+		trigger = {
+			scope:charm_type = 99
+		}
+		fallback = yes
+		localization_key = artifact_unassuming_charm_desc
+	}
+}
+
+ArtifactSarcophagusDesc = {
+	type = character
+	text = {
+		trigger = {
+			scope:owner = {
+				has_religion = religion:atlantean_religion
+			}
+		}
+		localization_key = artifact_sarcophagus_desc_atlantean
+	}
+	text = {
+		trigger = {
+			scope:owner = {
+				has_religion = religion:mormon_religion
+			}
+		}
+		localization_key = artifact_sarcophagus_desc_mormon
+	}
+	text = {
+		trigger = {
+			scope:owner = {
+				has_religion = religion:occultist_religion
+			}
+		}
+		localization_key = artifact_sarcophagus_desc_occultist
+	}
+	text = {
+		localization_key = artifact_sarcophagus_desc_generic
+		fallback = yes
+	}
+}
+
+# FLOWER
+
+ArtifactFlowerSpecies = {
+	type = character
+
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_aster
+		}
+		localization_key = flower_type_aster
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_orchid
+		}
+		localization_key = flower_type_orchid
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_rose
+		}
+		localization_key = flower_type_rose
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_poppy
+		}
+		localization_key = flower_type_poppy
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_tulip
+		}
+		localization_key = flower_type_tulip
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_crocus
+		}
+		localization_key = flower_type_crocus
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_narcissus
+		}
+		localization_key = flower_type_narcissus
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_snapdragon
+		}
+		localization_key = flower_type_snapdragon
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_carnation
+		}
+		localization_key = flower_type_carnation
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_foxglove
+		}
+		localization_key = flower_type_foxglove
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_iris
+		}
+		localization_key = flower_type_iris
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_geranium
+		}
+		localization_key = flower_type_geranium
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_lily
+		}
+		localization_key = flower_type_lily
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_lavender
+		}
+		localization_key = flower_type_lavender
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_peony
+		}
+		localization_key = flower_type_peony
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_violet
+		}
+		localization_key = flower_type_violet
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_delphinium
+		}
+		localization_key = flower_type_delphinium
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_jasmine
+		}
+		localization_key = flower_type_jasmine
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_chrysanthemum
+		}
+		localization_key = flower_type_chrysanthemum
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_lotus
+		}
+		localization_key = flower_type_lotus
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_lotus
+		}
+		localization_key = flower_type_lotus
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_gardenia
+		}
+		localization_key = flower_type_gardenia
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_hibiscus
+		}
+		localization_key = flower_type_hibiscus
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_cantuta
+		}
+		localization_key = flower_type_cantuta
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_bellflower
+		}
+		localization_key = flower_type_bellflower
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_jacaranda
+		}
+		localization_key = flower_type_jacaranda
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_anthurium
+		}
+		localization_key = flower_type_anthurium
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_cockspur_coral
+		}
+		localization_key = flower_type_cockspur_coral
+	}
+	text = {
+		trigger = {
+			scope:flower_species = flag:flower_type_dahlia
+		}
+		localization_key = flower_type_dahlia
+	}
+	text = {
+		trigger = {
+			scope:flower_species = flag:flower_type_mayflower
+		}
+		localization_key = flower_type_mayflower
+	}
+	text = {
+		trigger = {
+			scope:flower_species = flag:flower_type_milkweed
+		}
+		localization_key = flower_type_milkweed
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_plumeria
+		}
+		localization_key = flower_type_plumeria
+	}
+}
+
+ArtifactFlowerSpeciesPlural = {
+	parent = ArtifactFlowerSpecies
+	suffix = "_plural"
+}
+
+ArtifactVariableFlowerSpecies = {
+	type = artifact
+
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_aster
+		}
+		localization_key = flower_type_aster
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_orchid
+		}
+		localization_key = flower_type_orchid
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_rose
+		}
+		localization_key = flower_type_rose
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_poppy
+		}
+		localization_key = flower_type_poppy
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_tulip
+		}
+		localization_key = flower_type_tulip
+	}
+	text = {
+		trigger = {
+			scope:flower_species = flag:flower_type_mayflower
+		}
+		localization_key = flower_type_mayflower
+	}
+	text = {
+		trigger = {
+			scope:flower_species = flag:flower_type_milkweed
+		}
+		localization_key = flower_type_milkweed
+	}
+	text = {
+		trigger = {
+			scope:flower_species = flag:flower_type_dahlia
+		}
+		localization_key = flower_type_dahlia
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_crocus
+		}
+		localization_key = flower_type_crocus
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_narcissus
+		}
+		localization_key = flower_type_narcissus
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_snapdragon
+		}
+		localization_key = flower_type_snapdragon
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_carnation
+		}
+		localization_key = flower_type_carnation
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_foxglove
+		}
+		localization_key = flower_type_foxglove
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_iris
+		}
+		localization_key = flower_type_iris
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_geranium
+		}
+		localization_key = flower_type_geranium
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_lily
+		}
+		localization_key = flower_type_lily
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_lavender
+		}
+		localization_key = flower_type_lavender
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_peony
+		}
+		localization_key = flower_type_peony
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_violet
+		}
+		localization_key = flower_type_violet
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_delphinium
+		}
+		localization_key = flower_type_delphinium
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_jasmine
+		}
+		localization_key = flower_type_jasmine
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_chrysanthemum
+		}
+		localization_key = flower_type_chrysanthemum
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_lotus
+		}
+		localization_key = flower_type_lotus
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_lotus
+		}
+		localization_key = flower_type_lotus
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_gardenia
+		}
+		localization_key = flower_type_gardenia
+	}
+	text = {
+		trigger = {
+			exists = var:flower_species
+			var:flower_species = flag:flower_type_hibiscus
+		}
+		localization_key = flower_type_hibiscus
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_cantuta
+		}
+		localization_key = flower_type_cantuta
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_bellflower
+		}
+		localization_key = flower_type_bellflower
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_jacaranda
+		}
+		localization_key = flower_type_jacaranda
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_anthurium
+		}
+		localization_key = flower_type_anthurium
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_cockspur_coral
+		}
+		localization_key = flower_type_cockspur_coral
+	}
+	text = {
+		trigger = {
+			exists = scope:flower_species
+			scope:flower_species = flag:flower_type_plumeria
+		}
+		localization_key = flower_type_plumeria
 	}
 }

@@ -1,0 +1,173 @@
+﻿
+
+baron_feudal_male_memorial = {
+	type = character
+	gender = male
+	special = holder
+	tier = barony
+	priority = 50
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}
+baron_feudal_female_memorial = {
+	type = character
+	gender = female
+	special = holder
+	tier = barony
+	priority = 50
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}
+barony_feudal_memorial = {
+	type = title
+	tier = barony
+	priority = 50
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}
+count_feudal_male_memorial = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 160
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}
+count_feudal_female_memorial = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 160
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}
+county_feudal_memorial = {
+	type = title
+	tier = county
+	priority = 160
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}
+duke_feudal_male_memorial = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 260
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}
+duke_feudal_female_memorial = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 260
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}
+duchy_feudal_memorial = {
+	type = title
+	tier = duchy
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	priority = 270
+	flavourization_rules = {
+		top_liege = no
+	}
+	religions = { memorial_religion }
+}
+
+king_feudal_male_memorial = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 300
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}
+king_feudal_female_memorial = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 300
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}
+kingdom_feudal_memorial = {
+	type = title
+	tier = kingdom
+	priority = 300
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}
+emperor_feudal_male_memorial = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	priority = 400
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}
+emperor_feudal_female_memorial = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 400
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}
+empire_feudal_memorial = {
+	type = title
+	tier = empire
+	priority = 400
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government clan_government tribal_government republic_government administrative_government }
+	religions = { memorial_religion }
+}

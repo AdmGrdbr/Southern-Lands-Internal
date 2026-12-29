@@ -1,0 +1,313 @@
+﻿gippslander = {
+    color = {  55 107 0 }
+	parents = { australian }
+        
+        
+    ethos = ethos_stoic
+    heritage = heritage_ranger
+    language = language_gipp
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_gippslander
+    name_list = name_list_australian 
+	   
+    traditions = {
+		tradition_pastoralists
+		tradition_ancient_miners
+		tradition_forest_folk
+		tradition_republican_legacy
+		tradition_lobster_fishing
+	}
+        
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx 
+	}
+	building_gfx = {
+		western_building_gfx
+	}
+	clothing_gfx = {
+		western_clothing_gfx
+	}
+	unit_gfx = {
+		western_unit_gfx
+	}
+        
+	ethnicities = {
+		69 = caucasian
+		10 = indian
+		10 = asian
+		1 = african
+        
+	}
+}
+
+goldfielder = {
+    color = {  147 77 75 }
+	parents = { australian }
+        
+        
+    ethos = ethos_bellicose
+    heritage = heritage_metropol
+    language = language_melburnian
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    name_list = name_list_goldfielder
+        
+    traditions = {
+		tradition_pastoralists
+		tradition_ancient_miners
+		tradition_forest_folk
+		tradition_republican_legacy
+	}
+        
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx 
+	}
+	building_gfx = {
+		western_building_gfx
+	}
+	clothing_gfx = {
+		western_clothing_gfx
+	}
+	unit_gfx = {
+		western_unit_gfx
+	}
+        
+	ethnicities = {
+		69 = caucasian
+		10 = indian
+		10 = asian
+		1 = african
+        
+	}
+}
+
+grampian = {
+    color = {  67 125 183  }
+	parents = { australian }
+        
+        
+    ethos = ethos_courtly
+    heritage = heritage_grampian
+    language = language_yabber
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    name_list = name_list_grampian
+        
+    traditions = {
+		tradition_agrarian
+		tradition_life_is_just_a_joke
+		tradition_music_theory
+		tradition_social_drinking
+	}
+        
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx 
+	}
+	building_gfx = {
+		western_building_gfx
+	}
+	clothing_gfx = {
+		western_clothing_gfx
+	}
+	unit_gfx = {
+		western_unit_gfx
+	}
+        
+	ethnicities = {
+		70 = caucasian
+		10 = asian
+		10 = mediterranean
+		10 = indian
+        
+	}
+}
+
+groady = {
+    color = {  236 183 89 }
+	parents = { australian }
+        
+        
+    ethos = ethos_stoic
+    heritage = heritage_grampian
+    language = language_groady
+    martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+    name_list = name_list_groady
+        
+    traditions = {
+		tradition_forest_fighters
+		tradition_parochialism
+		tradition_fishermen
+		tradition_seafaring
+		tradition_swords_for_hire
+	}
+        
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx 
+	}
+	building_gfx = {
+		norse_building_gfx
+	}
+	clothing_gfx = {
+		northern_clothing_gfx
+	}
+	unit_gfx = {
+		norse_unit_gfx
+	}
+        
+	ethnicities = {
+		90 = caucasian
+		5 = indian
+		3 = asian
+		2 = african
+        
+	}
+}
+
+portman = {
+    color = {  0 102 204 }
+	parents = { australian }
+        
+        
+    ethos = ethos_communal
+    heritage = heritage_grampian
+    language = language_yabber
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    name_list = name_list_portman
+        
+    traditions = {
+		tradition_life_is_just_a_joke
+		tradition_maritime_mercantilism
+		tradition_seafaring
+		tradition_social_drinking
+		tradition_lobster_fishing
+	}
+        
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx 
+	}
+	building_gfx = {
+		western_building_gfx
+	}
+	clothing_gfx = {
+		western_clothing_gfx
+	}
+	unit_gfx = {
+		western_unit_gfx
+	}
+        
+	ethnicities = {
+		90 = caucasian
+		3 = indian
+		5 = asian
+		2 = african
+        
+	}
+}
+
+yarra = {
+    color = {  77 153 0  }
+	parents = { australian }
+        
+        
+    ethos = ethos_communal
+    heritage = heritage_ranger
+    language = language_gipp
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    name_list = name_list_melburnian
+        
+    traditions = {
+		tradition_mountain_homes
+		tradition_social_drinking
+		tradition_agrarian
+		tradition_family_entrepreneurship
+	}
+        
+	coa_gfx = {
+		tasmanian_group_coa_gfx
+	}
+	building_gfx = {
+		western_building_gfx
+	}
+	clothing_gfx = {
+		northern_clothing_gfx
+	}
+	unit_gfx = {
+		northern_unit_gfx
+	}
+        
+	ethnicities = {
+		90 = caucasian
+		10 = indian
+        
+	}
+}
+
+melburnian = {
+    color = {  147 77 156  }
+    
+	history_loc_override = melbourne_history_loc
+	parents = { australian }
+    created = 1835.8.30
+
+    ethos = ethos_egalitarian
+    heritage = heritage_metropol
+    language = language_melburnian
+    martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+    name_list = name_list_melburnian
+        
+    traditions = {
+		tradition_cafe_culture
+		tradition_xenophilic
+		tradition_religion_blending
+		tradition_cosmopolitan_elitism
+	}
+	dlc_tradition = {
+		trait = tradition_ep3_roman_ceremonies
+		requires_dlc_flag = roads_to_power
+		fallback = tradition_festivities
+	}
+    dlc_tradition = {
+		trait = tradition_horse_breeder #FP3 addition
+		requires_dlc_flag = legacy_of_persia
+		fallback = tradition_horse_lords
+	}   
+	
+	coa_gfx = {
+		melbourne_coa_gfx
+	}
+	building_gfx = {
+		western_building_gfx
+	}
+	clothing_gfx = {
+		melburnian_clothing_gfx
+		iberian_christian_clothing_gfx
+		western_clothing_gfx
+		indian_clothing_gfx
+	}
+	unit_gfx = {
+		iberian_christian_unit_gfx
+	}
+        
+	ethnicities = {
+		40 = caucasian
+		20 = asian
+		30 = mediterranean
+		10 = east_african
+        
+	}
+}

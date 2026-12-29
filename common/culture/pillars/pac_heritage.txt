@@ -1,0 +1,41 @@
+heritage_pakeha = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_pakeha
+		}
+	}
+	# parameters = {
+	# 	heritage_family_australian = yes
+	# 	heritage_group_eastralian = yes
+	# }
+	audio_parameter = european
+}
+
+heritage_maori = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_maori
+		}
+	}
+	# parameters = {
+	# 	heritage_group_santralian = yes
+	# 	heritage_family_aboriginal = yes
+	# }
+	audio_parameter = mena
+}
+
+heritage_moriori = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_moriori
+		}
+	}
+	# parameters = {
+	# 	heritage_group_santralian = yes
+	# 	heritage_family_aboriginal = yes
+	# }
+	audio_parameter = mena
+}

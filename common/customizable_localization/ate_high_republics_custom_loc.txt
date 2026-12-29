@@ -1,0 +1,24 @@
+﻿NextElectionTermCustom = {
+    type = character
+	text = {
+		trigger = {
+			government_has_flag = government_is_high_republic
+            NOT = {
+                has_realm_law = election_span_3
+            }
+		}
+		localization_key = nextelectionterm
+	}
+	text = {
+		trigger = {
+            OR = {
+                has_realm_law = election_span_3
+                NOT = {
+                    government_has_flag = government_is_high_republic
+                }
+            }
+		}
+		localization_key = nextelectiontermlife
+	}
+}
+

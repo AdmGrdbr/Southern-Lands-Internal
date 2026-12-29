@@ -1,0 +1,298 @@
+﻿greek_culture_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_culture.dds"
+	}
+	desc = greek_culture_decision_desc
+
+	decision_group_type = major
+	sort_order = 100
+	
+	selection_tooltip = greek_culture_decision_tooltip
+
+	is_shown = {
+		faith = faith:orthodox
+		culture != culture:hellenic
+	}
+
+	is_valid = {
+		faith = faith:orthodox
+		prestige_level >=2
+	}
+
+	is_valid_showing_failures_only = {
+		is_ruler = yes
+		is_available_adult = yes
+		is_at_war = no
+		is_imprisoned = no
+	}
+
+	effect = {
+		set_culture = culture:hellenic
+		every_close_family_member = {
+			set_culture = culture:hellenic
+		}
+	}
+	cost = {
+		prestige = 500
+	}
+	ai_check_interval = 0
+}
+
+acquire_a_charm_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_personal_religious.dds"
+	}
+	
+	desc = acquire_a_charm_decision_desc
+	selection_tooltip = acquire_a_charm_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		faith = {
+			has_doctrine_parameter = charms_of_power_active
+		}
+	}
+
+	cooldown = {
+		years = 5
+	}
+
+	effect = {
+		trigger_event = ate_religious_decision.222
+	}
+}
+
+
+# taboo_decision = {
+#  	picture = {
+#  		reference = "gfx/interface/illustrations/decisions/decision_tapu.dds"
+#  	}
+#  	desc = taboo_decision_desc
+#  	#selection_tooltip = taboo_decision_tooltip
+	
+#  	cooldown = { years = 2 }
+	
+#  	is_shown = {
+#  		faith = {
+#  			has_doctrine_parameter = taboo_active
+#  		}
+#  	}
+	
+# 	is_valid = {
+#  		OR = {
+# 			has_trait = taboo
+# 			has_trait = deviant
+# 			has_trait = cannibal
+# 			has_trait = sodomite
+# 			has_trait = incestuous
+# 			has_trait = adulterer
+# 			has_trait = fornicator
+# 			has_trait = witch
+# 		}
+#  	}
+	
+#  	effect = {
+#  	 	trigger_event = shunned.0002
+# 		custom_tooltip = taboo_decision.taboo.tt
+# 		custom_tooltip = taboo_decision.tt
+#  	}
+	
+#  	ai_check_interval = 60
+	
+#  	ai_potential = {
+#  		always = yes
+#  	}
+	
+#  	ai_will_do = {
+#  		base = 50
+		
+#  		ai_value_modifier = {
+#  			ai_zeal = 1
+#  		}
+#  	}
+# }
+### AUS DEBUG
+
+
+# call_interfaith_service_decision = {
+# 	picture = {
+# 		reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds"
+# 	}
+
+# 	desc = call_interfaith_service_decision_desc
+# 	selection_tooltip = call_interfaith_service_decision_tooltip
+
+# 	cost = { gold = standard_activity_base_cost }
+
+# 	cooldown = { years = 5 }
+
+# 	is_shown = {
+# 		faith = { has_doctrine_parameter = inter_faith_services_active }
+# 		is_landed = yes
+# 		highest_held_title_tier > tier_barony
+# 		any_vassal = {
+# 			count > 1
+# 		}
+# 	}
+	
+# 	is_valid = {
+# 		is_adult = yes
+# 		any_vassal = {
+# 			NOT = {
+# 				faith = root.faith
+# 			}
+# 		}
+# 	}
+
+# 	effect = {
+# 		trigger_event = ate_religious_decision.134
+# 		custom_tooltip = call_interfaith_service_decision_effect_1
+# 		custom_tooltip = call_interfaith_service_decision_effect_2
+# 		custom_tooltip = call_interfaith_service_decision_effect_3
+# 	}
+
+# 	ai_check_interval = 12
+
+# 	ai_will_do = {
+# 		base = 100
+# 	}
+
+# }
+
+# compose_verse_decision = {
+# 	picture = {
+# 		reference = "gfx/interface/illustrations/decisions/decision_personal_religious.dds"
+# 	}
+# 	desc = compose_verse_decision_desc
+# 	selection_tooltip = compose_verse_decision_tooltip
+	
+# 	cooldown = { years = 5 }
+	
+# 	is_shown = {
+# 		faith = {
+# 			has_doctrine_parameter = poetry_slam_enabled
+# 		}
+# 	}
+	
+# 	cost = {
+# 		gold = 100
+# 	}
+	
+# 	effect = {
+# 		trigger_event = compose_poetry.001
+# 	}
+	
+# 	ai_check_interval = 60
+	
+# 	ai_potential = {
+# 		always = yes
+# 	}
+	
+# 	ai_will_do = {
+# 		base = 50
+		
+# 		ai_value_modifier = {
+# 			ai_zeal = 1
+# 		}
+# 	}
+# }
+# # AUS TODO
+# pick_representative_decision = {
+# 	picture = {
+# 		reference = "gfx/interface/illustrations/decisions/decision_parliament.dds"
+# 	}
+# 	desc = pick_representative_decision_desc
+# 	selection_tooltip = pick_representative_decision_tooltip
+	
+# 	cooldown = { years = 3 }
+	
+# 	is_shown = {
+# 		faith = {
+# 			has_doctrine_parameter = parliament_representative
+# 		}
+# 	}
+	
+# 	cost = {
+# 		prestige = 100
+# 	}
+	
+# 	# effect = {
+# 	# 	trigger_event = pick_representative.001
+# 	# }
+	
+# 	ai_check_interval = 60
+	
+# 	ai_potential = {
+# 		always = yes
+# 	}
+	
+# 	ai_will_do = {
+# 		base = 50
+		
+# 		ai_value_modifier = {
+# 			ai_zeal = 1
+# 		}
+# 	}
+# }
+
+# # AUS TODO
+# forge_kelly_armour_decision = {
+# 	picture = {
+# 		reference = "gfx/interface/illustrations/decisions/decision_smith.dds"
+# 	}
+	
+# 	cooldown = { days = standard_commission_artifact_cooldown_time }
+# 	sort_order = 100
+	
+# 	is_shown = {
+# 		always = no
+# 		#is_landed = yes
+# 		#highest_held_title_tier >= tier_county
+# 		#exists = capital_province
+# 	}
+	
+# 	is_valid_showing_failures_only = {
+# 		# Only valid for characters with an antiquarian.
+# 		employs_court_position = antiquarian_court_position
+# 	}
+
+# 	minimum_cost = {
+# 		# Matches the cost defined in 00_inspirations.txt
+# 		gold = basic_fund_inspiration_cost
+# 	}
+
+# 	effect = {
+# 		if = {
+# 			limit = {
+# 				any_court_position_holder = {
+# 					type = antiquarian_court_position
+# 				}
+# 			}
+# 			random_court_position_holder = {
+# 				type = antiquarian_court_position
+# 				save_scope_as = antiquarian
+# 			}
+# 		}
+# 		# Explanatory Tooltips
+# 		custom_tooltip = commission_artifact_decision_effect
+# 		if = {
+# 			limit = { has_dlc_feature = royal_court }
+# 			custom_description_no_bullet = {
+# 				text = commission_artifact_decision_warning_effect
+# 			}
+# 		}
+# 	}
+
+# 	ai_check_interval = 36
+	
+# 	ai_potential = {
+# 		is_at_war = no
+# 		ai_greed < medium_positive_ai_value
+# 		short_term_gold > ai_war_chest_desired_gold_value
+# 		war_chest_gold >= halved_ai_war_chest_gold_maximum
+# 	}
+
+# 	ai_will_do = {
+# 		base = 100
+# 	}
+# }

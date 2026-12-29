@@ -1,0 +1,59 @@
+﻿
+realm_priest_male_gnarlist = {
+	type = character
+	gender = male
+	special = councillor
+	priority = 400
+	council_position = councillor_court_chaplain
+	flavourization_rules = {
+		top_liege = no
+	}
+	faiths = { gnarlist }
+}
+
+realm_priest_female_gnarlist = {
+	type = character
+	gender = female
+	special = councillor
+	priority = 400
+	council_position = councillor_court_chaplain
+	flavourization_rules = {
+		top_liege = no
+	}
+	faiths = { gnarlist }
+}
+
+realm_priest_automotive_male = {
+	type = character
+	special = councillor
+	gender = male
+	priority = 400
+	council_position = councillor_court_chaplain
+	flavourization_rules = {
+		top_liege = no
+	}
+	religions = { automotive_religion }
+}
+realm_priest_automotive_female = {
+	type = character
+	special = councillor
+	gender = female
+	priority = 400
+	council_position = councillor_court_chaplain
+	flavourization_rules = {
+		top_liege = no
+	}
+	religions = { automotive_religion }
+}
+
+realm_priest_kundaam = {
+	type = character
+	#gender = male
+	special = councillor
+	priority = 400
+	council_position = councillor_court_chaplain
+	flavourization_rules = {
+		top_liege = no
+	}
+	faiths = { kundaam }
+}

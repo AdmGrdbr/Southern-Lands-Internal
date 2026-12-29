@@ -1,0 +1,121 @@
+﻿straitsmen = {
+    color = {  63 114 107  }
+    parents = { australian }
+        
+    ethos = ethos_communal
+    heritage = heritage_tasmanian
+    language = language_wegian
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    name_list = name_list_straitsmen
+        
+    traditions = {
+		tradition_fishermen
+		tradition_life_is_just_a_joke
+		tradition_practiced_pirates
+		tradition_seafaring
+		tradition_lobster_fishing
+	}
+        
+	coa_gfx = {
+		tasmanian_group_coa_gfx
+	}
+	building_gfx = {
+		western_building_gfx
+	}
+	clothing_gfx = {
+		northern_clothing_gfx
+	}
+	unit_gfx = {
+		northern_unit_gfx
+	}
+        
+	ethnicities = {
+		90 = caucasian
+		10 = indian
+        
+	}
+}
+
+tassie = {
+    color = {  74 137 81  }
+	parents = { australian }
+    created = 1803.8.13 #arrival of the Albion
+	history_loc_override = exactdate_history_loc
+        
+    ethos = ethos_stoic
+    heritage = heritage_tasmanian
+    language = language_wegian
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    name_list = name_list_taswegian 
+        
+    traditions = {
+		tradition_apple_islander
+		tradition_agrarian
+		tradition_isolationist
+		tradition_life_is_just_a_joke
+		tradition_sacred_groves
+	}
+        
+	coa_gfx = {
+		tasmanian_group_coa_gfx
+	}
+	building_gfx = {
+		western_building_gfx
+	}
+	clothing_gfx = {
+		northern_clothing_gfx
+	}
+	unit_gfx = {
+		northern_unit_gfx
+	}
+        
+	ethnicities = {
+		80 = caucasian
+		10 = mediterranean
+        10 = indian
+	}
+}
+
+taswegian = {
+    color = {  16 68 34  }
+	parents = { tassie }
+    created = 1806.3.1 #Founding of Launceston
+	history_loc_override = exactdate_diverged_history_loc
+        
+    ethos = ethos_stoic
+    heritage = heritage_tasmanian
+    language = language_wegian
+    martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+    name_list = name_list_taswegian
+        
+    traditions = {
+		tradition_apple_islander
+		tradition_city_keepers
+		tradition_fishermen
+		tradition_sacred_groves
+		tradition_legalistic
+	}
+        
+	coa_gfx = {
+		tasmanian_group_coa_gfx
+	}
+	building_gfx = {
+		western_building_gfx
+	}
+	clothing_gfx = {
+		northern_clothing_gfx
+	}
+	unit_gfx = {
+		northern_unit_gfx
+	}
+        
+	ethnicities = {
+		70 = caucasian
+		15 = asian
+		5 = mediterranean
+        10 = indian
+	}
+}

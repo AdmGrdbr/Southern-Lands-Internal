@@ -1,0 +1,183 @@
+﻿l_english:
+# l_spanish:
+# l_german:
+# l_french:
+# l_russian:
+# l_simp_chinese:
+# l_korean:
+
+## Game Concepts ##
+
+ game_concept_commodities:0 "Commodities"
+ game_concept_commodities_desc:0 "'Commodities', sometimes referred to as 'cash crops', are valuable products traded in large quantities across the Americas. Ranging from luxurious foods to addictive substances and exquisite textiles, the production of commodities often require specialized cultural knowledge, specific terrain or climatic conditions, or a mixture of these conditions. Producing commodities is a lucrative process for the rulers who are able to, and often provides them with gold and influence that allows them to become major powers in their regions.\n\nClick here to view all possible commodities in the [commodity_list|E]."
+ game_concept_commodity_list:0 "Commodity List"
+ game_concept_commodity_list_desc:0 "- [coffee|E]\n- [honey|E]\n- [olives|E]\n- [silk|E]\n- [sugar_cane|E]\n- [wine|E]\n- [pearl|E]\n- [lobster|E]\n- [wagyu|E]"
+
+ game_concept_coffee: "Coffee"
+ game_concept_coffee_desc: "One of the most sought after commodities since the [Concept('the_event_ate','Event')|E], coffee cultivation fuels the energy and economy of the metropolitan regions. Grown in large plantations in the tropical regions of Austronesia, coffee can be grown in [GetTerrain( 'hills' ).GetName] and [GetTerrain( 'mountains' ).GetName] within the following region:\n\n[GetGeographicalRegion('commodity_region_coffee_all').GetName]."
+
+ game_concept_sugar_cane: "Sugar"
+ game_concept_sugar_cane_desc: "One of the most sought after commodities since the [Concept('the_event_ate','Event')|E], sugar cane production is a lucrative source of income for many realms of the Tropical regions. Grown in sprawling plantations, sugar cane can be grown in [GetTerrain( 'floodplains' ).GetName] and [GetTerrain( 'wetlands' ).GetName] within the following region:\n\n[GetGeographicalRegion('commodity_region_sugar_cane_all').GetName]."
+
+ game_concept_wine: "Wine"
+ game_concept_wine_desc: "Central to countless ceremonies and celebrations, wine is a highly prestigious product desired across Austronesia. Produced from crushing grapes, vineyards may be cultivated in [GetTerrain( 'drylands' ).GetName], [GetTerrain( 'hills' ).GetName] and [GetTerrain( 'oasis' ).GetName] in the [GetGeographicalRegion('commodity_region_wine_all').GetName]."
+
+ game_concept_olives: "Olives"
+ game_concept_olives_desc: "This fruit and its oil are highly-regarded crops used for both culinary purposes and sacred ceremonies, especially among the [GetReligionFamily('rf_abrahamic').GetName] religions of Austronesia. Requiring dry climates and specialised irrigation, olive groves may be cultivated in [GetTerrain( 'desert' ).GetName] areas, as well as coastal [GetTerrain( 'drylands' ).GetName] and [GetTerrain( 'hills' ).GetName] in the [GetGeographicalRegion('commodity_region_olive_all').GetName]."
+ 
+ game_concept_silk: "Silk"
+ game_concept_silk_desc: "Long admired for its softness and versatility, silk's long history almost came to an abrupt end in the chaos following the [Concept('the_event_ate','Event')|E]. As such, silk remains an extrodinarily precious and rare [Concept('commodities', 'commodity')|E], limited to only the richest and most influential rulers.\n\nSilk farms can be built in county capitals of rulers with the #V $innovation_sericulture$#! [innovation|E]."
+
+ game_concept_honey: "Honey"
+ game_concept_honey_desc: "Collected from both wild and domesticated bees, honey is but one of several bee-related products, including beeswax and honeycomb, that are held as prized [Concept('commodities', 'commodities')|E] for trade and consumption. Certain cultures are especially renowned for their beekeeping prowess, with these cultures having the [GetCultureTradition('tradition_RICE_expert_apiculture').GetName] cultural tradition."
+ ## AUS TODO
+ game_concept_pearl: "Pearls"
+ game_concept_pearl_desc: "Pearls TODO"
+
+ game_concept_lobster: "Lobster"
+ game_concept_lobster_desc: "Lobster TODO"
+
+ game_concept_wagyu: "Wagyu"
+ game_concept_wagyu_desc: "Wagyu TODO"
+
+ game_concept_gold_mineral: "Gold Ore"
+ game_concept_gold_mineral_desc: "Gold Ore TODO"
+
+ game_concept_iron_mineral: "Iron"
+ game_concept_iron_mineral_desc: "Iron TODO"
+
+ game_concept_coal_mineral: "Coal"
+ game_concept_coal_mineral_desc: "Coal TODO"
+
+ game_concept_gems_mineral: "Gems"
+ game_concept_gems_mineral_desc: "Gems TODO"
+
+
+##
+
+commodity_map_mode: "Commodities"
+commodity_map_mode_desc: "Shows [commodities|E] and where they can be produced on the map."
+
+commodity_map_mode_province_coffee:0 "[coffee|E]"
+commodity_map_mode_province_wine:0 "[wine|E]"
+commodity_map_mode_province_sugar_cane:0 "[sugar_cane|E]"
+commodity_map_mode_province_olive:0 "[olives|E]"
+# commodity_map_mode_province_tobacco:0 "[tobacco|E]"
+# commodity_map_mode_province_cocoa:0 "[cocoa|E]"
+# commodity_map_mode_province_maple:0 "[maple_syrup|E]"
+# commodity_map_mode_province_mate:0 "[mate|E]"
+# commodity_map_mode_province_tixinda:0 "[tixinda|E]"
+# commodity_map_mode_province_cochineal:0 "[cochineal|E]"
+commodity_map_mode_province_farmlands:0 "Farmlands"
+commodity_map_mode_province_pearl: "[pearl|E]"
+commodity_map_mode_province_lobster: "[lobster|E]"
+commodity_map_mode_province_wagyu: "[wagyu|E]"
+commodity_map_mode_province_gold: "Gold"
+commodity_map_mode_province_iron: "Iron"
+commodity_map_mode_province_coal: "Coal"
+commodity_map_mode_province_gems: "Gems"
+
+
+## Regions ##
+
+commodity_region_coffee_north:0 "Northern Coffee Belt"
+commodity_region_coffee_south:0 "Southern Coffee Belt"
+commodity_region_coffee_all:0 "Coffee Growing Regions"
+
+commodity_region_tobacco_north:0 "Northern Tobacco Belt"
+commodity_region_tobacco_central:0 "Central Tobacco Belt"
+commodity_region_tobacco_south:0 "Southern Tobacco Belt"
+commodity_region_tobacco_all:0 "Tobacco Growing Regions"
+
+commodity_region_sugar_cane_north:0 "Northern Sugar Cane Belt"
+commodity_region_sugar_cane_central:0 "Central Sugar Cane Belt"
+commodity_region_sugar_cane_south:0 "Southern Sugar Cane Belt"
+commodity_region_sugar_cane_all:0 "Sugar Cane Growing Regions"
+
+commodity_region_cocoa_north:0 "Northern Cocoa Belt"
+commodity_region_cocoa_south:0 "Southern Cocoa Belt"
+commodity_region_cocoa_all:0 "Cocoa Growing Regions"
+
+commodity_region_wine_north:0 "Northern Viticultural Regions"
+commodity_region_wine_south:0 "Southern Viticultural Regions"
+commodity_region_wine_all:0 "Viticultural Regions"
+
+commodity_region_olive_north:0 "Northern Olive Region"
+commodity_region_olive_south:0 "Southern Olive Region"
+commodity_region_olive_all:0 "Olive Growing Regions"
+
+commodity_region_maple:0 "Maple Syrup Cultivation Region"
+commodity_region_mate:0 "Yerba-maté Cultivation Region"
+
+commodity_region_pearl_all: "Pearling Regions"
+commodity_region_lobster_all: "Lobster Regions"
+commodity_region_wagyu_all: "Wagyu Regions"
+mineral_coal_region: "Coal Mining Regions"
+mineral_gems_region: "Gemstone Mining Regions"
+mineral_gold_region: "Gold Mining Regions"
+mineral_iron_region: "Iron Mining Regions"
+
+
+commodity_region_old_south:0 "Tenant Plantation Region"
+commodity_region_med_triad:0 "Antique Triad Region"
+
+commodity_region_hacienda:0 "Hacienda System Zone"
+commodity_region_fazenda:0 "Fazenda System Zone"
+
+sericulture_domicile_house_modifier:0 "Silk Family Business"
+sericulture_domicile_house_modifier_desc:0 "This house is skilled in #italic sericulture#!, the production of silk, a highly lucrative and exclusive craft."
+
+carmine_domicile_house_modifier:0 "Cochineal Family Business"
+carmine_domicile_house_modifier_desc:0 "This house is skilled in cultivating cochineal beetles, the source of prestigious carmine dye, a highly lucrative and exclusive craft."
+
+apiculture_domicile_house_modifier:0 "Apiculture Family Business"
+apiculture_domicile_house_modifier_desc:0 "This house is skilled in beekeeping, a source of honey and beeswax that make for highly-regared luxury goods."
+
+guile_legacy_4_venom_effect_desc:0 "Can take a decision to add the [GetModifier('venom_domicile_house_modifier').GetNameWithTooltip] to the houses of your dynasty."
+venom_domicile_house_modifier:0 "Terrorarium Keepers"
+venom_domicile_house_modifier_desc:0 "Rumours claim this dynasty maintains a [Glossary( 'terrorarium', 'TERRORARIUM_GLOSS' )] within its home estate, no doubt for a variety of nefarious purposes."
+
+wagyu_domicile_house_modifier:0 "Wagyu Family Business"
+wagyu_domicile_house_modifier_desc:0 "This house is skilled in the cultivation of Wagyu Beef, the most prized Cattle breed of all.\n\n#help Unlocks the $wagyu_pasture_04_domicile_building$ Estate building, $wagyu_yurt_01_domicile_building$ nomad building, and the first three $building_wagyu_farm_01$ county buildings."
+
+game_concept_commodity: "Commodity"
+# PROVINCE_TIXINDA_DESC: "#T $Tixinda Suitability$ #!\n\nThis [province|E] is rich with [Concept('tixinda','tixinda')|E].\nSea snails here secrete a clear liquid, which oxidizes into a vibrant purple dye when exposed to air and sunlight.\nThis rare and highly prized natural pigment has been used for centuries in textiles and ceremonial garments.\nThe rocky coastal environment provides the perfect conditions for sustainable harvesting.\n\n#help Unlocks the #bold $Tixinda Fisheries$ #! building line in this barony.#!"
+
+# PROVINCE_COCHINEAL_DESC: "#T $Cochineal Suitability$ #!\n\nThis [province|E] provides an ideal habitat for [Concept('cochineal','cochineal')|E].\nA small parasitic insect, it thrives on prickly pear cacti.\nWhen dried and processed, these insects produce a highly valuable red dye, prized for its deep crimson hue.\nThe warm, arid climate ensures a steady supply of cacti, making large-scale dye production possible.\n\n#help Unlocks the #bold $Cochineal Farms$ #! building line in this barony.#!"
+
+# PROVINCE_MATE_DESC: "#T $Mate Suitability$ #!\n\nThe climate and soil of this [province|E] make it ideal for cultivating [Concept('mate','mate')|E].\nThis plant is used to produce a highly sought-after herbal beverage.\nThe humid subtropical conditions allow for strong, flavorful leaves that are harvested and dried for infusion.\nMate is a highly valued [commodity|E] for its stimulating effects and health benefits.\n\n#help Unlocks the [GetBuilding('plantation_mate_01').GetTypeName] building line in this barony for characters with either the [GetCultureInnovationType('innovation_hacienda').GetName], [GetCultureInnovationType('innovation_fazenda').GetName] or [GetCultureInnovationType('innovation_tenant_plantations').GetName] Cultural Innovation.#!"
+
+# PROVINCE_MAPLE_DESC: "#T $Maple Suitability$ #!\n\nThe dense forests of this [province|E] are home to [Concept('maple_syrup','maple')|E] trees.\nThese trees can be tapped for their sweet sap and processed into high-quality maple syrup.\nCold winters followed by warm springs create the ideal conditions for sap flow, ensuring a steady harvest each year.\nThe syrup is a prized [commodity|E] both locally and in distant markets.\n\n#help Unlocks the [GetBuilding('plantation_maple_01').GetTypeName] building line in this barony for characters with the [GetCultureInnovationType('innovation_syrup_makers').GetName] Cultural Innovation.#!"
+
+# PROVINCE_COCOA_DESC: "#T $Cocoa Suitability$ #!\n\nThis [province|E] boasts the perfect climate for cultivating [Concept('cocoa','cocoa')|E].\nThe tree's pods contain beans used to make chocolate.\nThe combination of warm temperatures, high humidity, and nutrient-rich soil allows for a steady yield of high-quality beans.\nThe fermented and dried seeds are a valuable export for trade and confectionery.\n\n#help Unlocks the [GetBuilding('plantation_cocoa_01').GetTypeName] building line in this barony for characters with either the [GetCultureInnovationType('innovation_hacienda').GetName], [GetCultureInnovationType('innovation_fazenda').GetName] or [GetCultureInnovationType('innovation_tenant_plantations').GetName] Cultural Innovation.#!"
+
+# PROVINCE_TOBACCO_DESC: "#T $Tobacco Suitability$ #!\n\nThis [province|E] has the ideal conditions for growing [Concept('tobacco','tobacco')|E].\nA crop valued for its aromatic leaves, it thrives in well-drained soil and a warm climate.\nThese conditions allow for a smooth curing process, enhancing the leaf’s quality for smoking, chewing, or snuff production.\nTobacco is a highly sought-after [commodity|E] in many markets.\n\n#help Unlocks the [GetBuilding('plantation_tobacco_01').GetTypeName] building line in this barony for characters with either the [GetCultureInnovationType('innovation_hacienda').GetName], [GetCultureInnovationType('innovation_fazenda').GetName] or [GetCultureInnovationType('innovation_tenant_plantations').GetName] Cultural Innovation.#!"
+
+PROVINCE_SUGAR_DESC: "#T $Sugar Suitability$ #!\n\nThis [province|E] is well-suited for cultivating [Concept('sugar_cane','sugar cane')|E].\nA fast-growing crop, it thrives in warm, humid conditions.\nThe tall stalks of sugarcane are harvested, crushed, and processed to extract the sweet juice.\nThis juice is then refined into sugar or distilled into spirits.\nThe fertile soil ensures a steady supply of this valuable [commodity|E].\n\n#help Unlocks the [GetBuilding('plantation_sugar_cane_01').GetTypeName] building line in this barony for characters with the [GetCultureInnovationType('innovation_tenant_plantations').GetName] Cultural Innovation.#!"
+
+PROVINCE_OLIVE_DESC: "#T $Olive Suitability$ #!\n\nThe dry, sun-drenched terrain of this [province|E] is perfect for growing [Concept('olives','olive')|E] trees.\nThese trees have been cultivated for their oil and fruit for centuries.\nThe rocky soil and long summers contribute to a rich, flavorful yield.\nOlive oil is a prized product for trade and culinary use.\n\n#help Unlocks the [GetBuilding('grove_olive_01').GetTypeName] building line in this barony for characters with the [GetCultureInnovationType('innovation_med_triad').GetName] Cultural Innovation.#!"
+
+PROVINCE_WINE_DESC: "#T $Wine Suitability$ #!\n\nThe rolling hills and temperate climate of this [province|E] make it an excellent location for cultivating [Concept('wine','wine')|E] grapes.\nThe balance of sun exposure, rainfall, and mineral-rich soil helps produce fine wines.\nVineyards in this [province|E] are known for their distinct flavors and high-quality harvests.\n\n#help Unlocks the [GetBuilding('winery_01').GetTypeName] building line in this barony for characters with the [GetCultureInnovationType('innovation_med_triad').GetName] Cultural Innovation.#!"
+
+PROVINCE_COFFEE_DESC: "#T $Coffee Suitability$ #!\n\nThe highland climate and volcanic soil of this [province|E] provide the perfect conditions for cultivating [Concept('coffee','coffee')|E].\nThe cool temperatures, ample rainfall, and shade-grown methods produce beans with deep, complex flavors.\nOnce harvested and roasted, coffee becomes a highly valued [commodity|E], fueling trade and culture alike.\n\n#help Unlocks the  [GetBuilding('plantation_coffee_01').GetTypeName] building line in this barony for characters with the [GetCultureInnovationType('innovation_tenant_plantations').GetName] Cultural Innovation.#!"
+
+### AUS Additions
+
+PROVINCE_PEARL_DESC: "#T $Pearl Suitability$ #!\n\nThe tropical climate and fertile waters of this [province|E] provide the perfect conditions for cultivating [Concept('pearl','pearls')|E].\nOnce harvested, pearls become a highly valued [commodity|E], fueling trade and culture alike.\n\n#help Unlocks the #bold $Pearling Farms$ #! building line in this barony.#!"
+
+PROVINCE_LOBSTER_DESC: "#T $Lobster Suitability$ #!\n\nThe temperate climate and fertile waters of this [province|E] provide the perfect conditions for cultivating [Concept('lobster','lobsters')|E].\nOnce harvested, lobsters become a highly valued [commodity|E], fueling trade and culture alike.\n\n#help Unlocks the #bold $Lobster Farms$ #! building line in this barony.#!"
+
+## AUS TODO
+PROVINCE_WAGYU_DESC: "#T $Wagyu Suitability$ #!\n\nThe temperate climate and fertile waters of this [province|E] provide the perfect conditions for cultivating [wagyu|E].\nOnce butchered, wagyu becomes a highly valued [commodity|E], fueling trade and culture alike.\n\n#help Unlocks the #bold $Wagyu Farms$ #! building line in this barony.#!"
+
+PROVINCE_GOLD_DESC: "#T $Gold Suitability$ #!\n\nThis [province|E] has historically been a centre for the heavy mining of Gold.\nThe Quality and Quantity of the extracted mineral becomes a highly valued [commodity|E], fueling trade and culture alike.\n\n#help Unlocks the #bold $Gold Mine$ #! building line in this barony.#!"
+
+PROVINCE_IRON_DESC: "#T $Iron Suitability$ #!\n\nThis [province|E] has historically been a centre for the heavy mining of Iron.\nThe Quality and Quantity of the extracted mineral becomes a highly valued [commodity|E], fueling trade and culture alike.\n\n#help Unlocks the #bold $Iron Mine$ #! building line in this barony.#!"
+
+PROVINCE_COAL_DESC: "#T $Coal Suitability$ #!\n\nThis [province|E] has historically been a centre for the heavy mining of Coal.\nThe Quality and Quantity of the extracted mineral becomes a highly valued [commodity|E], fueling trade and culture alike.\n\n#help Unlocks the #bold $Coal Mine$ #! building line in this barony.#!"
+
+PROVINCE_GEMS_DESC: "#T $Gemstone Suitability$ #!\n\nThis [province|E] has historically been a centre for the heavy mining of Gems.\nThe Quality and Quantity of the extracted mineral becomes a highly valued [commodity|E], fueling trade and culture alike.\n\n#help Unlocks the #bold $Gems Mine$ #! building line in this barony.#!"
+
+
+MERCHANTILE_ACTIONS:0 "mercantile actions"
+interaction_category_mercantile:0 "Mercantile"

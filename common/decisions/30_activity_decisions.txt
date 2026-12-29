@@ -48,9 +48,9 @@ hold_court_decision = {
 	}
 
 	is_shown = {
-has_royal_court = yes
 		is_landed = yes
-				has_dlc_feature = royal_court
+		has_royal_court = yes
+		has_dlc_feature = royal_court
 	}
 
 	is_valid_showing_failures_only = {
@@ -189,12 +189,12 @@ petition_liege_decision = {
 	}
 
 	is_shown = {
-liege ?= { has_royal_court = yes }
 		is_playable_character = yes
 		top_liege != this
-tgp_is_ceremonial_liege_trigger = no
+		liege ?= { has_royal_court = yes }
 		has_dlc_feature = royal_court
-			}
+		tgp_is_ceremonial_liege_trigger = no
+	}
 
 	is_valid = {
 		exists = liege
@@ -423,7 +423,6 @@ tgp_is_ceremonial_liege_trigger = no
 		gui = "decision_view_widget_petition_liege"
 		controller = decision_option_list_controller
 		decision_to_second_step_button = "CHOOSE_PETITION_DECISION_NEXT_STEP_BUTTON"
-		show_from_start = yes
 
 		### TGP
 		item = { # House Fief
@@ -638,6 +637,10 @@ tgp_is_ceremonial_liege_trigger = no
 					text = petition_liege_faction_war_tt
 					any_targeting_faction = { target_of_powerful_faction_trigger = yes }
 				}
+				NAND = {
+					government_has_flag = government_is_administrative
+					liege = { government_has_flag = government_is_administrative }
+				}
 			}
 			current_description = petition_liege_faction_war_desc
 			localization = petition_liege_decision_option_faction_war
@@ -653,6 +656,10 @@ tgp_is_ceremonial_liege_trigger = no
 				custom_tooltip ={
 					text = petition_liege_vassal_war_tt
 					petition_liege_vassal_war_trigger = yes
+				}
+				NAND = {
+					government_has_flag = government_is_administrative
+					liege = { government_has_flag = government_is_administrative }
 				}
 			}
 			current_description = petition_liege_vassal_war_desc
@@ -681,6 +688,10 @@ tgp_is_ceremonial_liege_trigger = no
 				custom_tooltip = { # Liege not at war themselves
 					text = petition_liege_external_war_aid_tt
 					petition_liege_war_liege_involvement_trigger = yes
+				}
+				NAND = {
+					government_has_flag = government_is_administrative
+					liege = { government_has_flag = government_is_administrative }
 				}
 			}
 			current_description = petition_liege_war_aid_desc
@@ -820,7 +831,6 @@ tgp_is_ceremonial_liege_trigger = no
 					exists = liege
 					liege.capital_province.county.development_level >= petitioner_development_difference_decision_value
 				}
-				is_landed = yes
 			}
 			current_description = petition_liege_development_desc
 			localization = petition_liege_decision_option_development

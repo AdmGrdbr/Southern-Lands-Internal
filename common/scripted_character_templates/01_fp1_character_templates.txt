@@ -6,7 +6,6 @@ fp1_ms_godi_character = {
 	#General
 	age = { 30 60 }
 	faith = root.faith
-	rite = root.rite
 	culture = root.culture
 	dynasty = none
 	#Education
@@ -62,7 +61,6 @@ fp1_ms_reformed_missionary_character = {
 	#General
 	age = { 30 60 }
 	faith = root.faith
-	rite = root.rite
 	culture = root.culture
 	dynasty = none
 	#Education
@@ -1088,42 +1086,7 @@ fp1_trade_partner_priest = {
 		}
 		forgiving = {
 			trigger = {
-				root.var:fp1_prime_trade_deal.rite = { trait_is_virtue_rite = forgiving }
-			}
-		}
-		diligent = {
-			trigger = {
-				root.var:fp1_prime_trade_deal.rite = { trait_is_virtue_rite = diligent }
-			}
-		}
-		lazy = {
-			trigger = {
-				root.var:fp1_prime_trade_deal.rite = { trait_is_virtue_rite = lazy }
-			}
-		}
-		zealous = {
-			trigger = {
-				root.var:fp1_prime_trade_deal.rite = { trait_is_virtue_rite = zealous }
-			}
-		}
-		cynical = {
-			trigger = {
-				root.var:fp1_prime_trade_deal.rite = { trait_is_virtue_rite = cynical }
-			}
-		}
-		gregarious = {
-			trigger = {
-				root.var:fp1_prime_trade_deal.rite = { trait_is_virtue_rite = gregarious }
-			}
-		}
-		shy = {
-			trigger = {
-				root.var:fp1_prime_trade_deal.rite = { trait_is_virtue_rite = shy }
-			}
-		}
-		eccentric = {
-			trigger = {
-				root.var:fp1_prime_trade_deal.rite = { trait_is_virtue_rite = eccentric }
+				root.var:fp1_prime_trade_deal.faith = { trait_is_virtue = forgiving }
 			}
 		}
 	}

@@ -1,0 +1,63 @@
+﻿l_english:
+
+ sanitation_improved:0 "Improved Sanitation"
+ sanitation_improved_desc:0 "Thanks to the local administration's efforts to kill rats, clear stagnant water, and improve waste removal, this area has seen greatly reduced illness in recent times."
+ local_pharmacies:0 "Local Pharmacies"
+ local_pharmacies_desc:0 "Following the local administration's investments into education, almost every town in this area is equipped with a well-stocked pharmacy."
+ building_inspectors:0 "Building Inspectors"
+ building_inspectors_desc:0 "Funded by the local administration, these building inspectors ensure water supplies and granaries are kept free of disease and vermin - though it does slow down the construction process."
+
+ ate_highway_maintained: "Highway Maintained"
+ ate_highway_maintained_desc: "Thanks to the local administration's efforts to revitalize the road network, commerce has increased substanially creating a local boon for the people and communities for which the road passes through."
+ ate_ancient_highway: "Ancient Thoroughfare"
+ ate_ancient_highway_desc: "This is a location of an ancient road network which allowed for convenient travel in the pre-Event Days, its presence is still significant in informing the flow of commerce through the area."
+ irrigation_expanded: "Irrigation Expanded"
+ irrigation_expanded_desc: "Thanks to the local administration's efforts to expand irrigation networks, yields of the local fields have substanially improved causing a local boon to the harvest of the local farming estates."
+ poverty_relief: "Poverty Relief"
+ poverty_relief_desc: "Thanks to the local government’s efforts, the people here have seen a relief to their local suffering and in turn show greater support for their leaders and their policies because of it."
+
+ corruption_targeted: "Successful Anti-Corruption Measures"
+ corruption_targeted_desc: "A combination of careful vetting of bureaucrats and strict codes of conduct has greatly reduced corruption within this region, ensuring higher productivity and a happier local populace"
+ record_hall_burned: "Hall of Records Destroyed"
+ record_hall_burned_desc: "Whether by accident or deliberate sabotage, the local record hall has gone up in smoke, hampering local authorities in their efforts to verify documents and fight corruption."
+ 
+ ate_project_conduct_census_modifier: "Census Compliant"
+ ate_project_conduct_census_modifier_desc: "This county had a census conducted by the State."
+ ate_project_project_conduct_census_purge_treasury_debt_modifier: "Anti-Debt Measures"
+ ate_project_project_conduct_census_purge_treasury_debt_modifier_desc: "This character benefits from Department of Revenue program for [treasury_debt|E] prevention issued during the [GetGreatProjectType('minister_project_conduct_census').GetName]."
+ ate_project_project_conduct_census_natural_disaster_insurance_modifier: "$great_project_type_minister_project_conduct_census_contribution_natural_disaster_insurance$"
+ ate_project_project_conduct_census_natural_disaster_insurance_modifier_desc: "This county [holder|E] will benefit from Department of Insurances insurance from [natural_disasters|E] issued during the [GetGreatProjectType('minister_project_conduct_census').GetName]. The State will pay [treasury|E] during a disaster breakout."
+ ate_project_development_modifier: "Developed Communities"
+ ate_project_development_modifier_desc: "A [great_project|E] recently spent considerable efforts to develop this area. Improving cities, local villages, and the roads connecting them together."
+
+ underground_priests_modifier:0 "Hidden Priests"
+ underground_priests_modifier_desc:0 "Facing forced conversions, local priests and holy men have gone underground, hoping to return to openly practicing their faith once the administrators have left."
+
+ ate_holy_site_province_modifier: "Holy Site"
+
+ tgp_strengthen_capital_character_modifier: "Capital Builder"
+ tgp_strengthen_capital_character_modifier_desc: "This realm's capital has undergone recent refurbishment, greatly improving the capital's majesty. The capital's area is now the undisputed center of the realm."
+ tgp_strengthen_capital_modifier: "Imperial Capital"
+ tgp_strengthen_capital_modifier_desc: "$tgp_strengthen_capital_character_modifier_desc$\n\n[brazil_cycle|E]: #EMP No#! Yearly Drift from [favored_movement|E] will occur in any [brazil_cycle_era_type_stable|E] while this is the [realm_capital|E][AddLocalizationIf( HasDlcFeature( 'wards_and_wardens' ), 'tgp_strengthen_capital_modifier_education_bonus')]"
+ tgp_strengthen_capital_architects_modifier: "Impeccable Architecture"
+ tgp_strengthen_capital_architects_modifier_desc: "The capital has been refurbished under the supervision of skilled architects, greatly improving the capital's capacity for population growth and commerce."
+ tgp_strengthen_capital_engineers_modifier: "Ingenious Engineering"
+ tgp_strengthen_capital_engineers_modifier_desc: "The capital has been refurbished under the supervision of talented engineers, greatly improving the capital's infrastructure and connections to nearby settlements."
+ tgp_strengthen_capital_sculptors_modifier: "Glorious Sculptures"
+ tgp_strengthen_capital_sculptors_modifier_desc: "During the refurbishment of the capital, the best sculptors the realm could offer were hired to carefully beautify every aspect of the new architecture."
+ tgp_strengthen_capital_modifier_education_bonus: "\nIncreases success for the [GetActivityType('activity_adult_education').GetTextIcon][GetActivityType('activity_adult_education').GetName] [activity|E] in this [location|E]"
+
+ ate_military_parade_modifier: "Military Parade Held"
+ ate_military_parade_modifier_desc: "A grand military parade was held here, inspiring recruitment and advancing the goals of the Expansion Movement"
+
+ ate_fortify_capital_modifier: "Governor's Fortified Capital"
+ ate_fortify_capital_modifier_desc: "The local governor has recently fortified their capital holding here - a sure sign that further chaos is soon to come."
+
+ week_22_prepared_modifier: "Week of 22 Festival Prepared"
+ week_22_prepared_modifier_desc: "The local governor has prepared for the grand festival of the Week of 22, ensuring that no unsanctioned festivities will take place."
+
+ ate_ongoing_californication_modifier: "Ongoing Californication Efforts"
+ ate_ongoing_californication_modifier_desc: "The culture in this county is currently the focus of efforts to instill Californian values - providing economic opportunities and provoking angry reactions alike."
+
+ ate_ongoing_conversions_modifier: "Ongoing State Conversions"
+ ate_ongoing_conversions_modifier_desc: "The faith in this county is currently being targeted for conversion - something sure to inspire anger among the local faithful."

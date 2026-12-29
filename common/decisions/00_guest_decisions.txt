@@ -1,5 +1,4 @@
-﻿### Invite Knights ###
-invite_knights_decision = {
+﻿invite_knights_decision = {
 	picture = {
 		trigger = { government_is_japanese_trigger = yes }
 		reference = "gfx/interface/illustrations/men_at_arms_big/japanese_horse_archers.dds"
@@ -28,12 +27,12 @@ invite_knights_decision = {
 	ai_check_interval = 0
 	decision_group_type = courtier
 	
-	cooldown = { years = invite_knights_decision_cooldown_value }
+	cooldown = { years = 10 }
 
 	is_shown = { 
-max_number_of_knights > 0
 		is_landless_adventurer = no 
-			}
+		max_number_of_knights > 0
+	}
 
 	is_valid = {
 		trigger_if = {
@@ -58,17 +57,6 @@ max_number_of_knights > 0
 			value = 3 #If this number changes make sure the tooltips change
 			days = 1000
 		}
-		if = {
-			limit = {
-				culture = {
-					has_cultural_parameter = frugal_blacksmith_better_invite_knight_decision
-				}
-			}
-			change_variable = {
-				name = number_of_invite_knights_countdown
-				add = 2
-			}
-		}
 		trigger_event = {
 			id = minor_decisions.0001
 			days = { 20 40 }
@@ -91,14 +79,6 @@ max_number_of_knights > 0
 	cost = {
 		prestige = {
 			value = medium_prestige_value
-			if = {
-				limit = {
-					root.culture = { 
-						has_cultural_parameter = frugal_blacksmith_cheaper_invite_knight_decision
-					}
-				}
-				multiply = 0.5
-			}
 			# Dynasty Legacies
 			if = {
 				limit = {
@@ -139,8 +119,8 @@ invite_claimants_decision = {
 	cooldown = { days = 3650 }
 	
 	is_shown = {
-		primary_title.tier > tier_county
 		is_landed_or_landless_administrative = yes
+		primary_title.tier > tier_county
 		NOT = { government_has_flag = government_is_nomadic }
 	}
 
@@ -210,10 +190,10 @@ scrape_the_barrel_decision = {
 	cooldown = { years = 2 }
 
 	is_shown = {
-				has_royal_court = yes
-				court_grandeur_current_level <= 4
-has_dlc_feature = royal_court
-		is_landed_or_landless_administrative_or_theocratic = yes
+		is_landed_or_landless_administrative = yes
+		has_royal_court = yes
+		has_dlc_feature = royal_court
+		court_grandeur_current_level <= 4
 	}
 
 	effect = {
@@ -255,7 +235,6 @@ has_dlc_feature = royal_court
 	}
 }
 
-### Invite Poets ###
 invite_poets_decision = {
 	picture = {
 		reference = "gfx/interface/illustrations/decisions/decision_recruitment.dds"

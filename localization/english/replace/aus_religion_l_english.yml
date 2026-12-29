@@ -1,0 +1,9 @@
+﻿l_english:
+ rf_abrahamic:0 "Abrahamic"
+ rf_pagan:0 "Folkloric"
+ rf_eastern:0 "Dharmic"
+ rf_anachronous: "Anachronous"
+ rf_folkloric: "Folkloric"
+ rf_indigenous: "Indigenous"
+
+ doctrine_parameter_hostility_override_west_african_unreformed_faith_doctrine:0 "Considers Indigenous [GetFaithDoctrine('west_african_unreformed_faith_doctrine').GetBaseName] [faiths|E], and is considered by African [GetFaithDoctrine('west_african_unreformed_faith_doctrine').GetBaseNameNoTooltip] $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_hostile_tooltippable$"

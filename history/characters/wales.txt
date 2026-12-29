@@ -2,7 +2,7 @@ ehri_nan_tien = {
     name = "Ehri" 
 	female = yes
 	
-    rite = humanistic_buddhism
+    religion = humanistic_buddhism
     culture = illawarran
 
     sexuality = heterosexual
@@ -30,7 +30,7 @@ mandean0 = {
 	
 	dynasty = al_sabti
 	
-    rite = mandeaism
+    religion = mandeaism
     culture = sydneysider
 
     sexuality = heterosexual
@@ -54,7 +54,7 @@ mandean1 = {
 	
 	dynasty = al_sabti
 	
-    rite = mandeaism
+    religion = mandeaism
     culture = sydneysider
 
     sexuality = heterosexual
@@ -76,7 +76,7 @@ mandean2 = {
 	mother = mandean1
 	father = mandean0
 	
-    rite = mandeaism
+    religion = mandeaism
     culture = sydneysider
 
     2645.3.7 = {
@@ -92,7 +92,7 @@ mandean3 = {
 	mother = mandean1
 	father = mandean0
 	
-    rite = mandeaism
+    religion = mandeaism
     culture = sydneysider
 
     2644.3.7 = {
@@ -108,7 +108,7 @@ mandean4 = {
 	mother = mandean1
 	father = mandean0
 	
-    rite = mandeaism
+    religion = mandeaism
     culture = sydneysider
 
     2644.3.7 = {
@@ -121,7 +121,7 @@ dannylim = {
 	
 	dynasty = lim
 	
-    rite = marcher
+    religion = marcher
     culture = sydneysider
 
     sexuality = heterosexual
@@ -147,7 +147,7 @@ joshtaylors = {
 	
 	dynasty = taylors
 	
-    rite = bahai
+    religion = bahai
     culture = sydneysider
 
     sexuality = bisexual
@@ -172,7 +172,7 @@ davidjones = {
 	
 	dynasty = david_jones
 	
-    rite = anglo_catholic_rite
+    religion = episcopalian
     culture = sydneysider
 
     sexuality = bisexual
@@ -196,7 +196,7 @@ jessejangadish = {
 	
 	dynasty = jangadish
 	
-    rite = hare_krishna
+    religion = hare_krishna
     culture = sydneysider
 
     sexuality = asexual
@@ -221,7 +221,7 @@ lucindawestfield = {
 	
 	dynasty = westfield
 	
-    rite = reform
+    religion = reform
     culture = sydneysider
 
     sexuality = heterosexual
@@ -248,7 +248,7 @@ westfield2 = {
 	
 	dynasty = westfield
 	
-    rite = reform
+    religion = reform
     culture = sydneysider
 
     sexuality = heterosexual
@@ -268,7 +268,7 @@ cheika1 = {
 	
 	dynasty = cheika
 	
-    rite = ummah
+    religion = ummah
     culture = sydneysider
 
     trait = athletic
@@ -286,7 +286,7 @@ moona1 = {
     name = "Michael" 
 
     dynasty = moona
-    rite = anglican
+    religion = anglican
     culture = yuin
 
     sexuality = heterosexual
@@ -321,7 +321,7 @@ moona2 = {
     name = "Eleni" 
     female = yes
 
-    rite = anglican
+    religion = anglican
     culture = yuin
 
     sexuality = bisexual
@@ -349,7 +349,7 @@ moona3 = {
 	#dna = umbarra_moona_huskisson_dna
 	
     dynasty = moona
-    rite = anglican
+    religion = anglican
     culture = yuin
 
     father = moona1
@@ -385,7 +385,7 @@ moona4 = {
     name = "Eleanor" 
     female = yes
 
-    rite = anglican
+    religion = anglican
     culture = yuin
 
     sexuality = heterosexual
@@ -410,7 +410,7 @@ moona4 = {
 moona5 = {
     name = "Biamanga" 
 
-    rite = anglican
+    religion = anglican
     culture = yuin
 
 	father = moona3
@@ -427,7 +427,7 @@ brethren1 = {
     name = "Josiah" 
 
 	dynasty = hales
-    rite = brethren
+    religion = brethren
     culture = sydneysider
 
 	trait = lifestyle_poet
@@ -441,7 +441,7 @@ brethren2 = {
     name = "Greg" 
 
 	dynasty = hales
-    rite = brethren
+    religion = brethren
     culture = sydneysider
 
     2614.12.3 = {
@@ -453,7 +453,7 @@ branson1 = {
     name = "Marcus" 
 
     dynasty = branson
-    rite = gnarlist
+    religion = gnarlist
     culture = illawarran
 
     sexuality = heterosexual
@@ -487,7 +487,7 @@ branson1 = {
 wisemans_ferry1 = {
     name = "Eddie" 
 
-    rite = humanistic_buddhism
+    religion = humanistic_buddhism
     culture = sydneysider
 
     sexuality = bisexual
@@ -506,7 +506,7 @@ branson2 = {
     name = "Hala" 
     female = yes
 
-    rite = gnarlist
+    religion = gnarlist
     culture = illawarran
 
     sexuality = bisexual
@@ -537,7 +537,7 @@ branson3 = {
     name = "Francesca" 
     female = yes
 
-    rite = gnarlist
+    religion = gnarlist
     culture = illawarran
 
     father = branson1
@@ -571,7 +571,7 @@ branson4 = {
     name = "Linh" 
     female = yes
 
-    rite = gnarlist
+    religion = gnarlist
     culture = illawarran
 
     father = branson1
@@ -605,7 +605,7 @@ branson5 = {
     name = "Hardeep" 
     female = yes
 
-    rite = gnarlist
+    religion = gnarlist
     culture = illawarran
 
     father = branson1
@@ -639,7 +639,7 @@ branson6 = {
     name = "Feng" 
 
     dynasty = branson
-    rite = gnarlist
+    religion = gnarlist
     culture = illawarran
 
     father = branson1
@@ -677,7 +677,7 @@ branson7 = {
     name = "Jasmine" 
     female = yes
 
-    rite = gnarlist
+    religion = gnarlist
     culture = illawarran
 
     sexuality = heterosexual
@@ -704,7 +704,7 @@ branson8 = {
     name = "Thuy" 
     female = yes
 
-    rite = gnarlist
+    religion = gnarlist
     culture = illawarran
 
     father = branson6
@@ -734,7 +734,7 @@ branson9 = {
     name = "Nellie" 
     female = yes
 
-    rite = gnarlist
+    religion = gnarlist
     culture = illawarran
 
     father = branson6
@@ -764,7 +764,7 @@ branson10 = {
     name = "Alijah" 
 
     dynasty = branson
-    rite = gnarlist
+    religion = gnarlist
     culture = illawarran
 
     father = branson6
@@ -801,7 +801,7 @@ branson11 = {
     name = "Freya" 
     female = yes
 
-    rite = gnarlist
+    religion = gnarlist
     culture = illawarran
 
     sexuality = bisexual
@@ -828,7 +828,7 @@ branson12 = {
     name = "Muhammad" 
 
     dynasty = branson
-    rite = gnarlist
+    religion = gnarlist
     culture = illawarran
 
     father = branson10
@@ -843,7 +843,7 @@ branson14 = {
     name = "Jesse" 
 
     dynasty = branson
-    rite = gnarlist
+    religion = gnarlist
     culture = illawarran
 
     father = branson10
@@ -858,7 +858,7 @@ red1 = {
     name = "Mencia" 
 
     dynasty = red
-    rite = phillipic
+    religion = phillipic
     culture = hunter
 	
 	father = red0
@@ -876,7 +876,7 @@ red0 = {
     name = "Randy" 
 
     dynasty = red
-    rite = phillipic
+    religion = phillipic
     culture = hunter
 
     2547.10.10 = {
@@ -892,7 +892,7 @@ red2 = {
     name = "Rusty" 
 
     dynasty = red
-    rite = phillipic
+    religion = phillipic
     culture = hunter
 	
 	father = red0
@@ -907,7 +907,7 @@ red3 = {
 	female = yes	
 
     dynasty = red
-    rite = phillipic
+    religion = phillipic
     culture = hunter
 	
 	trait = education_intrigue_3
@@ -928,7 +928,7 @@ red6 = {
 	female = yes	
 
     dynasty = red
-    rite = phillipic
+    religion = phillipic
     culture = hunter
 	
 	trait = education_intrigue_1
@@ -953,7 +953,7 @@ red4 = {
     name = "Marshal"	
 
     dynasty_house = carmine
-    rite = macquarian
+    religion = macquarian
     culture = hunter
 	
 	trait = calm
@@ -971,7 +971,7 @@ red5 = {
     name = "Callum"	
 
     dynasty_house = claret
-    rite = macquarian
+    religion = macquarian
     culture = hunter
 	
 	trait = ambitious
@@ -989,7 +989,7 @@ red7 = {
     name = "Marty"
 
     dynasty = red
-    rite = phillipic
+    religion = phillipic
     culture = hunter
 	
 	trait = education_learning_1
@@ -1014,7 +1014,7 @@ red8 = {
     name = "Robby"
 
     dynasty_house = carmine
-    rite = macquarian
+    religion = macquarian
     culture = hunter
 	
 	trait = education_learning_1
@@ -1041,7 +1041,7 @@ horus1 = {
     name = "Ramses"	
 
     dynasty = horus_gosford
-    rite = anubian
+    religion = anubian
     culture = hunter
 	
 	trait = brave
@@ -1062,7 +1062,7 @@ davis1 = {
     name = "Moray" 
 
     dynasty = davis
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     sexuality = heterosexual
@@ -1097,7 +1097,7 @@ davis2 = {
     name = "Ava" 
     female = yes
 
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     sexuality = asexual
@@ -1128,7 +1128,7 @@ davis3 = {
     name = "Rock" 
 
     dynasty = davis
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     father = davis1
@@ -1175,7 +1175,7 @@ davis4 = {
     name = "Madison" 
     female = yes
 
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     sexuality = heterosexual
@@ -1206,7 +1206,7 @@ davis5 = {
     name = "Eloise" 
     female = yes
 
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     father = davis3
@@ -1240,7 +1240,7 @@ davis6 = {
     name = "Victoria" 
     female = yes
 
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     father = davis3
@@ -1274,7 +1274,7 @@ davis8 = {
     name = "Eve" 
     female = yes
 
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     sexuality = asexual
@@ -1305,7 +1305,7 @@ davis10 = {
     name = "Isla" 
     female = yes
 
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     sexuality = homosexual
@@ -1336,7 +1336,7 @@ davis11 = {
     name = "Saxon" 
 
     dynasty = davis
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     father = davis3
@@ -1374,7 +1374,7 @@ davis12 = {
     name = "Sarah" 
     female = yes
 
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     sexuality = homosexual
@@ -1405,7 +1405,7 @@ davis13 = {
     name = "Aaliyah" 
     female = yes
 
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     father = davis1
@@ -1439,7 +1439,7 @@ davis14 = {
     name = "Hannah" 
     female = yes
 
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     father = davis1
@@ -1473,7 +1473,7 @@ davis15 = {
     name = "Isaac" 
 
     dynasty = davis
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     father = davis1
@@ -1511,7 +1511,7 @@ davis16 = {
     name = "Chloe" 
     female = yes
 
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     sexuality = heterosexual
@@ -1542,7 +1542,7 @@ davis17 = {
     name = "Charlie" 
 
     dynasty = davis
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     father = davis15
@@ -1580,7 +1580,7 @@ davis18 = {
     name = "Isabel" 
     female = yes
 
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     sexuality = bisexual
@@ -1611,7 +1611,7 @@ davis19 = {
     name = "Lily" 
     female = yes
 
-    rite = bushwhacker
+    religion = bushwhacker
     culture = alpine
 
     father = davis1
@@ -1644,7 +1644,7 @@ davis19 = {
 pemulwuy1 = {
     name = "Gadi" 
 
-    rite = pentecostal
+    religion = pentecostal
     culture = hunter
 
     sexuality = bisexual
@@ -1670,7 +1670,7 @@ pemulwuy1 = {
 mufti1 = {
     name = "Ibrahim" 
 	
-    rite = ummah
+    religion = ummah
     culture = sydneysider
 
     trait = fickle
@@ -1681,7 +1681,7 @@ mufti1 = {
     learning = 15
 
     trait = education_learning_4
-	trait = erudite
+	trait = scholar
 	trait = pilgrim
 	trait = theologian
 	trait = reclusive
@@ -1694,7 +1694,7 @@ mufti1 = {
 muswellbrook0 = {
     name = "Steely"
     culture = hunter
-	rite = macquarian
+	religion = macquarian
     2634.8.29 = {
         birth = yes
     }

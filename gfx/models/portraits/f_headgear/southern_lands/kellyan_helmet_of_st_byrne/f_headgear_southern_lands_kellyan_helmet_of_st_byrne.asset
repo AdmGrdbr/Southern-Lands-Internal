@@ -1,0 +1,19 @@
+pdxmesh = {
+    name = "f_headgear_southern_lands_kellyan_helmet_of_st_byrne_mesh"
+    file = "f_headgear_southern_lands_kellyan_helmet_of_st_byrne.mesh"
+
+    meshsettings = {
+        name = "f_headgear_southern_lands_kellyan_helmet_of_byrneShape"
+        index = 0
+        texture_diffuse = "m_headgear_southern_lands_kellyan_helmet_of_st_byrne_diffuse.dds"
+        texture_normal = "m_headgear_southern_lands_kellyan_helmet_of_st_byrne_normal.dds"
+        texture_specular = "m_headgear_southern_lands_kellyan_helmet_of_st_byrne_properties.dds"
+        shader = "portrait_attachment"
+        shader_file = "gfx/FX/jomini/portrait.shader"
+    }
+}
+
+entity = {
+    name = "f_headgear_southern_lands_kellyan_helmet_of_st_byrne_entity"
+    pdxmesh = "f_headgear_southern_lands_kellyan_helmet_of_st_byrne_mesh"
+}

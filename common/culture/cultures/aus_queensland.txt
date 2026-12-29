@@ -1,0 +1,571 @@
+﻿atherton = {
+    color = {  118 0 54 }
+	parents = { cannie }
+    created = 1886.1.1 # Railway to Herberton completed   
+        
+    ethos = ethos_stoic
+    heritage = heritage_uplander
+    language = language_strine
+    martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+    name_list = name_list_uplander
+	
+        
+    traditions = {
+		tradition_nubian_warrior_queens
+		tradition_pastoralists
+		tradition_hill_dwellers
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		60 = caucasian
+		10 = asian
+		10 = indian
+		10 = african
+		10 = mediterranean
+	}
+}
+
+brissie = {
+    color = { 2 46 117 }
+	parents = { australian }
+	history_loc_override = exactdate_history_loc
+    created = 1824.9.13
+        
+    ethos = ethos_bureaucratic
+    heritage = heritage_moreton
+    language = language_brisbanite
+    martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+    name_list = name_list_brissie
+        
+    traditions = {
+		tradition_ruling_caste
+		tradition_sportsmen
+		tradition_maritime_mercantilism
+		tradition_warriors_by_merit
+		tradition_fluvial_rule
+		tradition_cosmopolitan_elitism
+	}
+        
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx
+	}
+	building_gfx = {
+		mediterranean_building_gfx
+	}
+	clothing_gfx = {
+		queensmen_clothing_gfx
+	}
+	unit_gfx = {
+		western_unit_gfx
+	}
+        
+	ethnicities = {
+		60 = caucasian
+		10 = asian
+		10 = indian
+		10 = african
+		10 = mediterranean
+	}
+}
+
+bundie = {
+    color = { 255 150 10 }
+	parents = { australian }
+    created = 1860.1.1
+        
+    ethos = ethos_communal
+    heritage = heritage_coraline
+    language = language_brigalow
+    martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+    name_list = name_list_brissie
+	name_list = name_list_uplander
+	
+        
+    traditions = {
+		tradition_festivities
+		tradition_brewery
+		tradition_charitable
+		tradition_staunch_traditionalists
+	}
+        
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx
+	}
+	building_gfx = {
+		mediterranean_building_gfx
+	}
+	clothing_gfx = {
+		queensmen_clothing_gfx
+	}
+	unit_gfx = {
+		western_unit_gfx
+	}
+        
+	ethnicities = {
+		60 = caucasian
+		10 = asian
+		10 = indian
+		10 = african
+		10 = mediterranean
+	}
+}
+
+burdekin = {
+    color = {  247 203 91 }
+    parents = { australian }
+        
+    ethos = ethos_communal
+    heritage = heritage_uplander
+    language = language_strine
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	#name_list = name_list_darling
+    name_list = name_list_australian
+	name_list = name_list_uplander
+	
+        
+    traditions = {
+		tradition_wetlanders
+		tradition_nubian_warrior_queens
+		tradition_pastoralists
+		tradition_gardening
+	}
+        
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx 
+	}
+	building_gfx = {
+		western_building_gfx
+	}
+	clothing_gfx = {
+		western_clothing_gfx
+	}
+	unit_gfx = {
+		western_unit_gfx
+	}
+        
+	ethnicities = {
+		80 = caucasian
+		10 = mediterranean
+		10 = african
+        
+	}
+}
+
+cannie = {
+    color = { 252 153 253 }
+	parents = { australian }
+    created = 1876.1.1
+        
+    ethos = ethos_communal
+    heritage = heritage_coraline
+    language = language_strine
+    martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+    name_list = name_list_uplander
+        
+    traditions = {
+		tradition_nubian_warrior_queens
+		tradition_pastoralists
+		tradition_city_keepers
+		tradition_maritime_mercantilism
+	}
+        
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx
+	}
+	building_gfx = {
+		mediterranean_building_gfx
+	}
+	clothing_gfx = {
+		queensmen_clothing_gfx
+	}
+	unit_gfx = {
+		western_unit_gfx
+	}
+        
+	ethnicities = {
+		60 = caucasian
+		10 = asian
+		10 = indian
+		10 = african
+		10 = mediterranean
+	}
+}
+
+cooper = {
+    color = { 166 148 22 }
+	parents = { australian }
+        
+        
+    ethos = ethos_bellicose
+    heritage = heritage_red_centre
+    language = language_strine
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_herd
+    #name_list = name_list_centralian
+    name_list = name_list_uplander
+
+    traditions = {
+		tradition_pastoralists
+		tradition_dryland_dwellers
+		tradition_hard_working
+		tradition_music_theory
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		70 = caucasian
+		30 = african
+	}
+}
+
+fitzroyne = {
+    color = { 200 117 38 }
+    parents = { australian }
+        
+    ethos = ethos_egalitarian
+    heritage = heritage_uplander
+    language = language_brigalow
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	#name_list = name_list_darling
+    name_list = name_list_uplander
+        
+    traditions = {
+		tradition_agrarian
+		tradition_nubian_warrior_queens
+		tradition_pastoralists
+		tradition_gardening
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		80 = caucasian
+		10 = mediterranean
+		10 = african
+        
+	}
+}
+
+flinder = {
+    color = { 172 190 152 }
+    parents = { australian }
+        
+    ethos = ethos_bellicose
+    heritage = heritage_top_end
+    language = language_strine
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_centralian
+    name_list = name_list_uplander
+	    
+    traditions = {
+		tradition_pastoralists
+		tradition_dryland_dwellers
+		tradition_caravaneers
+		tradition_sheep_stations
+	}
+       
+
+	
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		70 = caucasian
+		30 = african
+	}
+}
+
+goldie = {
+    color = { 251 176 0 }
+    parents = { brissie	}
+	created = 1958.10.23 # town of south coast renamed gold coast1958
+	history_loc_override = exactdate_diverged_history_loc
+        
+    ethos = ethos_bellicose
+    heritage = heritage_moreton
+    language = language_coaster
+    martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+    name_list = name_list_brissie
+        
+    traditions = {
+		tradition_sportsmen
+		tradition_maritime_mercantilism
+		tradition_festivities
+	}
+	dlc_tradition = {
+		trait = tradition_fp1_performative_honour
+		requires_dlc_flag = the_northern_lords
+		fallback = tradition_poetry
+	}
+	dlc_tradition = {
+		trait = tradition_fp1_coastal_warriors
+		requires_dlc_flag = the_northern_lords
+		fallback = tradition_hird
+	}
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx
+	}
+	building_gfx = {
+		mediterranean_building_gfx
+	}
+	clothing_gfx = {
+		queensmen_clothing_gfx
+	}
+	unit_gfx = {
+		western_unit_gfx
+	}
+        
+	ethnicities = {
+		60 = caucasian
+		10 = asian
+		10 = indian
+		10 = african
+		10 = mediterranean
+	}
+}
+
+mackie = {
+    color = { 83 133 46 }
+	parents = { australian }
+    created = 1862.1.1 
+        
+    ethos = ethos_communal
+    heritage = heritage_coraline
+    language = language_brigalow
+    martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+    name_list = name_list_uplander
+        
+    traditions = {
+		tradition_nubian_warrior_queens
+		tradition_pastoralists
+		tradition_city_keepers
+		tradition_ancient_miners
+	}
+        
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx
+	}
+	building_gfx = {
+		mediterranean_building_gfx
+	}
+	clothing_gfx = {
+		queensmen_clothing_gfx
+	}
+	unit_gfx = {
+		western_unit_gfx
+	}
+        
+	ethnicities = {
+		60 = caucasian
+		10 = asian
+		10 = indian
+		10 = african
+		10 = mediterranean
+	}
+}
+
+rockie = {
+    color = {  118 0 54 }
+	parents = { australian }
+    created = 1858.10.25
+	history_loc_override = exactdate_history_loc
+        
+    ethos = ethos_communal
+    heritage = heritage_coraline
+    language = language_brigalow
+    martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+    name_list = name_list_uplander
+        
+    traditions = {
+		tradition_nubian_warrior_queens
+		tradition_pastoralists
+		tradition_culinary_art
+		tradition_maritime_mercantilism
+	}
+        
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx
+	}
+	building_gfx = {
+		mediterranean_building_gfx
+	}
+	clothing_gfx = {
+		queensmen_clothing_gfx
+	}
+	unit_gfx = {
+		western_unit_gfx
+	}
+        
+	ethnicities = {
+		60 = caucasian
+		10 = asian
+		10 = indian
+		10 = african
+		10 = mediterranean
+	}
+}
+
+sunnie = {
+    color = { 78 182 175 }
+    parents = {	brissie	}
+	created = 1967.1.1 # Near North Coast renamed Sunshine Coast1967
+	#history_loc_override = exactdate_diverged_history_loc # no exact date
+        
+    ethos = ethos_egalitarian
+    heritage = heritage_moreton
+    language = language_brisbanite
+    martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+    name_list = name_list_brissie
+        
+    traditions = {
+		tradition_wetlanders
+		tradition_sportsmen
+		tradition_fishermen
+		tradition_gardening
+	}
+        
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx
+	}
+	building_gfx = {
+		mediterranean_building_gfx
+	}
+	clothing_gfx = {
+		queensmen_clothing_gfx
+	}
+	unit_gfx = {
+		western_unit_gfx
+	}
+        
+	ethnicities = {
+		60 = caucasian
+		10 = asian
+		10 = indian
+		10 = african
+		10 = mediterranean
+	}
+}
+
+townie = {
+    color = {  73 151 195 }
+	parents = { australian }
+        
+        
+    ethos = ethos_communal
+    heritage = heritage_coraline
+    language = language_strine
+    martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+    name_list = name_list_uplander
+        
+    traditions = {
+		tradition_nubian_warrior_queens
+		tradition_pastoralists
+		tradition_metal_craftsmanship
+		tradition_maritime_mercantilism
+	}
+        
+	coa_gfx = {
+		anglo_saxon_coa_gfx 
+		german_group_coa_gfx 
+		english_coa_gfx
+	}
+	building_gfx = {
+		mediterranean_building_gfx
+	}
+	clothing_gfx = {
+		queensmen_clothing_gfx
+	}
+	unit_gfx = {
+		western_unit_gfx
+	}
+        
+	ethnicities = {
+		60 = caucasian
+		10 = asian
+		10 = indian
+		10 = african
+		10 = mediterranean
+	}
+}

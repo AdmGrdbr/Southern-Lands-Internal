@@ -1,0 +1,597 @@
+﻿#####################################################################
+# EFFECTS
+#####################################################################
+
+spawn_tornado_in_region_effect = {
+	random_county_in_region = {
+		region = $REGION$
+		limit = {
+			development_level >= 10
+			NOT = {
+				any_county_situation = {
+					situation_type = natural_disaster_tornado
+				}
+			}
+		}
+		alternative_limit = {
+			development_level >= 5
+			NOT = {
+				any_county_situation = {
+					situation_type = natural_disaster_tornado
+				}
+			}
+		}
+		alternative_limit = {
+			development_level >= 2
+			NOT = {
+				any_county_situation = {
+					situation_type = natural_disaster_tornado
+				}
+			}
+		}
+		weight = {
+			base = 1
+			modifier = {
+				any_county_province = { terrain = plains }
+				add = 1
+			}
+			modifier = {
+				any_county_province = { terrain = steppe }
+				add = 1
+			}
+			# Distribution
+			modifier = {
+				save_temporary_scope_as = county_temp
+				any_in_global_list = {
+					variable = ongoing_tornadoes
+					var:epicenter_county.kingdom ?= scope:county_temp.kingdom
+				}
+				factor = 0.5
+			}
+			modifier = {
+				save_temporary_scope_as = county_temp
+				any_in_global_list = {
+					variable = ongoing_tornadoes
+					var:epicenter_county.duchy ?= scope:county_temp.duchy
+				}
+				factor = 0.5
+			}
+			modifier = {
+				save_temporary_scope_as = county_temp
+				any_in_global_list = {
+					variable = ongoing_tornadoes
+					var:epicenter_county ?= scope:county_temp
+				}
+				factor = 0.1
+			}
+		}
+
+		spawn_tornado_in_county_effect = { COUNTY = this }
+	}
+}
+
+spawn_tornado_in_county_effect = {
+	$COUNTY$ = { save_scope_as = epicenter_county }
+
+	# Track globally for exclusivity and distribution
+	start_situation = {
+		type = natural_disaster_tornado
+		save_scope_as = situation
+	}
+
+	scope:situation ?= {
+		set_situation_center_province = scope:epicenter_county.title_province
+		add_to_global_variable_list = {
+			name = ongoing_tornadoes
+			target = this
+		}
+		set_variable = {
+			name = fatalities
+			value = 0
+		}
+
+		# Potentially overridden below based on region
+		save_scope_value_as = {
+			name = min_severity
+			value = 1
+		}
+		save_scope_value_as = {
+			name = max_severity
+			value = 3
+		}
+
+		# scope:epicenter_county.title_province ?= {
+		# 	switch = {
+		# 		trigger = geographical_region
+		# 		geographical_region:tornado_region_lone_star = { save_scope_value_as = { name = min_severity value = 2 } }
+		# 		geographical_region:tornado_region_heartlands = { save_scope_value_as = { name = min_severity value = 2 } }
+		# 		geographical_region:tornado_region_thunderlands = { save_scope_value_as = { name = min_severity value = 2 } }
+		# 		geographical_region:tornado_region_o_sul = { save_scope_value_as = { name = min_severity value = 2 } }
+		# 	}
+		# }
+
+		set_variable = {
+			name = severity
+			value = {
+				add = {
+					fixed_range = {
+						min = 1
+						max = 3
+					}
+					min = scope:min_severity
+					max = scope:max_severity
+				}
+			}
+		}
+
+		set_variable = {
+			name = epicenter_county
+			value = scope:epicenter_county
+		}
+
+		situation_sub_region:disaster_area = { add_dejure_title_to_sub_region = scope:epicenter_county }
+		# Add neighbours to sub_region
+		scope:epicenter_county = {
+			every_neighboring_county = {
+				add_to_temporary_list = neighbouring_counties
+				save_temporary_scope_as = neighbouring_county
+				scope:situation.situation_sub_region:disaster_area = { add_dejure_title_to_sub_region = scope:neighbouring_county }
+				# Cleanup for simpler debugging
+				clear_saved_scope = neighbouring_county
+			}
+		}
+		log_natural_disaster = "started"
+	}
+}
+
+spawn_hurricane_in_region_effect = {
+	random_county_in_region = {
+		region = $REGION$
+		limit = {
+			development_level >= 10
+			NOT = {
+				any_county_situation = {
+					situation_type = natural_disaster_hurricane
+				}
+			}
+		}
+		alternative_limit = {
+			development_level >= 5
+			NOT = {
+				any_county_situation = {
+					situation_type = natural_disaster_hurricane
+				}
+			}
+		}
+		alternative_limit = {
+			development_level >= 2
+			NOT = {
+				any_county_situation = {
+					situation_type = natural_disaster_hurricane
+				}
+			}
+		}
+		weight = {
+			base = 1
+			modifier = {
+				any_county_province = { terrain = plains }
+				add = 1
+			}
+			modifier = {
+				any_county_province = { terrain = steppe }
+				add = 1
+			}
+			# Distribution
+			modifier = {
+				save_temporary_scope_as = county_temp
+				any_in_global_list = {
+					variable = ongoing_hurricanes
+					var:epicenter_county.kingdom ?= scope:county_temp.kingdom
+				}
+				factor = 0.5
+			}
+			modifier = {
+				save_temporary_scope_as = county_temp
+				any_in_global_list = {
+					variable = ongoing_hurricanes
+					var:epicenter_county.duchy ?= scope:county_temp.duchy
+				}
+				factor = 0.5
+			}
+			modifier = {
+				save_temporary_scope_as = county_temp
+				any_in_global_list = {
+					variable = ongoing_hurricanes
+					var:epicenter_county ?= scope:county_temp
+				}
+				factor = 0.1
+			}
+		}
+
+		spawn_hurricane_in_county_effect = { COUNTY = this }
+	}
+}
+
+spawn_hurricane_in_county_effect = {
+	$COUNTY$ = { save_scope_as = epicenter_county }
+
+	# Track globally for exclusivity and distribution
+	start_situation = {
+		type = natural_disaster_hurricane
+		save_scope_as = situation
+	}
+
+	scope:situation ?= {
+		set_situation_center_province = scope:epicenter_county.title_province
+		add_to_global_variable_list = {
+			name = ongoing_hurricanes
+			target = this
+		}
+		set_variable = {
+			name = fatalities
+			value = 0
+		}
+
+		# Potentially overridden below based on region
+		save_scope_value_as = {
+			name = min_severity
+			value = 1
+		}
+		save_scope_value_as = {
+			name = max_severity
+			value = 3
+		}
+
+		scope:epicenter_county.title_province ?= {
+			switch = {
+				trigger = geographical_region
+				geographical_region:hurricane_region_lone_star = { save_scope_value_as = { name = min_severity value = 2 } }
+				geographical_region:hurricane_region_hcc = { save_scope_value_as = { name = min_severity value = 2 } }
+				geographical_region:hurricane_region_caribbean = { save_scope_value_as = { name = min_severity value = 2 } }
+			}
+		}
+
+		set_variable = {
+			name = severity
+			value = {
+				add = {
+					fixed_range = {
+						min = 1
+						max = 3
+					}
+					min = scope:min_severity
+					max = scope:max_severity
+				}
+			}
+		}
+
+		set_variable = {
+			name = epicenter_county
+			value = scope:epicenter_county
+		}
+
+		situation_sub_region:disaster_area = { add_dejure_title_to_sub_region = scope:epicenter_county }
+		# Add neighbours to sub_region
+		scope:epicenter_county = {
+			every_neighboring_county = {
+				add_to_temporary_list = neighbouring_counties
+				save_temporary_scope_as = neighbouring_county
+				scope:situation.situation_sub_region:disaster_area = { add_dejure_title_to_sub_region = scope:neighbouring_county }
+				# Cleanup for simpler debugging
+				clear_saved_scope = neighbouring_county
+			}
+		}
+		log_natural_disaster = "started"
+	}
+}
+
+spawn_bushfire_in_region_effect = {
+	random_county_in_region = {	
+		region = $REGION$
+		limit = { 
+		development_level >= 10
+			NOT = {
+		any_county_situation = {
+		situation_type = natural_disaster_bushfire
+				}
+			}
+		}
+		alternative_limit = { 
+			development_level >= 5
+			NOT = {
+				any_county_situation = {
+					situation_type = natural_disaster_bushfire
+				}
+			}
+		}
+		alternative_limit = { 
+			development_level >= 2
+			NOT = {
+				any_county_situation = {
+					situation_type = natural_disaster_bushfire
+				}
+			}
+		}
+		weight = {
+			base = 1
+			modifier = {
+				any_county_province = { terrain = forest }
+				add = 1
+			}
+			modifier = {
+				any_county_province = { terrain = farmlands }
+				add = 1
+			}
+			# Distribution
+			modifier = {
+				save_temporary_scope_as = county_temp
+				any_in_global_list = {
+					variable = ongoing_bushfires
+					var:epicenter_county.kingdom ?= scope:county_temp.kingdom
+				}
+				factor = 0.5
+			}
+			modifier = {
+				save_temporary_scope_as = county_temp
+				any_in_global_list = {
+					variable = ongoing_bushfires
+					var:epicenter_county.duchy ?= scope:county_temp.duchy
+				}
+				factor = 0.5
+			}
+			modifier = {
+				save_temporary_scope_as = county_temp
+				any_in_global_list = {
+					variable = ongoing_bushfires
+					var:epicenter_county ?= scope:county_temp
+				}
+				factor = 0.1
+			}
+		}
+
+		spawn_bushfire_in_county_effect = { COUNTY = this }
+	}
+}
+
+spawn_bushfire_in_county_effect = {
+	$COUNTY$ = { save_scope_as = epicenter_county }
+	# Track globally for exclusivity and distribution
+    start_situation = { 
+        type = natural_disaster_bushfire
+        save_scope_as = situation
+    }
+
+	scope:situation ?= {
+		set_situation_center_province = scope:epicenter_county.title_province
+		add_to_global_variable_list = {
+			name = ongoing_bushfires
+			target = this
+		}
+		set_variable = {
+			name = fatalities
+			value = 0
+		}
+
+		# Potentially overridden below based on region
+		save_scope_value_as = {
+			name = min_severity
+			value = 1
+		}
+		save_scope_value_as = {
+			name = max_severity
+			value = 3
+		}
+
+		# scope:epicenter_county.title_province ?= {
+		# 	switch = {
+		# 		trigger = geographical_region
+		# 		geographical_region:world_europe_west_germania = { save_scope_value_as = { name = max_severity value = 1 } }
+		# 		geographical_region:world_europe_west_iberia = { save_scope_value_as = { name = max_severity value = 3 } }
+		# 		geographical_region:world_india = { save_scope_value_as = { name = max_severity value = 3 } }
+		# 		geographical_region:world_africa_west = { save_scope_value_as = { name = max_severity value = 3 } }
+		# 		geographical_region:world_steppe = { save_scope_value_as = { name = max_severity value = 2 } }
+		# 		geographical_region:world_asia_korea = { save_scope_value_as = { name = max_severity value = 3 } }
+		# 		geographical_region:world_asia_borneo = { save_scope_value_as = { name = max_severity value = 2 } }
+		# 	}
+		# }
+		# scope:epicenter_county.title_province ?= {
+		# 	switch = {
+		# 		trigger = geographical_region
+		# 		geographical_region:world_asia_minor = { save_scope_value_as = { name = min_severity value = 1 } }
+		# 		geographical_region:world_africa_east = { save_scope_value_as = { name = min_severity value = 1 } }
+		# 		geographical_region:world_burma = { save_scope_value_as = { name = min_severity value = 2 } }
+		# 		geographical_region:world_india = { save_scope_value_as = { name = min_severity value = 1 } }
+		# 	}
+		# }
+
+		set_variable = {
+			name = severity
+			value = {
+				add = {
+					fixed_range = {
+						min = 1
+						max = 3
+					}
+					min = scope:min_severity
+					max = scope:max_severity
+				}
+			}
+		}
+
+		set_variable = {
+			name = epicenter_county
+			value = scope:epicenter_county
+		}
+
+		situation_sub_region:disaster_area = { add_dejure_title_to_sub_region = scope:epicenter_county }
+		# Add neighbours to sub_region
+		scope:epicenter_county = {
+			every_neighboring_county = {
+				limit = {
+					county_has_province_with_terrain = {
+					terrain = jungle
+					terrain = forest
+					terrain = steppe
+					terrain = farmlands
+					}
+				}
+				add_to_temporary_list = neighbouring_counties
+				save_temporary_scope_as = neighbouring_county
+				scope:situation.situation_sub_region:disaster_area = { add_dejure_title_to_sub_region = scope:neighbouring_county }
+				# Cleanup for simpler debugging
+				clear_saved_scope = neighbouring_county
+			}
+		}
+		log_natural_disaster = "started"
+	}
+}
+
+
+spawn_volcanic_eruption_in_region_effect = {
+	random_county_in_region = {
+		region = $REGION$
+		limit = { 
+			development_level >= 10
+			NOT = {
+				any_county_situation = {
+					situation_type = natural_disaster_volcanic_eruption
+				}
+			}
+		}
+		alternative_limit = { 
+			development_level >= 5
+			NOT = {
+				any_county_situation = {
+					situation_type = natural_disaster_volcanic_eruption
+				}
+			}
+		}
+		alternative_limit = { 
+			development_level >= 2
+			NOT = {
+				any_county_situation = {
+					situation_type = natural_disaster_volcanic_eruption
+				}
+			}
+		}
+		weight = {
+			base = 1
+			# modifier = {
+			# 	any_county_province = { terrain = mountains }
+			# 	add = 1
+			# }
+			# modifier = {
+			# 	any_county_province = { terrain = desert_mountains }
+			# 	add = 1
+			# }
+			# Distribution
+			modifier = {
+				save_temporary_scope_as = county_temp
+				any_in_global_list = {
+					variable = ongoing_volcanic_eruptions
+					var:epicenter_county.kingdom ?= scope:county_temp.kingdom
+				}
+				factor = 0.5
+			}
+			modifier = {
+				save_temporary_scope_as = county_temp
+				any_in_global_list = {
+					variable = ongoing_volcanic_eruptions
+					var:epicenter_county.duchy ?= scope:county_temp.duchy
+				}
+				factor = 0.5
+			}
+			modifier = {
+				save_temporary_scope_as = county_temp
+				any_in_global_list = {
+					variable = ongoing_volcanic_eruptions
+					var:epicenter_county ?= scope:county_temp
+				}
+				factor = 0.1
+			}
+		}
+
+		spawn_volcanic_eruption_in_county_effect = { COUNTY = this }
+	}
+}
+
+spawn_volcanic_eruption_in_county_effect = {
+	$COUNTY$ = { save_scope_as = epicenter_county }
+
+	# Track globally for exclusivity and distribution
+	start_situation = {
+		type = natural_disaster_volcanic_eruption
+		save_scope_as = situation
+	}
+
+	scope:situation ?= {
+		set_situation_center_province = scope:epicenter_county.title_province
+		add_to_global_variable_list = {
+			name = ongoing_volcanic_eruptions
+			target = this
+		}
+		set_variable = {
+			name = fatalities
+			value = 0
+		}
+
+		# Potentially overridden below based on region
+		save_scope_value_as = {
+			name = min_severity
+			value = 1
+		}
+		save_scope_value_as = {
+			name = max_severity
+			value = 3
+		}
+
+		# scope:epicenter_county.title_province ?= {
+		# 	switch = {
+		# 		trigger = geographical_region
+		# 		geographical_region:oraefajokull_region = { save_scope_value_as = { name = max_severity value = 2 } }
+		# 	}
+		# }
+		# scope:epicenter_county.title_province ?= {
+		# 	switch = {
+		# 		trigger = geographical_region
+		# 		geographical_region:millenium_region = { save_scope_value_as = { name = min_severity value = 3 } }
+		# 	}
+		# }
+
+		set_variable = {
+			name = severity
+			value = {
+				add = {
+					fixed_range = {
+						min = 1
+						max = 3
+					}
+					min = scope:min_severity
+					max = scope:max_severity
+				}
+			}
+		}
+
+		set_variable = {
+			name = epicenter_county
+			value = scope:epicenter_county
+		}
+		situation_sub_region:disaster_area = { add_dejure_title_to_sub_region = scope:epicenter_county }
+		# Add neighbours to sub_region
+		scope:epicenter_county = {
+			every_neighboring_county = {
+				add_to_temporary_list = neighbouring_counties
+				save_temporary_scope_as = neighbouring_county
+				scope:neighbouring_county = {
+				every_neighboring_county = { add_to_temporary_list = neighbouring_counties 
+				save_temporary_scope_as = neighbouring_county2 }
+					}
+				scope:situation.situation_sub_region:disaster_area = { add_dejure_title_to_sub_region = scope:neighbouring_county
+				add_dejure_title_to_sub_region = scope:neighbouring_county2 }
+				# Cleanup for simpler debugging
+				clear_saved_scope = neighbouring_county
+			}
+		}
+		log_natural_disaster = "started"
+	}
+}

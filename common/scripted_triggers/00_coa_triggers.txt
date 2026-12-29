@@ -41,37 +41,52 @@ coa_bishopric_trigger = {
 coa_breton_trigger = {
 	OR = {
 		scope:culture = { has_coa_gfx = breton_coa_gfx }
-		AND = {
-			exists = scope:title
-			scope:title = {
-				any_this_title_or_de_jure_above = {
-					this = title:k_yorke_peninsula
-				}
-			}
-		}
+		# AND = {
+		# 	exists = scope:title
+		# 	scope:title = {
+		# 		any_this_title_or_de_jure_above = {
+		# 			this = title:k_brittany
+		# 		}
+		# 	}
+		# }
 	}
 }
 
 coa_byzantine_trigger = {
 	OR = {
-		scope:culture = { has_coa_gfx = byzantine_group_coa_gfx }
-		AND = {
-			exists = scope:title
-			scope:title = {
-				any_this_title_or_de_jure_above = {
-					this = title:e_victoria
-				}
-			}
-		}
+		#scope:culture = { has_coa_gfx = byzantine_group_coa_gfx }
+		# AND = {
+		# 	exists = scope:title
+		# 	scope:title = {
+		# 		any_this_title_or_de_jure_above = {
+		# 			this = title:e_byzantium
+		# 		}
+		# 	}
+		# }
 	}
 }
 
 coa_castilian_trigger = {
-	always = no
+	OR = {
+		#scope:culture = { has_coa_gfx = castilian_coa_gfx }
+		# AND = {
+		# 	exists = scope:title
+		# 	scope:title = {
+		# 		any_this_title_or_de_jure_above = {
+		# 			this = title:k_castille
+		# 		}
+		# 	}
+		# }
+	}
 }
 
 coa_coptic_trigger = {
-	always = no
+	OR = {
+		# AUS TODO graphical faith trigger
+		#scope:faith = faith:coptic
+		#scope:faith = faith:armenian_apostolic
+		#scope:faith = faith:paulician
+	}
 }
 
 coa_cross_trigger = {
@@ -82,7 +97,14 @@ coa_cross_trigger = {
 }
 
 coa_england_switches_to_france_coa_trigger = {
-	always = no
+	# holder = {
+	# 	OR = {
+	# 		has_title 		= title:k_france
+	# 		has_claim_on 	= title:k_france
+	# 		has_title 		= title:e_france
+	# 		has_claim_on 	= title:e_france
+	# 	}
+	# }
 }
 coa_switch_to_norman_trigger = {
 	holder.culture = {

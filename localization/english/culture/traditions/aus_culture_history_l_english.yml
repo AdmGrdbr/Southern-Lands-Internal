@@ -1,0 +1,16 @@
+﻿l_english:
+ melbourne_history_loc: "Formed by Free Settlers of $heritage_tasmanian_name$ [heritage|E] on [DATE.GetString]"
+ aboriginal_history_loc: "Formed at some point in the last 50000 years"
+ martu_history_loc: "Formed from several related $heritage_western_desert_name$ groups in the second half of the 20th century"
+ ngarrindjeri_history_loc: "Formed from several related language groups in the second half of the 19th century"
+ palawa_history_loc: "Formed from the remaining indigenous peoples of [GetTitleByKey('e_tasmania').GetNameNoTier]"
+ pakeha_history_loc: "Formed after the signing of the Treaty of Waitangi"
+ maori_history_loc: "Formed after Kupe's voyage from Hawaiki"
+ moriori_history_loc: "Formed after Kahu's voyage from Hawaiki"
+ nurfuk_history_loc: "Formed by descendants of Bountiers and Tahitians in 1856"
+ lordhowe_history_loc: "Formed by Yanks and Aussies in 1788"
+
+
+ exactdate_history_loc: "Formed on [DATE.GetString]"
+ exactdate_diverged_history_loc: "Diverged from [CULTURE.GetName] on [DATE.GetString]"
+ exactdate_hybrid_history_loc: "Diverged from [CULTURE.GetName] and [TARGET_CULTURE.GetName] on [DATE.GetString]"

@@ -1,0 +1,354 @@
+﻿l_english:
+ ### bushfireS
+ ## AUS TODO
+ game_concept_bushfire: "Bushfire"
+ game_concept_bushfires: "Bushfires"
+ game_concept_bushfire_desc: "An $game_concept_bushfire$ is a type of [natural_disaster|E] which causes grievous and sudden destruction in a small number of [counties|E].\n$game_concept_bushfires$ can only occur in regions which are prone to fires."
+
+ game_concept_volcanic_eruption: "Volcanic Eruption"
+ game_concept_volcanic_eruptions: "Volcanic Eruption"
+ game_concept_volcanic_eruption_desc: "A $game_concept_volcanic_eruption$ is a type of [natural_disaster|E] which causes grievous and sudden destruction in a large number [counties|E].\n$game_concept_volcanic_eruptions$ can only occur in regions which are more prone to volcanic activity."
+
+#Natural Disasters
+
+ game_concept_tornado: "Tornado"
+ game_concept_tornadoes: "Tornadoes"
+ game_concept_tornado_desc: "A $game_concept_tornado$ is a type of [natural_disaster|E] which causes grievous and sudden destruction in a small number of [counties|E].\n$game_concept_tornado$ can only occur in regions which are more prone to specific atmospheric conditions."
+
+ game_concept_hurricane: "Hurricane"
+ game_concept_hurricanes: "Hurricanes"
+ game_concept_hurricane_desc: "A $game_concept_hurricane$ is a type of [natural_disaster|E] which causes grievous and sudden destruction in a small number of [counties|E].\n$game_concept_hurricane$ can only occur in regions which are more prone to specific atmospheric conditions."
+
+natural_disaster_bushfire_severity_type: "Bushfire Severity:"
+
+
+
+ situation_type_natural_disaster_bushfire: "$natural_disaster_bushfire_situation$"
+ situation_natural_disaster_bushfire: "$natural_disaster_bushfire_situation$"
+ situation_type_natural_disaster_bushfire_desc: "An [bushfire|E] is a type of [natural_disaster|E] which causes grievous and sudden destruction in a small number of [counties|E].\n\n$game_concept_bushfires$ can only occur in regions which are more prone to seismic activity."
+ situation_natural_disaster_bushfire_desc: "$situation_type_natural_disaster_bushfire_desc$"
+ natural_disaster_bushfire_severity_type: "Bushfire Severity:"
+ 
+ natural_disaster_bushfire_situation: "[Situation.MakeScope.Var('epicenter_county').Title.GetNameNoTierNoTooltip] Bushfire"
+ natural_disaster_bushfire_situation_desc: "$situation_type_natural_disaster_bushfire_desc$"
+
+ natural_disaster_bushfire_warning_situation_phase: "Heatwave"
+ natural_disaster_bushfire_warning_situation_phase_desc: "In this [situation_phase|E], small fires pop up across the county. Though only as intense as a bonfire, these spot fires can be the harbinger of a much larger and devastating force moving in the forests."
+ bushfire_warning: "$natural_disaster_bushfire_warning_situation_phase$"
+ situation_natural_disaster_phase_bushfire_warning_effects: "$situation_natural_disaster_bushfire_phase_warning$"
+
+ natural_disaster_bushfire_impact_situation_phase: "Impact"
+ natural_disaster_bushfire_impact_situation_phase_desc: "Following small fires, the air chokes with smoke and ash. Buildings may be enveloped, and people can be burnt or killed by the fast moving fires. An intense blaze may form at the epicenter of the bushfire, splitting the landscape in two. An intense blaze may form at the epicenter of the bushfire, heating the landscape to extremes causing ash and smoke to fill the air increasing the lethality for anyone caught nearby."
+ situation_natural_disaster_phase_bushfire_impact_effects: "$situation_natural_disaster_bushfire_phase_impact$"
+
+ natural_disaster_bushfire_recovery_situation_phase: "Recovery"
+ natural_disaster_bushfire_recovery_situation_phase_desc: "After the main fire passes, the full effects of the disaster become apparent. Subjects may grow disgruntled as their property and livelihoods have been damaged or destroyed. Destruction burns farms and livestock, and with lives lost, recovery is slowed by a reduced population and workforce."
+ bushfire_recovery: "$natural_disaster_bushfire_recovery_situation_phase$"
+ bushfire_recovery_effects: "Bushfire Recovery"
+ bushfire_recovery_effects_concept: "[natural_disaster|E]"
+
+ natural_disaster_bushfire_affected_ruler: "Disaster: #weak bushfire#!"
+ natural_disaster_bushfire_affected_vassal: "$natural_disaster_bushfire_affected_ruler$"
+ natural_disaster_bushfire_spawn_tooltip: "An [bushfire|E] spawned in [situation.MakeScope.Var('epicenter_county').Title.GetNameNoTier]"
+
+ natural_disaster_bushfire_sub_region_disaster_area: "Disaster Area"
+ natural_disaster_bushfire_sub_region_disaster_area_desc: "Affects [SituationSubRegion.GetAffectedTitlesList]"
+ natural_disaster_bushfire_sub_region_disaster_neighbours: "Disaster Neighbors"
+ natural_disaster_bushfire_participant_group_affected_ruler: "$game_concept_independent_rulers$"
+ natural_disaster_bushfire_participant_group_affected_vassal: "$game_concept_vassals$"
+
+ natural_disaster_bushfire_participant_group_affected_vassal_desc: "[vassals|EU] whose [realm|E] is affected by the [disaster|E]"
+
+ natural_disaster_bushfire_participant_group_affected_ruler_desc: "[independent_rulers|EU] whose [realm|E] is affected by the [disaster|E]"
+
+
+ # Great Project
+
+ great_project_type_great_project_bushfire: "[GreatProject.MakeScope.Var('situation').Situation.MakeScope.Var('epicenter_county').Title.GetNameNoTierNoTooltip] Bushfire Relief"
+ great_project_type_great_project_bushfire_desc: "Measures must be taken to alleviate the impact of the [bushfire|E]. To protect the realm and its people, rulers must fund [great_project_contributions|E] and rally other [situation_participant_groups|E] to support the relief effort."
+ great_project_type_great_project_bushfire_contribution_recovery: "Survivor Recovery"
+ great_project_type_great_project_bushfire_contribution_cleanup: "Debris Removal"
+ great_project_type_great_project_bushfire_contribution_reconstruction: "Housing Reconstruction"
+ great_project_type_great_project_bushfire_contribution_resettlement: "Refugee Resettlement"
+ great_project_type_great_project_bushfire_contribution_aid: "Aid for Victims"
+ great_project_type_great_project_bushfire_contribution_memorial: "Memorial Fortifications"
+
+
+ # Modifiers
+ tgp_natural_disaster_bushfire_1_county_modifier: "Bushfire"
+ tgp_natural_disaster_bushfire_1_county_modifier_desc: "This county is experiencing a mild bushfire.\n$tgp_natural_disaster_cleanup_tt$"
+ tgp_natural_disaster_bushfire_2_county_modifier: "Severe Bushfire"
+ tgp_natural_disaster_bushfire_2_county_modifier_desc: "This county is afflicted by severe seismic activity, with a powerful bushfire causing widespread destruction.\n$tgp_natural_disaster_cleanup_tt$"
+ tgp_natural_disaster_bushfire_3_county_modifier: "Terrible Bushfire"
+ tgp_natural_disaster_bushfire_3_county_modifier_desc: "This county is on the brink of devastation due to extreme seismic upheaval.\n$tgp_natural_disaster_cleanup_tt$"
+
+ # Memories
+ survived_disaster_memory_desc_bushfire: "I survived the [ROOT.Var('epicenter_county').Title.GetBaseNameNoTier] Bushfire while in [ROOT.Var('location').Province.GetBaronyNameExplicitly]"
+ survived_disaster_memory_desc_bushfire_second_perspective: "You survived the [ROOT.Var('epicenter_county').Title.GetBaseNameNoTier] Bushfire while in [ROOT.Var('location').Province.GetBaronyNameExplicitly]"
+ survived_disaster_memory_desc_bushfire_third_perspective: "[owner.GetTitledFirstName] survived the [ROOT.Var('epicenter_county').Title.GetBaseNameNoTier] Bushfire while in [ROOT.Var('location').Province.GetBaronyNameExplicitly]"
+
+ # Situations
+ natural_disaster_bushfire_severity_type: "Bushfire severity:"
+
+
+ ### Tornadoes
+
+ situation_type_natural_disaster_tornado: "$natural_disaster_tornado_situation$"
+ situation_natural_disaster_tornado: "$natural_disaster_tornado_situation$"
+ situation_type_natural_disaster_tornado_desc: "A [tornado|E] is a type of [natural_disaster|E] which causes grievous and sudden destruction in a small number of [counties|E].\n\n$game_concept_tornadoes$ can only occur in regions which are more prone to specific atmospheric conditions."
+ situation_natural_disaster_tornado_desc: "$situation_type_natural_disaster_tornado_desc$"
+
+ natural_disaster_tornado_situation: "[Situation.MakeScope.Var('epicenter_county').Title.GetNameNoTierNoTooltip] Tornado"
+ natural_disaster_tornado_situation_desc: "$situation_type_natural_disaster_tornado_desc$"
+
+ natural_disaster_tornado_warning_situation_phase: "Gathering Clouds"
+ natural_disaster_tornado_warning_situation_phase_desc: "In the Gathering Clouds [situation_phase|E], storm clouds begin to swell and spiral above the land. These clouds, along with the unnatural phenomena that follow them, are the harbingers of disaster soon to come."
+ tornado_warning: "$natural_disaster_tornado_warning_situation_phase$"
+ situation_natural_disaster_phase_tornado_warning_effects: "$situation_natural_disaster_tornado_phase_warning$"
+
+ natural_disaster_tornado_impact_situation_phase: "Impact"
+ natural_disaster_tornado_impact_situation_phase_desc: "High-speed winds rip buildings from their foundations and send debris flying across the landscape. Flocks of animals are strewn violently across the land, and the poor souls caught in the winds are ripped away from ground, sometimes never to be seen again."
+ situation_natural_disaster_phase_tornado_impact_effects: "$situation_natural_disaster_tornado_phase_impact$"
+
+ natural_disaster_tornado_recovery_situation_phase: "Recovery"
+ natural_disaster_tornado_recovery_situation_phase_desc: "After the main impact, the full effects of the disaster become apparent. Subjects may grow disgruntled as their property and livelihoods have been damaged or destroyed. Debris hampers reconstruction efforts, and with lives lost, recovery is slowed by a reduced population and workforce."
+ tornado_recovery: "$natural_disaster_tornado_recovery_situation_phase$"
+ tornado_recovery_effects: "tornado Recovery"
+ tornado_recovery_effects_concept: "[natural_disaster|E]"
+
+ natural_disaster_tornado_affected_ruler: "Disaster: #weak Tornado#!"
+ natural_disaster_tornado_affected_vassal: "$natural_disaster_tornado_affected_ruler$"
+
+ natural_disaster_tornado_spawn_tooltip: "An [tornado|E] spawned in [situation.MakeScope.Var('epicenter_county').Title.GetNameNoTier]"
+
+ natural_disaster_tornado_sub_region_disaster_area: "Disaster Area"
+ natural_disaster_tornado_sub_region_disaster_area_desc: "Affects [SituationSubRegion.GetAffectedTitlesList]"
+ natural_disaster_tornado_sub_region_disaster_neighbours: "Disaster Neighbors"
+ natural_disaster_tornado_participant_group_affected_ruler: "$game_concept_independent_rulers$"
+ natural_disaster_tornado_participant_group_affected_vassal: "$game_concept_vassals$"
+
+ natural_disaster_tornado_participant_group_affected_vassal_desc: "[vassals|EU] whose [realm|E] is affected by the [disaster|E]"
+
+ natural_disaster_tornado_participant_group_affected_ruler_desc: "[independent_rulers|EU] whose [realm|E] is affected by the [disaster|E]"
+
+  ### hurricanees
+
+  situation_type_natural_disaster_hurricane: "$natural_disaster_hurricane_situation$"
+  situation_natural_disaster_hurricane: "$natural_disaster_hurricane_situation$"
+  situation_type_natural_disaster_hurricane_desc: "A [hurricane|E] is a type of [natural_disaster|E] which causes grievous and sudden destruction in a small number of [counties|E].\n\n$game_concept_hurricanees$ can only occur in tropical regions near major oceans."
+  situation_natural_disaster_hurricane_desc: "$situation_type_natural_disaster_hurricane_desc$"
+
+  natural_disaster_hurricane_situation: "[Situation.MakeScope.Var('epicenter_county').Title.GetNameNoTierNoTooltip] cyclone"
+  natural_disaster_hurricane_situation_desc: "$situation_type_natural_disaster_hurricane_desc$"
+
+  natural_disaster_hurricane_warning_situation_phase: "Pressure Drop"
+  natural_disaster_hurricane_warning_situation_phase_desc: "In the Pressure Drop [situation_phase|E], the wind becomes faster and the clouds darker. The ocean becomes turbulent and prone to riptides, warning the inhabitants of what is yet to come."
+  hurricane_warning: "$natural_disaster_hurricane_warning_situation_phase$"
+  situation_natural_disaster_phase_hurricane_warning_effects: "$situation_natural_disaster_hurricane_phase_warning$"
+
+  natural_disaster_hurricane_impact_situation_phase: "Impact"
+  natural_disaster_hurricane_impact_situation_phase_desc: "Massive gales shake the foliage and the sea surges inland, destroying buildings and fields. Torrential rain and dark clouds only make the situation worse, as flying debris fill the air."
+  situation_natural_disaster_phase_hurricane_impact_effects: "$situation_natural_disaster_hurricane_phase_impact$"
+
+  natural_disaster_hurricane_recovery_situation_phase: "Recovery"
+  natural_disaster_hurricane_recovery_situation_phase_desc: "After the main impact, the full effects of the disaster become apparent. Subjects may grow disgruntled as their property and livelihoods have been damaged or destroyed. Debris hampers reconstruction efforts, and with lives lost, recovery is slowed by a reduced population and workforce."
+  hurricane_recovery: "$natural_disaster_hurricane_recovery_situation_phase$"
+  hurricane_recovery_effects: "cyclone Recovery"
+  hurricane_recovery_effects_concept: "[natural_disaster|E]"
+
+  natural_disaster_hurricane_affected_ruler: "Disaster: #weak cyclone#!"
+  natural_disaster_hurricane_affected_vassal: "$natural_disaster_hurricane_affected_ruler$"
+
+  natural_disaster_hurricane_spawn_tooltip: "An [hurricane|E] spawned in [situation.MakeScope.Var('epicenter_county').Title.GetNameNoTier]"
+
+  natural_disaster_hurricane_sub_region_disaster_area: "Disaster Area"
+  natural_disaster_hurricane_sub_region_disaster_area_desc: "Affects [SituationSubRegion.GetAffectedTitlesList]"
+  natural_disaster_hurricane_sub_region_disaster_neighbours: "Disaster Neighbors"
+  natural_disaster_hurricane_participant_group_affected_ruler: "$game_concept_independent_rulers$"
+  natural_disaster_hurricane_participant_group_affected_vassal: "$game_concept_vassals$"
+
+  natural_disaster_hurricane_participant_group_affected_vassal_desc: "[vassals|EU] whose [realm|E] is affected by the [disaster|E]"
+
+  natural_disaster_hurricane_participant_group_affected_ruler_desc: "[independent_rulers|EU] whose [realm|E] is affected by the [disaster|E]"
+
+ # Great Project
+
+ great_project_type_great_project_earthquake: "[GreatProject.MakeScope.Var('situation').Situation.MakeScope.Var('epicenter_county').Title.GetNameNoTierNoTooltip] Earthquake Relief"
+ great_project_type_great_project_earthquake_desc: "Measures must be taken to alleviate the impact of the [earthquake|E]. To protect the realm and its people, rulers must fund [great_project_contributions|E] and rally other [situation_participant_groups|E] to support the relief effort."
+ great_project_type_great_project_earthquake_contribution_recovery: "Survivor Recovery"
+ great_project_type_great_project_earthquake_contribution_cleanup: "Debris Removal"
+ great_project_type_great_project_earthquake_contribution_reconstruction: "Housing Reconstruction"
+ great_project_type_great_project_earthquake_contribution_resettlement: "Refugee Resettlement"
+ great_project_type_great_project_earthquake_contribution_aid: "Aid for Victims"
+ great_project_type_great_project_earthquake_contribution_minister_sends_aid: "Send [GetCourtPositionType( 'minister_bureaucrat_court_position' ).GetNameNoTooltip]"
+ great_project_type_great_project_earthquake_contribution_memorial: "Memorial Fortifications"
+
+ great_project_type_great_project_flood: "[GreatProject.MakeScope.Var('situation').Situation.MakeScope.Var('river_region').GeographicalRegion.GetNameNoTooltip] Flood Relief"
+ great_project_type_great_project_flood_desc: "Measures must be taken to alleviate the impact of the [flood|E]. To protect the realm and its people, rulers must fund [great_project_contributions|E] and rally other [situation_participant_groups|E] to support the relief effort."
+ great_project_type_great_project_flood_contribution_recovery: "Survivor Recovery"
+ great_project_type_great_project_flood_contribution_drainage: "Land Drainage"
+ great_project_type_great_project_flood_contribution_cleanup: "Debris Removal"
+ great_project_type_great_project_flood_contribution_reconstruction: "Housing Reconstruction"
+ great_project_type_great_project_flood_contribution_resettlement: "Refugee Resettlement"
+ great_project_type_great_project_flood_contribution_aid: "Aid for Victims"
+ great_project_type_great_project_flood_contribution_minister_sends_aid: "$great_project_type_great_project_earthquake_contribution_minister_sends_aid$"
+ great_project_type_great_project_flood_contribution_memorial: "Memorial Fortifications"
+
+ great_project_type_great_project_tornado: "[GreatProject.MakeScope.Var('situation').Situation.MakeScope.Var('epicenter_county').Title.GetNameNoTierNoTooltip] Tornado Relief"
+ great_project_type_great_project_tornado_desc: "Measures must be taken to alleviate the impact of the [tornado|E]. To protect the realm and its people, rulers must fund [great_project_contributions|E] and rally other [situation_participant_groups|E] to support the relief effort."
+ great_project_type_great_project_tornado_contribution_recovery: "Survivor Recovery"
+ great_project_type_great_project_tornado_contribution_cleanup: "Debris Removal"
+ great_project_type_great_project_tornado_contribution_reconstruction: "Housing Reconstruction"
+ great_project_type_great_project_tornado_contribution_resettlement: "Refugee Resettlement"
+ great_project_type_great_project_tornado_contribution_aid: "Aid for Victims"
+ great_project_type_great_project_tornado_contribution_minister_sends_aid: "Send [GetCourtPositionType( 'minister_bureaucrat_court_position' ).GetNameNoTooltip]"
+ great_project_type_great_project_tornado_contribution_memorial: "Memorial Fortifications"
+
+ great_project_type_great_project_hurricane: "[GreatProject.MakeScope.Var('situation').Situation.MakeScope.Var('epicenter_county').Title.GetNameNoTierNoTooltip] Cyclone Relief"
+ great_project_type_great_project_hurricane_desc: "Measures must be taken to alleviate the impact of the [hurricane|E]. To protect the realm and its people, rulers must fund [great_project_contributions|E] and rally other [situation_participant_groups|E] to support the relief effort."
+ great_project_type_great_project_hurricane_contribution_recovery: "Survivor Recovery"
+ great_project_type_great_project_hurricane_contribution_cleanup: "Debris Removal"
+ great_project_type_great_project_hurricane_contribution_reconstruction: "Housing Reconstruction"
+ great_project_type_great_project_hurricane_contribution_resettlement: "Refugee Resettlement"
+ great_project_type_great_project_hurricane_contribution_aid: "Aid for Victims"
+ great_project_type_great_project_hurricane_contribution_minister_sends_aid: "Send [GetCourtPositionType( 'minister_bureaucrat_court_position' ).GetNameNoTooltip]"
+ great_project_type_great_project_hurricane_contribution_memorial: "Memorial Fortifications"
+
+## VOLCANOES
+ volcano_ruapehu: "Mount Ruapehu"
+ volcano_tongariro: "Mount Tongariro"
+ volcano_ngauruhoe: "Mount Ngauruhoe"
+ volcano_tarawera: "Mount Tarawera"
+ volcano_taupo: "Lake Taupo"
+ volcano_rotorua: "Lake Rotorua"
+ volcano_taranaki: "Taranaki Maunga"
+ volcano_auckland: "Auckland"
+ volcano_kaikohe: "Kaikohe"
+ volcano_whangarei: "Whangārei"
+
+
+natural_disaster_volcanic_eruption_severity_type: "Volcanic Eruption Severity:"
+
+
+situation_type_natural_disaster_volcanic_eruption: "$natural_disaster_volcanic_eruption_situation$"
+
+
+situation_natural_disaster_volcanic_eruption: "$natural_disaster_volcanic_eruption_situation$"
+
+
+situation_type_natural_disaster_volcanic_eruption_desc: "A [volcanic_eruption|E] is a type of [natural_disaster|E] which causes massive destruction in a small number of [counties|E].\n\n$game_concept_volcanic_eruptions$ can only occur in a select few areas with volcanic activity, it will also impact every single county if particularly severe."
+
+
+situation_natural_disaster_volcanic_eruption_desc: "$situation_type_natural_disaster_volcanic_eruption_desc$"
+
+
+natural_disaster_volcanic_eruption_situation: "[Situation.MakeScope.Var('epicenter_county').Title.Custom('GetCountyVolcano')] Volcanic Eruption"
+natural_disaster_volcanic_eruption_situation_desc: "$situation_type_natural_disaster_volcanic_eruption_desc$"
+
+
+natural_disaster_volcanic_eruption_warning_situation_phase: "Tremors"
+natural_disaster_volcanic_eruption_warning_situation_phase_desc: "In the [situation_phase|E], smoke wisps from the top of a mountain as small earthquakes occur. Though only small signs for now, the concern of many is what may come next."
+volcanic_eruption_warning: "$natural_disaster_volcanic_eruption_warning_situation_phase$"
+situation_natural_disaster_phase_volcanic_eruption_warning_effects: "$situation_natural_disaster_volcanic_eruption_phase_warning$"
+
+
+natural_disaster_volcanic_eruption_impact_situation_phase: "End of Days"
+natural_disaster_volcanic_eruption_impact_situation_phase_desc: " A large rumble and then a crack as ash and lava spews forth from the volcano. The sky fills with ash as super heated rocks and ash hit towns below, lava creeps down the mountain slopes setting alight anything in its path."
+situation_natural_disaster_phase_volcanic_eruption_impact_effects: "$situation_natural_disaster_volcanic_eruption_phase_impact$"
+
+
+natural_disaster_volcanic_eruption_recovery_situation_phase: "Abandoned Mountain"
+natural_disaster_volcanic_eruption_recovery_situation_phase_desc: "After the main eruption passes many seek to leave the location hoping to never experience a volcano’s wrath again. The ash clouds stay in the air with many weeks of dark and dim skies likely to come for the surroundings of this disaster."
+
+
+volcanic_eruption_recovery: "$natural_disaster_volcanic_eruption_recovery_situation_phase$"
+volcanic_eruption_recovery_effects: "Volcanic Eruption Recovery"
+volcanic_eruption_recovery_effects_concept: "[natural_disaster|E]"
+
+
+natural_disaster_volcanic_eruption_affected_ruler: "Disaster: #weak volcanic_eruption#!"
+natural_disaster_volcanic_eruption_affected_vassal: "$natural_disaster_volcanic_eruption_affected_ruler$"
+natural_disaster_volcanic_eruption_spawn_tooltip: "A [volcanic_eruption|E] spawned in [situation.MakeScope.Var('epicenter_county').Title.GetNameNoTier]"
+natural_disaster_volcanic_eruption_sub_region_disaster_area: "Disaster Area"
+natural_disaster_volcanic_eruption_sub_region_disaster_area_desc: "Affects [SituationSubRegion.GetAffectedTitlesList]"
+natural_disaster_volcanic_eruption_sub_region_disaster_neighbours: "Disaster Neighbors"
+natural_disaster_volcanic_eruption_participant_group_affected_ruler: "$game_concept_independent_rulers$"
+natural_disaster_volcanic_eruption_participant_group_affected_vassal: "$game_concept_vassals$"
+
+
+great_project_type_great_project_volcanic_eruption: "Great Volcanic Eruption of [GreatProject.MakeScope.Var('situation').Situation.MakeScope.Var('epicenter_county').Title.GetNameNoTierNoTooltip] Relief"
+great_project_type_great_project_volcanic_eruption_desc: "Volcanic Eruption Relief"
+great_project_type_great_project_volcanic_eruption_contribution_recovery: "Belongings Recovery"
+great_project_type_great_project_volcanic_eruption_contribution_cleanup: "Destroyed Building Removal"
+great_project_type_great_project_volcanic_eruption_contribution_reconstruction: "Town Relocation"
+great_project_type_great_project_volcanic_eruption_contribution_resettlement: "Refugee Resettlement"
+great_project_type_great_project_volcanic_eruption_contribution_aid: "Aid for Victims"
+great_project_type_great_project_volcanic_eruption_contribution_memorial: "Scribes, Stories and Stone Memorial Warnings"
+tgp_natural_disaster_volcanic_eruption_1_county_modifier: "Volcanic Eruption"
+tgp_natural_disaster_volcanic_eruption_1_county_modifier_desc: "This county is experiencing a mild volcanic eruption.\n$tgp_natural_disaster_cleanup_tt$"
+tgp_natural_disaster_volcanic_eruption_2_county_modifier: "Severe Volcanic Eruption"
+tgp_natural_disaster_volcanic_eruption_2_county_modifier_desc: "This county is afflicted with large scale eruption, generations will speak of the devastation inflicted.\n$tgp_natural_disaster_cleanup_tt$"
+tgp_natural_disaster_volcanic_eruption_3_county_modifier: "End of Days”
+tgp_natural_disaster_volcanic_eruption_3_county_modifier_desc: "This county is believed by some to be an advent of the end of the world and although unlikely any refugee from the impact will tell you they are right.\n$tgp_natural_disaster_cleanup_tt$"
+
+tgp_natural_disaster_volcanic_global_fallout_county_modifier: "Volcanic Fallout"
+great_project_type_great_project_volcanic_eruption_contribution_minister_sends_aid: "Send [GetCourtPositionType( 'minister_bureaucrat_court_position' ).GetNameNoTooltip]"
+
+ ### BUSHFIRES
+ situation_type_natural_disaster_bushfire: "$natural_disaster_bushfire_situation$"
+ situation_natural_disaster_bushfire: "$natural_disaster_bushfire_situation$"
+ situation_type_natural_disaster_bushfire_desc: "A [bushfire|E] is a type of [natural_disaster|E] which causes large scale destruction in a small number of [counties|E].\n\n$game_concept_bushfires$ can only occur in regions which have forests and farmlands."
+ situation_natural_disaster_bushfire_desc: "$situation_type_natural_disaster_bushfire_desc$"
+
+ natural_disaster_bushfire_situation: "Great Fire of [Situation.MakeScope.Var('epicenter_county').Title.GetNameNoTierNoTooltip]"
+ natural_disaster_bushfire_situation_desc: "$situation_type_natural_disaster_bushfire_desc$"
+
+ natural_disaster_bushfire_warning_situation_phase: "Heatwave"
+ natural_disaster_bushfire_warning_situation_phase_desc: "In the [situation_phase|E], small fires pop up across the county. Though only as intense as a bonfire, these spot fires can be the harbinger of a much larger and devastating force moving in the forests."
+ bushfire_warning: "$natural_disaster_bushfire_warning_situation_phase$"
+ situation_natural_disaster_phase_bushfire_warning_effects: "$situation_natural_disaster_bushfire_phase_warning$"
+
+ natural_disaster_bushfire_impact_situation_phase: "Fire Front"
+ natural_disaster_bushfire_impact_situation_phase_desc: "Following small fires, the air chokes with smoke and ash. Buildings may be enveloped, and people can be burnt or killed by the fast moving fires. An intense blaze may form at the epicenter of the bushfire, splitting the landscape in two. An intense blaze may form at the epicenter of the bushfire, heating the landscape to extremes causing ash and smoke to fill the air increasing the lethality for anyone caught nearby."
+ situation_natural_disaster_phase_bushfire_impact_effects: "$situation_natural_disaster_bushfire_phase_impact$"
+
+ natural_disaster_bushfire_recovery_situation_phase: "Charred Land"
+ natural_disaster_bushfire_recovery_situation_phase_desc: "After the main fire passes, the full effects of the disaster become apparent. Subjects may grow disgruntled as their property and livelihoods have been damaged or destroyed. Destruction burns farms and livestock, and with lives lost, recovery is slowed by a reduced population and workforce."
+
+ bushfire_recovery: "$natural_disaster_bushfire_recovery_situation_phase$"
+ bushfire_recovery_effects: "Bushfire Recovery"
+ bushfire_recovery_effects_concept: "[natural_disaster|E]"
+
+ natural_disaster_bushfire_affected_ruler: "Disaster: #weak bushfire#!"
+ natural_disaster_bushfire_affected_vassal: "$natural_disaster_bushfire_affected_ruler$"
+ natural_disaster_bushfire_spawn_tooltip: "An [bushfire|E] spawned in [situation.MakeScope.Var('epicenter_county').Title.GetNameNoTier]"
+ natural_disaster_bushfire_sub_region_disaster_area: "Disaster Area"
+ natural_disaster_bushfire_sub_region_disaster_area_desc: "Affects [SituationSubRegion.GetAffectedTitlesList]"
+ natural_disaster_bushfire_sub_region_disaster_neighbours: "Disaster Neighbors"
+ natural_disaster_bushfire_participant_group_affected_ruler: "$game_concept_independent_rulers$"
+ natural_disaster_bushfire_participant_group_affected_vassal: "$game_concept_vassals$"
+
+ great_project_type_great_project_bushfire: "Great Fire of [GreatProject.MakeScope.Var('situation').Situation.MakeScope.Var('epicenter_county').Title.GetNameNoTierNoTooltip] Relief"
+ great_project_type_great_project_bushfire_desc: "Bushfire Relief"
+ great_project_type_great_project_bushfire_contribution_recovery: "Survivor Recovery"
+ great_project_type_great_project_bushfire_contribution_cleanup: "Tree and Destroyed Homes Removal"
+ great_project_type_great_project_bushfire_contribution_reconstruction: "Housing Reconstruction"
+ great_project_type_great_project_bushfire_contribution_resettlement: "Refugee Resettlement"
+ great_project_type_great_project_bushfire_contribution_aid: "Aid for Victims"
+ great_project_type_great_project_bushfire_contribution_memorial: "Memorial Stone"
+ tgp_natural_disaster_bushfire_1_county_modifier: "Bushfire"
+ tgp_natural_disaster_bushfire_1_county_modifier_desc: "This county is experiencing a mild wild fire.\n$tgp_natural_disaster_cleanup_tt$"
+ tgp_natural_disaster_bushfire_2_county_modifier: "Severe Bushfire"
+ tgp_natural_disaster_bushfire_2_county_modifier_desc: "This county is afflicted with large scale fire damage, with a powerful wild fire causing widespread destruction.\n$tgp_natural_disaster_cleanup_tt$"
+ tgp_natural_disaster_bushfire_3_county_modifier: "Terrible Bushfire"
+ tgp_natural_disaster_bushfire_3_county_modifier_desc: "This county is on the brink of devastation due to scorching farms and forests.\n$tgp_natural_disaster_cleanup_tt$"
+great_project_type_great_project_bushfire_contribution_minister_sends_aid: "Send [GetCourtPositionType( 'minister_bureaucrat_court_position' ).GetNameNoTooltip]"
+
+
+ survived_disaster_memory_desc_bushfire: "I survived the Great Fire of [ROOT.Var('epicenter_county').Title.GetBaseNameNoTier] while in [ROOT.Var('location').Province.GetBaronyNameExplicitly]"
+ survived_disaster_memory_desc_bushfire_second_perspective: "You survived the Great Fire of [ROOT.Var('epicenter_county').Title.GetBaseNameNoTier] while in [ROOT.Var('location').Province.GetBaronyNameExplicitly]"
+ survived_disaster_memory_desc_bushfire_third_perspective: "[owner.GetTitledFirstName] survived the Great Fire of [ROOT.Var('epicenter_county').Title.GetBaseNameNoTier] while in [ROOT.Var('location').Province.GetBaronyNameExplicitly]"
+
+ survived_disaster_memory_desc_volcanic_eruption: "I survived the Great Volcanic Eruption of [ROOT.Var('epicenter_county').Title.GetBaseNameNoTier] while in [ROOT.Var('location').Province.GetBaronyNameExplicitly]"
+ survived_disaster_memory_desc_volcanic_eruption_second_perspective: "You survived the Volcanic Eruption of [ROOT.Var('epicenter_county').Title.GetBaseNameNoTier] while in [ROOT.Var('location').Province.GetBaronyNameExplicitly]"
+ survived_disaster_memory_desc_volcanic_eruption_third_perspective: "[owner.GetTitledFirstName] survived the Volcanic Eruption of [ROOT.Var('epicenter_county').Title.GetBaseNameNoTier] while in [ROOT.Var('location').Province.GetBaronyNameExplicitly]"

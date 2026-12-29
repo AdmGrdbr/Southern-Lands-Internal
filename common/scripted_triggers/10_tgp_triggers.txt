@@ -85,9 +85,7 @@ administrative_tier_allows_independence = {
 		limit = {
 			administrative_counts_can_be_independent = yes
 		}
-		any_held_county = {
-			is_noble_family_title = no
-		}
+		highest_held_title_tier >= tier_county
 	}
 	trigger_else = { # Administrative/default
 		highest_held_title_tier >= tier_kingdom
@@ -115,20 +113,6 @@ tgp_has_access_to_ministry_trigger = {
 tgp_is_any_minister = {
 	liege ?= { tgp_has_access_to_ministry_trigger = yes }
 	tgp_has_minister_title = yes
-}
-
-tgp_primary_title_is_ministry = {
-	OR = {
-		primary_title ?= title:e_minister_chancellor
-		primary_title ?= title:e_minister_censor
-		primary_title ?= title:e_minister_grand_marshal
-		primary_title ?= title:e_minister_of_personnel
-		primary_title ?= title:e_minister_of_revenue
-		primary_title ?= title:e_minister_of_rites
-		primary_title ?= title:e_minister_of_war
-		primary_title ?= title:e_minister_of_justice
-		primary_title ?= title:e_minister_of_works
-	}
 }
 
 tgp_has_minister_title = {
@@ -371,7 +355,10 @@ should_be_mandala_tributary_trigger = {
 		AND = {
 			$SUZERAIN$ = { has_government = mandala_government }
 			$TRIBUTARY$ = {
-				government_has_flag = government_is_tribal
+				OR = {
+					has_government = tribal_government
+					has_government = wanua_government
+				}
 			}
 		}
 	}
@@ -584,7 +571,12 @@ tgp_mongol_vassal_will_become_admin = {
 		#An admin type
 		has_trait = governor
 		#faith.religion = religion:confucianism_religion
-		culture_is_historically_admin_trigger = yes
+		# culture = {
+		# 	has_cultural_pillar = heritage_chinese
+		# }
+		# culture = {
+		# 	has_cultural_pillar = heritage_korean
+		# }
 		#Nomad type
 		government_has_flag = government_is_nomadic
 		has_trait = nomadic_philosophy
@@ -671,7 +663,10 @@ shared_raid_estate_participant_valid_trigger = {
 		any_held_title = { is_noble_family_title = yes }
 		house.house_head ?= this
 	}
-	government_allows = noble_families
+	OR = {
+		government_allows = administrative
+		government_is_japanese_trigger = yes
+	}
 	tgp_is_ceremonial_liege_trigger = no
 }
 
@@ -913,7 +908,6 @@ is_merit_based_official = {
 				}
 			}
 		}
-		tgp_is_ceremonial_regent_trigger = yes
 	}
 }
 
@@ -948,9 +942,14 @@ tgp_is_ceremonial_petition_valid_trigger = {
 }
 
 take_vows_available_trigger = {
-	rite = { rite_has_parameter = take_vows_active }
+	OR = {
+		faith = { has_doctrine_parameter = take_vows_active }
+		AND = {
+			religion:buddhism_religion ?= religion
+			faith = { has_doctrine = special_doctrine_immaterial_harmony }
+		}
+	}
 }
-
 tgp_use_chinese_naming_trigger = {
 	government_has_flag = government_is_celestial
 }
@@ -997,16 +996,5 @@ farm_estates_3_4_trigger = {
 				building_requirement_castle_city_church = { LEVEL = 02 }
 			}
 		}
-	}
-}
-
-culture_uses_eastern_siege_weapons_trigger = {
-	always = no
-}
-
-tgp_cranial_trophies_collection_trigger = {
-	OR = {
-		rite = { rite_has_parameter = killing_bestows_heads }
-		has_personal_tenet_flag = killing_bestows_heads
 	}
 }

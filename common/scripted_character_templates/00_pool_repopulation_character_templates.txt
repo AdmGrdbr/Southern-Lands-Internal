@@ -40,7 +40,6 @@ pool_repopulate_prowess = {
 	gender_female_chance = root_soldier_female_chance
 	culture = root.culture
 	faith = root.faith
-	rite = root.rite
 	prowess = {
 		min_guest_template_skill max_guest_template_skill
 	}
@@ -1219,7 +1218,7 @@ pool_repopulate_local_flavor = {
 				450 = {
 					trigger = {
 						NOT = {
-							trait_is_criminal_in_rite_trigger = { TRAIT = trait:witch FAITH = this.faith GENDER_CHARACTER = this }
+							trait_is_criminal_in_faith_trigger = { TRAIT = trait:witch FAITH = this.faith GENDER_CHARACTER = this }
 						}
 					}
 					add_trait = witch
@@ -1307,7 +1306,7 @@ pool_repopulate_local_flavor = {
 			remove_trait = diplomat
 			remove_trait = administrator
 			remove_trait = architect
-			remove_trait = erudite
+			remove_trait = scholar
 			add_martial_skill = 4
 			add_prowess_skill = 6
 			random_list = {
@@ -1369,7 +1368,7 @@ pool_repopulate_local_flavor = {
 					remove_trait = diplomat
 					remove_trait = administrator
 					remove_trait = architect
-					remove_trait = erudite
+					remove_trait = scholar
 					add_martial_skill = 4
 					add_prowess_skill = 6
 					random_list = {

@@ -1,0 +1,5147 @@
+﻿### Vanilla Replacement - Needed for setting variables correctly
+
+create_artifact_crown_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	$SMITH$ = { save_scope_as = goldsmith }
+
+	hidden_effect_new_object = {
+		# Get artifact quality, wealth, materials, and decorations
+		get_artifact_quality_effect = yes
+		get_artifact_wealth_effect = yes
+
+		# Create the artifact
+		if = {
+			limit = { exists = scope:adventurer }
+			create_artifact = {
+				name = artifact_crown_name
+				description = placeholder # Will be updated in the post-creation effects
+				template = crown_wearable_template
+				visuals = crown
+				type = helmet
+				modifier = artifact_placeholder_modifier
+				wealth = scope:wealth
+				quality = scope:quality
+				save_scope_as = newly_created_artifact
+				history = {
+					location = ROOT.capital_province
+					actor = scope:adventurer
+					recipient = scope:owner
+					type = given
+				}
+			}
+		}
+		else = {
+			create_artifact = {
+				name = artifact_crown_name
+				creator = scope:goldsmith
+				description = placeholder # Will be updated in the post-creation effects
+				template = crown_wearable_template
+				visuals = crown
+				type = helmet
+				modifier = artifact_placeholder_modifier
+				wealth = scope:wealth
+				quality = scope:quality
+				save_scope_as = newly_created_artifact
+			}
+		}
+
+		scope:newly_created_artifact = {
+			# Get gem type if necessary and update description
+			get_artifact_feature_references_effect = yes
+			set_artifact_description = artifact_crown_description
+
+			# Crowns with high rarity get more modifiers
+			if = {
+				limit = {
+					rarity = illustrious
+				}
+				add_2_scaled_artifact_modifier_rulership_effect = yes
+				add_scaled_artifact_modifier_majesty_effect = yes
+				add_scaled_artifact_modifier_minor_prestige_effect = yes
+			}
+			else_if = {
+				limit = {
+					rarity = famed
+				}
+				add_2_scaled_artifact_modifier_rulership_effect = yes
+				add_scaled_artifact_modifier_majesty_effect = yes
+				add_scaled_artifact_modifier_minor_prestige_effect = yes
+			}
+			else_if = {
+				limit= {
+					rarity = masterwork
+				}
+				add_scaled_artifact_modifier_minor_prestige_effect = yes
+				add_scaled_artifact_modifier_rulership_effect = yes
+			}
+			else_if = {
+				limit= {
+					rarity = common
+				}
+				add_scaled_artifact_modifier_minor_prestige_effect = yes
+				add_scaled_artifact_modifier_rulership_effect = yes
+			}
+
+			set_variable = {
+				name = quality
+				value = scope:quality
+			}
+			set_variable = {
+				name = wealth
+				value = scope:wealth
+			}
+			#AtE addition - used to correctly set the crown appearance for Coronations
+			set_crown_appearance_variable = yes
+		}
+	}
+}
+
+
+
+### Historical Artifacts - Only One Copy ###
+
+create_artifact_sunsphere_shard_relic_king_james_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	create_artifact = {
+		name = artifact_sunsphere_shard_relic_king_james_name
+		description = artifact_sunsphere_shard_relic_king_james_description
+		type = pedestal
+		template = sunsphere_shard_relic_king_james_template
+		visuals = sunsphere_shard_relic_king_james
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created
+			date = 2372.10.31
+			recipient = character:hcc_royall_king_james #Emperor King-James Royall
+			location = province:2032 #Knoxville!
+		}
+		modifier = sunsphere_shard_relic_king_james_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = sunsphere_shard_relic_king_james
+		add_artifact_title_history = {
+			target = title:e_hcc
+			date = 2372.10.31
+		}
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = sunsphere_shard_relic_king_james
+			value = yes
+		}
+	}
+}
+
+create_artifact_hcc_crown_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		name = artifact_hcc_crown_name
+		description = artifact_hcc_crown_description
+		type = helmet
+		template = hcc_crown_template
+		visuals = hcc_crown
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created
+			date = 2339.12.25
+			recipient = character:hcc_royall_leonidas_the_great #Emperor Leonidas the Great
+			location = province:1536 #Atlanta, Georgia
+		}
+		modifier = hcc_crown_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = {
+			name = artifact_succession_title
+			value = title:e_hcc
+		}
+		set_variable = {
+			name = hcc_crown
+			value = yes
+		}
+		set_variable = {
+			name = portrait_remains_after_death
+			value = yes
+		}
+		add_artifact_title_history = {
+			target = title:e_hcc
+			date = 2339.12.25
+		}
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = hcc_crown
+			value = yes
+		}
+	}
+}
+
+create_artifact_jessamine_sword_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	create_artifact = {
+		name = artifact_jessamine_sword_name
+		description = artifact_jessamine_sword_description
+		type = pedestal
+		template = jessamine_sword_template
+		visuals = jessamine_sword
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created
+			date = 2309.4.4
+			recipient = character:hcc_royall_leonidas_the_great
+			location = province:2458
+		}
+		modifier = jessamine_sword_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = jessamine_sword
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = jessamine_sword
+			value = yes
+		}
+	}
+}
+
+create_artifact_nfl_helmet_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+
+	create_artifact = {
+		name = artifact_nfl_helmet_name
+		description = artifact_nfl_helmet_description
+		type = helmet
+		
+		visuals = sunsphere_shard_relic_king_james
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = nfl_helmet_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = { name = nfl_helmet_var value = yes }
+		save_scope_as = epic
+	}
+}
+
+create_artifact_brazil_imperial_crown_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		name = artifact_brazil_imperial_crown_name
+		description = artifact_brazil_imperial_crown_description
+		type = helmet
+		visuals = brazil_imperial_crown
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		#history = {
+		#	type = created
+		#	date = 2253.5.12
+		#	recipient = character:18 #Empress Fatima the Great
+		#	location = province:4453 #Rio
+		#}
+		modifier = brazil_imperial_crown_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = {
+			name = artifact_succession_title
+			value = title:h_brazil
+		}
+		set_variable = {
+			name = brazil_imperial_crown
+			value = yes
+		}
+		set_variable = {
+			name = portrait_remains_after_death
+			value = yes
+		}
+		add_artifact_title_history = {
+			target = title:h_brazil
+			date = 2253.5.12
+		}
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = brazil_imperial_crown
+			value = yes
+		}
+	}
+}
+
+create_artifact_caxias_sword_mini_effect = { #Espadim de Caxias (the tiny one)
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_masterwork = yes
+
+	create_artifact = {
+		name = artifact_caxias_sword_mini_name
+		description = artifact_caxias_sword_mini_description
+		type = miscellaneous_when_not_court
+		template = general_generic_template
+		visuals = dagger
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = caxias_sword_mini_modifer
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = caxias_sword_mini
+		save_scope_as = epic
+		set_variable = {
+			name = caxias_sword_mini
+			value = yes
+		}
+		save_scope_value_as = {
+			name = caxias_sword_mini
+			value = yes
+		}
+	}
+}
+
+create_artifact_caxias_sword_effect = { #Espada de Caxias (the full size one)
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	create_artifact = {
+		name = artifact_caxias_sword_name
+		description = artifact_caxias_sword_description
+		type = wall_big
+		template = general_unique_template 
+		visuals = cavalry_saber
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = caxias_sword_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }		
+		set_variable = caxias_sword
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = caxias_sword
+			value = yes
+		}
+	}
+}
+
+create_artifact_churrinche_sword_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	create_artifact = {
+		name = artifact_churrinche_sword_name
+		description = artifact_churrinche_sword_description
+		type = sword
+		template = churrinche_sword_template
+		visuals = churrinche_sword
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = churrinche_sword_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = {
+			name = artifact_succession_title
+			value = title:k_buenos_aires
+		}
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = churrinche_sword
+			value = yes
+		}
+	}
+}
+
+create_artifact_labansbane_sword_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	create_artifact = {
+		name = artifact_labansbane_sword_name
+		description = artifact_labansbane_sword_description
+		type = sword
+		template = labansbane_sword_template
+		visuals = labansbane_sword
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = labansbane_sword_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = labansbane_sword
+			value = yes
+		}
+	}
+}
+
+create_artifact_semper_fi_sword_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	create_artifact = {
+		name = artifact_semper_fi_sword_name
+		description = artifact_semper_fi_sword_description
+		type = wall_big
+		template = semper_fi_sword_template
+		visuals = cavalry_saber
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = semper_fi_sword_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = semper_fi_sword
+			value = yes
+		}
+	}
+}
+
+create_artifact_pabodie_necronomicon_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	create_artifact = {
+		name = artifact_pabodie_necronomicon_name
+		description = artifact_pabodie_necronomicon_description
+		type = miscellaneous_when_not_court
+		visuals = book
+		template = pabodie_necronomicon_template
+		visuals = pabodie_necronomicon
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = pabodie_necronomicon_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = pabodie_necronomicon
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = pabodie_necronomicon
+			value = yes
+		}
+	}
+}
+
+create_artifact_maltese_falcon_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	create_artifact = {
+		name = artifact_maltese_falcon_name
+		description = artifact_maltese_falcon_description
+		type = miscellaneous_when_not_court
+		visuals = maltese_falcon
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = maltese_falcon_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = maltese_falcon
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = maltese_falcon
+			value = yes
+		}
+	}
+}
+
+create_artifact_inca_imperial_crown_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		name = artifact_inca_imperial_crown_name
+		description = artifact_inca_imperial_crown_description
+		type = helmet
+		visuals = inca_imperial_crown
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		#history = {
+		#	type = created
+		#	date = 2468.9.25 #Edit this when we add more history #todo
+		#	recipient = character:andes_condorcanqui_tupac_amaru_inca1 # e_inca #Inca Empress
+		#	location = province:7434 #Macchu Pichu
+		#}
+		modifier = inca_imperial_crown_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = inca_imperial_crown
+		set_variable = {
+			name = portrait_remains_after_death
+			value = yes
+		}
+		set_variable = {
+			name = inca_ceremonial_item
+			value = yes
+		}
+		set_variable = {
+			name = artifact_succession_title
+			value = title:e_inca
+		}
+		add_artifact_title_history = {
+			target = title:e_inca
+			date = 2468.9.25
+		}
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = inca_imperial_crown
+			value = yes
+		}
+	}
+}
+
+create_artifact_guru_letters_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_masterwork = yes
+
+	create_artifact = {
+		name = artifact_guru_letters_name
+		description = artifact_guru_letters_description
+		type = pedestal
+		visuals = royal_letter
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = royal_letter_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = guru_letters
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = guru_letters
+			value = yes
+		}
+	}
+}
+
+create_artifact_solomonico_letters_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_masterwork = yes
+
+	create_artifact = {
+		name = artifact_solomonico_letters_name
+		description = artifact_solomonico_letters_description
+		type = pedestal
+		visuals = royal_letter
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = royal_letter_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = solomonico_letters
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = solomonico_letters
+			value = yes
+		}
+	}
+}
+
+create_artifact_mormon_letters_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_masterwork = yes
+
+	create_artifact = {
+		name = artifact_mormon_letters_name
+		description = artifact_mormon_letters_description
+		type = pedestal
+		visuals = royal_letter
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = royal_letter_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = mormon_letters
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = mormon_letters
+			value = yes
+		}
+	}
+}
+
+create_artifact_tyrant_skull_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	create_artifact = {
+		name = artifact_tyrant_skull_name
+		description = artifact_tyrant_skull_description
+		type = pedestal
+		visuals = human_skull
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = tyrant_skull_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tyrant_skull
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = tyrant_skull
+			value = yes
+		}
+	}
+}
+
+create_artifact_stanley_cup_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_stanley_cup_name
+			description = artifact_stanley_cup_description
+			type = pedestal
+			visuals = stanley_cup
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = stanley_cup_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = stanley_cup
+		save_scope_as = epic
+	}
+}
+
+### Abrahamic Artifacts ###
+	### Catholic Artifacts ###
+		create_artifact_gutenberg_bible_effect = {
+			$OWNER$ = { save_scope_as = owner }
+			set_artifact_rarity_illustrious = yes
+			scope:owner = {
+				create_artifact = {
+					name = artifact_gutenberg_bible_name
+					description = artifact_gutenberg_bible_description
+					type = book
+					visuals = book
+					wealth = scope:wealth
+					quality = scope:quality
+					template = christian_artifact_template 
+					history = {
+						type = created_before_history
+					}
+					modifier = gutenberg_bible_modifier
+					save_scope_as = newly_created_artifact
+					decaying = no
+				}
+			}
+			scope:newly_created_artifact = {
+				set_variable = { name = historical_unique_artifact value = yes }
+				set_variable = gutenberg_bible
+				save_scope_as = epic
+			}
+		}
+
+	### Islamic Artifacts ###
+		create_artifact_zamzam_well_water_effect = {
+			$OWNER$ = { save_scope_as = owner }
+			set_artifact_rarity_illustrious = yes
+			scope:owner = {
+				create_artifact = {
+					name = artifact_zamzam_well_water_name
+					description = artifact_zamzam_well_water_description
+					template = islam_artifact_template
+					type = pedestal
+					visuals = zamzam_well_water
+					wealth = scope:wealth
+					quality = scope:quality
+					history = {
+						type = created_before_history
+					}
+					modifier = zamzam_well_water_modifier
+					decaying = no
+					save_scope_as = newly_created_artifact 
+				}
+			}
+			scope:newly_created_artifact = {
+				set_variable = {
+					name = historical_unique_artifact
+					value = yes
+				}
+				set_variable = {
+					name = relic
+					value = flag:islamic
+				}
+				set_variable = zamzam_well_water
+				save_scope_as = epic
+			}
+		}
+
+	### Jewish Artifacts ###
+		create_artifact_ancient_shofar_effect = {
+			$OWNER$ = { save_scope_as = owner }
+			set_artifact_rarity_illustrious = yes
+			scope:owner = {
+				create_artifact = {
+					name = artifact_ancient_shofar_name
+					description = artifact_ancient_shofar_description
+					type = miscellaneous
+					visuals = ancient_shofar
+					wealth = scope:wealth
+					quality = scope:quality
+					template = judaism_relic_template
+					history = {
+						type = created_before_history
+					}
+					modifier = ancient_shofar_modifier
+					save_scope_as = newly_created_artifact
+					decaying = no
+				}
+			}
+			scope:newly_created_artifact = {
+				set_variable = { name = historical_unique_artifact value = yes }
+				set_variable = ancient_shofar
+				save_scope_as = epic
+			}
+		}
+
+		create_artifact_ancient_torah_scroll_effect = {
+			$OWNER$ = { save_scope_as = owner }
+			set_artifact_rarity_famed = yes
+			scope:owner = {
+				create_artifact = {
+					name = artifact_ancient_torah_scroll_name
+					description = artifact_ancient_torah_scroll_description
+					type = miscellaneous_when_not_court
+					visuals = scroll
+					wealth = scope:wealth
+					quality = scope:quality
+					template = judaism_relic_template
+					history = {
+						type = created_before_history
+					}
+					modifier = ancient_torah_scroll_modifier
+					save_scope_as = newly_created_artifact
+					decaying = no
+				}
+			}
+			scope:newly_created_artifact = {
+				set_variable = ancient_torah_scroll
+				save_scope_as = epic
+			}
+		}
+
+	### Latter Day Saints Artifacts ###
+
+		create_artifact_book_of_abraham_effect = {
+			$OWNER$ = { save_scope_as = owner }
+			set_artifact_rarity_illustrious = yes
+			scope:owner = {
+				create_artifact = {
+					name = artifact_book_of_abraham_name
+					description = artifact_book_of_abraham_description
+					type = miscellaneous_when_not_court
+					visuals = scroll
+					wealth = scope:wealth
+					quality = scope:quality
+					template = latter_day_saints_template
+					history = {
+						type = created_before_history
+					}
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					decaying = no
+				}
+			}
+			scope:newly_created_artifact = {
+				remove_artifact_modifier = artifact_placeholder_modifier
+				set_variable = { name = historical_unique_artifact value = yes }
+				set_variable = book_of_abraham
+				add_2_scaled_artifact_modifier_devotion_effect = yes
+				save_scope_as = epic
+			}
+		}
+
+		create_artifact_pipe_organ_effect = {
+			$OWNER$ = { save_scope_as = owner }
+			set_artifact_rarity_famed = yes
+			scope:owner = {
+				create_artifact = {
+					name = artifact_pipe_organ_name
+					description = artifact_pipe_organ_description
+					type = sculpture
+					visuals = hydraulic_organ
+					wealth = scope:wealth
+					quality = scope:quality
+					template = pipe_organ_latter_day_saints_template
+					history = {
+						type = created_before_history
+					}
+					modifier = pipe_organ_modifier
+					save_scope_as = newly_created_artifact
+					decaying = no
+				}
+			}
+			scope:newly_created_artifact = {
+				set_variable = pipe_organ
+				save_scope_as = epic
+			}
+		}
+
+		create_artifact_seer_stone_effect = {
+			$OWNER$ = { save_scope_as = owner }
+			set_artifact_rarity_illustrious = yes
+			scope:owner = {
+				create_artifact = {
+					name = artifact_seer_stone_name
+					description = artifact_seer_stone_description
+					type = miscellaneous
+					visuals = riches
+					wealth = scope:wealth
+					quality = scope:quality
+					template = latter_day_saints_template
+					history = {
+						type = created_before_history
+					}
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					decaying = no
+				}
+			}
+			scope:newly_created_artifact = {
+				remove_artifact_modifier = artifact_placeholder_modifier
+				set_variable = seer_stone
+				add_2_scaled_artifact_modifier_devotion_effect = yes
+				save_scope_as = epic
+			}
+		}
+
+		create_artifact_tabernacle_organ_nail_effect = {
+			$OWNER$ = { save_scope_as = owner }
+			set_artifact_rarity_masterwork = yes
+			scope:owner = {
+				create_artifact = {
+					name = artifact_tabernacle_organ_nail_name
+					description = artifact_tabernacle_organ_nail_description
+					type = miscellaneous
+					visuals = pocket_basic_case
+					wealth = scope:wealth
+					quality = scope:quality
+					template = latter_day_saints_template
+					history = {
+						type = created_before_history
+					}
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					decaying = no
+				}
+			}
+			scope:newly_created_artifact = {
+				remove_artifact_modifier = artifact_placeholder_modifier
+				set_variable = tabernacle_organ_nail
+				add_scaled_artifact_modifier_devotion_effect = yes
+				save_scope_as = epic
+			}
+		}
+
+	### Protestant Artifacts ###
+
+	### Veteranic Artifacts ###
+		create_artifact_book_of_remembrance_effect = {
+			$OWNER$ = { save_scope_as = owner }
+			set_artifact_rarity_famed = yes
+			scope:owner = {
+				create_artifact = {
+					name = artifact_book_of_remembrance_name
+					description = artifact_book_of_remembrance_description
+					template = canadian_artifact_template
+					type = book
+					visuals = book_of_remembrance
+					wealth = scope:wealth
+					quality = scope:quality
+					history = {
+						type = created_before_history
+					}
+					modifier = artifact_placeholder_modifier
+					decaying = no
+					save_scope_as = newly_created_artifact 
+				}
+			}
+			scope:newly_created_artifact = {
+				remove_artifact_modifier = artifact_placeholder_modifier
+				set_variable = {
+					name = relic
+					value = flag:veteranic
+				}
+				set_variable = book_of_remembrance
+				add_scaled_artifact_modifier_devotion_effect = yes
+				add_scaled_artifact_modifier_combat_effect = yes
+				add_scaled_artifact_modifier_rulership_effect = yes
+				save_scope_as = epic
+			}
+		}
+
+### Anachronous Artifacts ###
+
+	create_artifact_jefferson_quran_effect = {
+		$OWNER$ = { save_scope_as = owner }
+		set_artifact_rarity_famed = yes
+		scope:owner = {
+			create_artifact = {
+				name = artifact_jefferson_quran_name
+				description = artifact_jefferson_quran_description
+				type = miscellaneous_when_not_court
+				visuals = book
+				wealth = scope:wealth
+				quality = scope:quality
+				template = jefferson_quran_relic_template
+				history = {
+					type = created_before_history
+				}
+				modifier = jefferson_quran_modifier
+				save_scope_as = newly_created_artifact
+				decaying = no
+			}
+		}
+		scope:newly_created_artifact = {
+			set_variable = { name = historical_unique_artifact value = yes }
+			set_variable = jefferson_quran
+			add_scaled_artifact_modifier_devotion_effect = yes
+			add_scaled_artifact_modifier_majesty_effect = yes
+			save_scope_as = epic
+		}
+	}
+
+	create_artifact_liberty_bell_effect = {
+		$OWNER$ = { save_scope_as = owner }
+		set_artifact_rarity_illustrious = yes
+		scope:owner = {
+			create_artifact = {
+				name = artifact_liberty_bell_name
+				description = artifact_liberty_bell_description
+				type = miscellaneous_when_not_court
+				visuals = liberty_bell
+				wealth = scope:wealth
+				quality = scope:quality
+				history = {
+					type = created_before_history
+				}
+				modifier = liberty_bell_modifier
+				decaying = no
+				save_scope_as = newly_created_artifact 
+			}
+		}
+		scope:newly_created_artifact = {
+			set_variable = {
+				name = dlc_potential_court_artefact
+				value = yes
+			}
+			set_variable = {
+				name = historical_unique_artifact
+
+				value = yes
+			}
+			set_variable = liberty_bell
+			save_scope_as = epic
+		}
+	}
+
+	create_artifact_lincoln_memorial_head_effect = {
+		$OWNER$ = { save_scope_as = owner }
+		set_artifact_rarity_illustrious = yes
+		scope:owner = {
+			create_artifact = {
+				name = artifact_lincoln_memorial_head_name
+				description = artifact_lincoln_memorial_head_description
+				type = pedestal
+				visuals = head
+				wealth = scope:wealth
+				quality = scope:quality
+				history = {
+					type = created_before_history
+				}
+				modifier = lincoln_memorial_head_modifier
+				decaying = no
+				save_scope_as = newly_created_artifact 
+			}
+		}
+		scope:newly_created_artifact = {
+			set_variable = {
+				name = historical_unique_artifact
+				value = yes
+			}
+			set_variable = lincoln_memorial_head
+			save_scope_as = epic
+		}
+	}
+
+	create_artifact_sherman_sword_effect = {
+		$OWNER$ = { save_scope_as = owner }
+		set_artifact_rarity_famed = yes
+		scope:owner = {
+			create_artifact = {
+				name = artifact_sherman_sword_name
+				description = artifact_sherman_sword_description
+				type = sword
+				visuals = sherman_sword
+				wealth = scope:wealth
+				quality = scope:quality
+				history = {
+					type = created_before_history
+				}
+				modifier = sherman_sword_modifier
+				decaying = no
+				save_scope_as = newly_created_artifact 
+			}
+		}
+		scope:newly_created_artifact = {
+			set_variable = {
+				name = historical_unique_artifact
+				value = yes
+			}
+			set_variable = sherman_sword
+			save_scope_as = epic
+		}
+	}
+
+	create_artifact_john_henry_hammer_effect = {
+		$OWNER$ = { save_scope_as = owner }
+		set_artifact_rarity_illustrious = yes
+		scope:owner = {
+			create_artifact = {
+				name = artifact_john_henry_hammer_name
+				description = artifact_john_henry_hammer_description
+				type = regalia
+				visuals = john_henry_hammer
+				wealth = scope:wealth
+				quality = scope:quality
+				history = {
+					type = created_before_history
+				}
+				modifier = john_henry_hammer_modifier
+				decaying = no
+				save_scope_as = newly_created_artifact 
+			}
+		}
+		scope:newly_created_artifact = {
+			set_variable = {
+				name = historical_unique_artifact
+				value = yes
+			}
+			set_variable = john_henry_hammer
+			save_scope_as = epic
+		}
+	}
+
+create_artifact_kyrah_plasma_apron_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	# Create the artifact
+	create_artifact = {	
+		name = artifact_kyrah_plasma_apron_name
+		description = artifact_kyrah_plasma_apron_description
+		type = wall_big
+		visuals = banner
+		visuals_source = dynasty:dynn_plasma
+		template = general_unique_template
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = kyrah_plasma_apron_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = kyrah_plasma_apron
+		save_scope_as = epic
+	}
+}
+	
+### Harmonic Artifacts ###
+
+create_artifact_scepter_lotus_california_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_scepter_lotus_california_name
+			description = artifact_scepter_lotus_california_description
+			type = regalia
+			visuals = scepter_lotus_california
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = scepter_lotus_california_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		add_artifact_title_history = {
+			target = title:e_california
+			date = 2421.5.5
+		}
+		set_variable = {
+			name = artifact_succession_title
+			value = title:k_redwood_throne
+		}
+		set_variable = scepter_lotus_california
+		save_scope_as = epic
+	}
+}
+
+create_artifact_hollywood_crown_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		name = artifact_hollywood_crown_name
+		description = artifact_hollywood_crown_description
+		type = helmet
+		template = general_generic_template
+		visuals = hollywood_crown
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = hollywood_crown_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = {
+			name = los_angeles_crown
+			value = yes
+		}
+		set_variable = {
+			name = portrait_remains_after_death
+			value = yes
+		}
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = los_angeles_crown
+			value = yes
+		}
+	}
+}
+
+create_artifact_tinfoil_hat_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_common = yes
+	create_artifact = {
+		name = artifact_tinfoil_hat_name
+		description = artifact_tinfoil_hat_description
+		type = helmet
+		template = tinfoil_hat_template
+		visuals = tinfoil_hat
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tinfoil_hat_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = tinfoil_hat
+			value = yes
+		}
+		set_variable = {
+			name = portrait_remains_after_death
+			value = yes
+		}
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = tinfoil_hat
+			value = yes
+		}
+	}
+}
+
+create_artifact_meditations_on_moloch_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+	create_artifact = {
+		name = artifact_meditations_on_moloch_name
+		#creator = character:california_talenque_elton_lawgiver #Doesn't seem to work; will reference Elton in description instead
+		description = artifact_meditations_on_moloch_description
+		type = book
+		visuals = indian_book
+		wealth = scope:wealth
+		quality = scope:quality
+		template = guruist_relic_template
+		history = {
+			type = created
+			date = 2534.4.24
+			#actor = character:california_talenque_elton_lawgiver #Imagine this to be a later replica of an earlier copy of Meditations on Moloch
+			recipient = character:california_bradson_xavier_1 #Xavier Moore of Andreas
+			location = province:2086 #San Francisco
+		}
+		modifier = meditations_on_moloch_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = {
+			name = meditations_on_moloch
+			value = yes
+		}
+		add_artifact_title_history = {
+			target = title:k_andreas
+			date = 2534.4.25
+		}
+		save_scope_as = epic
+	}
+}
+
+create_artifact_socal_guru_statue_effect = {
+	random_list = {
+		10 = {
+			scope:owner = {
+				create_artifact_socal_guru_statue_bronze_effect = yes
+			}
+		}
+		10 = {
+			scope:owner = {
+				create_artifact_socal_guru_statue_gold_effect = yes
+			}
+		}
+		10 = {
+			scope:owner = {
+				create_artifact_socal_guru_statue_jade_effect = yes
+			}
+		}
+	}
+}
+
+create_artifact_socal_guru_statue_large_effect = {
+	random_list = {
+		10 = {
+			scope:owner = {
+				create_artifact_socal_guru_statue_large_bronze_effect = yes
+			}
+		}
+		10 = {
+			scope:owner = {
+				create_artifact_socal_guru_statue_large_gold_effect = yes
+			}
+		}
+		10 = {
+			scope:owner = {
+				create_artifact_socal_guru_statue_large_jade_effect = yes
+			}
+		}
+	}
+}
+
+create_artifact_socal_guru_statue_bronze_effect = {
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_masterwork = yes
+	scope:owner = {
+		set_variable = {
+			name = guru_statue_material
+			value = flag:bronze
+			days = 5
+		}
+		set_statue_guru_name = yes
+	}
+	scope:owner = {
+		create_artifact = {
+			name = artifact_socal_guru_statue_name
+			description = artifact_socal_guru_statue_description
+			type = pedestal
+			creator = scope:sculptor
+			visuals = socal_guru_statue_bronze
+			wealth = scope:wealth
+			quality = scope:quality
+			template = guruist_relic_template
+			modifier =  artifact_placeholder_modifier
+			save_scope_as = newly_created_artifact
+		}
+	}
+	scope:newly_created_artifact = {
+		set_max_durability = 60
+		add_scaled_artifact_modifier_devotion_effect = yes
+		add_guru_statue_modifier_effect = yes
+		remove_artifact_modifier = artifact_placeholder_modifier
+		set_variable = {
+			name = guru_statue_material
+			value = scope:owner.var:guru_statue_material
+		}
+		set_variable = {
+			name = statue_guru_name
+			value = scope:owner.var:statue_guru_name
+		}
+		set_variable = {
+			name = socal_guru_statue
+			value = yes
+		}
+	}
+}
+
+create_artifact_socal_guru_statue_gold_effect = {
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_masterwork = yes
+	scope:owner = {
+		set_variable = {
+			name = guru_statue_material
+			value = flag:gold
+			days = 5
+		}
+		set_statue_guru_name = yes
+	}
+	scope:owner = {
+		create_artifact = {
+			name = artifact_socal_guru_statue_name
+			description = artifact_socal_guru_statue_description
+			type = pedestal
+			creator = scope:sculptor
+			visuals = socal_guru_statue_gold
+			wealth = scope:wealth
+			quality = scope:quality
+			template = guruist_relic_template
+			modifier =  artifact_placeholder_modifier
+			save_scope_as = newly_created_artifact
+		}
+	}
+	scope:newly_created_artifact = {
+		set_max_durability = 60
+		add_scaled_artifact_modifier_devotion_effect = yes
+		add_guru_statue_modifier_effect = yes
+		remove_artifact_modifier = artifact_placeholder_modifier
+		set_variable = {
+			name = guru_statue_material
+			value = scope:owner.var:guru_statue_material
+		}
+		set_variable = {
+			name = statue_guru_name
+			value = scope:owner.var:statue_guru_name
+		}
+		set_variable = {
+			name = socal_guru_statue
+			value = yes
+		}
+	}
+}
+
+create_artifact_socal_guru_statue_jade_effect = {
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_masterwork = yes
+	scope:owner = {
+		set_variable = {
+			name = guru_statue_material
+			value = flag:jade
+			days = 5
+		}
+		set_statue_guru_name = yes
+	}
+	scope:owner = {
+		create_artifact = {
+			name = artifact_socal_guru_statue_name
+			description = artifact_socal_guru_statue_description
+			type = pedestal
+			creator = scope:sculptor
+			visuals = socal_guru_statue_jade
+			wealth = scope:wealth
+			quality = scope:quality
+			template = guruist_relic_template
+			modifier =  artifact_placeholder_modifier
+			save_scope_as = newly_created_artifact
+		}
+	}
+	scope:newly_created_artifact = {
+		set_max_durability = 60
+		add_scaled_artifact_modifier_devotion_effect = yes
+		add_guru_statue_modifier_effect = yes
+		remove_artifact_modifier = artifact_placeholder_modifier
+		set_variable = {
+			name = guru_statue_material
+			value = scope:owner.var:guru_statue_material
+		}
+		set_variable = {
+			name = statue_guru_name
+			value = scope:owner.var:statue_guru_name
+		}
+		set_variable = {
+			name = socal_guru_statue
+			value = yes
+		}
+	}
+}
+
+create_artifact_socal_guru_statue_large_bronze_effect = {
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_masterwork = yes
+	scope:owner = {
+		set_variable = {
+			name = guru_statue_material
+			value = flag:bronze
+			days = 5
+		}
+		set_statue_guru_name = yes
+	}
+	scope:owner = {
+		create_artifact = {
+			name = artifact_socal_guru_statue_large_name
+			description = artifact_socal_guru_statue_large_description
+			type = sculpture
+			creator = scope:sculptor
+			visuals = socal_guru_statue_large_bronze
+			wealth = scope:wealth
+			quality = scope:quality
+			template = guruist_relic_template
+			modifier =  artifact_placeholder_modifier
+			save_scope_as = newly_created_artifact
+		}
+	}
+	scope:newly_created_artifact = {
+		set_max_durability = 60
+		add_2_scaled_artifact_modifier_devotion_effect = yes
+		add_guru_statue_modifier_effect = yes
+		remove_artifact_modifier = artifact_placeholder_modifier
+		set_variable = {
+			name = guru_statue_material
+			value = scope:owner.var:guru_statue_material
+		}
+		set_variable = {
+			name = statue_guru_name
+			value = scope:owner.var:statue_guru_name
+		}
+		set_variable = {
+			name = socal_guru_statue_large
+			value = yes
+		}
+	}
+}
+
+create_artifact_socal_guru_statue_large_gold_effect = {
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_masterwork = yes
+	scope:owner = {
+		set_variable = {
+			name = guru_statue_material
+			value = flag:gold
+			days = 5
+		}
+		set_statue_guru_name = yes
+	}
+	scope:owner = {
+		create_artifact = {
+			name = artifact_socal_guru_statue_large_name
+			description = artifact_socal_guru_statue_large_description
+			type = sculpture
+			creator = scope:sculptor
+			visuals = socal_guru_statue_large_gold
+			wealth = scope:wealth
+			quality = scope:quality
+			template = guruist_relic_template
+			modifier =  artifact_placeholder_modifier
+			save_scope_as = newly_created_artifact
+		}
+	}
+	scope:newly_created_artifact = {
+		set_max_durability = 60
+		add_2_scaled_artifact_modifier_devotion_effect = yes
+		add_guru_statue_modifier_effect = yes
+		remove_artifact_modifier = artifact_placeholder_modifier
+		set_variable = {
+			name = guru_statue_material
+			value = scope:owner.var:guru_statue_material
+		}
+		set_variable = {
+			name = statue_guru_name
+			value = scope:owner.var:statue_guru_name
+		}
+		set_variable = {
+			name = socal_guru_statue_large
+			value = yes
+		}
+	}
+}
+
+create_artifact_socal_guru_statue_large_jade_effect = {
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_masterwork = yes
+	scope:owner = {
+		set_variable = {
+			name = guru_statue_material
+			value = flag:jade
+			days = 5
+		}
+		set_statue_guru_name = yes
+	}
+	scope:owner = {
+		create_artifact = {
+			name = artifact_socal_guru_statue_large_name
+			description = artifact_socal_guru_statue_large_description
+			type = sculpture
+			creator = scope:sculptor
+			visuals = socal_guru_statue_large_jade
+			wealth = scope:wealth
+			quality = scope:quality
+			template = guruist_relic_template
+			modifier =  artifact_placeholder_modifier
+			save_scope_as = newly_created_artifact
+		}
+	}
+	scope:newly_created_artifact = {
+		set_max_durability = 60
+		add_2_scaled_artifact_modifier_devotion_effect = yes
+		add_guru_statue_modifier_effect = yes
+		remove_artifact_modifier = artifact_placeholder_modifier
+		set_variable = {
+			name = guru_statue_material
+			value = scope:owner.var:guru_statue_material
+		}
+		set_variable = {
+			name = statue_guru_name
+			value = scope:owner.var:statue_guru_name
+		}
+		set_variable = {
+			name = socal_guru_statue_large
+			value = yes
+		}
+	}
+}
+
+create_artifact_fossil_skull_rex_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_fossil_skull_rex_name
+			description = artifact_fossil_skull_rex_description
+			type = sculpture
+			template = general_unique_template
+			visuals = fossil_skull_rex
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = fossil_skull_rex_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = fossil_skull_rex
+		save_scope_as = epic
+	}
+}
+
+create_artifact_fossil_skull_triceratops_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_fossil_skull_triceratops_name
+			description = artifact_fossil_skull_triceratops_description
+			type = sculpture
+			template = general_unique_template
+			visuals = fossil_skull_triceratops
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = fossil_skull_triceratops_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = fossil_skull_triceratops
+		save_scope_as = epic
+	}
+}
+
+create_artifact_fossil_skull_smilodon_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_fossil_skull_smilodon_name
+			description = artifact_fossil_skull_smilodon_description
+			type = pedestal
+			template = general_unique_template
+			visuals = fossil_skull_smilodon
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = fossil_skull_smilodon_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = fossil_skull_smilodon
+		save_scope_as = epic
+	}
+}
+
+create_artifact_fossil_mammoth_tusk_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_fossil_mammoth_tusk_name
+			description = artifact_fossil_mammoth_tusk_description
+			type = pedestal
+			template = general_unique_template
+			visuals = fossil_mammoth_tusk
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = fossil_mammoth_tusk_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = fossil_mammoth_tusk
+		save_scope_as = epic
+	}
+}
+
+#Quantum Artifacts
+
+create_artifact_atom_rod_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_atom_rod_name
+			description = artifact_atom_rod_description
+			type = miscellaneous
+			template = atom_worshipper_template
+			visuals = atom_rod
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = atom_rod_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = atom_rod
+		add_scaled_artifact_modifier_devotion_effect = yes
+		save_scope_as = epic
+	}
+}
+
+create_artifact_demon_core_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_demon_core_name
+			description = artifact_demon_core_description
+			type = pedestal
+			template = atom_worshipper_template
+			visuals = demon_core
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = demon_core_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = demon_core
+		save_scope_as = epic
+	}
+}
+
+create_artifact_divine_egg_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_divine_egg_name
+			description = artifact_divine_egg_description
+			type = sculpture
+			template = atom_worshipper_template
+			visuals = divine_egg
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = divine_egg_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = divine_egg
+		save_scope_as = epic
+	}
+}
+
+### Folkloric Artifacts ###
+
+create_artifact_kensington_runestone_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_kensington_runestone_name
+			description = artifact_kensington_runestone_description
+			type = pedestal
+			template = lacustrine_religion_relic_template
+			visuals = kensington_runestone
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = kensington_runestone_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = kensington_runestone
+		save_scope_as = epic
+	}
+}
+
+create_artifact_apex_axe_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_apex_axe_name
+			description = artifact_apex_axe_description
+			type = axe
+			template = apex_axe_template
+			visuals = axe
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created
+				date = 2633.5.13
+				recipient = character:great_lakes_soady_albert_bigbadsoady
+				location = province:7143 #Chicago
+			}
+			modifier = apex_axe_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = apex_axe
+		save_scope_as = epic
+	}
+}
+
+create_artifact_dambreaker_axe_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_dambreaker_axe_name
+			description = artifact_dambreaker_axe_description
+			type = pedestal
+			template = dambreaker_axe_template
+			visuals = axe_court
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created
+				date = 2415.8.20
+				recipient = character:cascadia_elessar_freeland
+				location = province:8261 #St Helens
+			}
+			modifier = dambreaker_axe_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = dambreaker_axe
+		save_scope_as = epic
+	}
+}
+
+create_artifact_moon_rock_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_masterwork = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_moon_rock_name
+			description = artifact_moon_rock_description
+			type = pedestal
+			template = general_unique_template
+			visuals = rock
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = moon_rock_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = moon_rock
+		save_scope_as = epic
+	}
+}
+
+### Amerindian Artifacts ###
+
+create_artifact_aztec_sun_stone_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_aztec_sun_stone_name
+			description = artifact_aztec_sun_stone_description
+			type = sculpture
+			template = general_unique_template
+			visuals = aztec_sun_stone
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = aztec_sun_stone_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = aztec_sun_stone
+		save_scope_as = epic
+	}
+}
+
+create_artifact_scepter_inca_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_scepter_inca_name
+			description = artifact_scepter_inca_description
+			type = regalia
+			visuals = scepter_inca
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = scepter_inca_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = {
+			name = scepter_inca
+			value = yes
+		}
+		set_variable = {
+			name = portrait_remains_after_death
+			value = yes
+		}
+		set_variable = {
+			name = inca_ceremonial_item
+			value = yes
+		}
+		set_variable = {
+			name = artifact_succession_title
+			value = title:e_inca
+		}
+		add_artifact_title_history = {
+			target = title:e_inca
+			date = 2468.9.25
+		}
+		set_variable = scepter_inca
+		save_scope_as = epic
+	}
+}
+
+create_artifact_throne_incan_effect = { 
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_throne_inca_name
+			description = artifact_throne_inca_description
+			type = throne_special
+			template = general_unique_template
+			visuals = throne_inca
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = throne_inca_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = {
+			name = inca_throne
+			value = yes
+		}
+		set_variable = {
+			name = inca_ceremonial_item
+			value = yes
+		}
+		set_variable = {
+			name = artifact_succession_title
+			value = title:e_inca
+		}
+		add_artifact_title_history = {
+			target = title:e_inca
+			date = 2468.9.25
+		}
+		save_scope_as = epic
+	}
+}
+
+create_artifact_defibrillator_sword_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_masterwork = yes
+	create_artifact = {
+		name = artifact_defibrillator_sword_name
+		description = artifact_defibrillator_sword_description
+		type = sword
+		template = general_unique_template
+		visuals = defibrillator_sword
+		wealth = scope:wealth
+		quality = scope:quality
+		#history - Nova, come back and do this
+		modifier = defibrillator_sword_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = {
+			name = defibrillator_sword
+			value = yes
+		}
+		save_scope_as = epic
+	}
+}
+
+create_artifact_bolivar_sword_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_common = yes
+
+	# Create the artifact
+	create_artifact = {
+		name = artifact_bolivar_sword_name
+		description = artifact_bolivar_sword_description
+		type = pedestal
+		visuals = bolivar_sword
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = bolivar_sword_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+
+	scope:newly_created_artifact = {
+		set_variable = bolivar_sword
+		save_scope_as = epic
+	}
+}
+
+create_artifact_imperial_decree_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+
+	create_artifact = {
+		name = artifact_imperial_decree_name
+		description = artifact_imperial_decree_description
+		type = pedestal
+		template = imperial_decree_template
+		visuals = scroll
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = imperial_decree_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = imperial_decree
+		save_scope_as = epic
+	}
+}
+
+### Misc Historical Artifacts - no religious affiliation ###
+
+create_artifact_totally_righteous_medal_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+
+	create_artifact = {
+		name = artifact_totally_righteous_medal_name
+		description = artifact_totally_righteous_medal_description
+		type = miscellaneous
+		template = totally_righteous_medal_template
+		visuals = brooch
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = totally_righteous_medal_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = totally_righteous_medal
+		save_scope_as = epic
+	}
+}
+
+create_artifact_revolution_horn_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+
+	create_artifact = {
+		name = artifact_revolution_horn_name
+		description = artifact_revolution_horn_description
+		type = miscellaneous
+		visuals = medium_box
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = revolution_horn_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = revolution_horn
+		save_scope_as = epic
+	}
+}
+
+create_artifact_sangrehijo_sword_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+
+	create_artifact = {
+		name = artifact_sangrehijo_sword_name
+		description = artifact_sangrehijo_sword_description
+		type = pedestal
+		template = sangrehijo_sword_template
+		visuals = pedestal_sword_japan_single
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = sangrehijo_sword_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = sangrehijo_sword
+		set_variable = {
+				name = example_artifact
+				value = yes
+			}
+		save_scope_as = epic
+	}
+	
+}
+
+create_artifact_hobbes_stuffy_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_masterwork = yes
+	create_artifact = {
+		name = artifact_hobbes_stuffy_name
+		description = artifact_hobbes_stuffy_description
+		type = miscellaneous
+		template = hobbes_stuffy_template
+		visuals = hobbes_stuffy
+		wealth = scope:wealth
+		quality = scope:quality
+		#history - Nova, come back and do this
+		modifier = hobbes_stuffy_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = {
+			name = hobbes_stuffy
+			value = yes
+		}
+		save_scope_as = epic
+	}
+}
+
+create_artifact_paul_bunyan_axe_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_famed = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_paul_bunyan_axe_name
+			description = artifact_paul_bunyan_axe_description
+			type = regalia
+			visuals = paul_bunyan_axe
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = paul_bunyan_axe_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = paul_bunyan_axe
+		save_scope_as = epic
+	}
+}
+
+create_artifact_george_washington_dentures_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_famed = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_george_washington_dentures_name
+			description = artifact_george_washington_dentures_description
+			type = pedestal
+			template = general_unique_template
+			visuals = george_washington_dentures
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = artifact_placeholder_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = george_washington_dentures
+		add_scaled_artifact_modifier_minor_prestige_effect = yes
+		add_scaled_artifact_modifier_grandeur_small_effect = yes
+		if = {
+			limit = {
+				OR = {
+					rarity = famed
+					rarity = illustrious
+				}
+			}
+			add_2_scaled_artifact_modifier_rulership_effect = yes
+		}
+		save_scope_as = epic
+	}
+}
+
+create_artifact_george_washington_tooth_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_george_washington_tooth_name
+			description = artifact_george_washington_tooth_description
+			type = pedestal
+			template = americanist_relic_template
+			visuals = george_washington_tooth
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = artifact_placeholder_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = george_washington_tooth
+		add_scaled_artifact_modifier_piety_effect = yes
+		add_scaled_artifact_modifier_grandeur_small_effect = yes
+		if = {
+			limit = {
+				OR = {
+					rarity = famed
+					rarity = illustrious
+				}
+			}
+			add_2_scaled_artifact_modifier_devotion_effect = yes
+		}
+		save_scope_as = epic
+	}
+}
+
+create_artifact_betsy_ross_flag_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_betsy_ross_flag_name
+			description = artifact_betsy_ross_flag_description
+			type = pedestal
+			template = americanist_relic_template
+			visuals = betsy_ross_flag
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = betsy_ross_flag_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = {
+			name = artifact_succession_title
+			value = title:k_presidency
+		}
+		add_artifact_title_history = {
+			target = title:k_presidency
+			date = 2326.9.13
+		}
+		set_variable = betsy_ross_flag
+		save_scope_as = epic
+	}
+}
+
+create_artifact_442_flag_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_famed= yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_442_flag_name
+			description = artifact_442_flag_description
+			type = wall_big
+			template = americanist_relic_template
+			visuals = banner
+			visuals_source = dynasty:dynn_442
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = 442_flag_modifer
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = 442_flag
+		save_scope_as = epic
+	}
+}
+
+create_artifact_platinean_shield_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious= yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_platinean_shield_name
+			description = artifact_platinean_shield_description
+			type = wall_big
+			template = platinean_relic_template
+			visuals = platinean_shield
+			visuals_source = dynasty:dynn_de_pilar
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = platinean_shield_modifer
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = platinean_shield_flag
+		save_scope_as = epic
+	}
+}
+
+create_artifact_iron_crown_mouse_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_famed = yes
+	create_artifact = {
+		name = artifact_iron_crown_mouse_name
+		description = artifact_iron_crown_mouse_description
+		type = helmet
+		visuals = iron_crown_mouse
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = iron_crown_mouse_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = {
+			name = iron_crown_mouse
+			value = yes
+		}
+		set_variable = {
+			name = portrait_remains_after_death
+			value = yes
+		}
+		save_scope_as = epic
+	}
+}
+
+create_artifact_sarcophagus_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_sarcophagus_name
+			description = artifact_sarcophagus_description
+			type = sculpture
+			template = general_unique_template
+			visuals = sarcophagus
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = sarcophagus_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = sarcophagus
+		save_scope_as = epic
+	}
+}
+
+create_artifact_lenin_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_lenin_name
+			description = artifact_lenin_description
+			type = sculpture
+			template = general_unique_template
+			visuals = lenin
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = lenin_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = lenin
+		save_scope_as = epic
+	}
+}
+
+create_artifact_santa_anna_leg_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_santa_anna_leg_name
+			description = artifact_santa_anna_leg_description
+			type = pedestal
+			template = general_unique_template
+			visuals = mexican_bones
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = santa_anna_leg_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = santa_anna_leg
+		save_scope_as = epic
+	}
+}
+
+create_artifact_obregon_arm_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_obregon_arm_name
+			description = artifact_obregon_arm_description
+			type = pedestal
+			template = general_unique_template
+			visuals = mexican_bones 
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = obregon_arm_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = obregon_arm
+		save_scope_as = epic
+	}
+}
+
+### Minor Artifacts - Multiple Copies ###
+
+### Anachronous Artifacts ###
+
+create_artifact_declaration_independence_copy_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_common = yes
+	create_artifact = {
+		name = artifact_declaration_independence_copy_name
+		description = artifact_declaration_independence_copy_description
+		type = miscellaneous_when_not_court #Lets see how this goes
+		visuals = scroll
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = declaration_independence_copy_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = declaration_independence_copy
+		save_scope_as = epic
+	}
+}
+
+create_artifact_black_card_copy_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		name = artifact_black_card_name
+		description = artifact_black_card_description
+		type = miscellaneous
+		template = capitalist_relic_template
+		visuals = credit_card
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = black_card_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+		scope:newly_created_artifact = {
+		set_variable = {
+			name = black_card
+			value = yes
+		}
+	}
+}
+
+
+### Misc Artifacts - no religious affiliation ###
+
+create_artifact_striped_stockings_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_common = yes
+	create_artifact = {
+		name = artifact_striped_stockings_name
+		description = artifact_striped_stockings_description
+		#creator = scope:adventurer
+		type = miscellaneous
+		template = striped_stockings_template
+		visuals = medium_box
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = striped_stockings_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = striped_stockings
+			value = yes
+		}
+	}
+}
+
+## Big Gold Nuggets
+
+create_artifact_fricot_nugget_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		name = artifact_fricot_nugget_name
+		description = artifact_fricot_nugget_description
+		#creator = scope:adventurer
+		type = pedestal
+		template = general_generic_template 
+		visuals = golden_rock
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = gold_nugget_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = fricot_nugget
+			value = yes
+		}
+	}
+}
+
+create_artifact_peptia_canaa_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		name = artifact_peptia_canaa_name
+		description = artifact_peptia_canaa_description
+		#creator = scope:adventurer
+		type = sculpture
+		template = general_generic_template 
+		visuals = big_golden_rock
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}		
+		modifier = big_gold_nugget_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = peptia_canaa
+			value = yes
+		}
+	}
+}
+
+
+## Bonsai
+
+create_artifact_bonsai_redwood_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_masterwork = yes
+	create_artifact = {
+		name = artifact_bonsai_redwood_name
+		description = artifact_bonsai_redwood_description
+		#creator = scope:adventurer
+		type = miscellaneous
+		visuals = bonsai
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = bonsai_redwood_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = bonsai_redwood
+			value = yes
+		}
+	}
+}
+
+create_artifact_bonsai_saguaro_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_masterwork = yes
+	create_artifact = {
+		name = artifact_bonsai_saguaro_name
+		description = artifact_bonsai_saguaro_description
+		#creator = scope:adventurer
+		type = miscellaneous
+		visuals = bonsai
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = bonsai_saguaro_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = bonsai_saguaro
+			value = yes
+		}
+	}
+}
+
+create_artifact_rubiks_cube_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_common = yes
+	create_artifact = {
+		name = artifact_rubiks_cube_name
+		description = artifact_rubiks_cube_description
+		type = miscellaneous
+		visuals = rubiks_cube
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = rubiks_cube_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = rubiks_cube
+			value = yes
+		}
+	}
+}
+
+create_artifact_vinyl_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_common = yes
+	create_artifact = {
+		name = artifact_vinyl_name
+		description = artifact_vinyl_description
+		type = miscellaneous
+		visuals = vinyl
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = vinyl_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = vinyl
+			value = yes
+		}
+	}
+}
+
+create_artifact_guitar_pick_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_common = yes
+	create_artifact = {
+		name = artifact_guitar_pick_name
+		description = artifact_guitar_pick_description
+		type = miscellaneous
+		visuals = guitar_pick
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = guitar_pick_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = guitar_pick
+			value = yes
+		}
+		set_artifact_feature_group = decoration_color
+	}
+}
+
+create_artifact_plastic_block_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_common = yes
+	create_artifact = {
+		name = artifact_plastic_block_name
+		description = artifact_plastic_block_description
+		type = miscellaneous
+		visuals = plastic_block
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = plastic_block_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = plastic_block
+			value = yes
+		}
+	}
+}
+
+create_artifact_old_coin_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_common = yes
+	create_artifact = {
+		name = artifact_old_coin_name
+		description = artifact_old_coin_description
+		type = miscellaneous
+		visuals = old_coin
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = old_coin_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = old_coin
+			value = yes
+		}
+	}
+}
+
+create_artifact_tupperware_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_common = yes
+	create_artifact = {
+		name = artifact_tupperware_name
+		description = artifact_tupperware_description
+		type = miscellaneous
+		visuals = pocket_pouch
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tupperware_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = tupperware
+			value = yes
+		}
+	}
+}
+
+create_artifact_playboy_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_masterwork = yes
+	create_artifact = {
+		name = artifact_playboy_name
+		description = artifact_playboy_description
+		type = miscellaneous_when_not_court
+		template = adults_only_template
+		visuals = indian_book
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = playboy_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = playboy
+			value = yes
+		}
+	}
+}
+
+create_artifact_parasol_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_masterwork = yes
+	create_artifact = {
+		name = artifact_parasol_name
+		description = artifact_parasol_description
+		type = miscellaneous
+		creator = scope:parasol_merchant
+		visuals = parasol
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = parasol_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = parasol
+			value = yes
+		}
+	}
+}
+
+create_artifact_water_filter_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_masterwork = yes
+	create_artifact = {
+		name = artifact_water_filter_name
+		description = artifact_water_filter_description
+		type = miscellaneous
+		creator = scope:artisan
+		visuals = water_filter
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = water_filter_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = water_filter
+			value = yes
+		}
+	}
+}
+
+
+
+create_artifact_carranca_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_masterwork = yes
+	create_artifact = {
+		name = artifact_carranca_name
+		description = artifact_carranca_description
+		type = miscellaneous
+		creator = scope:artisan
+		visuals = carranca
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = carranca_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = carranca
+			value = yes
+		}
+		set_carranca_modifier_effect = yes
+	}
+}
+
+#Charms of Power artifacts
+# Feed into it OWNER = root, RELIGION = root.faith.religion, CHARM_TYPE = a scoped value between 1 and 4
+create_artifact_charm_of_power_effect = {
+	$OWNER$ = {
+		save_scope_as = owner
+	}
+	set_artifact_rarity_common = yes
+
+	if = {
+		limit = {
+			$CHARM_TYPE$ = 1
+		}
+		create_artifact = {	
+			name = artifact_charm_of_healing_name
+			description = artifact_charm_of_healing_desc
+			type = miscellaneous
+			template = charm_of_power_template
+			visuals = charm_of_power
+			wealth = scope:wealth
+			quality = scope:quality
+			modifier = charm_of_power_healing_modifier
+			save_scope_as = newly_created_artifact
+		}
+	}
+	else_if = {
+		limit = {
+			$CHARM_TYPE$ = 2
+		}
+		create_artifact = {	
+			name = artifact_charm_of_protection_name
+			description = artifact_charm_of_protection_desc
+			type = miscellaneous
+			template = charm_of_power_template
+			visuals = charm_of_power
+			wealth = scope:wealth
+			quality = scope:quality
+			modifier = charm_of_power_protection_modifier
+			save_scope_as = newly_created_artifact
+		}
+	}
+	else_if = {
+		limit = {
+			$CHARM_TYPE$ = 3
+		}
+		create_artifact = {	
+			name = artifact_charm_of_aligning_name
+			description = artifact_charm_of_aligning_desc
+			type = miscellaneous
+			template = charm_of_power_template
+			visuals = charm_of_power
+			wealth = scope:wealth
+			quality = scope:quality
+			modifier = charm_of_power_aligning_modifier
+			save_scope_as = newly_created_artifact
+		}
+	}
+	else_if = {
+		limit = {
+			$CHARM_TYPE$ = 4
+		}
+		create_artifact = {	
+			name = artifact_charm_of_balancing_name
+			description = artifact_charm_of_balancing_desc
+			type = miscellaneous
+			template = charm_of_power_template
+			visuals = charm_of_power
+			wealth = scope:wealth
+			quality = scope:quality
+			modifier = charm_of_power_balancing_modifier
+			save_scope_as = newly_created_artifact
+		}
+	}
+	else = {
+		create_artifact = {	
+			name = artifact_unassuming_charm_name
+			description = artifact_unassuming_charm_desc
+			type = miscellaneous
+			template = charm_of_power_template
+			visuals = charm_of_power
+			wealth = scope:wealth
+			quality = scope:quality
+			modifier = charm_of_power_unassuming_modifier
+			save_scope_as = newly_created_artifact
+		}
+	}
+	
+	scope:newly_created_artifact = {
+		set_variable = {	#This is needed to determine what religion the charm will work for.
+			name = relic_religion
+			value = $RELIGION$
+		}
+		if = {
+			limit = {
+				scope:owner = {
+					religion = religion:concentric_religion
+				}
+			}
+			set_variable = bone_carving_charm
+		}
+		else = {
+			set_variable = pouch_charm
+		}
+	}
+}
+
+#Religious Artifacts - Use custom loc to affect description
+
+create_artifact_silk_regalia_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	$SMITH$ = { save_scope_as = goldsmith }
+	# Get artifact quality and wealth
+	get_artifact_quality_effect = yes
+	get_artifact_wealth_effect = yes
+
+
+	# Create the artifact
+	if = {
+		limit = {
+			owner = {
+				is_male = yes
+			}
+		}
+		create_artifact = {
+			name = artifact_regalia_name
+			description = artifact_regalia_description
+			visuals = regalia
+			type = regalia
+			template = adult_male_clothing_template
+			modifier = artifact_placeholder_modifier
+			wealth = scope:wealth
+			quality = scope:quality
+			save_scope_as = newly_created_artifact
+		}
+	}
+	else = {
+		create_artifact = {
+			name = artifact_regalia_name
+			description = artifact_regalia_description
+			creator = scope:goldsmith
+			visuals = regalia
+			type = regalia
+			template = adult_female_clothing_template
+			modifier = artifact_placeholder_modifier
+			wealth = scope:wealth
+			quality = scope:quality
+			save_scope_as = newly_created_artifact
+		}
+	}
+
+	hidden_effect_new_object = {
+		scope:newly_created_artifact = {
+			# Prestige modifier is scaled based on the Wealth of the artifact (opulence).
+			add_scaled_artifact_modifier_minor_prestige_effect = yes
+
+			# If we're using the cross-bearing orb (explicit religious symbol), trade some prestige for piety.
+			if = {
+				limit = {
+					has_artifact_feature = regalia_accessory_orb
+				}
+				add_artifact_modifier = artifact_monthly_prestige_penalty_modifier
+				if = {
+					limit = { # Give a tiny bit more piety for high rarity artifacts.
+						OR = {
+							rarity = famed
+							rarity = illustrious
+						}
+					}
+					add_artifact_modifier = artifact_monthly_piety_5_modifier
+				}
+				else = {
+					add_artifact_modifier = artifact_monthly_piety_2_modifier
+				}
+			}
+
+			# Add a Majesty-related modifier based on the Quality of the artifact.
+			if = {
+				limit = { # Add a second Majesty-related modifier for high rarity artifacts.
+					OR = {
+						rarity = famed
+						rarity = illustrious
+					}
+				}
+				add_2_scaled_artifact_modifier_majesty_effect = yes
+			}
+			else = {
+				add_scaled_artifact_modifier_majesty_effect = yes
+			}
+
+			add_scaled_artifact_modifier_attractiveness_effect = yes
+
+			set_variable = {
+				name = quality
+				value = scope:quality
+			}
+			set_variable = {
+				name = wealth
+				value = scope:wealth
+			}
+		}
+	}
+}
+
+create_artifact_francisco_morazan_bones_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_famed = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_francisco_morazan_bones_name
+			description = artifact_francisco_morazan_bones_description
+			type = pedestal
+			#template =
+			visuals = sacred_bones
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = francisco_morazan_bones_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = francisco_morazan_bones
+		save_scope_as = epic
+	}
+}
+
+create_artifact_che_guevara_hand_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_che_guevara_hand_name
+			description = artifact_che_guevara_hand_description
+			type = pedestal
+			#template =
+			visuals = sacred_bones
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = che_guevara_hand_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = che_guevara_hand
+		save_scope_as = epic
+	}
+}
+
+create_artifact_sitting_bull_rifle_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_famed = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_sitting_bull_rifle_name
+			description = artifact_sitting_bull_rifle_description
+			type = wall_small
+			visuals = winchester
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = sitting_bull_rifle_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = sitting_bull_rifle
+		save_scope_as = epic
+	}
+}
+
+create_artifact_elton_foreskin_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_elton_foreskin_name
+			description = artifact_elton_foreskin_description
+			type = pedestal
+			template = guruist_relic_template
+			visuals = reliquary
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = elton_foreskin_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = elton_foreskin
+		save_scope_as = epic
+	}
+}
+
+create_artifact_rimet_cup_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_famed = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_rimet_cup_name
+			description = artifact_rimet_cup_description
+			type = pedestal
+			visuals = rimet_cup
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = rimet_cup_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = rimet_cup
+		save_scope_as = epic
+	}
+}
+
+create_artifact_apollyon_crown_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_famed = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_apollyon_crown_name
+			description = artifact_apollyon_crown_description
+			type = helmet
+			visuals = skull_crown
+			wealth = 100
+			quality = 100
+			history = {
+				type = created_before_history
+			}
+			modifier = apollyon_crown_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = apollyon_crown
+		save_scope_as = epic
+	}
+}
+
+create_artifact_terrible_towel_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_masterwork = yes
+	create_artifact = {
+		name = artifact_terrible_towel_name
+		description = artifact_terrible_towel_description
+		type = wall_big
+		template = general_generic_template
+		visuals = banner
+		visuals_source = dynasty:dynn_terrible_towel
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+				type = created_before_history
+			}
+		modifier = terrible_towel_modifier
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = terrible_towel
+			value = yes
+		}
+	}
+}
+
+create_artifact_pallid_mask_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		name = artifact_pallid_mask_name
+		description = artifact_pallid_mask_description
+		type = helmet
+		template = general_unique_template
+		visuals = pallid_mask
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = pallid_mask_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = {
+			name = pallid_mask
+			value = yes
+		}
+		save_scope_as = epic
+		save_scope_value_as = {
+			name = pallid_mask
+			value = yes
+		}
+	}
+}
+
+create_artifact_religious_trinket_figurine_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	$CRAFTER$ = { save_scope_as = crafter }
+
+	hidden_effect_new_object = {
+		# Get artifact quality, wealth, and materials
+		get_artifact_quality_effect = yes
+		get_artifact_wealth_effect = yes
+		# Create the artifact
+		scope:owner = {
+			if = {
+				limit = {
+					exists = scope:inspiration_owner
+				}
+				create_artifact = {	
+					name = artifact_religious_trinket_figurine_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:painter
+					visuals = religious_trinket_figurine
+					type = miscellaneous
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+				}
+			}
+			else_if = {
+				limit = {
+					exists = scope:adventurer
+				}
+				create_artifact = {	
+					name = artifact_religious_trinket_figurine_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:adventurer
+					visuals = religious_trinket_figurine
+					type = miscellaneous
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+					history = {
+						location = scope:location
+						actor = scope:adventurer
+						recipient = root
+						type = discovered
+					}
+				}
+			}
+			else = {
+				create_artifact = {	
+					name = artifact_religious_trinket_figurine_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:painter
+					visuals = religious_trinket_figurine
+					type = miscellaneous
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+				}
+			}
+		}
+		scope:newly_created_artifact = {
+			set_artifact_description = artifact_religious_trinket_figurine_description
+			set_variable = religious_trinket_figurine
+			# Set piety
+			add_scaled_artifact_modifier_piety_effect = yes
+			add_scaled_artifact_modifier_devotion_effect = yes
+			remove_artifact_modifier = artifact_placeholder_modifier
+		}
+	}
+}
+
+create_artifact_religious_court_wall_small_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	$CRAFTER$ = { save_scope_as = crafter }
+
+	hidden_effect_new_object = {
+		# Get artifact quality, wealth, and materials
+		get_artifact_quality_effect = yes
+		get_artifact_wealth_effect = yes
+		# Create the artifact
+		scope:owner = {
+			if = {
+				limit = {
+					exists = scope:inspiration_owner
+					scope:inspiration_owner = {
+						NOT = {
+							faith.religion = religion:judaism_religion
+						}
+					}
+				}
+				create_artifact = {	
+					name = artifact_religious_court_wall_small_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:painter
+					visuals = icon_court_small
+					type = wall_small
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+				}
+			}
+			
+			else_if = {
+				limit = {
+					exists = scope:adventurer
+					scope:owner = {
+						NOT = {
+							faith.religion = religion:judaism_religion
+						}
+					}
+				}
+				create_artifact = {	
+					name = artifact_religious_court_wall_small_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:adventurer
+					visuals = icon_court_small
+					type = wall_small
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+					history = {
+						location = scope:location
+						actor = scope:adventurer
+						recipient = root
+						type = discovered
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					exists = scope:inspiration_owner
+					scope:inspiration_owner = {
+						faith.religion = religion:judaism_religion
+					}
+				}
+				create_artifact = {	
+					name = artifact_jewish_court_wall_small_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:painter
+					visuals = tapestry #Hoping this doesn't break things
+					type = wall_small
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+				}
+			}
+			else_if = {
+				limit = {
+					exists = scope:adventurer
+					scope:owner = {
+						faith.religion = religion:judaism_religion
+					}
+				}
+				create_artifact = {	
+					name = artifact_jewish_court_wall_small_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:adventurer
+					visuals = tapestry #Hoping this doesn't break things
+					type = wall_small
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+					history = {
+						location = scope:location
+						actor = scope:adventurer
+						recipient = root
+						type = discovered
+					}
+				}
+			}
+			else = {
+				create_artifact = {	
+					name = artifact_religious_court_wall_small_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:painter
+					visuals = icon_court_small
+					type = wall_small
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+				}
+			}
+		}
+		scope:newly_created_artifact = {
+			set_artifact_description = artifact_religious_court_wall_small_description
+			set_variable = religious_court_wall_small
+			# Set piety
+			add_scaled_artifact_modifier_piety_effect = yes
+			add_scaled_artifact_modifier_devotion_effect = yes
+			remove_artifact_modifier = artifact_placeholder_modifier
+		}
+	}
+}
+
+create_artifact_religious_court_wal_big_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	$CRAFTER$ = { save_scope_as = crafter }
+
+	hidden_effect_new_object = {
+		# Get artifact quality, wealth, and materials
+		get_artifact_quality_effect = yes
+		get_artifact_wealth_effect = yes
+		# Create the artifact
+		scope:owner = {
+			if = {
+				limit = {
+					exists = scope:inspiration_owner
+					scope:inspiration_owner = {
+						NOT = {
+							faith.religion = religion:judaism_religion
+						}
+					}
+				}
+				create_artifact = {	
+					name = artifact_religious_court_wal_big_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:painter
+					visuals = icon_court_large
+					type = wall_big
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+				}
+			}
+			else_if = {
+				limit = {
+					exists = scope:adventurer
+					scope:owner = {
+						NOT = {
+							faith.religion = religion:judaism_religion
+						}
+					}
+				}
+				create_artifact = {	
+					name = artifact_religious_court_wal_big_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:adventurer
+					visuals = icon_court_large
+					type = wall_big
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+					history = {
+						location = scope:location
+						actor = scope:adventurer
+						recipient = root
+						type = discovered
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					exists = scope:inspiration_owner
+					scope:inspiration_owner = {
+						faith.religion = religion:judaism_religion
+					}
+				}
+				create_artifact = {	
+					name = artifact_jewish_court_wal_big_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:painter
+					visuals = tapestry
+					type = wall_big
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+				}
+			}
+			else_if = {
+				limit = {
+					exists = scope:adventurer
+					scope:owner = {
+						faith.religion = religion:judaism_religion
+					}
+				}
+				create_artifact = {	
+					name = artifact_jewish_court_wal_big_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:adventurer
+					visuals = tapestry
+					type = wall_big
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+					history = {
+						location = scope:location
+						actor = scope:adventurer
+						recipient = root
+						type = discovered
+					}
+				}
+			}
+			else = {
+				create_artifact = {	
+					name = artifact_religious_court_wal_big_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:painter
+					visuals = icon_court_large
+					type = wall_big
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+				}
+			}
+		}
+		scope:newly_created_artifact = {
+			set_artifact_description = artifact_religious_court_wal_big_description
+			set_variable = religious_court_wal_big
+			# Set piety
+			add_scaled_artifact_modifier_piety_effect = yes
+			add_scaled_artifact_modifier_devotion_effect = yes
+			remove_artifact_modifier = artifact_placeholder_modifier
+		}
+	}
+}
+
+create_artifact_religious_court_sculpture_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	$CRAFTER$ = { save_scope_as = crafter }
+
+	hidden_effect_new_object = {
+		# Get artifact quality, wealth, and materials
+		get_artifact_quality_effect = yes
+		get_artifact_wealth_effect = yes
+		# Create the artifact
+		scope:owner = {
+			if = {
+				limit = {
+					exists = scope:inspiration_owner
+				}
+				create_artifact = {	
+					name = artifact_religious_court_sculpture_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:painter
+					visuals = statue_roman_woman
+					type = sculpture
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+				}
+			}
+			else_if = {
+				limit = {
+					exists = scope:adventurer
+				}
+				create_artifact = {	
+					name = artifact_religious_court_sculpture_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:adventurer
+					visuals = statue_roman_woman
+					type = sculpture
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+					history = {
+						location = scope:location
+						actor = scope:adventurer
+						recipient = root
+						type = discovered
+					}
+				}
+			}
+			else = {
+				create_artifact = {	
+					name = artifact_religious_court_sculpture_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:painter
+					visuals = statue_roman_woman
+					type = sculpture
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+				}
+			}
+		}
+		scope:newly_created_artifact = {
+			set_artifact_description = artifact_religious_court_sculpture_description
+			set_variable = religious_court_sculpture
+			# Set piety
+			add_scaled_artifact_modifier_piety_effect = yes
+			add_scaled_artifact_modifier_devotion_effect = yes
+			remove_artifact_modifier = artifact_placeholder_modifier
+		}
+	}
+}
+
+create_artifact_religious_court_pedestal_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	$CRAFTER$ = { save_scope_as = crafter }
+
+	hidden_effect_new_object = {
+		# Get artifact quality, wealth, and materials
+		get_artifact_quality_effect = yes
+		get_artifact_wealth_effect = yes
+		# Create the artifact
+		scope:owner = {
+			if = {
+				limit = {
+					exists = scope:inspiration_owner
+				}
+				create_artifact = {	
+					name = artifact_religious_court_pedestal_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:painter
+					visuals = head
+					type = pedestal
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+				}
+			}
+			else_if = {
+				limit = {
+					exists = scope:adventurer
+				}
+				create_artifact = {	
+					name = artifact_religious_court_pedestal_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:adventurer
+					visuals = head
+					type = pedestal
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+					history = {
+						location = scope:location
+						actor = scope:adventurer
+						recipient = root
+						type = discovered
+					}
+				}
+			}
+			else = {
+				create_artifact = {	
+					name = artifact_religious_court_pedestal_name
+					description = placeholder # Will be regenerated in the post-creation effects
+					creator = scope:painter
+					visuals = head
+					type = pedestal
+					modifier = artifact_placeholder_modifier
+					save_scope_as = newly_created_artifact
+					wealth = scope:wealth
+					quality = scope:quality
+				}
+			}
+		}
+		scope:newly_created_artifact = {
+			set_artifact_description = artifact_religious_court_pedestal_description
+			set_variable = religious_court_pedestal
+			# Set piety
+			add_scaled_artifact_modifier_piety_effect = yes
+			add_scaled_artifact_modifier_devotion_effect = yes
+			remove_artifact_modifier = artifact_placeholder_modifier
+		}
+	}
+}
+
+create_artifact_first_serpent_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_first_serpent_name
+			description = artifact_first_serpent_description
+			type = pedestal
+			template = vernacular_relic_template
+			visuals = fossil_snake
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = first_serpent_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = first_serpent
+		save_scope_as = epic
+	}
+}
+
+create_artifact_pedro_heart_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_pedro_heart_name
+			description = artifact_pedro_heart_description
+			type = pedestal
+			template = general_unique_template
+			visuals = pedro_heart
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = pedro_heart_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		set_variable = pedro_heart
+		save_scope_as = epic
+	}
+}
+
+create_artifact_peacemaker_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_peacemaker_name
+			description = artifact_peacemaker_description
+			type = pistol
+			template = general_unique_template
+			visuals = peacemaker
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			modifier = peacemaker_modifier
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = peacemaker
+		save_scope_as = epic
+	}
+}
+
+create_artifact_william_hippo_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	scope:owner = {
+		create_artifact = {
+			name = artifact_william_hippo_name
+			description = artifact_william_hippo_description
+			type = pedestal
+			template = general_unique_template
+			visuals = william_hippo
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created_before_history
+			}
+			decaying = no
+			modifier = artifact_placeholder_modifier
+			save_scope_as = newly_created_artifact 
+		}
+	}
+	scope:newly_created_artifact = {
+		set_variable = {
+			name = historical_unique_artifact
+			value = yes
+		}
+		remove_artifact_modifier = artifact_placeholder_modifier
+		add_scaled_artifact_modifier_rulership_effect = yes
+		add_scaled_artifact_modifier_majesty_effect = yes
+		set_variable = william_hippo
+		save_scope_as = epic
+	}
+}
+
+
+
+#Misc Effects
+
+#set_guru_statue_material = {
+#	random_list = {
+#		5 = {
+#			set_variable = {
+#				name = guru_statue_material
+#				value = flag:bronze
+#				days = 5
+#			}
+#		}
+#		5 = {
+#			set_variable = {
+#				name = guru_statue_material
+#				value = flag:gold
+#				days = 5
+#			}
+#		}
+#		5 = {
+#			set_variable = {
+#				name = guru_statue_material
+#				value = flag:jade
+#				days = 5
+#			}
+#		}
+#	}
+#}
+
+set_crown_appearance_variable = {
+	if = {
+		limit = {
+			scope:owner = {
+				OR = {
+					portrait_americanist_clothing_trigger = yes
+					portrait_imaginerian_clothing_trigger = yes
+				}
+			}
+		}
+		set_variable = {
+			name = americanist_royal_crown
+		}
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				religion = religion:industrialist_religion
+			}
+		}
+		if = {
+			limit = {
+				scope:owner = {
+					highest_held_title_tier <= tier_kingdom
+				}
+			}
+			set_variable = {
+				name = industrial_royal_crown
+			}
+		}
+		else = {
+			random_list = {
+				70 = {
+					set_variable = {
+						name = industrial_imperial_crown
+					}
+				}
+				20 = {
+					set_variable = {
+						name = industrial_imperial_copper_crown
+					}
+				}
+				10 = {
+					set_variable = {
+						name = industrial_imperial_aluminum_crown
+					}
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				religion = religion:occultist_religion
+			}
+		}
+		set_variable = {
+			name = occultist_crown
+		}
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				religion = religion:nautical_religion
+			}
+		}
+		set_variable = {
+			name = pirate_crown
+		}
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				portrait_canadian_clothing_trigger = yes
+			}
+		}
+		if = {
+			limit = {
+				scope:owner = {
+					culture = {
+						has_cultural_pillar = heritage_canayen
+					}
+				}
+			}
+			set_variable = {
+				name = canadian_quebecois_crown
+			}
+		}
+		else = {
+			set_variable = {
+				name = canadian_maple_crown
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				portrait_cangaco_clothing_trigger = yes
+			}
+		}
+		set_variable = {
+			name = cangaco_royal_crown
+		}
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				portrait_cowboy_clothing_trigger = yes
+			}
+		}
+		if = {
+			limit = {
+				scope:owner = {
+					highest_held_title_tier >= tier_empire
+				}
+			}
+			set_variable = {
+				name = cowboy_imperial_crown
+			}
+		}
+		else = {
+			set_variable = {
+				name = cowboy_royal_crown
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				portrait_andean_clothing_trigger = yes
+			}
+		}
+		if = {
+			limit = {
+				scope:owner = {
+					highest_held_title_tier >= tier_empire
+				}
+				NOT = {
+					any_artifact = {
+						has_variable = inca_imperial_crown
+					}
+				}
+			}
+			set_variable = {
+				name = inca_imperial_crown
+			}
+		}
+		else = {
+			random_list = {
+				50 = {
+					set_variable = {
+						name = inca_royal_1_crown
+					}
+				}
+				50 = {
+					set_variable = {
+						name = inca_royal_2_crown
+					}
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			scope:owner.culture = {
+				portrait_plains_clothing_contents_trigger = yes
+			}
+		}
+		if = {
+			limit = {
+				scope:owner = {
+					highest_held_title_tier >= tier_empire
+				}
+			}
+			set_variable = {
+				name = native_imperial_plains_crown
+			}
+		}
+		else = {
+			set_variable = {
+				name = native_royal_plains_crown
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				portrait_northwest_coast_clothing_trigger = yes
+			}
+		}
+		if = {
+			limit = {
+				scope:owner = {
+					highest_held_title_tier >= tier_empire
+				}
+			}
+			set_variable = {
+				name = native_imperial_pnw_crown
+			}
+		}
+		else = {
+			set_variable = {
+				name = native_royal_pnw_crown
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				portrait_woodlands_clothing_trigger = yes
+			}
+		}
+		if = {
+			limit = {
+				scope:owner = {
+					highest_held_title_tier >= tier_empire
+				}
+			}
+			set_variable = {
+				name = native_imperial_woodlands_crown
+			}
+		}
+		else = {
+			set_variable = {
+				name = native_royal_woodlands_crown
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				has_title = title:h_brazil
+			}
+			NOT = {
+				any_artifact = {
+					has_variable = brazil_imperial_crown
+				}
+			}
+		}
+		set_variable = {
+			name = brazil_imperial_crown
+		}
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				has_title = title:k_consumerist
+			}
+			NOT = {
+				any_artifact = {
+					has_variable = consumerist_crown
+				}
+			}
+		}
+		set_variable = {
+			name = consumerist_crown
+		}
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				has_title = title:e_hcc
+			}
+			NOT = {
+				any_artifact = {
+					has_variable = hcc_crown
+				}
+			}
+		}
+		set_variable = {
+			name = hcc_crown
+		}
+	}
+	else = {
+		set_variable = {
+			name = basic_crown
+		}
+	}
+}
+
+set_statue_guru_name = {
+	random_list = {
+		#Justice
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_elton_the_lawgiver
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_king
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_lincoln
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_moses
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_kal_el
+				days = 5
+			}
+		}
+		#Mindfulness
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_gautama
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_rumi
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_laozi
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_le_guin
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_yogananda
+				days = 5
+			}
+		}
+		#Diligence
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_confucius
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_aurelius
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_muhammad
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_walt
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_schwarzenegger
+				days = 5
+			}
+		}
+		#Wisdom
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_jobs
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_lee
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_blavatsky
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_suntzu
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_muir
+				days = 5
+			}
+		}
+		#Compassion
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_jesus
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_krishna
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_nanak
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_gandhi
+				days = 5
+			}
+		}
+		10 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_mahavira
+				days = 5
+			}
+		}
+		#Minor Gurus
+		1 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_darwin
+				days = 5
+			}
+		}
+		1 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_sagan
+				days = 5
+			}
+		}
+		1 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_armstrong
+				days = 5
+			}
+		}
+		1 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_duke_surf
+				days = 5
+			}
+		}
+		1 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_lucas
+				days = 5
+			}
+		}
+		1 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_machiavelli
+				days = 5
+			}
+		}
+		1 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_rand
+				days = 5
+			}
+		}
+		1 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_mulan
+				days = 5
+			}
+		}
+		1 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_wild_stallion_gurus
+				days = 5
+			}
+		}
+		1 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_eternal_living_guru
+				days = 5
+			}
+		}
+		#Historical Figures of California
+		3 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_califa
+				days = 5
+			}
+		}
+		3 = {
+			set_variable = {
+				name = statue_guru_name
+				value = flag:guru_emperor_norton
+				days = 5
+			}
+		}
+	}
+}
+
+#These may need to be tweaked in the future but will do for now
+add_guru_statue_modifier_effect = {
+	if = {
+		limit = {
+			scope:owner = {
+				artifact_guru_statue_diligence_trigger = yes
+			}
+		}
+		add_scaled_artifact_modifier_devotion_effect = yes
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				artifact_guru_statue_wisdom_trigger = yes
+			}
+		}
+		add_scaled_artifact_modifier_scholarship_effect = yes
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				artifact_guru_statue_compassion_trigger = yes
+			}
+		}
+		add_scaled_artifact_modifier_attractiveness_effect = yes
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				OR = {
+					artifact_guru_statue_mindfulness_trigger = yes
+					artifact_guru_statue_historical_trigger = yes
+				}
+			}
+		}
+		add_scaled_artifact_modifier_rulership_effect = yes
+	}
+	else_if = {
+		limit = {
+			scope:owner = {
+				artifact_guru_statue_justice_trigger = yes
+			}
+		}
+		add_scaled_artifact_modifier_majesty_effect = yes
+	}
+	else = {
+		add_scaled_artifact_modifier_devotion_effect = yes
+	}
+}
+
+set_carranca_modifier_effect = {
+	random_list = {
+		25 = {
+			add_scaled_artifact_modifier_combat_effect = yes
+		}
+		25 = {
+			add_scaled_artifact_modifier_piety_effect = yes
+		}
+		25 = {
+			add_scaled_artifact_modifier_rulership_effect = yes
+		}
+		25 = {
+			add_scaled_artifact_modifier_majesty_effect = yes
+		}
+	}
+}
+
+choose_market_trinket_effect = {
+	random_list = {
+		#Old Coin
+			50 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = old_coin
+						}
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_old_coin_effect = {
+						OWNER = this
+					}
+					hidden_effect_new_object = {
+						scope:newly_created_artifact = {
+							flag_as_trash_artifact = yes
+							save_scope_as = trinket_souvenir
+						}
+					}
+				}
+			}
+		#Tupperware
+			50 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = tupperware
+						}
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_tupperware_effect = {
+						OWNER = this
+					}
+					hidden_effect_new_object = {
+						scope:newly_created_artifact = {
+							flag_as_trash_artifact = yes
+							save_scope_as = trinket_souvenir
+						}
+					}
+				}
+			}
+		#Legally Distinct Plastic Blocks
+			50 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = plastic_block
+						}
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_plastic_block_effect = {
+						OWNER = this
+					}
+					hidden_effect_new_object = {
+						scope:newly_created_artifact = {
+							flag_as_trash_artifact = yes
+							save_scope_as = trinket_souvenir
+						}
+					}
+				}
+			}
+		#Rubik's Cube
+			50 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = rubiks_cube
+						}
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_rubiks_cube_effect = {
+						OWNER = this
+					}
+					hidden_effect_new_object = {
+						scope:newly_created_artifact = {
+							flag_as_trash_artifact = yes
+							save_scope_as = trinket_souvenir
+						}
+					}
+				}
+			}
+		#Vinyl Record
+			50 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = vinyl
+						}
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_vinyl_effect = {
+						OWNER = this
+					}
+					hidden_effect_new_object = {
+						scope:newly_created_artifact = {
+							flag_as_trash_artifact = yes
+							save_scope_as = trinket_souvenir
+						}
+					}
+				}
+			}
+		#Guitar Pick
+			50 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = guitar_pick
+						}
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_guitar_pick_effect = {
+						OWNER = this
+					}
+					hidden_effect_new_object = {
+						scope:newly_created_artifact = {
+							flag_as_trash_artifact = yes
+							save_scope_as = trinket_souvenir
+						}
+					}
+				}
+			}
+		#Masterwork Trinkets
+		#Playboy
+			25 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = playboy
+						}
+					}
+				}
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						is_adult = no
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_playboy_effect = {
+						OWNER = this
+					}
+				}
+			}
+		#Bonsai Redwood
+			25 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = bonsai_redwood
+						}
+					}
+				}
+				modifier = {
+					add = 5
+					scope:purchaser.location = {
+						geographical_region = world_us_western
+					}
+				}
+				modifier = {
+					add = 5
+					scope:purchaser.location = {
+						OR = {
+							geographical_region = custom_california
+							geographical_region = ghw_region_whilamut
+							geographical_region = ghw_region_tahoma
+						}
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_bonsai_redwood_effect = {
+						OWNER = this
+					}
+				}
+			}
+		#Bonsai Saguaro
+			25 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = bonsai_saguaro
+						}
+					}
+				}
+				modifier = {
+					add = 5
+					scope:purchaser.location = {
+						geographical_region = world_us_western
+					}
+				}
+				modifier = {
+					add = 5
+					scope:purchaser.location = {
+						OR = {
+							geographical_region = custom_california
+							geographical_region = world_us_southwest
+						}
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_bonsai_saguaro_effect = {
+						OWNER = this
+					}
+				}
+			}
+		#Brazil Water Filter
+			25 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = water_filter
+						}
+					}
+				}
+				modifier = {
+					factor = 0
+					scope:purchaser.location = {
+						NOT = {
+							geographical_region = world_south_america_brasil_coast
+						}
+					}
+				}
+				modifier = {
+					add = 10
+					scope:purchaser.location = {
+						geographical_region = world_south_america_brasil_coast
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_water_filter_effect = {
+						OWNER = this
+					}
+				}
+			}
+		#Carranca
+			25 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = carranca
+						}
+					}
+				}
+				modifier = {
+					factor = 0
+					scope:purchaser.location = {
+						NOT = {
+							geographical_region = world_south_america_brasil_coast
+						}
+					}
+				}
+				modifier = {
+					add = 10
+					scope:purchaser.location = {
+						geographical_region = world_brazil_nordeste
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_carranca_effect = {
+						OWNER = this
+					}
+				}
+			}
+		#Declaration of Independence
+			30 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = declaration_independence_copy
+						}
+					}
+				}
+				modifier = {
+					factor = 0
+					scope:purchaser.location = {
+						NOT = {
+							geographical_region = world_us_eastern
+						}
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_declaration_independence_copy_effect = {
+						OWNER = this
+					}
+				}
+			}
+		#Simon Bolivar Sword
+			30 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = bolivar_sword
+						}
+					}
+				}
+				modifier = {
+					factor = 0
+					scope:purchaser.location = {
+						NOR = {
+							geographical_region = world_spanish_main
+							geographical_region = world_south_america_andes
+						}
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_bolivar_sword_effect = {
+						OWNER = this
+					}
+				}
+			}
+		#Esapdim de Caxias (the mini daggers)
+			20 = {
+				modifier = {
+					factor = 0
+					scope:purchaser = {
+						any_character_artifact = {
+							has_variable = caxias_sword_mini
+						}
+					}
+				}
+				modifier = {
+					factor = 0
+					scope:purchaser.location = {
+						NOR = {
+							geographical_region = world_brazil_region
+						}
+					}
+				}
+				hidden_effect = {
+					save_scope_as = owner
+					create_artifact_caxias_sword_mini_effect = {
+						OWNER = this
+					}
+				}
+			}
+	}
+}
+
+update_artifact_name_effect = {
+	if = {
+		limit = {
+			has_variable = stanley_cup
+		}
+		reforge_artifact = {
+			name = artifact_stanley_cup_name
+			type = pedestal
+			description = artifact_stanley_cup_description
+		}
+	}
+	if = {
+		limit = {
+			has_variable = sarcophagus
+		}
+		reforge_artifact = {
+			name = artifact_sarcophagus_name
+			type = sculpture
+			description = artifact_sarcophagus_description
+		}
+	}
+}

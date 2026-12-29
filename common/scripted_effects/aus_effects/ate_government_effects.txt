@@ -1,0 +1,130 @@
+﻿remove_crown_authority_effect = {
+	if = { limit = { has_realm_law = crown_authority_0 } remove_realm_law = crown_authority_0 }
+	if = { limit = { has_realm_law = crown_authority_1 } remove_realm_law = crown_authority_1 }
+	if = { limit = { has_realm_law = crown_authority_2 } remove_realm_law = crown_authority_2 }
+	if = { limit = { has_realm_law = crown_authority_3 } remove_realm_law = crown_authority_3 }
+}
+
+remove_tribal_authority_effect = {
+	if = { limit = { has_realm_law = tribal_authority_0 } remove_realm_law = tribal_authority_0 }
+	if = { limit = { has_realm_law = tribal_authority_1 } remove_realm_law = tribal_authority_1 }
+	if = { limit = { has_realm_law = tribal_authority_2 } remove_realm_law = tribal_authority_2 }
+	if = { limit = { has_realm_law = tribal_authority_3 } remove_realm_law = tribal_authority_3 }
+}
+
+remove_nomadic_authority_effect = {
+	if = { limit = { has_realm_law = nomadic_authority_1 } remove_realm_law = nomadic_authority_1 }
+	if = { limit = { has_realm_law = nomadic_authority_2 } remove_realm_law = nomadic_authority_2 }
+	if = { limit = { has_realm_law = nomadic_authority_3 } remove_realm_law = nomadic_authority_3 }
+}
+
+remove_metropolitan_authority_effect = {
+	if = { limit = { has_realm_law = metropolitan_authority_0 } remove_realm_law = metropolitan_authority_0 }
+	if = { limit = { has_realm_law = metropolitan_authority_1 } remove_realm_law = metropolitan_authority_1 }
+	if = { limit = { has_realm_law = metropolitan_authority_2 } remove_realm_law = metropolitan_authority_2 }
+	if = { limit = { has_realm_law = metropolitan_authority_3 } remove_realm_law = metropolitan_authority_3 }
+}
+
+remove_executive_authority_effect = {
+	if = { limit = { has_realm_law = executive_authority_0 } remove_realm_law = executive_authority_0 }
+	if = { limit = { has_realm_law = executive_authority_1 } remove_realm_law = executive_authority_1 }
+	if = { limit = { has_realm_law = executive_authority_2 } remove_realm_law = executive_authority_2 }
+	if = { limit = { has_realm_law = executive_authority_3 } remove_realm_law = executive_authority_3 }
+	if = { limit = { has_realm_law = executive_authority_4 } remove_realm_law = executive_authority_4 }
+}
+
+increase_nomadic_authority_effect = {
+	if = {
+		limit = { has_realm_law_flag = uses_nomadic_authority }
+		#Laws
+		if = {
+			limit = { has_realm_law = nomadic_authority_1 }
+			add_realm_law = nomadic_authority_2
+		}
+		else_if = {
+			limit = { has_realm_law = nomadic_authority_2 }
+			add_realm_law = nomadic_authority_3
+		}
+		else_if = {
+			limit = { has_realm_law = nomadic_authority_3 }
+			add_realm_law = nomadic_authority_4
+		}
+	}
+}
+
+increase_executive_authority_effect = {
+	if = {
+		limit = { has_realm_law_flag = uses_executive_authority }
+		#Laws
+		if = {
+			limit = { has_realm_law = executive_authority_0 }
+			add_realm_law = executive_authority_1
+		}
+		else_if = {
+			limit = { has_realm_law = executive_authority_1 }
+			add_realm_law = executive_authority_2
+		}
+		else_if = {
+			limit = { has_realm_law = executive_authority_2 }
+			add_realm_law = executive_authority_3
+		}
+	}
+}
+
+change_to_character_government = {
+	if = {
+		limit = {
+			$CHARACTER$ = {
+				government_has_flag = government_is_clan
+			}
+		}
+		change_government = clan_government
+	}
+	else_if = {
+		limit = {
+			$CHARACTER$ = {
+				government_has_flag = government_is_feudal
+			}
+		}
+		change_government = feudal_government
+	}
+	else_if = {
+		limit = {
+			has_dlc_feature = khans_of_the_steppe
+			$CHARACTER$ = {
+				government_has_flag = government_is_nomadic
+			}
+		}
+		change_government = nomad_government
+	}
+	else_if = {
+		limit = {
+			$CHARACTER$ = {
+				government_has_flag = government_is_tribal
+			}
+		}
+		change_government = tribal_government
+	}
+	
+	#admins
+	else_if = {
+		limit = {
+			$CHARACTER$ = {
+				government_has_flag = government_is_high_republic
+			}
+		}
+		change_to_high_republic_effect = yes
+	}
+	else_if = {
+		limit = {
+			$CHARACTER$ = {
+				government_has_flag = government_is_administrative
+			}
+		}
+		change_government = administrative_government
+	}
+	
+	#debug_log = "[change_to_character_government] changed government!"
+	debug_log = "Character changed government!"
+	debug_log_scopes = yes
+}

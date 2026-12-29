@@ -1,0 +1,64 @@
+﻿Listed below are the religions and faiths that use specific types of holy site buildings
+
+	Additionally: What temple type is activated through which syncretism
+	Also: Inter-Faith Services can use any holy site building and should not choose to demolish holy buildings
+
+Cathedral
+	christianity_religion
+	tenet_christian_syncretism
+
+Mosque
+	islam_religion
+	tenet_islamic_syncretism
+
+Synagogue
+	judaism_religion
+	tenet_jewish_syncretism
+
+Temple_Civic
+	commonwealth_religion
+	legislative_religion
+	memorial_religion
+	theomachy_religion
+	unionist_religion
+
+	tenet_commonwealth_syncretism
+	tenet_memorial_syncretism
+	tenet_unionist_syncretism
+	tenet_legislative_syncretism
+
+Temple_Fire
+	automotive_religion
+	excavator_religion
+	zoroastrianism_religion
+
+	tenet_automotive_syncretism
+	tenet_excavator_syncretism
+
+Temple_Harmonic
+	buddhism_religion
+	taoism_religion
+	hinduism_religion
+	jainism_religion
+	nanakpanthi_religion
+
+	tenet_eastern_syncretism
+
+Temple_Pagan
+	bushranger_religion
+	diemonian_religion
+	dreamtime_religion
+	environmentalist_religion
+	neopagan_religion
+	stockmen_religion
+
+	tenet_bushranger_syncretism
+	tenet_environmentalist_syncretism
+	tenet_dreamtime_syncretism
+	tenet_stockmen_syncretism
+	tenet_unreformed_syncretism #No one uses this currently, just in case for now
+
+Temple_Other
+	#Set apart as their main temples don't fit their broader grouping
+	dualism_religion
+	universal_religion

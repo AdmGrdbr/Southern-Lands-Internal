@@ -34,7 +34,7 @@ can_export_commodity_generic = {
 		produces_commodity_generic = { COMMODITY = $COMMODITY$ }
 		AND = {
 			imports_commodity_generic = { COMMODITY = $COMMODITY$ }
-			government_has_mechanic = administrative
+			government_allows = administrative
 			#highest_held_title_tier >= tier_duchy
 			
 			#let's see what happens if hops are limited to 5

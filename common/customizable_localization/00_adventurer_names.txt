@@ -4857,7 +4857,7 @@ GetAdventureNameBand = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 				}
@@ -4877,13 +4877,13 @@ GetAdventureNameBand = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 				}
 			}
 		}
-		localization_key = erudites
+		localization_key = scholars
 	}
 	text = {
 		setup_scope = {
@@ -4963,7 +4963,7 @@ GetAdventureNameBand = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 				}
@@ -4983,7 +4983,7 @@ GetAdventureNameBand = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 					faith = faith:catholic
@@ -5354,7 +5354,7 @@ GetAdventureNameBand = {
 	#				}
 	#				OR = {
 	#					has_trait = lifestyle_mystic
-	#					has_trait = erudite
+	#					has_trait = scholar
 	#					has_education_learning_trigger = yes
 	#				}
 	#				prowess >= high_skill_rating
@@ -5382,7 +5382,7 @@ GetAdventureNameBand = {
 	#				}
 	#				OR = {
 	#					has_trait = lifestyle_mystic
-	#					has_trait = erudite
+	#					has_trait = scholar
 	#					has_education_learning_trigger = yes
 	#				}
 	#			}
@@ -5428,7 +5428,7 @@ GetAdventureNameBand = {
 	#				}
 	#				OR = {
 	#					has_trait = lifestyle_mystic
-	#					has_trait = erudite
+	#					has_trait = scholar
 	#					has_education_learning_trigger = yes
 	#				}
 	#			}
@@ -5785,7 +5785,7 @@ GetAdventureNameSuffix = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 					faith.religion = religion:christianity_religion
@@ -5806,7 +5806,7 @@ GetAdventureNameSuffix = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 					faith.religion = religion:christianity_religion
@@ -5827,7 +5827,7 @@ GetAdventureNameSuffix = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 					faith.religion = religion:christianity_religion
@@ -5848,7 +5848,7 @@ GetAdventureNameSuffix = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 					faith.religion = religion:christianity_religion
@@ -5869,7 +5869,7 @@ GetAdventureNameSuffix = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 					faith.religion = religion:christianity_religion
@@ -6533,7 +6533,7 @@ GetAdventureNameSuffix = {
 				scope:new_landless_adventurer = {
 					OR = {
 						has_education_learning_trigger = yes
-						has_trait = erudite
+						has_trait = scholar
 					}
 					#location = {
 					#	NOR = {
@@ -7234,7 +7234,7 @@ GetAdventureNameSuffix = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_education_learning_trigger = yes
-						has_trait = erudite
+						has_trait = scholar
 					}
 					#location = {
 					#	NOR = {
@@ -7890,7 +7890,7 @@ GetAdventureNameSuffix = {
 					faith.religion = religion:christianity_religion
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 				}
@@ -7911,7 +7911,7 @@ GetAdventureNameSuffix = {
 					faith.religion = religion:christianity_religion
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 				}
@@ -7932,7 +7932,7 @@ GetAdventureNameSuffix = {
 					faith.religion = religion:christianity_religion
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 				}
@@ -8484,7 +8484,7 @@ GetAdventureNameSuffix = {
 					}
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 				}
@@ -8573,7 +8573,7 @@ GetAdventureNameSuffix = {
 					faith.religion = religion:christianity_religion
 					OR = {
 						has_trait = devoted
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 				}
@@ -9084,7 +9084,7 @@ GetAdventureNameSuffix = {
 					}
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 				}
@@ -11563,7 +11563,7 @@ GetAdventureNameSwordBand = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 				}
@@ -11583,13 +11583,13 @@ GetAdventureNameSwordBand = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 				}
 			}
 		}
-		localization_key = erudites
+		localization_key = scholars
 	}
 	text = {
 		setup_scope = {
@@ -11938,7 +11938,7 @@ GetAdventureNameSwordBand = {
 	#				}
 	#				OR = {
 	#					has_trait = lifestyle_mystic
-	#					has_trait = erudite
+	#					has_trait = scholar
 	#					has_education_learning_trigger = yes
 	#				}
 	#				prowess >= high_skill_rating
@@ -11966,7 +11966,7 @@ GetAdventureNameSwordBand = {
 	#				}
 	#				OR = {
 	#					has_trait = lifestyle_mystic
-	#					has_trait = erudite
+	#					has_trait = scholar
 	#					has_education_learning_trigger = yes
 	#				}
 	#			}
@@ -12012,7 +12012,7 @@ GetAdventureNameSwordBand = {
 	#				}
 	#				OR = {
 	#					has_trait = lifestyle_mystic
-	#					has_trait = erudite
+	#					has_trait = scholar
 	#					has_education_learning_trigger = yes
 	#				}
 	#			}
@@ -12637,7 +12637,7 @@ GetAdventureNameReverentBand = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 				}
@@ -12657,13 +12657,13 @@ GetAdventureNameReverentBand = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 				}
 			}
 		}
-		localization_key = erudites
+		localization_key = scholars
 	}
 	text = {
 		setup_scope = {
@@ -12764,7 +12764,7 @@ GetAdventureNameReverentBand = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 					ai_zeal >= low_positive_ai_value
@@ -12785,7 +12785,7 @@ GetAdventureNameReverentBand = {
 				scope:new_landless_adventurer ?= {
 					OR = {
 						has_trait = lifestyle_mystic
-						has_trait = erudite
+						has_trait = scholar
 						has_education_learning_trigger = yes
 					}
 					faith = faith:catholic
@@ -13119,7 +13119,7 @@ GetAdventureNameReverentBand = {
 	#				}
 	#				OR = {
 	#					has_trait = lifestyle_mystic
-	#					has_trait = erudite
+	#					has_trait = scholar
 	#					has_education_learning_trigger = yes
 	#				}
 	#				prowess >= high_skill_rating
@@ -13147,7 +13147,7 @@ GetAdventureNameReverentBand = {
 	#				}
 	#				OR = {
 	#					has_trait = lifestyle_mystic
-	#					has_trait = erudite
+	#					has_trait = scholar
 	#					has_education_learning_trigger = yes
 	#				}
 	#			}
@@ -13193,7 +13193,7 @@ GetAdventureNameReverentBand = {
 	#				}
 	#				OR = {
 	#					has_trait = lifestyle_mystic
-	#					has_trait = erudite
+	#					has_trait = scholar
 	#					has_education_learning_trigger = yes
 	#				}
 	#			}

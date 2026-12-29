@@ -661,7 +661,7 @@ break_with_old_ways_become_chosen_people = {
 # 	hidden_effect = { legend_seed_great_deed_dynasty_effect = yes }
 # 	every_vassal = {
 # 		custom = custom.every_admin_vassal
-# 		limit = { government_has_mechanic = administrative }
+# 		limit = { government_allows = administrative }
 # 		add_opinion = {
 # 			target = scope:root_scope
 # 			modifier = admiration_opinion

@@ -5,7 +5,7 @@
 	if = {
 		limit = {
 			root = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 				highest_held_title_tier >= tier_duchy
 			}
 		}

@@ -1,0 +1,1458 @@
+﻿language_chinese = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_chinese
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_chinese }
+			multiply = 10
+		}
+	}
+	
+	color = han
+}
+
+language_korean = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_korean
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_korean }
+			multiply = 10
+		}
+	}
+	
+	color = goryeo
+}
+
+language_japonic = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_japonic
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_japonic }
+			multiply = 10
+		}
+	}
+	color = japanese
+}
+
+## Arnhemland / Macro-Gunwinguan LF 
+	language_alawa = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_alawa
+			}
+		}
+		parameters = {
+			language_group_roper_river = yes
+			language_family_arnhemland = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_alawa }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_anindilyakwa = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_anindilyakwa
+			}
+		}
+		parameters = {
+			language_family_arnhemland = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_anindilyakwa }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_gunwinyguan = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_gunwinyguan
+			}
+		}
+		parameters = {
+			language_family_arnhemland = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_gunwinyguan }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_garrwa = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_garrwa
+			}
+		}
+		parameters = {
+			language_family_arnhemland = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_garrwa }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_tangkic = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_tangkic
+			}
+		}
+		parameters = {
+			language_family_arnhemland = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_tangkic }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_iwaidjan = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_iwaidjan
+			}
+		}
+		parameters = {
+			language_family_arnhemland = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_iwaidjan }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+## Primary LF
+	language_nyulnyulan = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_nyulnyulan 
+			}
+		}
+		parameters = {
+			language_family_primary = yes		
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_nyulnyulan  }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+
+	language_tunuvivi = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_tunuvivi
+			}
+		}
+		parameters = {
+			language_family_primary = yes		
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_tunuvivi }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+	language_larrakia = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_larrakia
+			}
+		}
+		parameters = {
+			language_family_primary = yes		
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_larrakia }
+				multiply = 10
+			}
+		}
+	}
+
+	language_wunambal = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_wunambal
+			}
+		}
+		parameters = {
+			language_family_primary = yes		
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_wunambal }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_miriwoong = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_thura_yura
+			}
+		}
+		parameters = {
+			language_family_primary = yes		
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_miriwoong }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_palawa_kani = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_palawa_kani
+			}
+		}
+		parameters = {
+			language_family_primary = yes		
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_palawa_kani }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_ngarinyeric = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_ngarinyeric
+			}
+		}
+		parameters = {
+			language_family_primary = yes		
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_ngarinyeric }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	## Daly River LG
+	language_wagiman = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_wagiman
+			}
+		}
+		parameters = {
+			language_group_daly_river = yes	
+			language_family_primary = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_wagiman }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_murrinh_patha = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_murrinh_patha
+			}
+		}
+		parameters = {
+			language_group_daly_river = yes	
+			language_family_primary = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_murrinh_patha }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	## Roper River LG
+	language_mirndi = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_mirndi
+			}
+		}
+		parameters = {
+			language_group_roper_river = yes	
+			language_family_primary = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_mirndi }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+
+
+
+## Pama-Nyungan LF
+
+	## Desert Nyungic LG
+
+	language_wati = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_wati
+			}
+		}
+		parameters = {
+			language_group_desert_nyungic = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_wati }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_ngumbin = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_ngumbin
+			}
+		}
+		parameters = {
+			language_group_desert_nyungic = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_ngumbin }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_marrngu = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_marrngu
+			}
+		}
+		parameters = {
+			language_group_desert_nyungic = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_marrngu }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	## Nyungic LG
+
+	language_ngayarta = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_ngayarta
+			}
+		}
+		parameters = {
+			language_group_nyungic = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_ngayarta }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_nyungar = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_nyungar 
+			}
+		}
+		parameters = {
+			language_group_nyungic = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_nyungar  }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_kartu = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_kartu
+			}
+		}
+		parameters = {
+			language_group_nyungic = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_kartu }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	## Arandic-Yura LG
+
+	language_arranda = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_arranda 
+			}
+		}
+		parameters = {
+			language_group_arandic_yura = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_arranda }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_thura_yura = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_thura_yura
+			}
+		}
+		parameters = {
+			language_group_arandic_yura = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_thura_yura }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+	## aus TODO unused?
+	language_adnyamathanha = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_adnyamathanha
+			}
+		}
+		parameters = {
+			language_group_arandic_yura = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_adnyamathanha }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	## Southeastern LG
+
+	language_wiradhuric = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_wiradhuric
+			}
+		}
+		parameters = {
+			language_group_southeastern = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_wiradhuric }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_gamilaraay = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_gamilaraay
+			}
+		}
+		parameters = {
+			language_group_southeastern = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_gamilaraay }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_muruwari = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_muruwari
+			}
+		}
+		parameters = {
+			language_group_southeastern = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_muruwari }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_gunaikurnai = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_gunaikurnai
+			}
+		}
+		parameters = {
+			language_group_southeastern = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_gunaikurnai }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_yuin_kuric = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_yuin_kuric
+			}
+		}
+		parameters = {
+			language_group_southeastern = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_yuin_kuric }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+
+	## Pama-Maric LG
+
+	## aus TODO unused?
+	language_wik = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_wik
+			}
+		}
+		parameters = {
+			language_group_pama_maric = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_wik }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_paman = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_paman
+			}
+		}
+		parameters = {
+			language_group_pama_maric = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_paman }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+
+
+	## Pama-Nyungan Isolate
+
+	language_yolngu_matha = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_yolngu_matha
+			}
+		}
+		parameters = {
+			language_group_roper_river = yes
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_yolngu_matha }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_kulinic = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_kulinic
+			}
+		}
+		parameters = {
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_kulinic }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_paakantyi = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_paakantyi
+			}
+		}
+		parameters = {
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_paakantyi }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+	language_bandjalangic = {
+		type = language
+		is_shown = {
+			language_is_shown_trigger = {
+				LANGUAGE = language_bandjalangic
+			}
+		}
+		parameters = {
+			language_family_pama_nyungan = yes
+		}
+		ai_will_do = {
+			value = 10
+			if = {
+				limit = { has_cultural_pillar = language_bandjalangic }
+				multiply = 10
+			}
+		}
+		
+		color = yellow_light
+	}
+
+
+
+
+	## AENGLISH LF
+## Strayan LG
+language_stuart = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_stuart
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_strayan = yes
+	}
+
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_stuart }
+			multiply = 10
+		}
+	}
+	
+	color = green_light
+}
+
+language_rivertalk = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_rivertalk
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_strayan = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_rivertalk }
+			multiply = 10
+		}
+	}
+	
+	color = green_light
+}
+
+language_yarn = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_yarn
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_strayan = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_yarn }
+			multiply = 10
+		}
+	}
+	
+	color = green_light
+}
+
+language_strine = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_strine
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_strayan = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_strine }
+			multiply = 10
+		}
+	}
+	
+	color = green_light
+}
+
+language_brigalow = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_brigalow
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_strayan = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_brigalow }
+			multiply = 10
+		}
+	}
+	
+	color = green_light
+}
+
+language_sandmouth = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_sandmouth 
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_strayan = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_sandmouth }
+			multiply = 10
+		}
+	}
+	
+	color = green_light
+}
+
+language_yabber = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_yabber
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_strayan = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_yabber }
+			multiply = 10
+		}
+	}
+	
+	color = green_light
+}
+
+language_wegian = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_wegian
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_strayan = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_wegian }
+			multiply = 10
+		}
+	}
+	
+	color = green_light
+}
+
+language_divide = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_divide
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_strayan = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_divide }
+			multiply = 10
+		}
+	}
+	
+	color = green_light
+}
+
+
+## Aussie LG
+
+language_brisbanite = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_brisbanite
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_aussie = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_brisbanite }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+language_harbourspeak = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_harbourspeak
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_aussie = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_harbourspeak }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+language_actarian = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_actarian
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_aussie = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_actarian }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+language_melburnian = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_melburnian
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_aussie = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_melburnian }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+language_coaster = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_coaster
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_aussie = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_coaster }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+language_vicbash = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_vicbash
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_aussie = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_vicbash }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+language_gipp = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_gipp
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_aussie = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_gipp }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+language_swanspeak = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_swanspeak
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_aussie = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_swanspeak }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+language_goldfielder = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_goldfielder
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_aussie = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_goldfielder }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+language_groady = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_groady
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_aussie = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_groady }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+## Pommie
+language_adelian = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_adelian
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_pommie = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_adelian }
+			multiply = 10
+		}
+	}
+	
+	color = english
+}
+
+
+## Kriol LG
+language_kriol = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_kriol
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_anglo_kreol = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_kriol }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+language_daly_kriol = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_daly_kriol
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_anglo_kreol = yes
+		language_group_daly_river = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_daly_kriol }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+language_roper_kriol = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_roper_kriol
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_anglo_kreol = yes
+		language_group_roper_river = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_roper_kriol }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+language_yumplatok = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_yumplatok
+		}
+	}
+	parameters = {
+		language_family_aenglish = yes
+		language_group_anglo_kreol = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_yumplatok }
+			multiply = 10
+		}
+	}
+	
+	color = blue_light
+}
+
+
+
+
+
+language_cornish = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_cornish
+		}
+	}
+	parameters = {
+		language_family_europic = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_cornish }
+			multiply = 10
+		}
+	}
+	
+	color = gaelic
+}
+
+## Europic LF
+language_deutsch = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_deutsch
+		}
+	}
+	parameters = {
+		language_family_europic = yes
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_deutsch }
+			multiply = 10
+		}
+	}
+	
+	color = langobard
+}
+
+Ellinika = {
+    type = language
+    is_shown = {
+        language_is_shown_trigger = {
+            LANGUAGE = Ellinika
+        }
+    }
+    ai_will_do = {
+        value = 10
+        if = {
+            limit = { has_cultural_pillar = Ellinika }
+            multiply = 10
+        }
+    }
+    color = { 0.1 0.1 0.8}
+}

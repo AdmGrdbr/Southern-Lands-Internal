@@ -1,0 +1,36 @@
+﻿
+
+flying_doctor_character_template = {
+	age = { 21 50 }
+	faith = faith:flying_doctors
+	culture = root.culture
+	gender_female_chance = 50
+
+	# Traits
+	random_traits_list = {
+		count = 1
+		education_learning_1 = {}
+		education_learning_2 = {}
+		education_learning_3 = {}
+		education_learning_4 = {}
+	}
+	trait = lifestyle_physician
+	trait = flying_doctor
+	random_traits = yes
+	
+	# Skills
+	learning = {
+		min_template_medium_skill
+		max_template_medium_skill
+	}
+
+	after_creation = {
+		add_trait_xp = {
+			trait = lifestyle_physician
+			value = {
+				medium_lifestyle_random_xp_low
+				medium_lifestyle_random_xp_high
+			}
+		}
+	}
+}

@@ -1,0 +1,42 @@
+﻿name_list_iwaidja = {
+
+	#compiled by Garfield
+
+	male_names = {
+		Arramunika Bandul Burruwaju Mamidba Mangarringjawa Marinymuwa Nagalbin Nalaj Namadbarta Narramayu Nayiji Eric Harry Teddy Micky John Peter James Leslie Dick Jim Jimmy Johnny Alec Colin Arthur Coyla Tony Rodher Tommy
+	}
+	female_names = {
+		Kirribuk Maburnbi Maldurinyma Minabuj Mindayal Noreen Betty Nida Mona Polly Margaret Ruby Claire May Dora Patsy Edna Eileen Rita Caralyn Annette Florie Bet Pauline Roslyn Gladys Linda Tania Jessie Mada Florrie Rosie Bella
+	}
+
+	cadet_dynasty_names = {
+		"dynn_Namardkurrmardkurr"
+		"dynn_Nangarrangarrajku"
+		"dynn_Ngalangarrangarrajku"
+		"dynn_Wongaran"
+		"dynn_Karik"
+		"dynn_Ngadalwuli"
+		"dynn_Manduwit"
+	}
+	dynasty_names = {
+		"dynn_Placeholder"
+		"dynn_Smith"
+	}
+
+	dynasty_of_location_prefix = "dynnp_burran"
+	bastard_dynasty_prefix = "dynnp_walwuk"
+	patronym_suffix_male = "dynnpat_suf_nalak"
+	patronym_suffix_female = "dynnpat_suf_wiwi"
+	
+	pat_grf_name_chance = 45
+	mat_grf_name_chance = 15
+	father_name_chance = 30
+	pat_grm_name_chance = 40
+	mat_grm_name_chance = 10
+	mother_name_chance = 40
+	
+	mercenary_names = {
+		{ name = "mercenary_company_iwaidja_rangers" }
+	}
+	
+}

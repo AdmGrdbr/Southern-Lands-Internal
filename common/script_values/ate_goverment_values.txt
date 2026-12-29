@@ -1,0 +1,308 @@
+﻿#####################
+# GOVERNMENT VALUES #
+#####################
+
+
+default_tax_obligation_ai_will_do = {
+	value = 1
+	if = {
+		limit = {
+			scope:is_current_obligation = yes
+		}
+		add = 1
+	}
+}
+
+tax_obligation_base_ai_will_do = {
+	value = default_tax_obligation_ai_will_do
+	subtract = scope:num_slots_with_obligation # Give the AI some variety
+}
+
+tax_obligation_half_of_slot = {
+	value = scope:num_vassal_slots
+	divide = 2
+}
+
+
+
+#High Republic government values
+exempt_high_republic_tax = 0
+low_high_republic_tax = 0.030
+normal_high_republic_tax = 0.15
+high_high_republic_tax = 0.20
+extortionate_high_republic_tax = 0.30
+
+high_republic_tax_exempt_level = 0
+high_republic_tax_low_level = 1
+high_republic_tax_normal_level = 2
+high_republic_tax_high_level = 3
+high_republic_tax_extortionate_level = 4
+
+high_republic_levies_exempt_level = 0
+high_republic_levies_low_level = 1
+high_republic_levies_normal_level = 2
+high_republic_levies_high_level = 3
+high_republic_levies_extortionate_level = 4
+
+
+###################
+# New Clan values
+###################
+
+
+kinship_government_levies_default = 0.3
+kinship_government_levies_player = 0.25
+kinship_government_levies_opinion_scale_positive = 0.00305
+kinship_government_levies_opinion_scale_negative = 0.004
+kinship_government_levies_min_ca_1 = 0.05
+kinship_government_levies_min_ca_2 = 0.15
+kinship_government_levies_min_ca_3 = 0.25
+
+
+kinship_government_tax_default = 0.15
+kinship_government_tax_player = 0.1
+kinship_government_tax_opinion_scale_positive = 0.001
+kinship_government_tax_opinion_scale_negative = 0.003
+kinship_government_tax_min_ca_1 = 0.025
+kinship_government_tax_min_ca_2 = 0.05
+kinship_government_tax_min_ca_3 = 0.1
+
+kinship_government_levies_max_possible = {
+	value = kinship_government_levies_default
+	add = {
+		value = kinship_government_levies_opinion_scale_positive
+		multiply = 100
+	}
+}
+
+kinship_government_tax_max_possible = {
+	value = kinship_government_tax_default
+	add = {
+		value = kinship_government_tax_opinion_scale_positive
+		multiply = 100
+	}
+}
+
+family_on_council_gives_bonus_modifier = {
+	value = 0
+	if = {
+		limit = {
+			government_has_flag = government_is_kinship
+			#OR = {
+			#	root.house = liege_or_court_owner.house
+			#	any_close_or_extended_family_member = {
+			#		this = liege_or_court_owner
+			#	}
+			#}
+		}
+		#scales from 0 to 3
+		add = kinship_level_to_liege
+	}
+}
+
+kinship_level_to_liege = {
+	value = 0
+	save_temporary_scope_as = kinship_target
+	if = {
+		limit = {
+			dynasty = liege_or_court_owner.dynasty
+		}
+		add = 0.5
+	}
+	else_if = {
+		limit = {
+			liege_or_court_owner = {
+				is_married = yes
+				any_spouse = { dynasty = scope:kinship_target.dynasty }
+			}
+
+			#exists = liege_or_court_owner.spouse
+			#dynasty = liege_or_court_owner.spouse.dynasty
+		}
+		add = 0.25
+	}
+	else_if = {
+		limit = {
+			scope:kinship_target = {
+				is_married = yes
+				any_spouse = { dynasty = scope:kinship_target.liege_or_court_owner.dynasty }
+			}
+		}
+		add = 0.25
+	}
+	
+	if = {
+		limit = {
+			house = liege_or_court_owner.house
+		}
+		add = 0.5
+	}
+	else_if = {
+		limit = {
+			liege_or_court_owner = {
+				is_married = yes
+				any_spouse = { house = scope:kinship_target.house }
+			}
+
+
+			#exists = liege_or_court_owner.spouse
+			#house = liege_or_court_owner.spouse.house
+		}
+		add = 0.25
+	}
+	else_if = {
+		limit = {
+			scope:kinship_target = {
+				is_married = yes
+				any_spouse = { house = scope:kinship_target.liege_or_court_owner.house }
+			}
+		}
+		add = 0.25
+	}
+	
+	if = {
+		limit = {
+			any_close_or_extended_family_member = {
+				this = liege_or_court_owner
+			}
+		}
+		add = 1
+	}
+	else_if = {
+		limit = {
+			liege_or_court_owner = {
+				is_married = yes
+				any_spouse = { any_close_or_extended_family_member = { this = scope:kinship_target } }
+			}
+		}
+		add = 0.5
+	}
+	else_if = {
+		limit = {
+			scope:kinship_target = {
+				is_married = yes
+				any_spouse = { any_close_or_extended_family_member = { this = scope:kinship_target.liege_or_court_owner } }
+			}
+		}
+		add = 0.5
+	}
+	
+	if = {
+		limit = {
+			any_close_family_member = {
+				this = liege_or_court_owner
+			}
+		}
+		add = 1
+	}
+	else_if = {
+		limit = {
+			liege_or_court_owner = {
+				is_married = yes
+				any_spouse = { any_close_family_member = { this = scope:kinship_target } }
+			}
+		}
+		add = 0.5
+	}
+	else_if = {
+		limit = {
+			scope:kinship_target = {
+				is_married = yes
+				any_spouse = { any_close_family_member = { this = liege_or_court_owner } }
+			}
+		}
+		add = 0.5
+	}
+}
+
+#TODO hopefully we can make this work in the future
+liege_bureaucracy_authority_value = {
+	value = 0
+	if = {
+		limit = {
+			exists = liege
+			liege = {
+				has_realm_law_flag = bureaucracy_authority_1
+			}
+		}
+		add = 1
+	}
+	if = {
+		limit = {
+			exists = liege
+			liege = {
+				has_realm_law_flag = bureaucracy_authority_2
+			}
+		}
+		add = 1
+	}
+	if = {
+		limit = {
+			exists = liege
+			liege = {
+				has_realm_law_flag = bureaucracy_authority_3
+			}
+		}
+		add = 1
+	}
+}
+
+liege_bureaucracy_authority_percentile_value = {
+	value = liege_bureaucracy_authority_value
+	multiply = 0.01
+}
+
+liege_bureaucracy_authority_decimal_value = {
+	value = liege_bureaucracy_authority_value
+	multiply = 0.1
+}
+
+liege_bureaucracy_authority_times_five_value = {
+	value = liege_bureaucracy_authority_value
+	multiply = 5
+}
+
+#TODO hopefully we can make this work in the future
+bureaucracy_authority_value = {
+	value = 0
+	if = {
+		limit = {
+			has_realm_law_flag = bureaucracy_authority_1
+		}
+		add = 1
+	}
+	if = {
+		limit = {
+			has_realm_law_flag = bureaucracy_authority_2
+		}
+		add = 1
+	}
+	if = {
+		limit = {
+			has_realm_law_flag = bureaucracy_authority_3
+		}
+		add = 1
+	}
+}
+
+bureaucracy_authority_percentile_value = {
+	value = bureaucracy_authority_value
+	multiply = 0.01
+}
+
+bureaucracy_authority_decimal_value = {
+	value = bureaucracy_authority_value
+	multiply = 0.1
+}
+
+bureaucracy_authority_times_five_value = {
+	value = bureaucracy_authority_value
+	multiply = 5
+}
+
+
+
+religiously_protected_piety_mult_value = 5
+
+imperial_expansion_core_mult_value = 1.25
+state_bureaucracy_expansion_core_mult_value = 1.25

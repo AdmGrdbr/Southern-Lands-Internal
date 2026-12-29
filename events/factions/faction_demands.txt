@@ -94,6 +94,7 @@ scripted_effect faction_demand_independence_rejected_effect = {
 
 	show_as_tooltip = {
 		scope:faction = {
+			faction_start_war = {}
 			custom_tooltip = faction_starts_war.tt.replacement
 		}
 	}
@@ -278,7 +279,7 @@ faction_demand.0001 = {
 	# Attempt to bribe.
 	option = {
 		name = "FACTION_DEMAND_BRIBE_CO_EMPEROR"
-		show_as_unavailable = { may_appoint_co_emperors_trigger = yes }
+		show_as_unavailable = { has_active_diarchy = yes }
 		trigger = { faction_target_can_attempt_to_bribe_with_co_emperorship_trigger = yes }
 
 		# Ping-pong the choice back to the target.
@@ -528,6 +529,7 @@ scripted_effect faction_demand_liberty_rejected_effect = {
 	trigger_event = { on_action = on_faction_demand_rejected }
 	show_as_tooltip = {
 		scope:faction = {
+			faction_start_war = {}
 			custom_tooltip = faction_starts_war.tt.replacement
 		}
 	}
@@ -563,7 +565,28 @@ faction_demand.0101 = {
 
 		# LEGITIMACY LOSS FOR ACCEPTING FACTION DEMANDS
 		faction_accept_demand_legitimacy_effect = yes
-		change_authority_effect = { CHANGE = -1 }
+		
+		switch = {
+			trigger = has_realm_law
+			imperial_bureaucracy_1 = { add_realm_law = imperial_bureaucracy_0 }
+			imperial_bureaucracy_2 = { add_realm_law = imperial_bureaucracy_1 }
+			imperial_bureaucracy_3 = { add_realm_law = imperial_bureaucracy_2 }
+			tribal_authority_1 = { add_realm_law = tribal_authority_0 }
+			tribal_authority_2 = { add_realm_law = tribal_authority_1 }
+			tribal_authority_3 = { add_realm_law = tribal_authority_2 }
+			celestial_bureaucracy_1 = { add_realm_law = celestial_bureaucracy_0 }
+			celestial_bureaucracy_2 = { add_realm_law = celestial_bureaucracy_1 }
+			celestial_bureaucracy_3 = { add_realm_law = celestial_bureaucracy_2 }
+			meritocratic_bureaucracy_1 = { add_realm_law = meritocratic_bureaucracy_0 }
+			meritocratic_bureaucracy_2 = { add_realm_law = meritocratic_bureaucracy_1 }
+			meritocratic_bureaucracy_3 = { add_realm_law = meritocratic_bureaucracy_2 }
+			japanese_bureaucracy_1 = { add_realm_law = japanese_bureaucracy_0 }
+			japanese_bureaucracy_2 = { add_realm_law = japanese_bureaucracy_1 }
+			japanese_bureaucracy_3 = { add_realm_law = japanese_bureaucracy_2 }
+			crown_authority_1 = { add_realm_law = crown_authority_0 }
+			crown_authority_2 = { add_realm_law = crown_authority_1 }
+			crown_authority_3 = { add_realm_law = crown_authority_2 }
+		}
 
 		add_prestige = -200
 
@@ -632,7 +655,7 @@ faction_demand.0101 = {
 
 	option = {
 		name = "FACTION_DEMAND_BRIBE_CO_EMPEROR"
-		show_as_unavailable = { may_appoint_co_emperors_trigger = yes }
+		show_as_unavailable = { has_active_diarchy = yes }
 		trigger = { faction_target_can_attempt_to_bribe_with_co_emperorship_trigger = yes }
 
 		# Ping-pong the choice back to the target.
@@ -848,7 +871,7 @@ faction_demand.1001 = {
 			triggered_desc = {
 				trigger = {
 					government_allows = state_faith
-					primary_title.state_rite != scope:peasant_leader.rite
+					primary_title.state_faith != scope:peasant_leader.faith
 				}
 				desc = FACTION_DEMAND_POPULIST_DESC_ADMIN
 			}
@@ -971,7 +994,6 @@ faction_demand.1001 = {
 				faith != scope:peasant_leader.faith
 			}
 			set_character_faith = scope:peasant_leader.faith
-			set_character_rite = scope:peasant_leader.rite
 			if = {
 				limit = { 
 					scope:peasant_leader.faith = { has_doctrine = doctrine_monotheist }
@@ -1025,7 +1047,7 @@ faction_demand.1001 = {
 			destroy_faction = yes # Show this to have it explicitly said in the tooltip that the faction actually disbands.
 		}
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = massive_stress_gain
 		}
 		
@@ -1077,7 +1099,7 @@ faction_demand.1001 = {
 
 		trigger = { # Only available if ruler fulfills the following:
 			government_allows = state_faith
-			primary_title.state_rite != scope:peasant_leader.rite
+			primary_title.state_faith != scope:peasant_leader.faith
 			OR = { # You share religion OR faction leader's faith is the largest faith in the realm - This is to avoid flipping to a faith that doesn't make sense
 				religion = scope:peasant_leader.religion
 				any_realm_county = {
@@ -1091,10 +1113,7 @@ faction_demand.1001 = {
 		# This effect should always be placed here, _before_ all the other effects in the block.
 		trigger_event = { on_action = on_faction_demand_accepted }
 
-		primary_title = {
-			set_state_rite = scope:peasant_leader.rite
-			pam_tenet_popularity_boost_rite_effect = { RITE = state_rite }
-		}
+		primary_title = { set_state_faith = scope:peasant_leader.faith }
 		if = {
 			limit = { government_has_flag = government_has_influence }
 			change_influence = monumental_influence_loss
@@ -1168,7 +1187,7 @@ faction_demand.1001 = {
 				limit = {
 					government_allows = state_faith
 				}
-				primary_title.state_rite = scope:peasant_leader.rite
+				primary_title.state_faith = scope:peasant_leader.faith
 				culture != scope:peasant_leader.culture
 			}
 		}
@@ -1308,7 +1327,7 @@ faction_demand.1001 = {
 					triggered_desc = {
 						trigger = {
 							government_allows = state_faith
-							primary_title.state_rite != scope:peasant_leader.rite
+							primary_title.state_faith != scope:peasant_leader.faith
 						}
 						desc = FACTION_DEMAND_POPULIST_REFUSE_ADMIN
 					}
@@ -1550,8 +1569,14 @@ faction_demand.0099 = {
 			limit = {
 				faith != scope:peasant_leader.faith
 			}
-			save_scope_as = convert_at_war
-			convert_to_rite_with_consequences_effect = { RITE = scope:peasant_leader.rite }
+			set_character_faith = scope:peasant_leader.faith
+			if = {
+				limit = { 
+					scope:peasant_leader.faith = { has_doctrine = doctrine_monotheist }
+				}
+				custom_description_no_bullet = { text = mandala_monotheist_warning_tt }
+			}
+			add_piety_level = -1
 		}
 		
 		# Join the war.
@@ -1560,7 +1585,7 @@ faction_demand.0099 = {
 		}
 		custom_tooltip = FACTION_DEMAND_POPULIST_VASSAL_CONVERTS_TT
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = massive_stress_gain
 		}
 		
@@ -2111,7 +2136,7 @@ faction_demand.2001 = {
 		name = "FACTION_DEMAND_BRIBE_CO_EMPEROR"
 		show_as_unavailable = {
 			OR = {
-				may_appoint_co_emperors_trigger = yes
+				has_active_diarchy = yes
 				scope:faction_leader != scope:faction.special_character
 			}
 		}
@@ -2625,6 +2650,7 @@ scripted_effect faction_demand_imperial_policy_rejected_effect = {
 	trigger_event = { on_action = on_faction_demand_rejected }
 	show_as_tooltip = {
 		scope:faction = {
+			hidden_effect = { faction_start_war = {} }
 			custom_tooltip = faction_starts_war.tt.replacement
 		}
 	}
@@ -2725,7 +2751,7 @@ faction_demand.0221 = {
 
 	option = {
 		name = "FACTION_DEMAND_BRIBE_CO_EMPEROR"
-		show_as_unavailable = { may_appoint_co_emperors_trigger = yes }
+		show_as_unavailable = { has_active_diarchy = yes }
 		trigger = { faction_target_can_attempt_to_bribe_with_co_emperorship_trigger = yes }
 
 		# Ping-pong the choice back to the target.
@@ -2953,12 +2979,6 @@ faction_demand.0227 = {
 	}
 
 	immediate = {
-		# Fired from the war victory as well as from faction_demand.0222, and the war path carries no faction scopes.
-		save_scope_as = faction_leader
-		if = {
-			limit = { NOT = { exists = scope:faction_target } }
-			top_liege = { save_scope_as = faction_target }
-		}
 		if = {
 			limit = {
 				NOT = { exists = var:page }
@@ -3183,6 +3203,7 @@ scripted_effect faction_demand_nation_fracturing_rejected_effect = {
 
 	show_as_tooltip = {
 		scope:faction = {
+			faction_start_war = {}
 			custom_tooltip = faction_starts_war.tt.replacement
 		}
 	}
@@ -3380,7 +3401,7 @@ faction_demand.1000 = {
 
 	option = {
 		name = "FACTION_DEMAND_BRIBE_CO_EMPEROR"
-		show_as_unavailable = { may_appoint_co_emperors_trigger = yes }
+		show_as_unavailable = { has_active_diarchy = yes }
 		trigger = { faction_target_can_attempt_to_bribe_with_co_emperorship_trigger = yes }
 
 		# Ping-pong the choice back to the target.
@@ -3920,7 +3941,7 @@ faction_demand.9998 = {
 			}
 			modifier = {
 				add = 10000
-				scope:peasant_leader = { is_no_men_enabled = yes }
+				scope:faction_leader = { is_no_men_enabled = yes }
 			}
 		}
 	}

@@ -1,0 +1,82 @@
+﻿l_english:
+ robb.1000.t:0 "Power and the Passion"
+ robb.1000.desc:0 "My grandfather [arryn.GetFirstName] once ruled these lands, from the Simpson to the Gibson. He ruled with fairness and grace and brought wealth along the Sturt. He didn't deserve his death, a bludgeon in the night as he appreciated the land alone. When he died his titles fractured, but the trade he fostered stayed. My father [ned.GetFirstName] wasn't content with Alice Spring, one day he rode into the desert with his best men, telling me he'd find what really happened to the King of Centralia. He never returned. I abandoned Alice Springs to the spymaster of both my forefathers, it is a hive of treachery.\n\nToday a letter arrived from a hooded courier, it is addressed to me from my father. I left it on a tabletop for a long while, watching it."
+ robb.1000.a:0 "I have to open it."
+ robb.1000.b:0 "Burn it."
+ robb.1000.b.tt:0 "You choose to live in ignorance - ending the event chain."
+ 
+ robb.1001.t:0 "Power and the Passion"
+ robb.1001.desc:0 "I open the letter cautiously.\n\n#italic My son.\nIf you are reading this, then I am dead. There are many things I never told you, about your grandfather, about my search. There are shadowy figures at work in these sands. Figures from before the fall. Trust only few, not even my siblings. In Alice Springs, Seek the Gap in the Pines, as you will find the truth. #!\n\nWhat could this mean?"
+ robb.1001.a:0 "Alice Springs will face my wrath."
+ robb.1001.a.f:0 "#bold Control Alice Springs to continue your investigation. #!"
+ robb.1001.b:0 "When dealing with snakes, discretion is best."
+ robb.1001.b.f:0 "#bold You will use [intrigue|E] to continue your investigation. #!"
+ robb.1001.c:0 "Perhaps ancient knowledge will reveal this #italic Gap in the Pines. #!"
+ robb.1001.c.f:0 "#bold You will use [learning|E] to continue your investigation. #!"
+ 
+ charlotte.1200.t:0 "Downhearted"
+ charlotte.1200.desc:0 "I never wanted to be the Queen of Queens, that was always the dream of my sister [csister.GetFirstName]. I just want to be left alone, but when the Queen [alexandra.GetTitledFirstName] died, Lord [abram.GetFirstName] brought me before the lords of the country and declared me successor. He is a nice man, he gives me books and advises me on how to rule, but now I'm only alone in my rooms. He follows me everywhere, hand on my shoulder, speaking for me. Thats better then #italic actually#! ruling, I suppose. \n\nHe tells me soon we'll reclaim the old cities, and that no one will question the crown the rests on my head. I'm scared, i'm not meant to be Queen."
+ charlotte.1200.a:0 "I wish I wasn't me."
+ charlotte.1200.b:0 ""I'm sorry Abram, I can't do it anymore!""
+ charlotte.1200.b.tt:0 "#bold You renounce your claim to Alexandra's Empire #!"
+ 
+ charlotte.1201.desc:0 "My sister [csister.GetFirstName] has arrived without warning, backed by a small force of loyal men. She stormed into court, screaming that I have stolen her rightful throne. Abram steps between us, preparing to guard me if neccessary. What should I do here?"
+ charlotte.1201.a:0 "Let Abram handle it."
+ charlotte.1201.a.fail.t:0 "Abram fails to arrest her."
+ charlotte.1201.a.success.tt:0 "Your sister is arrested."
+ charlotte.1201.b:0 "Sister, please see reason!"
+ charlotte.1201.b.fail:0 "Your sister doesn't see reason."
+ aus_bookmark.1201.b.fail.tt:0 ""
+ charlotte.1201.b.success:0 "Your sister sees reason."
+ aus_bookmark.1201.b.success.tt:0 ""
+ charlotte.1201.c:0 "Bribe her with Titles"
+ charlotte.1201.d:0 "Surrender the High Queen's throne."
+ charlotte.1201.d.tt:0 "#bold You renounce your claim to Alexandra's Empire #!"
+
+ charlotte.1202.desc:0 "[csister.GetFirstName] strives into the hall, her head is held high. I keep my eyes low when she approaches.\n\n"You made the right decision Sister." she smirks. "As for you, [abram.GetFirstName]. You have committed high treason against the Queen of Queens, and for that the only punishment is death."\n\nAbram is dragged from the building, and Margritte takes a seat on what was once my throne. Through the embarrasment and pity for Abram, I feel some relief."
+ charlotte.1202.a:0 "Look away."
+
+  ### Greenheart
+
+
+ greenheart.1300.t:0 "Big Bad Bushranger"
+ greenheart.1300.desc:0 "The flames of rebellion have torn through Riverina. The Lords who despoiled our lands in petty squabbles, who worked us to the bone now lay broken. They beg at the feet of riparian peasants, for the mercy they never offered us.\n\nKelly's words gave us the will to fight for true freedom, but now the fight has been won, the Bushrangers assemble to decide what must be done.\n\n #italic "We fight for our families and communities."#! [weston.GetFirstName] says #italic "but now we must return. This time without allegiances to Lords or Kings" #!\n\n It seems all are in agreement, the our pact is at an end."
+ greenheart.1300.a:0 ""Farewell, my comrades.""
+ greenheart.1300.b:0 ""We are far too weak, let us stay united for now.""
+ greenheart.1300.b.success:0 "The Kellyans are convinced, the realm will disband after #bold five years #!"
+ greenheart.1300.c:0 ""No. We must stay united!""
+ greenheart.1300.b.fail:0 "The Kellyans are unconvinced"
+ 
+ greenheart.1301.t:0 "Big Bad Bushranger"
+ greenheart.1301.desc:0 "The flames of rebellion have torn through Riverina. The Lords who despoiled our lands in petty squabbles, who worked us to the bone now lay broken. They beg at the feet of riparian peasants, for the mercy they never offered us.\n\nKelly's words gave us the will to fight for true freedom, but now the fight has been won, the Bushrangers assemble to decide what must be done.\n\n #italic "We fight for our families and communities."#! [weston.GetFirstName] says #italic "but now we must return. This time without allegiances to Lords or Kings" #!\n\n It seems all are in agreement, the our pact is at an end."
+ greenheart.1301.a:0 ""Farewell, my comrades.""
+
+ 
+ fufilled_the_letter_modifier:0 "Fufilled the Letter"
+ 
+
+ bridgers_ambition_decision: "Determine Bridger's Ambition"
+ bridgers_ambition_decision_desc: "When ready, I must choose the course this city will chart, but I mustn't do so lightly."
+ bridgers_ambition_decision_tooltip: "Let's Begin."
+
+ bridger.1100.t: "Bridger's Ambition"
+ bridger.1100.desc: "The Citizens of Brisbane have come to expect bold decisions from their chosen lieges, for better or for worse. For generations, my family has worked to rebuild the river city, recieving the praise of the people and the acclaim of the masonic order. Now, again, we must set a path.\n\n To the North are the troubled lands of Capricornia. Far South are the metropoli that mock us as an inferior, not an equal. West are the violent Darling raiders that may come seeking plunder.\n\n I must decide: where does our destiny lie?"
+ bridger.1100.a: "Northwards"
+ bridger.1100.a.tt: "Bridger will focus on influencing the Alexandrine succession."
+ bridger.1100.b: "Southwards"
+ bridger.1100.b.tt: "Bridger will focus on challenging the Great Cities in power and wealth."
+ bridger.1100.c: "Westwards"
+ bridger.1100.c.tt: "Bridger will focus on shoring up Moreton Bay's defences to the west."
+ #bridger.1100.d: "Eastwards"
+ bridger.1100.warning: "Achieving your aim will grant the people's favour. Failure will make you increasingly unpopular over time, to the point they remove you from power!"
+ bridger.1100.e: "I can't decide..."
+ bridger.1100.e.tt: "You may choose an ambition at a later time."
+
+ bridger.1101.t: "Bridger's Success"
+ bridger.1101.desc: "As the Master of Brisbane you made a promise: A promise you have now fulfilled. The people and patricians sing your praises, and people wonder what is next for the City of Bridges?"
+ bridger.1101.a: "I did it all for you."
+
+ bridger.1102.t: "Bridger's Failure"
+ bridger.1102.desc: "As the Master of Brisbane you made a promise: A promise that remains unfulfilled. The affairs of state impede the peoples daily lives, and what is there to show for it? The patricians wonder if the esteemed Bridger dynasty has finally lost their touch..."
+ bridger.1102.a: "Give me more time!"
+

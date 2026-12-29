@@ -1,0 +1,261 @@
+﻿
+building_plantation_coffee_requirement_terrain = {
+	geographical_region = commodity_region_coffee_all
+	OR = {
+		terrain = hills
+		terrain = mountains
+		AND = {
+			terrain = plains
+			is_coastal = no
+		}
+	}
+}
+
+building_plantation_wine_requirement_terrain = {
+	geographical_region = commodity_region_wine_all
+	OR = {
+		terrain = drylands
+		terrain = hills
+		terrain = oasis
+		terrain = floodplains
+	}
+	is_coastal = no
+}
+
+building_plantation_olive_requirement_terrain = {
+	geographical_region = commodity_region_olive_all
+	OR = {
+		terrain = desert
+		terrain = oasis
+		terrain = wetlands
+		AND = {
+			is_coastal = yes
+			OR = {
+				terrain = drylands
+				terrain = hills
+			}
+		}
+	}
+}
+
+building_plantation_sugar_cane_requirement_terrain = {
+	AND = {
+		geographical_region = commodity_region_sugar_cane_all
+		OR = {
+			terrain = floodplains
+			terrain = wetlands
+			AND = {
+				terrain = plains
+				OR = {
+					is_coastal = yes
+					is_riverside_province = yes
+				}
+			}
+		}
+	}
+}
+
+building_pearl_requirement_terrain = {
+	geographical_region = commodity_region_pearl_all
+	NOR = {
+		terrain = hills
+		terrain = forest
+	}
+	is_coastal = yes
+	#is_county_capital = yes
+}
+
+building_lobster_requirement_terrain = {
+	geographical_region = commodity_region_lobster_all
+	NOR = {
+		terrain = hills
+		terrain = forest
+	}
+	is_coastal = yes
+	#is_county_capital = yes
+}
+
+building_wagyu_requirement_terrain = {
+	geographical_region = commodity_region_wagyu_all
+	OR = {
+		terrain = steppe
+		terrain = plains
+	}
+	is_coastal = no
+	is_county_capital = yes
+}
+
+building_plantation_estate_requirement_terrain = {
+	OR = {
+		AND = {
+			terrain = farmlands
+			geographical_region = commodity_region_old_south
+		}
+		building_plantation_coffee_requirement_terrain = yes
+		building_plantation_sugar_cane_requirement_terrain = yes
+	}
+}
+
+building_grove_estate_requirement_terrain = {
+	OR = {
+		AND = {
+			terrain = farmlands
+			OR = {
+				geographical_region = commodity_region_olive_all
+				geographical_region = commodity_region_wine_all
+			}
+		}
+		building_plantation_olive_requirement_terrain = yes
+		building_plantation_wine_requirement_terrain = yes
+	}
+}
+
+building_insectarium_estate_requirement_culture_house = {
+	OR = {
+		culture = {
+			OR = {
+				has_cultural_parameter = unlocks_silk_buildings_parameter
+				has_cultural_parameter = unlock_apiary_domicile
+			}
+		}
+		house = {
+			OR = {
+				has_house_modifier = sericulture_domicile_house_modifier
+				has_house_modifier = apiculture_domicile_house_modifier
+				has_house_modifier = venom_domicile_house_modifier
+			}
+		}
+	}
+}
+
+building_insectarium_estate_requirement_terrain = {
+	NOT = {
+		terrain = tundra
+	}
+}
+
+has_domicile_building_advanced_insectarium = {
+	OR = {		
+		has_domicile_building_or_higher = silk_02
+		has_domicile_building_or_higher = beehive_02
+		has_domicile_building_or_higher = venom_02
+	}
+}
+
+domicile_building_correct_insectarium_requirements = {
+	OR = {
+		AND = {
+			domicile = {
+			has_domicile_building_or_higher = silk_02
+			}
+			OR = {
+				culture = { has_cultural_parameter = unlocks_silk_buildings_parameter }
+				house = { has_house_modifier = sericulture_domicile_house_modifier }
+			}
+		}
+		AND = {
+			has_domicile_building_or_higher = beehive_02
+			OR = {
+				culture ?= { has_cultural_tradition = tradition_RICE_expert_apiculture }
+				house = { has_house_modifier = apiculture_domicile_house_modifier }
+			}
+		}
+		AND = {
+			domicile = {
+				has_domicile_building_or_higher = venom_02
+			}
+			house = { has_house_modifier = venom_domicile_house_modifier }
+		}
+	}
+}
+
+can_swap_private_insectarium_multiple_options = {
+	calc_true_if = {
+		amount >= 2
+		OR = {
+			culture = { has_cultural_parameter = unlocks_silk_buildings_parameter }
+			house = { has_house_modifier = sericulture_domicile_house_modifier }
+		}
+		OR = {
+			culture ?= { has_cultural_tradition = tradition_RICE_expert_apiculture }
+			house = { has_house_modifier = apiculture_domicile_house_modifier }
+		}
+		house = { has_house_modifier = venom_domicile_house_modifier }
+	}
+}
+
+# has_domicile_building_advanced_private_grove = {
+# 	OR = {
+# 		has_domicile_building_or_higher = olive_02
+# 		has_domicile_building_or_higher = vineyard_02
+# 	}
+# }
+
+domicile_building_correct_grove_estate_location = {
+	OR = {
+		AND = {
+			has_domicile_building_or_higher = olive_01
+			domicile_location = {
+				terrain = farmlands
+				geographical_region = commodity_region_olive_all
+			}
+		}
+		AND = {
+			has_domicile_building_or_higher = vineyard_01
+			domicile_location = {
+				terrain = farmlands
+				geographical_region = commodity_region_wine_all
+			}
+		}
+		AND = {
+			has_domicile_building_or_higher = olive_02
+			domicile_location = {
+				building_plantation_olive_requirement_terrain = yes
+			}
+		}
+		AND = {
+			has_domicile_building_or_higher = vineyard_02
+			domicile_location = {
+				building_plantation_wine_requirement_terrain = yes
+			}
+		}
+	}
+}
+
+has_domicile_building_advanced_private_plantation = {
+	OR = {
+		has_domicile_building_or_higher = private_plantation_02_coffee
+		has_domicile_building_or_higher = private_plantation_02_sugar_cane
+	}
+}
+
+domicile_building_correct_private_plantation_location = {
+	OR = {
+		AND = {
+			has_domicile_building_or_higher = private_plantation_02_coffee
+			domicile_location = {
+				terrain = farmlands
+				geographical_region = commodity_region_coffee_all
+			}			
+		}
+		AND = {
+			has_domicile_building_or_higher = private_plantation_02_sugar_cane
+			domicile_location = {
+				terrain = farmlands
+				geographical_region = commodity_region_sugar_cane_all
+			}			
+		}
+		AND = {
+			has_domicile_building_or_higher = private_plantation_02_coffee
+			domicile_location = {
+				building_plantation_coffee_requirement_terrain = yes
+			}	
+		}
+		AND = {
+			has_domicile_building_or_higher = private_plantation_02_sugar_cane
+			domicile_location = {
+				building_plantation_sugar_cane_requirement_terrain = yes
+			}	
+		}
+	}
+}

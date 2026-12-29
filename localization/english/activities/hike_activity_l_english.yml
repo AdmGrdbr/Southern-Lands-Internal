@@ -1,0 +1,49 @@
+﻿l_english:
+# l_spanish:
+# l_german:
+# l_french:
+# l_russian:
+# l_simp_chinese:
+# l_korean:
+
+#Selection stuff
+ activity_hike:0 "Hike"
+ activity_hike_desc:0 "flavor text goes"
+ activity_hike_host_desc:0 "expected rewards go here"
+ activity_hike_selection_tooltip:0 "Go on a [GetActivityType( 'activity_hike' ).GetName] and experience the majesty of the great outdoors"
+
+#options
+hike_guides:0 "Guides"
+
+guides_none:0 "None"
+guides_none_desc:0 "#weak Our party need not spend on guides, when we are already capable of handling ourselves in the wilderness.#!"
+
+guides_good:0 "Local Guides"
+guides_good_desc:0 "$BULLET_WITH_TAB$(TO DO DISPLAY EFFECTS HERE)\n\n#weak Locals vaguely familar with the terrain are hired to assist the party.#!"
+
+guides_great:0 "Experienced Guides"
+guides_great_desc:0 "$BULLET_WITH_TAB$(TO DO DISPLAY EFFECTS HERE)\n\n#weak Respected experts are hired to advise and supoort the expedition.#!"
+
+#intents
+ 
+hike_reflection_intent:0 "Reflection"
+hike_reflection_intent_desc:0 "You seek quiet repose out in the wilderness, connecting you with the divinity of the Earth. This will give some [piety|E] at the end of your journey"
+
+hike_competitive_intent:0 "Competition"
+hike_competitive_intent_desc:0 "You want to focus on bringing glory to your name through feats in the wild, giving a small amount of [dynasty_prestige|E] at the end of your journey."
+#phases
+hike_phase_journey:0 "Journey"
+hike_phase_journey_desc:0 "test test test"
+
+#character windows
+activity_window_character_hiker:0 "Hiker"
+activity_window_character_hike_leader:0 "Hike Leader"
+
+# Common custom tooltips
+hike.progress_forwards: "The hike's splendor increases."
+hike.progress_forwards_minor: "The hike's splendor increases slightly."
+hike.progress_forwards_major: "The hike's splendor increases substantially."
+every_hike_participant: "Every guest at the $activity_hike$"
+# GUI
+hike_progress: "Splendor Achieved"
+hike_progress_desc: "\n\nHow beautiful the sights along your hike have turned out to be so far.\n\nThe greater your hike's Splendor, the better [activity|E] rewards you may receive."

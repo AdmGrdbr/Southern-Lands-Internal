@@ -1,0 +1,449 @@
+﻿# Standard Values
+@pos_compat_high = 30
+@pos_compat_medium = 15
+@pos_compat_low = 5
+
+@neg_compat_high = -30
+@neg_compat_medium = -15
+@neg_compat_low = -5
+
+trait_totem_kangaroo = {
+	category = fame
+	opposites = {
+		trait_totem_wallaby
+		trait_totem_snake
+		trait_totem_lizard
+		trait_totem_bird
+		trait_totem_fish
+		trait_totem_dingo
+		trait_totem_tree
+		trait_totem_insect
+		trait_totem_emu
+	}
+
+
+	same_opinion = 20
+	opposite_opinion = -15
+	
+	ruler_designer_cost = 10
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_totem_kangaroo_desc
+			}
+			desc = trait_totem_kangaroo_character_desc
+		}
+	}
+
+	compatibility = {
+		trait_totem_wallaby = @neg_compat_medium
+		trait_totem_snake = @neg_compat_medium
+		trait_totem_lizard = @neg_compat_medium
+		trait_totem_bird = @neg_compat_medium
+		trait_totem_fish = @neg_compat_medium
+		trait_totem_dingo = @neg_compat_medium
+		trait_totem_tree = @neg_compat_medium
+		trait_totem_insect = @neg_compat_medium
+		trait_totem_emu = @neg_compat_medium
+	}
+}
+
+trait_totem_wallaby = {
+	category = fame
+	opposites = {
+		trait_totem_kangaroo
+		trait_totem_snake
+		trait_totem_lizard
+		trait_totem_bird
+		trait_totem_fish
+		trait_totem_dingo
+		trait_totem_tree
+		trait_totem_insect
+		trait_totem_emu
+	}
+
+	same_opinion = 20
+	opposite_opinion = -15
+	
+	ruler_designer_cost = 10
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_totem_wallaby_desc
+			}
+			desc = trait_totem_wallaby_character_desc
+		}
+	}
+
+	compatibility = {
+		trait_totem_kangaroo = @neg_compat_medium
+		trait_totem_snake = @neg_compat_medium
+		trait_totem_lizard = @neg_compat_medium
+		trait_totem_bird = @neg_compat_medium
+		trait_totem_fish = @neg_compat_medium
+		trait_totem_dingo = @neg_compat_medium
+		trait_totem_tree = @neg_compat_medium
+		trait_totem_insect = @neg_compat_medium
+		trait_totem_emu = @neg_compat_medium
+	}
+}
+
+trait_totem_snake = {
+	category = fame
+	opposites = {
+		trait_totem_kangaroo
+		trait_totem_wallaby
+		trait_totem_lizard
+		trait_totem_bird
+		trait_totem_fish
+		trait_totem_dingo
+		trait_totem_tree
+		trait_totem_insect
+		trait_totem_emu
+	}
+
+	same_opinion = 20
+	opposite_opinion = -15
+	
+	ruler_designer_cost = 10
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_totem_snake_desc
+			}
+			desc = trait_totem_snake_character_desc
+		}
+	}
+
+	compatibility = {
+		trait_totem_kangaroo = @neg_compat_medium
+		trait_totem_wallaby = @neg_compat_medium
+		trait_totem_lizard = @neg_compat_medium
+		trait_totem_bird = @neg_compat_medium
+		trait_totem_fish = @neg_compat_medium
+		trait_totem_dingo = @neg_compat_medium
+		trait_totem_tree = @neg_compat_medium
+		trait_totem_insect = @neg_compat_medium
+		trait_totem_emu = @neg_compat_medium
+	}
+}
+
+trait_totem_lizard = {
+	category = fame
+	opposites = {
+		trait_totem_kangaroo
+		trait_totem_wallaby
+		trait_totem_snake
+		trait_totem_bird
+		trait_totem_fish
+		trait_totem_dingo
+		trait_totem_tree
+		trait_totem_insect
+		trait_totem_emu
+	}
+
+	same_opinion = 20
+	opposite_opinion = -15
+	
+	ruler_designer_cost = 10
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_totem_lizard_desc
+			}
+			desc = trait_totem_lizard_character_desc
+		}
+	}
+
+	compatibility = {
+		trait_totem_kangaroo = @neg_compat_medium
+		trait_totem_wallaby = @neg_compat_medium
+		trait_totem_snake = @neg_compat_medium
+		trait_totem_bird = @neg_compat_medium
+		trait_totem_fish = @neg_compat_medium
+		trait_totem_dingo = @neg_compat_medium
+		trait_totem_tree = @neg_compat_medium
+		trait_totem_insect = @neg_compat_medium
+		trait_totem_emu = @neg_compat_medium
+	}
+}
+
+trait_totem_bird = {
+	category = fame
+	opposites = {
+		trait_totem_kangaroo
+		trait_totem_wallaby
+		trait_totem_snake
+		trait_totem_lizard
+		trait_totem_fish
+		trait_totem_dingo
+		trait_totem_tree
+		trait_totem_insect
+		trait_totem_emu
+	}
+
+	same_opinion = 20
+	opposite_opinion = -15
+	
+	ruler_designer_cost = 10
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_totem_bird_desc
+			}
+			desc = trait_totem_bird_character_desc
+		}
+	}
+
+	compatibility = {
+		trait_totem_kangaroo = @neg_compat_medium
+		trait_totem_wallaby = @neg_compat_medium
+		trait_totem_snake = @neg_compat_medium
+		trait_totem_lizard = @neg_compat_medium
+		trait_totem_fish = @neg_compat_medium
+		trait_totem_dingo = @neg_compat_medium
+		trait_totem_tree = @neg_compat_medium
+		trait_totem_insect = @neg_compat_medium
+		trait_totem_emu = @neg_compat_medium
+	}
+}
+
+trait_totem_fish = {
+	category = fame
+	opposites = {
+		trait_totem_kangaroo
+		trait_totem_wallaby
+		trait_totem_snake
+		trait_totem_lizard
+		trait_totem_bird
+		trait_totem_dingo
+		trait_totem_tree
+		trait_totem_insect
+		trait_totem_emu
+	}
+
+	same_opinion = 20
+	opposite_opinion = -15
+	
+	ruler_designer_cost = 10
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_totem_fish_desc
+			}
+			desc = trait_totem_fish_character_desc
+		}
+	}
+
+	compatibility = {
+		trait_totem_kangaroo = @neg_compat_medium
+		trait_totem_wallaby = @neg_compat_medium
+		trait_totem_snake = @neg_compat_medium
+		trait_totem_lizard = @neg_compat_medium
+		trait_totem_bird = @neg_compat_medium
+		trait_totem_dingo = @neg_compat_medium
+		trait_totem_tree = @neg_compat_medium
+		trait_totem_insect = @neg_compat_medium
+		trait_totem_emu = @neg_compat_medium
+	}
+}
+
+trait_totem_dingo = {
+	category = fame
+	opposites = {
+		trait_totem_kangaroo
+		trait_totem_wallaby
+		trait_totem_snake
+		trait_totem_lizard
+		trait_totem_bird
+		trait_totem_fish
+		trait_totem_tree
+		trait_totem_insect
+		trait_totem_emu
+	}
+
+	same_opinion = 20
+	opposite_opinion = -15
+	
+	ruler_designer_cost = 10
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_totem_dingo_desc
+			}
+			desc = trait_totem_dingo_character_desc
+		}
+	}
+
+	compatibility = {
+		trait_totem_kangaroo = @neg_compat_medium
+		trait_totem_wallaby = @neg_compat_medium
+		trait_totem_snake = @neg_compat_medium
+		trait_totem_lizard = @neg_compat_medium
+		trait_totem_bird = @neg_compat_medium
+		trait_totem_fish = @neg_compat_medium
+		trait_totem_tree = @neg_compat_medium
+		trait_totem_insect = @neg_compat_medium
+		trait_totem_emu = @neg_compat_medium
+	}
+}
+
+trait_totem_tree = {
+	category = fame
+	opposites = {
+		trait_totem_kangaroo
+		trait_totem_wallaby
+		trait_totem_snake
+		trait_totem_lizard
+		trait_totem_bird
+		trait_totem_fish
+		trait_totem_dingo
+		trait_totem_insect
+		trait_totem_emu
+	}
+
+	same_opinion = 20
+	opposite_opinion = -15
+	
+	ruler_designer_cost = 10
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_totem_tree_desc
+			}
+			desc = trait_totem_tree_character_desc
+		}
+	}
+
+	compatibility = {
+		trait_totem_kangaroo = @neg_compat_medium
+		trait_totem_wallaby = @neg_compat_medium
+		trait_totem_snake = @neg_compat_medium
+		trait_totem_lizard = @neg_compat_medium
+		trait_totem_bird = @neg_compat_medium
+		trait_totem_fish = @neg_compat_medium
+		trait_totem_dingo = @neg_compat_medium
+		trait_totem_insect = @neg_compat_medium
+		trait_totem_emu = @neg_compat_medium
+	}
+}
+
+trait_totem_insect = {
+	category = fame
+	opposites = {
+		trait_totem_kangaroo
+		trait_totem_wallaby
+		trait_totem_snake
+		trait_totem_lizard
+		trait_totem_bird
+		trait_totem_fish
+		trait_totem_dingo
+		trait_totem_tree
+		trait_totem_emu
+	}
+
+	same_opinion = 20
+	opposite_opinion = -15
+	
+	ruler_designer_cost = 10
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_totem_insect_desc
+			}
+			desc = trait_totem_insect_character_desc
+		}
+	}
+
+	compatibility = {
+		trait_totem_kangaroo = @neg_compat_medium
+		trait_totem_wallaby = @neg_compat_medium
+		trait_totem_snake = @neg_compat_medium
+		trait_totem_lizard = @neg_compat_medium
+		trait_totem_bird = @neg_compat_medium
+		trait_totem_fish = @neg_compat_medium
+		trait_totem_dingo = @neg_compat_medium
+		trait_totem_tree = @neg_compat_medium
+		trait_totem_emu = @neg_compat_medium
+	}
+}
+
+trait_totem_emu = {
+	category = fame
+	opposites = {
+		trait_totem_kangaroo
+		trait_totem_wallaby
+		trait_totem_snake
+		trait_totem_lizard
+		trait_totem_bird
+		trait_totem_fish
+		trait_totem_dingo
+		trait_totem_tree
+		trait_totem_insect
+	}
+
+	same_opinion = 20
+	opposite_opinion = -15
+	
+	ruler_designer_cost = 10
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_totem_emu_desc
+			}
+			desc = trait_totem_emu_character_desc
+		}
+	}
+
+	compatibility = {
+		trait_totem_kangaroo = @neg_compat_medium
+		trait_totem_wallaby = @neg_compat_medium
+		trait_totem_snake = @neg_compat_medium
+		trait_totem_lizard = @neg_compat_medium
+		trait_totem_bird = @neg_compat_medium
+		trait_totem_fish = @neg_compat_medium
+		trait_totem_dingo = @neg_compat_medium
+		trait_totem_tree = @neg_compat_medium
+		trait_totem_insect = @neg_compat_medium
+	}
+}

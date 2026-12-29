@@ -1,20 +1,121 @@
-﻿high_republic_obligations = {
+﻿@ai_standard_liege_desire = 2
+@ai_standard_vassal_desire = 1
+
+high_republic_government_taxes = {
+	display_mode = tree
+	icon = gold_icon
 	obligation_levels = {
-		default = {
-			levies = {
-				value = 0.2
+		high_republic_tax_exempt = {
+			position = { 0 0 }
+
+			tax = exempt_high_republic_tax
+			
+			subject_opinion = 10
+			
+			ai_liege_desire = 1
+			ai_subject_desire = 5
+			score = 2
 		}
-		
+		high_republic_tax_low = {
+			parent = high_republic_tax_exempt
+			position = { 1 0 }
+
 			tax = {
-				value = 0.3
+				value = {
+						add = low_high_republic_tax
+						# Add an extra with the right perk
+						if = {
+							limit = {
+								exists = scope:liege.dynasty
+								scope:liege.dynasty = {
+									has_dynasty_perk = fp2_urbanism_legacy_3
 								}
 							}
-													}
+							add = 0.15
+						}
 					}
-			
-### brief: administrative_themes
-# This is referenced in code. 
-#
+			}
+			subject_opinion = 5
+
+			ai_liege_desire = 2
+			ai_subject_desire = 4
+			score = 1
+		}
+		high_republic_tax_normal = {
+			default = yes
+			parent = high_republic_tax_low
+			position = { 2 0 }
+			tax = {
+				value = {
+						add = normal_high_republic_tax
+						# Add an extra with the right perk
+						if = {
+							limit = {
+								exists = scope:liege.dynasty
+								scope:liege.dynasty = {
+									has_dynasty_perk = fp2_urbanism_legacy_3
+								}
+							}
+							add = 0.15
+						}
+					}
+			}
+
+			ai_liege_desire = 3
+			ai_subject_desire = 3
+			score = 0
+		}
+		high_republic_tax_high = {
+			parent = high_republic_tax_normal
+			position = { 3 0 }
+			tax = {
+				value = {
+						add = high_high_republic_tax
+						# Add an extra with the right perk
+						if = {
+							limit = {
+								exists = scope:liege.dynasty
+								scope:liege.dynasty = {
+									has_dynasty_perk = fp2_urbanism_legacy_3
+								}
+							}
+							add = 0.15
+						}
+					}
+			}
+			subject_opinion = -15
+
+			ai_liege_desire = 4
+			ai_subject_desire = 2
+			score = -1
+		}
+		high_republic_tax_extortionate = {
+			parent = high_republic_tax_high
+			position = { 4 0 }
+			tax = {
+				value = {
+						add = extortionate_high_republic_tax
+						# Add an extra with the right perk
+						if = {
+							limit = {
+								exists = scope:liege.dynasty
+								scope:liege.dynasty = {
+									has_dynasty_perk = fp2_urbanism_legacy_3
+								}
+							}
+							add = 0.15
+						}
+					}
+			}
+			subject_opinion = -25
+
+			ai_liege_desire = 5
+			ai_subject_desire = 1
+			score = -2
+		}
+	}
+}
+
 high_republic_government_levies = {
 	display_mode = tree
 	icon = soldier_icon
@@ -135,396 +236,1104 @@ high_republic_government_levies = {
 	}
 }
 
-high_republic_provinces = {
+high_republic_gerrymandering = {
 	display_mode = radiobutton
-	is_shown = {
-		scope:subject.primary_title.tier >= tier_county
+	is_shown = { ## TODO TEST
+		scope:subject.primary_title.tier >= tier_duchy
 	}
+
 	obligation_levels = {
-		high_republic_province_standard = {
+		high_republic_none = { 
+			icon = "gfx/interface/icons/theme_administration_types/icon_civilian_administration.dds"
+			
+			position = { 1 0 }
 			default = yes
-			position = { 0 0 }
-			icon = "gfx/interface/icons/theme_administration_types/icon_balanced_administration.dds"
-			gui_tags = { civilian }
+			
+			subject_modifier = {
+				governor_xp_gain_mult = 0.2
+			}
+			flag = vassal_is_department
 
 			ai_liege_desire = {
-				value = 0
+				value = 50
+			
 				if = {
 					limit = {
-						scope:subject = { is_ai = yes 						}		
-					}
-					add = 1
-					
-					# Cautious AI should tend to have a minor bias towards the default
-				if = {
-					limit = {
-						scope:liege = { ai_has_cautious_personality = yes }
-						}
-						add = 1
-					}
-				}
-			}
-			ai_subject_desire = 0
-			
-			score = 0
-			color = { 0.7 0.7 0.7 1.0 }
-			
-			enable_title_maa = yes
-			
-			flag = high_republic_province_standard
-		}
-		high_republic_province_industrial = {
-			position = { 1 0 }
-			icon = "gfx/interface/icons/theme_administration_types/icon_civilian_administration.dds"
-			gui_tags = { civilian }
-			
-			ai_liege_desire = {
-				value = 0
-				if = {
-					limit = {
-						scope:subject = {
-is_ai = yes
+						scope:liege = {
+							exists = yes
 							OR = {
-																	has_trait = education_stewardship
-								stewardship >= very_high_skill_rating
+								primary_title = {
+									has_title_law_flag = populism_succession_law
+								}
 							}
 						}		
 					}
-					add = 2
-					
-					# Economical AI wants more of civic vassals
+					add = 50
+				}
 				if = {
 					limit = {
-						scope:liege = { ai_has_builder_or_pious_builder_personality = yes }
-					}
-					add = 1
-					}
-				}
-			}
-			ai_subject_desire = 0
-			
-			score = 0
-			color = { 0.2 0.2 0.7 1.0 }
-			
-			is_valid = {
-				trigger_if = {
-					limit = { exists = this }
-					# Only for direct vassals of the top liege
-					scope:liege.top_liege = this
-				}
-				# There can only be a limited number of industries at a time
-				custom_tooltip = {
-					text = high_republic_province_industrial_amount_desc
-					OR = {
 						scope:liege = {
-							any_vassal = {
-								count < high_republic_province_industrial_max_value
-								vassal_contract_has_flag = high_republic_province_industrial
-							}
-							}
-							scope:subject = {
+							exists = yes
 							OR = {
-								vassal_contract_has_flag = high_republic_province_industrial
-								any_sub_realm_county = { is_coastal_county = yes } # Is a coastal province
+								primary_title = {
+									has_title_law_flag = plutocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = theodemocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = technocracy_succession_law
+								}
+							}	
+						}	
+					}
+					add = 50
 				}
-			}
-}
+				if = {
+					limit = {
+						scope:liege = {
+							exists = yes
+							OR = {
+								primary_title = {
+									has_title_law_flag = oligarchy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = stratocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = kleptocracy_succession_law
+								}
+							}
+						}		
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							exists = yes
+							OR = {
+								primary_title = {
+									has_title_law_flag = paternalism_succession_law
+								}
+							}
+						}		
+					}
+					add = -50
+				}
+				if = {
+					
+					limit = {
+						scope:liege = {
+							ai_has_cautious_personality = yes
+						}
+					}
+					add = 100
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_economical_boom_personality = yes
+						}
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						OR = {
+							scope:liege = {
+							ai_has_warlike_personality = yes
+							}
+							scope:liege = {
+							ai_has_conqueror_personality = yes
+							}
+						}
+					}
+					add = 50
 				}
 			}
 
-			tax_factor = 0.25
-			enable_title_maa = yes
-			
-			subject_modifier = {
-				domain_tax_mult = 0.10
-development_growth_factor = 0.05
-				build_gold_cost = -0.1
-				build_speed = -0.2
-				monthly_county_control_growth_factor = -0.1
-			}
-			
-			flag = admin_ai_is_builder
-			flag = high_republic_province_industrial
-			flag = obligation_high_taxes
-		}
-		high_republic_province_military = {
-			position = { 0 1 }
-			icon = "gfx/interface/icons/theme_administration_types/icon_military_administration.dds"
-			gui_tags = { military }
-			
-			ai_liege_desire = {
+			ai_subject_desire = {
 				value = 0
 				if = {
 					limit = {
-						scope:subject = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = populism_succession_law
+								}
+							}
+						}		
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = plutocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = theodemocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = technocracy_succession_law
+								}
+							}
+						}		
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = oligarchy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = stratocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = kleptocracy_succession_law
+								}
+							}
+						}		
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = paternalism_succession_law
+								}
+							}
+						}		
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_cautious_personality = yes
+						}
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_economical_boom_personality = yes
+						}
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						OR = {
+							scope:liege = {
+							ai_has_warlike_personality = yes
+							}
+							scope:liege = {
+							ai_has_conqueror_personality = yes
+							}
+						}
+					}
+					add = 100
+				}
+			}
+			
+		}
+		high_republic_territory = {
+			icon = "gfx/interface/icons/theme_administration_types/icon_military_administration.dds"
+			position = { 4 0 }
+			is_valid = {
+                scope:vassal = {
+                    is_landed = yes
+					primary_title = { is_noble_family_title = no }
+					highest_held_title_tier >= tier_duchy
+                }
+            }
+			is_shown = {
+				scope:subject.primary_title = {
+					has_title_law = oligarchy_elective_succession_law
+				}
+			}
+			tax_factor = -0.2
+			levies_factor = 0.2
+			
+			subject_modifier = {
+				levy_reinforcement_rate = 0.2 #placeholder
+				#building_slot_add = 1
+			
+				#additional_fort_level = 1
+				#development_growth_factor = 0.2
+				#domain_tax_mult = 0.2 #0.1
+				#vassal_tax_contribution_mult = 0.05
+				vassal_levy_contribution_mult = 0.1
+				happy_powerful_vassal_levy_contribution_mult = 0.33
+			
+			
+				men_at_arms_limit = 1 #this is not multiplicative
+				men_at_arms_cap = 1
+				#men_at_arms_maintenance = -0.1
+				#men_at_arms_recruitment_cost = -0.2
+				#mercenary_hire_cost_mult = -0.2
+			
+				#defender_advantage = 3
+				attacker_advantage = 3
+			
+				#ignore_negative_culture_opinion = yes
+				#ignore_different_faith_opinion = yes
+
+				#subject_opinion = -15
+				#domain_limit = -2
+				#vassal_limit = -8
+			
+				#countering base admin penalties
+				levy_size = 0.4
+				knight_limit = 4
+
+			}
+			flag = vassal_is_territory
+			flag = admin_martial_obligation_bonus
+			ai_liege_desire =  {
+				value = 50
+				
+				if = {
+					limit = {
+						scope:vassal = {
 							is_ai = yes
 							OR = {
 								has_trait = education_martial
 								martial >= very_high_skill_rating
+								primary_title = { any_owned_title_maa_regiment = { count > 4 } }
+								AND = { # Large inland themes are good for military
+									any_sub_realm_county = { count >= 5 }
+									any_sub_realm_county = { percent >= 0.95 is_coastal_county = no }
+								}
+							}
+						}
+					}
+					add = 50
+				}
+		
+			
+				if = {
+					limit = {
+						scope:liege = {
+							exists = yes
+							OR = {
 								primary_title = {
-any_owned_title_maa_regiment = { count >= 3 }
+									has_title_law_flag = populism_succession_law
 								}
-									any_sub_realm_county = { # Is a border province
-									any_neighboring_county = { holder.top_liege != scope:subject.top_liege }
-								}
-							}
-						}
-					}
-					add = 2
-					
-					# Preference for vassals along the border			
-				if = {
-					limit = {
-						scope:subject = {
-							any_sub_realm_county = {
-								any_neighboring_county = { holder.top_liege != scope:subject.top_liege 								}
 							}
 						}		
 					}
-					add = 3
+					add = -50
 				}
-
-					# Warlike AI wants more military vassals
 				if = {
 					limit = {
-						scope:liege = { ai_has_warlike_personality = yes }
-						}
-						add = 1
-					}
-				}
-			}
-			ai_subject_desire = 0
-			
-			score = 0
-			color = { 0.7 0.2 0.2 1.0 }
-			
-			is_valid = {
-				trigger_				if = {
-					limit = { exists = this }
-					# Only for direct vassals of the top liege
-					scope:liege.top_liege = this
-				}
-				# There can only be a limited number of militaries at a time
-				custom_tooltip = {
-					text = high_republic_province_military_amount_desc
-					OR = {
 						scope:liege = {
-							any_vassal = {
-								count < high_republic_province_military_max_value
-								vassal_contract_has_flag = high_republic_province_military
-							}
-						}
-						scope:subject = { vassal_contract_has_flag = high_republic_province_military }
-							}
-						}		
+							exists = yes
+							OR = {
+								primary_title = {
+									has_title_law_flag = plutocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = theodemocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = technocracy_succession_law
+								}
+							}	
+						}	
 					}
-					
-			levies_factor = 0.5
-			enable_title_maa = yes
-			
-			subject_modifier = {
-				development_growth_factor = -0.2
-				monthly_county_control_growth_factor = 0.1
-				fort_level = 1
-				men_at_arms_title_cap = 1
-				men_at_arms_title_limit = 1
-				men_at_arms_maintenance = -0.15
-			}
-			
-			flag = high_republic_province_military
-			flag = obligation_high_levies
-			flag = high_republic_military_appointment
-		}
-		high_republic_province_naval = {
-			position = { 2 1 }
-			icon = "gfx/interface/icons/theme_administration_types/icon_naval_administration.dds"
-			gui_tags = { military }
-			
-			ai_liege_desire = {
-				value = 0
+					add = -50
+				}
 				if = {
 					limit = {
-						scope:subject = { is_ai = yes }
-				}
-				if = {
-					limit = { # Large coastal areas qualify as good naval themes
-							scope:subject = {
-								any_sub_realm_county = {
-									count >= 3
-									is_coastal_county = yes
-							}
-						}
-					scope:liege = { # But don't go overboard with naval themes
-								any_vassal = {
-									percent < 0.15
-									vassal_contract_has_flag = high_republic_province_naval
-							}
-						}		
-					}
-					add = 3
-				}
-
-				if = {
-					limit = { # Islands are good naval candidates
-							scope:subject = {
-								any_sub_realm_county = {
-									percent >= 0.95
-									is_coastal_county = yes
-									OR = {
-										any_neighboring_county = {
-											percent >= 0.95
-											holder = {
-												OR = {
-													this = scope:subject
-													any_liege_or_above = { this = scope:subject }
-												}
-											}
-										}
-										any_neighboring_county = { count < 1 }
-								}
-							}
-						}		
-					}
-					add = 8
-					}
-				}
-			}
-			ai_subject_desire = 0
-			
-			score = 0
-			color = { 0.0 0.4 0.7 1.0 }
-			
-			is_valid = {
-				trigger_if = {
-					limit = { exists = this }
-					# Only for direct vassals of the top liege
-					scope:liege.top_liege = this
-				}
-				custom_tooltip = {
-					text = high_republic_province_naval_valid_desc
-					scope:subject = {
-						any_sub_realm_county = {
-							is_coastal_county = yes
-								}
-							}
-						}		
-					# There can only be a limited number of militaries at a time
-				custom_tooltip = {
-					text = high_republic_province_naval_amount_desc
-					OR = {
 						scope:liege = {
-							any_vassal = {
-								count < high_republic_province_naval_max_value
-								vassal_contract_has_flag = high_republic_province_military
+							exists = yes
+							OR = {
+								primary_title = {
+									has_title_law_flag = oligarchy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = stratocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = kleptocracy_succession_law
+								}
+							}
+						}		
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							exists = yes
+							OR = {
+								primary_title = {
+									has_title_law_flag = paternalism_succession_law
+								}
+							}
+						}		
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_cautious_personality = yes
+						}
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_economical_boom_personality = yes
+						}
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						OR = {
+							scope:liege = {
+							ai_has_warlike_personality = yes
+							}
+							scope:liege = {
+							ai_has_conqueror_personality = yes
 							}
 						}
-						scope:subject = { vassal_contract_has_flag = high_republic_province_military }
+					}
+					add = 100
+				}
+			}
+			ai_subject_desire = {
+				value = 50
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = populism_succession_law
+								}
+							}
+						}		
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = plutocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = theodemocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = technocracy_succession_law
+								}
+							}
+						}		
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = oligarchy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = stratocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = kleptocracy_succession_law
+								}
+							}
+						}		
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = paternalism_succession_law
+								}
+							}
+						}		
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_cautious_personality = yes
 						}
 					}
+					add = 100
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_economical_boom_personality = yes
+						}
 					}
-
-			enable_title_maa = yes
-
-			liege_modifier = {
-				embarkation_cost_mult = -0.1
-				naval_movement_speed_mult = 0.1
+					add = -50
+				}
+				if = {
+					limit = {
+						OR = {
+							scope:liege = {
+							ai_has_warlike_personality = yes
+							}
+							scope:liege = {
+							ai_has_conqueror_personality = yes
+							}
+						}
+					}
+					add = 50
+				}
 			}
-
-			subject_modifier = {
-				embarkation_cost_mult = -0.5
-				naval_movement_speed_mult = 0.25
-				no_disembark_penalty = yes
-				coastal_advantage = 10
-				development_growth_factor = 0.1
-				monthly_treasury_from_military_budget_base = 1
-			}
-			
-			flag = high_republic_province_naval
-			flag = high_republic_military_appointment
 		}
-	}
-}
-
-high_republic_salary = {
-	display_mode = tree
-	is_shown = {
-		scope:subject.primary_title.tier >= tier_duchy
+		
+		high_republic_colony = { 
+			icon = "gfx/interface/icons/theme_administration_types/icon_balanced_administration.dds"
+			position = { 3 0 }
+			is_valid = {
+                scope:vassal = {
+                    is_landed = yes
+					primary_title = { is_noble_family_title = no }
+					highest_held_title_tier >= tier_duchy
                 }
-            obligation_levels = {
-		salary_very_low = {
-			position = { 0 2 }
+            }
+
+			tax_factor = 0.2
+			levies_factor = -0.2
 			
 			subject_modifier = {
-				subject_salary_expense_treasury_mult = -0.5
-				subject_salary_income_gold_mult = -0.5
+				#levy_reinforcement_rate = 0.2 #placeholder
+				#building_slot_add = 1
+			
+				#additional_fort_level = 1
+				#development_growth_factor = 0.2
+				vassal_tax_mult = 0.2 #0.1
+				vassal_tax_contribution_mult = 0.2
+				#vassal_levy_contribution_mult = 0.1
+				#happy_powerful_vassal_levy_contribution_mult = 0.33
+				happy_powerful_vassal_tax_contribution_mult = 0.33
+			
+			
+				#men_at_arms_limit = 1 #this is not multiplicative
+				#men_at_arms_cap = 1
+				men_at_arms_maintenance = -0.1
+				men_at_arms_recruitment_cost = -0.2
+				#mercenary_hire_cost_mult = -0.2
+			
+				defender_advantage = 3
+				#attacker_advantage = -3
+			
+				ignore_negative_culture_opinion = yes
+				ignore_different_faith_opinion = yes
+
+				#subject_opinion = -15
+				#domain_limit = -2
+				#vassal_limit = -8
+			
+				#countering base admin penalties
+				#levy_size = 0.4
+				#knight_limit = 4
+
+			}
+			flag = vassal_is_colony
+			flag = admin_stewardship_obligation_bonus
+			flag = admin_influence_construction_bonus
+			flag = admin_ai_is_builder
+
+			ai_liege_desire =  {
+				value = 50
+				if = {
+					limit = {
+						scope:vassal = {
+							is_ai = yes
+							OR = {
+								has_trait = education_stewardship
+								stewardship >= very_high_skill_rating
+								AND = { # Large semi-coastal themes are good for an economic focus
+									any_sub_realm_county = { count >= 2 is_coastal_county = yes }
+									any_sub_realm_county = { count >= 2 is_coastal_county = no }
+								}
+							}
+						}
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							exists = yes
+							OR = {
+								primary_title = {
+									has_title_law_flag = populism_succession_law
+								}
+							}
+						}			
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							exists = yes
+							OR = {
+								primary_title = {
+									has_title_law_flag = plutocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = theodemocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = technocracy_succession_law
+								}
+							}
+						}		
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							exists = yes
+							OR = {
+								primary_title = {
+									has_title_law_flag = oligarchy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = stratocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = kleptocracy_succession_law
+								}
+							}
+						}		
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							exists = yes
+							OR = {
+								primary_title = {
+									has_title_law_flag = paternalism_succession_law
+								}
+							}
+						}		
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_cautious_personality = yes
+						}
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_economical_boom_personality = yes
+						}
+					}
+					add = 100
+				}
+				if = {
+					limit = {
+						OR = {
+							scope:liege = {
+							ai_has_warlike_personality = yes
+							}
+							scope:liege = {
+							ai_has_conqueror_personality = yes
+							}
+						}
+					}
+					add = -50
+				}
 			}
 
-			ai_liege_desire = 1
-			ai_subject_desire = 5
-
-			subject_opinion = -25
-
-			score = -2
+			ai_subject_desire = {
+				value = 50
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = populism_succession_law
+								}
+							}
+						}		
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = plutocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = theodemocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = technocracy_succession_law
+								}
+							}	
+						}	
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = oligarchy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = stratocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = kleptocracy_succession_law
+								}
+							}
+						}		
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = paternalism_succession_law
+								}
+							}
+						}		
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_cautious_personality = yes
+						}
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_economical_boom_personality = yes
+						}
+					}
+					add = 100
+				}
+				if = {
+					limit = {
+						OR = {
+							scope:liege = {
+							ai_has_warlike_personality = yes
+							}
+							scope:liege = {
+							ai_has_conqueror_personality = yes
+							}
+						}
+					}
+					add = 50
+				}
+			}
 		}
-		salary_low = {
-			parent = salary_very_low
-			position = { 1 2 }
+
+		high_republic_citystate = { 
+			icon = "gfx/interface/icons/theme_administration_types/icon_imperial_administration.dds"
+			position = { 2 0 }
+			
+			is_valid = {
+                scope:vassal = {
+                    is_landed = yes
+					primary_title = { is_noble_family_title = no }
+					highest_held_title_tier >= tier_duchy
+                }
+            }
+			tax_factor = 0.1
+			liege_modifier = {
+				monthly_prestige_gain_per_legitimacy_level_add = 0.1
+				
+			}
 
 			subject_modifier = {
-				subject_salary_income_gold_mult = -0.25
+				monthly_prestige = 0.5
+				monthly_influence = 0.25
+				
+				#levy_reinforcement_rate = 0.2 #placeholder
+				building_slot_add = 1
+			
+				additional_fort_level = 1
+				development_growth_factor = 0.4
+				domain_tax_mult = 0.4 #0.1
+				vassal_tax_contribution_mult = -0.5
+				vassal_levy_contribution_mult = -0.5
+				#happy_powerful_vassal_levy_contribution_mult = 0.33
+				#happy_powerful_vassal_tax_contribution_mult = 0.33
+			
+			
+				#men_at_arms_limit = 1 #this is not multiplicative
+				#men_at_arms_cap = 1
+				#men_at_arms_maintenance = -0.2
+				#men_at_arms_recruitment_cost = -0.2
+				mercenary_hire_cost_mult = -0.2
+			
+				#defender_advantage = 3
+				#attacker_advantage = -3
+			
+				#ignore_negative_culture_opinion = yes
+				#ignore_different_faith_opinion = yes
+
+				#subject_opinion = -30 #Unexpected Token
+				domain_limit = -4
+				vassal_limit = -16
+			
+				#countering base admin penalties
+				levy_size = -0.2
+				#knight_limit = 4
 
 			}
-
-			ai_liege_desire = 2
-			ai_subject_desire = 4
-
-			subject_opinion = -15
-
-			score = 1
-		}
-		salary_medium = {
-			parent = salary_low
-			default = yes
-			position = { 2 2 }
-
-			subject_modifier = {
-
+			flag = vassal_is_citystate
+			flag = admin_prestige_obligation_bonus
+			flag = admin_cannot_revoke_titles_without_cause
+			ai_liege_desire =  {
+				value = 10
+				if = {
+					limit = {
+						scope:vassal = {
+							is_ai = yes
+						}
+					}
+					if = {
+						limit = {
+							current_date < 2700.1.1
+						}
+						if = {
+							limit = {
+								county.development_level >= terrible_development_level
+							}
+							add = 10
+						}
+						if = {
+							limit = {
+								county.development_level >= bad_development_level
+							}
+							add = 50
+						}
+						if = {
+							limit = {
+								county.development_level >= medium_development_level
+							}
+							add = 100
+						}
+					}
+					else_if = {
+						limit = {
+							current_date < 2750.1.1
+						}
+						if = {
+							limit = {
+								county.development_level >= bad_development_level
+							}
+							add = 10
+						}
+						if = {
+							limit = {
+								county.development_level >= medium_development_level
+							}
+							add = 50
+						}
+						if = {
+							limit = {
+								county.development_level >= good_development_level
+							}
+							add = 100
+						}
+					}
+					else_if = {
+						limit = {
+							current_date < 2800.1.1
+						}
+						if = {
+							limit = {
+								county.development_level >= medium_development_level
+							}
+							add = 10
+						}
+						if = {
+							limit = {
+								county.development_level >= good_development_level
+							}
+							add = 50
+						}
+						if = {
+							limit = {
+								county.development_level >= great_development_level
+							}
+							add = 100
+						}
+					}
+					else_if = {
+						limit = {
+							current_date < 2850.1.1
+						}
+						if = {
+							limit = {
+								county.development_level >= good_development_level
+							}
+							add = 10
+						}
+						if = {
+							limit = {
+								county.development_level >= great_development_level
+							}
+							add = 50
+						}
+					}
+					else = {
+						if = {
+						if = {
+							limit = {
+								county.development_level >= great_development_level
+							}
+							add = 10
+						}
+						}
+					}
+				}
+					
+				if = {
+					limit = {
+						scope:vassal = {
+							is_ai = yes
+							capital_county = {
+								development_level >= 30
+							}
+							
+						}
+					}
+					add = 100
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							exists = yes
+							OR = {
+								primary_title = {
+									has_title_law_flag = populism_succession_law
+								}
+							}
+						}		
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							exists = yes
+							OR = {
+								primary_title = {
+									has_title_law_flag = plutocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = theodemocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = technocracy_succession_law
+								}
+							}
+						}		
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							exists = yes
+							OR = {
+								primary_title = {
+									has_title_law_flag = oligarchy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = stratocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = kleptocracy_succession_law
+								}
+							}	
+						}	
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							exists = yes
+							OR = {
+								primary_title = {
+									has_title_law_flag = paternalism_succession_law
+								}
+							}
+						}		
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_cautious_personality = yes
+						}
+					}
+					add = 100
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_economical_boom_personality = yes
+						}
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						OR = {
+							scope:liege = {
+							ai_has_warlike_personality = yes
+							}
+							scope:liege = {
+							ai_has_conqueror_personality = yes
+							}
+						}
+					}
+					add = -50
+				}
 			}
 
-			ai_liege_desire = 3
-			ai_subject_desire = 3
-
-			score = 0
-		}
-		salary_high = {
-			parent = salary_medium
-			position = { 3 2 }
-
-			subject_modifier = {
-				subject_salary_income_gold_mult = 0.25
+			ai_subject_desire = {
+				value = 50
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = populism_succession_law
+								}
+							}
+						}		
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = plutocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = theodemocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = technocracy_succession_law
+								}
+							}
+						}		
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = oligarchy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = stratocracy_succession_law
+								}
+								primary_title = {
+									has_title_law_flag = kleptocracy_succession_law
+								}
+							}
+						}		
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:vassal = {
+							OR = {
+								primary_title = {
+									has_title_law_flag = paternalism_succession_law
+								}
+							}	
+						}	
+					}
+					add = -50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_cautious_personality = yes
+						}
+					}
+					add = 50
+				}
+				if = {
+					limit = {
+						scope:liege = {
+							ai_has_economical_boom_personality = yes
+						}
+					}
+					add = 100
+				}
+				if = {
+					limit = {
+						OR = {
+							scope:liege = {
+							ai_has_warlike_personality = yes
+							}
+							scope:liege = {
+							ai_has_conqueror_personality = yes
+							}
+						}
+					}
+					add = -50
+				}
 			}
-
-			ai_liege_desire = 4
-			ai_subject_desire = 2
-
-			subject_opinion = 5
-
-			score = 1
 		}
-		salary_very_high = {
-			parent = salary_high
-			position = { 4 2 }
 
-			subject_modifier = {
-				subject_salary_income_gold_mult = 0.5
-			}
-
-			ai_liege_desire = 5
-			ai_subject_desire = 1
-
-			subject_opinion = 10
-
-			score = 2
-		}
+		
 	}
 }

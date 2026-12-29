@@ -2,7 +2,7 @@
     name = "William" 
 
     dynasty = flowers
-    rite = thunderbolter
+    religion = thunderbolter
     culture = new_english
 
     trait = vengeful
@@ -21,7 +21,7 @@ flowers2 = {
     name = "Greg" 
 
     dynasty = flowers
-    rite = phillipic
+    religion = phillipic
     culture = new_english
 
     trait = zealous
@@ -38,7 +38,7 @@ flowers3 = {
     name = "Backer" 
 
     dynasty = flowers
-    rite = elizabethan
+    religion = elizabethan
     culture = new_english
 	
 	father = flowers2
@@ -59,7 +59,7 @@ flowers3 = {
 armidale1 = {
     name = "Bowen" 
     #dynasty
-    rite = anglo_catholic_rite
+    religion = episcopalian
     culture = new_english
 
     trait = zealous
@@ -76,7 +76,7 @@ jumbuck1 = {
 	
 	dynasty = jumbuck
 
-    rite = elizabethan
+    religion = elizabethan
     culture = new_english
 
     trait = temperate
@@ -92,7 +92,7 @@ jumbuck1 = {
 ferrier1 = {
     name = "Marsh" 
 	dynasty = ferrier
-    rite = elizabethan
+    religion = elizabethan
     culture = darling
 
     trait = content
@@ -108,7 +108,7 @@ narra1 = {
     name = "Wendy"
 	female = yes
 	dynasty = narra
-    rite = thunderbolter
+    religion = thunderbolter
     culture = darling
 
     trait = content
@@ -123,7 +123,7 @@ narra1 = {
 welsh1 = {
     name = "Fox"
 	dynasty = welsh
-    rite = elizabethan
+    religion = elizabethan
     culture = new_english
 
     trait = ambitious
@@ -138,7 +138,7 @@ welsh1 = {
 axe1 = {
     name = "Fredrick"
 	dynasty = axe
-    rite = thunderbolter
+    religion = thunderbolter
     culture = new_english
 
     trait = brave
@@ -155,7 +155,7 @@ axe2 = {
     name = "Indie"
 	female = yes
 	dynasty = axe
-    rite = thunderbolter
+    religion = thunderbolter
     culture = new_english
 
     trait = brave
@@ -171,7 +171,7 @@ axe2 = {
 mundine1 = {
     name = "Watt"
 	dynasty = mundine
-    rite = indigenous
+    religion = indigenous
     culture = bundjalung
 
     trait = just
@@ -190,7 +190,7 @@ mundine1 = {
 cain1 = {
     name = "Munro"
 	dynasty = cain
-    rite = baiamist
+    religion = baiamist
     culture = kamilaroi
 
     trait = stubborn
@@ -207,7 +207,7 @@ cain1 = {
 muni1 = {
     name = "Kid"
 	dynasty = muni
-    rite = baiamist
+    religion = baiamist
     culture = kamilaroi
 
     trait = content
@@ -226,7 +226,7 @@ muni1 = {
 muni2 = {
     name = "Buruma"
 	dynasty = muni
-    rite = baiamist
+    religion = baiamist
     culture = kamilaroi
 
     trait = brave
@@ -246,7 +246,7 @@ muni2 = {
 muni3 = {
     name = "Mundy"
 	dynasty = muni
-    rite = baiamist
+    religion = baiamist
     culture = kamilaroi
 
     trait = just
@@ -264,7 +264,7 @@ muni3 = {
 pilliga0 = {
     name = "Barwon"
     culture = darling
-	rite = thunderbolter
+	religion = thunderbolter
     2620.3.16 = {
         birth = yes
     }

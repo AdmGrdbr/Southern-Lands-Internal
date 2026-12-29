@@ -1,0 +1,145 @@
+# Island regions - no land path from the continent
+# The AI needs these to optimize path finding
+#
+# NOTE: do not add any regions here that are NOT islands
+#
+# Island regions can be declared with one or more of the following fields:
+#	duchies = { }, takes county title names declared in landed_titles.txt
+#	counties = { }, takes county title names declared in landed_titles.txt
+#	provinces = { }, takes province id numbers declared in /history/provinces
+
+island_region_tasmania = {
+	duchies = {
+		d_waratah
+		d_burnie
+		d_pieman_river
+		d_west_coast
+		d_devonport
+		d_launceston
+		d_dorset
+		d_break_of_day
+		d_northern_midlands
+		d_huon
+		d_derwent_valley
+		d_central_highlands
+	}
+	counties = {
+		c_swansea
+		c_richmond
+		c_hobart
+		c_brighton
+		c_port_arthur
+		c_smithton
+		c_arthur_river
+		c_pieman
+		c_bathurst_harbour
+		c_davey_headwaters
+		c_port_davey
+		c_circular_peninsula
+		c_bruny
+		c_triabunna
+	}
+}
+
+
+island_region_king_island = {
+	duchies = {
+		d_king_island
+	}
+}
+
+
+island_region_kent_group = {
+	provinces = {
+		1431
+	}
+}
+
+island_region_investigator_group = {
+	provinces = {
+		3283
+	}
+}
+
+# island_region_nuyts = {
+# 	provinces = {
+# 		3416
+# 	}
+# }
+
+
+island_region_curtis_island = {
+	provinces = {
+		3402
+		3403
+	}
+}
+
+island_region_capricorn_group = {
+	provinces = {
+		3404
+	}
+}
+
+island_region_capricorn_reefs = {
+	provinces = {
+		4012
+	}
+}
+
+
+island_region_southwestern_torres_islands = {
+	provinces = {
+		4324
+	}
+}
+
+island_region_western_torres_islands = {
+	provinces = {
+		4325
+	}
+}
+
+island_region_central_torres_islands = {
+	provinces = {
+		4326
+	}
+}
+
+island_region_eastern_torres_islands = {
+	provinces = {
+		4327
+	}
+}
+
+island_region_northern_torres_islands = {
+	provinces = {
+		4328
+	}
+}
+
+island_region_bentinck_island = {
+	provinces = {
+		4490
+	}
+}
+
+
+
+island_region_barrow_island = {
+	provinces = {
+		5058
+	}
+}
+
+island_region_bernier_and_dorre = {
+	provinces = {
+		5104
+	}
+}
+
+island_region_dirk_hartog = {
+	provinces = {
+		5105
+	}
+}

@@ -1,0 +1,85 @@
+﻿ate_commodity_business_effect = {
+	random_list = {
+		#lose money
+		35 = { 
+			modifier = {
+				factor = 1.5
+				stewardship < 8
+			}
+			trigger_event = {
+				id = ate_commodity.1020
+				days = 1
+			}
+		}
+		#gain medium money
+		30 = {
+			trigger_event = {
+				id = ate_commodity.1021
+				days = 1
+			}
+		}
+		#gain major money
+		25 = {
+			modifier = {
+				factor = 1.5
+				stewardship > 8
+			}
+			
+			trigger_event = {
+				id = ate_commodity.1022
+				days = 1
+			}
+		}
+		#gain massive money
+		1 = {
+			modifier = {
+				factor = 1.5
+				stewardship > 8
+			}
+			modifier = {
+				factor = 1.5
+				diplomacy > 8
+			}
+			trigger_event = {
+				id = ate_commodity.1023
+				days = 1
+			}
+		}
+	}
+}
+ate_commodity_leisure_effect = {
+	random_list = {
+		#gain stress
+		25 = { 
+			modifier = {
+				factor = 1.5
+				diplomacy < 8
+			}
+			trigger_event = {
+				id = ate_commodity.1030
+				days = 1
+			}
+		}
+		#lose medium stress
+		25 = {
+			trigger_event = {
+				id = ate_commodity.1031
+				days = 1
+			}
+		}
+		#lose major stress
+		25 = {
+			trigger_event = {
+				id = ate_commodity.1032
+				days = 1
+			}
+		}
+		#lose major stress and gain small gold
+		25 = {
+			trigger_event = {
+				id = ate_commodity.1033
+				days = 1
+			}
+		}
+	}
+}

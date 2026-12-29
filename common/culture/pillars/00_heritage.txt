@@ -1,0 +1,489 @@
+﻿## AUSTRALIAN HF
+## Eastralian HG
+
+heritage_tasmanian = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_tasmanian
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_eastralian = yes
+	}
+	audio_parameter = european
+}
+
+heritage_grampian = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_grampian
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_eastralian = yes
+	}
+	audio_parameter = european
+}
+
+heritage_metropol = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_metropol
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_eastralian = yes
+	}
+	audio_parameter = european
+}
+
+heritage_ranger = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_ranger
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_eastralian = yes
+	}
+	audio_parameter = european
+}
+
+heritage_waler = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_waler
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_eastralian = yes
+	}
+	audio_parameter = european
+}
+
+heritage_north_coast = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_north_coast
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_eastralian = yes
+	}
+	audio_parameter = european
+}
+
+heritage_squatter = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_squatter
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_eastralian = yes
+	}
+	audio_parameter = european
+}
+
+heritage_riverine = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_riverine
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_eastralian = yes
+	}
+	audio_parameter = european
+}
+
+heritage_moreton = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_moreton
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_eastralian = yes
+	}
+	audio_parameter = european
+}
+
+heritage_coraline = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_coraline
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_eastralian = yes
+	}
+	audio_parameter = european
+}
+
+heritage_uplander = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_uplander
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_eastralian = yes
+	}
+	audio_parameter = european
+}
+
+## Santralian HG
+
+heritage_celtic = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_celtic
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_santralian = yes
+	}
+	audio_parameter = european
+}
+heritage_southron = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_southron
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_santralian = yes
+	}
+	audio_parameter = european
+}
+heritage_top_end = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_top_end
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_santralian = yes
+	}
+	audio_parameter = european
+}
+heritage_red_centre = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_red_centre
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_santralian = yes
+	}
+	audio_parameter = mena
+}
+
+## Westralian HG
+heritage_sandgroper = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_sandgroper
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_westralian = yes
+	}
+	audio_parameter = european
+}
+heritage_jarrah = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_jarrah
+		}
+	}
+	parameters = {
+		heritage_family_australian = yes
+		heritage_group_westralian = yes
+	}
+	audio_parameter = european
+}
+
+
+## ABORIGINAL HF
+## Eastralian HG
+
+heritage_pama = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_pama
+		}
+	}
+	parameters = {
+		heritage_group_eastralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+heritage_murri = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_murri
+		}
+	}
+	parameters = {
+		heritage_group_eastralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+heritage_koori = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_koori
+		}
+	}
+	parameters = {
+		heritage_group_eastralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+heritage_torres_strait = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_torres_strait
+		}
+	}
+	parameters = {
+		heritage_group_eastralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+
+## Santralian
+heritage_arnhem = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_arnhem
+		}
+	}
+	parameters = {
+		heritage_group_santralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+heritage_western_desert = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_western_desert
+		}
+	}
+	parameters = {
+		heritage_group_santralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+heritage_gulf = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_gulf
+		}
+	}
+	parameters = {
+		heritage_group_santralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+heritage_fitzmaurice = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_fitzmaurice
+		}
+	}
+	parameters = {
+		heritage_group_santralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+heritage_tiwi = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_tiwi
+		}
+	}
+	parameters = {
+		heritage_group_santralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+heritage_larrakia = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_larrakia
+		}
+	}
+	parameters = {
+		heritage_group_santralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+heritage_nunga = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_nunga
+		}
+	}
+	parameters = {
+		heritage_group_santralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+
+heritage_yolngu = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_yolngu
+		}
+	}
+	parameters = {
+		heritage_group_santralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+
+# heritage_ngumpit = {
+# 	type = heritage
+# 	is_shown = {
+# 		heritage_is_shown_trigger = {
+# 			HERITAGE = heritage_ngumpit
+# 		}
+# 	}
+# 	parameters = {
+# 		heritage_family_aboriginal = yes
+# 		heritage_group_santralian = yes
+# 	}
+# 	audio_parameter = mena
+# }
+
+## Westralian
+
+heritage_marrngu = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_marrngu
+		}
+	}
+	parameters = {
+		heritage_group_westralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+
+heritage_worrora = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_worrora
+		}
+	}
+	parameters = {
+		heritage_group_westralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+
+heritage_yamatji = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_yamatji
+		}
+	}
+	parameters = {
+		heritage_group_westralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+
+heritage_kimberley = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_kimberley
+		}
+	}
+	parameters = {
+		heritage_group_westralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}
+
+heritage_nyungan = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_nyungan
+		}
+	}
+	parameters = {
+		heritage_group_westralian = yes
+		heritage_family_aboriginal = yes
+	}
+	audio_parameter = mena
+}

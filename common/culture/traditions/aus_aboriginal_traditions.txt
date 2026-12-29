@@ -1,0 +1,269 @@
+﻿tradition_clan_estates = {
+	category = societal
+
+	layers = {
+		0 = diplo
+		1 = mena
+		4 = forest.dds
+	}
+
+	# always was always will be
+	is_shown = {
+		scope:character = {
+			culture_has_aboriginal_heritage_pillar_trigger = yes
+		}
+	}
+	
+	parameters = {
+		cannot_disherit = yes
+ 		landing_house_members_gives_renown = yes
+		landing_house_members_give_prestige = yes
+		penalty_for_revoking_titles_from_house_members = yes
+		can_hold_corroboree = yes
+	}
+	
+	county_modifier = {
+		
+	}
+}
+	
+tradition_yolngu_law = {
+	category = regional
+
+	layers = {
+		0 = diplo
+		1 = mena
+		4 = yolnguguys.dds
+	}
+
+	# always was always will be
+	is_shown = {
+		has_cultural_pillar = heritage_yolngu
+	}
+	
+	parameters = {
+		cannot_disherit = yes
+ 		landing_house_members_gives_renown = yes
+		landing_house_members_give_prestige = yes
+		penalty_for_revoking_titles_from_house_members = yes
+		wanderers_gain_extra_economic_skills = yes
+		can_hold_corroboree = yes
+	}
+	
+	character_modifier = {
+		diplomatic_range_mult = 0.1
+	}
+	
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	
+	ai_will_do = { value = 0 }
+}
+
+tradition_active_songlines = {
+	category = regional
+
+	layers = {
+		0 = diplo
+		1 = mena
+		4 = yolnguguys.dds
+	}
+
+	# always was always will be
+	is_shown = {
+		scope:character = {
+			culture_has_aboriginal_heritage_pillar_trigger = yes
+		}
+	}
+	
+	parameters = {
+		wanderers_learn_languages = yes
+		wanderers_gain_extra_economic_skills = yes
+		mendicant_mystics_may_appear = yes
+		more_likely_to_leave_court = yes
+		can_hold_corroboree = yes
+		tells_stories = yes
+	}
+	
+	character_modifier = {
+		diplomatic_range_mult = 0.2
+		character_travel_speed_mult = 0.10
+	}
+	
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	
+	ai_will_do = { value = 0 }
+}
+
+tradition_corroboree = {
+	category = regional
+
+	layers = {
+		0 = diplo
+		1 = mena
+		4 = corroboree.dds
+	}
+
+	# always was always will be
+	is_shown = {
+		scope:character = {
+			culture_has_aboriginal_heritage_pillar_trigger = yes
+		}
+	}
+	
+	parameters = {
+		can_hold_corroboree = yes
+		tells_stories = yes
+	}
+	
+	character_modifier = {
+		direct_vassal_opinion = 5
+		close_relative_opinion = 10
+	}
+	
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	
+	ai_will_do = { value = 0 }
+}
+
+tradition_six_seasons = {
+	category = regional
+
+	layers = {
+		0 = learning
+		1 = mena
+		4 = yolnguguys.dds
+	}
+	is_shown = {
+		has_mpo_dlc_trigger = yes
+		scope:character = {
+			culture_has_aboriginal_heritage_pillar_trigger = yes
+		}
+	}
+	can_pick = {
+		scope:character = {
+			government_has_flag = government_is_nomadic
+		}	
+	}
+	parameters = {
+		increased_astronomer_aptitude = yes
+		can_hold_corroboree = yes
+	}
+	character_modifier = {
+		herd_capacity_mult = -0.2
+		character_travel_safety_mult = 0.2
+		defender_advantage = 5
+
+	}
+	county_modifier = { 
+		county_fertility_growth_mult = medium_culture_county_fertility_value_mult
+	}
+
+		
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+			if = {
+				limit = {
+					NOR = {
+						culture_pillar:ethos_egalitarian = { is_in_list = traits }
+						culture_pillar:ethos_spiritual = { is_in_list = traits }
+					}
+				}
+				add = {
+					value = tradition_incompatible_ethos_penalty
+					desc = not_spiritual_or_egalitarian_desc
+				}
+			}
+
+			if = {
+				limit = {
+					culture_tradition_reduction_trigger = { TRADITION = tradition_six_seasons}
+				}
+				multiply = {
+					value = 0.5
+					desc = inspired_by_culture_desc
+				}
+			}
+			
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	
+}
+
+tradition_always_was = {
+	category = societal
+
+	layers = {
+		0 = diplo
+		1 = mena
+		4 = forest.dds
+	}
+
+	# always was always will be
+	is_shown = {
+		scope:character = {
+			culture_has_aboriginal_heritage_pillar_trigger = yes
+		}
+	}
+	
+	parameters = {
+		wanderers_learn_languages = yes
+		extra_language_cap = yes
+	}
+	
+	county_modifier = {
+		drylands_development_growth_factor = 0.1
+		floodplains_development_growth_factor = 0.1
+		desert_development_growth_factor = 0.1
+		plains_development_growth_factor = 0.1
+		forest_development_growth_factor = 0.1
+
+	}
+	
+	cost = {
+		prestige = {
+			add = {
+				value = tradition_base_cost
+				desc = BASE
+				format = "BASE_VALUE_FORMAT"
+			}
+		}
+	}
+	
+	ai_will_do = { value = 0 }
+}

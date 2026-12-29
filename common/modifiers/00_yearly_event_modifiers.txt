@@ -51,7 +51,7 @@ yearly_benevolent_forgiveness_modifier = {
 }
 
 yearly_close_watch_modifier = {
-	icon = intrigue_negative
+	icon = intrigue_positive
 	hostile_scheme_phase_duration_add = minor_scheme_phase_duration_malus_value
 }
 
@@ -63,7 +63,6 @@ yearly_improved_impressions_modifier = {
 yearly_pious_liege_modifier = {
 	icon = learning_positive
 	theocracy_government_vassal_opinion = 20
-	ecclesiastical_government_vassal_opinion = 20
 }
 
 yearly_befriending_fellow_vassals_modifier = {
@@ -244,7 +243,7 @@ useful_herbs = {
 ###FOOTBALL EVENT MODIFIERS
 
 performance_enhancers_modifier = {
-	icon = prowess_mixed
+	icon = prowess_positive
 	prowess = 10
 	health = -0.1
 }

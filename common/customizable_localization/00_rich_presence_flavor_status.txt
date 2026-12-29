@@ -234,9 +234,9 @@
 	text = { # Admin Government - Scheming
 		trigger = {
 			top_liege != this
-			government_has_mechanic = administrative
+			government_allows = administrative
 			highest_held_title_tier >= tier_duchy
-			liege = { government_has_mechanic = administrative }
+			liege = { government_allows = administrative }
 			any_scheme = {
 				intrigue_scheme_trigger = yes
 			}
@@ -559,9 +559,9 @@
 	text = { # Admin Government - Scheming
 		trigger = {
 			top_liege != this
-			government_has_mechanic = administrative
+			government_allows = administrative
 			highest_held_title_tier >= tier_duchy
-			liege = { government_has_mechanic = administrative }
+			liege = { government_allows = administrative }
 			any_scheme = {
 				intrigue_scheme_trigger = yes
 			}
@@ -652,9 +652,9 @@
 	text = { # Admin Government
 		trigger = {
 			top_liege != this
-			government_has_mechanic = administrative
+			government_allows = administrative
 			highest_held_title_tier >= tier_duchy
-			liege = { government_has_mechanic = administrative }
+			liege = { government_allows = administrative }
 		}
 		localization_key = rich_presence_admin
 	}

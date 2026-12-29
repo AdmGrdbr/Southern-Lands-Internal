@@ -6772,7 +6772,7 @@ tour_grounds_events.3031 = {
 				factor = 0
 				OR = {
 					has_trait = patient
-					has_trait = erudite
+					has_trait = scholar
 					has_trait = diligent
 				}
 			}
@@ -7053,7 +7053,7 @@ tour_grounds_events.3070 = {
 
 	option = { # Fascinating, there is so much I can learn from this!
 		name = tour_grounds_events.3070.a
-		trigger = { has_trait = erudite }
+		trigger = { has_trait = scholar }
 		add_character_modifier = {
 			modifier = liesurely_studies
 			years = 15
@@ -7300,7 +7300,7 @@ tour_grounds_events.3080 = {
 
 	option = { # Fascinating, there is so much I can learn from this!
 		name = tour_grounds_events.3080.a
-		trigger = { has_trait = erudite }
+		trigger = { has_trait = scholar }
 		add_character_modifier = {
 			modifier = military_studies
 			years = 15
@@ -7356,7 +7356,7 @@ tour_grounds_events.3080 = {
 		name = tour_grounds_events.3080.c
 		trigger = {
 			NOT = {
-				has_trait = erudite
+				has_trait = scholar
 			}
 		}
 		duel = {

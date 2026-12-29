@@ -92,7 +92,7 @@ irrigated_oasis_modifier = {
 }
 
 guarded_irrigated_oasis_modifier = {
-	icon = county_modifier_development_mixed
+	icon = county_modifier_development_positive
 	development_growth_factor = small_development_growth_gain
 	county_fertility_growth_mult = small_county_fertility_growth_gain
 	county_opinion_add = -10
@@ -111,14 +111,14 @@ county_chastised_beloved_adventurer_modifier = {
 }
 
 county_increased_presence_modifier = {
-	icon = county_modifier_control_mixed
+	icon = county_modifier_control_positive
 	county_opinion_add = -20
 	monthly_county_control_growth_add = 0.75
 	travel_danger = -5
 }
 
 county_confident_in_humanity_modifier = {
-	icon = county_modifier_opinion_mixed
+	icon = county_modifier_opinion_positive
 	county_opinion_add = 25
 	monthly_county_control_decline_add = -0.1
 }
@@ -205,14 +205,14 @@ entertained_peasants = {
 }
 
 scared_peasants = {
-	icon = county_modifier_control_mixed
+	icon = county_modifier_control_positive
 	county_opinion_add = -5
 	monthly_county_control_growth_add = 0.6
 	travel_danger = 5
 }
 
 ugly_statue = {
-	icon = county_modifier_opinion_mixed
+	icon = county_modifier_opinion_positive
 	county_opinion_add = 15
 	monthly_county_control_growth_add = 0.3
 	development_growth_factor = -0.5
@@ -249,7 +249,7 @@ inspired_by_tales = {
 }
 
 optimized_weighting_sucess = {
-	icon = county_modifier_development_mixed
+	icon = county_modifier_development_positive
 	development_growth_factor = -0.1
 	tax_mult = 0.15
 }

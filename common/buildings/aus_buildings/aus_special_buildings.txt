@@ -1,0 +1,1724 @@
+﻿#####################
+# SPECIAL BUILDINGS #
+#####################
+# Port Arthur 
+# Sydney Opera House
+# Parliament House
+# Australia War Memorial
+# Darwin Cenotaph
+# Sydney Bridge
+# Fremantle Gaol
+## ZEALANDIA
+# Auckland Sky Tower
+# Wellington Beehive
+# Christchurch Bridge of Remembrance
+# Dunedin Octagon
+# Hobbiton
+
+## Universities
+# Generic University
+# Uni of Sydney
+# Uni of Melbourne
+# Uni of Adelaide
+# Uni of Queensland
+# Uni of Westralia
+## Great Dams
+# Wyvenhoe Dam
+# Canning Dam
+# Snowy Mountains Scheme
+
+# AUSTRALIA
+  ## TAS
+   ## Port Arthur
+	port_arthur_01 = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_port_arthur_01.dds"
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		next_building = port_arthur_02
+
+		cost_gold = 3000
+
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.1
+			monthly_prestige_gain_mult = 0.1
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder
+	}
+	port_arthur_02 = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_port_arthur_02.dds"
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+
+		cost_gold = 2000
+
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.2
+			monthly_prestige_gain_mult = 0.1
+			naval_movement_speed_mult = 0.25
+			knight_effectiveness_mult = 0.2
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.06
+			tax_mult = 0.3
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+			fort_level = good_building_fort_level_tier_1
+			monthly_income = 2
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder
+	}
+
+   ## Hobart: Theatre Royal # TODO
+	hobart_theatre = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_port_arthur_01.dds" # TODO
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.1
+			monthly_prestige_gain_mult = 0.1
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder	
+	}
+
+  ## NSW
+   ## Sydney Opera House
+
+	opera_house_01 = {
+		
+        asset = {
+            type = pdxmesh
+            name = "sydney_opera_house_mesh"
+        }
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_opera_house_01.dds"
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		next_building = opera_house_02
+
+		cost_gold = 3000
+
+		character_modifier = {
+			different_culture_opinion = 5
+			same_faith_opinion = 10
+			different_faith_opinion = 5
+			monthly_piety = 0.5
+			tax_mult = 0.2
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+			county_opinion_add = 5
+		}
+		
+		province_modifier = {
+			monthly_income = 10
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder
+	}
+	opera_house_02 = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_opera_house_02.dds"
+
+		# asset = {
+		# 	type = entity
+		# 	name = "sydney_opera_entity"
+		# }
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		next_building = opera_house_03
+
+		cost_gold = 2000
+
+		character_modifier = {
+			different_culture_opinion = 10
+			same_faith_opinion = 10
+			different_faith_opinion = 10
+			monthly_piety = 1
+			tax_mult = 0.3
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.1
+			county_opinion_add = 10
+		}
+		
+		province_modifier = {
+			monthly_income = 15
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder
+	}
+	opera_house_03 = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_opera_house_03.dds"
+
+		# asset = {
+		# 	type = entity
+		# 	name = "sydney_opera_entity"
+		# }
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+
+		cost_gold = 2500
+
+		character_modifier = {
+			different_culture_opinion = 20
+			same_faith_opinion = 20
+			different_faith_opinion = 20
+			monthly_piety = 2
+			tax_mult = 0.5
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.2
+			county_opinion_add = 15
+		}
+		
+		province_modifier = {
+			monthly_income = 22
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder
+	}
+
+   ## Sydney Bridge
+	sydney_bridge_01 = {
+
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "building_special_tower_of_london_mesh" #TODO_CD_ERCC
+		# }
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_london_bridge.dds" #TODO_CD_ERCC
+		
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+
+		can_construct = {
+			scope:holder.culture = {
+				has_innovation = innovation_development_01
+			}
+		}
+		
+		cost_gold = 1000
+
+		next_building = sydney_bridge_02
+
+		character_modifier = {
+			cultural_head_fascination_mult = 0.1
+			parochial_opinion = 5
+			legitimacy_gain_mult = 0.05
+		}
+		province_modifier = {
+			travel_danger = -10
+		}
+		county_modifier = {
+			development_growth = 0.10
+			development_growth_factor = 0.10
+			tax_mult = 0.05
+			county_opinion_add = 5
+		}
+		
+		ai_value = {
+			base = 100
+			modifier = { # Fill all building slots before going for special buildings
+				factor = 0
+				free_building_slots > 0
+			}
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_learning
+	}
+	sydney_bridge_02 = {
+
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "building_special_tower_of_london_mesh" #TODO_CD_ERCC
+		# }
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_london_bridge.dds" #TODO_CD_ERCC
+		
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+
+		can_construct = {
+			scope:holder.culture = {
+				has_innovation = innovation_development_03
+			}
+		}
+		
+		cost_gold = 2000
+
+		character_modifier = {
+			cultural_head_fascination_mult = 0.5
+			parochial_opinion = 5
+			legitimacy_gain_mult = 0.1
+		}
+		province_modifier = {
+			travel_danger = -30
+		}
+		county_modifier = {
+			development_growth = 0.25
+			development_growth_factor = 0.20
+			tax_mult = 0.1
+			county_opinion_add = 10
+		}
+		
+		ai_value = {
+			base = 100
+			modifier = { # Fill all building slots before going for special buildings
+				factor = 0
+				free_building_slots > 0
+			}
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_learning
+	}
+
+   ## Newcastle Port # TODO
+	newcastle_port = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_port_arthur_01.dds" # TODO
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.1
+			monthly_prestige_gain_mult = 0.1
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder	
+	}
+
+  ## ACT
+   ## Canberra: Parliament House
+	parliament_house_old = {
+		construction_time = very_slow_construction_time
+
+		type_icon = "parliament_house.dds"
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+
+		cost_gold = 1000
+
+		character_modifier = {
+			learning_per_prestige_level = 1
+		}
+
+		county_modifier = {
+			development_growth_factor = 0.3
+			development_growth = 0.15
+			tax_mult = 0.5
+			hostile_raid_time = 0.5
+		}
+
+		province_modifier = {
+			#garrison_size = 0.25
+			garrison_size = 0.5
+			fort_level = 3
+			#levy_size = 0.25
+			levy_size = -0.25
+			defender_holding_advantage = 10
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		next_building = parliament_house_new
+
+		type = special
+	}
+	parliament_house_new = {
+		construction_time = very_slow_construction_time
+
+		type_icon = "parliament_house.dds"
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+			culture = {
+				has_innovation = innovation_hoardings
+			}
+		}
+
+		cost_gold = 1500
+
+		character_modifier = {
+			learning_per_prestige_level = 1
+		}
+
+		county_modifier = {
+			development_growth_factor = 0.3
+			development_growth = 0.15
+			tax_mult = 0.5
+			hostile_raid_time = 1.5
+		}
+
+		province_modifier = {
+			garrison_size = 0.25
+			#garrison_size = 0.5
+			fort_level = 4
+			levy_size = 0.25
+			#levy_size = -0.8
+			defender_holding_advantage = 10
+		}
+
+		ai_value = {
+			base = 50
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_religious
+	}
+   ## Canberra: Australian War Memorial #TODO
+	australian_war_memorial = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_building_cenotaph.dds"
+
+		show_disabled = yes
+
+		cost_gold = 1000
+
+		character_modifier = {
+			levy_reinforcement_rate_same_faith = 0.15
+			monthly_county_control_growth_factor = 0.05
+			knight_effectiveness_mult = 0.15
+			levy_reinforcement_rate = 0.1
+			men_at_arms_maintenance = -0.025
+		}
+
+		county_modifier = {
+			levy_size = 0.2
+		}
+
+		province_modifier = {
+			levy_size = 1
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_religious
+	}
+
+  ## NT
+   ## Darwin Cenotaph
+	darwin_cenotaph = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_building_cenotaph.dds"
+
+		show_disabled = yes
+
+		cost_gold = 1000
+
+		character_modifier = {
+			levy_reinforcement_rate_same_faith = 0.15
+			monthly_county_control_growth_factor = 0.05
+			knight_effectiveness_mult = 0.15
+			levy_reinforcement_rate = 0.1
+			men_at_arms_maintenance = -0.025
+		}
+
+		county_modifier = {
+			levy_size = 0.2
+		}
+
+		province_modifier = {
+			levy_size = 1
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_religious
+	}
+  
+  ## WA
+   ## Fremantle Gaol
+	fremantle_gaol_01 = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_port_arthur_01.dds" # TODO
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		next_building = fremantle_gaol_02
+
+		cost_gold = 3000
+
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.1
+			monthly_prestige_gain_mult = 0.1
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder	
+	}
+	fremantle_gaol_02 = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_port_arthur_02.dds" # TODO
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+
+		cost_gold = 2000
+
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.2
+			monthly_prestige_gain_mult = 0.1
+			naval_movement_speed_mult = 0.25
+			knight_effectiveness_mult = 0.2
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.06
+			tax_mult = 0.3
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+			fort_level = good_building_fort_level_tier_1
+			monthly_income = 2
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder
+	}
+
+  ## QLD
+   ## Brisbane CBD # TODO
+	brisbane_cbd_01 = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_brisbane_cbd_01.dds" # TODO
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+		next_building = brisbane_cbd_02
+
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.1
+			monthly_prestige_gain_mult = 0.1
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder	
+	}
+	brisbane_cbd_02 = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_brisbane_cbd_02.dds" # TODO
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+		next_building = brisbane_cbd_03
+		
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.1
+			monthly_prestige_gain_mult = 0.1
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder	
+	}
+	brisbane_cbd_03 = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_brisbane_cbd_03.dds" # TODO
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.1
+			monthly_prestige_gain_mult = 0.1
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder	
+	}
+
+   ## Sunshine: Australia Zoo #TODO
+	australia_zoo = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_port_arthur_01.dds" # TODO
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.1
+			monthly_prestige_gain_mult = 0.1
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder	
+	}
+  ## VIC
+   ## Melbourne: Victoria Trade Hall #TODO
+	melbourne_tradehall  = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_port_arthur_01.dds" # TODO
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.1
+			monthly_prestige_gain_mult = 0.1
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder	
+	}
+   ## Sorrento: Fort Pearce and Napean #TODO
+	fort_pearce_napean  = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_fort_pearce.dds" # TODO
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.1
+			monthly_prestige_gain_mult = 0.1
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder	
+	}
+   ## Fort Pearce and Napean #TODO
+	fort_queenscliff  = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_fort_pearce.dds" # TODO
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.1
+			monthly_prestige_gain_mult = 0.1
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder	
+	}
+
+  ## SA
+   ## Fort Glanville #TODO
+	fort_glanville  = {
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_fort_glanville.dds" # TODO
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+
+		character_modifier = {
+			monthly_county_control_growth_factor = 0.1
+			monthly_prestige_gain_mult = 0.1
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.05
+		}
+		
+		province_modifier = {
+			defender_holding_advantage = 5
+			stationed_maa_toughness_mult = 0.05
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_wonder	
+	}
+
+### ZEALANDIA
+## Auckland Sky Tower
+	auckland_skytower = { # TODO
+
+		asset = {
+			type = pdxmesh
+			name = "fp4_legendary_western_watchtower_01_a_mesh"
+		}
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_building_legendary_watchtower.dds"
+
+		can_construct = {
+			always = no
+		}
+		is_enabled = {
+			always = yes
+		}
+
+		cost = {
+			gold = 1000
+			prestige = 1000
+		}
+
+		county_modifier = {
+			tax_mult = 0.1
+			development_growth_factor = 0.1
+			supply_limit = 2000
+			hostile_raid_time = 0.35
+		}
+
+		province_modifier = {
+			stationed_maa_toughness_add = 10
+			stationed_maa_toughness_mult = 0.2
+			stationed_maa_damage_add = 10
+			stationed_maa_damage_mult = 0.2
+			fort_level = 4
+			garrison_size = 2
+			travel_danger = -25
+		}
+
+		ai_value = {
+			base = 100
+			modifier = { # Fill all building slots before going for special buildings
+				factor = 0
+				free_building_slots > 0
+			}
+		}
+
+		type = special
+
+		#flag = travel_point_of_interest_martial
+	}
+
+## The Beehive Wellington
+	wellington_beehive = { #TODO
+
+		asset = {
+			type = pdxmesh
+			name = "building_special_colosseum_mesh"
+		}
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_colosseum.dds"
+		
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+
+		character_modifier = {
+			army_maintenance_mult = -0.05 # 'Stealing' the metal from the colosseum building itself
+		}
+		
+		province_modifier = {
+			build_speed = -0.1 # 'Stealing' the metal from the colosseum building itself
+		}
+		
+		ai_value = {
+			base = 100
+			modifier = { # Fill all building slots before going for special buildings
+				factor = 0
+				free_building_slots > 0
+			}
+		}
+		
+		type = special
+
+		flag = travel_point_of_interest_martial
+	}
+## Christchurch Bridge of Remembrance
+	christchurch_bridge = {
+
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "building_special_tower_of_london_mesh" #TODO_CD_ERCC
+		# }
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_london_bridge.dds" #TODO_CD_ERCC
+		
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+
+		can_construct = {
+			scope:holder.culture = {
+				has_innovation = innovation_development_01
+			}
+		}
+		
+		cost_gold = 1000
+
+		character_modifier = {
+			cultural_head_fascination_mult = 0.5
+			parochial_opinion = 5
+			legitimacy_gain_mult = 0.05
+		}
+		province_modifier = {
+			travel_danger = -10
+		}
+		county_modifier = {
+			development_growth = 0.10
+			development_growth_factor = 0.10
+			tax_mult = 0.05
+			county_opinion_add = 5
+		}
+		
+		ai_value = {
+			base = 100
+			modifier = { # Fill all building slots before going for special buildings
+				factor = 0
+				free_building_slots > 0
+			}
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_learning
+	}
+
+## Dunedin Octagon
+	dunedin_octagon = {
+
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "building_special_tower_of_london_mesh" #TODO_CD_ERCC
+		# }
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_octagon.dds"
+		
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+
+		can_construct = {
+			scope:holder.culture = {
+				has_innovation = innovation_development_01
+			}
+		}
+		
+		cost_gold = 1000
+
+		character_modifier = {
+			cultural_head_fascination_mult = 0.5
+			parochial_opinion = 5
+			legitimacy_gain_mult = 0.05
+		}
+		province_modifier = {
+			travel_danger = -10
+		}
+		county_modifier = {
+			development_growth = 0.10
+			development_growth_factor = 0.10
+			tax_mult = 0.05
+			county_opinion_add = 5
+		}
+		
+		ai_value = {
+			base = 100
+			modifier = { # Fill all building slots before going for special buildings
+				factor = 0
+				free_building_slots > 0
+			}
+		}
+
+		type = special
+
+		flag = travel_point_of_interest_learning
+	}
+	
+## Hobbiton
+	wonder_bag_end = { # Smial of Bag End
+		type_icon = "icon_building_bag_end.dds"
+		construction_time = standard_construction_time
+		cost_gold = 800
+		cost_prestige = 500
+
+		can_construct = {
+			building_requirement_castle_city_church = { LEVEL = 01 }
+		}
+
+		province_modifier = {
+			monthly_income = 0.7
+		}
+
+		character_modifier = {
+			dynasty_opinion = 30
+			monthly_prestige = 0.2
+		}
+
+		# Make feasts cost less?
+
+		is_enabled = {
+			always = yes
+		}
+
+		ai_value = {
+			base = 100
+		}
+		type = special
+		flag = travel_point_of_interest_diplomatic
+	}
+
+## Waitangi Treaty Grounds
+	waitangi_treaty_grounds = { #TODO
+
+		construction_time = very_slow_construction_time
+
+		type_icon = "icon_structure_colosseum.dds"
+		
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+
+		character_modifier = {
+			army_maintenance_mult = -0.05 # 'Stealing' the metal from the colosseum building itself
+		}
+		
+		province_modifier = {
+			build_speed = -0.1 # 'Stealing' the metal from the colosseum building itself
+		}
+		
+		ai_value = {
+			base = 100
+			modifier = { # Fill all building slots before going for special buildings
+				factor = 0
+				free_building_slots > 0
+			}
+		}
+		
+		type = special
+
+		flag = travel_point_of_interest_martial
+	}
+
+###########################
+### Special Univerities ###
+
+	# this = title:b_sydney # 321
+	# this = title:b_melbourne # 22
+	# this = title:b_indooroopilly #3119 #QLD
+	# this = title:b_joondalup #5277 #WA
+	# this = title:b_south_adelaide #888
+
+	generic_university = {
+		construction_time = very_slow_construction_time
+		effect_desc = {
+			desc = unlocks_building_desc
+			triggered_desc = {
+				trigger = { has_dlc_feature = tours_and_tournaments }
+				desc = university_toto_effect_desc
+			}
+			triggered_desc = {
+				trigger = { has_dlc_feature = royal_court }
+				desc = university_roco_effect_desc
+			}
+			desc = university_effect_desc
+		}
+
+		type_icon = "icon_building_university.dds"
+		
+		can_construct_potential = {
+			building_requirement_tribal = no
+			building_university_requirement = yes
+		}
+		
+		can_construct = {
+			scope:holder = {
+				highest_held_title_tier >= tier_duchy
+				prestige_level >= 4
+			}
+			county = {
+				development_level >= 30
+			}
+		}
+		
+		show_disabled = yes
+		
+		on_complete = {
+			county.holder = {
+				save_scope_as = founder
+
+				found_university_decision_event_effect = yes
+
+				every_player = {
+					limit = {
+						NOT = { this = scope:founder }
+						is_within_diplo_range = { CHARACTER = scope:founder }
+					}
+					trigger_event = major_decisions.2002
+				}
+			}
+		}
+		
+		cost_gold = 1000
+
+		character_modifier = {
+			learning_per_prestige_level = 1
+			monthly_lifestyle_xp_gain_mult = 0.1
+			cultural_head_fascination_mult = 0.05
+			monthly_dynasty_prestige = 0.25
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.1
+			development_growth = 0.1
+		}
+		
+		ai_value = {
+			base = 8
+			modifier = { # Fill all building slots before going for special buildings
+				factor = 0
+				free_building_slots > 0
+			}
+		}
+		
+		type = special
+
+		flag = travel_point_of_interest_learning
+	}
+
+	university_of_sydney = {
+		construction_time = very_slow_construction_time
+		effect_desc = {
+			desc = unlocks_building_desc
+			triggered_desc = {
+				trigger = { has_dlc_feature = tours_and_tournaments }
+				desc = university_toto_effect_desc
+			}
+			triggered_desc = {
+				trigger = { has_dlc_feature = royal_court }
+				desc = university_roco_effect_desc
+			}
+			desc = university_effect_desc
+		}
+
+		type_icon = "icon_building_university.dds"
+		
+		can_construct_potential = {
+			building_requirement_tribal = no
+			building_university_requirement = yes
+		}
+		
+		can_construct = {
+		}
+		
+		show_disabled = yes
+		
+		cost_gold = 1000
+
+		character_modifier = {
+			learning_per_prestige_level = 1
+			diplomacy_per_prestige_level = 1
+			monthly_lifestyle_xp_gain_mult = 0.1
+			cultural_head_fascination_mult = 0.05
+			monthly_dynasty_prestige = 0.25
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.2
+			development_growth = 0.3
+		}
+		
+		ai_value = {
+			base = 100
+			modifier = { # Fill all building slots before going for special buildings
+				factor = 0
+				free_building_slots > 0
+			}
+		}
+		
+		type = special
+
+		flag = travel_point_of_interest_learning
+	}
+
+	university_of_melbourne = {
+		construction_time = very_slow_construction_time
+		effect_desc = {
+			desc = unlocks_building_desc
+			triggered_desc = {
+				trigger = { has_dlc_feature = tours_and_tournaments }
+				desc = university_toto_effect_desc
+			}
+			triggered_desc = {
+				trigger = { has_dlc_feature = royal_court }
+				desc = university_roco_effect_desc
+			}
+			desc = university_effect_desc
+		}
+
+		type_icon = "icon_building_university.dds"
+		
+		can_construct_potential = {
+			building_requirement_tribal = no
+			building_university_requirement = yes
+		}
+		
+		can_construct = {
+		}
+		
+		show_disabled = yes
+		
+		cost_gold = 1000
+
+		character_modifier = {
+			learning_per_prestige_level = 1
+			diplomacy_per_prestige_level = 1
+			monthly_lifestyle_xp_gain_mult = 0.1
+			cultural_head_fascination_mult = 0.05
+			monthly_dynasty_prestige = 0.25
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.2
+			development_growth = 0.3
+		}
+		
+		ai_value = {
+			base = 100
+			modifier = { # Fill all building slots before going for special buildings
+				factor = 0
+				free_building_slots > 0
+			}
+		}
+		
+		type = special
+
+		flag = travel_point_of_interest_learning
+	}
+
+	university_of_adelaide = {
+		construction_time = very_slow_construction_time
+		effect_desc = {
+			desc = unlocks_building_desc
+			triggered_desc = {
+				trigger = { has_dlc_feature = tours_and_tournaments }
+				desc = university_toto_effect_desc
+			}
+			triggered_desc = {
+				trigger = { has_dlc_feature = royal_court }
+				desc = university_roco_effect_desc
+			}
+			desc = university_effect_desc
+		}
+
+		type_icon = "icon_building_university.dds"
+		
+		can_construct_potential = {
+			building_requirement_tribal = no
+			building_university_requirement = yes
+		}
+		
+		can_construct = {
+		}
+		
+		show_disabled = yes
+		
+		cost_gold = 1000
+
+		character_modifier = {
+			learning_per_prestige_level = 1
+			diplomacy_per_prestige_level = 1
+			monthly_lifestyle_xp_gain_mult = 0.1
+			cultural_head_fascination_mult = 0.05
+			monthly_dynasty_prestige = 0.25
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.2
+			development_growth = 0.3
+		}
+		
+		ai_value = {
+			base = 100
+			modifier = { # Fill all building slots before going for special buildings
+				factor = 0
+				free_building_slots > 0
+			}
+		}
+		
+		type = special
+
+		flag = travel_point_of_interest_learning
+	}
+
+	university_of_queensland = {
+		construction_time = very_slow_construction_time
+		effect_desc = {
+			desc = unlocks_building_desc
+			triggered_desc = {
+				trigger = { has_dlc_feature = tours_and_tournaments }
+				desc = university_toto_effect_desc
+			}
+			triggered_desc = {
+				trigger = { has_dlc_feature = royal_court }
+				desc = university_roco_effect_desc
+			}
+			desc = university_effect_desc
+		}
+
+		type_icon = "icon_building_university.dds"
+		
+		can_construct_potential = {
+			building_requirement_tribal = no
+			building_university_requirement = yes
+		}
+		
+		can_construct = {
+		}
+		
+		show_disabled = yes
+		
+		cost_gold = 1000
+
+		character_modifier = {
+			learning_per_prestige_level = 1
+			diplomacy_per_prestige_level = 1
+			monthly_lifestyle_xp_gain_mult = 0.1
+			cultural_head_fascination_mult = 0.05
+			monthly_dynasty_prestige = 0.25
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.2
+			development_growth = 0.3
+		}
+		
+		ai_value = {
+			base = 100
+			modifier = { # Fill all building slots before going for special buildings
+				factor = 0
+				free_building_slots > 0
+			}
+		}
+		
+		type = special
+
+		flag = travel_point_of_interest_learning
+	}
+
+	university_of_westralia = {
+		construction_time = very_slow_construction_time
+		effect_desc = {
+			desc = unlocks_building_desc
+			triggered_desc = {
+				trigger = { has_dlc_feature = tours_and_tournaments }
+				desc = university_toto_effect_desc
+			}
+			triggered_desc = {
+				trigger = { has_dlc_feature = royal_court }
+				desc = university_roco_effect_desc
+			}
+			desc = university_effect_desc
+		}
+
+		type_icon = "icon_building_university.dds"
+		
+		can_construct_potential = {
+			building_requirement_tribal = no
+			building_university_requirement = yes
+		}
+		
+		can_construct = {
+		}
+		
+		show_disabled = yes
+		
+		cost_gold = 1000
+
+		character_modifier = {
+			learning_per_prestige_level = 1
+			diplomacy_per_prestige_level = 1
+			monthly_lifestyle_xp_gain_mult = 0.1
+			cultural_head_fascination_mult = 0.05
+			monthly_dynasty_prestige = 0.25
+		}
+		
+		county_modifier = {
+			development_growth_factor = 0.2
+			development_growth = 0.3
+		}
+		
+		ai_value = {
+			base = 100
+			modifier = { # Fill all building slots before going for special buildings
+				factor = 0
+				free_building_slots > 0
+			}
+		}
+		
+		type = special
+
+		flag = travel_point_of_interest_learning
+	}
+
+##################
+### Great Dams ###
+
+	# Main supply of Water for Brisbane
+	# Total Capacity of 3.132 million megalitres
+	wivenhoe_dam = {
+		construction_time = very_slow_construction_time
+
+		type_icon = "great_dam.dds"
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+
+		#region_brisbane_river_modifier = {}
+
+		county_modifier = {
+			tax_mult = 0.2
+			development_growth_factor = 0.2
+			development_growth = 0.15
+		}
+		
+		province_modifier = {
+			monthly_income = 2
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+	}
+
+	# Major supply of Water for Perth #20%
+	# Total Capacity of 90.5 billion litres
+	canning_dam = {
+		construction_time = very_slow_construction_time
+
+		type_icon = "great_dam.dds"
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+
+		#region_swan_river_modifier = {}
+
+		county_modifier = {
+			tax_mult = 0.2
+			development_growth_factor = 0.2
+			development_growth = 0.15
+		}
+		
+		province_modifier = {
+			monthly_income = 2
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+	}
+
+	# Main supply of Water for Sydney #80%
+	# Total Capacity of 2031 gigalitres
+	# warragamba_dam = {
+	# 	construction_time = very_slow_construction_time
+
+	# 	type_icon = "great_dam.dds"
+
+	# 	can_construct_potential = {
+	# 		building_requirement_tribal = no
+	# 	}
+		
+	# 	cost_gold = 3000
+
+	# 	#region_warragamba_river_modifier = {}
+
+	# 	county_modifier = {
+	# 		tax_mult = 0.2
+	# 		development_growth_factor = 0.2
+	# 		development_growth = 0.15
+	# 	}
+		
+	# 	province_modifier = {
+	# 		monthly_income = 2
+	# 	}
+
+	# 	ai_value = {
+	# 		base = 100
+	# 	}
+
+	# 	type = special
+	# }
+	## TODO AUS
+	# cardinia_dam = {
+	# 	construction_time = very_slow_construction_time
+
+	# 	type_icon = "great_dam.dds"
+
+	# 	can_construct_potential = {
+	# 		building_requirement_tribal = no
+	# 	}
+		
+	# 	cost_gold = 3000
+
+	# 	#region_cardina_river_modifier = {}
+
+	# 	county_modifier = {
+	# 		tax_mult = 0.2
+	# 		development_growth_factor = 0.2
+	# 		development_growth = 0.15
+	# 	}
+		
+	# 	province_modifier = {
+	# 		monthly_income = 2
+	# 	}
+
+	# 	ai_value = {
+	# 		base = 100
+	# 	}
+
+	# 	type = special
+	# }
+
+	snowy_mountains_scheme = {
+		construction_time = very_slow_construction_time
+
+		type_icon = "great_dam.dds"
+
+		can_construct_potential = {
+			building_requirement_tribal = no
+		}
+		
+		cost_gold = 3000
+
+		#region_snowy_river_modifier = {}
+
+		#region_murray_river_modifier = {}
+
+		county_modifier = {
+			tax_mult = 0.2
+			development_growth_factor = 0.2
+			development_growth = 0.15
+		}
+		
+		province_modifier = {
+			monthly_income = 2
+		}
+
+		ai_value = {
+			base = 100
+		}
+
+		type = special
+	}
+

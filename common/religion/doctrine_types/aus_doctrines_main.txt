@@ -1,10 +1,6 @@
-﻿
+
 ### NEW
 	doctrine_gender_business = {
-		doctrine_group_type = doctrine_gender
-		index = 3
-		divergence = 20
-
 		piety_cost = {
 			value = faith_doctrine_cost_high
 			if = {
@@ -19,13 +15,7 @@
 			female_claims_are_weak = yes
 		}
 	}
-
-
-## Funeral Doctrine
 	doctrine_funeral_water_burial = {
-		doctrine_group_type = doctrine_funeral
-		index = 6
-		divergence = 2.5
 		piety_cost = {
 			value = faith_doctrine_cost_mid
 			if = {
@@ -37,11 +27,7 @@
 			water_burials_active = yes
 		}
 	}
-
 	doctrine_funeral_celebration_of_life = { # Life Celebrations
-		doctrine_group_type = doctrine_funeral
-		index = 7
-		divergence = 2.5
 		piety_cost = {
 			value = faith_doctrine_cost_mid
 			if = {
@@ -53,12 +39,7 @@
 			celebration_of_life_funeral = yes
 		}
 	}
-
 	doctrine_funeral_consecrative = { # State/Military-esque honors
-
-		doctrine_group_type = doctrine_funeral
-		index = 7
-		divergence = 2.5
 		piety_cost = {
 			value = faith_doctrine_cost_mid
 			if = {
@@ -70,13 +51,7 @@
 			consecrative_funeral = yes
 		}
 	}
-
 	doctrine_funeral_nature_burial = { # irl nature burials
-
-		doctrine_group_type = doctrine_funeral
-		index = 8
-		divergence = 2.5
-
 		piety_cost = {
 			value = faith_doctrine_cost_mid
 			if = {
@@ -91,12 +66,7 @@
 			negate_health_penalty_add = 0.25
 		}
 	}
-
 	doctrine_funeral_taboo = { # does not see funerals as something warranting hosting an activity
-		doctrine_group_type = doctrine_funeral
-		index = 9
-		divergence = 2.5
-		
 		piety_cost = {
 			value = faith_doctrine_cost_mid
 			if = {
@@ -119,8 +89,6 @@
 ### Special Tolerencies
 
 	special_doctrine_progressive_revelation = {
-		doctrine_group_type = special_tolerance
-
 		is_shown = {
 			has_doctrine = special_doctrine_progressive_revelation
 		}
@@ -138,8 +106,6 @@
 
 	# Judaism
 	special_doctrine_shema_yisrael = {
-		doctrine_group_type = special_tolerance
-
 		is_shown = {
 			has_doctrine = special_doctrine_shema_yisrael
 		}
@@ -149,14 +115,14 @@
 			custom_description = {
 				text = WITHIN_REASONABLE_BOUNDS
 				NOR = {
-					has_tenet = tenet_human_sacrifice
-					has_tenet = tenet_gruesome_festivals 
-					has_tenet = tenet_consolamentum 
-					has_tenet = tenet_sacrificial_ceremonies 
-					has_tenet = tenet_carnal_exaltation 
-					has_tenet = tenet_divine_marriage 
-					has_tenet = tenet_gnosticism 
-					has_tenet = tenet_ritual_cannibalism 
+					doctrine:tenet_human_sacrifice = { is_in_list = selected_doctrines }
+					doctrine:tenet_gruesome_festivals = { is_in_list = selected_doctrines }
+					doctrine:tenet_consolamentum = { is_in_list = selected_doctrines }
+					doctrine:tenet_sacrificial_ceremonies = { is_in_list = selected_doctrines }
+					doctrine:tenet_carnal_exaltation = { is_in_list = selected_doctrines }
+					doctrine:tenet_divine_marriage = { is_in_list = selected_doctrines }
+					doctrine:tenet_gnosticism = { is_in_list = selected_doctrines }
+					doctrine:tenet_ritual_cannibalism = { is_in_list = selected_doctrines }
 				}
 			}
 		}
@@ -172,8 +138,6 @@
 	# some Dharmic Faiths pass
 	# Polytheists don't pass
 	special_doctrine_supreme_being = {
-		doctrine_group_type = special_tolerance
-		
 		is_shown = {
 			has_doctrine = special_doctrine_supreme_being
 		}

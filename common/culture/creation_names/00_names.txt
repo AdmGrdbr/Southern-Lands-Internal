@@ -1,0 +1,139 @@
+﻿# Used in definition order
+# AUS TODO ?
+# Bogan Names
+## Bevan (QLD)
+## Booner (ACT)
+## Chigbugs (TAS)
+## Scozza (VIC)
+## Westie (NSW)
+## Yobbo
+## Eshays
+## Ockers
+## Grey Nomads
+
+
+##Aboriginal Groups
+# Eora
+# Yuggera
+# Kaurna
+# Larrakia
+# Kulin
+
+
+# Gunggari
+# Luritja
+# Ngunnawal
+# Arabana
+# Kokatha
+# Dhirari
+# Jandruwanta
+# Karlamay
+# Wanggamala
+# Alyawarra
+# Spinifex
+# Used in definition order
+
+nomadic_house_name = {
+	trigger = {
+		government_has_flag = government_is_nomadic
+	}
+}
+
+borderlander = {
+	trigger = {
+		capital_county = {
+			title_province = {
+				geographical_region = world_australia_northnsw
+			}
+		}
+	}
+}
+riverlander = {
+	trigger = {
+		capital_county = {
+			title_province = {
+				geographical_region = world_australia_murraydarling
+			}
+		}
+	}
+}
+channelman = {
+	trigger = {
+		capital_county = {
+			title_province = {
+				geographical_region = world_australia_easterndeserts_desertchannels
+			}
+		}
+	}
+}
+gladdie = {
+	trigger = {
+		capital_county.duchy = title:d_gladstone
+	}
+}
+coffie = {
+	trigger = {
+		capital_county.duchy = title:d_fitzroy
+	}
+}
+
+mirning = {
+	trigger = {
+		culture_has_aboriginal_heritage_pillar_trigger = yes
+		capital_county.duchy = title:d_mirning
+	}
+}
+# gunggari = { ## AUS TODO
+# 	trigger = {
+# 		scope:culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 		capital_county.duchy = title:d_mirning
+# 	}
+# }
+# ngunnawal = {
+# 	trigger = {
+# 		scope:culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 		capital_county.duchy = title:d_mirning
+# 	}
+# }
+# arabana = {
+# 	trigger = {
+# 		scope:culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 		capital_county.duchy = title:d_mirning
+# 	}
+# }
+# kokatha = {
+# 	trigger = {
+# 		scope:culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 		capital_county.duchy = title:d_mirning
+# 	}
+# }
+# dhirari = {
+# 	trigger = {
+# 		scope:culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 		capital_county.duchy = title:d_mirning
+# 	}
+# }
+# jandruwanta = {
+# 	trigger = {
+# 		scope:culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 		capital_county.duchy = title:d_mirning
+# 	}
+# }
+# karlamay = {
+# 	trigger = {
+# 		scope:culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 		capital_county.duchy = title:d_mirning
+# 	}
+# }
+# wanggamala = {
+# 	trigger = {
+# 		scope:culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 		capital_county.duchy = title:d_mirning
+# 	}
+# }
+# spinifex = {
+# 	trigger = {
+# 		scope:culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 		capital_county.duchy = title:d_mirning
+# 	}
+# }

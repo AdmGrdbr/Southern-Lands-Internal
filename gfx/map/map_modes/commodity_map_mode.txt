@@ -1,0 +1,90 @@
+﻿commodity_map_mode = {
+	color_mode = baronies
+	small_map_names = baronies
+	large_map_names = baronies
+	selection = holding
+	fill_in_impassable = no
+
+	barony_description = { 
+		first_valid = {
+			desc = {
+				triggered_desc = { 
+					trigger = {
+						building_plantation_coffee_requirement_terrain = yes
+					}
+					desc = commodity_map_mode_province_coffee
+				}
+			}
+			desc = {
+				triggered_desc = { 
+					trigger = {
+						building_plantation_sugar_cane_requirement_terrain = yes
+					}
+					desc = commodity_map_mode_province_sugar_cane
+				}
+			}
+			desc = {
+				triggered_desc = { 
+					trigger = {
+						building_plantation_wine_requirement_terrain = yes
+					}
+					desc = commodity_map_mode_province_wine
+				}
+			}
+			desc = {
+				triggered_desc = { 
+					trigger = {
+						building_plantation_olive_requirement_terrain = yes
+					}
+					desc = commodity_map_mode_province_olive
+				}
+			}
+			desc = {
+				triggered_desc = { 
+					trigger = {
+						building_pearl_requirement_terrain = yes
+					}
+					desc = commodity_map_mode_province_pearl
+				}
+			}
+			desc = {
+				triggered_desc = { 
+					trigger = {
+						building_lobster_requirement_terrain = yes
+					}
+					desc = commodity_map_mode_province_lobster
+				}
+			}
+			desc = {
+				triggered_desc = { 
+					trigger = {
+						building_wagyu_requirement_terrain = yes
+					}
+					desc = commodity_map_mode_province_wagyu
+				}
+			}
+			desc = {
+				triggered_desc = { 
+					trigger = {
+						terrain = farmlands
+					}
+					desc = commodity_map_mode_province_farmlands
+				}
+			}
+		}
+	}
+
+	gradient_parameters = {
+		zoom_step =					2
+		gradient_alpha_inside = 	1
+		gradient_alpha_outside = 	1
+		gradient_width = 			0.4
+		gradient_color_mult =		1
+		edge_width = 				0
+		edge_sharpness = 			0
+		edge_alpha = 				0
+		edge_color_mult = 			0
+		before_lighting_blend =		1
+		after_lighting_blend =		0.5
+	}
+}

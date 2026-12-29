@@ -1,0 +1,469 @@
+﻿alyawarre = {
+    color = {  206 91 68  }
+	created = 10.1.1
+    history_loc_override = aboriginal_history_loc  
+        
+    ethos = ethos_spiritual
+    heritage = heritage_western_desert
+    language = language_arranda
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_arrente
+	name_list = name_list_nyungan
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+
+    traditions = {
+		tradition_corroboree
+		tradition_zealous_people
+		tradition_wedding_ceremonies
+		tradition_dryland_dwellers
+		tradition_six_seasons
+	}
+
+	coa_gfx = { 
+	central_african_group_coa_gfx 
+	east_african_group_coa_gfx
+	}
+	building_gfx = {
+	african_building_gfx
+	}
+	clothing_gfx = {
+	african_clothing_gfx
+	western_clothing_gfx
+	}
+	unit_gfx = {
+	sub_sahran_unit_gfx
+	}
+
+	ethnicities = {
+		10 = papuan
+        
+	}
+}
+
+tjarra = {
+    color = {  232 106 148  }
+    created = 10.1.1
+    history_loc_override = aboriginal_history_loc  
+        
+    ethos = ethos_spiritual
+    heritage = heritage_western_desert
+    language = language_wati 
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	name_list = name_list_nyungan
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+        
+    traditions = {
+		tradition_tribe_unity
+		tradition_active_songlines
+		tradition_clan_estates
+		tradition_warrior_monks
+		tradition_six_seasons
+	}
+
+	coa_gfx = { 
+	central_african_group_coa_gfx 
+	east_african_group_coa_gfx
+	}
+	building_gfx = {
+	african_building_gfx
+	}
+	clothing_gfx = {
+	african_clothing_gfx
+	western_clothing_gfx
+	}
+	unit_gfx = {
+	sub_sahran_unit_gfx
+	}
+	 
+	ethnicities = {
+		10 = papuan
+        
+	}
+}
+
+anmatyerr = {
+    color = {  234 131 75  }
+	created = 10.1.1
+    history_loc_override = aboriginal_history_loc     
+        
+    ethos = ethos_spiritual
+    heritage = heritage_western_desert
+    language = language_arranda
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+	name_list = name_list_arrente
+        
+    traditions = {
+		tradition_tribe_unity
+		tradition_active_songlines
+		tradition_clan_estates
+		tradition_warrior_monks
+		tradition_six_seasons
+	}
+        
+	coa_gfx = { #placeholder
+		central_african_group_coa_gfx 
+		east_african_group_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		african_clothing_gfx
+		western_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+        
+	}
+}
+
+arrente = {
+    color = {  234 75 75  }
+    created = 10.1.1
+    history_loc_override = aboriginal_history_loc 
+        
+    ethos = ethos_spiritual
+    heritage = heritage_western_desert
+    language = language_arranda
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+	name_list = name_list_arrente
+        
+    traditions = {
+		tradition_corroboree
+		tradition_zealous_people
+		tradition_wedding_ceremonies
+		tradition_dryland_dwellers
+		tradition_six_seasons
+	}
+        
+	coa_gfx = { #placeholder
+		central_african_group_coa_gfx 
+		east_african_group_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		african_clothing_gfx
+		western_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+        
+	}
+}
+
+luritja = {
+    color = {  244 244 50  }
+    created = 10.1.1
+    history_loc_override = aboriginal_history_loc
+	    
+        
+    ethos = ethos_spiritual
+    heritage = heritage_western_desert
+    language = language_wati
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+	
+	#name_list = name_list_pintupi
+    name_list = name_list_nyungan
+
+    traditions = {
+		tradition_corroboree
+		tradition_artisans # Harold Thomas - designer of the Aboriginal Flag # Molly Jugadai Napaltjarri - also famous artist
+		tradition_hunters # "Kukatja - supposedly meat-eaters rather than people who scrounge for vegetables"
+		tradition_dryland_dwellers
+		tradition_six_seasons
+	}
+        
+	coa_gfx = { #placeholder
+		aboriginal_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		african_clothing_gfx
+		western_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+        
+	}
+}
+
+martu = {
+    color = {  255 106 97  }
+	created = 10.1.1
+    history_loc_override = aboriginal_history_loc
+        
+    ethos = ethos_egalitarian
+    heritage = heritage_western_desert
+    language = language_wati
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_martu
+    name_list = name_list_nyungan
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+	         
+    traditions = {
+		tradition_corroboree
+		tradition_culture_blending
+		tradition_language_scholars
+		tradition_active_songlines
+		tradition_six_seasons
+	}
+        
+	coa_gfx = { #placeholder
+		aboriginal_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		african_clothing_gfx
+		western_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+        
+	}
+}
+
+nana = {
+    color = {  205 156 97  }
+    created = 10.1.1
+    history_loc_override = aboriginal_history_loc   
+        
+    ethos = ethos_egalitarian
+    heritage = heritage_western_desert
+    language = language_wati
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_martu
+    name_list = name_list_nyungan
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+	
+	# aus todo update
+    traditions = {
+		tradition_corroboree
+		tradition_culture_blending
+		tradition_language_scholars
+		tradition_active_songlines
+		tradition_six_seasons
+	}
+        
+	coa_gfx = { #placeholder
+		aboriginal_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		african_clothing_gfx
+		western_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+        
+	}
+}
+
+nyamal = {
+    color = {  225 212 255  }
+    created = 10.1.1
+    history_loc_override = aboriginal_history_loc
+	
+    ethos = ethos_communal
+    heritage = heritage_western_desert
+    language = language_ngayarta
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_martu
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+    name_list = name_list_nyungan
+	
+    traditions = {
+		tradition_pearl_diving
+		tradition_warriors_of_the_dry
+		tradition_sheep_stations
+		tradition_desert_nomads
+		tradition_six_seasons
+	}
+        
+	coa_gfx = { #placeholder
+		central_african_group_coa_gfx 
+		east_african_group_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		african_clothing_gfx
+		western_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+        
+	}
+}
+
+pintupi = {
+    color = {  237 144 103  }
+    created = 10.1.1
+    history_loc_override = aboriginal_history_loc
+	
+    ethos = ethos_spiritual
+    heritage = heritage_western_desert
+    language = language_arranda
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+	
+	#name_list = name_list_pintupi
+    name_list = name_list_nyungan
+
+    traditions = {
+		tradition_corroboree
+		tradition_isolationist
+		tradition_artisans
+		tradition_dryland_dwellers
+		tradition_six_seasons
+	}
+        
+	coa_gfx = { #placeholder
+		aboriginal_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		african_clothing_gfx
+		western_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+        
+	}
+}
+
+wangkatha = {
+    color = {  255 147 220  }
+    created = 10.1.1
+    history_loc_override = aboriginal_history_loc
+	
+    ethos = ethos_bellicose
+    heritage = heritage_western_desert
+    language = language_wati
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_wangkatha
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+
+    traditions = {
+		tradition_corroboree
+		tradition_staunch_traditionalists
+		tradition_adaptive_skirmishing
+		tradition_dryland_dwellers
+		tradition_six_seasons
+	}
+        
+	coa_gfx = { #placeholder
+		aboriginal_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		aboriginal_clothing_gfx
+		african_clothing_gfx
+		western_clothing_gfx
+		mongol_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+        
+	}
+}
+
+warlpiri = {
+    color = {  28 51 82  }
+    created = 10.1.1
+    history_loc_override = aboriginal_history_loc
+	
+    ethos = ethos_spiritual
+    heritage = heritage_western_desert
+    language = language_ngumbin
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_pintupi
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+
+    traditions = {
+		tradition_active_songlines
+		tradition_storytellers
+		tradition_artisans
+		tradition_wedding_ceremonies
+		tradition_six_seasons
+	}
+        
+	coa_gfx = { #placeholder
+		aboriginal_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		aboriginal_clothing_gfx
+		african_clothing_gfx
+		western_clothing_gfx
+		mongol_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+        
+	}
+}

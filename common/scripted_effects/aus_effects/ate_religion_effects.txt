@@ -1,0 +1,3231 @@
+﻿# ate_bhakti_effect = {
+# 	# Remove any previous personal god relation
+# 	## GURUISM IS SEPARATE, SINCE IT RELIES ON A SEPARATE PARAMETER/TENET FROM BHAKTI/PATRON GODS
+
+# 	## DIVINA PATRIOTA
+# 	if = {
+# 		limit = { religion = religion:divina_patriota_religion }
+# 		if = {
+# 			limit = {
+# 				has_character_modifier = pantheon_bolivar_2
+# 			}
+# 			remove_character_modifier = pantheon_bolivar_2
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = pantheon_santander_2
+# 			}
+# 			remove_character_modifier = pantheon_santander_2
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = pantheon_manuelita_2
+# 			}
+# 			remove_character_modifier = pantheon_manuelita_2
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = pantheon_la_pola_2
+# 			}
+# 			remove_character_modifier = pantheon_la_pola_2
+# 			add_piety = massive_piety_loss
+# 		}
+# 	}
+# 	## AFRO-DIASPORIC & CATHOLICISM, I GUESS
+# 	else_if = {
+# 		limit = {
+# 			OR = {
+# 				religion = religion:afro_diasporic_religion
+# 				religion = religion:catholic_religion
+# 			}
+# 		}
+# 		## GENERIC PATRONS
+# 		if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_chango
+# 			}
+# 			remove_character_modifier = devotee_of_chango
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_babalu_aye
+# 			}
+# 			remove_character_modifier = devotee_of_babalu_aye
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_obatala
+# 			}
+# 			remove_character_modifier = devotee_of_obatala
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_oshun
+# 			}
+# 			remove_character_modifier = devotee_of_oshun
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_yemaya
+# 			}
+# 			remove_character_modifier = devotee_of_yemaya
+# 			add_piety = massive_piety_loss
+# 		}
+# 		## WINTI PANTHEON
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = earth_pantheon
+# 			}
+# 			remove_character_modifier = earth_pantheon
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = sky_pantheon
+# 			}
+# 			remove_character_modifier = sky_pantheon
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = forest_pantheon
+# 			}
+# 			remove_character_modifier = forest_pantheon
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = water_pantheon
+# 			}
+# 			remove_character_modifier = water_pantheon
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = death_pantheon
+# 			}
+# 			remove_character_modifier = death_pantheon
+# 			add_piety = massive_piety_loss
+# 		}
+# 		# CANDOMBLE ORIXAS
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = xango_orixa
+# 			}
+# 			remove_character_modifier = xango_orixa
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = exu_orixa
+# 			}
+# 			remove_character_modifier = exu_orixa
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = iansa_orixa
+# 			}
+# 			remove_character_modifier = iansa_orixa
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = oxala_orixa
+# 			}
+# 			remove_character_modifier = oxala_orixa
+# 			add_piety = massive_piety_loss
+# 		}
+# 		# NAGÔ-EBÁ ORIXÁS
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = bhakti_nago_xango
+# 			}
+# 			remove_character_modifier = bhakti_nago_xango
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = bhakti_nago_ogum
+# 			}
+# 			remove_character_modifier = bhakti_nago_ogum
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = bhakti_nago_oxum
+# 			}
+# 			remove_character_modifier = bhakti_nago_oxum
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = bhakti_nago_exu
+# 			}
+# 			remove_character_modifier = bhakti_nago_exu
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = bhakti_nago_ossaim
+# 			}
+# 			remove_character_modifier = bhakti_nago_ossaim
+# 			add_piety = massive_piety_loss
+# 		}
+# 		# TAMBOR DE MINA HOUSES
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = house_davice
+# 			}
+# 			remove_character_modifier = house_davice
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = house_dambira
+# 			}
+# 			remove_character_modifier = house_dambira
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = house_encantados
+# 			}
+# 			remove_character_modifier = house_encantados
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = house_orixa
+# 			}
+# 			remove_character_modifier = house_orixa
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = house_quevioco
+# 			}
+# 			remove_character_modifier = house_quevioco
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = house_savaluno
+# 			}
+# 			remove_character_modifier = house_savaluno
+# 			add_piety = massive_piety_loss
+# 		}
+# 		# 21 DIVISIONES MISTERIOS
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_papa_legba
+# 			}
+# 			remove_character_modifier = devotee_of_papa_legba
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_ogun_balendyo
+# 			}
+# 			remove_character_modifier = devotee_of_ogun_balendyo
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_el_baron_del_cementerio
+# 			}
+# 			remove_character_modifier = devotee_of_el_baron_del_cementerio
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_belie_belcan
+# 			}
+# 			remove_character_modifier = devotee_of_belie_belcan
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_metresili
+# 			}
+# 			remove_character_modifier = devotee_of_metresili
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_tindjo_alawe
+# 			}
+# 			remove_character_modifier = devotee_of_tindjo_alawe
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_papa_candelo
+# 			}
+# 			remove_character_modifier = devotee_of_papa_candelo
+# 			add_piety = massive_piety_loss
+# 		}
+
+# 	}
+# 	## SEASPRAY
+# 	else_if = {
+# 		limit = { religion = religion:seaspray_religion }
+# 		if = {
+# 			limit = {
+# 				has_character_modifier = patron_jack
+# 			}
+# 			remove_character_modifier = patron_jack
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_old_man_of_the_sea
+# 			}
+# 			remove_character_modifier = patron_old_man_of_the_sea
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_father_patrick
+# 			}
+# 			remove_character_modifier = patron_father_patrick
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_little_fellas
+# 			}
+# 			remove_character_modifier = patron_little_fellas
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_sacred_cod
+# 			}
+# 			remove_character_modifier = patron_sacred_cod
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_sheila_nageira
+# 			}
+# 			remove_character_modifier = patron_sheila_nageira
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_pegg_bearskin
+# 			}
+# 			remove_character_modifier = patron_pegg_bearskin
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_three_women_in_white
+# 			}
+# 			remove_character_modifier = patron_three_women_in_white
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_fingal_and_glooscap
+# 			}
+# 			remove_character_modifier = patron_fingal_and_glooscap
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_cu_chulainn
+# 			}
+# 			remove_character_modifier = patron_cu_chulainn
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_salmon_of_knowledge
+# 			}
+# 			remove_character_modifier = patron_salmon_of_knowledge
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_bluenose
+# 			}
+# 			remove_character_modifier = patron_bluenose
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_singing_miner
+# 			}
+# 			remove_character_modifier = patron_singing_miner
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_sesus
+# 			}
+# 			remove_character_modifier = patron_sesus
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_mikumwesu
+# 			}
+# 			remove_character_modifier = patron_mikumwesu
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_ayashe
+# 			}
+# 			remove_character_modifier = patron_ayashe
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_papakashtshihku
+# 			}
+# 			remove_character_modifier = patron_papakashtshihku
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_tshiuetinush
+# 			}
+# 			remove_character_modifier = patron_tshiuetinush
+# 			add_piety = massive_piety_loss
+# 		}
+# 	}
+# 	## INDUSTRIALIST
+# 	else_if = {
+# 		limit = { religion = religion:industrialist_religion }
+# 		if = {
+# 			limit = {
+# 				has_character_modifier = john_henry_union
+# 			}
+# 			remove_character_modifier = john_henry_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = osha_union
+# 			}
+# 			remove_character_modifier = osha_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = carnegie_union
+# 			}
+# 			remove_character_modifier = carnegie_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = rockefeller_union
+# 			}
+# 			remove_character_modifier = rockefeller_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = hill_union
+# 			}
+# 			remove_character_modifier = hill_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = ford_union
+# 			}
+# 			remove_character_modifier = ford_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = yinzer_westing_union
+# 			}
+# 			remove_character_modifier = yinzer_westing_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = motowner_reuther_union
+# 			}
+# 			remove_character_modifier = motowner_reuther_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = michigander_kellog_union
+# 			}
+# 			remove_character_modifier = michigander_kellog_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = chicagoan_sears_union
+# 			}
+# 			remove_character_modifier = chicagoan_sears_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = buckeye_guardian_union
+# 			}
+# 			remove_character_modifier = buckeye_guardian_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = yooper_mackinaw_union
+# 			}
+# 			remove_character_modifier = yooper_mackinaw_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = hoosier_indy_500_union
+# 			}
+# 			remove_character_modifier = hoosier_indy_500_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = butternut_wright_union
+# 			}
+# 			remove_character_modifier = butternut_wright_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = riverlander_stubblefield_union
+# 			}
+# 			remove_character_modifier = riverlander_stubblefield_union
+# 			add_piety = massive_piety_loss
+# 		}
+# 	}
+# 	## HINDUISM
+# 	else_if = {
+# 		limit = { religion = religion:hinduism_religion }
+# 		if = {
+# 			limit = {
+# 				has_character_modifier = bhakti_hinduism_nakura
+# 			}
+# 			remove_character_modifier = bhakti_hinduism_nakura
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = bhakti_hinduism_ram
+# 			}
+# 			remove_character_modifier = bhakti_hinduism_ram
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = bhakti_hinduism_kali_mai
+# 			}
+# 			remove_character_modifier = bhakti_hinduism_kali_mai
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = bhakti_hinduism_ganesh
+# 			}
+# 			remove_character_modifier = bhakti_hinduism_ganesh
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = bhakti_hinduism_munishvaran
+# 			}
+# 			remove_character_modifier = bhakti_hinduism_munishvaran
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = bhakti_hinduism_chankani_karuppu
+# 			}
+# 			remove_character_modifier = bhakti_hinduism_chankani_karuppu
+# 			add_piety = massive_piety_loss
+# 		}
+# 	}
+# 	## ISLAM
+# 	else_if = {
+# 		limit = { religion = religion:islam_religion }
+# 		if = {
+# 			limit = {
+# 				has_character_modifier = patron_sang_hyung_tungga
+# 			}
+# 			remove_character_modifier = patron_sang_hyung_tungga
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_wali_songo
+# 			}
+# 			remove_character_modifier = patron_wali_songo
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_rama_wijaya
+# 			}
+# 			remove_character_modifier = patron_rama_wijaya
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_batara_guru
+# 			}
+# 			remove_character_modifier = patron_batara_guru
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_dewa_sri
+# 			}
+# 			remove_character_modifier = patron_dewa_sri
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_mokamat
+# 			}
+# 			remove_character_modifier = patron_mokamat
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = patron_ratu_kidil
+# 			}
+# 			remove_character_modifier = patron_ratu_kidil
+# 			add_piety = massive_piety_loss
+# 		}
+# 	}
+# 	## SPIRITUALISM
+# 	else_if = {
+# 		limit = { religion = religion:spiritualist_religion }
+# 		if = {
+# 			limit = {
+# 				has_character_modifier = umbanda_caboclos
+# 			}
+# 			remove_character_modifier = umbanda_caboclos
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = umbanda_pretos_velhos
+# 			}
+# 			remove_character_modifier = umbanda_pretos_velhos
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = umbanda_malandros
+# 			}
+# 			remove_character_modifier = umbanda_malandros
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = umbanda_eres
+# 			}
+# 			remove_character_modifier = umbanda_eres
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = umbanda_pomba_giras
+# 			}
+# 			remove_character_modifier = umbanda_pomba_giras
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = umbanda_exus
+# 			}
+# 			remove_character_modifier = umbanda_exus
+# 			add_piety = massive_piety_loss
+# 		}
+# 	}
+# 	## CATHOLICISM
+# 	else_if = {
+# 		limit = { religion = religion:catholic_religion }
+# 		if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_san_pedro
+# 			}
+# 			remove_character_modifier = devotee_of_san_pedro
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_san_santiago
+# 			}
+# 			remove_character_modifier = devotee_of_san_santiago
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_san_elias
+# 			}
+# 			remove_character_modifier = devotee_of_san_elias
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_san_miguel_arcangel
+# 			}
+# 			remove_character_modifier = devotee_of_san_miguel_arcangel
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_nuestra_senora_dolorosa
+# 			}
+# 			remove_character_modifier = devotee_of_nuestra_senora_dolorosa
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_san_rafael
+# 			}
+# 			remove_character_modifier = devotee_of_san_rafael
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_san_lazaro
+# 			}
+# 			remove_character_modifier = devotee_of_san_lazaro
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_luis_de_cancer
+# 			}
+# 			remove_character_modifier = devotee_of_luis_de_cancer
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_la_virgen_de_la_altagracia
+# 			}
+# 			remove_character_modifier = devotee_of_la_virgen_de_la_altagracia
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = devotee_of_santa_barbara
+# 			}
+# 			remove_character_modifier = devotee_of_santa_barbara
+# 			add_piety = massive_piety_loss
+# 		}
+# 	}
+# 	#JUDAISM
+# 	else_if = {
+# 		limit = { religion = religion:judaism_religion }
+# 		if = {
+# 			limit = {
+# 				has_character_modifier = judaism_sarah
+# 			}
+# 			remove_character_modifier = judaism_sarah
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = judaism_miriam
+# 			}
+# 			remove_character_modifier = judaism_miriam
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = judaism_abraham
+# 			}
+# 			remove_character_modifier = judaism_abraham
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = judaism_moses
+# 			}
+# 			remove_character_modifier = judaism_moses
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = judaism_esther
+# 			}
+# 			remove_character_modifier = judaism_esther
+# 			add_piety = massive_piety_loss
+# 		}
+# 	}
+# 	#ATLANTEAN
+# 	else_if = {
+# 		limit = { religion = religion:atlantean_religion }
+# 		if = {
+# 			limit = {
+# 				has_character_modifier = theosophy_morya
+# 			}
+# 			remove_character_modifier = theosophy_morya
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = theosophy_koot_hoomi
+# 			}
+# 			remove_character_modifier = theosophy_koot_hoomi
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = theosophy_the_venetian
+# 			}
+# 			remove_character_modifier = theosophy_the_venetian
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = theosophy_serapis_bey
+# 			}
+# 			remove_character_modifier = theosophy_serapis_bey
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = theosophy_hilarion
+# 			}
+# 			remove_character_modifier = theosophy_hilarion
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = theosophy_master_jesus
+# 			}
+# 			remove_character_modifier = theosophy_master_jesus
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = theosophy_saint_germaine
+# 			}
+# 			remove_character_modifier = theosophy_saint_germaine
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = theosophy_madame_blavatsky
+# 			}
+# 			remove_character_modifier = theosophy_madame_blavatsky
+# 			add_piety = massive_piety_loss
+# 		}
+# 	}
+# 	#TRAILWALKER
+# 	else_if = {
+# 		limit =  { religion = religion:trailwalker_religion }
+# 		if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_ol_miss
+# 			}
+# 			remove_character_modifier = trailwalker_council_ol_miss
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_calamity_jane
+# 			}
+# 			remove_character_modifier = trailwalker_council_calamity_jane
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_the_marshal
+# 			}
+# 			remove_character_modifier = trailwalker_council_the_marshal
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_eastson
+# 			}
+# 			remove_character_modifier = trailwalker_council_eastson
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_westson
+# 			}
+# 			remove_character_modifier = trailwalker_council_westson
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_almighty
+# 			}
+# 			remove_character_modifier = trailwalker_council_almighty
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_iron_horse
+# 			}
+# 			remove_character_modifier = trailwalker_council_iron_horse
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_marobalra
+# 			}
+# 			remove_character_modifier = trailwalker_council_marobalra
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_sureshot
+# 			}
+# 			remove_character_modifier = trailwalker_council_sureshot
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_silent_spike
+# 			}
+# 			remove_character_modifier = trailwalker_council_silent_spike
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_the_smith
+# 			}
+# 			remove_character_modifier = trailwalker_council_the_smith
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_peacemaker
+# 			}
+# 			remove_character_modifier = trailwalker_council_peacemaker
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_buffalo_god
+# 			}
+# 			remove_character_modifier = trailwalker_council_buffalo_god
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = trailwalker_council_nameless
+# 			}
+# 			remove_character_modifier = trailwalker_council_nameless
+# 			add_piety = massive_piety_loss
+# 		}
+# 	}
+# 	## AMERICANISM
+# 	else_if = {
+# 		limit = { religion = religion:americanist_religion }
+# 		if = {
+# 			limit = {
+# 				has_character_modifier = americanist_washington_patron
+# 			}
+# 			remove_character_modifier = americanist_washington_patron
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = americanist_jefferson_patron
+# 			}
+# 			remove_character_modifier = americanist_jefferson_patron
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = americanist_franklin_patron
+# 			}
+# 			remove_character_modifier = americanist_franklin_patron
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = americanist_hamilton_patron
+# 			}
+# 			remove_character_modifier = americanist_hamilton_patron
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = americanist_madison_patron
+# 			}
+# 			remove_character_modifier = americanist_madison_patron
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = americanist_adams_patron
+# 			}
+# 			remove_character_modifier = americanist_adams_patron
+# 			add_piety = massive_piety_loss
+# 		}
+# 	}
+# 	## PROTESTANTISM
+# 	else_if = {
+# 		limit = { religion = religion:protestant_religion }
+# 		if = {
+# 			limit = {
+# 				has_character_modifier = juxtaposition_shangoist
+# 			}
+# 			remove_character_modifier = juxtaposition_shangoist
+# 			add_piety = massive_piety_loss
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_modifier = juxtaposition_spiritual_baptist
+# 			}
+# 			remove_character_modifier = juxtaposition_spiritual_baptist
+# 			add_piety = massive_piety_loss
+# 		}
+# 	}
+# 	else = {
+# 		# If no current bhakti, cost is reduced.
+# 		add_piety = medium_piety_loss
+# 	}
+
+# 	add_character_modifier = $BHAKTI$
+# }
+
+# ate_guru_effect = {
+# 	# Remove any previous personal god relation
+# 	## GURUISM IS SEPARATE, SINCE IT RELIES ON A SEPARATE PARAMETER/TENET FROM BHAKTI/PATRON GODS
+
+# 	if = {
+# 		limit = {
+# 			has_character_modifier = guru_muir
+# 		}
+# 		remove_character_modifier = guru_muir
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_moses
+# 		}
+# 		remove_character_modifier = guru_moses
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_schwarzenegger
+# 		}
+# 		remove_character_modifier = guru_schwarzenegger
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_muhammad
+# 		}
+# 		remove_character_modifier = guru_muhammad
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_darwin
+# 		}
+# 		remove_character_modifier = guru_darwin
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_sagan
+# 		}
+# 		remove_character_modifier = guru_sagan
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_jesus
+# 		}
+# 		remove_character_modifier = guru_jesus
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_kal_el
+# 		}
+# 		remove_character_modifier = guru_kal_el
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_king
+# 		}
+# 		remove_character_modifier = guru_king
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_armstrong
+# 		}
+# 		remove_character_modifier = guru_armstrong
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_lee
+# 		}
+# 		remove_character_modifier = guru_lee
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_duke_surf
+# 		}
+# 		remove_character_modifier = guru_duke_surf
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_gautama
+# 		}
+# 		remove_character_modifier = guru_gautama
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_lucas
+# 		}
+# 		remove_character_modifier = guru_lucas
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_walt
+# 		}
+# 		remove_character_modifier = guru_walt
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_le_guin
+# 		}
+# 		remove_character_modifier = guru_le_guin
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_machiavelli
+# 		}
+# 		remove_character_modifier = guru_machiavelli
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_rand
+# 		}
+# 		remove_character_modifier = guru_rand
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_mulan
+# 		}
+# 		remove_character_modifier = guru_mulan
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_laozi
+# 		}
+# 		remove_character_modifier = guru_laozi
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_califa
+# 		}
+# 		remove_character_modifier = guru_califa
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_elton_the_lawgiver
+# 		}
+# 		remove_character_modifier = guru_elton_the_lawgiver
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_emperor_norton
+# 		}
+# 		remove_character_modifier = guru_emperor_norton
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_wild_stallion_gurus
+# 		}
+# 		remove_character_modifier = guru_wild_stallion_gurus
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			has_character_modifier = guru_eternal_living_guru
+# 		}
+# 		remove_character_modifier = guru_eternal_living_guru
+# 		add_piety = massive_piety_loss
+# 	}
+# 	else = {
+# 		# If no current bhakti, cost is reduced.
+# 		add_piety = medium_piety_loss
+# 	}
+
+# 	add_character_modifier = $GURU$
+# }
+
+# recruit_witch_decision_effect = {
+# 	create_character = {
+# 		employer = root
+# 		template = witch_character_template
+# 	}
+# }
+
+# set_up_temples_to_destroy_selection_effect = {
+# 	#if = {
+# 		#limit = { NOT = { exists = scope:has_set_up_temples_to_destroy }}
+# 		every_realm_province = {
+# 			limit = {
+# 				has_standard_holy_building = yes
+# 				has_correct_standard_holy_building = no
+# 				NOT = {
+# 					barony = {
+# 						is_holy_site_of = scope:holy_site_builder.faith
+# 					}
+# 				}
+# 			}
+# 			barony = {
+# 				if = {
+# 					limit = {
+# 						NOT = { exists = scope:demo_site_1 }
+# 					}
+# 					save_scope_as = demo_site_1
+# 				}
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:demo_site_2 }
+# 					}
+# 					save_scope_as = demo_site_2
+# 				}
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:demo_site_3 }
+# 					}
+# 					save_scope_as = demo_site_3
+# 				}
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:demo_site_4 }
+# 					}
+# 					save_scope_as = demo_site_4
+# 				}
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:demo_site_5 }
+# 					}
+# 					save_scope_as = demo_site_5
+# 				}
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:demo_site_6 }
+# 					}
+# 					save_scope_as = demo_site_6
+# 				}
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:demo_site_7 }
+# 					}
+# 					save_scope_as = demo_site_7
+# 				}
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:demo_site_8 }
+# 					}
+# 					save_scope_as = demo_site_8
+# 				}
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:demo_site_9 }
+# 					}
+# 					save_scope_as = demo_site_9
+# 				}
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:demo_site_10 }
+# 					}
+# 					save_scope_as = demo_site_10
+# 				}
+# 				else = {
+# 					debug_log = "Demo Site failed to get an assigned scope slot!"
+# 					debug_log_scopes = yes
+# 				}
+# 			}
+# 		}
+# 		save_scope_value_as = {
+# 			name = has_set_up_demo_sites
+# 			value = yes
+# 		}
+# 	#}
+# 	# Debug checks:
+# 	if = {
+# 		limit = { NOT = { exists = scope:demo_site_1 } }
+# 		debug_log = "No demo sites found in faith! (Except possibly mecca)"
+# 		root.faith = {
+# 			save_scope_as = current_faith
+# 		}
+# 		debug_log_scopes = yes
+# 	}
+# }
+
+# set_up_holy_sites_for_selection_effect = {
+# 	if = {
+# 		limit = { NOT = { exists = scope:has_set_up_pilgrimage_sites } }
+# 		save_temporary_scope_as = pilgrim
+# 		faith = {
+# 			every_holy_site = {
+# 				# Exclude Mecca for Muslims
+# 				#limit = {
+# 				#	trigger_if = {
+# 				#		limit = {
+# 				#			scope:pilgrim.faith.religion = religion:islam_religion
+# 				#		}
+# 				#		NOT = { county = title:c_mecca }
+# 				#	}
+# 				#}
+# 				# Assign the Holy Site to the correct "scope slot"
+# 				if = {
+# 					limit = {
+# 						NOT = { exists = scope:holy_site_1 }
+# 					}
+# 					save_scope_as = holy_site_1
+# 					root.faith = {
+# 						set_variable = {
+# 							name = var_holy_site_1
+# 							value = scope:holy_site_1
+# 						}
+# 					}
+# 				}
+
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:holy_site_2 }
+# 					}
+# 					save_scope_as = holy_site_2
+# 					root.faith = {
+# 						set_variable = {
+# 							name = var_holy_site_2
+# 							value = scope:holy_site_2
+# 						}
+# 					}
+# 				}
+
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:holy_site_3 }
+# 					}
+# 					save_scope_as = holy_site_3
+# 					root.faith = {
+# 						set_variable = {
+# 							name = var_holy_site_3
+# 							value = scope:holy_site_3
+# 						}
+# 					}
+# 				}
+
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:holy_site_4 }
+# 					}
+# 					save_scope_as = holy_site_4
+# 					root.faith = {
+# 						set_variable = {
+# 							name = var_holy_site_4
+# 							value = scope:holy_site_4
+# 						}
+# 					}
+# 				}
+
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:holy_site_5 }
+# 					}
+# 					save_scope_as = holy_site_5
+# 					root.faith = {
+# 						set_variable = {
+# 							name = var_holy_site_5
+# 							value = scope:holy_site_5
+# 						}
+# 					}
+# 				}
+
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:holy_site_6 }
+# 					}
+# 					save_scope_as = holy_site_6
+# 					root.faith = {
+# 						set_variable = {
+# 							name = var_holy_site_6
+# 							value = scope:holy_site_6
+# 						}
+# 					}
+# 				}
+
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:holy_site_7 }
+# 					}
+# 					save_scope_as = holy_site_7
+# 					root.faith = {
+# 						set_variable = {
+# 							name = var_holy_site_7
+# 							value = scope:holy_site_7
+# 						}
+# 					}
+# 				}
+
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:holy_site_8 }
+# 					}
+# 					save_scope_as = holy_site_8
+# 					root.faith = {
+# 						set_variable = {
+# 							name = var_holy_site_8
+# 							value = scope:holy_site_8
+# 						}
+# 					}
+# 				}
+
+# 				else_if = {
+# 					limit = {
+# 						NOT = { exists = scope:holy_site_9 }
+# 					}
+# 					save_scope_as = holy_site_9
+# 					root.faith = {
+# 						set_variable = {
+# 							name = var_holy_site_9
+# 							value = scope:holy_site_9
+# 						}
+# 					}
+# 				} # Stopping here, on the assumption that no Faith can ever get more than 9 Holy Sites
+# 				else = {
+# 					debug_log = "Holy Site failed to get an assigned scope slot!"
+# 					debug_log_scopes = yes
+# 				}
+# 			}
+# 		}
+# 		save_scope_value_as = {
+# 			name = has_set_up_holy_sites
+# 			value = yes
+# 		}
+# 	}
+# 	# Debug checks:
+# 	if = {
+# 		limit = { NOT = { exists = scope:demo_site_1 } }
+# 		debug_log = "No holy sites found in realm!"
+# 		debug_log_scopes = yes
+# 	}
+# }
+
+holy_site_selection_event_option_effect = {
+    # HOLY_SITE = holy_site
+    hidden_effect = {
+        $HOLY_SITE$ = {
+            title_province = {
+                save_scope_as = chosen_holy_site
+            }
+        }
+        root.faith = {
+            set_variable = {
+                name = mandatory_pilgrimage_site
+                value = scope:chosen_holy_site
+            }
+        }
+    }
+}
+
+holy_building_build_selection_event_option_effect = {
+	hidden_effect = {
+		$HOLY_SITE$ = {
+            title_province = {
+                save_scope_as = chosen_holy_site
+            }
+        }
+	}
+}
+
+holy_building_convert_selection_event_option_effect = {
+	hidden_effect = {
+		$HOLY_SITE$ = {
+            title_province = {
+                save_scope_as = chosen_demo_site
+            }
+        }
+	}
+}
+
+# holy_site_build_correct_building_effect = {
+# 	if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_cathedral
+# 			}
+# 		}
+# 		scope:chosen_holy_site = {
+# 			if = {
+# 				limit = {
+# 					has_building = holy_site_ruins
+# 				}
+# 				remove_building = holy_site_ruins
+# 			}
+# 			add_special_building_slot = holy_site_cathedral_01
+# 			add_special_building = holy_site_cathedral_01
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_mosque
+# 			}
+# 		}
+# 		scope:chosen_holy_site = {
+# 			if = {
+# 				limit = {
+# 					has_building = holy_site_ruins
+# 				}
+# 				remove_building = holy_site_ruins
+# 			}
+# 			add_special_building_slot = holy_site_mosque_01
+# 			add_special_building = holy_site_mosque_01
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_synagogue
+# 			}
+# 		}
+# 		scope:chosen_holy_site = {
+# 			if = {
+# 				limit = {
+# 					has_building = holy_site_ruins
+# 				}
+# 				remove_building = holy_site_ruins
+# 			}
+# 			add_special_building_slot = holy_site_synagogue_01
+# 			add_special_building = holy_site_synagogue_01
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_fire
+# 			}
+# 		}
+# 		scope:chosen_holy_site = {
+# 			if = {
+# 				limit = {
+# 					has_building = holy_site_ruins
+# 				}
+# 				remove_building = holy_site_ruins
+# 			}
+# 			add_special_building_slot = holy_site_fire_temple_01
+# 			add_special_building = holy_site_fire_temple_01
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_harmonic
+# 			}
+# 		}
+# 		scope:chosen_holy_site = {
+# 			if = {
+# 				limit = {
+# 					has_building = holy_site_ruins
+# 				}
+# 				remove_building = holy_site_ruins
+# 			}
+# 			add_special_building_slot = holy_site_indian_grand_temple_01
+# 			add_special_building = holy_site_indian_grand_temple_01
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_pagan
+# 			}
+# 		}
+# 		scope:chosen_holy_site = {
+# 			if = {
+# 				limit = {
+# 					has_building = holy_site_ruins
+# 				}
+# 				remove_building = holy_site_ruins
+# 			}
+# 			add_special_building_slot = holy_site_pagan_grand_temple_01
+# 			add_special_building = holy_site_pagan_grand_temple_01
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_civic
+# 			}
+# 		}
+# 		scope:chosen_holy_site = {
+# 			if = {
+# 				limit = {
+# 					has_building = holy_site_ruins
+# 				}
+# 				remove_building = holy_site_ruins
+# 			}
+# 			add_special_building_slot = holy_site_civic_grand_temple_01
+# 			add_special_building = holy_site_civic_grand_temple_01
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_other
+# 			}
+# 		}
+# 		scope:chosen_holy_site = {
+# 			if = {
+# 				limit = {
+# 					has_building = holy_site_ruins
+# 				}
+# 				remove_building = holy_site_ruins
+# 			}
+# 			add_special_building_slot = holy_site_other_grand_temple_01
+# 			add_special_building = holy_site_other_grand_temple_01
+# 		}
+# 	}
+# }
+
+holy_site_convert_correct_building_effect = {
+	# if = {
+	# 	limit = {
+	# 		scope:holy_site_builder.faith = {
+	# 			has_doctrine = doctrine_building_cathedral
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site = {
+	# 		if = {
+	# 			limit = {
+	# 				has_building = holy_site_mosque_01
+	# 			}
+	# 			remove_building = holy_site_mosque_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_synagogue_01
+	# 			}
+	# 			remove_building = holy_site_synagogue_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_fire_temple_01
+	# 			}
+	# 			remove_building = holy_site_fire_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_pagan_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_pagan_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_indian_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_indian_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_civic_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_civic_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_other_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_other_grand_temple_01
+	# 		}
+	# 		add_special_building_slot = holy_site_cathedral_01
+	# 		add_special_building = holy_site_cathedral_01
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:holy_site_builder.faith = {
+	# 			has_doctrine = doctrine_building_mosque
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site = {
+	# 		if = {
+	# 			limit = {
+	# 				has_building = holy_site_cathedral_01
+	# 			}
+	# 			remove_building = holy_site_cathedral_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_synagogue_01
+	# 			}
+	# 			remove_building = holy_site_synagogue_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_fire_temple_01
+	# 			}
+	# 			remove_building = holy_site_fire_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_pagan_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_pagan_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_indian_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_indian_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_civic_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_civic_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_other_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_other_grand_temple_01
+	# 		}
+	# 		add_special_building_slot = holy_site_mosque_01
+	# 		add_special_building = holy_site_mosque_01
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:holy_site_builder.faith = {
+	# 			has_doctrine = doctrine_building_mosque
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site = {
+	# 		if = {
+	# 			limit = {
+	# 				has_building = holy_site_cathedral_01
+	# 			}
+	# 			remove_building = holy_site_cathedral_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_mosque_01
+	# 			}
+	# 			remove_building = holy_site_mosque_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_fire_temple_01
+	# 			}
+	# 			remove_building = holy_site_fire_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_pagan_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_pagan_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_indian_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_indian_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_civic_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_civic_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_other_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_other_grand_temple_01
+	# 		}
+	# 		add_special_building_slot = holy_site_synagogue_01
+	# 		add_special_building = holy_site_synagogue_01
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:holy_site_builder.faith = {
+	# 			has_doctrine = doctrine_building_temple_fire
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site = {
+	# 		if = {
+	# 			limit = {
+	# 				has_building = holy_site_cathedral_01
+	# 			}
+	# 			remove_building = holy_site_cathedral_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_mosque_01
+	# 			}
+	# 			remove_building = holy_site_mosque_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_synagogue_01
+	# 			}
+	# 			remove_building = holy_site_synagogue_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_pagan_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_pagan_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_indian_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_indian_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_civic_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_civic_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_other_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_other_grand_temple_01
+	# 		}
+	# 		add_special_building_slot = holy_site_fire_temple_01
+	# 		add_special_building = holy_site_fire_temple_01
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:holy_site_builder.faith = {
+	# 			has_doctrine = doctrine_building_temple_harmonic
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site = {
+	# 		if = {
+	# 			limit = {
+	# 				has_building = holy_site_cathedral_01
+	# 			}
+	# 			remove_building = holy_site_cathedral_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_mosque_01
+	# 			}
+	# 			remove_building = holy_site_mosque_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_synagogue_01
+	# 			}
+	# 			remove_building = holy_site_synagogue_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_fire_temple_01
+	# 			}
+	# 			remove_building = holy_site_fire_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_pagan_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_pagan_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_civic_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_civic_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_other_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_other_grand_temple_01
+	# 		}
+	# 		add_special_building_slot = holy_site_indian_grand_temple_01
+	# 		add_special_building = holy_site_indian_grand_temple_01
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:holy_site_builder.faith = {
+	# 			has_doctrine = doctrine_building_temple_pagan
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site = {
+	# 		if = {
+	# 			limit = {
+	# 				has_building = holy_site_cathedral_01
+	# 			}
+	# 			remove_building = holy_site_cathedral_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_mosque_01
+	# 			}
+	# 			remove_building = holy_site_mosque_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_synagogue_01
+	# 			}
+	# 			remove_building = holy_site_synagogue_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_fire_temple_01
+	# 			}
+	# 			remove_building = holy_site_fire_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_indian_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_indian_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_civic_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_civic_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_other_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_other_grand_temple_01
+	# 		}
+	# 		add_special_building_slot = holy_site_pagan_grand_temple_01
+	# 		add_special_building = holy_site_pagan_grand_temple_01
+	# 	}
+
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:holy_site_builder.faith = {
+	# 			has_doctrine = doctrine_building_temple_civic
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site = {
+	# 		if = {
+	# 			limit = {
+	# 				has_building = holy_site_cathedral_01
+	# 			}
+	# 			remove_building = holy_site_cathedral_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_mosque_01
+	# 			}
+	# 			remove_building = holy_site_mosque_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_synagogue_01
+	# 			}
+	# 			remove_building = holy_site_synagogue_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_fire_temple_01
+	# 			}
+	# 			remove_building = holy_site_fire_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_pagan_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_pagan_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_indian_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_indian_grand_temple_01
+	# 		}
+	# 		add_special_building_slot = holy_site_civic_grand_temple_01
+	# 		add_special_building = holy_site_civic_grand_temple_01
+	# 	}
+
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:holy_site_builder.faith = {
+	# 			has_doctrine = doctrine_building_temple_other
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site = {
+	# 		if = {
+	# 			limit = {
+	# 				has_building = holy_site_cathedral_01
+	# 			}
+	# 			remove_building = holy_site_cathedral_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_mosque_01
+	# 			}
+	# 			remove_building = holy_site_mosque_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_synagogue_01
+	# 			}
+	# 			remove_building = holy_site_synagogue_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_fire_temple_01
+	# 			}
+	# 			remove_building = holy_site_fire_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_pagan_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_pagan_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_indian_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_indian_grand_temple_01
+	# 		}
+	# 		else_if = {
+	# 			limit = {
+	# 				has_building = holy_site_civic_grand_temple_01
+	# 			}
+	# 			remove_building = holy_site_civic_grand_temple_01
+	# 		}
+	# 		add_special_building_slot = holy_site_other_grand_temple_01
+	# 		add_special_building = holy_site_other_grand_temple_01
+	# 	}
+
+	# }
+}
+
+holy_site_demolish_correct_building_effect = {
+	# if = {
+	# 	limit = {
+	# 		scope:chosen_demo_site.title_province = {
+	# 			has_building = holy_site_cathedral_01
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site.title_province = {
+	# 		remove_building = holy_site_cathedral_01
+	# 		add_special_building_slot = holy_site_ruins
+	# 		add_special_building = holy_site_ruins
+	# 		every_religion_global = {
+	# 			every_faith = {
+	# 				limit = {
+	# 					any_holy_site = {
+	# 						barony = scope:chosen_demo_site
+	# 					}
+	# 					has_doctrine = doctrine_building_cathedral
+	# 				}
+	# 				change_fervor = {
+	# 					value = -15
+	# 					desc = fervor_holy_building_destroyed_own
+	# 				}
+	# 			}
+	# 		}
+	# 	}
+	# 	scope:story = {
+	# 		story_owner = {
+	# 			trigger_event = holy_site.35
+	# 		}
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:chosen_demo_site.title_province = {
+	# 			has_building = holy_site_mosque_01
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site.title_province = {
+	# 		remove_building = holy_site_mosque_01
+	# 		add_special_building_slot = holy_site_ruins
+	# 		add_special_building = holy_site_ruins
+	# 		every_religion_global = {
+	# 			every_faith = {
+	# 				limit = {
+	# 					any_holy_site = {
+	# 						barony = scope:chosen_demo_site
+	# 					}
+	# 					has_doctrine = doctrine_building_mosque
+	# 				}
+	# 				change_fervor = {
+	# 					value = -15
+	# 					desc = fervor_holy_building_destroyed_own
+	# 				}
+	# 			}
+	# 		}
+	# 	}
+	# 	scope:story = {
+	# 		story_owner = {
+	# 			trigger_event = holy_site.35
+	# 		}
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:chosen_demo_site.title_province = {
+	# 			has_building = holy_site_synagogue_01
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site.title_province = {
+	# 		remove_building = holy_site_synagogue_01
+	# 		add_special_building_slot = holy_site_ruins
+	# 		add_special_building = holy_site_ruins
+	# 		every_religion_global = {
+	# 			every_faith = {
+	# 				limit = {
+	# 					any_holy_site = {
+	# 						barony = scope:chosen_demo_site
+	# 					}
+	# 					has_doctrine = doctrine_building_synagogue
+	# 				}
+	# 				change_fervor = {
+	# 					value = -15
+	# 					desc = fervor_holy_building_destroyed_own
+	# 				}
+	# 			}
+	# 		}
+	# 	}
+	# 	scope:story = {
+	# 		story_owner = {
+	# 			trigger_event = holy_site.35
+	# 		}
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:chosen_demo_site.title_province = {
+	# 			has_building = holy_site_fire_temple_01
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site.title_province = {
+	# 		remove_building = holy_site_fire_temple_01
+	# 		add_special_building_slot = holy_site_ruins
+	# 		add_special_building = holy_site_ruins
+	# 		every_religion_global = {
+	# 			every_faith = {
+	# 				limit = {
+	# 					any_holy_site = {
+	# 						barony = scope:chosen_demo_site
+	# 					}
+	# 					has_doctrine = doctrine_building_temple_fire
+	# 				}
+	# 				change_fervor = {
+	# 					value = -15
+	# 					desc = fervor_holy_building_destroyed_own
+	# 				}
+	# 			}
+	# 		}
+	# 	}
+	# 	scope:story = {
+	# 		story_owner = {
+	# 			trigger_event = holy_site.35
+	# 		}
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:chosen_demo_site.title_province = {
+	# 			has_building = holy_site_pagan_grand_temple_01
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site.title_province = {
+	# 		remove_building = holy_site_pagan_grand_temple_01
+	# 		add_special_building_slot = holy_site_ruins
+	# 		add_special_building = holy_site_ruins
+	# 		every_religion_global = {
+	# 			every_faith = {
+	# 				limit = {
+	# 					any_holy_site = {
+	# 						barony = scope:chosen_demo_site
+	# 					}
+	# 					has_doctrine = doctrine_building_temple_pagan
+	# 				}
+	# 				change_fervor = {
+	# 					value = -15
+	# 					desc = fervor_holy_building_destroyed_own
+	# 				}
+	# 			}
+	# 		}
+	# 	}
+	# 	scope:story = {
+	# 		story_owner = {
+	# 			trigger_event = holy_site.35
+	# 		}
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:chosen_demo_site.title_province = {
+	# 			has_building = holy_site_indian_grand_temple_01
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site.title_province = {
+	# 		remove_building = holy_site_indian_grand_temple_01
+	# 		add_special_building_slot = holy_site_ruins
+	# 		add_special_building = holy_site_ruins
+	# 		every_religion_global = {
+	# 			every_faith = {
+	# 				limit = {
+	# 					any_holy_site = {
+	# 						barony = scope:chosen_demo_site
+	# 					}
+	# 					has_doctrine = doctrine_building_temple_harmonic
+	# 				}
+	# 				change_fervor = {
+	# 					value = -15
+	# 					desc = fervor_holy_building_destroyed_own
+	# 				}
+	# 			}
+	# 		}
+	# 	}
+	# 	scope:story = {
+	# 		story_owner = {
+	# 			trigger_event = holy_site.35
+	# 		}
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:chosen_demo_site.title_province = {
+	# 			has_building = holy_site_civic_grand_temple_01
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site.title_province = {
+	# 		remove_building = holy_site_civic_grand_temple_01
+	# 		add_special_building_slot = holy_site_ruins
+	# 		add_special_building = holy_site_ruins
+	# 		every_religion_global = {
+	# 			every_faith = {
+	# 				limit = {
+	# 					any_holy_site = {
+	# 						barony = scope:chosen_demo_site
+	# 					}
+	# 					has_doctrine = doctrine_building_temple_civic
+	# 				}
+	# 				change_fervor = {
+	# 					value = -15
+	# 					desc = fervor_holy_building_destroyed_own
+	# 				}
+	# 			}
+	# 		}
+	# 	}
+	# 	scope:story = {
+	# 		story_owner = {
+	# 			trigger_event = holy_site.35
+	# 		}
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		scope:chosen_demo_site.title_province = {
+	# 			has_building = holy_site_other_grand_temple_01
+	# 		}
+	# 	}
+	# 	scope:chosen_demo_site.title_province = {
+	# 		remove_building = holy_site_other_grand_temple_01
+	# 		add_special_building_slot = holy_site_ruins
+	# 		add_special_building = holy_site_ruins
+	# 		every_religion_global = {
+	# 			every_faith = {
+	# 				limit = {
+	# 					any_holy_site = {
+	# 						barony = scope:chosen_demo_site
+	# 					}
+	# 					has_doctrine = doctrine_building_temple_other
+	# 				}
+	# 				change_fervor = {
+	# 					value = -15
+	# 					desc = fervor_holy_building_destroyed_own
+	# 				}
+	# 			}
+	# 		}
+	# 	}
+	# 	scope:story = {
+	# 		story_owner = {
+	# 			trigger_event = holy_site.35
+	# 		}
+	# 	}
+	# }
+}
+
+holy_site_clear_modifiers_effect = {
+	if = {
+		limit = {
+			OR = {
+				has_county_modifier = holy_building_construction_cathedral
+				has_county_modifier = holy_building_construction_mosque
+				has_county_modifier = holy_building_construction_temple_fire
+				has_county_modifier = holy_building_construction_temple_harmonic
+				has_county_modifier = holy_building_construction_temple_pagan
+				has_county_modifier = holy_building_construction_temple_civic
+				has_county_modifier = holy_building_construction_temple_other
+				has_county_modifier = holy_building_demolishing_quarry
+				has_county_modifier = holy_building_demolishing_scrap
+			}
+		}
+		remove_county_modifier = holy_building_construction_cathedral
+		remove_county_modifier = holy_building_construction_mosque
+		remove_county_modifier = holy_building_construction_temple_fire
+		remove_county_modifier = holy_building_construction_temple_harmonic
+		remove_county_modifier = holy_building_construction_temple_pagan
+		remove_county_modifier = holy_building_construction_temple_civic
+		remove_county_modifier = holy_building_construction_temple_other
+		remove_county_modifier = holy_building_demolishing_quarry
+		remove_county_modifier = holy_building_demolishing_scrap
+	}
+
+}
+
+set_up_holy_sites_to_protect_effect = {
+	if = {
+		limit = { NOT = { exists = scope:set_up_holy_buildings_to_protect } }
+		every_sub_realm_county = {
+			limit = {
+				is_constructing_holy_building = yes
+				any_county_province = {
+					has_standard_holy_building = yes
+				}
+			}
+			random_county_province = {
+				limit = {
+					has_standard_holy_building = yes
+				}
+				barony = {
+					if = {
+						limit = {
+							NOT = { exists = scope:protect_site_1 }
+						}
+						save_scope_as = protect_site_1
+					}
+					else_if = {
+						limit = {
+							NOT = { exists = scope:protect_site_2 }
+						}
+						save_scope_as = protect_site_2
+					}
+					else_if = {
+						limit = {
+							NOT = { exists = scope:protect_site_3 }
+						}
+						save_scope_as = protect_site_3
+					}
+					else_if = {
+						limit = {
+							NOT = { exists = scope:protect_site_4 }
+						}
+						save_scope_as = protect_site_4
+					}
+					else_if = {
+						limit = {
+							NOT = { exists = scope:protect_site_5 }
+						}
+						save_scope_as = protect_site_5
+					}
+					else_if = {
+						limit = {
+							NOT = { exists = scope:protect_site_6 }
+						}
+						save_scope_as = protect_site_6
+					}
+					else_if = {
+						limit = {
+							NOT = { exists = scope:protect_site_7 }
+						}
+						save_scope_as = protect_site_7
+					}
+					else_if = {
+						limit = {
+							NOT = { exists = scope:protect_site_8 }
+						}
+						save_scope_as = protect_site_8
+					}
+					else_if = {
+						limit = {
+							NOT = { exists = scope:protect_site_9 }
+						}
+						save_scope_as = protect_site_9
+					}
+					else_if = {
+						limit = {
+							NOT = { exists = scope:protect_site_10 }
+						}
+						save_scope_as = protect_site_10
+					}
+					else = {
+						debug_log = "Protect Site failed to get an assigned scope slot!"
+						debug_log_scopes = yes
+					}
+				}
+			}
+		}
+		save_scope_value_as = {
+			name = set_up_holy_buildings_to_protect
+			value = yes
+		}
+	}
+	if = {
+		limit = { NOT = { exists = scope:protect_site_1 } }
+		debug_log = "No protect sites found in faith! (Except possibly mecca)"
+		root.faith = {
+			save_scope_as = current_faith
+		}
+		debug_log_scopes = yes
+	}
+}
+
+# holy_site_convert_special_building_effect = {
+# 	#Washington DC Effects - Use as a model for this effect
+# 	if = {
+# 		limit = {
+# 			scope:chosen_demo_site = {
+# 				this = province:5485 #Washington DC
+# 			}
+# 		}
+# 		scope:chosen_demo_site = {
+# 			if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_cathedral
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = dc_national_basilica
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_mosque
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = dc_islamic_center
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_synagogue
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = dc_adas_israel
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_civic
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = dc_capitol_mall
+# 			}
+# 		}
+# 	}
+# 	#Detroit Effects
+# 	else_if = {
+# 		limit = {
+# 			scope:chosen_demo_site = {
+# 				this = province:571 #Detroit
+# 			}
+# 		}
+# 		scope:chosen_demo_site = {
+# 			if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_cathedral
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = st_anne_basilica
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_mosque
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = dearborn_islamic_center_1
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_fire
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = mariners_church
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_pagan
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = detroit_stadium
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_civic
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = ford_museum_1
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_other
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = detroit_masonic_temple
+# 			}
+# 		}
+# 	}
+# 	#Chicago Effects
+# 	else_if = {
+# 		limit = {
+# 			scope:chosen_demo_site = {
+# 				this = province:7317 #Chicago
+# 			}
+# 		}
+# 		scope:chosen_demo_site = {
+# 			if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_cathedral
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = chicago_white_city_complex_cathedral
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_mosque
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = chicago_white_city_complex_mosque
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_fire
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = chicago_white_city_complex_fire_temple
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_pagan
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = chicago_white_city_complex_pagan
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_civic
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = chicago_white_city_complex_civic
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_other
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = chicago_white_city_complex_other
+# 			}
+# 		}
+# 	}
+# 	#Sao Paulo Effects
+# 	else_if = {
+# 		limit = {
+# 			scope:chosen_demo_site = {
+# 				this = province:2036 #Sao Paulo
+# 			}
+# 		}
+# 		scope:chosen_demo_site = {
+# 			if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_cathedral
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = cathedral_se
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_civic
+# 					}
+# 				}
+# 				holy_site_remove_holy_building_effect = yes
+# 				add_special_building = masp
+# 			}
+# 		}
+# 	}
+# }
+
+holy_site_remove_holy_building_effect = {
+	#Generic Buildings
+	if = {
+		limit = {
+			has_building = holy_site_ruins
+		}
+		remove_building = holy_site_ruins
+	}
+	else_if = {
+		limit = {
+			has_building = holy_site_cathedral_01
+		}
+		remove_building = holy_site_cathedral_01
+	}
+	else_if = {
+		limit = {
+			has_building = holy_site_mosque_01
+		}
+		remove_building = holy_site_mosque_01
+	}
+	else_if = {
+		limit = {
+			has_building = holy_site_mosque_01
+		}
+		remove_building = holy_site_synagogue_01
+	}
+	else_if = {
+		limit = {
+			has_building = holy_site_fire_temple_01
+		}
+		remove_building = holy_site_fire_temple_01
+	}
+	else_if = {
+		limit = {
+			has_building = holy_site_pagan_grand_temple_01
+		}
+		remove_building = holy_site_pagan_grand_temple_01
+	}
+	else_if = {
+		limit = {
+			has_building = holy_site_indian_grand_temple_01
+		}
+		remove_building = holy_site_indian_grand_temple_01
+	}
+	else_if = {
+		limit = {
+			has_building = holy_site_civic_grand_temple_01
+		}
+		remove_building = holy_site_civic_grand_temple_01
+	}
+	else_if = {
+		limit = {
+			has_building = holy_site_other_grand_temple_01
+		}
+		remove_building = holy_site_other_grand_temple_01
+	}
+
+}
+
+# add_holy_building_construction_modifier_effect_3_years = {
+# 	if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_cathedral
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_cathedral
+# 				years = 3
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_mosque
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_mosque
+# 				years = 3
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_synagogue
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_synagogue
+# 				years = 3
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_fire
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_fire
+# 				years = 3
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_pagan
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_pagan
+# 				years = 3
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_harmonic
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_harmonic
+# 				years = 3
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_civic
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_civic
+# 				years = 3
+# 			}
+# 		}
+# 	}
+# 	else = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_other
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_other
+# 				years = 3
+# 			}
+# 		}
+# 	}
+# }
+
+# add_holy_building_construction_modifier_effect_6_years = {
+# 	if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_cathedral
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_cathedral
+# 				years = 6
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_mosque
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_mosque
+# 				years = 6
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_synagogue
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_synagogue
+# 				years = 6
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_fire
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_fire
+# 				years = 6
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_pagan
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_pagan
+# 				years = 6
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_harmonic
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_harmonic
+# 				years = 6
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_civic
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_civic
+# 				years = 6
+# 			}
+# 		}
+# 	}
+# 	else = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_other
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_other
+# 				years = 6
+# 			}
+# 		}
+# 	}
+# }
+
+# add_holy_building_construction_modifier_effect_10_years = {
+# 	if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_cathedral
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_cathedral
+# 				years = 10
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_mosque
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_mosque
+# 				years = 10
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_synagogue
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_synagogue
+# 				years = 10
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_fire
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_fire
+# 				years = 10
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_pagan
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_pagan
+# 				years = 10
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_harmonic
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_harmonic
+# 				years = 10
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_civic
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_civic
+# 				years = 10
+# 			}
+# 		}
+# 	}
+# 	else = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_other
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_other
+# 				years = 10
+# 			}
+# 		}
+# 	}
+# }
+
+# add_holy_building_construction_modifier_effect_12_years = {
+# 	if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_cathedral
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_cathedral
+# 				years = 12
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_mosque
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_mosque
+# 				years = 12
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_synagogue
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_synagogue
+# 				years = 12
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_fire
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_fire
+# 				years = 12
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_pagan
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_pagan
+# 				years = 12
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_harmonic
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_harmonic
+# 				years = 12
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_civic
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_civic
+# 				years = 12
+# 			}
+# 		}
+# 	}
+# 	else = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_other
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_other
+# 				years = 12
+# 			}
+# 		}
+# 	}
+# }
+
+# add_holy_building_construction_modifier_effect_20_years = {
+# 	if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_cathedral
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_cathedral
+# 				years = 20
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_mosque
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_mosque
+# 				years = 20
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_synagogue
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_synagogue
+# 				years = 20
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_fire
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_fire
+# 				years = 20
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_pagan
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_pagan
+# 				years = 20
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_harmonic
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_harmonic
+# 				years = 20
+# 			}
+# 		}
+# 	}
+# 	else_if = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_civic
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_civic
+# 				years = 20
+# 			}
+# 		}
+# 	}
+# 	else = {
+# 		limit = {
+# 			scope:holy_site_builder.faith = {
+# 				has_doctrine = doctrine_building_temple_other
+# 			}
+# 		}
+# 		scope:chosen_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_temple_other
+# 				years = 20
+# 			}
+# 		}
+# 	}
+# }
+
+
+add_tournament_reward = {
+	add_prestige = $VALUE$
+	if = {
+		limit = { faith = {has_doctrine_parameter = piety_from_tournaments} }
+		add_piety = $VALUE$
+	}
+}

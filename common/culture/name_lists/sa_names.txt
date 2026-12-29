@@ -1,0 +1,196 @@
+﻿name_list_sa_names = { ##Generic SA names
+    male_names = {
+        Abbott Abraham Adam Amadeus Alton Ambrose Anthony Antony Arlo Armistead Art Arthur Asher Ashton August Augustine Austen Albert
+		Baron Bart Bartholomew Basil Beau Benedict Benjamin Benson Bert Bernard Bo Braxton Bryan Burton Byron
+		Cade Caden Carter Callum Cedric Chance Chandler Charley Charlie Chester Christopher Clay Clayton Cliff Conrad Cyril
+		Demetrius Digby Dwayne Dexter 
+		Edward Edwin Elmer Ephraim Erastus Eugene Ezekiel
+		Fabian Fletcher Fredrick Francis
+		Gabriel Gareth Gerard Gideon Godfrey
+		Henry Herbert Herman Herschel Humphrey 
+		Isaiah Isidore
+		Jarrod Jaxon Johnathan Joseph Jonathan
+		Kendrick
+		Lance Laurence Lawrence Leopold Luther
+		Malcolm Mark Marvin Maxwell Max Michael Morgan
+		Nathaniel Nicholas Nigel Noah
+		Osborne Owen Oliver
+		Patrick Porter Paul Peter Percival
+		Quientin Quinn
+		Ramsey Ralph Robert Rowland Reginald
+		Samuel Stuart Stephen
+		Terence Theo Timothy Tobias
+		Victor
+		Walden Walter Warren William Walter
+		Xavier
+		Zachary
+		
+    }
+    female_names = {
+        Abigail Adeline Alice Audrey Angelina Anabelle
+		Bella Barbara Belle Brittany
+		Charlotte Cadence Clementine Coraline Catherine
+		Delilah Diana Diane
+		Eleanor Elizabeth Elisabeth Evelyn 
+		Fanny Florence 
+		Georgie Gloria Grace
+		Helena Hope
+		Isabel Isabella
+		Jennifer Judith Jasmine Jacqueline Jeanette
+		Katherine
+		Lisabeth Lois Linda
+		Madeline Margeret Madeleine Madelyn Magnolia Margo Maria Muriel
+		Olivia
+		Penny Phillipa
+		Rachel Rosetta
+		Sarah Serenity 
+		Terisa
+		Victoria
+		Whitney
+		Zoe
+		Laura
+		Hannah
+    }
+    dynasty_names = {
+        "dynn_Adams"
+		"dynn_Adamson"
+		"dynn_Anderson"
+		"dynn_Archibald"
+		"dynn_Armstrong"
+		"dynn_Bagster"
+		"dynn_Bakewell"
+		"dynn_Bennett"
+		"dynn_Black"
+		"dynn_Boothby"
+		"dynn_Bosworth"
+		"dynn_Brown"
+		"dynn_Caldwell"
+		"dynn_Chapman"
+		"dynn_Cawthorne"
+		"dynn_Cook"
+		"dynn_Cowan"
+		"dynn_Dedman"
+		"dynn_Dobbie"
+		"dynn_Dornwell"
+		"dynn_Downs"
+		"dynn_Dutton"
+		"dynn_Dunn"
+		"dynn_Edwards"
+		"dynn_Ferguson"
+		"dynn_Fulton"
+		"dynn_Fox"
+		"dynn_Gardener"
+		"dynn_Gawler"
+		"dynn_Gell"
+		"dynn_George"
+		"dynn_Goode"
+		"dynn_Gooden"
+		"dynn_Germain"
+		"dynn_Goodfellow"
+		"dynn_Graham"
+		"dynn_Gordon"
+		"dynn_Hannaford"
+		"dynn_Hawke"
+		"dynn_Hayward"
+		"dynn_Hill"
+		"dynn_Hope"
+		"dynn_Hunt"
+		"dynn_Hutchison"
+		"dynn_King"
+		"dynn_Livingston"
+		"dynn_McDonald"
+		"dynn_McKenzie"
+		"dynn_Musgrove"
+		"dynn_Norman"
+		"dynn_Phillips"
+		"dynn_Price"
+		"dynn_Reid"
+		"dynn_Russell"
+		"dynn_Sanders"
+		"dynn_Smith"
+		"dynn_Watsford"
+		"dynn_White"
+    }
+    cadet_dynasty_names = {
+        "dynn_Adams"
+		"dynn_Adamson"
+		"dynn_Anderson"
+		"dynn_Archibald"
+		"dynn_Armstrong"
+		"dynn_Bagster"
+		"dynn_Bakewell"
+		"dynn_Bennett"
+		"dynn_Black"
+		"dynn_Boothby"
+		"dynn_Bosworth"
+		"dynn_Brown"
+		"dynn_Caldwell"
+		"dynn_Chapman"
+		"dynn_Cawthorne"
+		"dynn_Cook"
+		"dynn_Cowan"
+		"dynn_Dedman"
+		"dynn_Dobbie"
+		"dynn_Dornwell"
+		"dynn_Downs"
+		"dynn_Dutton"
+		"dynn_Dunn"
+		"dynn_Edwards"
+		"dynn_Ferguson"
+		"dynn_Fulton"
+		"dynn_Fox"
+		"dynn_Gardener"
+		"dynn_Gawler"
+		"dynn_Gell"
+		"dynn_George"
+		"dynn_Goode"
+		"dynn_Gooden"
+		"dynn_Germain"
+		"dynn_Goodfellow"
+		"dynn_Graham"
+		"dynn_Gordon"
+		"dynn_Hannaford"
+		"dynn_Hawke"
+		"dynn_Hayward"
+		"dynn_Hill"
+		"dynn_Hope"
+		"dynn_Hunt"
+		"dynn_Hutchison"
+		"dynn_King"
+		"dynn_Livingston"
+		"dynn_McDonald"
+		"dynn_McKenzie"
+		"dynn_Musgrove"
+		"dynn_Norman"
+		"dynn_Phillips"
+		"dynn_Price"
+		"dynn_Reid"
+		"dynn_Russell"
+		"dynn_Sanders"
+		"dynn_Smith"
+		"dynn_Watsford"
+		"dynn_White"
+    }
+
+    dynasty_of_location_prefix = ""
+	bastard_dynasty_prefix = ""
+	patronym_suffix_male = ""
+	patronym_suffix_female = ""
+
+	pat_grf_name_chance = 45
+	mat_grf_name_chance = 15
+	father_name_chance = 30
+	pat_grm_name_chance = 40
+	mat_grm_name_chance = 10
+	mother_name_chance = 40
+
+	mercenary_names = {
+		{ name = "mercenary_company_adelaide_crows" coat_of_arms = "mercenary_company_adelaide_crows" }
+		{ name = "mercenary_company_port_adelaide_power" coat_of_arms = "mercenary_company_port_adelaide_power" }
+		{ name = "mercenary_company_norwood_redlegs" coat_of_arms = "mercenary_company_norwood_redlegs" }
+		{ name = "mercenary_company_double_blues" coat_of_arms = "mercenary_company_double_blues" }
+		{ name = "mercenary_company_west_bloods" coat_of_arms = "mercenary_company_west_bloods" }
+		{ name = "mercenary_company_magpies" coat_of_arms = "mercenary_company_magpies" }
+		{ name = "mercenary_company_bulldogs" coat_of_arms = "mercenary_company_bulldogs" }
+	}
+}

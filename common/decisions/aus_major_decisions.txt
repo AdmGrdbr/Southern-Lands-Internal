@@ -1,0 +1,283 @@
+﻿become_queen_of_queens_decision = {
+	title = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { culture = culture:brissie }
+				desc = become_queen_of_queens_decision.t_brisbane
+			}
+			triggered_desc = {
+				trigger = { is_female = no }
+				desc = become_queen_of_queens_decision.t_king
+			}
+			desc = become_queen_of_queens_decision.t_queen
+		}
+		
+	}
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/ep3_decision_roman_restoration.dds"
+	}
+	desc = {
+		desc = become_queen_of_queens_decision_desc
+		first_valid = {
+			triggered_desc = {
+				trigger = { culture = culture:brissie }
+				desc = become_queen_of_queens_decision_desc.brisbane
+			}
+			triggered_desc = {
+				trigger = { is_female = no }
+				desc = become_queen_of_queens_decision_desc.king
+			}
+			desc = become_queen_of_queens_decision_desc.queen
+		}	
+	}
+
+	selection_tooltip = {
+		triggered_desc = {
+			trigger = { is_female = no }
+			desc =become_queen_of_queens_decision_tooltip.male
+		}
+		triggered_desc = {
+			trigger = { is_female = yes }
+			desc =become_queen_of_queens_decision_tooltip
+		}
+	}
+	
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	is_shown = {
+		is_ruler = yes
+		any_held_title = {
+			tier = tier_duchy
+			title_province = { geographical_region = world_australia_queensland }
+		}
+		NOT = {  #Can only do it once.
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_queen_of_queens
+			}
+		}
+	}
+
+	is_valid = {
+		prestige_level >= max_prestige_level
+
+		completely_controls = title:d_greater_brisbane
+		OR = {
+			has_title = title:e_queensland
+			has_title = title:e_darling_downs
+			has_title = title:e_capricornia
+		}
+		sub_realm_size >= 50
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+		is_capable_adult = yes
+		is_imprisoned = no
+		is_independent_ruler = yes
+	}
+
+	effect = {
+		custom_tooltip = queen_of_queens_decision_effect_tooltip
+		trigger_event = aus_major_descision.0001
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_queen_of_queens
+			}
+			set_global_variable = {
+				name = flag_queen_of_queens
+				value = root
+			}
+		}
+	}
+	
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}
+
+seize_bass_islands_tas_decision = {
+	picture = {	reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds"}
+	desc = seize_bass_islands_decision_tas_desc
+
+	decision_group_type = major
+	ai_check_interval = 120
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_tasmanian }
+		highest_held_title_tier >= tier_kingdom
+		is_ruler = yes
+		any_held_title = {
+			tier = tier_duchy
+			title_province = { geographical_region = world_australia_tasmania }
+		}
+		OR = { # Either Duchy is NOT under Tasmania Kingdoms
+			NOT = { title:k_buckinghamshire = { is_de_jure_liege_or_above_target = title:d_furneaux_group }}
+			NOT = { title:k_tasmanian_wilds = { is_de_jure_liege_or_above_target = title:d_king_island }}
+		}
+	}
+
+	is_valid = {
+		completely_controls = title:d_furneaux_group
+		completely_controls = title:d_king_island
+		OR = {
+			has_primary_title = title:e_tasmania
+			AND = {
+				has_title = title:k_cornwall
+				has_title = title:k_tasmanian_wilds
+			}
+		}
+		sub_realm_size >= 20
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+		is_capable_adult = yes
+		is_imprisoned = no
+		is_independent_ruler = yes
+	}
+
+	effect = {
+		#custom_tooltip = seize_bass_islands_decision_tas_tooltip
+		title:d_furneaux_group = {set_de_jure_liege_title = title:k_cornwall }
+		title:d_king_island = {set_de_jure_liege_title = title:k_tasmanian_wilds }
+	}
+	cost = { prestige = { value = 500 } }
+	ai_potential = { always = yes }
+	ai_will_do = { base = 100 }
+}
+
+seize_bass_islands_vic_decision = {
+	picture = {	reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds"}
+	desc = seize_bass_islands_decision_vic_desc
+
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	is_shown = {
+		OR = {
+			culture = { has_cultural_pillar = heritage_ranger }
+			culture = { has_cultural_pillar = heritage_grampian }
+		}
+		is_ruler = yes
+		highest_held_title_tier >= tier_kingdom
+		any_held_title = {
+			tier = tier_duchy
+			title_province = { geographical_region = world_australia_victoria }
+		}
+		OR = { # Either Duchy is NOT under Bass Strait
+			NOT = { title:k_bass_strait = { is_de_jure_liege_or_above_target = title:d_furneaux_group }}
+			NOT = { title:k_bass_strait = { is_de_jure_liege_or_above_target = title:d_king_island }}
+		}
+	}
+
+	is_valid = {
+		completely_controls = title:d_furneaux_group
+		completely_controls = title:d_king_island
+		OR = {
+			has_primary_title = title:e_victoria
+			has_primary_title = title:k_bass_strait
+		}
+		sub_realm_size >= 20
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+		is_capable_adult = yes
+		is_imprisoned = no
+		is_independent_ruler = yes
+	}
+
+	effect = {
+		#custom_tooltip = seize_bass_islands_decision_tooltip
+		title:d_furneaux_group = {set_de_jure_liege_title = title:k_bass_strait }
+		title:d_king_island = {set_de_jure_liege_title = title:k_bass_strait }
+	}
+	cost = { prestige = { value = 500 } }
+	ai_potential = { always = yes }
+	ai_will_do = { base = 100 }
+}
+# split_sydney_culture_decision = {
+#     picture = {
+# 		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+# 	}
+# 	decision_group_type = major
+
+# 	ai_check_interval = 36
+
+#     desc = split_sydney_culture_decision_desc
+
+#     is_shown = {
+# 		is_landed = yes
+# 		culture = culture:sydneysider
+# 		NOT = {
+#             has_title = title:k_sydney
+# 		}
+# 		# NOT = {
+# 		# 	is_target_in_global_variable_list = {
+# 		# 		name = unavailable_unique_decisions
+# 		# 		target = flag:split_sydney_culture_decision
+#         #     }
+# 		# }
+# 	}
+#     is_valid = {
+# 		capital_province = {
+# 			geographical_region = custom_total_sydney
+# 		}
+# 	}
+#     is_valid_showing_failures_only = {
+# 		is_imprisoned = no
+# 		is_available_adult = yes
+# 	}
+#     effect = {
+# 		# show_as_tooltip = {
+# 		# 	split_sydney_culture_effect = yes
+# 		# }
+
+# 		trigger_event = sydney.1001
+# 	}
+# }
+
+# repair_sydney_culture_decision = {
+#     picture = {
+# 		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+# 	}
+# 	decision_group_type = major
+
+# 	ai_check_interval = 36
+
+#     desc = split_sydney_culture_decision_desc
+
+#     is_shown = {
+# 		is_landed = yes
+#         OR = {
+#     		culture = culture:eastsider
+#             culture = culture:westsider
+#         }
+# 	}
+#     is_valid = {
+#         culture.culture_head = root
+#         culture:eastsider = {
+#             cultural_acceptance = { target = culture:westsider value >= 70 }
+#         }
+# 		capital_province = {
+# 			geographical_region = custom_total_sydney
+# 		}
+# 	}
+#     is_valid_showing_failures_only = {
+# 		is_imprisoned = no
+# 		is_available_adult = yes
+# 	}
+#     effect = {
+
+# 		trigger_event = sydney.1101
+# 	}
+# }

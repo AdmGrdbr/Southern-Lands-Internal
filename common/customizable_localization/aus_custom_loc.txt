@@ -1,0 +1,122 @@
+﻿
+GetRegionalKangarooType = {
+	type = character
+	
+	text = {
+		trigger = {
+			location = {
+				geographical_region = world_steppe
+			}
+		}
+		localization_key = animal_type_red_kangaroo
+	}
+	text = {
+		trigger = {
+			location = {
+				OR = {
+					geographical_region = world_australia_metrowesternaus
+					geographical_region = world_australia_bight
+					geographical_region = world_australia_southeastsa
+				}
+			}
+		}
+		localization_key = animal_type_western_grey
+	}
+	text = {
+		localization_key = animal_type_eastern_grey
+	}
+}
+
+GetProvinceVolcano = {
+	type = province
+
+	text = { #b_nz_ohakune # Mt Ruapehu
+		trigger = { this = province:5852 }
+		localization_key = volcano_ruapehu
+	}
+	text = { #b_nz_tongariro # Mt Tongariro
+		trigger = { this = province:5623 }
+		localization_key = volcano_tongariro
+	}
+	text = { #b_nz_rangipo # Mt Ngauruhoe
+		trigger = { this = province:5626 }
+		localization_key = volcano_ngauruhoe
+	}
+	text = { #b_nz_taupo # Taupo
+		trigger = { this = province:5614 }
+		localization_key = volcano_taupo
+	}
+	text = { #b_nz_rotorua # Rotorua
+		trigger = { this = province:5636 }
+		localization_key = volcano_rotorua
+	}
+	text = { #b_nz_tarawera # Okataina/Tarawera
+		trigger = { this = province:5642 }
+		localization_key = volcano_tarawera
+	}
+	text = { #b_nz_inglewood # Taranaki Maunga
+		trigger = { this = province:5779 }
+		localization_key = volcano_taranaki
+	}
+	text = { #b_nz_auckland # Auckland Volcanic Field
+		trigger = { this = province:5482 }
+		localization_key = volcano_auckland
+	}
+	text = { #b_nz_kaikohe # Kaikohe Volcanic Field
+		trigger = { this = province:5526 }
+		localization_key = volcano_kaikohe
+	}
+	text = { #b_nz_whangarei # Whangarei Volcanic Field
+		trigger = { this = province:5504 }
+		localization_key = volcano_whangarei
+	}
+		
+}
+
+GetCountyVolcano = {
+	type = landed_title
+	
+	# text = { #b_nz_inglewood # Taranaki Maunga
+	# 	#trigger = { this = title:c_nz_new_plymouth }
+	# 	localization_key = volcano_taranaki
+	# }
+
+	text = { #b_nz_ohakune # Mt Ruapehu
+		trigger = { this = title:c_nz_waimarino }
+		localization_key = volcano_ruapehu
+	}
+	#b_nz_tongariro # Mt Tongariro
+	text = { #b_nz_rangipo # Mt Ngauruhoe
+		trigger = { this = title:c_nz_turangi }
+		localization_key = volcano_ngauruhoe
+	}
+	text = { #b_nz_taupo # Taupo
+		trigger = { this = title:c_nz_taupo }
+		localization_key = volcano_taupo
+	}
+	text = { #b_nz_rotorua # Rotorua
+		trigger = { this = title:c_nz_rotorua }
+		localization_key = volcano_rotorua
+	}
+	text = { #b_nz_tarawera # Okataina/Tarawera
+		trigger = { this = title:c_nz_te_ipu_wai }
+		localization_key = volcano_tarawera
+	}
+	text = { #b_nz_inglewood # Taranaki Maunga
+		trigger = { this = title:c_nz_new_plymouth }
+		localization_key = volcano_taranaki
+	}
+	text = { #b_nz_auckland # Auckland Volcanic Field
+		trigger = { this = title:c_nz_auckland }
+		localization_key = volcano_auckland
+	}
+	text = { #b_nz_kaikohe # Kaikohe Volcanic Field
+		trigger = { this = title:c_nz_hokianga }
+		localization_key = volcano_kaikohe
+	}
+	text = { #b_nz_whangarei # Whangarei Volcanic Field
+		trigger = { this = title:c_nz_whangarei }
+		localization_key = volcano_whangarei
+	}
+		
+}

@@ -1,0 +1,136 @@
+﻿hegemony_australia_commonwealth = {
+	type = title
+	tier = hegemony
+	priority = 102
+	religions = { commonwealth_religion unionist_religion memorial_religion christianity_religion }
+	titles = { h_australia }
+}
+
+empire_zealandia_dominion = {
+	type = title
+	tier = empire
+	priority = 102
+	religions = { commonwealth_religion unionist_religion memorial_religion christianity_religion }
+	titles = { e_zealandia }
+	heritages = { heritage_pakeha }
+}
+
+empire_free_state = {
+	type = title
+	tier = empire
+	priority = 102
+	titles = { e_south_australia }
+	heritages = { heritage_southron }
+}
+
+empire_garden_state = {
+	type = title
+	tier = empire
+	priority = 102
+	titles = { e_victoria }
+	heritages = { heritage_metropol heritage_ranger heritage_grampian }
+}
+
+empire_golden_state = {
+	type = title
+	tier = empire
+	priority = 102
+	titles = { e_westralia }
+	heritages = { heritage_jarrah heritage_sandgroper }
+}
+
+empire_sunshine_state = {
+	type = title
+	tier = empire
+	priority = 102
+	titles = { e_queensland }
+	heritages = { heritage_coraline heritage_moreton heritage_uplander }
+}
+
+empire_premier_state = {
+	type = title
+	tier = empire
+	priority = 102
+	titles = { e_wales }
+	heritages = { heritage_waler }
+}
+
+emperor_territory_male = {
+	type = character
+	tier = empire
+	gender = male
+	special = holder
+	priority = 102
+	flavourization_rules = {
+		top_liege = no
+	}
+	titles = { e_timor_north }
+	governments = { feudal_government tribal_government clan_government administrative_government }
+}
+
+emperor_territory_female = {
+	type = character
+	tier = empire
+	gender = female
+	special = holder
+	priority = 102
+	flavourization_rules = {
+		top_liege = no
+	}
+	titles = { e_timor_north }
+	governments = { feudal_government tribal_government clan_government administrative_government }
+}
+
+emperor_territory_male_republican = {
+	type = character
+	tier = empire
+	gender = male
+	special = holder
+	priority = 401
+	flavourization_rules = {
+		top_liege = no
+	}
+	titles = { e_timor_north }
+	governments = { high_republic_government republic_government }
+}
+
+emperor_territory_female_republican = {
+	type = character
+	tier = empire
+	gender = female
+	special = holder
+	priority = 401
+	flavourization_rules = {
+		top_liege = no
+	}
+	titles = { e_timor_north }
+	governments = { high_republic_government republic_government }
+}
+
+emperor_territory_male_greek = {
+	type = character
+	tier = empire
+	gender = male
+	special = holder
+	priority = 103
+	flavourization_rules = {
+		top_liege = no
+	}
+	name_lists = { name_list_hellenic }
+	titles = { e_timor_north }
+	governments = { feudal_government tribal_government clan_government administrative_government }
+}
+
+emperor_territory_female_greek = {
+	type = character
+	tier = empire
+	gender = female
+	special = holder
+	priority = 103
+	flavourization_rules = {
+		top_liege = no
+	}
+	name_lists = { name_list_hellenic }
+	titles = { e_timor_north }
+	governments = { feudal_government tribal_government clan_government administrative_government }
+}

@@ -1,0 +1,110 @@
+﻿##########
+###wine
+##########
+import_commodity_wine_modifier = {
+    icon = commodity_wine_import
+	monthly_court_grandeur_change_mult = import_commodity_monthly_court_grandeur_change_mult_value
+	court_grandeur_baseline_add = import_commodity_court_grandeur_baseline_add_value
+	monthly_prestige_gain_mult =import_commodity_monthly_prestige_gain_mult_value
+	stress_loss_mult = import_commodity_stress_loss_mult_value
+	courtier_and_guest_opinion = import_commodity_courtier_and_guest_opinion_value
+	
+	monthly_income = import_commodity_tier_1_monthly_income_value
+	monthly_income_mult = import_commodity_tier_1_monthly_income_mult_value
+}
+import_commodity_wine_modifier_distance_1 = {
+    icon = commodity_wine_import
+	monthly_court_grandeur_change_mult = import_commodity_monthly_court_grandeur_change_mult_value
+	court_grandeur_baseline_add = import_commodity_court_grandeur_baseline_add_value
+	monthly_prestige_gain_mult =import_commodity_monthly_prestige_gain_mult_value
+	stress_loss_mult = import_commodity_stress_loss_mult_value
+	courtier_and_guest_opinion = import_commodity_courtier_and_guest_opinion_value
+	
+	monthly_income = import_commodity_tier_1_monthly_income_value
+	monthly_income_mult = import_commodity_tier_1_monthly_income_mult_value
+}
+import_commodity_wine_modifier_distance_2 = {
+    icon = commodity_wine_import
+	monthly_court_grandeur_change_mult = import_commodity_monthly_court_grandeur_change_mult_value
+	court_grandeur_baseline_add = import_commodity_court_grandeur_baseline_add_value
+	monthly_prestige_gain_mult =import_commodity_monthly_prestige_gain_mult_value
+	stress_loss_mult = import_commodity_stress_loss_mult_value
+	courtier_and_guest_opinion = import_commodity_courtier_and_guest_opinion_value
+	
+	monthly_income = import_commodity_tier_2_monthly_income_value
+	monthly_income_mult = import_commodity_tier_2_monthly_income_mult_value
+}
+import_commodity_wine_modifier_distance_3 = {
+    icon = commodity_wine_import
+	monthly_court_grandeur_change_mult = import_commodity_monthly_court_grandeur_change_mult_value
+	court_grandeur_baseline_add = import_commodity_court_grandeur_baseline_add_value
+	monthly_prestige_gain_mult =import_commodity_monthly_prestige_gain_mult_value
+	stress_loss_mult = import_commodity_stress_loss_mult_value
+	courtier_and_guest_opinion = import_commodity_courtier_and_guest_opinion_value
+	
+	monthly_income = import_commodity_tier_3_monthly_income_value
+	monthly_income_mult = import_commodity_tier_3_monthly_income_mult_value
+}
+import_commodity_wine_modifier_distance_4 = {
+    icon = commodity_wine_import
+	monthly_court_grandeur_change_mult = import_commodity_monthly_court_grandeur_change_mult_value
+	court_grandeur_baseline_add = import_commodity_court_grandeur_baseline_add_value
+	monthly_prestige_gain_mult =import_commodity_monthly_prestige_gain_mult_value
+	stress_loss_mult = import_commodity_stress_loss_mult_value
+	courtier_and_guest_opinion = import_commodity_courtier_and_guest_opinion_value
+	
+	
+	monthly_income = import_commodity_tier_4_monthly_income_value
+	monthly_income_mult = import_commodity_tier_4_monthly_income_mult_value
+}
+import_commodity_wine_modifier_distance_5 = {
+    icon = commodity_wine_import
+	monthly_court_grandeur_change_mult = import_commodity_monthly_court_grandeur_change_mult_value
+	court_grandeur_baseline_add = import_commodity_court_grandeur_baseline_add_value
+	monthly_prestige_gain_mult =import_commodity_monthly_prestige_gain_mult_value
+	stress_loss_mult = import_commodity_stress_loss_mult_value
+	courtier_and_guest_opinion = import_commodity_courtier_and_guest_opinion_value
+	
+	monthly_income = import_commodity_tier_5_monthly_income_value
+	monthly_income_mult = import_commodity_tier_5_monthly_income_mult_value
+}
+
+
+#deprecated
+export_commodity_wine_modifier = {
+    icon = commodity_wine_export
+	monthly_income_mult = export_commodity_tier_1_monthly_income_mult_value
+	monthly_income = export_commodity_tier_1_monthly_income_value
+	monthly_influence_mult = export_commodity_tier_1_monthly_influence_mult_value
+}
+
+export_commodity_wine_modifier_tier_1 = {
+    icon = commodity_wine_export
+	monthly_income_mult = export_commodity_tier_1_monthly_income_mult_value
+	monthly_income = export_commodity_tier_1_monthly_income_value
+	monthly_influence_mult = export_commodity_tier_1_monthly_influence_mult_value
+}
+export_commodity_wine_modifier_tier_2 = {
+    icon = commodity_wine_export
+	monthly_income_mult = export_commodity_tier_2_monthly_income_mult_value
+	monthly_income = export_commodity_tier_2_monthly_income_value
+	monthly_influence_mult = export_commodity_tier_2_monthly_influence_mult_value
+}
+export_commodity_wine_modifier_tier_3 = {
+    icon = commodity_wine_export
+	monthly_income_mult = export_commodity_tier_3_monthly_income_mult_value
+	monthly_income = export_commodity_tier_3_monthly_income_value
+	monthly_influence_mult = export_commodity_tier_3_monthly_influence_mult_value
+}
+export_commodity_wine_modifier_tier_4 = {
+    icon = commodity_wine_export
+	monthly_income_mult = export_commodity_tier_4_monthly_income_mult_value
+	monthly_income = export_commodity_tier_4_monthly_income_value
+	monthly_influence_mult = export_commodity_tier_4_monthly_influence_mult_value
+}
+export_commodity_wine_modifier_tier_5 = {
+    icon = commodity_wine_export
+	monthly_income_mult = export_commodity_tier_5_monthly_income_mult_value
+	monthly_income = export_commodity_tier_5_monthly_income_value
+	monthly_influence_mult = export_commodity_tier_5_monthly_influence_mult_value
+}

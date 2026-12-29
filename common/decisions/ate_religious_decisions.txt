@@ -1,0 +1,754 @@
+﻿
+###Water Burials
+
+# give_water_burial_decision = {
+# 	picture = {
+# 		reference = "gfx/interface/illustrations/decisions/decision_personal_religious.dds"
+# 	}
+# 	sort_order = 75
+	
+# 	desc = give_water_burial_decision_desc
+
+# 	selection_tooltip = give_water_burial_decision_tooltip
+
+# 	is_shown = {
+# 		#faith = { has_doctrine_parameter = water_burials_active }
+# 		#has_variable = ancestor_to_bury
+# 		always = no
+# 	}
+
+# 	is_valid = { }
+# 	is_valid_showing_failures_only = { }
+
+# 	effect = {
+# 		show_as_tooltip = {
+# 			add_piety = major_piety_value
+# 			if = {
+# 				limit = { any_vassal = { faith = { has_doctrine_parameter = water_burials_active } }	 }
+# 				every_vassal = { 
+# 					limit = { faith = { has_doctrine_parameter = water_burials_active } }
+# 					custom = give_water_burial_vassals
+# 					add_opinion = {
+# 						modifier = pleased_opinion
+# 						target = root
+# 						opinion = 20
+# 					}
+# 				}
+# 			}
+# 		}
+# 		trigger_event = ate_religious_decision.185
+# 	}
+
+# 	ai_check_interval = 36
+# 	cooldown = { months = 12 }
+# 	ai_potential = { always = yes }
+# 	ai_will_do = { base = 100 }
+# }
+#General
+### AUS DEBUG
+# build_holy_building = {
+# 	picture = {
+# 		reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds"
+# 	}
+
+# 	desc = build_holy_building_desc
+# 	selection_tooltip = build_holy_building_tooltip
+# 	decision_group_type = major
+
+# 	ai_check_interval = 24
+
+# 	is_shown = {
+# 		is_ruler = yes
+# 		NOT = {
+# 			has_character_flag = choosing_holy_building_site
+# 		}
+# 		faith = {
+# 			any_holy_site = {
+# 				county = {
+# 					OR = {
+# 						county.holder = root
+# 						county.holder.top_liege = { this = root }
+# 					}
+# 					is_constructing_holy_building = no
+# 					title_province = {
+# 						has_holding = yes
+# 						OR = {
+# 							has_special_building_slot = no
+# 							has_building = holy_site_ruins
+# 						}
+# 					}
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	is_valid = {
+# 		prestige_level >= 2
+# 		gold >= 250
+# 		culture = { has_innovation = innovation_crop_rotation }
+# 		#culture = { has_innovation = innovation_manorialism }
+# 		OR = {
+# 			is_independent_ruler = yes
+# 			custom_tooltip = {
+# 				text = same_faith_liege_tt
+# 				is_independent_ruler = no
+# 				faith = top_liege.faith
+# 			}
+# 			custom_tooltip = {
+# 				text = holy_site_held_not_liege_faith_tt
+# 				is_independent_ruler = no
+# 				NOT = { faith = top_liege.faith }
+#                 faith = {
+#                     any_holy_site = {
+# 						holder = { this = root }
+# 						NOT = { is_holy_site_of = scope:top_liege.faith }
+#                     }
+#                 }
+# 			}
+# 		}
+# 	}
+
+# 	is_valid_showing_failures_only = {
+# 		is_capable_adult = yes
+# 		is_imprisoned = no
+# 	}
+
+# 	effect = {
+# 		custom_tooltip = build_holy_building_effect_message
+# 		root = {
+# 			save_scope_as = holy_site_builder
+# 		}
+# 		add_character_flag = choosing_holy_building_site
+# 		trigger_event = holy_site.11
+# 	}
+
+# 	ai_potential = {
+# 		always = yes
+# 	}
+
+# 	ai_will_do = {
+# 		base = 50
+# 		modifier = {
+# 			add = -50
+# 			gold <= 500
+# 		}
+# 		modifier = {
+# 			factor = 2
+# 			has_trait = zealous
+# 		}
+# 		modifier = {
+# 			factor = 2
+# 			has_trait = arrogant
+# 		}
+# 		modifier = {
+# 			add = 50
+# 			has_trait = greedy
+# 		}
+# 		modifier = {
+# 			factor = 3
+# 			#is_head_of_faith = yes
+# 			faith.religious_head = this
+# 		}
+# 	}
+# }
+
+# convert_holy_building = {
+# 	picture = {
+# 		reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds"
+# 	}
+
+# 	desc = convert_holy_building_desc
+# 	selection_tooltip = convert_holy_building_tooltip
+# 	decision_group_type = major
+
+# 	ai_check_interval = 15
+
+# 	is_shown = {
+# 		is_ruler = yes
+# 		NOT = {
+# 			has_character_flag = choosing_holy_building_site
+# 		}
+# 		faith = {
+# 			any_holy_site = {
+# 				county = {
+# 					OR = {
+# 						holder = root
+# 						holder.top_liege = { this = root }
+# 					}
+# 					is_constructing_holy_building = no
+# 					NOT = {
+# 						has_county_modifier = holy_building_protected
+# 					}
+# 					NOT = {
+# 						holder = {
+# 							is_at_war_with_liege = yes
+# 						}
+# 					}
+# 					title_province = {
+# 						has_holding = yes
+# 						has_standard_holy_building = yes
+# 						barony = { is_holy_site_of = root.faith } 
+# 						has_correct_standard_holy_building = no
+# 					}
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	is_valid = {
+# 		prestige_level >= 2
+# 		gold >= 250
+# 		culture = { has_innovation = innovation_crop_rotation }
+# 		#culture = { has_innovation = innovation_manorialism }
+
+# 		OR = {
+# 			custom_tooltip = {
+# 				text = holy_site_convert_not_holder_faith_tt
+# 				NOT = {
+# 					any_sub_realm_county = {
+# 						NOT = {
+# 							holder = root
+# 							holder = {
+# 								faith = root.faith
+# 							}
+# 						}
+# 						is_constructing_holy_building = no
+# 						title_province = {
+# 							has_standard_holy_building = yes
+# 							has_correct_standard_holy_building = no
+# 							barony = {
+# 								is_holy_site_of = holder.faith
+# 								is_holy_site_of = root.faith
+# 							}
+# 						}
+# 					}
+# 				}
+# 			}
+# 			custom_tooltip = {
+# 				text = holy_site_convert_not_religious_rights_protected_tt
+# 				NOT = {
+# 					any_sub_realm_county = {
+# 						NOT = {
+# 							holder = root
+# 							holder = {
+# 								faith = root.faith
+# 							}
+# 						}
+# 						is_constructing_holy_building = no
+# 						title_province = {
+# 							has_standard_holy_building = yes
+# 							has_correct_standard_holy_building = no
+# 							barony = {
+# 								is_holy_site_of = holder.faith
+# 								is_holy_site_of = root.faith
+# 								holder = {
+# 									OR = {
+# 										AND = {
+# 											top_liege = root
+# 											is_ruler = yes
+# 											is_independent_ruler = no
+# 											vassal_contract_has_flag = religiously_protected
+# 										}
+# 										any_liege_or_above = {
+# 											top_liege = root
+# 											is_ruler = yes
+# 											is_independent_ruler = no
+# 											vassal_contract_has_flag = religiously_protected
+# 										}
+# 									}
+# 								}
+# 							}
+# 						}
+# 					}
+# 				}
+# 			}
+# 		}
+# 		OR = {
+# 			is_independent_ruler = yes
+# 			AND = {
+# 				custom_tooltip = {
+# 					text = same_faith_liege_tt
+# 					is_independent_ruler = no
+# 					faith = top_liege.faith
+# 				}
+# 				custom_tooltip = {
+# 					text = same_faith_liege_holy_war_tt
+# 					top_liege = {
+# 						NOR = {
+# 							has_variable = chosen_holy_site_var
+# 							has_variable = chosen_demo_site_var
+# 							has_variable = holy_protection_war
+# 							has_variable = stopped_holy_site_change
+# 						}
+# 					}
+# 				}
+# 			}
+# 			custom_tooltip = {
+# 				text = holy_site_held_not_liege_faith_tt
+# 				is_independent_ruler = no
+# 				NOT = { faith = top_liege.faith }
+#                 faith = {
+#                     any_holy_site = {
+# 						holder = { this = root }
+# 						NOT = { is_holy_site_of = scope:top_liege.faith }
+#                     }
+#                 }
+# 			}
+# 		}
+# 	}
+
+# 	is_valid_showing_failures_only = {
+# 		is_capable_adult = yes
+# 		is_imprisoned = no
+# 	}
+
+# 	effect = {
+# 		custom_tooltip = convert_holy_building_effect_message
+# 		root = {
+# 			save_scope_as = holy_site_builder
+# 		}
+# 		add_character_flag = choosing_holy_building_site
+# 		trigger_event = holy_site.21
+# 	}
+
+# 	ai_potential = {
+# 		always = yes
+# 	}
+
+# 	ai_will_do = {
+# 		base = 50
+# 		modifier = {
+# 			add = -50
+# 			gold <= 500
+# 		}
+# 		modifier = {
+# 			factor = 2
+# 			has_trait = zealous
+# 		}
+# 		modifier = {
+# 			factor = 2
+# 			has_trait = arrogant
+# 		}
+# 		modifier = {
+# 			add = 50
+# 			has_trait = greedy
+# 		}
+# 		modifier = {
+# 			factor = 3
+# 			is_head_of_faith = yes
+# 		}
+# 	}
+# }
+
+# destroy_holy_building = {
+# 	picture = {
+# 		reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds"
+# 	}
+
+# 	desc = destroy_holy_building_desc
+# 	selection_tooltip = destroy_holy_building_tooltip
+# 	decision_group_type = major
+
+# 	ai_check_interval = 19
+
+# 	is_shown = {
+# 		is_ruler = yes
+# 		NOT = {
+# 			has_character_flag = choosing_holy_building_site
+# 		}
+# 		any_sub_realm_county = {
+# 			OR = {
+# 				holder = root
+# 				holder.top_liege = { this = root }
+# 			}
+# 			is_constructing_holy_building = no
+# 			NOT = {
+# 				has_county_modifier = holy_building_protected
+# 			}
+# 			NOT = {
+# 				holder = {
+# 					is_at_war_with_liege = yes
+# 				}
+# 			}
+# 			title_province = {
+# 				has_holding = yes
+# 				has_standard_holy_building = yes
+# 				has_correct_standard_holy_building = no
+# 				barony = {
+# 					NOT = {
+# 						is_holy_site_of = root.faith
+# 					}
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	is_valid = {
+# 		custom_tooltip = {
+# 			text = holy_site_building_demolish_trigger_tt
+# 			any_sub_realm_county = {
+# 				OR = {
+# 					holder = root
+# 					holder.top_liege = { this = root }
+# 				}
+# 				is_constructing_holy_building = no
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 					barony = {
+# 						NOT = {
+# 							is_holy_site_of = root.faith
+# 						}
+# 					}
+# 				}
+# 			}
+# 		}
+
+# 		OR = {
+# 			custom_tooltip = {
+# 				text = holy_site_demolish_not_holder_faith_tt
+# 				NOT = {
+# 					any_sub_realm_county = {
+# 						NOT = {
+# 							holder = root
+# 							holder = {
+# 								faith = root.faith
+# 							}
+# 						}
+# 						is_constructing_holy_building = no
+# 						title_province = {
+# 							has_correct_standard_holy_building = no
+# 							barony = {
+# 								OR = {
+# 									is_holy_site_of = holder.faith
+# 									#is_holy_site_of ?= scope:top_liege.faith
+# 								}
+# 							}
+# 						}
+# 					}
+# 				}
+# 			}
+# 			custom_tooltip = {
+# 				text = holy_site_demolish_not_religious_rights_protected_tt
+# 				NOT = {
+# 					any_sub_realm_county = {
+# 						NOT = {
+# 							holder = root
+# 							holder = {
+# 								faith = root.faith
+# 							}
+# 						}
+# 						is_constructing_holy_building = no
+# 						title_province = {
+# 							has_correct_standard_holy_building = no
+# 							barony = {
+# 								OR = {
+# 									is_holy_site_of = holder.faith
+# 									#is_holy_site_of ?= scope:top_liege.faith
+# 								}
+# 								holder = {
+# 									OR = {
+# 										AND = {
+# 											top_liege = root
+# 											is_ruler = yes
+# 											is_independent_ruler = no
+# 											vassal_contract_has_flag = religiously_protected
+# 										}
+# 										any_liege_or_above = {
+# 											top_liege = root
+# 											is_ruler = yes
+# 											is_independent_ruler = no
+# 											vassal_contract_has_flag = religiously_protected
+# 										}
+# 									}
+# 								}
+# 							}
+# 						}
+# 					}
+# 				}
+# 			}
+# 		}
+# 		OR = {
+# 			is_independent_ruler = yes
+# 			custom_tooltip = {
+# 				text = same_faith_liege_tt
+# 				is_independent_ruler = no
+# 				faith = top_liege.faith
+# 				top_liege = {
+# 					NOR = {
+# 						has_variable = chosen_holy_site_var
+# 						has_variable = chosen_demo_site_var
+# 						has_variable = holy_protection_war
+# 						has_variable = stopped_holy_site_change
+# 					}
+# 				}
+# 			}
+# 			custom_tooltip = {
+# 				text = holy_site_building_demolish_not_liege_faith_tt
+# 				is_independent_ruler = no
+# 				NOT = { faith = top_liege.faith }
+# 				any_sub_realm_county = {
+# 					is_constructing_holy_building = no
+# 					title_province = {
+# 						has_correct_standard_holy_building = no
+# 						barony = {
+# 							NOR = {
+# 								is_holy_site_of = root.faith
+# 								is_holy_site_of = scope:top_liege.faith
+# 							}
+# 						}
+# 					}
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	is_valid_showing_failures_only = {
+# 		is_capable_adult = yes
+# 		is_imprisoned = no
+# 	}
+
+# 	effect = {
+# 		custom_tooltip = destroy_holy_building_effect_message
+# 		root = {
+# 			save_scope_as = holy_site_builder
+# 		}
+# 		add_character_flag = choosing_holy_building_site
+# 		trigger_event = holy_site.31
+# 	}
+
+# 	ai_potential = {
+# 		always = yes
+# 	}
+
+# 	ai_will_do = {
+# 		base = 50
+
+# 		ai_value_modifier = {
+# 			ai_zeal = 1
+# 			ai_greed = 1
+# 		}
+# 		modifier = {
+# 			root.faith = { has_doctrine = doctrine_pluralism_fundamentalist }
+# 			add = 50
+# 		}
+# 		modifier = {
+# 			root.faith = { has_doctrine = doctrine_pluralism_righteous }
+# 			add = 20
+# 		}
+# 		modifier = {
+# 			root.faith = { has_doctrine = doctrine_pluralism_pluralistic }
+# 			add = -20
+# 		}
+# 		modifier = {
+# 			root.faith = { has_doctrine = tenet_inter_faith_services }
+# 			factor = 0
+# 		}
+# 	}
+# }
+
+# protect_holy_building = {
+# 	picture = {
+# 		reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds"
+# 	}
+
+# 	desc = protect_holy_building_desc
+# 	selection_tooltip = protect_holy_building_tooltip
+# 	decision_group_type = major
+
+# 	ai_check_interval = 2
+
+# 	is_shown = {
+# 		is_ruler = yes
+# 		any_sub_realm_county = {
+# 			holder = root
+# 			is_constructing_holy_building = yes
+# 			title_province = {
+# 				OR = {
+# 					has_correct_standard_holy_building = yes
+# 					has_correct_special_holy_building = yes
+# 				}
+# 			}
+# 		}
+# 		NOT = {
+# 			has_character_flag = choosing_holy_building_site
+# 		}
+# 	}
+
+# 	is_valid = {
+# 		OR = {
+# 			is_independent_ruler = yes
+# 			custom_tooltip = {
+# 				text = holy_site_independence_war_tt
+# 				any_character_war = {
+# 					using_cb = independence_war
+# 				}
+# 			}
+# 		}
+# 		OR = {
+# 			custom_tooltip = {
+# 				text = holy_site_own_faith_tt
+# 				any_sub_realm_county = {
+# 					is_constructing_holy_building = yes
+# 					title_province = {
+# 						OR = {
+# 							has_correct_standard_holy_building = yes
+# 							has_correct_special_holy_building = yes
+# 						}
+# 						barony = {
+# 							is_holy_site_of = root.faith
+# 						}
+# 					}
+# 				}
+# 			}
+# 			custom_tooltip = {
+# 				text = holy_site_interfaith_tt
+# 				root.faith = {
+# 					has_doctrine = tenet_inter_faith_services
+# 				}
+# 			}			
+# 		}
+# 	}
+
+# 	effect = {
+# 		custom_tooltip = protect_holy_building_effect_message
+# 		add_character_flag = choosing_holy_building_site
+# 		root = {
+# 			save_scope_as = holy_site_protector
+# 		}
+# 		trigger_event = holy_site.50
+# 	}
+
+# 	ai_potential = {
+# 		always = yes
+# 	}
+# }
+
+# elevate_holy_site = {
+# 	picture = {
+# 		reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds"
+# 	}
+
+# 	desc = elevate_holy_site_desc
+# 	selection_tooltip = elevate_holy_site_tooltip
+# 	decision_group_type = major
+
+# 	ai_check_interval = 30
+
+# 	is_shown = {
+# 		is_landed = yes
+# 		is_independent_ruler = yes
+# 		NOT = { has_character_flag = declared_mandatory_pilgrimage_site }
+# 		#highest_held_title_tier > 3
+# 		faith = {
+# 			has_doctrine = doctrine_pilgrimage_mandatory
+# 			OR = {
+# 				has_doctrine = doctrine_temporal_head
+# 				has_doctrine = doctrine_spiritual_head
+# 			}
+# 			NOT = {
+# 				has_variable = mandatory_pilgrimage_site
+# 			}
+# 			any_holy_site = {
+# 				OR = {
+# 					county.holder = root
+# 					county.holder.top_liege = { this = root }
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	is_valid = {
+# 		custom_description = {
+# 			text = faith_is_reformed
+# 			subject = root
+# 			faith = { NOT = { has_doctrine_parameter = unreformed } }
+# 		}
+# 		trigger_if = {
+# 			limit = {
+# 				faith = {
+# 					has_doctrine = doctrine_temporal_head
+# 				}
+# 			}
+# 			this = faith.religious_head
+# 		}
+# 		trigger_if = {
+# 			limit = {
+# 				faith = {
+# 					has_doctrine = doctrine_spiritual_head
+# 				}
+# 			}
+
+# 		}
+# 		trigger_if = {
+# 			limit = {
+# 				faith = {
+# 					has_doctrine = doctrine_temporal_head
+# 				}
+# 			}
+# 			piety_level >= 4
+# 		}
+# 		trigger_if = {
+# 			limit = {
+# 				faith = {
+# 					has_doctrine = doctrine_spiritual_head
+# 				}
+# 			}
+# 			OR = {
+# 				this != faith.religious_head
+# 				is_liege_or_above_of = root.faith.religious_head
+# 			}
+# 			piety_level >= 3
+# 			prestige_level >= 4
+# 		}
+		
+# 	}
+
+# 	is_valid_showing_failures_only = {
+# 		is_capable_adult = yes
+# 		is_imprisoned = no
+# 		is_independent_ruler = yes
+# 	}
+
+# 	effect = {
+# 		custom_tooltip = elevate_holy_site_effect_message
+# 		add_character_flag = declared_mandatory_pilgrimage_site
+# 		root = {
+# 			save_scope_as = pilgrimage_reformer
+# 		}
+# 		root.faith = {
+# 			every_holy_site = {
+# 				add_to_list = elevate_holy_site_list
+# 			}
+# 		}
+# 		trigger_event = {
+# 			id = holy_site.71
+# 		}
+# 	}
+
+# 	ai_potential = {
+# 		always = yes
+# 	}
+
+# 	ai_will_do = {
+# 		base = 20
+
+# 		ai_value_modifier = {
+# 			ai_rationality = 1
+# 			ai_zeal = 3
+# 			ai_honor = 1
+# 		}
+# 		modifier = {
+# 			factor = 2
+# 			has_trait = zealous
+# 		}
+# 		modifier = {
+# 			factor = 2
+# 			has_trait = arrogant
+# 		}
+# 		modifier = {
+# 			factor = 3
+# 			is_head_of_faith = yes
+# 		}
+# 	}
+# }

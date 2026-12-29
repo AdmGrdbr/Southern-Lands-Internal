@@ -3,7 +3,7 @@
 river_stirrest = {
     name = "River"
     dynasty = stirrest
-    rite = dominionist
+    religion = dominionist
     culture = perthling
 
     trait = chaste
@@ -22,7 +22,7 @@ eucalypia_marginata = {
     name = "Eucalypia"
     dynasty = marginata
     female = yes
-    rite = greatwalk
+    religion = greatwalk
     culture = warrenine
 
     trait = humble
@@ -39,7 +39,7 @@ eucalypia_marginata = {
 yabringer_warda = {
     name = "Yabringer"
     dynasty = warda
-    rite = kundaam
+    religion = kundaam
     culture = noongar
 
     trait = diligent
@@ -56,7 +56,7 @@ yabringer_warda = {
 kim_keller = {
     name = "Kim"
     dynasty = keller
-    rite = moondyne
+    religion = moondyne
     culture = scarper
 
     trait = deceitful
@@ -74,7 +74,7 @@ kim_keller = {
 swan_river0 = {
     name = "Duncan"
     dynasty = castellan
-    rite = dominionist
+    religion = dominionist
     culture = perthling
 
     trait = just
@@ -94,14 +94,14 @@ swan_river0 = {
 wheatbelt0 = {
 	name = "Sunny"
     dynasty = sandalwood
-	rite = kundaam
+	religion = kundaam
     culture = noongar
     2631.1.1 = { birth = yes }
 }
 leeuwin0 = {
     name = "Gregory"
     dynasty = franssen
-	rite = kundaam
+	religion = kundaam
     culture = noongar
     2635.1.1 = { birth = yes }
 }
@@ -109,7 +109,7 @@ leeuwin0 = {
 central_wa0 = {
 	name = "Theodore"
     dynasty = quixotes
-	rite = dominionist
+	religion = dominionist
     culture = scarper
     2631.1.1 = { birth = yes }
 }
@@ -118,7 +118,7 @@ batavia0 = {
 	name = "Isabella"
     female = yes
     dynasty = batavia
-	rite = mariners
+	religion = mariners
     culture = coralline
 	
 	trait = honest
@@ -131,7 +131,7 @@ batavia0 = {
 }
 eastern_wa0 = {
 	name = "Yelverton"
-	rite = moondyne
+	religion = moondyne
     culture = avonian
 	dynasty = maltby
 	
@@ -146,7 +146,7 @@ southern_wa0 = {
     name = "Frederick"
     dynasty = hollander
     culture = warrenine
-	rite = greatwalk
+	religion = greatwalk
     2601.6.16 = { birth = yes }
 }
 
@@ -154,7 +154,7 @@ summers0 = {
     name = "Holiday" 
 	female = yes
     dynasty = summers
-    rite = greatwalk
+    religion = greatwalk
     culture = warrenine
 
     trait = trusting
@@ -179,7 +179,7 @@ goomaling0 = {
     name = "Hillman"
     dynasty = lefroy
     culture = avonian
-	rite = moondyne
+	religion = moondyne
     2617.10.10 = { birth = yes }
 }
 
@@ -187,13 +187,13 @@ dalwallinu = {
     name = "Dale"
     dynasty = mortlock
     culture = avonian
-	rite = dominionist
+	religion = dominionist
     2628.3.15 = { birth = yes }
 }
 midland0 = {
     name = "Ragnar"
     dynasty = mortlock
     culture = scarper
-	rite = dominionist
+	religion = dominionist
     2631.5.18 = { birth = yes }
 }

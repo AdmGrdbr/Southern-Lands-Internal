@@ -1,0 +1,98 @@
+﻿
+traders_attracted_modifier = {
+	icon = stewardship_positive
+	monthly_income_mult = 0.2
+}
+
+gave_out_titles = {
+	icon = stewardship_positive
+	monthly_income = 2
+}
+
+sold_titles = {
+	icon = stewardship_positive
+	monthly_income = 5
+}
+
+ignored_unstable_economy = {
+	icon = county_modifier_opinion_negative
+	county_opinion_add = -20
+	monthly_county_control_growth_add = -20
+}
+
+gave_back_gift = {
+	icon = county_modifier_opinion_positive
+	county_opinion_add = 20
+}
+
+base_income = {
+	icon = stewardship_positive
+	monthly_income = 1
+	stacking = yes
+}
+
+holy_building_protected = {
+	icon = county_modifier_control_positive
+	county_opinion_add = 20
+}
+
+holy_building_construction_special = {
+	icon = piety_positive
+	development_growth_factor = 0.1
+}
+
+holy_building_construction_cathedral = {
+	icon = piety_positive
+	development_growth_factor = 0.1
+}
+
+holy_building_construction_mosque = {
+	icon = piety_positive
+	development_growth_factor = 0.1
+}
+
+holy_building_construction_synagogue = {
+	icon = piety_positive
+	development_growth_factor = 0.1
+}
+
+holy_building_construction_temple_fire = {
+	icon = piety_positive
+	development_growth_factor = 0.1
+}
+
+holy_building_construction_temple_harmonic = {
+	icon = piety_positive
+	development_growth_factor = 0.1
+}
+
+holy_building_construction_temple_pagan = {
+	icon = piety_positive
+	development_growth_factor = 0.1
+}
+
+holy_building_construction_temple_civic = {
+	icon = piety_positive
+	development_growth_factor = 0.1
+}
+
+holy_building_construction_temple_other = {
+	icon = piety_positive
+	development_growth_factor = 0.1
+}
+
+holy_building_demolishing_quarry = {
+	icon = county_modifier_development_positive
+	development_growth_factor = 0.25
+	county_opinion_add = -15
+}
+
+holy_site_demolished_quarry_complete = {
+	icon = county_modifier_development_positive
+	development_growth_factor = 0.05
+}
+
+holy_building_demolishing_scrap = {
+	icon = county_modifier_development_positive
+	county_opinion_add = -30
+}

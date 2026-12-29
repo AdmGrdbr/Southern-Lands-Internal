@@ -1,0 +1,104 @@
+﻿contracted_red_death = {
+	categories = { negative major } 
+	icon = "plague.dds"
+
+	description = {
+		random_valid = {
+			desc = contracted_red_death_desc
+		}
+	}
+
+	second_perspective_description = {
+		random_valid = {
+			desc = contracted_red_death_desc_second_perspective
+		}
+	}
+
+	third_perspective_description = {
+		random_valid = {
+			desc = contracted_red_death_desc_third_perspective
+		}
+	}
+
+	duration = {
+		years = memory_default_duration
+	}
+}
+
+ate_converted_faith = {
+	categories = { positive religious }
+	icon = "religious.dds"
+	description = {
+		first_valid = {
+			desc = ate_converted_faith_desc
+		}
+	}
+
+	second_perspective_description = {
+		first_valid = {
+			desc = ate_converted_faith_desc_second_perspective
+		}
+	}
+
+	third_perspective_description = {
+		first_valid = {
+			desc = ate_converted_faith_desc_third_perspective
+		}
+	}
+
+	duration = {
+		years = memory_default_duration
+	}
+}
+
+ate_became_custodian = {
+	categories = { pilgrimage positive religious travel }
+	icon = "religious.dds"
+	description = {
+		first_valid = {
+			desc = ate_became_custodian_desc
+		}
+	}
+
+	second_perspective_description = {
+		first_valid = {
+			desc = ate_became_custodian_desc_second_perspective
+		}
+	}
+
+	third_perspective_description = {
+		first_valid = {
+			desc = ate_became_custodian_desc_third_perspective
+		}
+	}
+
+	duration = {
+		years = memory_default_duration
+	}
+}
+
+ate_lost_custodianship = {
+	categories = { pilgrimage negative religious travel }
+	icon = "religious.dds"
+	description = {
+		first_valid = {
+			desc = ate_lost_custodianship_desc
+		}
+	}
+
+	second_perspective_description = {
+		first_valid = {
+			desc = ate_lost_custodianship_desc_second_perspective
+		}
+	}
+
+	third_perspective_description = {
+		first_valid = {
+			desc = ate_lost_custodianship_desc_third_perspective
+		}
+	}
+
+	duration = {
+		years = memory_default_duration
+	}
+}

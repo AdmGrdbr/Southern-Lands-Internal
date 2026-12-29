@@ -1,0 +1,37 @@
+﻿l_english:
+ 
+ flooded_forests_development_growth_factor:1 "$MOD_MONTHLY_DEVELOPMENT_GROWTH_FACTOR$ in Flooded Forests ([terrain|E])"
+ flooded_forests_construction_gold_cost:0 "$MOD_CONSTRUCTION_GOLD_COST$ in Flooded Forests"
+ flooded_forests_holding_construction_gold_cost:0 "$MOD_HOLDING_CONSTRUCTION_GOLD_COST$ in Flooded Forests"
+ flooded_forests_supply_limit_mult:0 "$MOD_SUPPLY_LIMIT_MULT$ in Flooded Forests"
+ flooded_forests_levy_size:0 "$MOD_LEVY_SIZE$ in Flooded Forests"
+ flooded_forests_attrition_mult:0 "[command_modifier_i|E][attrition|E] Taken in Flooded Forests"
+ 
+ deep_jungle_development_growth_factor:1 "$MOD_MONTHLY_DEVELOPMENT_GROWTH_FACTOR$ in Deep Jungle ([terrain|E])"
+ deep_jungle_construction_gold_cost:0 "$MOD_CONSTRUCTION_GOLD_COST$ in Deep Jungle"
+ deep_jungle_holding_construction_gold_cost:0 "$MOD_HOLDING_CONSTRUCTION_GOLD_COST$ in Deep Jungle"
+ deep_jungle_supply_limit_mult:0 "$MOD_SUPPLY_LIMIT_MULT$ in Deep Jungle"
+ deep_jungle_levy_size:0 "$MOD_LEVY_SIZE$ in Deep Jungle"
+ deep_jungle_attrition_mult:0 "[command_modifier_i|E][attrition|E] Taken in Deep Jungle"
+ 
+ deep_jungle_advantage:1 "[command_modifier_i|E][advantage|E] in Deep Jungle"
+ #deep_jungle_attrition_mult:1 "[command_modifier_i|E][attrition|E] Taken in Deep Jungle"
+ deep_jungle_cancel_negative_supply:1 "[command_modifier_i|E]Negate [supply_limit|E] Penalty in Deep Jungle"
+ deep_jungle_max_combat_roll:1 "[command_modifier_i|E]Maximum [combat_roll|E] in Deep Jungle"
+ deep_jungle_min_combat_roll:1 "[command_modifier_i|E]Minimum [combat_roll|E] in Deep Jungle"
+
+ 
+ arctic_attrition_mult:1 "[command_modifier_i|E][attrition|E] Taken in Arctic"
+ arctic_supply_limit_mult:0 "$MOD_SUPPLY_LIMIT_MULT$ in Arctic"
+ arctic_development_growth_factor:1 "$MOD_MONTHLY_DEVELOPMENT_GROWTH_FACTOR$ in Arctic ([terrain|E])"
+ arctic_levy_size:0 "$MOD_LEVY_SIZE$ in Arctic"
+ 
+ tundra_attrition_mult:1 "[command_modifier_i|E][attrition|E] Taken in Tundra"
+ tundra_supply_limit_mult:0 "$MOD_SUPPLY_LIMIT_MULT$ in Tundra"
+ tundra_development_growth_factor:1 "$MOD_MONTHLY_DEVELOPMENT_GROWTH_FACTOR$ in Tundra ([terrain|E])"
+ tundra_levy_size:0 "$MOD_LEVY_SIZE$ in Tundra"
+ 
+ arctic_travel_danger:0 "[GetTerrain( 'arctic' ).GetName] [travel_danger|E]"
+ tundra_travel_danger:0 "[GetTerrain( 'tundra' ).GetName] [travel_danger|E]"
+ flooded_forests_travel_danger:0 "[GetTerrain( 'flooded_forests' ).GetName] [travel_danger|E]"
+ deep_jungle_travel_danger:0 "[GetTerrain( 'deep_jungle' ).GetName] [travel_danger|E]"

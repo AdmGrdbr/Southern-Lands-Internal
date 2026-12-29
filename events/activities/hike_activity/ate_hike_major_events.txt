@@ -1,0 +1,934 @@
+﻿namespace = hike_major
+
+hike_major.0100 = { # Antediluvian Ruins
+	type = activity_event
+	title = hike_major.0100.t
+	desc = hike_major.0100.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	option = {
+		name = hike_major.0100.explore_ruins
+		custom_tooltip = hike_major.0100.explore_ruins.tt
+		involved_activity ?= {
+			every_attending_character = {
+				limit = {
+					or = {
+						is_ai = no
+						scope:host = this
+					}
+				}
+				trigger_event = {on_action = hike_ruins_event}
+			}
+		}
+	}
+	option = {
+		name = hike_major.press_on
+		hike_progress = yes
+	}
+	option = {
+		name = hike_major.rest_up
+		add_stress = minor_stress_loss
+	}
+}
+
+hike_major.0101 = { # Glittering Treasure
+	type = activity_event
+	title = hike_major.0101.t
+	desc = hike_major.0101.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	option = {
+		name = hike_major.0101.take_gold
+		add_gold = medium_gold_value
+	}
+	option = {
+		name = hike_major.0101.divide_gold_among_party
+		save_scope_as = divider
+		scope:activity ?= {
+			every_attending_character = {
+				custom = every_hike_participant
+				add_gold = tiny_gold_value
+				if = {
+					limit = {not = {this = scope:divider}}
+					add_opinion = {
+						target = scope:divider
+						modifier = grateful_opinion
+						opinion = 10
+					}
+				}
+			}
+		}
+	}
+	option = {
+		name = hike_major.0101.leave_treasures_be
+		add_piety = medium_piety_value
+	}
+}
+
+hike_major.0102 = { # Strange Shrine
+	type = activity_event
+	title = hike_major.0102.t
+	desc = hike_major.0102.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	option = {
+		name = hike_major.0102.pray_at_shrine
+		add_character_modifier = {
+			modifier = antediluvian_shrine_prayer
+			years = 5
+		}
+	}
+	option = {
+		name = hike_major.0102.desecrate_shrine
+		add_piety = medium_piety_value
+		add_gold = minor_gold_value
+		add_character_modifier = {
+			modifier = antediluvian_shrine_curse
+			years = 10
+		}
+	}
+	option = {
+		name = hike_major.0102.study_shrine
+		add_learning_lifestyle_xp = major_lifestyle_xp
+	}
+}
+
+hike_major.0103 = { # Resident Predator
+	type = activity_event
+	title = hike_major.0103.t
+	desc = hike_major.0103.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	immediate = {
+		add_stress = medium_stress_gain
+	}
+	
+	option = {
+		name = hike_major.0103.fight
+		duel = {
+			skill = prowess
+			value = 15
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				death = { death_reason = death_maimed_by_wild_beast }
+			}
+			10 = {
+				increase_wounds_effect = { REASON = maimed_by_wild_beast }
+				add_prestige = major_prestige_value
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				add_prestige = massive_prestige_value
+			}
+		}
+	}
+	
+	option = {
+		name = hike_major.0103.run
+		add_prestige = medium_prestige_loss
+		duel = {
+			skill = prowess
+			value = 5
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				death = { death_reason = death_maimed_by_wild_beast }
+			}
+			10 = {
+				increase_wounds_effect = { REASON = maimed_by_wild_beast }
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+			}
+		}
+	}
+}
+
+hike_major.0200 = { # Where There's Smoke
+	type = activity_event
+	title = hike_major.0200.t
+	desc = hike_major.0200.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	option = {
+		name = hike_major.0200.seek_it_out
+		custom_tooltip = hike_major.0200.seek_it_out.tt
+		trigger_event = {on_action = hike_campfire_event}
+	}
+	option = {
+		name = hike_major.press_on
+		hike_progress = yes
+	}
+	option = {
+		name = hike_major.rest_up
+		add_stress = minor_stress_loss
+	}
+}
+
+hike_major.0210 = { # Hermit
+	type = activity_event
+	title = hike_major.0210.t
+	desc = hike_major.0210.desc
+	
+	theme = hunting
+	
+	override_background = bp1_bonfire
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	right_portrait = {
+		character = scope:hermit
+		animation = zealous
+	}
+	
+	immediate = {
+		create_character = {
+			template = garden_hermit_character
+			location = scope:activity.activity_location
+			culture = scope:activity.activity_location.culture
+			faith = scope:activity.activity_location.faith
+			dynasty = none
+			save_scope_as = hermit
+		}
+	}
+	
+	option = {
+		name = hike_major.0210.talk_to_hermit
+		custom_tooltip = hike_major.0210.talk_to_hermit.tt
+		trigger_event = {on_action = hike_hermit_event}
+	}
+	option = {
+		name = hike_major.0210.ignore_hermit
+	}
+}
+
+hike_major.0211 = { # Hermit is crazed, says the forest is theirs
+	type = activity_event
+	title = hike_major.0211.t
+	desc = hike_major.0211.desc
+	
+	theme = hunting
+	
+	override_background = bp1_bonfire
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	right_portrait = {
+		character = scope:hermit
+		animation = zealous
+	}
+	
+	option = {
+		name = hike_major.0211.fight_them_off
+		duel = {
+			skill = prowess
+			target = scope:hermit
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				increase_wounds_effect = { REASON = fight }
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				add_prestige = minor_prestige_value
+			}
+		}
+	}
+	
+	option = {
+		name = hike_major.0211.no_one_owns_forest
+		duel = {
+			skill = learning
+			target = scope:hermit
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				increase_wounds_effect = { REASON = fight }
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				add_piety = medium_piety_value
+			}
+		}
+	}
+	
+	option = {
+		name = hike_major.0211.i_own_forest
+		duel = {
+			skill = diplomacy
+			target = scope:hermit
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				increase_wounds_effect = { REASON = fight }
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				add_prestige = medium_prestige_value
+			}
+		}
+	}
+}
+
+hike_major.0212 = { # Hermit offers to join you for pay
+	type = activity_event
+	title = hike_major.0212.t
+	desc = hike_major.0212.desc
+	
+	theme = hunting
+	
+	override_background = bp1_bonfire
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	right_portrait = {
+		character = scope:hermit
+		animation = zealous
+	}
+	
+	option = {
+		name = hike_major.0212.accept_terms
+		pay_short_term_gold = {
+			target = scope:hermit
+			gold = minor_gold_value
+		}
+		add_courtier = scope:hermit
+		scope:hermit = {
+			add_to_activity = scope:activity
+		}
+	}
+	
+	option = {
+		name = hike_major.0212.persuade_to_join_for_free
+		duel = {
+			skills = {diplomacy learning}
+			target = scope:hermit
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				add_piety = medium_piety_value
+				add_courtier = scope:hermit
+				scope:hermit = {
+					add_to_activity = scope:activity
+				}
+			}
+		}
+	}
+}
+
+hike_major.0213 = { # Hermit offers to teach you their ways
+	type = activity_event
+	title = hike_major.0213.t
+	desc = hike_major.0213.desc
+	
+	theme = hunting
+	
+	override_background = bp1_bonfire
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	right_portrait = {
+		character = scope:hermit
+		animation = zealous
+	}
+	
+	option = {
+		name = hike_major.0213.accept
+		duel = {
+			skill = learning
+			value = 12
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				add_stress = medium_stress_gain
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				add_piety = medium_piety_value
+				add_trait = lifestyle_mystic
+			}
+		}
+	}
+	
+	option = {
+		name = hike_major.0213.decline
+	}
+}
+
+hike_major.0220 = { # Bandits
+	type = activity_event
+	title = hike_major.0220.t
+	desc = hike_major.0220.desc
+	
+	theme = hunting
+	
+	override_background = bp1_bonfire
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	right_portrait = {
+		character = scope:bandit_captain
+		animation = marshal
+	}
+	
+	immediate = {
+		create_character = {
+			template = bandit_captain
+			location = scope:activity.activity_location
+			culture = scope:activity.activity_location.culture
+			faith = scope:activity.activity_location.faith
+			dynasty = none
+			save_scope_as = bandit_captain
+		}
+	}
+	
+	option = {
+		name = hike_major.0220.negotiate_with_bandits
+		duel = {
+			skill = diplomacy
+			value = 10
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				custom_tooltip = hike_major.0220.negotiate.failure.tt
+				trigger_event = hike_major.0221
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				custom_tooltip = hike_major.0220.negotiate.success.tt
+				trigger_event = hike_major.0222
+			}
+		}
+	}
+	option = {
+		name = hike_major.0220.sneak_past
+		duel = {
+			skills = {intrigue martial}
+			target = scope:bandit_captain
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				custom_tooltip = hike_major.0220.sneak.failure.tt
+				trigger_event = hike_major.0221
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				custom_tooltip = hike_major.0220.sneak.success.tt
+			}
+		}
+	}
+}
+
+hike_major.0221 = { # Caught by the Bandits
+	type = activity_event
+	title = hike_major.0221.t
+	desc = hike_major.0221.desc
+	
+	theme = hunting
+	
+	override_background = bp1_bonfire
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	right_portrait = {
+		character = scope:bandit_captain
+		animation = marshal
+	}
+	
+	option = {
+		name = hike_major.0221.fight_them_off
+		duel = {
+			skills = {prowess martial}
+			target = scope:bandit_captain
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				pay_short_term_gold = {
+					target = scope:bandit_captain
+					gold = medium_gold_value
+				}
+				increase_wounds_effect = {REASON = fight}
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				add_gold = medium_gold_value
+				add_prestige = medium_prestige_value
+			}
+		}
+	}
+	option = {
+		name = hike_major.0221.give_in
+		pay_short_term_gold = {
+			target = scope:bandit_captain
+			gold = medium_gold_value
+		}
+	}
+}
+
+hike_major.0222 = { # Negotiating with the Bandits
+	type = activity_event
+	title = hike_major.0222.t
+	desc = hike_major.0222.desc
+	
+	theme = hunting
+	
+	override_background = bp1_bonfire
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	right_portrait = {
+		character = scope:bandit_captain
+		animation = marshal
+	}
+	
+	option = {
+		name = hike_major.0222.recruit
+		pay_short_term_gold = {
+			target = scope:bandit_captain
+			gold = medium_gold_value
+		}
+		add_courtier = scope:bandit_captain
+		scope:bandit_captain = {
+			add_to_activity = scope:activity
+		}
+		add_character_modifier = {
+			modifier = hike_hired_bandits
+			years = 10
+		}
+	}
+	
+	option = {
+		name = hike_major.0222.trade
+		duel = {
+			skill = stewardship
+			target = scope:bandit_captain
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				scope:bandit_captain = {add_gold = minor_gold_value}
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				add_gold = minor_gold_value
+			}
+		}
+	}
+	
+	option = {
+		name = hike_major.0222.demand_repentance
+		add_piety = medium_piety_value
+		custom_tooltip = hike_major.0222.demand_repentance.tt
+		trigger_event = hike_major.0221
+	}
+}
+
+hike_major.0230 = {
+	type = activity_event
+	title = hike_major.0230.t
+	desc = hike_major.0230.desc
+	
+	theme = hunting
+	
+	override_background = bp1_bonfire
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	right_portrait = {
+		character = scope:ritual_leader
+		animation = zealous
+		outfit_tags = { no_clothes }
+	}
+	
+	immediate = {
+		create_character = {
+			template = hike_witch
+			location = scope:activity.activity_location
+			culture = scope:activity.activity_location.culture
+			faith = scope:activity.activity_location.faith
+			dynasty = none
+			save_scope_as = ritual_leader
+		}
+	}
+	
+	option = {
+		name = hike_major.0230.join_ritual
+		trigger = { is_witch_trigger = yes }
+		add_learning_lifestyle_xp = major_lifestyle_xp
+	}
+	option = {
+		name = hike_major.0230.burn_them
+		trigger = { faith = {has_doctrine_parameter = witchcraft_illegal}}
+		scope:ritual_leader = {
+			death = {
+				death_reason = death_execution
+				killer = root
+			}
+		}
+		add_piety = medium_piety_gain
+	}
+	option = {
+		name = hike_major.0230.join_coven
+		trigger = {is_witch_trigger = no}
+		duel = {
+			skills = {learning diplomacy}
+			value = 10
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				give_witch_secret_or_trait_effect = yes
+			}
+		}
+	}
+	option = {
+		name = hike_major.0230.pass_them_by
+	}
+}
+
+hike_major.0240 = { # Poachers
+	type = activity_event
+	title = hike_major.0240.t
+	desc = hike_major.0240.desc
+	
+	theme = hunting
+	
+	override_background = bp1_bonfire
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	right_portrait = {
+		character = scope:poacher_leader
+		animation = hunting_Shortbow_rest_arrow_default
+	}
+	
+	immediate = {
+		create_character = {
+			template = bandit_captain
+			location = scope:activity.activity_location
+			culture = scope:activity.activity_location.culture
+			faith = scope:activity.activity_location.faith
+			dynasty = none
+			save_scope_as = poacher_leader
+		}
+	}
+	
+	option = {
+		name = hike_major.0240.kill_the_poachers
+		duel = {
+			skills = {prowess martial}
+			target = scope:poacher_leader
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				pay_short_term_gold = {
+					target = scope:poacher_leader
+					gold = medium_gold_value
+				}
+				increase_wounds_effect = {REASON = fight}
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				add_gold = medium_gold_value
+				scope:poacher_leader = {
+					death = {
+						death_reason = death_execution
+						killer = root
+					}
+				}
+			}
+		}
+	}
+	option = {
+		name = hike_major.0240.hire_as_trainer
+		hike_gain_hunter_trait = yes
+		pay_short_term_gold = {
+			target = scope:poacher_leader
+			gold = medium_gold_value
+		}
+		add_courtier = scope:poacher_leader
+		scope:poacher_leader = {
+			add_to_activity = scope:activity
+		}
+	}
+	option = {
+		name = hike_major.0240.hire_as_guide
+		hike_major_progress = yes
+		hike_gain_traveler_trait = yes
+		pay_short_term_gold = {
+			target = scope:poacher_leader
+			gold = medium_gold_value
+		}
+		add_courtier = scope:poacher_leader
+		scope:poacher_leader = {
+			add_to_activity = scope:activity
+		}
+	}
+}
+
+hike_major.0250 = { # Refugee serfs
+	type = activity_event
+	title = hike_major.0250.t
+	desc = hike_major.0250.desc
+	
+	theme = hunting
+	
+	override_background = bp1_bonfire
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	right_portrait = {
+		character = scope:refugee_leader
+		animation = fear
+	}
+	
+	immediate = {
+		random_neighboring_and_across_water_top_liege_realm_owner = {
+			save_scope_as = abusive_liege
+			random_sub_realm_county = {
+				save_scope_as = home_county
+			}
+		}
+		create_character = {
+			template = hike_refugee_leader
+			location = scope:activity.activity_location
+			culture = scope:home_county.culture
+			faith = scope:home_county.faith
+			dynasty = none
+			save_scope_as = refugee_leader
+		}
+	}
+	
+	option = {
+		name = hike_major.0250.resettle_them
+		add_courtier = scope:refugee_leader
+		scope:refugee_leader = {
+			add_to_activity = scope:activity
+		}
+		root.capital_county = {
+			change_county_control = -15
+			change_development_level = 1
+		}
+		remove_short_term_gold = medium_gold_value
+	}
+	option = {
+		name = hike_major.0250.send_them_back
+		scope:abusive_liege = {
+			add_courtier = scope:refugee_leader
+			add_opinion = {
+				target = root
+				modifier = grateful_opinion
+				opinion = 20
+			}
+		}
+	}
+	option = {
+		name = hike_major.0250.leave_them_here
+		scope:activity.activity_location.county = {
+			change_county_control = -25
+		}
+	}
+}
+
+hike_major.0300 = { # Campsite full of corpses
+	type = activity_event
+	title = hike_major.0300.t
+	desc = hike_major.0300.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	option = {
+		name = hike_major.0300.give_proper_funeral
+		add_piety = medium_piety_value
+	}
+	option = {
+		name = hike_major.0300.scavenge_supplies
+		add_gold = medium_gold_value
+	}
+	option = {
+		name = hike_major.press_on
+		hike_progress = yes
+	}
+	option = {
+		name = hike_major.rest_up
+		add_stress = minor_stress_loss
+	}
+}
+
+hike_major.0400 = { # Shortcut
+	type = activity_event
+	title = hike_major.0400.t
+	desc = hike_major.0400.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	option = {
+		name = hike_major.0400.take_shortcut
+		duel = {
+			skill = prowess
+			value = 10
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				increase_wounds_effect = {REASON = fall}
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				hike_major_progress = yes
+			}
+		}
+	}
+	option = {
+		name = hike_major.press_on
+		hike_progress = yes
+	}
+	option = {
+		name = hike_major.rest_up
+		add_stress = minor_stress_loss
+	}
+}

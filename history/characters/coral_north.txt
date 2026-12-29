@@ -11,7 +11,7 @@
 	
 	father = alexandrine2
 
-    rite = pyroclast
+    religion = pyroclast
     culture = burdekin
     2643.3.7 = { 
 		birth = yes
@@ -27,7 +27,7 @@
 tower_0 = {
     name = "Wyndham"
     dynasty = towers
-    rite = returned
+    religion = returned
     culture = atherton
     2650.1.1 = { birth = yes }
 }
@@ -42,7 +42,7 @@ flinder0 = {
 	
 	trait = education_martial_3
 
-    rite = hooner
+    religion = hooner
     culture = flinder
     2630.3.17 = { 
 		birth = yes
@@ -55,7 +55,7 @@ flinder0 = {
 forger0 = {
     name = "Lawrence"
     dynasty = forger
-    rite = anthozoan
+    religion = anthozoan
     culture = townie
     2650.1.1 = { birth = yes } 
 }
@@ -63,7 +63,7 @@ townsville0 = {
     name = "Pandora"
     dynasty = saccharin
     female = yes
-    rite = anthozoan
+    religion = anthozoan
     culture = townie
     2650.1.1 = { birth = yes }    
 }
@@ -71,7 +71,7 @@ burdekin0 = {
     name = "Lynette"
     dynasty = cassady
     female = yes
-    rite = anthozoan
+    religion = anthozoan
     culture = burdekin
     2650.1.1 = { birth = yes }    
 }
@@ -80,21 +80,21 @@ saccharin1 = {
     name = "Jewel"
     dynasty = saccharin
     female = yes
-    rite = anthozoan
+    religion = anthozoan
     culture = cannie
     2650.1.1 = { birth = yes }
 }
 stormer1 = {
     name = "Marton"
     dynasty = stormer
-    rite = anthozoan
+    religion = anthozoan
     culture = cannie
     2620.1.1 = { birth = yes }
 }
 cooktown0 = {
     name = "Johann"
     dynasty = stormer
-    rite = returned
+    religion = returned
     culture = cannie
     father = stormer1
     2650.1.1 = { birth = yes }
@@ -103,7 +103,7 @@ cooktown0 = {
 mareeba0 = {
     name = "Venture"
     dynasty = kormoran
-    rite = returned
+    religion = returned
     culture = atherton
     2650.1.1 = { birth = yes }
 }
@@ -111,7 +111,7 @@ mareeba0 = {
 atherton0 = {
     name = "Falconer"
     dynasty = kormoran
-    rite = returned
+    religion = returned
     culture = atherton
     2643.7.7 = { birth = yes }
 }
@@ -121,7 +121,7 @@ koowarta1 = {
 	female = no
 
     dynasty = koowarta
-    rite = nganwi
+    religion = nganwi
     culture = wik
 
     trait = compassionate
@@ -144,7 +144,7 @@ yama1 = {
 	female = no
 
     dynasty = yama
-    rite = lutheran
+    religion = lutheran
     culture = kawadji
 
     trait = vengeful
@@ -163,14 +163,14 @@ mabo0 = {
 	female = no
 
     dynasty = mabo
-    rite = coming_of_the_light
+    religion = coming_of_the_light
     culture = torres_strait_islander
 
     trait = calm
 	trait = brave
 	trait = humble
 	
-	trait = erudite
+	trait = scholar
 	trait = peasant_leader
 
     trait = education_diplomacy_4
@@ -189,7 +189,7 @@ mabo1 = {
 	female = no
 
     dynasty = mabo
-    rite = coming_of_the_light
+    religion = coming_of_the_light
     culture = torres_strait_islander
 
     trait = calm
@@ -210,7 +210,7 @@ yidinji1 = {
 	female = yes
 
     dynasty = walubara
-    rite = anthozoan
+    religion = anthozoan
     culture = yidinji
 
     trait = diligent
@@ -229,7 +229,7 @@ yidinji2 = {
 	female = no
 
     dynasty = walubara
-    rite = anthozoan
+    religion = anthozoan
     culture = yidinji
 
     trait = greedy
@@ -250,7 +250,7 @@ yidinji3 = {
 	female = yes
 
     dynasty = walubara
-    rite = anthozoan
+    religion = anthozoan
     culture = yidinji
 
     trait = diligent
@@ -271,7 +271,7 @@ yidinji4 = {
 	female = no
 
     dynasty = walubara
-    rite = anthozoan
+    religion = anthozoan
     culture = yidinji
 	
 	mother = yidinji1
@@ -290,7 +290,7 @@ cairns0 = {
 	female = no
 
     dynasty = tully
-    rite = anthozoan
+    religion = anthozoan
     culture = cannie
 
     trait = vengeful
@@ -309,7 +309,7 @@ hann0 = {
     female = yes
     dynasty = farnorth
     culture = atherton
-	rite = returned
+	religion = returned
     2634.3.9 = {
         birth = yes
     }
@@ -319,7 +319,7 @@ gugu_badhun0 = {
     name = "Gregory"
     dynasty = twinriver 
     culture = burdekin
-	rite = speewah
+	religion = speewah
     2639.9.10 = {
         birth = yes
     }
@@ -330,7 +330,7 @@ etheridge0 = {
     female = yes
     dynasty = farnorth
     culture = atherton
-	rite = returned
+	religion = returned
     2628.4.5 = {
         birth = yes
     }
@@ -340,7 +340,7 @@ kurtjar0 = {
     name = "Frederick"
     dynasty = ungorri
     culture = kurtjar
-	rite = nganwi
+	religion = nganwi
     2637.7.17 = {
         birth = yes
     }

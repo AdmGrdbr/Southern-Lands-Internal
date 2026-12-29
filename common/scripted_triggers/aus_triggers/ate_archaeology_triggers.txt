@@ -1,0 +1,39 @@
+﻿#Assumes activity-scope
+activity_has_archaeology_pilgrimage_type_trigger = {
+	#has_activity_type = activity_pilgrimage
+	has_activity_option = {
+		category = special_type
+		option = mining_type_archaeology
+	}
+}
+
+is_interested_in_general_archaeology_trigger = {
+	always = yes
+}
+
+is_interested_in_anachronous_archaeology_trigger = {
+	faith = {
+		religion = { is_in_family = rf_anachronous }
+	}
+}
+
+is_interested_in_industrialist_archaeology_trigger = {
+	faith = {
+        OR = { 
+            religion = religion:excavator_religion
+            religion = religion:unionist_religion
+        }
+	}
+}
+
+is_interested_in_natural_archaeology_trigger = {
+	faith = {
+		religion = religion:environmentalist_religion
+	}
+}
+
+is_interested_in_religious_archaeology_trigger = {
+	NOT = {
+		is_interested_in_anachronous_archaeology_trigger = yes
+	}
+}

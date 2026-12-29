@@ -1,10 +1,5 @@
 ﻿automotive_religion = {
-
-	religion_details = {
-		family = rf_pagan
-		graphical_faith = pagan_gfx
-	}
-
+	family = rf_anachronous
 	doctrine = anachronous_hostility_doctrine 
 
 	doctrine = unreformed_faith_doctrine
@@ -237,71 +232,71 @@
 		
 	}	
 
-	# faiths = {
-	# 	offroader = {
-	# 		color = { 73 64 48 }
-	# 		icon = roadtrain
-	# 		reformed_icon = roadtrain
-	# 		doctrine = unreformed_faith_doctrine
+	faiths = {
+		offroader = {
+			color = { 73 64 48 }
+			icon = roadtrain
+			reformed_icon = roadtrain
+			doctrine = unreformed_faith_doctrine
 						
-	# 		holy_site = perth
-	# 		holy_site = nullarbor
-	# 		holy_site = alice_springs
-	# 		holy_site = port_hedland
-	# 		holy_site = port_augusta
+			holy_site = perth
+			holy_site = nullarbor
+			holy_site = alice_springs
+			holy_site = port_hedland
+			holy_site = port_augusta
 
-	# 		doctrine = tenet_pursuit_of_power
-	# 		doctrine = tenet_armed_pilgrimages
-	# 		doctrine = tenet_great_musters
+			doctrine = tenet_pursuit_of_power
+			doctrine = tenet_armed_pilgrimages
+			doctrine = tenet_great_musters
 			
-	# 		holy_order_names = {
-	# 			{ name = "holy_order_transaustralian" }
-	# 			{ name = "holy_order_indian_pacific" }
-	# 		}
-	# 	}
+			holy_order_names = {
+				{ name = "holy_order_transaustralian" }
+				{ name = "holy_order_indian_pacific" }
+			}
+		}
 
-	# 	hooner = {
-	# 		color = { 104 98 89 }
-	# 		icon = hooner
-	# 		reformed_icon = hooner
-	# 		holy_site = alice_springs
-	# 		holy_site = deniliquin
-	# 		holy_site = canberra
-	# 		holy_site = bathurst
+		hooner = {
+			color = { 104 98 89 }
+			icon = hooner
+			reformed_icon = hooner
+			holy_site = alice_springs
+			holy_site = deniliquin
+			holy_site = canberra
+			holy_site = bathurst
 			
-	# 		doctrine = tenet_search_for_paradise
-	# 		doctrine = tenet_wild_colonial_boys
-	# 		doctrine = tenet_inner_journey
+			doctrine = tenet_search_for_paradise
+			doctrine = tenet_wild_colonial_boys
+			doctrine = tenet_inner_journey
 			
-	# 		doctrine = doctrine_pilgrimage_forbidden
+			doctrine = doctrine_pilgrimage_forbidden
 			
-	# 		holy_order_names = {
-	# 			{ name = "holy_order_road_warriors" }
-	# 			{ name = "holy_order_car_meet" }
-	# 		}
+			holy_order_names = {
+				{ name = "holy_order_road_warriors" }
+				{ name = "holy_order_car_meet" }
+			}
 			
-	# 	}
+		}
 		
-	# 	roadtrain = {
-	# 		color = { 73 64 48 }
-	# 		icon = roadtrain
-	# 		reformed_icon = roadtrain
-	# 		doctrine = unreformed_faith_doctrine
+		roadtrain = {
+			color = { 73 64 48 }
+			icon = roadtrain
+			reformed_icon = roadtrain
+			doctrine = unreformed_faith_doctrine
 						
-	# 		holy_site = perth
-	# 		holy_site = nullarbor
-	# 		holy_site = alice_springs
-	# 		holy_site = port_hedland
-	# 		holy_site = port_augusta
+			holy_site = perth
+			holy_site = nullarbor
+			holy_site = alice_springs
+			holy_site = port_hedland
+			holy_site = port_augusta
 
-	# 		doctrine = tenet_pursuit_of_power
-	# 		doctrine = tenet_armed_pilgrimages
-	# 		doctrine = tenet_great_musters
+			doctrine = tenet_pursuit_of_power
+			doctrine = tenet_armed_pilgrimages
+			doctrine = tenet_great_musters
 			
-	# 		holy_order_names = {
-	# 			{ name = "holy_order_transaustralian" }
-	# 			{ name = "holy_order_indian_pacific" }
-	# 		}
-	# 	}
-	# }
+			holy_order_names = {
+				{ name = "holy_order_transaustralian" }
+				{ name = "holy_order_indian_pacific" }
+			}
+		}
+	}
 }

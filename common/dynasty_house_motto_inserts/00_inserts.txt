@@ -125,12 +125,6 @@
 				limit = { has_trait = ambitious }
 				multiply = 3
 			}
-if = {
-				limit = {
-					religion_is_broadly_asian_trigger = yes
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	conquest = {
@@ -143,12 +137,6 @@ if = {
 				limit = { has_trait = ambitious }
 				multiply = 3
 			}
-if = {
-				limit = {
-					religion_is_broadly_asian_trigger = yes
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	wisdom = {
@@ -160,12 +148,6 @@ if = {
 			if = {
 				limit = { has_trait = patient }
 				multiply = 3
-			}
-if = {
-				limit = {
-					religion_is_broadly_asian_trigger = yes
-				}
-				multiply = 1.25
 			}
 		}
 	}
@@ -265,12 +247,7 @@ if = {
 				limit = { has_trait = deceitful }
 				multiply = 3
 			}
-if = {
-				limit = {
-					religion_is_broadly_asian_trigger = yes
-				}
-				multiply = 0
-			}
+
 		}
 	}
 	pleasure = {
@@ -282,12 +259,6 @@ if = {
 			if = {
 				limit = { has_trait = lustful }
 				multiply = 3
-			}
-if = {
-				limit = {
-					religion_is_broadly_asian_trigger = yes
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -385,14 +356,12 @@ if = {
 				limit = { has_trait = diligent }
 				multiply = 3
 			}
-}
-		weight = {
-			value = 1000
 			if = {
 				limit = { has_trait = stubborn }
 				multiply = 3
 			}
 		}
+
 	}
 	faith = {
 		trigger = {
@@ -415,12 +384,6 @@ if = {
 			if = {
 				limit = { has_trait = zealous }
 				multiply = 3
-			}
-if = {
-				limit = {
-					religion_is_broadly_asian_trigger = yes
-				}
-				multiply = 0
 			}
 		}
 	}
@@ -446,12 +409,6 @@ if = {
 				limit = { has_trait = zealous }
 				multiply = 3
 			}
-if = {
-				limit = {
-					religion_is_broadly_asian_trigger = yes
-				}
-				multiply = 0
-			}
 		}
 	}
 	devotion = {
@@ -463,12 +420,6 @@ if = {
 			if = {
 				limit = { has_trait = zealous }
 				multiply = 3
-			}
-if = {
-				limit = {
-					religion_is_broadly_asian_trigger = yes
-				}
-				multiply = 0
 			}
 		}
 	}
@@ -689,12 +640,6 @@ if = {
 				limit = { has_trait = stubborn }
 				multiply = 3
 			}
-if = {
-				limit = {
-					religion_is_broadly_asian_trigger = yes
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	bravery = {
@@ -706,12 +651,6 @@ if = {
 			if = {
 				limit = { has_trait = brave }
 				multiply = 3
-			}
-if = {
-				limit = {
-					religion_is_broadly_asian_trigger = yes
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -768,12 +707,6 @@ if = {
 				limit = { has_trait = arrogant }
 				multiply = 3
 			}
-if = {
-				limit = {
-					religion_is_broadly_asian_trigger = yes
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	respect = {
@@ -797,12 +730,6 @@ if = {
 			if = {
 				limit = { has_trait = arrogant }
 				multiply = 3
-			}
-if = {
-				limit = {
-					religion_is_broadly_asian_trigger = yes
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -1019,14 +946,6 @@ adjective_immaterial = {
 				limit = { has_trait = ambitious }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	valorous = {
@@ -1038,14 +957,6 @@ if = {
 			if = {
 				limit = { has_trait = brave }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -1059,14 +970,6 @@ if = {
 				limit = { has_trait = brave }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	courageous = {
@@ -1078,14 +981,6 @@ if = {
 			if = {
 				limit = { has_trait = brave }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -1099,14 +994,6 @@ if = {
 				limit = { has_trait = brave }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	cunning = {
@@ -1118,14 +1005,6 @@ if = {
 			if = {
 				limit = { has_trait = patient }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -1139,14 +1018,6 @@ if = {
 				limit = { has_trait = brave }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	victorious = {
@@ -1158,14 +1029,6 @@ if = {
 			if = {
 				limit = { has_trait = ambitious }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -1242,9 +1105,6 @@ if = {
 				limit = { has_trait = diligent }
 				multiply = 3
 			}
-}
-		weight = {
-			value = 1000
 			if = {
 				limit = { has_trait = stubborn }
 				multiply = 3
@@ -1309,14 +1169,6 @@ if = {
 				limit = { learning = 20 }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 1.25
-			}
 		}
 	}
 	loving = {
@@ -1335,14 +1187,6 @@ if = {
 			if = {
 				limit = { has_trait = trusting }
 				multiply = 2
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -1404,14 +1248,6 @@ if = {
 				limit = { has_trait = humble }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	brave = {
@@ -1424,21 +1260,11 @@ if = {
 				limit = { has_trait = brave }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	calm = {
 		trigger = {
-			faith = {
-				religion = { is_in_family = rf_eastern }
-			}
+			always = no
 		}
 		weight = {
 			value = 1250
@@ -1591,14 +1417,6 @@ the_adjective_immaterial = {
 				limit = { has_trait = ambitious }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	the_valorous = {
@@ -1610,14 +1428,6 @@ if = {
 			if = {
 				limit = { has_trait = brave }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -1631,14 +1441,6 @@ if = {
 				limit = { has_trait = brave }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	the_courageous = {
@@ -1650,14 +1452,6 @@ if = {
 			if = {
 				limit = { has_trait = brave }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -1671,14 +1465,6 @@ if = {
 				limit = { has_trait = brave }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	the_cunning = {
@@ -1690,14 +1476,6 @@ if = {
 			if = {
 				limit = { has_trait = patient }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -1711,14 +1489,6 @@ if = {
 				limit = { has_trait = brave }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	the_victorious = {
@@ -1730,14 +1500,6 @@ if = {
 			if = {
 				limit = { has_trait = ambitious }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -1814,9 +1576,6 @@ if = {
 				limit = { has_trait = diligent }
 				multiply = 3
 			}
-}
-		weight = {
-			value = 1000
 			if = {
 				limit = { has_trait = stubborn }
 				multiply = 3
@@ -1880,14 +1639,6 @@ if = {
 			if = {
 				limit = { learning = 20 }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 1.25
 			}
 		}
 	}
@@ -1979,14 +1730,6 @@ if = {
 			if = {
 				limit = { has_trait = brave }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -2172,14 +1915,6 @@ adjective_immaterial_a_or_an = {
 				limit = { has_trait = brave }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	a_courageous = {
@@ -2191,14 +1926,6 @@ if = {
 			if = {
 				limit = { has_trait = brave }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -2212,14 +1939,6 @@ if = {
 				limit = { has_trait = brave }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	a_cunning = {
@@ -2231,14 +1950,6 @@ if = {
 			if = {
 				limit = { has_trait = patient }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -2252,14 +1963,6 @@ if = {
 				limit = { has_trait = brave }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	a_victorious = {
@@ -2271,14 +1974,6 @@ if = {
 			if = {
 				limit = { has_trait = ambitious }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
 			}
 		}
 	}
@@ -2355,9 +2050,6 @@ if = {
 				limit = { has_trait = diligent }
 				multiply = 3
 			}
-}
-		weight = {
-			value = 1000
 			if = {
 				limit = { has_trait = stubborn }
 				multiply = 3
@@ -2421,14 +2113,6 @@ if = {
 			if = {
 				limit = { learning = 20 }
 				multiply = 3
-			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 1.25
 			}
 		}
 	}
@@ -2521,21 +2205,11 @@ if = {
 				limit = { has_trait = brave }
 				multiply = 3
 			}
-if = {
-				limit = {
-					faith = {
-						religion = { is_in_family = rf_eastern }
-					}
-				}
-				multiply = 0.1
-			}
 		}
 	}
 	a_calm = {
 		trigger = {
-			faith = {
-				religion = { is_in_family = rf_eastern }
-			}
+			always = no
 		}
 		weight = {
 			value = 1250
@@ -2796,7 +2470,7 @@ weapon = {
 		weight = {
 			value = 3000
 			if = {
-				limit = { NOT = { government_has_flag = government_is_tribal } }
+				limit = { NOT = { is_tribal_government_type = yes } }
 				multiply = 5
 			}
 		}
@@ -2805,7 +2479,7 @@ weapon = {
 		weight = {
 			value = 3000
 			if = {
-				limit = { government_has_flag = government_is_tribal }
+				limit = { is_tribal_government_type = yes }
 				multiply = 5
 			}
 			if = {
@@ -2850,7 +2524,7 @@ weapon = {
 		weight = {
 			value = 1000
 			if = {
-				limit = { NOT = { government_has_flag = government_is_tribal } }
+				limit = { NOT = { is_tribal_government_type = yes } }
 				multiply = 3
 			}
 			if = {
@@ -2884,7 +2558,7 @@ the_weapon = {
 		weight = {
 			value = 3000
 			if = {
-				limit = { NOT = { government_has_flag = government_is_tribal } }
+				limit = { NOT = { is_tribal_government_type = yes } }
 				multiply = 5
 			}
 		}
@@ -2893,7 +2567,7 @@ the_weapon = {
 		weight = {
 			value = 3000
 			if = {
-				limit = { government_has_flag = government_is_tribal }
+				limit = { is_tribal_government_type = yes }
 				multiply = 5
 			}
 			if = {
@@ -2944,13 +2618,13 @@ the_weapon = {
 		trigger = {
 			OR = {
 				learning = 8
-				has_trait = erudite
+				has_trait = scholar
 			}
 		}
 		weight = {
 			value = 1000
 			if = {
-				limit = { government_has_flag = government_is_tribal }
+				limit = { is_tribal_government_type = yes }
 				multiply = 0.25
 			}
 		}
@@ -3012,9 +2686,6 @@ creature = {
 	}
 	horse = {
 	}
-	#leopard = {
-
-	#}
 	gazelle = {
 	}
 	deer = {}
@@ -3467,69 +3138,4 @@ unique_pool_list = {
 	}
 	handsome_enough = {
 	}
-}
-righteous_reward = {
-	insert_eternal_peace = {}
-	insert_rightful_dominion = {}
-	insert_glorious_purpose = {}
-	insert_divine_favor = {}
-}
-
-imperishable_legacy = {
-	insert_deathless_name = {}
-	insert_undying_truth = {}
-	insert_shining_lineage = {}
-	insert_eternal_renown = {}
-}
-
-sacred_tree = {
-	insert_banyan_spirit = {}
-	insert_flowering_bodhi = {}
-	insert_jade_rooted_fig = {}
-	insert_ancestral_trunk = {}
-}
-
-quiet_endurance = {
-	insert_grow_in_silence = {}
-	insert_weather_all_storms = {}
-	insert_resist_the_axe = {}
-	insert_keep_our_name = {}
-}
-
-living_land = {
-	insert_fertile_jungle = {}
-	insert_whispering_soil = {}
-	insert_ancient_river = {}
-	insert_flame_touched_isle = {}
-}
-
-dynastic_fate = {
-	insert_eternal_mandate = {}
-	insert_chosen_legacy = {}
-	insert_celestial_rise = {}
-	insert_proper_rule = {}
-}
-
-measured_stillness = {
-	insert_deep_breath = {}
-	insert_winter_pond = {}
-	insert_drawn_bow = {}
-	insert_morning_frost = {}
-	insert_autumn_water = {}
-	insert_winter_moon = {}
-	insert_spring_rain = {}
-}
-
-the_noun_abstract_place = {
-	insert_heart = {}
-	insert_will = {}
-	insert_soul = {}
-	insert_way = {}
-	insert_mind = {}
-	insert_family = {}
-	insert_people = {}
-	insert_body = {}
-	insert_rule = {}
-	insert_reward = {}
-	insert_flesh = {}
 }

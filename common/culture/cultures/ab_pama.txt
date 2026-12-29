@@ -1,0 +1,164 @@
+﻿kurtjar = {
+    color = {  229 0 221  }
+    created = 10.1.1
+    history_loc_override = aboriginal_history_loc
+	    
+    ethos = ethos_communal
+    heritage = heritage_pama
+    language = language_paman
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_wik
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+
+    traditions = {
+		tradition_corroboree
+		tradition_sheep_stations
+		tradition_fishermen
+		tradition_welcoming
+	}
+        
+	coa_gfx = { #placeholder
+		arnhem_group_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		aboriginal_clothing_gfx
+		african_clothing_gfx
+		western_clothing_gfx
+		mongol_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+        
+	}
+}
+
+kawadji = {
+    color = {  153 0 72  }
+    created = 10.1.1
+    history_loc_override = aboriginal_history_loc
+	   
+    ethos = ethos_stoic
+    heritage = heritage_pama
+    language = language_yumplatok
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_kawadji
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+
+    traditions = {
+		tradition_corroboree
+		tradition_tribe_unity
+		tradition_fishermen	 
+		tradition_strong_kinship
+	}
+        
+	coa_gfx = { #placeholder
+		central_african_group_coa_gfx 
+		east_african_group_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		aboriginal_clothing_gfx
+		african_clothing_gfx
+		western_clothing_gfx
+		mongol_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+        
+	}
+}
+
+wik = {
+    color = {  198 0 122  }
+        
+    ethos = ethos_spiritual
+    heritage = heritage_pama
+    language = language_paman
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_wik
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+	    
+    traditions = {
+		tradition_jungle_dwellers
+		tradition_strong_kinship
+		tradition_clan_estates
+		tradition_staunch_traditionalists
+	}
+        
+	coa_gfx = { #placeholder
+		aboriginal_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		aboriginal_clothing_gfx
+		african_clothing_gfx
+		western_clothing_gfx
+		mongol_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+        
+	}
+}
+
+yidinji = {
+    color = {  153 0 72  }
+        
+    ethos = ethos_stoic
+    heritage = heritage_pama
+    language = language_yumplatok
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_kawadji
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+
+    traditions = {
+		tradition_corroboree
+		tradition_fishermen	 
+		tradition_strong_kinship
+	}
+        
+	coa_gfx = { #placeholder
+		central_african_group_coa_gfx 
+		east_african_group_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		aboriginal_clothing_gfx
+		african_clothing_gfx
+		western_clothing_gfx
+		mongol_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+        
+	}
+}

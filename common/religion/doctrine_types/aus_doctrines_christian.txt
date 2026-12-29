@@ -1,9 +1,5 @@
 ﻿### Christian Communion
     communion_anglican_doctrine = {
-		doctrine_group_type = doctrine_christian_communion
-		index = 0
-		divergence = 0
-
 		visible = yes
         piety_cost = {
 			value = faith_doctrine_cost_low
@@ -20,12 +16,7 @@
 			same_hof_hostility_override = 0
 		}
     }
-
     communion_catholic_doctrine = {
-		doctrine_group_type = doctrine_christian_communion
-		index = 1
-		divergence = 0
-
 		visible = yes
         piety_cost = {
 			value = faith_doctrine_cost_low
@@ -42,12 +33,7 @@
 			same_hof_hostility_override = 0
 		}
     }
-
     communion_divergent_doctrine = {
-		doctrine_group_type = doctrine_christian_communion
-		index = 2
-		divergence = 0
-
 		visible = yes
         piety_cost = {
 			value = faith_doctrine_cost_low
@@ -60,12 +46,7 @@
 			same_hof_hostility_override = 1
 		}
     }
-
 	communion_indigenous_doctrine = {
-		doctrine_group_type = doctrine_christian_communion
-		index = 3
-		divergence = 0
-
 		visible = yes
         piety_cost = {
 			value = faith_doctrine_cost_low
@@ -81,13 +62,8 @@
             hostility_override_communion_protestant_doctrine = 1
 			same_hof_hostility_override = 0
 		}
-    }
-
+    }	
 	communion_protestant_doctrine = {
-		doctrine_group_type = doctrine_christian_communion
-		index = 4
-		divergence = 20
-
 		visible = yes
 		piety_cost = {
 			value = faith_doctrine_cost_low
@@ -104,12 +80,7 @@
 			same_hof_hostility_override = 0
 		}
 	}
-
 	communion_orthodox_doctrine = {
-		doctrine_group_type = doctrine_christian_communion
-		index = 5
-		divergence = 0
-
 		visible = yes
 		piety_cost = {
 			value = faith_doctrine_cost_high
@@ -126,12 +97,7 @@
 			same_hof_hostility_override = 0
 		}
 	}
-
 	communion_radical_doctrine = {
-		doctrine_group_type = doctrine_christian_communion
-		index = 6
-		divergence = 40
-
 		visible = yes
         piety_cost = {
 			value = faith_doctrine_cost_low

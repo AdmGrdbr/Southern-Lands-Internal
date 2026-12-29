@@ -1,0 +1,67 @@
+﻿# Prefixed with "zzz" so that these go below the vanilla options
+RICE_skiing_option = {
+	is_shown = {
+		is_playable_character = yes
+	}
+
+	is_valid = {
+		# Putting these here so the player knows why this option is available to them
+		culture = {
+			has_innovation = innovation_RICE_skiing
+		}
+	}
+
+	cost = {
+		gold = {
+			add = {
+				value = low_travel_option_cost
+				if = {
+					limit = {
+						government_has_flag = government_is_nomadic
+					}
+					multiply = 0.5
+				}
+				desc = RICE_skiing_option_option
+			}
+		}
+		herd = {
+			if = {
+				limit = {
+					government_has_flag = government_is_nomadic
+				}
+				add = {
+					value = low_travel_option_cost
+					desc = RICE_skiing_option_option
+				}
+			}
+		}
+	}
+
+
+	travel_modifier = {
+		travel_speed = 5
+	}
+
+	owner_modifier = {
+		taiga_travel_danger = taiga_low_danger_reduction
+		mountains_travel_danger = mountains_low_danger_reduction
+		desert_mountains_travel_danger = desert_mountains_low_danger_reduction
+	}
+
+	
+	on_applied_effect = {
+		
+	}
+
+	ai_will_do = {
+		value = 0
+		if = {
+			limit = {
+				travel_plan_owner.gold >= travel_plan_owner.minor_gold_value
+			}
+			add = {
+				value = 50
+			}
+		}
+	}
+}

@@ -1,0 +1,346 @@
+﻿# ##legislative
+
+# baron_admin_male_legislative = {
+# 	type = character
+# 	gender = male
+# 	special = holder
+# 	tier = barony
+# 	priority = 50
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+# baron_admin_female_legislative = {
+# 	type = character
+# 	gender = female
+# 	special = holder
+# 	tier = barony
+# 	priority = 50
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+# barony_admin_legislative = {
+# 	type = title
+# 	tier = barony
+# 	priority = 50
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+# count_admin_male_legislative = {
+# 	type = character
+# 	gender = male
+# 	special = holder
+# 	tier = county
+# 	priority = 160
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+# count_admin_female_legislative = {
+# 	type = character
+# 	gender = female
+# 	special = holder
+# 	tier = county
+# 	priority = 160
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+# county_admin_legislative = {
+# 	type = title
+# 	tier = county
+# 	priority = 160
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+# duke_admin_male_legislative = {
+# 	type = character
+# 	gender = male
+# 	special = holder
+# 	tier = duchy
+# 	priority = 260
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+# duke_admin_female_legislative = {
+# 	type = character
+# 	gender = female
+# 	special = holder
+# 	tier = duchy
+# 	priority = 260
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+# duchy_admin_legislative = {
+# 	type = title
+# 	tier = duchy
+	
+# 	priority = 270
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+
+# king_admin_male_legislative = {
+# 	type = character
+# 	gender = male
+# 	special = holder
+# 	tier = kingdom
+# 	priority = 300
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+# king_admin_female_legislative = {
+# 	type = character
+# 	gender = female
+# 	special = holder
+# 	tier = kingdom
+# 	priority = 300
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+# kingdom_admin_legislative = {
+# 	type = title
+# 	tier = kingdom
+# 	priority = 300
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+# emperor_admin_male_legislative = {
+# 	type = character
+# 	gender = male
+# 	special = holder
+# 	tier = empire
+# 	priority = 400
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+# emperor_admin_female_legislative = {
+# 	type = character
+# 	gender = female
+# 	special = holder
+# 	tier = empire
+# 	priority = 400
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+# empire_admin_legislative = {
+# 	type = title
+# 	tier = empire
+# 	priority = 400
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { republic_government administrative_government }
+# 	religions = { legislative_religion }
+# }
+
+# baron_feudal_male_legislative = {
+# 	type = character
+# 	gender = male
+# 	special = holder
+# 	tier = barony
+# 	priority = 50
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+# baron_feudal_female_legislative = {
+# 	type = character
+# 	gender = female
+# 	special = holder
+# 	tier = barony
+# 	priority = 50
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+# barony_feudal_legislative = {
+# 	type = title
+# 	tier = barony
+# 	priority = 50
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+# count_feudal_male_legislative = {
+# 	type = character
+# 	gender = male
+# 	special = holder
+# 	tier = county
+# 	priority = 160
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+# count_feudal_female_legislative = {
+# 	type = character
+# 	gender = female
+# 	special = holder
+# 	tier = county
+# 	priority = 160
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+# county_feudal_legislative = {
+# 	type = title
+# 	tier = county
+# 	priority = 160
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+# duke_feudal_male_legislative = {
+# 	type = character
+# 	gender = male
+# 	special = holder
+# 	tier = duchy
+# 	priority = 260
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+# duke_feudal_female_legislative = {
+# 	type = character
+# 	gender = female
+# 	special = holder
+# 	tier = duchy
+# 	priority = 260
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+# duchy_feudal_legislative = {
+# 	type = title
+# 	tier = duchy
+# 	priority = 270
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+
+# king_feudal_male_legislative = {
+# 	type = character
+# 	gender = male
+# 	special = holder
+# 	tier = kingdom
+# 	priority = 300
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+# king_feudal_female_legislative = {
+# 	type = character
+# 	gender = female
+# 	special = holder
+# 	tier = kingdom
+# 	priority = 300
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+# kingdom_feudal_legislative = {
+# 	type = title
+# 	tier = kingdom
+# 	priority = 300
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+# emperor_feudal_male_legislative = {
+# 	type = character
+# 	gender = male
+# 	special = holder
+# 	tier = empire
+# 	priority = 400
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+# emperor_feudal_female_legislative = {
+# 	type = character
+# 	gender = female
+# 	special = holder
+# 	tier = empire
+# 	priority = 400
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }
+# empire_feudal_legislative = {
+# 	type = title
+# 	tier = empire
+# 	priority = 400
+# 	flavourization_rules = {
+# 		top_liege = no
+# 	}
+# 	governments = { feudal_government }
+# 	religions = { legislative_religion }
+# }

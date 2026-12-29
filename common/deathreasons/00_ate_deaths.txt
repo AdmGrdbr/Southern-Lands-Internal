@@ -1,0 +1,93 @@
+﻿death_ants = {
+	public_knowledge = yes
+	icon = "death_natural.dds"
+}
+death_went_old_world = {
+	public_knowledge = yes
+	icon = "death_natural.dds"
+}
+death_left_life_entered_history = {
+	public_knowledge = yes
+	icon = "death_murder.dds"
+}
+death_went_on_a_pilgrimage = {
+	public_knowledge = yes
+	icon = "death_natural.dds"
+}
+death_ritually_consumed = {
+	public_knowledge = yes
+	icon = "death_murder.dds"
+}
+death_throat_slit = {
+	public_knowledge = yes
+	icon = "death_murder.dds"
+}
+death_disemboweled = {
+	public_knowledge = yes
+	icon = "death_murder.dds"
+}
+death_neck_broken = {
+	public_knowledge = yes
+	icon = "death_murder.dds"
+}
+death_shot = {
+	public_knowledge = yes
+	icon = "death_murder.dds"
+}
+death_venomous_snake_accident = {
+	public_knowledge = yes
+	icon = "death_natural.dds"
+}
+death_whale = {
+	public_knowledge = yes
+	icon = "death_natural.dds"
+}
+death_knife_juggling = {
+	public_knowledge = yes
+	icon = "death_natural.dds"
+}
+death_left_behind = {
+	public_knowledge = yes
+	icon = "death_murder.dds"
+}
+death_execution_crossbow = {
+	public_knowledge = yes
+	icon = "death_murder.dds"
+}
+death_bleeder_suspicious = {
+	public_knowledge = yes
+	icon = "death_murder.dds"
+}
+
+#hunting deaths
+
+death_jaguar = {
+	public_knowledge = yes
+	icon = "death_murder.dds"
+}
+
+death_caffiene = {
+	public_knowledge = yes
+	natural = yes
+	icon = "death_disease.dds"
+}
+
+#disease deaths
+
+death_red_death = {
+	epidemic = smallpox
+	priority = 150
+	icon = "death_disease.dds"
+}
+
+death_influenza = {
+	epidemic = influenza
+	priority = 150
+	icon = "death_disease.dds"
+}
+
+death_marsh_fever = {
+	epidemic = marsh_fever
+	priority = 150
+	icon = "death_disease.dds"
+}

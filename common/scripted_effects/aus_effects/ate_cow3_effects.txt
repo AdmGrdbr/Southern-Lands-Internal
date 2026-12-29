@@ -1,0 +1,114 @@
+﻿set_ate_starting_metros_effect = {
+	every_province = {
+		limit = {
+			OR = {
+				this = title:b_sydney.title_province
+				this = title:b_melbourne.title_province
+				this = title:b_chermside.title_province # Brisbane
+				this = title:b_south_adelaide.title_province
+				this = title:b_perth.title_province
+				this = title:b_city_hill.title_province # Canberra
+				this = title:b_hobart.title_province
+			}
+		}
+		add_to_list = holdings_to_upgrade #25 starting burges
+	}
+	every_in_list = {
+		list = holdings_to_upgrade
+		#add_province_modifier = extra_building_slot
+		if = {
+			limit = {
+				has_building = castle_01
+			}
+			add_building = castle_02
+		}
+		
+	}
+	if = {
+		limit = {
+			has_game_rule = dont_use_backgrounds
+		}
+		every_in_list = {
+			list = holdings_to_upgrade
+			add_province_modifier = {
+				modifier = city_of_wonder_NO_modifier
+			}
+		}	
+	}
+	else_if = {
+		limit = {
+			has_game_rule = use_backgrounds
+		}
+		every_in_list = {
+			list = holdings_to_upgrade
+			add_province_modifier = {
+				modifier = city_of_wonder_modifier
+			}
+		}
+		#Sydney
+		title:b_sydney.title_province = {
+			if = {
+				limit = { has_building = common_tradeport_01 }
+					remove_building = common_tradeport_01
+				}
+			if = {
+				limit = { has_building = common_tradeport_02 }
+				remove_building = common_tradeport_02
+			}
+			add_building = cow_great_harbor_01
+		}
+		#Melbourne
+		title:b_melbourne.title_province = {
+			if = {
+				limit = { has_building = common_tradeport_01 }
+					remove_building = common_tradeport_01
+				}
+			if = {
+				limit = { has_building = common_tradeport_02 }
+				remove_building = common_tradeport_02
+			}
+			add_building = cow_great_harbor_01
+		}
+		#Brisbane
+		title:b_chermside.title_province = {
+			if = {
+				limit = { has_building = common_tradeport_01 }
+					remove_building = common_tradeport_01
+				}
+			if = {
+				limit = { has_building = common_tradeport_02 }
+				remove_building = common_tradeport_02
+			}
+			add_building = cow_great_harbor_01
+		}
+		#Adelaide
+		title:b_south_adelaide.title_province = {
+			if = {
+				limit = { has_building = watchtowers_01 }
+				remove_building = watchtowers_01
+			}
+			if = {
+				limit = { has_building = watchtowers_02 }
+				remove_building = watchtowers_02
+			}
+			add_building = cow_royal_palace_01
+			add_building = cow_generic_university_01
+		}
+		#Perth
+		title:b_perth.title_province = {
+			if = {
+				limit = { has_building = common_tradeport_01 }
+					remove_building = common_tradeport_01
+				}
+			if = {
+				limit = { has_building = common_tradeport_02 }
+				remove_building = common_tradeport_02
+			}
+			add_building = cow_great_harbor_01
+		}
+		#Canberra
+		title:b_city_hill.title_province = {
+			add_building = cow_generic_library_01
+		}
+	}
+}

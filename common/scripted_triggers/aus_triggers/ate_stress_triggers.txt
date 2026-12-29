@@ -1,0 +1,96 @@
+﻿
+can_be_coffee_drinker = { #Must have a fitting personality or cultural background
+	NOR = {
+		has_trait = coffee_drinker
+	}
+	OR = {
+		has_trait = diligent
+		has_trait = impatient
+		has_trait = gregarious
+		has_trait = greedy
+		has_trait = ambitious
+		culture = { has_cultural_parameter = can_drink_coffee }
+	}
+	OR = {
+		AND = {
+			is_landless_adventurer = yes
+			root.location = {
+				OR = {
+					has_building = natural_harbour
+					has_building_or_higher = common_tradeport_07
+					geographical_region = commodity_region_coffee_all
+				}
+			}
+		}
+		AND = {
+			is_landless_administrative = yes
+			domicile.domicile_location = {
+				OR = {
+					has_building = natural_harbour
+					has_building_or_higher = common_tradeport_07
+					geographical_region = commodity_region_coffee_all
+				}
+			}
+		}
+		AND = {
+			is_landed = yes
+			capital_province = {
+				OR = {
+					has_building = natural_harbour
+					has_building_or_higher = common_tradeport_07
+					geographical_region = commodity_region_coffee_all
+				}
+			}
+		}
+	}
+}
+
+can_be_smoker = {
+	is_adult = yes
+	NOR = { # Cannot be Temperate or already have a Substance Abuse trait.
+		has_trait = drunkard
+		has_trait = smoker
+		has_trait = hashishiyah
+	}
+	OR = {
+		has_trait = impatient
+		has_trait = gregarious
+		has_trait = temperate
+		has_trait = cynical
+	}
+	OR = {
+		AND = {
+			is_landless_adventurer = yes
+			root.location = {
+				OR = {
+					has_building = natural_harbour
+					#has_building = ny_canals
+					has_building_or_higher = common_tradeport_07
+					#geographical_region = commodity_region_tobacco_all
+				}
+			}
+		}
+		AND = {
+			is_landless_administrative = yes
+			domicile.domicile_location = {
+				OR = {
+					has_building = natural_harbour
+					#has_building = ny_canals
+					has_building_or_higher = common_tradeport_07
+					#geographical_region = commodity_region_tobacco_all
+				}
+			}
+		}
+		AND = {
+			is_landed = yes
+			capital_province = {
+				OR = {
+					has_building = natural_harbour
+					#has_building = ny_canals
+					has_building_or_higher = common_tradeport_07
+					#geographical_region = commodity_region_tobacco_all
+				}
+			}
+		}
+	}
+}

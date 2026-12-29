@@ -611,7 +611,7 @@ high_tier_throne_room_spouse_trigger = {
 
 byzantine_governor_trigger = {
 	is_landed = yes
-	government_has_mechanic = administrative
+	government_allows = administrative
 	liege ?= {
 		OR = {
 			is_roman_emperor_primary_title_trigger = yes
@@ -651,7 +651,7 @@ byzantine_governor_close_family_trigger = {
 
 east_asian_governor_trigger = {
 	is_landed = yes
-	government_has_mechanic = administrative
+	government_allows = administrative
 	top_liege ?= {
 		OR = {
 			primary_title = title:h_china

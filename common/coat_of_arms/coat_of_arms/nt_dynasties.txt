@@ -1,0 +1,158 @@
+﻿kokalango ={
+	
+	pattern="pattern_solid.dds"
+	color1=blue
+	color2=white
+	color3=black
+	colored_emblem={
+		color1=black
+		color2=white
+		texture="ce_croc.dds"
+		instance={
+			position={ 0.510000 0.520000 }
+			scale={ 0.770000 0.770000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=orange
+		color2=rgb { 223 147 17 }
+		texture="ce_fire.dds"
+		instance={
+			position={ 0.630000 0.520000 }
+			scale={ 0.890000 0.890000 }
+			depth=1.010000
+		}
+
+		instance={
+			position={ 0.420000 0.450000 }
+			depth=2.010000
+		}
+
+	}
+
+}
+
+beagle ={
+	pattern="pattern_solid.dds"
+	color1=green
+	color2=yellow
+	color3=purple
+	colored_emblem={
+		color1=red
+		color2=red
+		texture="ce_frame_circle_borre_doted.dds"
+		instance={
+			scale={ 0.810000 0.810000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=red
+		texture="ce_star_05.dds"
+		instance={
+			scale={ 0.700000 0.700000 }
+			depth=1.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		texture="ce_circle_mask.dds"
+		instance={
+			scale={ 0.680000 0.680000 }
+			depth=2.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=red
+		color2=white
+		texture="ce_bendlet.dds"
+		instance={
+			depth=3.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		texture="ce_bend_thin.dds"
+		instance={
+			position={ 0.470000 0.470000 }
+			depth=4.010000
+		}
+
+	}
+
+}
+
+paspaley = {
+	pattern="pattern_waves_01.dds"
+	color1=white
+	color2=blue_light
+	color3=red
+	colored_emblem={
+		color1=grey
+		texture="ce_crozier.dds"
+		instance={
+			position={ 0.510000 0.570000 }
+			scale={ 0.300000 0.300000 }
+			depth=2.010000
+			rotation=172
+		}
+
+	}
+
+	colored_emblem={
+		color1=grey
+		texture="ce_anchor.dds"
+		instance={
+			position={ 0.690000 0.710000 }
+			scale={ 0.520000 0.520000 }
+			depth=3.010000
+			rotation=284
+		}
+
+	}
+
+	colored_emblem={
+		color1=brown
+		texture="ce_ship_lymphad.dds"
+		instance={
+			position={ 0.500000 0.330000 }
+			scale={ 0.700000 0.700000 }
+			depth=4.010000
+			rotation=347
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow
+		color2=yellow
+		texture="ce_kamon_circle_perforated_01.dds"
+		instance={
+			position={ 0.240000 0.690000 }
+			scale={ 0.390000 0.390000 }
+			depth=1.010000
+			rotation=20
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow
+		texture="ce_kamon_circle_perforated_01.dds"
+		instance={
+			position={ 0.380000 0.780000 }
+			scale={ 0.270000 0.270000 }
+		}
+
+	}
+}
+

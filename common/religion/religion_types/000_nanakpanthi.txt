@@ -232,4 +232,21 @@
 		GHWNamePlural = ghw_great_holy_wars
 	}
 
+	faiths = {
+		sikhism = {
+			color = { 177 58 1 }
+			icon = sikh
+			
+			holy_site = griffith
+			holy_site = hume
+			holy_site = sydney
+			holy_site = melbourne
+			holy_site = canberra
+			
+			doctrine = tenet_unrelenting_faith
+			doctrine = tenet_reincarnation
+			doctrine = tenet_charity_work
+		}
+		
+	}
 }

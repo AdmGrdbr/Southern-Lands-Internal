@@ -1,0 +1,184 @@
+﻿#####################
+# GOVERNMENT VALUES #
+#####################
+
+aus_formable_target_percent_decimal_value = 0.8
+aus_formable_target_percent_decimal_value_tooltip = {
+	value = aus_formable_target_percent_decimal_value
+	multiply = 100
+}
+
+aus_formable_queensland_percent_value = {
+	value = aus_formable_queensland_value
+	divide = aus_formable_queensland_total_value
+	multiply = 100
+}
+aus_formable_queensland_total_value = {
+	value = 0
+	every_county_in_region = {
+		region = custom_queensland
+		add = 1
+	}
+}
+aus_formable_queensland_value = {
+	value = 0
+	every_county_in_region = {
+		region = custom_queensland
+		limit = {
+			holder.top_liege = root
+		}
+		add = 1
+	}
+}
+
+aus_formable_new_south_wales_percent_value = {
+	value = aus_formable_new_south_wales_value
+	divide = aus_formable_new_south_wales_total_value
+	multiply = 100
+}
+aus_formable_new_south_wales_total_value = {
+	value = 0
+	every_county_in_region = {
+		region = custom_new_south_wales
+		add = 1
+	}
+}
+aus_formable_new_south_wales_value = {
+	value = 0
+	every_county_in_region = {
+		region = custom_new_south_wales
+		limit = {
+			holder.top_liege = root
+		}
+		add = 1
+	}
+}
+
+aus_formable_victoria_percent_value = {
+	value = aus_formable_victoria_value
+	divide = aus_formable_victoria_total_value
+	multiply = 100
+}
+aus_formable_victoria_total_value = {
+	value = 0
+	every_county_in_region = {
+		region = custom_victoria
+		add = 1
+	}
+}
+aus_formable_victoria_value = {
+	value = 0
+	every_county_in_region = {
+		region = custom_victoria
+		limit = {
+			holder.top_liege = root
+		}
+		add = 1
+	}
+}
+
+aus_formable_western_australia_percent_value = {
+	value = aus_formable_western_australia_value
+	divide = aus_formable_western_australia_total_value
+	multiply = 100
+}
+aus_formable_western_australia_total_value = {
+	value = 0
+	every_county_in_region = {
+		region = custom_western_australia
+		add = 1
+	}
+}
+aus_formable_western_australia_value = {
+	value = 0
+	every_county_in_region = {
+		region = custom_western_australia
+		limit = {
+			holder.top_liege = root
+		}
+		add = 1
+	}
+}
+
+aus_formable_south_australia_percent_value = {
+	value = aus_formable_south_australia_value
+	divide = aus_formable_south_australia_total_value
+	multiply = 100
+}
+aus_formable_south_australia_total_value = {
+	value = 0
+	every_county_in_region = {
+		region = custom_south_australia
+		add = 1
+	}
+}
+aus_formable_south_australia_value = {
+	value = 0
+	every_county_in_region = {
+		region = custom_south_australia
+		limit = {
+			holder.top_liege = root
+		}
+		add = 1
+	}
+}
+
+aus_formable_northern_territory_percent_value = {
+	value = aus_formable_northern_territory_value
+	divide = aus_formable_northern_territory_total_value
+	multiply = 100
+}
+aus_formable_northern_territory_total_value = {
+	value = 0
+	every_county_in_region = {
+		region = custom_northern_territory
+		add = 1
+	}
+}
+aus_formable_northern_territory_value = {
+	value = 0
+	every_county_in_region = {
+		region = custom_northern_territory
+		limit = {
+			holder.top_liege = root
+		}
+		add = 1
+	}
+}
+
+###
+form_zealandia_county_percentage_value = {
+	value = 0.75
+}
+
+form_zealandia_percent_value = {
+	value = form_zealandia_value
+	divide = form_zealandia_total_value
+	multiply = 100
+}
+form_zealandia_total_value = {
+	value = 0
+	every_county_in_region = {
+		region = world_zealandia
+		add = 1
+	}
+}
+form_zealandia_value = {
+	value = 0
+	every_county_in_region = {
+		region = world_zealandia
+		limit = {
+			holder.top_liege = root
+		}
+		add = 1
+	}
+}
+
+####
+
+fluvial_rule_holdings_value = 0.10
+fluvial_rule_holdings_value_tt = {
+	value = fluvial_rule_holdings_value
+	multiply = 100
+}
+

@@ -1,0 +1,505 @@
+﻿namespace = stress_trait_coping_decisions
+
+stress_trait_coping_decisions.8000 = { #Having coffee without having any related boosts or downsides
+	type = character_event
+	title = stress_trait_coping_decisions.8000.t
+	desc = stress_trait_coping_decisions.8000.desc
+	theme = mental_break
+	override_background = { reference = relaxing_room }
+	left_portrait = {
+		character = root
+		animation = toast
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				has_character_modifier = stress_coffee_headache
+			}
+			remove_character_modifier = stress_coffee_headache
+		}
+		if = {
+			limit = {
+				has_character_modifier = stress_coffee_crash
+			}
+			remove_character_modifier = stress_coffee_crash
+		}
+	}
+
+	option = {
+		name = stress_trait_coping_decisions.8000.a
+		custom_tooltip = stress_trait_coping_decisions.coffee_cooldown.1.tt
+		if = {
+			limit = {
+				NOT = {
+					has_trait = coffee_drinker
+				}
+			}
+			add_trait = coffee_drinker
+		}
+		add_character_modifier = {
+			modifier = stress_coffee_boost
+			years = 3
+		}
+		hidden_effect = {
+			add_character_modifier = {
+				modifier = coffee_cooldown
+				months = 24
+			}
+		}
+		add_stress = medium_stress_loss
+		remove_short_term_gold = {
+			value = medium_gold_value
+			multiply = root.coffee_plantations_held_discount_value
+			min = 50
+		}
+	}
+}
+
+stress_trait_coping_decisions.8100 = { #Upgrade coffee modifier, develop an addiction
+	type = character_event
+	title = stress_trait_coping_decisions.8100.t
+	desc = stress_trait_coping_decisions.8100.desc
+	theme = mental_break
+	override_background = { reference = market }
+	left_portrait = {
+		character = root
+		animation = drink
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				has_character_modifier = stress_coffee_boost
+			}
+			remove_character_modifier = stress_coffee_boost
+		}
+		hidden_effect = {
+			if = {
+				limit = {
+					has_character_modifier = stress_coffee_addict
+				}
+				remove_character_modifier = stress_coffee_addict
+			}
+		}
+	}
+
+	option = {
+		name = stress_trait_coping_decisions.8100.a
+		custom_tooltip = stress_trait_coping_decisions.8100.a.tt
+		custom_tooltip = stress_trait_coping_decisions.coffee_cooldown.2.tt
+		add_character_modifier = {
+			modifier = stress_coffee_buzz
+			years = 2
+		}
+		add_character_modifier = {
+			modifier = stress_coffee_addict
+			years = 3
+		}
+		add_character_flag = {
+			flag = coffee_addict_medium
+			days = 1097
+		}
+		hidden_effect = {
+			add_character_modifier = {
+				modifier = coffee_cooldown
+				months = 18
+			}
+		}
+		trigger_event = {
+			id = stress_trait_coping_decisions.8400
+			days = 1096
+		}
+		add_stress = major_stress_loss
+		remove_short_term_gold = {
+			value = major_gold_value
+			multiply = root.coffee_plantations_held_discount_value
+			min = 50
+		}
+	}
+}
+
+stress_trait_coping_decisions.8200 = { #Max out the coffee modifier
+	type = character_event
+	title = stress_trait_coping_decisions.8200.t
+	desc = stress_trait_coping_decisions.8200.desc
+	theme = mental_break
+	override_background = { reference = study }
+	left_portrait = {
+		character = root
+		animation = ecstasy
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				has_character_modifier = stress_coffee_buzz
+			}
+			remove_character_modifier = stress_coffee_buzz
+		}
+		hidden_effect = {
+			if = {
+				limit = {
+					has_character_modifier = stress_coffee_addict
+				}
+				remove_character_modifier = stress_coffee_addict
+			}
+		}
+	}
+
+	option = {
+		name = stress_trait_coping_decisions.8200.a
+		custom_tooltip = stress_trait_coping_decisions.8100.a.tt
+		custom_tooltip = stress_trait_coping_decisions.coffee_cooldown.3.tt
+		add_character_modifier = {
+			modifier = stress_coffee_high
+			months = 15
+		}
+		add_character_modifier = {
+			modifier = stress_coffee_addict
+			years = 2
+		}
+		add_character_flag = {
+			flag = coffee_addict_high
+			days = 732
+		}
+		hidden_effect = {
+			add_character_modifier = {
+				modifier = coffee_cooldown
+				months = 12
+			}
+		}
+		trigger_event = {
+			id = stress_trait_coping_decisions.8400
+			days = 731
+		}
+		add_stress = major_stress_loss
+		remove_short_term_gold = {
+			value = massive_gold_value
+			multiply = root.coffee_plantations_held_discount_value
+			min = 50
+		}
+	}
+
+}
+
+stress_trait_coping_decisions.8300 = { #Max out the modifier + get jittery OR risk death due to coffee jitters
+	type = character_event
+	title = stress_trait_coping_decisions.8300.t
+	
+	desc = stress_trait_coping_decisions.8300.desc
+
+	theme = mental_break
+	left_portrait = {
+		character = root
+		animation = paranoia
+	}
+	right_portrait = {
+		character = scope:concerned_friend_coffee
+		animation = worry
+	}
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = {
+					has_character_modifier = stress_coffee_addict
+				}
+				remove_character_modifier = stress_coffee_addict
+			}
+		}
+		random_courtier = {
+			limit = {
+				AND = {
+					is_adult = yes
+					OR = {
+						is_councillor_of = root
+						is_close_or_extended_family_of = root
+					}
+				}
+			}
+			save_scope_as = concerned_friend_coffee
+		}
+	}
+
+	option = {
+		name = stress_trait_coping_decisions.8300.a
+		custom_tooltip = stress_trait_coping_decisions.8100.a.tt
+		custom_tooltip = stress_trait_coping_decisions.coffee_cooldown.3.tt
+		add_character_modifier = {
+			modifier = stress_coffee_high
+			months = 15
+		}
+		add_character_modifier = {
+			modifier = stress_coffee_jitters
+			months = 15
+		}
+		add_character_modifier = {
+			modifier = stress_coffee_addict
+			years = 2
+		}
+		add_character_flag = {
+			flag = coffee_addict_high
+			days = 732
+		}
+		hidden_effect = {
+			add_character_modifier = {
+				modifier = coffee_cooldown
+				months = 12
+			}
+		}
+		trigger_event = {
+			id = stress_trait_coping_decisions.8400
+			days = 731
+		}
+		add_stress = major_stress_loss
+		remove_short_term_gold = {
+			value = massive_gold_value
+			multiply = root.coffee_plantations_held_discount_value
+			min = 50
+		}
+	}
+}
+
+stress_trait_coping_decisions.8350 = { #Risk a coffee induced heart attack
+	type = character_event
+	title = stress_trait_coping_decisions.8350.t
+	desc = stress_trait_coping_decisions.8350.desc
+	theme = mental_break
+	override_background = { reference = bedchamber }
+	left_portrait = {
+		character = root
+		animation = poison
+	}
+
+	option = {
+		name = stress_trait_coping_decisions.8350.tt
+		random_list = {
+			#You survive
+			30 = {
+				desc = stress_trait_coping_decisions.8350.tt.good
+				send_interface_toast = {
+					title = stress_trait_coping_decisions.8350.tt.good
+					left_icon = root
+					custom_tooltip = stress_trait_coping_decisions.8350.tt.good.survived
+					
+					add_character_modifier = {
+						modifier = stress_coffee_high
+						months = 15
+					}
+					add_character_modifier = {
+						modifier = stress_coffee_jitters
+						months = 15
+					}
+					add_character_modifier = {
+						modifier = stress_coffee_addict
+						years = 2
+					}
+					add_character_flag = {
+						flag = coffee_addict_high
+						days = 732
+					}
+					hidden_effect = {
+						add_character_modifier = {
+							modifier = coffee_cooldown
+							months = 12
+						}
+					}
+					trigger_event = {
+						id = stress_trait_coping_decisions.8400
+						days = 731
+					}
+			
+					add_stress = medium_stress_gain
+					remove_short_term_gold = {
+						value = massive_gold_value
+						multiply = root.coffee_plantations_held_discount_value
+						min = 50
+					}
+				}
+			}
+			70 = {
+				desc = stress_trait_coping_decisions.8350.tt.bad
+				send_interface_toast = {
+					title = stress_trait_coping_decisions.8350.tt.bad
+					left_icon = root
+					death = { death_reason = death_caffiene }
+				}
+			}
+		}
+	}
+}
+
+stress_trait_coping_decisions.8400 = { #Don't get your coffee fix, consequences play out here
+	hidden = yes
+
+	trigger = {
+		NOT = {
+			has_character_modifier = stress_coffee_addict
+		}
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				NOR = {
+					has_character_modifier = stress_coffee_boost
+					has_character_modifier = stress_coffee_buzz
+					has_character_modifier = stress_coffee_high
+				}
+				has_character_flag = coffee_addict_medium
+			}
+			trigger_event = {
+				id = stress_trait_coping_decisions.8410
+				days = 0
+			}
+		}
+		else_if = {
+			limit = {
+				NOR = {
+					has_character_modifier = stress_coffee_boost
+					has_character_modifier = stress_coffee_buzz
+					has_character_modifier = stress_coffee_high
+				}
+				has_character_flag = coffee_addict_high
+			}
+			trigger_event = {
+				id = stress_trait_coping_decisions.8420
+				days = 0
+			}
+		}
+		else = {
+		}
+	}
+
+}
+
+stress_trait_coping_decisions.8410 = { #Don't get your coffee fix, headaches
+	type = character_event
+	title = stress_trait_coping_decisions.8410.t
+	desc = stress_trait_coping_decisions.8410.desc
+	theme = mental_break
+	override_background = { reference = study }
+	left_portrait = {
+		character = root
+		animation = stress
+	}
+
+	immediate = {
+		hidden_effect = {
+			remove_character_modifier = stress_coffee_boost
+			remove_character_modifier = stress_coffee_buzz
+			remove_character_modifier = stress_coffee_high
+			remove_character_modifier = stress_coffee_jitters
+			remove_character_modifier = stress_coffee_addict
+			remove_character_flag = coffee_addict_medium
+			remove_character_flag = coffee_addict_high
+		}
+	}
+
+	option = {
+		name = stress_trait_coping_decisions.8410.a
+		custom_tooltip = stress_trait_coping_decisions.coffee_headache_cooldown.1.tt
+		add_character_modifier = {
+			modifier = stress_coffee_headache
+			years = 2
+		}
+		hidden_effect = {
+			add_character_modifier = {
+				modifier = coffee_cooldown
+				months = 12
+			}
+		}
+		add_stress = medium_stress_gain
+	}
+}
+
+stress_trait_coping_decisions.8420 = { #Don't get your coffee fix, major crash
+	type = character_event
+	title = stress_trait_coping_decisions.8420.t
+	desc = stress_trait_coping_decisions.8420.desc
+	theme = mental_break
+	override_background = { reference = bedchamber }	
+	left_portrait = {
+		character = root
+		animation = grief
+	}
+	right_portrait = {
+		character = scope:concerned_friend_coffee
+		animation = worry
+	}
+
+	immediate = {
+		random_courtier = {
+			limit = {
+				AND = {
+					is_adult = yes
+					OR = {
+						is_councillor_of = root
+						is_close_or_extended_family_of = root
+					}
+				}
+			}
+			save_scope_as = concerned_friend_coffee
+		}
+		hidden_effect = {
+			remove_character_modifier = stress_coffee_boost
+			remove_character_modifier = stress_coffee_buzz
+			remove_character_modifier = stress_coffee_high
+			remove_character_modifier = stress_coffee_jitters
+			remove_character_modifier = stress_coffee_addict
+			remove_character_flag = coffee_addict_medium
+			remove_character_flag = coffee_addict_high
+		}
+	}
+
+	option = {
+		name = stress_trait_coping_decisions.8420.a
+		custom_tooltip = stress_trait_coping_decisions.coffee_headache_cooldown.2.tt
+		add_character_modifier = {
+			modifier = stress_coffee_crash
+			years = 1
+		}
+		hidden_effect = {
+			add_character_modifier = {
+				modifier = coffee_cooldown
+				months = 6
+			}
+		}
+		add_stress = major_stress_gain
+	}
+}
+
+###############
+#	SMOKER
+###############
+
+stress_trait_coping_decisions.8500 = {
+	type = character_event
+	title = stress_trait_coping_decisions.8500.t
+	desc = stress_trait_coping_decisions.8500.desc
+	theme = mental_break
+	override_background = {
+		trigger = { is_landless_adventurer = no }
+		reference = garden
+	}
+	override_background = {
+		trigger = { is_landless_adventurer = yes }
+		reference = ep3_relaxing_tent
+	}
+	left_portrait = {
+		character = root
+		animation = personality_content
+	}
+	
+	option = {
+		name = stress_trait_coping_decisions.8500.a
+		trait = smoker
+		add_character_modifier = {
+			modifier = stress_smokers_cough
+			years = 3
+		}
+		remove_short_term_gold = medium_gold_value
+		add_stress = major_stress_loss
+	}
+}

@@ -7,7 +7,7 @@
 		title = landed_title
 		culture = culture
 		god = flag
-		original_region = geographical_region
+		#original_region = geographical_region
 		antagonist = flag
 	}
 	
@@ -52,7 +52,6 @@ ancestral_glory = {
 			triggered_desc = {
 				trigger = {
 					OR = {
-						religion = religion:jainism_religion
 						religion = religion:hinduism_religion
 					}
 				}
@@ -112,17 +111,6 @@ ancestral_glory_not_in_history = { #This should only be used for seeds
 			# 	}
 			# 	desc = legend_afrasiyab
 			# }
-			random_valid = {
-				desc = legend_history
-				desc = legend_chronicles
-				desc = legend_compendium
-				desc = legend_genealogy
-				desc = legend_manuscripts
-				desc = legend_record
-				desc = legend_annals
-				desc = legend_title_history
-				desc = legend_court
-			}
 		}
 	}
 	description = {
@@ -177,7 +165,7 @@ ancient_people = {
 	properties = {
 		culture = culture
 		title = landed_title
-		original_region = geographical_region
+		#original_region = geographical_region
 	}
 
 	chapters = {
@@ -331,7 +319,7 @@ saintly_life = {
 
 	chapters = {
 		opening = legend_chapter_opening_saintly_life
-		motivation = legend_chapter_motivation_saintly_life
+		motivation = legend_chapter_motivation_saintly_deed
 		famous_deed = legend_chapter_famous_deed_saintly_deed
 		extra_deed = legend_chapter_extra_deed_saintly_deed
 		conclusion = legend_chapter_conclusion_saintly_deed
@@ -1022,7 +1010,6 @@ new_faith_legend = {
 		conclusion = legend_chapter_conclusion_new_faith
 	}
 }
-
 
 swan_knight = {
 	name = swan_knight_title

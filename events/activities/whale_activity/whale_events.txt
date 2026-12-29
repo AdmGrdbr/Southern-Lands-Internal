@@ -1,0 +1,468 @@
+﻿namespace = whale
+
+whale.1 = {
+	title = whale.1.t
+	desc = whale.1.desc
+	scope = character
+	theme = faith
+
+	override_background = {
+		reference = docks
+	}
+
+	left_portrait = {
+		character = root
+		animation = personality_honorable
+	}
+
+	option = {
+		name = whale.1.option.a
+		hidden_effect = {
+			random_list = {
+				50 = {
+					trigger_event = {
+						id = whale.6
+						days = 5
+					}
+				}
+				50 = {
+					if = {
+						limit = {
+							any_relation = {
+								type = ward
+								basic_is_available_ai  = yes
+								age >= 7
+							}
+						}
+						trigger_event = {
+							id = whale.7
+							days = 5
+						}
+					}
+				}
+				50 = {
+				}
+			}
+		}
+		trigger_event = {
+			id = whale.2
+			days = 10
+		}
+		add_piety = 150
+		stress_impact = {
+			zealous = -20
+		}
+	}
+	option = {
+		name = whale.1.option.b
+		trigger_event = {
+			id = whale.2
+			days = 10
+		}
+		hidden_effect = {
+			random_list = {
+				50 = {
+					trigger_event = {
+						id = whale.6
+						days = 5
+					}
+				}
+				50 = {
+					if = {
+						limit = {
+							any_relation = {
+								type = ward
+								basic_is_available_ai  = yes
+								age >= 7
+							}
+						}
+						trigger_event = {
+							id = whale.7
+							days = 5
+						}
+					}
+				}
+				50 = {
+				}
+			}
+		}
+		add_prestige = 150
+		stress_impact = {
+			zealous = 20
+		}
+	}
+
+}
+
+whale.2 = {
+	title = whale.2.t
+	desc = whale.2.desc
+	scope = character
+	theme = faith
+
+	override_background = {
+		reference = docks
+	}
+	immediate = {
+		random_relation = {
+			type = ward
+			limit = {
+				age >= 13
+			}
+			save_scope_as = whale_ward
+		}
+	}
+
+	left_portrait = {
+		character = root
+		animation = personality_honorable
+	}
+	right_portrait = {
+		character = scope:whale_ward
+		animation = personality_honorable
+	}
+
+	option = {
+		name = whale.2.option.a
+		add_piety = 150
+		random = {
+			chance = 1
+			add_trait = wounded_1
+		}
+		hidden_effect = {
+			random_list = {
+				50 = {
+					modifier = {
+						prowess <= 5
+						factor = 1.5
+					}
+					trigger_event = {
+						id = whale.3
+						days = 2
+					}
+				}
+				50 = {
+					modifier = {
+						prowess > 5
+						factor = 1.5
+					}
+					trigger_event = {
+						id = whale.4
+						days = 2
+					}
+				}
+			}
+		}
+	}
+	option = {
+		name = whale.2.option.b
+		trigger = {
+			any_relation = {
+				type = ward
+				basic_is_available_ai  = yes
+				age >= 13
+			}
+		}
+		scope:whale_ward = {
+			add_piety = 150
+			progress_towards_friend_effect = {
+				CHARACTER = root
+				OPINION = 20
+				REASON = friend_shared_hunt_credit
+			}
+			hidden_effect = {
+				random_list = {
+					50 = {
+						modifier = {
+							prowess <= 5
+							factor = 1.5
+						}
+						root = {
+							trigger_event = {
+								id = whale.3
+								days = 2
+							}
+						}
+					}
+					50 = {
+						modifier = {
+							prowess > 5
+							factor = 1.5
+						}
+						root = {
+							trigger_event = {
+								id = whale.4
+								days = 2
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	option = {
+		name = whale.2.option.c
+		add_piety = -100
+		stress_impact = {
+			craven = -20
+		}
+		hidden_effect = {
+			random_list = {
+				50 = {
+					modifier = {
+						prowess <= 5
+						factor = 1.5
+					}
+					trigger_event = {
+						id = whale.3
+						days = 2
+					}
+				}
+				50 = {
+					modifier = {
+						prowess > 5
+						factor = 1.5
+					}
+					trigger_event = {
+						id = whale.4
+						days = 2
+					}
+				}
+			}
+		}
+	}
+
+}
+
+whale.3 = {
+	title = whale.3.t
+	desc = whale.3.desc
+	scope = character
+	theme = faith
+
+	override_background = {
+		reference = docks
+	}
+	left_portrait = {
+		character = root
+		animation = worry
+	}
+
+	option ={
+		name = whale.3.option.a
+		add_prestige = -100
+		add_piety = 50
+		complete_activity_intent = yes
+	}
+	option ={
+		name = whale.3.option.b
+		custom_tooltip = whale.3.option.b.tooltip
+		add_prestige = -300
+		trigger_event = {
+			id = whale.2
+			days = 2
+		}
+	}
+}
+
+whale.4 = {
+	title = whale.4.t
+	desc = whale.4.desc
+	scope = character
+	theme = faith
+
+	override_background = {
+		reference = docks
+	}
+	left_portrait = {
+		character = root
+		animation = personality_honorable
+	}
+
+	option ={
+		name = whale.4.option.a
+		random_list = {
+			1 = {
+				death = { death_reason = death_drowned }
+				complete_activity_intent = yes
+			}
+			5 = {
+				add_trait = wounded_1
+			}
+			94 = {
+
+			}
+		}
+		add_prestige = 200
+		add_piety = 250
+		trigger_event = {
+			id = whale.5
+			days = 2
+		}
+		stress_impact = {
+			craven = 20
+		}
+		stress_impact = {
+			brave = -20
+		}
+	}
+	option ={
+		name = whale.4.option.b
+		add_prestige = -50
+		trigger_event = {
+			id = whale.5
+			days = 2
+		}
+		stress_impact = {
+			brave = 20
+		}
+		stress_impact = {
+			craven = -20
+		}
+	}
+}	
+
+whale.5 = {
+	title = whale.5.t
+	desc = whale.5.desc
+	scope = character
+	theme = faith
+
+	override_background = {
+		reference = docks
+	}
+	left_portrait = {
+		character = root
+		animation = personality_honorable
+	}
+
+	option ={
+		name = whale.5.option.a
+		add_piety = 200
+		add_gold = 50
+		capital_province = {
+			county = {
+				add_county_modifier = {
+				modifier = successful_whale_hunt_modifier
+				years = 5
+				}
+			}
+		}
+		complete_activity_intent = yes
+	}
+
+	
+}
+whale.6 = {
+	title = whale.6.t
+	desc = whale.6.desc
+	scope = character
+	theme = faith
+
+	override_background = {
+		reference = docks
+	}
+	left_portrait = {
+		character = root
+		animation = personality_honorable
+	}
+
+	option = {
+		name = whale.6.option.a
+		remove_short_term_gold = 5
+		add_piety = 5
+		add_prestige = 5
+	}
+	option = {
+		name = whale.6.option.b
+		add_character_modifier = {
+			modifier = working_ivory
+			years = 5
+		}
+	}
+	option = {
+		name = whale.6.option.c
+		add_prestige = 10
+		stress_impact = {
+			sadistic = -20
+		}
+		stress_impact = {
+			diligent = -20
+		}
+		stress_impact = {
+			compassionate = 20
+		}
+	}
+}
+
+whale.7 = {
+	title = whale.7.t
+	desc = whale.7.desc
+	scope = character
+	theme = faith
+
+	override_background = {
+		reference = docks
+	}
+	immediate = {
+		random_relation = {
+			type = ward
+			limit = {
+				age >= 7
+			}
+			save_scope_as = whale_ward_knot
+		}
+	}
+
+	left_portrait = {
+		character = root
+		animation = personality_honorable
+	}
+	right_portrait = {
+		character = scope:whale_ward_knot
+		animation = personality_honorable
+	}
+
+	option = {
+		name = whale.7.option.a
+		scope:whale_ward_knot = {
+			add_opinion = {
+				target = root
+				modifier = hunt_scolded_opinion 
+				opinion = -10
+			}
+			progress_towards_rival_effect = {
+				CHARACTER = root
+				OPINION = -20
+				REASON = rival_dismissed_requests
+			}
+		}
+	}
+	option = {
+		name = whale.7.option.b
+		add_prestige = 10
+		scope:whale_ward_knot = {
+			random = {
+				chance = 35
+				add_learning_skill = 1
+			}
+		}
+		
+	}
+	option = {
+		name = whale.7.option.c
+		scope:whale_ward_knot = {
+			add_opinion = {
+				modifier = hunt_trusted_opinion
+				target = root
+				opinion = 10
+			}
+			progress_towards_friend_effect = {
+				CHARACTER = root
+				OPINION = 20
+				REASON = friend_shared_hunt_credit
+			}
+		}
+	}
+
+}

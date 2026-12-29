@@ -1,0 +1,174 @@
+﻿
+##Bushrangers
+
+baron_male_bushranger = {
+	type = character
+	gender = male
+	special = holder
+	tier = barony
+	priority = 27
+	flavourization_rules = {
+		top_liege = no
+	}
+	religions = { bushranger_religion }
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+}
+baron_female_bushranger = {
+	type = character
+	gender = female
+	special = holder
+	tier = barony
+	priority = 27
+	flavourization_rules = {
+		top_liege = no
+	}
+	religions = { bushranger_religion }
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+}
+barony_bushranger = {
+	type = title
+	tier = barony
+	priority = 27
+	flavourization_rules = {
+		top_liege = no
+	}
+	religions = { bushranger_religion }
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+}
+count_feudal_male_bushranger = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 160
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+	religions = { bushranger_religion }
+}
+count_feudal_female_bushranger = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 160
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+	religions = { bushranger_religion }
+}
+county_feudal_bushranger = {
+	type = title
+	tier = county
+	priority = 160
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+	religions = { bushranger_religion }
+}
+duke_feudal_male_bushranger = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 260
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+	religions = { bushranger_religion }
+}
+duke_feudal_female_bushranger = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 260
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+	religions = { bushranger_religion }
+}
+duchy_feudal_bushranger = {
+	type = title
+	tier = duchy
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+	priority = 270
+	flavourization_rules = {
+		top_liege = no
+	}
+	religions = { bushranger_religion }
+}
+
+king_feudal_male_bushranger = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 300
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+	religions = { bushranger_religion }
+}
+king_feudal_female_bushranger = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 300
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+	religions = { bushranger_religion }
+}
+kingdom_feudal_bushranger = {
+	type = title
+	tier = kingdom
+	priority = 300
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+	religions = { bushranger_religion }
+}
+emperor_feudal_male_bushranger = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	priority = 400
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+	religions = { bushranger_religion }
+}
+emperor_feudal_female_bushranger = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 400
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+	religions = { bushranger_religion }
+}
+empire_feudal_bushranger = {
+	type = title
+	tier = empire
+	priority = 400
+	flavourization_rules = {
+		top_liege = no
+	}
+	governments = { feudal_government tribal_government republic_government nomad_government  }
+	religions = { bushranger_religion }
+}

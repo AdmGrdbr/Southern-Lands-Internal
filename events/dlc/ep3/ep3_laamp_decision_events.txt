@@ -3904,7 +3904,7 @@ ep3_laamp_decision_event.1010 = {
 		#Get supplies
 		domicile ?= { change_provisions = max_provisions }
 		#Give appropriate amounts of stress
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			compassionate = major_stress_impact_gain
 		}
 		#Set correct variables and reroute us to main square
@@ -4453,7 +4453,6 @@ ep3_laamp_decision_event.1020 = {
 					dynasty = none
 					culture = scope:visiting_location.culture
 					faith = scope:visiting_location.faith
-					rite = scope:visiting_location.rite
 					save_scope_as = laamp_artifact_peddler
 				}
 			}
@@ -4673,7 +4672,7 @@ ep3_laamp_decision_event.1020 = {
 						limit = { has_lifestyle = stewardship_lifestyle }
 						add_stewardship_lifestyle_xp = medium_lifestyle_xp
 					}
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						greedy = minor_stress_impact_loss
 						ambitious = minor_stress_impact_loss
 					}
@@ -4710,7 +4709,7 @@ ep3_laamp_decision_event.1020 = {
 						limit = { exists = scope:1020_third_artifact_to_sell }
 						custom_tooltip = ep3_laamp_decision_event.1020.b.failure.third_artifact.tt
 					}
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = minor_stress_impact_gain
 						greedy = minor_stress_impact_gain
 					}
@@ -4754,7 +4753,7 @@ ep3_laamp_decision_event.1020 = {
 		}
 		#Set correct variables and reroute us to main square
 		1020_sold_artifact_effect = yes
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			ambitious = minor_stress_impact_gain
 			lazy = minor_stress_impact_loss
 		}
@@ -5032,7 +5031,7 @@ ep3_laamp_decision_event.1021 = {
 		}
 
 		#Stress
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_gain
 			greedy = minor_stress_impact_loss
 			callous = minor_stress_impact_loss
@@ -5756,7 +5755,7 @@ scripted_effect 1025_randomize_and_remember_contract_type_effect = {
 			}
 			#You're... academic?
 			modifier = {
-				has_trait = erudite
+				has_trait = scholar
 				factor = 2
 			}
 			#Set the type
@@ -9732,7 +9731,7 @@ ep3_laamp_decision_event.1031 = {
 				has_trait = zealous
 				NOT = { has_trait = eccentric }
 			}
-			stress_and_fulfillment_impact = { zealous = miniscule_stress_impact_gain }
+			stress_impact = { zealous = miniscule_stress_impact_gain }
 		}
 		#Set the variables and redirect us back to the tavern main room
 		1031_storied_effect = yes
@@ -9799,7 +9798,7 @@ ep3_laamp_decision_event.1031 = {
 				name = 1031_has_reveled_recently
 				months = visit_settlement_small_cooldown_days
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = medium_stress_impact_gain
 				ambitious = minor_stress_impact_loss
 			}
@@ -9877,7 +9876,7 @@ ep3_laamp_decision_event.1031 = {
 			add_piety = minor_piety_gain
 		}
 		#Took my mind off of things
-		stress_and_fulfillment_impact = { 
+		stress_impact = { 
 			base = miniscule_stress_impact_loss
 			zealous = minor_stress_impact_loss
 		}
@@ -12036,7 +12035,7 @@ ep3_laamp_decision_event.1037 = {
 		#Woo rewards
 		1037_noble_reward_effect = yes
 		#Quite the molah
-		stress_and_fulfillment_impact = { greedy = minor_stress_impact_gain }
+		stress_impact = { greedy = minor_stress_impact_gain }
 		#Set the variables and redirect us back to the tavern main room
 		1037_hooded_effect = yes
 	}
@@ -12137,7 +12136,7 @@ ep3_laamp_decision_event.1037 = {
 		#Woo rewards
 		1037_noble_reward_effect = yes
 		#I just don't like being criminal, OK?
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			honest = minor_stress_impact_gain
 		}	
 		#Set the variables and redirect us back to the tavern main room
@@ -12373,7 +12372,7 @@ ep3_laamp_decision_event.1037 = {
 		#Some Intrigue lifestyle gain, coming up
 		add_intrigue_lifestyle_xp = medium_lifestyle_xp
 		#Stressful for honest characters 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			honest = minor_stress_impact_gain
 		}
 		#Set the variables and redirect us back to the tavern main room
@@ -14456,7 +14455,7 @@ ep3_laamp_decision_event.1043 = {
 				}
 			}
 		}	
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = minor_stress_impact_gain
 			zealous = minor_stress_impact_loss
 			generous = minor_stress_impact_loss
@@ -14702,7 +14701,7 @@ ep3_laamp_decision_event.1043 = {
 		#Super-stressful for honest characters and zealous characters, IF you share faith
 		if = {
 			limit = { scope:visiting_location.county.faith = root.faith }
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				honest = major_stress_impact_gain
 				zealous = major_stress_impact_gain
 				deceitful = minor_stress_impact_loss
@@ -14710,7 +14709,7 @@ ep3_laamp_decision_event.1043 = {
 			}
 		}
 		else = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				honest = major_stress_impact_gain
 				deceitful = minor_stress_impact_loss
 			}
@@ -15069,14 +15068,14 @@ ep3_laamp_decision_event.1045 = {
 				}
 				custom_description_no_bullet = { text = mandala_monotheist_warning_tt }
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = minor_stress_impact_loss
 				zealous = major_stress_impact_gain
 			}
 		}
 		#Contemplate faith
 		else = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = medium_stress_impact_loss
 				content = minor_stress_impact_loss
 				zealous = medium_stress_impact_loss
@@ -15237,7 +15236,7 @@ ep3_laamp_decision_event.1045 = {
 			days = visit_settlement_minimum_cooldown_days
 		}
 		#Stress loss with some factors
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = medium_stress_impact_loss
 			rakish = medium_stress_impact_loss
 			seducer = minor_stress_impact_loss
@@ -15446,7 +15445,7 @@ ep3_laamp_decision_event.1047 = {
 				}
 				modifier = {
 					OR = {
-						has_trait = erudite
+						has_trait = scholar
 						has_trait = whole_of_body
 						has_trait = crusader_king
 					}
@@ -16257,7 +16256,7 @@ scripted_effect 1051_actual_training_effect = {
 				#Gain martial lifestyle xp
 				add_martial_lifestyle_xp = medium_lifestyle_xp
 				#... and some stress relief?
-				stress_and_fulfillment_impact = {
+				stress_impact = {
 					base = medium_stress_impact_loss
 				}
 			}
@@ -17017,7 +17016,7 @@ ep3_laamp_decision_event.1053 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_loss
 			arbitrary = minor_stress_impact_loss
 			improvident = minor_stress_impact_loss
@@ -21312,13 +21311,13 @@ ep3_laamp_decision_event.1136 = { #utilize connections, get merchant building
 			limit = { has_variable = city_construction_is_temple_citadel }
 			add_character_flag = laamp_city_builder_spice_plantation
 			scope:city_location = {
-				show_as_tooltip = { add_building = spice_plantation_02 }
+				show_as_tooltip = { add_building = spice_plantation_01 }
 			}
 		}
 		else = {
 			add_character_flag = laamp_city_builder_workshops
 			scope:city_location = {
-				show_as_tooltip = { add_building = workshops_02 }
+				show_as_tooltip = { add_building = workshops_01 }
 			}
 		}
 		add_prestige = -400
@@ -21396,13 +21395,13 @@ ep3_laamp_decision_event.1137 = { #utilize connections, get prayer hall
 			limit = { has_variable = city_construction_is_temple_citadel }
 			add_character_flag = laamp_city_builder_vihara_halls
 			scope:city_location = {
-				show_as_tooltip = { add_building = vihara_halls_02 }
+				show_as_tooltip = { add_building = vihara_halls_01 }
 			}
 		}
 		else = {
 			add_character_flag = laamp_city_builder_prayer_hall
 			scope:city_location = {
-				show_as_tooltip = { add_building = monastic_schools_02 }
+				show_as_tooltip = { add_building = monastic_schools_01 }
 			}
 		}
 		add_piety = -400
@@ -21699,14 +21698,14 @@ ep3_laamp_decision_event.1201 = {
 				text = ep3_laamp_decision_event.1201.tt.your_dog_lost
 				1201_prune_dog_stories_effect = yes
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = massive_stress_gain
 				sadistic = minor_stress_impact_loss
 				compassionate = minor_stress_impact_gain
 			}
 		}
 		else = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = major_stress_gain
 				sadistic = minor_stress_impact_loss
 				compassionate = minor_stress_impact_gain
@@ -21742,7 +21741,7 @@ ep3_laamp_decision_event.1201 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = { callous = massive_stress_impact_loss }
+		stress_impact = { callous = massive_stress_impact_loss }
 		# If the AI is callous, they should always take this.
 		ai_chance = { base = 1000 }
 	}
@@ -21918,14 +21917,14 @@ ep3_laamp_decision_event.1202 = {
 				text = ep3_laamp_decision_event.1202.tt.your_cat_lost
 				1202_prune_cat_stories_effect = yes
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = massive_stress_gain
 				sadistic = minor_stress_impact_loss
 				compassionate = minor_stress_impact_gain
 			}
 		}
 		else = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = major_stress_gain
 				sadistic = minor_stress_impact_loss
 				compassionate = minor_stress_impact_gain
@@ -21962,7 +21961,7 @@ ep3_laamp_decision_event.1202 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = { callous = massive_stress_impact_loss }
+		stress_impact = { callous = massive_stress_impact_loss }
 		# If the AI is callous, they should always take this.
 		ai_chance = { base = 1000 }
 	}
@@ -22064,7 +22063,7 @@ ep3_laamp_decision_event.1203 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = major_stress_gain
 			sadistic = minor_stress_impact_loss
 			compassionate = minor_stress_impact_gain
@@ -22079,7 +22078,7 @@ ep3_laamp_decision_event.1203 = {
 		trigger = { has_trait = callous }
 		trait = callous
 
-		stress_and_fulfillment_impact = { callous = massive_stress_impact_loss }
+		stress_impact = { callous = massive_stress_impact_loss }
 		# If the AI is callous, they should always take this.
 		ai_chance = { base = 1000 }
 	}
@@ -22125,7 +22124,7 @@ ep3_laamp_decision_event.1204 = {
 	option = {
 		name = ep3_laamp_decision_event.1204.a
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = major_stress_gain
 			sadistic = minor_stress_impact_loss
 			compassionate = minor_stress_impact_gain
@@ -22140,7 +22139,7 @@ ep3_laamp_decision_event.1204 = {
 		trigger = { has_trait = callous }
 		trait = callous
 
-		stress_and_fulfillment_impact = { callous = massive_stress_impact_loss }
+		stress_impact = { callous = massive_stress_impact_loss }
 		# If the AI is callous, they should always take this.
 		ai_chance = { base = 1000 }
 	}
@@ -22242,7 +22241,6 @@ ep3_laamp_decision_event.1300 = {
 					employer = root
 					culture = root.culture
 					faith = root.faith
-					rite = root.rite
 					age = root.age
 					gender_female_chance = root_soldier_female_chance
 					after_creation = { add_to_list = created_chars_list }
@@ -22255,7 +22253,6 @@ ep3_laamp_decision_event.1300 = {
 					employer = root
 					culture = root.culture
 					faith = root.faith
-					rite = root.rite
 					gender_female_chance = root_soldier_female_chance
 					after_creation = { add_to_list = created_chars_list }
 				}

@@ -29,7 +29,7 @@ can_export_commodity_honey = {
 		produces_commodity_honey = yes
 		AND = {
 			imports_commodity_honey = yes
-			government_has_mechanic = administrative
+			government_allows = administrative
 			#highest_held_title_tier >= tier_duchy
 			
 			#let's see what happens if hops are limited to 5

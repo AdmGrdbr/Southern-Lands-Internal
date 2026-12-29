@@ -1,0 +1,9 @@
+﻿# Called from code after history generation if in the tutorial
+# Empty scope
+on_game_start_with_tutorial = {
+	effect = { 
+		title:d_wattle_range.holder = {
+			add_gold = 1000 #The only part of this that we haven't done elsewhere and/or actually need
+		}
+	}
+}

@@ -1,15 +1,6 @@
-version="0.7.1"
+version="1"
 tags={
 	"Total Conversion"
 }
-name="ATE Southern Land Release"
-replace_path="history/characters"
-replace_path="history/provinces"
-replace_path="history/titles"
-replace_path="history/cultures"
-replace_path="history/wars"
-replace_path="history/struggles"
-replace_path="map_data"
-picture="thumbnail.png"
-supported_version="1.19.*"
-remote_file_id="3477963134"
+name="Southern Lands Background"
+supported_version="1.20.1.2"

@@ -1,0 +1,49 @@
+﻿l_english:
+
+ aus_form.coa_outro: "In the triumph of the moment, one nagging question remains; under which banner shall our people stand united?"
+ aus_form.coa_union: "As in olden days, the Union Jack will fly."
+ form_coa_union_tooltip: "Your new Coat of Arms will bear the Union Jack."
+ aus_form.coa_cross: "Beneath our radiant Southern Cross."
+ form_coa_cross_tooltip: "Your new Coat of Arms will bear the Southern Cross."
+ form_coa_new_tooltip: "A new Coat of Arms will be formed."
+ aus_form.coa_old: "Our current banner will do fine."
+ form_coa_old_tooltip: "Your Coat of Arms will remain the same."
+
+ form_zealandia_decision: "Reform Zealandia"
+ form_aotearoa_decision: "Reform Aotearoa"
+ form_zealandia_decision_desc: "The time has come to reunite the great southern dominion beneath a single banner once more."
+ form_zealandia_decision_confirm_christian: "God Defend New Zealand!"
+ form_zealandia_decision_confirm: "Aotearoa Zealandia!"
+ form_zealandia_decision_tooltip: "The Nation of Zealandia will be reformed." 
+ form_zealandia_decision_tooltip_aotearoa: "The Nation of Aotearoa will be reformed." 
+form_zealandia_decision_county_percentage_tt: "#V You#! must control at least [SCOPE.ScriptValue('form_zealandia_county_percentage_value')|V%0] of the [counties|E] in Zealandia. #weak (Current: [SCOPE.ScriptValue('form_zealandia_percent_value')|0]%)#!"
+
+ aus_form.3000.t: "The Long White Cloud" #TODO
+ aus_form.3000.intro: "Australia is ancient among continents, young amoung countries. No other nation can claim such soverainty as the realm that is both. Now, it has been restored by my hand."
+ aus_form.3000.culture: "The people of the East Coast, the true inheritors of the country, have led its reconstruction in the name of the one true faith. In [ROOT.Char.GetFaith.HighGodName] we trust!"
+ aus_form.3000.commonwealth: "While the [Concept('the_event_ate','Event')|E] may have destroyed what the ancient fathers had built, we, the People, remembered. Since then, we have worked diligently to restore our country to its former glory. Our hard work has born fruit, and once more will one Commonwealth reign across this land."
+
+ aus_form.rename_zealandia: "The new realm is named $e_zealandia$"
+ aus_form.rename_aotearoa: "The new realm is named $cn_aotearoa$"
+ aus_form.rename_new_zealand: "The new realm is named $e_new_zealand$"
+
+ aus_form.3000.a: "$aus_form.coa_union$"
+ aus_form.3000.b: "$aus_form.coa_cross$"
+ aus_form.3000.c: "The emblem of our land's first nations."
+ aus_form.3000.d: "$aus_form.coa_old$"
+ form_coa_maori_tooltip: "The Coat of Arms will use the Maori flag."
+
+ form_marlborough_decision: "Seperate the Region of Marlborough"
+ form_marlborough_decision_desc: "No longer will our people be trapped in the orbit of Nelson. It is time to look to ourselves, and our own region."
+ form_marlborough_decision_confirm: "It shall be done."
+ form_marlborough_decision_tooltip: "The Kingdom of Marlborough will be formed."
+
+ form_king_country_decision: "Form the King Country"
+ form_king_country_decision_desc: "Our people need security, and they need a King. By controlling the heartland of ancient Maori kings, we ensure our peace and prosperity."
+ form_king_country_decision_confirm: "It shall be done."
+ form_king_country_decision_tooltip: "The Kingdom of Marlborough will be formed."
+## Form United Tribes
+## Form King Country
+## Form Marlborough
+
+ 

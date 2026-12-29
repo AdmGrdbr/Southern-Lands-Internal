@@ -1,0 +1,469 @@
+﻿
+##################
+### Big Things ###
+##################
+## Big Banana
+## Big Guitar
+## Big Pineapple
+## Big Lobster
+## Big Merino
+## Big Orange
+## Big Anmatjere
+## Big Cigar
+## Big Koala
+## Big Potato
+	## Big Little Pig
+## Big Bovine
+
+## Big Banana
+big_banana = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_big_banana.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = 3000
+
+	character_modifier = {
+		monthly_income = 0.2
+		stewardship_per_prestige_level = 1
+	}
+	
+	county_modifier = {
+		development_growth = 0.1
+		tax_mult = 0.15
+		development_growth_factor = 0.05
+	}
+	
+	province_modifier = {
+		monthly_income = 0.5
+		travel_danger = -10
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_wonder
+}
+
+## Big Guitar
+big_guitar = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_big_guitar.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = 3000
+
+	character_modifier = {
+		monthly_income = 0.2
+		stewardship_per_prestige_level = 1
+	}
+	
+	county_modifier = {
+		development_growth = 0.1
+		tax_mult = 0.15
+		development_growth_factor = 0.05
+	}
+	
+	province_modifier = {
+		monthly_income = 0.5
+		travel_danger = -10
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_wonder
+}
+
+## Big Pineapple
+big_pineapple = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_big_thing.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = 3000
+
+	character_modifier = {
+		monthly_income = 0.2
+		stewardship_per_prestige_level = 1
+	}
+	
+	county_modifier = {
+		development_growth = 0.1
+		tax_mult = 0.15
+		development_growth_factor = 0.05
+	}
+	
+	province_modifier = {
+		monthly_income = 0.5
+		travel_danger = -10
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_wonder
+}
+
+## Big Lobster
+big_lobster = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_big_thing.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = 3000
+
+	character_modifier = {
+		monthly_income = 0.2
+		stewardship_per_prestige_level = 1
+	}
+	
+	county_modifier = {
+		development_growth = 0.1
+		tax_mult = 0.15
+		development_growth_factor = 0.05
+	}
+	
+	province_modifier = {
+		monthly_income = 0.5
+		travel_danger = -10
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_wonder
+}
+
+## Big Merino
+big_merino = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_big_thing.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = 3000
+
+	character_modifier = {
+		monthly_income = 0.2
+		stewardship_per_prestige_level = 1
+	}
+	
+	county_modifier = {
+		development_growth = 0.1
+		tax_mult = 0.15
+		development_growth_factor = 0.05
+	}
+	
+	province_modifier = {
+		monthly_income = 0.5
+		travel_danger = -10
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_wonder
+}
+
+## Big Orange
+big_orange = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_big_thing.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = 3000
+
+	character_modifier = {
+		monthly_income = 0.2
+		stewardship_per_prestige_level = 1
+	}
+	
+	county_modifier = {
+		development_growth = 0.1
+		tax_mult = 0.15
+		development_growth_factor = 0.05
+	}
+	
+	province_modifier = {
+		monthly_income = 0.5
+		travel_danger = -10
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_wonder
+}
+
+## Big Anmatjere
+big_anmatjere = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_big_thing.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = 3000
+
+	character_modifier = {
+		monthly_income = 0.2
+		stewardship_per_prestige_level = 1
+	}
+	
+	county_modifier = {
+		development_growth = 0.1
+		tax_mult = 0.15
+		development_growth_factor = 0.05
+	}
+	
+	province_modifier = {
+		monthly_income = 0.5
+		travel_danger = -10
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_wonder
+}
+
+## Big Cigar
+big_cigar = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_big_thing.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = 3000
+
+	character_modifier = {
+		monthly_income = 0.2
+		stewardship_per_prestige_level = 1
+	}
+	
+	county_modifier = {
+		development_growth = 0.1
+		tax_mult = 0.15
+		development_growth_factor = 0.05
+	}
+	
+	province_modifier = {
+		monthly_income = 0.5
+		travel_danger = -10
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_wonder
+}
+
+## Big Koala
+big_koala = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_big_thing.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = 3000
+
+	character_modifier = {
+		monthly_income = 0.2
+		stewardship_per_prestige_level = 1
+	}
+	
+	county_modifier = {
+		development_growth = 0.1
+		tax_mult = 0.15
+		development_growth_factor = 0.05
+	}
+	
+	province_modifier = {
+		monthly_income = 0.5
+		travel_danger = -10
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_wonder
+}
+
+## Big Potato
+big_potato = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_big_thing.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = 3000
+
+	character_modifier = {
+		monthly_prestige = -0.1
+	}
+	
+	county_modifier = {
+		development_growth_factor = 0.05
+	}
+	
+	province_modifier = {
+		monthly_income = 0.5
+		travel_danger = -10
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	next_building = big_little_pig
+
+	type = special
+
+	flag = travel_point_of_interest_wonder
+}
+## Big Potato
+big_little_pig = {
+
+	construction_time = slow_construction_time
+
+	type_icon = "icon_structure_big_thing.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = 3000
+
+	character_modifier = {
+		monthly_income = 0.25
+		monthly_prestige = 0.5
+	}
+	
+	county_modifier = {
+		development_growth = 0.15
+		development_growth_factor = 0.1
+	}
+	
+	province_modifier = {
+		monthly_income = 0.5
+		travel_danger = -10
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_wonder
+}
+
+## Big Bovine
+big_bovine = {
+
+	construction_time = very_slow_construction_time
+
+	type_icon = "icon_structure_big_thing.dds"
+
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = 3000
+
+	character_modifier = {
+		monthly_income = 0.2
+		stewardship_per_prestige_level = 1
+	}
+	
+	county_modifier = {
+		development_growth = 0.1
+		tax_mult = 0.15
+		development_growth_factor = 0.05
+	}
+	
+	province_modifier = {
+		monthly_income = 0.5
+		travel_danger = -10
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+
+	flag = travel_point_of_interest_wonder
+}

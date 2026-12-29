@@ -1,0 +1,393 @@
+﻿RICE_exempt_from_tax_whaling_towns_effect = {	
+	add_character_modifier = {
+		modifier = RICE_north_atlantic_whale_tax_exempter
+		years = 10
+	}
+	stress_impact = {
+		greedy = minor_stress_impact_gain
+		arbitrary = miniscule_stress_impact_gain
+	}
+	every_held_title = {
+		custom = RICE_every_coastal_whaling_county
+		limit = {
+			tier = tier_county
+			is_coastal_county = yes	
+			culture = {
+				has_cultural_tradition = tradition_RICE_master_whalers
+			}				
+		}
+		add_county_modifier = {
+			modifier = RICE_north_atlantic_whale_exempt_from_tax_modifier
+			years = 10
+		}
+	}
+}
+
+RICE_levy_extra_tax_whaling_towns_effect = {	
+	add_character_modifier = {
+		modifier = RICE_north_atlantic_whale_tax_levier
+		years = 10
+	}
+	stress_impact = {
+		generous = minor_stress_impact_gain
+		just = miniscule_stress_impact_gain
+	}
+	every_held_title = {
+		custom = RICE_every_coastal_whaling_county
+		limit = {
+			tier = tier_county
+			is_coastal_county = yes
+			culture = {
+				has_cultural_tradition = tradition_RICE_master_whalers
+			}					
+		}
+		add_county_modifier = {
+			modifier = RICE_north_atlantic_whale_levy_extra_tax_modifier
+			years = 10
+		}
+	}
+}
+
+
+ATE_animal_sacrifice_boons_effect = {  #based on RICE_pamir_dezaw_goat_sacrifice_effect
+	random_list = {
+		40 = {
+			modifier = {
+				add = 10
+				num_sinful_traits >= 1
+			}
+			modifier = {
+				add = 100
+				scope:activity = {
+					has_activity_option = {
+						category = ATE_animal_sacrifice_animal_type
+						option = animal_sacrifice_animal_type_small
+					}
+				}
+			}
+			modifier = {
+				add = 80
+				scope:activity = {
+					has_activity_option = {
+						category = ATE_animal_sacrifice_animal_number
+						option = animal_sacrifice_animal_number_one
+					}
+				}
+			}
+			send_interface_toast = {
+				type = event_toast_effect_bad
+				left_icon = ROOT
+				title = ATE_animal_sacrifice_activity.0002.nothing
+			}
+		}
+		30 = {
+			modifier = {
+				add = 10
+				scope:activity = {
+					has_activity_option = {
+						category = ATE_animal_sacrifice_animal_type
+						option = animal_sacrifice_animal_type_medium
+					}
+				}
+			}
+			modifier = {
+				add = 15
+				scope:activity = {
+					has_activity_option = {
+						category = ATE_animal_sacrifice_animal_type
+						option = animal_sacrifice_animal_type_large
+					}
+				}
+			}
+			modifier = {
+				add = 10
+				scope:activity = {
+					has_activity_option = {
+						category = ATE_animal_sacrifice_animal_number
+						option = animal_sacrifice_animal_number_some
+					}
+				}
+			}
+			modifier = {
+				add = 15
+				scope:activity = {
+					has_activity_option = {
+						category = ATE_animal_sacrifice_animal_number
+						option = animal_sacrifice_animal_number_many
+					}
+				}
+			}
+			send_interface_toast = {
+				type = event_toast_effect_good
+				left_icon = ROOT
+				title = ATE_animal_sacrifice_activity.0002.something
+				add_character_modifier = {
+					modifier = animal_sacrifice_blessing_small
+					years = 5
+				}
+			}
+		}
+		20 = {
+			modifier = {
+				add = 5
+				scope:activity = {
+					has_activity_option = {
+						category = ATE_animal_sacrifice_animal_type
+						option = animal_sacrifice_animal_type_medium
+					}
+				}
+			}
+			modifier = {
+				add = 10
+				scope:activity = {
+					has_activity_option = {
+						category = ATE_animal_sacrifice_animal_type
+						option = animal_sacrifice_animal_type_large
+					}
+				}
+			}
+			modifier = {
+				add = 5
+				scope:activity = {
+					has_activity_option = {
+						category = ATE_animal_sacrifice_animal_number
+						option = animal_sacrifice_animal_number_some
+					}
+				}
+			}
+			modifier = {
+				add = 10
+				scope:activity = {
+					has_activity_option = {
+						category = ATE_animal_sacrifice_animal_number
+						option = animal_sacrifice_animal_number_many
+					}
+				}
+			}
+			modifier = {
+				add = 5
+				num_virtuous_traits <= 1
+			}
+			send_interface_toast = {
+				type = event_toast_effect_good
+				left_icon = ROOT
+				title = ATE_animal_sacrifice_activity.0002.something
+				add_character_modifier = {
+					modifier = animal_sacrifice_blessing_medium
+					years = 5
+				}
+			}
+		}
+		10 = {
+			modifier = {
+				add = 5
+				scope:activity = {
+					has_activity_option = {
+						category = ATE_animal_sacrifice_animal_type
+						option = animal_sacrifice_animal_type_small
+					}
+				}
+			}
+			modifier = {
+				add = 10
+				scope:activity = {
+					has_activity_option = {
+						category = ATE_animal_sacrifice_animal_type
+						option = animal_sacrifice_animal_type_medium
+					}
+				}
+			}
+			modifier = {
+				add = 15
+				scope:activity = {
+					has_activity_option = {
+						category = ATE_animal_sacrifice_animal_type
+						option = animal_sacrifice_animal_type_large
+					}
+				}
+			}
+			modifier = {
+				add = 5
+				num_virtuous_traits <= 2
+			}
+			send_interface_toast = {
+				type = event_toast_effect_good
+				left_icon = ROOT
+				title = ATE_animal_sacrifice_activity.0002.something
+				add_character_modifier = {
+					modifier = animal_sacrifice_blessing_large
+					years = 5
+				}
+			}
+		}
+	}
+}
+
+
+ATE_animal_sacrifice_completed_log_entry_effect = {
+	scope:activity = {
+		add_activity_log_entry = {
+			key = ATE_animal_sacrifice_completed_log
+			tags = { completed }
+			# this line below adds the entry to the Effects section of the conclusion UI
+			show_in_conclusion = yes
+			character = root
+			scope:host = {
+				if = {
+					limit = {
+						has_activity_intent = ATE_animal_sacrifice_piety_intent
+					}
+					add_piety = 100
+				}
+				else_if = {
+					limit = {
+						has_activity_intent = ATE_animal_sacrifice_glory_intent
+					}
+					add_prestige = 100
+				}
+				if = {
+					limit = {
+						scope:activity = {
+							has_activity_option = {
+								category = ATE_animal_sacrifice_animal_number
+								option = animal_sacrifice_animal_number_one
+							}
+						}
+					}
+					add_prestige = 25
+				}
+				else_if = {
+					limit = {
+						scope:activity = {
+							has_activity_option = {
+								category = ATE_animal_sacrifice_animal_number
+								option = animal_sacrifice_animal_number_some
+							}
+						}
+					}
+					add_prestige = 75
+				}
+				else_if = {
+					limit = {
+						scope:activity = {
+							has_activity_option = {
+								category = ATE_animal_sacrifice_animal_number
+								option = animal_sacrifice_animal_number_many
+							}
+						}
+					}
+					add_prestige = 150
+				}
+				if = {
+					limit = {
+						scope:activity = {
+							has_activity_option = {
+								category = ATE_animal_sacrifice_animal_type
+								option = animal_sacrifice_animal_type_small
+							}
+						}
+					}
+					add_piety = 25
+				}
+				else_if = {
+					limit = {
+						scope:activity = {
+							has_activity_option = {
+								category = ATE_animal_sacrifice_animal_type
+								option = animal_sacrifice_animal_type_medium
+							}
+						}
+					}
+					add_piety = 75
+				}
+				else_if = {
+					limit = {
+						scope:activity = {
+							has_activity_option = {
+								category = ATE_animal_sacrifice_animal_type
+								option = animal_sacrifice_animal_type_large
+							}
+						}
+					}
+					add_piety = 150
+				}
+				show_as_tooltip = {
+					if = {
+						limit = {
+							has_character_modifier = animal_sacrifice_blessing_small
+						}
+						add_character_modifier = {
+							modifier = animal_sacrifice_blessing_small
+							years = 5 
+						}
+					}
+					else_if = {
+						limit = {
+							has_character_modifier = animal_sacrifice_blessing_medium
+						}
+						add_character_modifier = {
+							modifier = animal_sacrifice_blessing_medium
+							years = 5 
+						}
+					}
+					else_if = {
+						limit = {
+							has_character_modifier = animal_sacrifice_blessing_large
+						}
+						add_character_modifier = {
+							modifier = animal_sacrifice_blessing_large
+							years = 5 
+						}
+					}	
+				}
+			}
+			every_attending_character = {
+				limit = { this != scope:host }
+				custom = EVERY_ACTIVITY_PARTICIPANT_EFFECT
+				add_piety = 25
+			}	
+		}
+	}
+}
+
+
+RICE_extract_beekeeper_tribute_effect = {
+
+	if = {
+		limit = {
+			has_trait = greedy
+		}
+		stress_impact = {
+			greedy = minor_stress_impact_loss
+		}
+	}
+	else = {
+		stress_impact = {
+			compassionate = minor_stress_impact_gain
+			generous = minor_stress_impact_gain
+			just = minor_stress_impact_gain
+		}
+	}
+
+
+	add_character_modifier = {
+		modifier = RICE_beekeeper_tribute_extracted
+		years = 10
+	}
+
+	# Every county with the right tradition
+	every_held_title = {
+		custom = RICE_every_expert_beekeeper_county
+		limit = {
+			tier = tier_county
+			culture = {
+				has_cultural_tradition = tradition_RICE_expert_apiculture
+			}
+		}
+		add_county_modifier = {
+			modifier = RICE_beekeeper_tribute_extracted_county
+			years = 10
+		}
+	}
+
+}

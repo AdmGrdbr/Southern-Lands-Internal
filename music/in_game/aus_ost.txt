@@ -135,6 +135,7 @@ mood_Chimes_Of_The_Abyss = {
 mood_Wild_In_Australia = {
 	music = "file:/music/AUS_OST/Wild_In_Australia.wav"
 	name = "Wild In Australia"	
+	}
 	mood = yes
 	can_be_interrupted = yes 
  	is_prioritized_mood = yes
@@ -187,6 +188,7 @@ mood_Stockyards = {
 mood_Witches_Dance = {
 	music = "file:/music/AUS_OST/Witches_Dance.wav"
 	name = "Witches Dance"
+	is_valid = {
 	mood = yes
 	can_be_interrupted = yes 
  	is_prioritized_mood = yes

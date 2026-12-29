@@ -1,0 +1,224 @@
+﻿##Lore
+
+
+high_republic = {
+	parent = government
+	alias = { high_republic_government }
+}
+
+
+executive_authority = {
+	texture = "gfx/interface/icons/message_feed/law.dds"
+	parent = law
+}
+
+metropolitan_authority = {
+	texture = "gfx/interface/icons/message_feed/law.dds"
+	parent = law
+}
+
+election_span = {
+	texture = "gfx/interface/icons/message_feed/law.dds"
+	parent = law
+}
+
+## Succession Elections
+
+succession_election_law = {
+	texture = "gfx/interface/icons/message_feed/law.dds"
+	alias = { succession_election_laws }
+	parent = law
+}
+
+##Lore
+
+the_event_ate = {
+	texture = "gfx/interface/icons/faith/aftertheendtorch.dds"
+}
+
+
+
+cathedral_religions = {
+	alias = { cathedral_religion }
+	texture = "gfx/interface/icons/building_types/icon_structure_cologne_cathedral.dds"
+}
+
+cathedral_syncretism = {
+	texture = "gfx/interface/icons/building_types/icon_structure_cologne_cathedral.dds"
+}
+
+mosque_religions = {
+	alias = { mosque_religion }
+	texture = "gfx/interface/icons/building_types/icon_structure_cathedral_muslim.dds"
+}
+
+mosque_syncretism = {
+	texture = "gfx/interface/icons/building_types/icon_structure_cathedral_muslim.dds"
+}
+
+synagogue_religions = {
+	alias = { synagogue_religion }
+	texture = "gfx/interface/icons/building_types/icon_structure_temple_in_jerusalem.dds"
+}
+
+synagogue_syncretism = {
+	texture = "gfx/interface/icons/building_types/icon_structure_temple_in_jerusalem.dds"
+}
+
+# gurdwara_religions = {
+# 	alias = { gurdwara_religion }
+# 	texture = "gfx/interface/icons/building_types/icon_structure_grand_library_of_baghdad.dds"
+# }
+
+# gurdwara_syncretism = {
+# 	texture = "gfx/interface/icons/building_types/icon_structure_grand_library_of_baghdad.dds"
+# }
+
+temple_fire_religions = {
+	alias = { temple_fire_religion }
+	texture = "gfx/interface/icons/building_types/icon_structure_great_fire_temple.dds"
+}
+
+temple_fire_syncretism = {
+	texture = "gfx/interface/icons/building_types/icon_structure_great_fire_temple.dds"
+}
+
+temple_harmonic_religions = {
+	alias = { temple_harmonic_religion }
+	texture = "gfx/interface/icons/building_types/icon_structure_cathedral_indian.dds"
+}
+
+temple_harmonic_syncretism = {
+	texture = "gfx/interface/icons/building_types/icon_structure_cathedral_indian.dds"
+}
+
+temple_pagan_religions = {
+	alias = { temple_pagan_religion }
+	texture = "gfx/interface/icons/building_types/icon_structure_cathedral_pagan.dds"
+}
+
+temple_pagan_syncretism = {
+	texture = "gfx/interface/icons/building_types/icon_structure_cathedral_pagan.dds"
+}
+
+temple_civic_religions = {
+	alias = { temple_civic_religion }
+	texture = "gfx/interface/icons/building_types/cow_icon_structure_hellenic_temple.dds"
+}
+
+temple_civic_syncretism = {
+	texture = "gfx/interface/icons/building_types/cow_icon_structure_hellenic_temple.dds"
+}
+
+temple_other_religions = {
+	alias = { temple_other_religion }
+	texture = "gfx/interface/icons/building_types/icon_structure_cathedral_zoroastric.dds"
+}
+
+temple_other_syncretism = {
+	texture = "gfx/interface/icons/building_types/icon_structure_cathedral_zoroastric.dds"
+}
+
+
+#Commodities
+
+commodities = {
+	alias = { commodity }
+	texture = "gfx/interface/icons/powerful_family_bonus/staunch_stewards.dds"
+}
+
+commodity_list = {
+	
+}
+
+coffee = {
+	texture = "gfx/interface/icons/building_types/icon_building_coffee_plantation.dds"
+}
+
+# cocoa = {
+# 	texture = "gfx/interface/icons/building_types/icon_building_cocoa_plantation.dds"
+# }
+
+sugar_cane = {
+	texture = "gfx/interface/icons/building_types/icon_building_sugar_cane_plantation.dds"
+}
+
+# tobacco = {
+# 	texture = "gfx/interface/icons/building_types/icon_building_tobacco_plantation.dds"
+# }
+
+# maple_syrup = {
+# 	texture = "gfx/interface/icons/building_types/icon_building_maple_syrup.dds"
+# }
+
+# mate = {
+# 	texture = "gfx/interface/icons/building_types/icon_building_mate_plantation.dds"
+# }
+
+wine = {
+	texture = "gfx/interface/icons/building_types/icon_building_vineyard.dds"
+}
+
+olives = {
+	texture = "gfx/interface/icons/domicile_building/domicile_building_olive.dds"
+}
+
+# cochineal = {
+# 	alias = { carmine }
+# 	texture = "gfx/interface/icons/domicile_building/domicile_building_cochineal_farms.dds"
+# }
+
+# tixinda = {
+# 	texture = "gfx/interface/icons/building_types/icon_building_tixinda_farms.dds"
+# }
+
+silk = {
+	texture = "gfx/interface/icons/domicile_building/domicile_magnanery.dds"
+}
+
+honey = {
+	texture = "gfx/interface/icons/domicile_building/domicile_building_apiary.dds"
+}
+
+pearl = {
+
+}
+
+lobster = {
+
+}
+
+wagyu = {
+
+}
+
+gold_mineral = {
+
+}
+iron_mineral = {
+
+}
+coal_mineral = {
+
+}
+gems_mineral = {
+
+}
+#Natural Disaster
+
+tornado = {
+	parent = disaster
+	texture = "gfx/interface/icons/situation_types/natural_disaster_tornado.dds"
+	alias = {
+		tornadoes
+	}
+}
+
+hurricane = {
+	parent = disaster
+	texture = "gfx/interface/icons/situation_types/natural_disaster_tornado.dds"
+	alias = {
+		hurricanes
+	}
+}
+

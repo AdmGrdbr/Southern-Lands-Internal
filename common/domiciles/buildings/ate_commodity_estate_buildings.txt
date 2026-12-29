@@ -1,0 +1,2543 @@
+﻿
+#After the End
+
+## Branches from Grazing Land 03
+	## WAGYU
+	wagyu_pasture_04 = {
+		construction_time = 730
+		allowed_domicile_types = { estate }
+		previous_building = grazing_land_03
+
+		can_construct = {
+			domicile ?= { has_domicile_building_or_higher = estate_main_03 }
+			culture ?= { has_cultural_tradition = tradition_wagyu_breeding }
+			# custom_tooltip = {
+			# 	OR = {
+			# 		culture ?= { has_cultural_tradition = tradition_wagyu_breeding }
+			# 		house = { has_house_modifier = wagyu_domicile_house_modifier }
+			# 	}
+			# 	text = has_unlocked_estate_wagyu
+			# }
+		}
+
+		cost = {
+			gold = {
+				value = estate_external_building_high_cost_tier_4_value
+				if = {
+					limit = { has_character_modifier = raid_insight_grazing_land }
+					multiply = 0.75
+					desc = raid_insight_grazing_land
+				}
+			}
+		}
+
+		character_modifier = {
+			light_cavalry_damage_mult = 0.02
+			light_cavalry_toughness_mult = 0.01
+			light_cavalry_maintenance_mult = 0.05
+		}
+
+		parameters = {
+			cheaper_grain_fields_buildings_2 = yes
+		}
+
+		on_complete = {
+			if = {
+				limit = {
+					scope:owner = {
+						is_alive = yes
+					}
+					years_from_game_start >= 1
+				}
+				scope:owner = {
+					random = {
+						chance = 75
+						add_character_flag = {
+							flag = domicile_new_built_grazing_land
+							months = 1
+						}
+						trigger_event = {
+							id = ep3_governor_yearly.3001
+							days = 5
+						}
+					}
+				}
+			}
+		}
+		
+		ai_value = {
+			value = 5
+		}
+		
+		asset = {
+			trigger = {
+				domicile_location.culture = {
+					has_graphical_mena_culture_group_trigger = yes
+				}
+			}
+			icon = "gfx/interface/icons/domicile_building/domicile_building_horse_run.dds"
+			texture = "gfx/interface/window_domiciles/estate_building_grazing_fields.dds"
+			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_grazing_fields_mask.png"
+			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_grazing_lands"
+		}
+		asset = {
+			trigger = {
+				domicile_location.culture = {
+					has_graphical_western_culture_group_trigger = yes
+				}
+			}
+			icon = "gfx/interface/icons/domicile_building/domicile_building_horse_run.dds"
+			texture = "gfx/interface/window_domiciles/estate_building_grazing_fields.dds"
+			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_grazing_fields_mask.png"
+			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_grazing_lands"
+		}
+		asset = {
+			icon = "gfx/interface/icons/domicile_building/domicile_building_horse_run.dds"
+			texture = "gfx/interface/window_domiciles/estate_building_grazing_fields.dds"
+			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_grazing_fields_mask.png"
+			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_grazing_lands"
+		}
+	}
+	wagyu_pasture_05 = {
+		construction_time = 730
+		allowed_domicile_types = { estate }
+		previous_building = wagyu_pasture_04
+
+		can_construct = {
+			domicile ?= { has_domicile_building_or_higher = estate_main_04 }
+			culture ?= { has_cultural_tradition = tradition_wagyu_breeding }
+			# custom_tooltip = {
+			# 	OR = {
+			# 		culture ?= { has_cultural_tradition = tradition_wagyu_breeding }
+			# 		house = { has_house_modifier = wagyu_domicile_house_modifier }
+			# 	}
+			# 	text = has_unlocked_estate_wagyu
+			# }
+		}
+
+		cost = {
+			gold = {
+				value = estate_external_building_high_cost_tier_5_value
+				if = {
+					limit = { has_character_modifier = raid_insight_grazing_land }
+					multiply = 0.75
+					desc = raid_insight_grazing_land
+				}
+			}
+		}
+
+		character_modifier = {
+			light_cavalry_damage_mult = 0.02
+			light_cavalry_toughness_mult = 0.01
+			light_cavalry_maintenance_mult = 0.05
+		}
+
+		parameters = {
+			cheaper_grain_fields_buildings_3 = yes
+		}
+
+		on_complete = {
+			if = {
+				limit = {
+					scope:owner = {
+						is_alive = yes
+					}
+					years_from_game_start >= 1
+				}
+				scope:owner = {
+					random = {
+						chance = 75
+						add_character_flag = {
+							flag = domicile_new_built_grazing_land
+							months = 1
+						}
+						trigger_event = {
+							id = ep3_governor_yearly.3001
+							days = 5
+						}
+					}
+				}
+			}
+		}
+		
+		ai_value = {
+			value = 4
+		}
+		
+		asset = {
+			trigger = {
+				domicile_location.culture = {
+					has_graphical_mena_culture_group_trigger = yes
+				}
+			}
+			icon = "gfx/interface/icons/domicile_building/domicile_building_horse_run.dds"
+			texture = "gfx/interface/window_domiciles/estate_building_grazing_fields.dds"
+			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_grazing_fields_mask.png"
+			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_grazing_lands"
+		}
+		asset = {
+			trigger = {
+				domicile_location.culture = {
+					has_graphical_western_culture_group_trigger = yes
+				}
+			}
+			icon = "gfx/interface/icons/domicile_building/domicile_building_horse_run.dds"
+			texture = "gfx/interface/window_domiciles/estate_building_grazing_fields.dds"
+			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_grazing_fields_mask.png"
+			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_grazing_lands"
+		}
+		asset = {
+			icon = "gfx/interface/icons/domicile_building/domicile_building_horse_run.dds"
+			texture = "gfx/interface/window_domiciles/estate_building_grazing_fields.dds"
+			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_grazing_fields_mask.png"
+			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_grazing_lands"
+		}
+	}
+	wagyu_pasture_06 = {
+		construction_time = 730
+		allowed_domicile_types = { estate }
+		previous_building = wagyu_pasture_05
+
+		can_construct = {
+			domicile ?= { has_domicile_building_or_higher = estate_main_05 }
+			culture ?= { has_cultural_tradition = tradition_wagyu_breeding }
+			# custom_tooltip = {
+			# 	OR = {
+			# 		culture ?= { has_cultural_tradition = tradition_wagyu_breeding }
+			# 		house = { has_house_modifier = wagyu_domicile_house_modifier }
+			# 	}
+			# 	text = has_unlocked_estate_wagyu
+			# }
+		}
+
+		cost = {
+			gold = {
+				value = estate_external_building_high_cost_tier_6_value
+				if = {
+					limit = { has_character_modifier = raid_insight_grazing_land }
+					multiply = 0.75
+					desc = raid_insight_grazing_land
+				}
+			}
+		}
+
+		character_modifier = {
+			light_cavalry_damage_mult = 0.02
+			light_cavalry_toughness_mult = 0.01
+			light_cavalry_maintenance_mult = 0.05
+		}
+
+		parameters = {
+			cheaper_grain_fields_buildings_3 = yes
+		}
+
+		on_complete = {
+			if = {
+				limit = {
+					scope:owner = {
+						is_alive = yes
+					}
+					years_from_game_start >= 1
+				}
+				scope:owner = {
+					random = {
+						chance = 75
+						add_character_flag = {
+							flag = domicile_new_built_grazing_land
+							months = 1
+						}
+						trigger_event = {
+							id = ep3_governor_yearly.3001
+							days = 5
+						}
+					}
+				}
+			}
+		}
+		
+		ai_value = {
+			value = 3
+		}
+		
+		asset = {
+			trigger = {
+				domicile_location.culture = {
+					has_graphical_mena_culture_group_trigger = yes
+				}
+			}
+			icon = "gfx/interface/icons/domicile_building/domicile_building_horse_run.dds"
+			texture = "gfx/interface/window_domiciles/estate_building_grazing_fields.dds"
+			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_grazing_fields_mask.png"
+			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_grazing_lands"
+		}
+		asset = {
+			trigger = {
+				domicile_location.culture = {
+					has_graphical_western_culture_group_trigger = yes
+				}
+			}
+			icon = "gfx/interface/icons/domicile_building/domicile_building_horse_run.dds"
+			texture = "gfx/interface/window_domiciles/estate_building_grazing_fields.dds"
+			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_grazing_fields_mask.png"
+			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_grazing_lands"
+		}
+		asset = {
+			icon = "gfx/interface/icons/domicile_building/domicile_building_horse_run.dds"
+			texture = "gfx/interface/window_domiciles/estate_building_grazing_fields.dds"
+			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_grazing_fields_mask.png"
+			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_grazing_lands"
+		}
+	}
+
+## Personal Plantation - all other plantations branch off from here
+	private_plantation_01 = {
+		construction_time = 730
+		allowed_domicile_types = { estate }
+
+		can_construct = {
+			custom_tooltip = {
+				domicile.domicile_location ?= { building_plantation_estate_requirement_terrain = yes }
+				text = plantation_commodity_terrain
+			}
+			custom_tooltip = {
+				culture = {
+					OR = {
+						has_innovation = innovation_tenant_plantations
+					}
+				}
+				text = plantation_commodity_innovation
+			}
+		}
+
+		cost = {
+		gold = {
+			value = estate_external_building_normal_cost_tier_1_value
+				#Come back and reconsider this aspect
+				#if = {
+				#	limit = { has_character_modifier = raid_insight_vineyard }
+				#	multiply = 0.75
+				#	desc = raid_insight_vineyard
+				#}
+			}
+		}
+
+		character_modifier = {
+			domicile_monthly_gold_add = 0.40
+		}
+
+		#What even is this event?
+		#on_complete = {
+		#	if = {
+		#		limit = {
+		#			scope:owner = {
+		#				is_alive = yes
+		#			}
+		#			years_from_game_start >= 1
+		#		}
+		#		scope:owner = {
+		#			random = {
+		#				chance = 75
+		#				add_character_flag = {
+		#					flag = domicile_new_built_vineyard
+		#					months = 1
+		#				}
+		#				trigger_event = {
+		#					id = ep3_governor_yearly.3001
+		#					days = 5
+		#				}
+		#			}
+		#		}
+		#	}
+		#}
+
+		ai_value = {
+			#Bumping up the chance of building this as we want the AI using the new buildings
+			value = 15
+			if = { # Let's make sure the AI builds at least one good income building
+				limit = {
+					NOR = {
+						has_domicile_building_or_higher = grain_field_01
+						has_domicile_building_or_higher = vineyard_01
+						has_domicile_building_or_higher = market_01
+					}
+				}
+				add = 25
+			}
+			add = estate_building_ai_modifier_value
+		}
+
+		#Custom art assets here would be good
+		asset = {
+			trigger = {
+				domicile_location.culture = {
+					has_graphical_mena_culture_group_trigger = yes
+				}
+			}
+			icon = "gfx/interface/icons/domicile_building/domicile_morus.dds"
+			texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena.dds"
+			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena_mask.png"
+			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+		}
+		asset = {
+			trigger = {
+				domicile_location.culture = {
+					has_graphical_western_culture_group_trigger = yes
+				}
+			}
+			icon = "gfx/interface/icons/domicile_building/domicile_morus.dds"
+			texture = "gfx/interface/window_domiciles/estate_building_vinyard_western.dds"
+			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_western_mask.png"
+			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+		}
+		asset = {
+			icon = "gfx/interface/icons/domicile_building/domicile_morus.dds"
+			texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine.dds"
+			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine_mask.png"
+			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+		}
+	}
+	##
+	## COFFEE
+		private_plantation_02_coffee = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = private_plantation_01
+
+			can_construct = {
+				custom_tooltip = {
+					domicile.domicile_location ?= { 
+						OR = {
+							building_plantation_coffee_requirement_terrain = yes
+							AND = {
+								terrain = farmlands
+								geographical_region = commodity_region_coffee_all
+							}
+						}
+					}
+					text = correct_commodity_terrain_coffee
+				}
+				custom_tooltip = {
+					culture = {
+						has_innovation = innovation_tenant_plantations
+					}
+					text = plantation_commodity_innovation
+				}
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_2_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+
+			parameters = {
+				estate_local_theme_cost_reduction = yes
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.05
+				monthly_stewardship_lifestyle_xp_gain_mult = 0.05
+			}
+
+			#on_complete = {
+			#
+			#}
+
+			ai_value = {
+				value = 9
+				add = estate_building_ai_modifier_value
+			}
+
+			#Custom art assets here would be good
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_mena_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_western_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_western.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_western_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+
+		}
+		private_plantation_03_coffee = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = private_plantation_02_coffee
+
+			can_construct = {
+				custom_tooltip = {
+					domicile.domicile_location ?= { 
+						OR = {
+							building_plantation_coffee_requirement_terrain = yes
+							AND = {
+								terrain = farmlands
+								geographical_region = commodity_region_coffee_all
+							}
+						}
+					}
+					text = correct_commodity_terrain_coffee
+				}
+				custom_tooltip = {
+					culture = {
+						has_innovation = innovation_tenant_plantations
+					}
+					text = plantation_commodity_innovation
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_02 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_3_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+
+			parameters = {
+				estate_local_theme_cost_reduction = yes
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.05
+			}
+
+			#on_complete = {
+			#
+			#}
+
+			ai_value = {
+				value = 8
+				add = estate_building_ai_modifier_value
+			}
+
+			#Custom art assets here would be good
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_mena_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_western_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_western.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_western_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+
+		}
+		private_plantation_04_coffee = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = private_plantation_03_coffee
+
+			can_construct = {
+				custom_tooltip = {
+					domicile.domicile_location ?= { 
+						OR = {
+							building_plantation_coffee_requirement_terrain = yes
+							AND = {
+								terrain = farmlands
+								geographical_region = commodity_region_coffee_all
+							}
+						}
+					}
+					text = correct_commodity_terrain_coffee
+				}
+				custom_tooltip = {
+					culture = {
+						has_innovation = innovation_tenant_plantations
+					}
+					text = plantation_commodity_innovation
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_03 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_4_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+
+			parameters = {
+				estate_local_theme_cost_reduction = yes
+				estate_governor_efficiency_bonus = yes
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.05
+				monthly_stewardship_lifestyle_xp_gain_mult = 0.05
+			}
+
+			#on_complete = {
+			#
+			#}
+
+			ai_value = {
+				value = 7
+				add = estate_building_ai_modifier_value
+			}
+
+			#Custom art assets here would be good
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_mena_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_western_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_western.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_western_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+
+		}
+		private_plantation_05_coffee = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = private_plantation_04_coffee
+
+			can_construct = {
+				custom_tooltip = {
+					domicile.domicile_location ?= { 
+						OR = {
+							building_plantation_coffee_requirement_terrain = yes
+							AND = {
+								terrain = farmlands
+								geographical_region = commodity_region_coffee_all
+							}
+						}
+					}
+					text = correct_commodity_terrain_coffee
+				}
+				custom_tooltip = {
+					culture = {
+						has_innovation = innovation_tenant_plantations
+					}
+					text = plantation_commodity_innovation
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_04 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_5_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+
+			parameters = {
+				estate_local_theme_cost_reduction = yes
+				estate_governor_efficiency_bonus = yes
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.05
+			}
+
+			#on_complete = {
+			#
+			#}
+
+			ai_value = {
+				value = 6
+				add = estate_building_ai_modifier_value
+			}
+
+			#Custom art assets here would be good
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_mena_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_western_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_western.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_western_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+		}
+		private_plantation_06_coffee = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = private_plantation_05_coffee
+
+			can_construct = {
+				custom_tooltip = {
+					domicile.domicile_location ?= { 
+						OR = {
+							building_plantation_coffee_requirement_terrain = yes
+							AND = {
+								terrain = farmlands
+								geographical_region = commodity_region_coffee_all
+							}
+						}
+					}
+					text = correct_commodity_terrain_coffee
+				}
+				custom_tooltip = {
+					culture = {
+						has_innovation = innovation_tenant_plantations
+					}
+					text = plantation_commodity_innovation
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_05 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_6_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+
+			parameters = {
+				estate_local_theme_cost_reduction = yes
+				estate_governor_efficiency_bonus = yes
+				estate_governor_efficiency_bonus_for_house_members = yes
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.05
+				monthly_stewardship_lifestyle_xp_gain_mult = 0.05
+			}
+
+			#on_complete = {
+			#
+			#}
+
+			ai_value = {
+				value = 5
+				add = estate_building_ai_modifier_value
+			}
+
+			#Custom art assets here would be good
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_mena_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_western_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_western.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_western_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/commodity_coffee.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+
+		}
+
+	## SUGAR
+		private_plantation_02_sugar_cane = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = private_plantation_01
+
+			can_construct = {
+				custom_tooltip = {
+					domicile.domicile_location ?= { 
+						OR = {
+							building_plantation_sugar_cane_requirement_terrain = yes
+							AND = {
+								terrain = farmlands
+								geographical_region = commodity_region_sugar_cane_all
+							}
+						}
+					}
+					text = correct_commodity_terrain_sugar_cane
+				}
+				custom_tooltip = {
+					culture = {
+						has_innovation = innovation_tenant_plantations
+					}
+					text = plantation_commodity_innovation
+				}
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_2_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+
+			parameters = {
+				estate_improved_feast_opinion = yes
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.05
+				political_scheme_phase_duration_add = -3
+			}
+
+			#on_complete = {
+			#
+			#}
+
+			ai_value = {
+				value = 9
+				add = estate_building_ai_modifier_value
+			}
+
+			#Custom art assets here would be good
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_mena_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_western_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_western.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_western_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+
+		}
+		private_plantation_03_sugar_cane = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = private_plantation_02_sugar_cane
+
+			can_construct = {
+				custom_tooltip = {
+					domicile.domicile_location ?= { 
+						OR = {
+							building_plantation_sugar_cane_requirement_terrain = yes
+							AND = {
+								terrain = farmlands
+								geographical_region = commodity_region_sugar_cane_all
+							}
+						}
+					}
+					text = correct_commodity_terrain_sugar_cane
+				}
+				custom_tooltip = {
+					culture = {
+						has_innovation = innovation_tenant_plantations
+					}
+					text = plantation_commodity_innovation
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_02 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_3_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+
+			parameters = {
+				estate_improved_feast_opinion = yes
+				estate_cheaper_feast_cost = yes
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.05
+				political_scheme_phase_duration_add = -3
+			}
+
+			#on_complete = {
+			#
+			#}
+
+			ai_value = {
+				value = 8
+				add = estate_building_ai_modifier_value
+			}
+
+			#Custom art assets here would be good
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_mena_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_western_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_western.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_western_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+
+		}
+		private_plantation_04_sugar_cane = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = private_plantation_03_sugar_cane
+
+			can_construct = {
+				custom_tooltip = {
+					domicile.domicile_location ?= { 
+						OR = {
+							building_plantation_sugar_cane_requirement_terrain = yes
+							AND = {
+								terrain = farmlands
+								geographical_region = commodity_region_sugar_cane_all
+							}
+						}
+					}
+					text = correct_commodity_terrain_sugar_cane
+				}
+				custom_tooltip = {
+					culture = {
+						has_innovation = innovation_tenant_plantations
+					}
+					text = plantation_commodity_innovation
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_03 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_4_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+
+			parameters = {
+				estate_improved_feast_opinion = yes
+				estate_cheaper_feast_cost = yes
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.05
+				political_scheme_phase_duration_add = -3
+			}
+
+			#on_complete = {
+			#
+			#}
+
+			ai_value = {
+				value = 7
+				add = estate_building_ai_modifier_value
+			}
+
+			#Custom art assets here would be good
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_mena_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_western_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_western.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_western_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+
+		}
+		private_plantation_05_sugar_cane = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = private_plantation_04_sugar_cane
+
+			can_construct = {
+				custom_tooltip = {
+					domicile.domicile_location ?= { 
+						OR = {
+							building_plantation_sugar_cane_requirement_terrain = yes
+							AND = {
+								terrain = farmlands
+								geographical_region = commodity_region_sugar_cane_all
+							}
+						}
+					}
+					text = correct_commodity_terrain_sugar_cane
+				}
+				custom_tooltip = {
+					culture = {
+						has_innovation = innovation_tenant_plantations
+					}
+					text = plantation_commodity_innovation
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_04 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_5_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+
+			parameters = {
+				estate_improved_feast_opinion = yes
+				estate_cheaper_feast_cost = yes
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.05
+				political_scheme_phase_duration_add = -3
+			}
+
+			#on_complete = {
+			#
+			#}
+
+			ai_value = {
+				value = 6
+				add = estate_building_ai_modifier_value
+			}
+
+			#Custom art assets here would be good
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_mena_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_western_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_western.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_western_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+		}
+		private_plantation_06_sugar_cane = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = private_plantation_05_sugar_cane
+
+			can_construct = {
+				custom_tooltip = {
+					domicile.domicile_location ?= { 
+						OR = {
+							building_plantation_sugar_cane_requirement_terrain = yes
+							AND = {
+								terrain = farmlands
+								geographical_region = commodity_region_sugar_cane_all
+							}
+						}
+					}
+					text = correct_commodity_terrain_sugar_cane
+				}
+				custom_tooltip = {
+					culture = {
+						has_innovation = innovation_tenant_plantations
+					}
+					text = plantation_commodity_innovation
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_05 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_6_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+
+			parameters = {
+				estate_improved_feast_opinion = yes
+				estate_cheaper_feast_cost = yes
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.05
+				political_scheme_phase_duration_add = -3
+			}
+
+			#on_complete = {
+			#
+			#}
+
+			ai_value = {
+				value = 5
+				add = estate_building_ai_modifier_value
+			}
+
+			#Custom art assets here would be good
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_mena_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				trigger = {
+					domicile_location.culture = {
+						has_graphical_western_culture_group_trigger = yes
+					}
+				}
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_western.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_western_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/commodity_sugar_cane.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine_mask.png"
+				soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+			}
+
+		}
+
+
+# ## Groves - reclassify vineyards + olives under here as well
+# 	private_grove_01 = {
+# 		construction_time = 730
+# 		allowed_domicile_types = { estate }
+
+# 		can_construct = {
+# 			custom_tooltip = {
+# 				domicile.domicile_location ?= { building_grove_estate_requirement_terrain = yes }
+# 				text = plantation_commodity_terrain
+# 			}
+# 			custom_tooltip = {
+# 				culture = {
+# 					OR = {
+# 						has_innovation = innovation_med_triad
+# 					}
+# 				}
+# 				text = private_grove_commodity_innovation
+# 			}
+# 		}
+
+# 		cost = {
+# 			gold = {
+# 				value = estate_external_building_normal_cost_tier_1_value
+# 				#if = {
+# 				#	limit = { has_character_modifier = raid_insight_vineyard }
+# 				#	multiply = 0.75
+# 				#	desc = raid_insight_vineyard
+# 				#}
+# 			}
+# 		}
+		
+# 		#parameters = {
+# 		#	estate_improved_wine_cellar_1 = yes
+# 		#}
+
+# 		character_modifier = {
+# 			domicile_monthly_gold_add = 0.25
+# 		}
+
+# 		on_complete = {
+# 			if = {
+# 				limit = {
+# 					scope:owner = {
+# 						is_alive = yes
+# 					}
+# 					years_from_game_start >= 1
+# 				}
+# 				scope:owner = {
+# 					random = {
+# 						chance = 75
+# 						add_character_flag = {
+# 							flag = domicile_new_built_vineyard
+# 							months = 1
+# 						}
+# 						trigger_event = {
+# 							id = ep3_governor_yearly.3001
+# 							days = 5
+# 						}
+# 					}
+# 				}
+# 			}
+# 		}
+		
+# 		ai_value = {
+# 			value = 8
+# 			if = { # Let's make sure the AI builds at least one good income building
+# 				limit = {
+# 					NOR = {
+# 						has_domicile_building_or_higher = grain_field_01
+# 						has_domicile_building_or_higher = private_plantation_01
+# 						has_domicile_building_or_higher = market_01
+# 					}
+# 				}
+# 				add = 20
+# 			}
+# 		}
+		
+# 		asset = {
+# 			trigger = {
+# 				domicile_location.culture = {
+# 					has_graphical_mena_culture_group_trigger = yes
+# 				}
+# 			}
+# 			icon = "gfx/interface/icons/domicile_building/domicile_building_vineyard.dds"
+# 			texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena.dds"
+# 			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_mena_mask.png"
+# 			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+# 		}
+# 		asset = {
+# 			trigger = {
+# 				domicile_location.culture = {
+# 					has_graphical_western_culture_group_trigger = yes
+# 				}
+# 			}
+# 			icon = "gfx/interface/icons/domicile_building/domicile_building_vineyard.dds"
+# 			texture = "gfx/interface/window_domiciles/estate_building_vinyard_western.dds"
+# 			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_western_mask.png"
+# 			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+# 		}
+# 		asset = {
+# 			icon = "gfx/interface/icons/domicile_building/domicile_building_vineyard.dds"
+# 			texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine.dds"
+# 			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_vinyard_byzantine_mask.png"
+# 			soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_vineyard"
+# 		}
+# 	}
+## Private Insectarium - Silk moved under here, base building that can be swapped out for other
+	private_insectarium_01 = {
+		construction_time = 730
+		allowed_domicile_types = { estate }
+		
+		can_construct = {
+			custom_tooltip = {
+					building_insectarium_estate_requirement_culture_house = yes
+					text = culture_house_has_insect_traditions
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+			}
+		}
+
+		cost = {
+			gold = {
+				value = estate_external_building_normal_cost_tier_1_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+			}
+		}
+
+		character_modifier = {
+			domicile_monthly_gold_add = 0.1
+			domicile_monthly_influence_add = 0.05
+		}
+		
+		ai_value = {
+			value = 15
+				add = estate_building_ai_modifier_value
+		}
+		
+		asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_building_private_insectarium.dds"
+			texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+			intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+		}
+	}
+	### Silk Production - Byzantine exclusive
+		silk_02 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+					previous_building = private_insectarium_01
+			
+			can_construct = {
+				OR = {
+					custom_tooltip = {
+						house = { has_house_modifier = ep3_unlocked_silk }
+						text = has_unlocked_estate_silk
+					}
+					culture = { has_cultural_parameter = unlocks_silk_buildings_parameter }
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_2_value
+					if = {
+						limit = { has_character_modifier = raid_insight_silk }
+						multiply = 0.75
+						desc = raid_insight_silk
+					}
+				}
+			}
+			
+			parameters = {
+			}
+
+			character_modifier = {
+						domicile_monthly_gold_add = 0.2
+						domicile_monthly_influence_add = 0.1
+						owned_political_scheme_success_chance_add = 6
+			}
+
+			on_complete = {
+				if = {
+					limit = {
+						scope:owner = {
+							is_alive = yes
+						}
+						years_from_game_start >= 1
+					}
+					scope:owner = {
+						random = {
+							chance = 75
+							add_character_flag = {
+								flag = domicile_new_built_silk
+								months = 1
+							}
+							trigger_event = {
+								id = ep3_governor_yearly.3001
+								days = 5
+							}
+						}
+					}
+				}
+			}
+			
+			ai_value = {
+				value = 13
+						add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_magnanery.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+		silk_03 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = silk_02
+			
+			can_construct = {
+				OR = {
+					custom_tooltip = {
+						house = { has_house_modifier = ep3_unlocked_silk }
+						text = has_unlocked_estate_silk
+					}
+					culture = { has_cultural_parameter = unlocks_silk_buildings_parameter }
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_02 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_3_value
+					if = {
+						limit = { has_character_modifier = raid_insight_silk }
+						multiply = 0.75
+						desc = raid_insight_silk
+					}
+				}
+			}
+			
+			parameters = {
+			}
+
+			character_modifier = {
+						domicile_monthly_gold_add = 0.25
+						domicile_monthly_influence_add = 0.15
+				owned_political_scheme_success_chance_add = 3
+			}
+
+			on_complete = {
+				if = {
+					limit = {
+						scope:owner = {
+							is_alive = yes
+						}
+						years_from_game_start >= 1
+					}
+					scope:owner = {
+						random = {
+							chance = 75
+							add_character_flag = {
+								flag = domicile_new_built_silk
+								months = 1
+							}
+							trigger_event = {
+								id = ep3_governor_yearly.3001
+								days = 5
+							}
+						}
+					}
+				}
+			}
+			
+			ai_value = {
+				value = 11
+						add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_magnanery.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+		silk_04 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = silk_03
+			
+			can_construct = {
+				OR = {
+					custom_tooltip = {
+						house = { has_house_modifier = ep3_unlocked_silk }
+						text = has_unlocked_estate_silk
+					}
+					culture = { has_cultural_parameter = unlocks_silk_buildings_parameter }
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_03 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_4_value
+					if = {
+						limit = { has_character_modifier = raid_insight_silk }
+						multiply = 0.75
+						desc = raid_insight_silk
+					}
+				}
+			}
+			
+			parameters = {
+				estate_unlock_silk_regalia_decision = yes
+			}
+
+			character_modifier = {
+						domicile_monthly_gold_add = 0.25
+						domicile_monthly_influence_add = 0.15
+				owned_political_scheme_success_chance_add = 3
+			}
+
+			on_complete = {
+				if = {
+					limit = {
+						scope:owner = {
+							is_alive = yes
+						}
+						years_from_game_start >= 1
+					}
+					scope:owner = {
+						random = {
+							chance = 75
+							add_character_flag = {
+								flag = domicile_new_built_silk
+								months = 1
+							}
+							trigger_event = {
+								id = ep3_governor_yearly.3001
+								days = 5
+							}
+						}
+					}
+				}
+			}
+			
+			ai_value = {
+				value = 9
+						add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_magnanery.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+		silk_05 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = silk_04
+			
+			can_construct = {
+				OR = {
+					custom_tooltip = {
+						house = { has_house_modifier = ep3_unlocked_silk }
+						text = has_unlocked_estate_silk
+					}
+					culture = { has_cultural_parameter = unlocks_silk_buildings_parameter }
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_04 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_5_value
+					if = {
+						limit = { has_character_modifier = raid_insight_silk }
+						multiply = 0.75
+						desc = raid_insight_silk
+					}
+				}
+			}
+			
+			parameters = {
+				estate_unlock_silk_regalia_decision = yes
+			}
+
+			character_modifier = {
+						domicile_monthly_gold_add = 0.3
+						domicile_monthly_influence_add = 0.2
+				owned_political_scheme_success_chance_add = 4
+			}
+
+			on_complete = {
+				if = {
+					limit = {
+						scope:owner = {
+							is_alive = yes
+						}
+						years_from_game_start >= 1
+					}
+				scope:owner = {
+					random = {
+						chance = 75
+						add_character_flag = {
+							flag = domicile_new_built_silk
+							months = 1
+						}
+						trigger_event = {
+								id = ep3_governor_yearly.3001
+								days = 5
+							}
+						}
+					}
+				}
+			}
+			
+			ai_value = {
+				value = 7
+						add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_magnanery.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+		silk_06 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = silk_05
+			
+			can_construct = {
+				OR = {
+					custom_tooltip = {
+						house = { has_house_modifier = ep3_unlocked_silk }
+						text = has_unlocked_estate_silk
+					}
+					culture = { has_cultural_parameter = unlocks_silk_buildings_parameter }
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_05 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_6_value
+					if = {
+						limit = { has_character_modifier = raid_insight_silk }
+						multiply = 0.75
+						desc = raid_insight_silk
+					}
+				}
+			}
+			
+			parameters = {
+				estate_unlock_silk_regalia_decision = yes
+			}
+
+			character_modifier = {
+						domicile_monthly_gold_add = 0.4
+						domicile_monthly_influence_add = 0.2
+				owned_political_scheme_success_chance_add = 4
+			}
+
+			on_complete = {
+				if = {
+					limit = {
+						scope:owner = {
+							is_alive = yes
+						}
+						years_from_game_start >= 1
+					}
+					scope:owner = {
+						random = {
+							chance = 75
+							add_character_flag = {
+								flag = domicile_new_built_silk
+								months = 1
+							}
+							trigger_event = {
+								id = ep3_governor_yearly.3001
+								days = 5
+							}
+						}
+					}
+				}
+			}
+			
+			ai_value = {
+				value = 5
+						add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_magnanery.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+
+	### Apiary/Beehives
+		beehive_02 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = private_insectarium_01
+			
+			can_construct = {
+				custom_tooltip = {
+					OR = {
+						culture ?= { has_cultural_tradition = tradition_RICE_expert_apiculture }
+						house = { has_house_modifier = apiculture_domicile_house_modifier }
+					}
+					text = has_unlocked_estate_apiary
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_2_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+			
+			parameters = {
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.05
+				attraction_opinion = 3
+			}
+
+			#on_complete = {
+			#	if = {
+			#		limit = {
+			#			scope:owner = {
+			#				is_alive = yes
+			#			}
+			#			years_from_game_start >= 1
+			#		}
+			#		scope:owner = {
+			#			random = {
+			#				chance = 75
+			#				add_character_flag = {
+			#					flag = domicile_new_built_silk
+			#					months = 1
+			#				}
+			#				trigger_event = {
+			#					id = ep3_governor_yearly.3001
+			#					days = 5
+			#				}
+			#			}
+			#		}
+			#	}
+			#}
+			
+			ai_value = {
+				value = 13
+				add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_building_apiary.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+		beehive_03 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = beehive_02
+			
+			can_construct = {
+				custom_tooltip = {
+					OR = {
+						culture ?= { has_cultural_tradition = tradition_RICE_expert_apiculture }
+						house = { has_house_modifier = apiculture_domicile_house_modifier }
+					}
+					text = has_unlocked_estate_apiary
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_02 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_3_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+			
+			parameters = {
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.05
+				negate_health_penalty_add = 0.05
+				attraction_opinion = 3
+			}
+
+			#on_complete = {
+			#	if = {
+			#		limit = {
+			#			scope:owner = {
+			#				is_alive = yes
+			#			}
+			#			years_from_game_start >= 1
+			#		}
+			#		scope:owner = {
+			#			random = {
+			#				chance = 75
+			#				add_character_flag = {
+			#					flag = domicile_new_built_silk
+			#					months = 1
+			#				}
+			#				trigger_event = {
+			#					id = ep3_governor_yearly.3001
+			#					days = 5
+			#				}
+			#			}
+			#		}
+			#	}
+			#}
+			
+			ai_value = {
+				value = 11
+				add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_building_apiary.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+		beehive_04 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = beehive_03
+			
+			can_construct = {
+				custom_tooltip = {
+					OR = {
+						culture ?= { has_cultural_tradition = tradition_RICE_expert_apiculture }
+						house = { has_house_modifier = apiculture_domicile_house_modifier }
+					}
+					text = has_unlocked_estate_apiary
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_03 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_4_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+			
+			parameters = {
+				
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.1
+				negate_health_penalty_add = 0.05
+				attraction_opinion = 3
+				epidemic_resistance = 1
+			}
+
+			#on_complete = {
+			#	if = {
+			#		limit = {
+			#			scope:owner = {
+			#				is_alive = yes
+			#			}
+			#			years_from_game_start >= 1
+			#		}
+			#		scope:owner = {
+			#			random = {
+			#				chance = 75
+			#				add_character_flag = {
+			#					flag = domicile_new_built_silk
+			#					months = 1
+			#				}
+			#				trigger_event = {
+			#					id = ep3_governor_yearly.3001
+			#					days = 5
+			#				}
+			#			}
+			#		}
+			#	}
+			#}
+			
+			ai_value = {
+				value = 9
+				add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_building_apiary.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+		beehive_05 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = beehive_04
+			
+			can_construct = {
+				custom_tooltip = {
+					OR = {
+						culture ?= { has_cultural_tradition = tradition_RICE_expert_apiculture }
+						house = { has_house_modifier = apiculture_domicile_house_modifier }
+					}
+					text = has_unlocked_estate_apiary
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_04 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_5_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+			
+			parameters = {
+				
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.1
+				negate_health_penalty_add = 0.05
+				attraction_opinion = 3
+				epidemic_resistance = 2
+			}
+
+			#on_complete = {
+			#	if = {
+			#		limit = {
+			#			scope:owner = {
+			#				is_alive = yes
+			#			}
+			#			years_from_game_start >= 1
+			#		}
+			#		scope:owner = {
+			#			random = {
+			#				chance = 75
+			#				add_character_flag = {
+			#					flag = domicile_new_built_silk
+			#					months = 1
+			#				}
+			#				trigger_event = {
+			#					id = ep3_governor_yearly.3001
+			#					days = 5
+			#				}
+			#			}
+			#		}
+			#	}
+			#}
+			
+			ai_value = {
+				value = 7
+				add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_building_apiary.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+		beehive_06 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = beehive_05
+			
+			can_construct = {
+				custom_tooltip = {
+					OR = {
+						culture ?= { has_cultural_tradition = tradition_RICE_expert_apiculture }
+						house = { has_house_modifier = apiculture_domicile_house_modifier }
+					}
+					text = has_unlocked_estate_apiary
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_05 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_6_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+			
+			parameters = {
+				
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.15
+				negate_health_penalty_add = 0.05
+				attraction_opinion = 3
+				epidemic_resistance = 2
+			}
+
+			#on_complete = {
+			#	if = {
+			#		limit = {
+			#			scope:owner = {
+			#				is_alive = yes
+			#			}
+			#			years_from_game_start >= 1
+			#		}
+			#		scope:owner = {
+			#			random = {
+			#				chance = 75
+			#				add_character_flag = {
+			#					flag = domicile_new_built_silk
+			#					months = 1
+			#				}
+			#				trigger_event = {
+			#					id = ep3_governor_yearly.3001
+			#					days = 5
+			#				}
+			#			}
+			#		}
+			#	}
+			#}
+			
+			ai_value = {
+				value = 5
+				add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_building_apiary.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+	### Venomous Creatures/"Terrarium-Terrorarium"
+		venom_02 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = private_insectarium_01
+			
+			can_construct = {
+				custom_tooltip = {
+					house = { has_house_modifier = venom_domicile_house_modifier }
+					text = has_unlocked_estate_venom
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_2_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+			
+			parameters = {
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.1
+				dread_gain_mult = 0.05
+			}
+
+			#on_complete = {
+			#	if = {
+			#		limit = {
+			#			scope:owner = {
+			#				is_alive = yes
+			#			}
+			#			years_from_game_start >= 1
+			#		}
+			#		scope:owner = {
+			#			random = {
+			#				chance = 75
+			#				add_character_flag = {
+			#					flag = domicile_new_built_silk
+			#					months = 1
+			#				}
+			#				trigger_event = {
+			#					id = ep3_governor_yearly.3001
+			#					days = 5
+			#				}
+			#			}
+			#		}
+			#	}
+			#}
+			
+			ai_value = {
+				value = 13
+				add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_building_venom.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+		venom_03 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = venom_02
+			
+			can_construct = {
+				custom_tooltip = {
+					house = { has_house_modifier = venom_domicile_house_modifier }
+					text = has_unlocked_estate_venom
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_02 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_3_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+			
+			parameters = {
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.1
+				hostile_scheme_phase_duration_add = minor_scheme_phase_duration_bonus_value
+			}
+
+			#on_complete = {
+			#	if = {
+			#		limit = {
+			#			scope:owner = {
+			#				is_alive = yes
+			#			}
+			#			years_from_game_start >= 1
+			#		}
+			#		scope:owner = {
+			#			random = {
+			#				chance = 75
+			#				add_character_flag = {
+			#					flag = domicile_new_built_silk
+			#					months = 1
+			#				}
+			#				trigger_event = {
+			#					id = ep3_governor_yearly.3001
+			#					days = 5
+			#				}
+			#			}
+			#		}
+			#	}
+			#}
+			
+			ai_value = {
+				value = 11
+				add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_building_venom.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+		venom_04 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = venom_03
+			
+			can_construct = {
+				custom_tooltip = {
+					house = { has_house_modifier = venom_domicile_house_modifier }
+					text = has_unlocked_estate_venom
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_03 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_4_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+			
+			parameters = {
+
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.1
+				dread_gain_mult = 0.05
+				owned_hostile_scheme_success_chance_add = 5
+			}
+
+			#on_complete = {
+			#	if = {
+			#		limit = {
+			#			scope:owner = {
+			#				is_alive = yes
+			#			}
+			#			years_from_game_start >= 1
+			#		}
+			#		scope:owner = {
+			#			random = {
+			#				chance = 75
+			#				add_character_flag = {
+			#					flag = domicile_new_built_silk
+			#					months = 1
+			#				}
+			#				trigger_event = {
+			#					id = ep3_governor_yearly.3001
+			#					days = 5
+			#				}
+			#			}
+			#		}
+			#	}
+			#}
+			
+			ai_value = {
+				value = 9
+				add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_building_venom.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+		venom_05 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = venom_04
+			
+			can_construct = {
+				custom_tooltip = {
+					house = { has_house_modifier = venom_domicile_house_modifier }
+					text = has_unlocked_estate_venom
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_04 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_5_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+			
+			parameters = {
+
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.1
+				dread_gain_mult = 0.05
+				owned_hostile_scheme_success_chance_add = 5
+				hostile_scheme_phase_duration_add = minor_scheme_phase_duration_bonus_value
+			}
+
+			#on_complete = {
+			#	if = {
+			#		limit = {
+			#			scope:owner = {
+			#				is_alive = yes
+			#			}
+			#			years_from_game_start >= 1
+			#		}
+			#		scope:owner = {
+			#			random = {
+			#				chance = 75
+			#				add_character_flag = {
+			#					flag = domicile_new_built_silk
+			#					months = 1
+			#				}
+			#				trigger_event = {
+			#					id = ep3_governor_yearly.3001
+			#					days = 5
+			#				}
+			#			}
+			#		}
+			#	}
+			#}
+			
+			ai_value = {
+				value = 7
+				add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_building_venom.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+		venom_06 = {
+			construction_time = 730
+			allowed_domicile_types = { estate }
+			previous_building = venom_05
+			
+			can_construct = {
+				custom_tooltip = {
+					house = { has_house_modifier = venom_domicile_house_modifier }
+					text = has_unlocked_estate_venom
+				}
+				custom_tooltip = {
+					domicile.domicile_location ?= { building_insectarium_estate_requirement_terrain = yes }
+					text = insectarium_too_cold
+				}
+				domicile ?= { has_domicile_building_or_higher = estate_main_05 }
+			}
+
+			cost = {
+				gold = {
+					value = estate_external_building_normal_cost_tier_6_value
+					#if = {
+					#	limit = { has_character_modifier = raid_insight_silk }
+					#	multiply = 0.75
+					#	desc = raid_insight_silk
+					#}
+				}
+			}
+			
+			parameters = {
+				
+			}
+
+			character_modifier = {
+				domicile_monthly_gold_add = 0.1
+				domicile_monthly_influence_add = 0.1
+				dread_gain_mult = 0.05
+				owned_hostile_scheme_success_chance_add = 5
+			}
+
+			ai_value = {
+				value = 5
+				add = estate_building_ai_modifier_value
+			}
+			
+			asset = {
+				icon = "gfx/interface/icons/domicile_building/domicile_building_venom.dds"
+				texture = "gfx/interface/window_domiciles/estate_building_magnanery.dds"
+				intersectionmask_texture = "gfx/interface/window_domiciles/estate_building_magnanery_mask.png"
+			}
+		}
+	

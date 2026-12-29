@@ -1,0 +1,124 @@
+﻿culture_has_any_australian_heritage_pillar_trigger = {
+    OR = {
+        culture_has_aboriginal_heritage_pillar_trigger = yes
+        culture_has_european_australian_heritage_pillar_trigger = yes
+    }
+}
+
+culture_has_aboriginal_heritage_pillar_trigger = {
+    culture = {
+        OR = {
+            has_cultural_pillar = heritage_arnhem
+            has_cultural_pillar = heritage_gulf
+            has_cultural_pillar = heritage_fitzmaurice
+            has_cultural_pillar = heritage_marrngu
+            has_cultural_pillar = heritage_murri
+            has_cultural_pillar = heritage_nunga
+            has_cultural_pillar = heritage_pama
+            has_cultural_pillar = heritage_tiwi
+            has_cultural_pillar = heritage_koori
+            has_cultural_pillar = heritage_kimberley
+            has_cultural_pillar = heritage_western_desert
+            has_cultural_pillar = heritage_worrora
+            has_cultural_pillar = heritage_yolngu
+        }
+    }
+}
+
+culture_has_european_australian_heritage_pillar_trigger = {
+    culture = {
+        OR = {
+            has_cultural_pillar = heritage_coraline
+            has_cultural_pillar = heritage_grampian
+            has_cultural_pillar = heritage_jarrah
+            has_cultural_pillar = heritage_metropol
+            has_cultural_pillar = heritage_moreton
+            has_cultural_pillar = heritage_north_coast
+            has_cultural_pillar = heritage_ranger
+            has_cultural_pillar = heritage_red_centre
+            has_cultural_pillar = heritage_riverine
+            has_cultural_pillar = heritage_sandgroper            
+            has_cultural_pillar = heritage_southron
+            has_cultural_pillar = heritage_squatter
+            has_cultural_pillar = heritage_tasmanian
+            has_cultural_pillar = heritage_top_end
+            has_cultural_pillar = heritage_uplander
+            has_cultural_pillar = heritage_waler
+        }
+    }
+}
+
+culture_has_seaus_european_heritage_pillar_trigger = {
+    culture = {
+        OR = {
+            has_cultural_pillar = heritage_tasmanian
+            has_cultural_pillar = heritage_grampian
+            has_cultural_pillar = heritage_metropol
+            has_cultural_pillar = heritage_ranger
+            has_cultural_pillar = heritage_waler
+            has_cultural_pillar = heritage_north_coast
+            has_cultural_pillar = heritage_southron
+            has_cultural_pillar = heritage_moreton
+        }
+    }
+}
+
+
+
+culture_is_vaguely_nsw_trigger = {
+    culture = {
+        OR = {
+            has_cultural_pillar = heritage_waler
+            has_cultural_pillar = heritage_north_coast
+            has_cultural_pillar = heritage_riverine
+            has_cultural_pillar = heritage_squatter
+        }
+    }   
+}
+culture_is_vaguely_vic_trigger = {
+    culture = {
+        OR = {
+            has_cultural_pillar = heritage_metropol
+            has_cultural_pillar = heritage_grampian
+            has_cultural_pillar = heritage_ranger
+        }
+        NOT = { this = culture:canberran }
+    }   
+}
+culture_is_vaguely_qld_trigger = {
+    culture = {
+        OR = {
+            has_cultural_pillar = heritage_moreton
+            has_cultural_pillar = heritage_uplander
+            has_cultural_pillar = heritage_coraline
+        }
+    }   
+}
+culture_is_vaguely_sa_trigger = {
+    culture = {
+        OR = {
+            has_cultural_pillar = heritage_southron
+            has_cultural_pillar = heritage_red_centre            
+        }
+    }   
+}
+culture_is_vaguely_wa_trigger = {
+    culture = {
+        OR = {
+            has_cultural_pillar = heritage_jarrah
+            has_cultural_pillar = heritage_sandgroper            
+        }
+    }   
+}
+culture_is_vaguely_nt_trigger = {
+    culture = {
+        has_cultural_pillar = heritage_top_end
+    }   
+}
+culture_is_vaguely_tas_trigger = {
+    culture = {
+        has_cultural_pillar = heritage_tasmanian
+    }   
+}
+
+

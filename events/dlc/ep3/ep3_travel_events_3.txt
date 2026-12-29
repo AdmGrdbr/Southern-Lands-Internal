@@ -187,7 +187,7 @@ ep3_travel_events.3000 = {
 			years = 5
 		}
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			content = minor_stress_impact_gain
 			zealous = miniscule_stress_impact_loss
 			paranoid = minor_stress_impact_gain
@@ -229,7 +229,7 @@ ep3_travel_events.3000 = {
 			modifier = holy_water_mortal_stomach_modifier
 			years = 5
 		}		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			honest = minor_stress_impact_gain
 			paranoid = minor_stress_impact_gain
 			craven = miniscule_stress_impact_gain
@@ -266,7 +266,7 @@ ep3_travel_events.3000 = {
 			text = ep3_travel_events.3000.c
 		}
 		flavor = ep3_travel_events.3000.c_flavor
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = medium_stress_impact_gain
 			brave = miniscule_stress_impact_gain
 			stubborn = minor_stress_impact_gain
@@ -471,7 +471,7 @@ ep3_travel_events.3000 = {
 # 				modifier = impressed_opinion
 # 			}
 # 		}
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			trusting = minor_stress_impact_loss
 # 			zealous = minor_stress_impact_loss
 # 		}
@@ -490,7 +490,7 @@ ep3_travel_events.3000 = {
 # 			years = 1
 # 		}
 		
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			paranoid = miniscule_stress_impact_gain
 # 			craven = miniscule_stress_impact_gain
 # 		}
@@ -515,7 +515,7 @@ ep3_travel_events.3002 = {
 			triggered_desc = {
 				trigger = {
 					scope:local_lord = {
-						government_has_mechanic = administrative
+						government_allows = administrative
 					}
 				}
 				desc = ep3_travel_events.3002.admin
@@ -542,7 +542,7 @@ ep3_travel_events.3002 = {
 		is_available_travelling = yes
         is_playable_character = yes
 		is_location_valid_for_travel_event_on_land = yes
-		government_has_mechanic = administrative
+		government_allows = administrative
 		OR = {
 			NOT = { exists = top_liege }
 			top_liege.culture = {
@@ -696,11 +696,29 @@ ep3_travel_events.3002 = {
 					min = -49
 				}
 				modifier = {
-					highest_held_title_tier > scope:local_lord.highest_held_title_tier
+					OR = {
+						AND = {
+							highest_held_title_tier >= tier_empire
+							scope:local_lord = { highest_held_title_tier < tier_empire }
+						}
+						AND = {
+							highest_held_title_tier >= tier_kingdom
+							scope:local_lord = { highest_held_title_tier < tier_kingdom }
+						}
+					}
 					add = 25
 				}
 				modifier = {
-					highest_held_title_tier >= scope:local_lord.highest_held_title_tier
+					OR = {
+						AND = {
+							highest_held_title_tier >= tier_empire
+							scope:local_lord = { highest_held_title_tier = tier_empire }
+						}
+						AND = {
+							highest_held_title_tier >= tier_kingdom
+							scope:local_lord = { highest_held_title_tier = tier_kingdom }
+						}
+					}
 					add = 10
 				}
 				
@@ -803,7 +821,7 @@ ep3_travel_events.3002 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			humble = minor_stress_impact_gain
 			shy = miniscule_stress_impact_gain
 			craven = miniscule_stress_impact_gain
@@ -860,18 +878,18 @@ ep3_travel_events.3002 = {
 				scope:local_lord_capital.faith = {
 					this != root.faith
 				}
-				rite = {
-					NOT = { rite_has_doctrine = doctrine_pluralism_pluralistic }
+				faith = {
+					NOT = { has_doctrine = doctrine_pluralism_pluralistic }
 				}
 			}
 			faith = {
 				change_fervor = {
-					value = notable_fervor_loss
+					value = -5
 					desc = fervor_loss_emperor_pluralistic_act
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = miniscule_stress_impact_loss
 			cynical = miniscule_stress_impact_gain
 			gregarious = minor_stress_impact_gain
@@ -953,7 +971,7 @@ ep3_travel_events.3002 = {
 			}
 		}
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			arrogant = minor_stress_impact_gain
 			callous = miniscule_stress_impact_gain
 			sadistic = miniscule_stress_impact_gain
@@ -1101,7 +1119,6 @@ ep3_travel_events.3010 = {
  			location = root.location
  			culture = root.location.county.culture
  			faith = root.location.county.faith
- 			rite = root.location.county.rite
  			dynasty = none
  			save_scope_as = anatolian_guide
  		}
@@ -1130,7 +1147,7 @@ ep3_travel_events.3010 = {
 			change_development_progress = minimal_development_progress_loss
 			change_county_control = miniscule_county_control_loss
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			honest = minor_stress_impact_gain
 			just = medium_stress_impact_gain
 			compassionate = medium_stress_impact_gain
@@ -1216,7 +1233,7 @@ ep3_travel_events.3010 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			shy = medium_stress_impact_gain
 			arrogant = minor_stress_impact_gain
 			content = miniscule_stress_impact_gain
@@ -1268,7 +1285,7 @@ ep3_travel_events.3010 = {
 	# 				barony = title:b_kaisereia
 	# 			}
 	# 		}
-	# 		stress_and_fulfillment_impact = {
+	# 		stress_impact = {
 	# 			base = minor_stress_impact_loss
 	# 			impatient = minor_stress_impact_gain
 	# 			stubborn = miniscule_stress_impact_gain
@@ -1277,7 +1294,7 @@ ep3_travel_events.3010 = {
 	# 		}
 	# 	}
 	# 	else = {
-	# 		stress_and_fulfillment_impact = {
+	# 		stress_impact = {
 	# 			base = miniscule_stress_impact_loss
 	# 			impatient = minor_stress_impact_gain
 	# 			stubborn = miniscule_stress_impact_gain

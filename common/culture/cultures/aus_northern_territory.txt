@@ -1,0 +1,124 @@
+﻿artesian = {
+    color = { 206 79 0 }
+    parents = { australian } 
+        
+    ethos = ethos_spiritual
+    heritage = heritage_red_centre
+    language = language_yarn
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_herd
+    name_list = name_list_australian
+        
+    traditions = {
+		tradition_pastoralists
+		tradition_dryland_dwellers
+		tradition_desert_nomads
+		tradition_caravaneers
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		70 = caucasian
+		30 = african
+	}
+}
+
+centralian = {
+    color = {  255 0 0 }
+    parents = { topender croweater }
+	created = 1872.1.1
+
+        
+    ethos = ethos_stoic
+    heritage = heritage_red_centre
+    language = language_stuart
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_herd
+    #name_list = name_list_centralian
+	name_list = name_list_australian
+	   
+    traditions = {
+		tradition_pastoralists
+		tradition_dryland_dwellers
+		tradition_desert_nomads
+		tradition_caravaneers
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx
+	}
+	building_gfx = {
+		steppe_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		70 = caucasian
+		30 = african
+	}
+}
+
+topender = {
+    color = {  199 98 18 }
+	parents = { australian }
+    created = 1869.2.5
+	history_loc_override = exactdate_history_loc
+        
+    ethos = ethos_stoic
+    heritage = heritage_top_end
+    language = language_stuart
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_topender
+    name_list = name_list_australian
+	    
+    traditions = {
+		tradition_pastoralists
+		tradition_ancient_miners
+		tradition_forest_folk
+		tradition_republican_legacy
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		70 = caucasian
+		10 = african
+		20 = mediterranean
+	}
+}
+

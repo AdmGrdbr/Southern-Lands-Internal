@@ -1,0 +1,21 @@
+﻿##################################################
+# Polynesian Adventure Triggers
+
+va_eligible_for_maori_troops_trigger = {
+	# We only give these to Maori. I realise we check this elsewhere, but it makes it a bit easier to hijack the CB for other cultures via modding without weirdness.
+	culture = {
+		OR = {
+			has_cultural_pillar = heritage_maori
+			}
+		}
+	}
+	# Who hold at least one county in the initial de jure of the mainland Norse kingdoms.
+	any_sub_realm_county = {
+		OR = {
+			title_province = { geographical_region = world_zealandia }
+			}
+		}
+		culture = scope:attacker.culture
+		faith = scope:attacker.faith
+	}
+}

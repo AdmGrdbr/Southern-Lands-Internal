@@ -78,23 +78,14 @@ castle_01 = {
 		}
 
 		### EP3 Byzantine ###
-		# asset = {
-		# 	type = pdxmesh
-		# 	name = "ep3_byzantine_castle_01_a_mesh"
-		# 	requires_dlc_flag = roads_to_power
-		# 	illustration = @holding_illustration_constantinople
-		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 0 } }
-		# 	graphical_cultures = { byzantine_building_gfx caucasian_building_gfx steppe_building_gfx }
-		# 	provinces = { 496 }
-		# 	graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
-		# }
 		asset = {
 			type = pdxmesh
 			name = "ep3_byzantine_castle_01_a_mesh"
 			requires_dlc_flag = roads_to_power
-			illustration = @holding_illustration_byzantine
+			illustration = @holding_illustration_constantinople
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = { byzantine_building_gfx caucasian_building_gfx }
+			provinces = { 496 }
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
 		# SOUTHEAST ASIA #
@@ -477,11 +468,6 @@ castle_01 = {
 		defender_holding_advantage = 2
 	}
 
-	province_rite_modifier = {
-		parameter = tenet_tax_increase_per_piety_level
-		tax_per_piety_level = 0.1
-	}
-
 	# AUS added
 	province_terrain_modifier = {
 		parameter = fluvial_rule_holdings
@@ -642,26 +628,17 @@ castle_02 = {
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #4
 		}
 
-		### EP3 Byzantine ###
+		# ### EP3 Byzantine ###
 		# asset = {
 		# 	type = pdxmesh
 		# 	name = "ep3_byzantine_castle_02_a_mesh"
 		# 	requires_dlc_flag = roads_to_power
 		# 	illustration = @holding_illustration_constantinople
 		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 1 } }
-		# 	graphical_cultures = { byzantine_building_gfx caucasian_building_gfx steppe_building_gfx }
+		# 	graphical_cultures = { byzantine_building_gfx caucasian_building_gfx }
 		# 	provinces = { 496 }
 		# 	graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		# }
-		asset = {
-			type = pdxmesh
-			name = "ep3_byzantine_castle_02_a_mesh"
-			requires_dlc_flag = roads_to_power
-			illustration = @holding_illustration_byzantine
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 1 } }
-			graphical_cultures = { byzantine_building_gfx caucasian_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
-		}
 		# SOUTHEAST ASIA #
 		asset = {
 			type = pdxmesh
@@ -1011,10 +988,12 @@ castle_02 = {
 		is_coastal = yes
 		defender_holding_advantage = 3
 	}
-
-	province_rite_modifier = {
-		parameter = tenet_tax_increase_per_piety_level
-		tax_per_piety_level = 0.1
+	
+	# AUS added
+	province_terrain_modifier = {
+		parameter = fluvial_rule_holdings
+		is_riverside_province = yes
+		tax_mult = fluvial_rule_holdings_value
 	}
 
 	flag = castle
@@ -1148,19 +1127,10 @@ castle_03 = {
 		# 	requires_dlc_flag = roads_to_power
 		# 	illustration = @holding_illustration_constantinople
 		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 2 } }
-		# 	graphical_cultures = { byzantine_building_gfx caucasian_building_gfx steppe_building_gfx }
+		# 	graphical_cultures = { byzantine_building_gfx caucasian_building_gfx }
 		# 	provinces = { 496 }
 		# 	graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		# }
-		asset = {
-			type = pdxmesh
-			name = "ep3_byzantine_castle_03_a_mesh"
-			requires_dlc_flag = roads_to_power
-			illustration = @holding_illustration_byzantine
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = { byzantine_building_gfx caucasian_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
-		}
 		# SOUTHEAST ASIA #
 		asset = {
 			type = pdxmesh
@@ -1265,7 +1235,7 @@ castle_03 = {
 			name = "building_western_castle_03_mena_mesh"
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -1277,7 +1247,7 @@ castle_03 = {
 			name = "building_western_castle_03_mediterranean_mesh"
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -1289,7 +1259,7 @@ castle_03 = {
 			name = "building_western_castle_03_indian_mesh"
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -1354,7 +1324,7 @@ castle_03 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mena_castle" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
 			}
@@ -1366,10 +1336,10 @@ castle_03 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mena_castle" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -1378,10 +1348,10 @@ castle_03 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mena_castle" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mediterranean }
 		}
 		asset = {
@@ -1390,10 +1360,10 @@ castle_03 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mena_castle" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_india }
 		}
 
@@ -1404,7 +1374,7 @@ castle_03 = {
 			illustration = @holding_illustration_mediterranean
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mediterranean_building_gfx
+mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
 			}
@@ -1416,10 +1386,10 @@ castle_03 = {
 			illustration = @holding_illustration_mediterranean
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mediterranean_building_gfx
+mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -1428,10 +1398,10 @@ castle_03 = {
 			illustration = @holding_illustration_mediterranean
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mediterranean_building_gfx
+mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_mediterranean }
 		}
 		asset = {
@@ -1440,10 +1410,10 @@ castle_03 = {
 			illustration = @holding_illustration_mediterranean
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mediterranean_building_gfx
+mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_india }
 		}
 # ## Trosky ##
@@ -1515,11 +1485,6 @@ castle_03 = {
 		is_coastal = yes
 		defender_holding_advantage = 4
 	}
-
-	province_rite_modifier = {
-		parameter = tenet_tax_increase_per_piety_level
-		tax_per_piety_level = 0.1
-	}
 	
 	# AUS added
 	province_terrain_modifier = {
@@ -1583,7 +1548,7 @@ castle_03 = {
 castle_04 = {
 	construction_time = slow_construction_time
 
-	assets = {
+		assets = {
 		### FP1 Norse ###
 		asset = {
 			type = pdxmesh
@@ -1644,26 +1609,17 @@ castle_04 = {
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #4
 		}
 
-		### EP3 Byzantine ###
+		# ### EP3 Byzantine ###
 		# asset = {
 		# 	type = pdxmesh
 		# 	name = "ep3_byzantine_castle_04_a_mesh"
 		# 	requires_dlc_flag = roads_to_power
 		# 	illustration = @holding_illustration_constantinople
 		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 3 } }
-		# 	graphical_cultures = { byzantine_building_gfx caucasian_building_gfx steppe_building_gfx }
+		# 	graphical_cultures = { byzantine_building_gfx caucasian_building_gfx }
 		# 	provinces = { 496 }
 		# 	graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		# }
-		asset = {
-			type = pdxmesh
-			name = "ep3_byzantine_castle_04_a_mesh"
-			requires_dlc_flag = roads_to_power
-			illustration = @holding_illustration_byzantine
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 3 } }
-			graphical_cultures = { byzantine_building_gfx caucasian_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
-		}
 		# SOUTHEAST ASIA #
 		asset = {
 			type = pdxmesh
@@ -1756,7 +1712,7 @@ castle_04 = {
 			name = "building_western_castle_04_mesh"
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 3 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -1768,7 +1724,7 @@ castle_04 = {
 			name = "building_western_castle_04_mena_mesh"
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 3 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -1780,7 +1736,7 @@ castle_04 = {
 			name = "building_western_castle_04_mediterranean_mesh"
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 3 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -1792,7 +1748,7 @@ castle_04 = {
 			name = "building_western_castle_04_indian_mesh"
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/western_castle" soundparameter = { "Tier" = 3 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -1857,7 +1813,7 @@ castle_04 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mena_castle" soundparameter = { "Tier" = 3 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
 			}
@@ -1869,10 +1825,10 @@ castle_04 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mena_castle" soundparameter = { "Tier" = 3 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -1881,10 +1837,10 @@ castle_04 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mena_castle" soundparameter = { "Tier" = 3 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mediterranean }
 		}
 		asset = {
@@ -1893,10 +1849,10 @@ castle_04 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mena_castle" soundparameter = { "Tier" = 3 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_india }
 		}
 
@@ -1907,7 +1863,7 @@ castle_04 = {
 			illustration = @holding_illustration_mediterranean
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 3 } }
 			graphical_cultures = {
-				mediterranean_building_gfx
+mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
 			}
@@ -1919,10 +1875,10 @@ castle_04 = {
 			illustration = @holding_illustration_mediterranean
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 3 } }
 			graphical_cultures = {
-				mediterranean_building_gfx
+mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -1931,10 +1887,10 @@ castle_04 = {
 			illustration = @holding_illustration_mediterranean
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 3 } }
 			graphical_cultures = {
-				mediterranean_building_gfx
+mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_mediterranean }
 		}
 		asset = {
@@ -1943,10 +1899,10 @@ castle_04 = {
 			illustration = @holding_illustration_mediterranean
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle" soundparameter = { "Tier" = 3 } }
 			graphical_cultures = {
-				mediterranean_building_gfx
+mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_india }
 		}
 # ## Trosky ##
@@ -2017,12 +1973,6 @@ castle_04 = {
 		is_coastal = yes
 		defender_holding_advantage = 5
 	}
-
-	province_rite_modifier = {
-		parameter = tenet_tax_increase_per_piety_level
-		tax_per_piety_level = 0.1
-	}
-	
 	
 	# AUS added
 	province_terrain_modifier = {

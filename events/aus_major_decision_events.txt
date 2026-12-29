@@ -1,0 +1,46 @@
+﻿namespace = aus_major_descision
+
+aus_major_descision.0001 = {
+    type = character_event
+	title = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					is_female = yes
+				}
+				desc = aus_major_descision.0001.t
+			}
+			desc = aus_major_descision.0001.t_king
+		}
+	}
+	desc = {
+		desc = aus_major_descision.0001.intro
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					is_female = yes
+				}
+				desc = aus_major_descision.0001.female.desc
+			}
+			desc = aus_major_descision.0001.male.desc
+		}
+	}
+	theme = realm
+	left_portrait = {
+		character = scope:scoped_queen
+		animation = personality_honorable
+	}
+	immediate = {
+		play_music_cue = "mx_cue_epic_sacral_moment"
+		save_scope_as = scoped_queen
+		#queen_of_queens_effects = yes
+	}
+	option = {
+		name = aus_major_descision.0001.a
+		add_pressed_claim = title:e_queensland
+		add_pressed_claim = title:e_capricornia
+		add_pressed_claim = title:e_darling_downs
+		add_pressed_claim = title:e_carpentaria
+		add_trait = queen_of_queens
+	}
+}

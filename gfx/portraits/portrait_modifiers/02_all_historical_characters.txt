@@ -1,0 +1,32 @@
+﻿historical_characters_accessories = {
+    
+	usage = game
+	selection_behavior = max
+	priority = 2
+	
+	sigmund_rumble = {
+		dna_modifiers = {
+			accessory = {
+				mode = add
+				gene = hairstyles
+				template = all_hairstyles
+				accessory = male_hair_western_06
+			}
+			accessory = {
+				mode = add
+				gene = beards
+				template = mena_beards_curly
+				accessory = male_beard_western_03
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 200
+				exists = this
+				exists = character:canterbury_00
+				this = character:canterbury_00
+			}
+		}
+	}
+}

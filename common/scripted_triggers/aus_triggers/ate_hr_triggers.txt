@@ -1,0 +1,254 @@
+﻿### Checking if someone is merchant:
+
+is_merchant = {
+    OR = {
+        has_trait = merchant
+        AND = {
+            government_has_flag = government_is_high_republic
+            is_house_head = yes
+	        has_domicile = yes
+        }
+    }
+   
+}
+
+
+valid_hr_foreign_contract_start_trigger = {
+	scope:employer = {
+		is_ai = yes
+		is_landed = yes
+		NOR = {
+			location = root.location
+			government_has_flag = government_is_theocracy
+			government_has_flag = government_is_high_republic
+		}
+		highest_held_title_tier >= tier_county
+	}
+	trigger_if = {
+		limit = {
+			any_character_task_contract = {
+				count >= 1
+				task_contract_employer = scope:employer
+			}
+		}
+		always = no
+	}
+}
+
+valid_hr_contract_basic_trigger = {
+	$EMPLOYER$ = {
+		NOR = { 
+			government_has_flag = government_is_high_republic
+			government_has_flag = government_is_theocracy
+		}
+		# Players shouldn't get tangled up in contracts, ever.
+		is_ai = yes
+		# Plus some standard stuff.
+		is_alive = yes
+		is_adult = yes
+		is_landed = yes
+		is_incapable = no
+	}
+	$MERCHANT$ = {
+		government_has_flag = government_is_high_republic
+        any_held_title = {
+            is_noble_family_title = yes
+        }
+		is_alive = yes
+		is_adult = yes
+	}
+	# Don't offer to work with those who've wronged us.
+	## No one we're at war with.
+	$EMPLOYER$ = {
+		NOT = { is_at_war_with = $MERCHANT$ }
+	}
+	## Rivals are cheap to avoid.
+	$EMPLOYER$ = {
+		NOT = { has_relation_rival = $MERCHANT$ }
+	}
+	$MERCHANT$ = { government_has_flag = government_is_high_republic }
+	# If we're looking at the player, make sure there's no uhh... weird legacies between us.
+	$MERCHANT$ = {
+		trigger_if = {
+			limit = { is_ai = no }
+			NOR = {
+				has_any_major_negative_opinion_against_character_trigger = { CHARACTER = $EMPLOYER$ }
+				$EMPLOYER$ = {
+					has_any_major_negative_opinion_against_character_trigger = { CHARACTER = $MERCHANT$ }
+				}
+			}
+		}
+	}
+}
+
+#Scope: Province
+#Can the $CHARACTER$ upgrade the building?
+can_upgrade_tradepost = {
+	has_building_or_higher = common_tradeport_01
+	switch = {
+		trigger = has_building
+		common_tradeport_01 = {
+			trigger_if = {
+				limit = {
+					$CHARACTER$.culture = {
+						NOT = { has_cultural_parameter = trade_ports_enabled_for_tribals }
+					}
+				}
+				building_requirement_castle_city_church = { LEVEL = 01 }
+			}
+			trigger_else = {
+				OR = {
+					has_building_or_higher = tribe_01
+					building_requirement_castle_city_church = { LEVEL = 01 }
+				}
+			}
+			trigger_if = {
+				limit = {
+					NOT = { $CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports	} }
+				}
+				$CHARACTER$.culture = { has_innovation = innovation_crop_rotation }
+			}
+			trigger_else = { $CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports } }
+		}
+		common_tradeport_02 = {
+			NOT = { has_holding_type = tribal_holding }
+			trigger_if = {
+				limit = {
+					NOT = { $CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports	} }
+				}
+				$CHARACTER$.culture = { has_innovation = innovation_manorialism }
+				building_requirement_castle_city_church = { LEVEL = 02 }
+			}
+			trigger_else = {
+				$CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports }
+				$CHARACTER$.culture = { has_innovation = innovation_crop_rotation }
+				building_requirement_castle_city_church = { LEVEL = 01 }
+			}
+		}
+		common_tradeport_03 = {
+			NOT = { has_holding_type = tribal_holding }
+			trigger_if = {
+				limit = {
+					NOT = { $CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports	} }
+				}
+				$CHARACTER$.culture = { has_innovation = innovation_manorialism }
+				building_requirement_castle_city_church = { LEVEL = 02 }
+			}
+			trigger_else = {
+				$CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports }
+				$CHARACTER$.culture = { has_innovation = innovation_crop_rotation }
+				building_requirement_castle_city_church = { LEVEL = 01 }
+			}
+		}
+		common_tradeport_04 = {
+			NOT = { has_holding_type = tribal_holding }
+			trigger_if = {
+				limit = {
+					NOT = { $CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports	} }
+				}
+				$CHARACTER$.culture = { has_innovation = innovation_guilds }
+				building_requirement_castle_city_church = { LEVEL = 03 }
+			}
+			trigger_else = {
+				$CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports }
+				$CHARACTER$.culture = { has_innovation = innovation_manorialism }
+				building_requirement_castle_city_church = { LEVEL = 02 }
+			}
+		}
+		common_tradeport_05 = {
+			NOT = { has_holding_type = tribal_holding }
+			trigger_if = {
+				limit = {
+					NOT = { $CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports	} }
+				}
+				$CHARACTER$.culture = { has_innovation = innovation_guilds }
+				building_requirement_castle_city_church = { LEVEL = 03 }
+			}
+			trigger_else = {
+				$CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports }
+				$CHARACTER$.culture = { has_innovation = innovation_manorialism }
+				building_requirement_castle_city_church = { LEVEL = 02 }
+			}
+		}
+		common_tradeport_06 = {
+			NOT = { has_holding_type = tribal_holding }
+			trigger_if = {
+				limit = {
+					NOT = { $CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports	} }
+				}
+				$CHARACTER$.culture = { has_innovation = innovation_cranes }
+				building_requirement_castle_city_church = { LEVEL = 04 }
+			}
+			trigger_else = {
+				$CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports }
+				$CHARACTER$.culture = { has_innovation = innovation_guilds }
+				building_requirement_castle_city_church = { LEVEL = 03 }
+			}
+		}
+		common_tradeport_07 = {
+			NOT = { has_holding_type = tribal_holding }
+			trigger_if = {
+				limit = {
+					NOT = { $CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports	} }
+				}
+				$CHARACTER$.culture = { has_innovation = innovation_cranes }
+				building_requirement_castle_city_church = { LEVEL = 04 }
+			}
+			trigger_else = {
+				$CHARACTER$.culture = { has_cultural_parameter = next_level_trade_ports }
+				$CHARACTER$.culture = { has_innovation = innovation_guilds }
+				building_requirement_castle_city_church = { LEVEL = 03 }
+			}
+		}
+		common_tradeport_08 = {
+			always = no
+		}
+	}
+	
+}
+
+
+
+historical_succession_access_plutocracy_succession_law_trigger = {
+	OR = {
+		always = no
+	}
+}
+
+
+historical_succession_access_populism_succession_law_trigger = {
+	OR = {
+		always = no
+	}
+}
+
+historical_succession_access_stratocracy_succession_law_trigger = {
+	OR = {
+		always = no
+	}
+}
+historical_succession_access_theodemocracy_succession_law_trigger = {
+	OR = {
+		always = no
+	}
+}
+historical_succession_access_technocracy_succession_law_trigger = {
+	OR = {
+		always = no
+	}
+}
+historical_succession_access_kleptocracy_succession_law_trigger = {
+	OR = {
+		always = no
+	}
+}
+historical_succession_access_oligarchy_succession_law_trigger = {
+	OR = {
+		always = no
+	}
+}
+historical_succession_access_paternalism_succession_law_trigger = {
+	OR = {
+		always = no
+	}
+}

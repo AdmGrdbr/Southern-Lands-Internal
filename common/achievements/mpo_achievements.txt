@@ -1,0 +1,108 @@
+﻿# #01. The Stallion that Mounts the World
+# mpo_the_stallion_that_mounts_the_world_achievement = {
+# 	possible = {
+# 		exists = global_var:started_the_stallion_that_mounts_the_world_achievement
+# 	}
+# 	happened = {
+# 		custom_description = {
+# 			text = mpo_the_stallion_that_mounts_the_world_achievement_trigger
+# 			NOT = {
+# 				any_independent_ruler = {
+# 					this != root
+# 					is_landed = yes
+# 					is_tributary = no
+# 				}
+# 			}
+# 		}
+# 	}
+# }
+
+#02. Nobody's Business
+mpo_nobodys_business_achievement = {
+	possible = {
+		always = no 
+	}
+	happened = {
+		
+	}
+}
+
+#03. Tribute Band
+mpo_tribute_band_achievement = {
+	possible = {
+		always = no 
+	}
+	happened = {
+		
+	}
+}
+
+#04. This Chinggis Everything
+mpo_this_chinggis_everything_achievement = {
+	possible = {
+		always = no 
+	}
+	happened = {
+		
+	}
+}
+
+#05. Steppe by Steppe
+mpo_steppe_by_steppe_achievement = {
+	possible = {
+		always = no 
+	}
+	happened = {
+		
+	}
+}
+
+#06. In Xanadu
+mpo_in_xanadu_achievement = {
+	possible = {
+		always = no 
+	}
+	happened = {
+		
+	}
+}
+
+#07. Settling In
+mpo_settling_in_achievement = {
+	possible = {
+		always = no 
+	}
+	happened = {
+		
+	}
+}
+
+#08. Blood of my Blood
+mpo_blood_of_my_blood_achievement = {
+	possible = {
+		always = no 
+	}
+	happened = {
+		
+	}
+}
+
+#9. Con-fed-up
+mpo_confedup_achievement = {
+	possible = {
+		always = no 
+	}
+	happened = {
+		
+	}
+}
+
+#10. Shut Up, Nerge
+mpo_shut_up_nerge_achievement = {
+	possible = {
+		always = no 
+	}
+	happened = {
+		
+	}
+}

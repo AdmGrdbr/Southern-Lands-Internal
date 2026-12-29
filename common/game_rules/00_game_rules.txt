@@ -72,13 +72,17 @@ end_date = {
 }
 
 # historical_characters = {
+	
 # 	categories = {
 # 		historicity
 # 	}
+	
 # 	default = default_historical_characters
 	
 # 	default_historical_characters = {
+	
 # 	}
+	
 # 	all_historical_characters = {
 	
 # 	}
@@ -497,23 +501,39 @@ historical_legends = {
 }
 
 # name_of_byzantium = {
+	
 # 	categories = {
 # 		historicity
 # 	}
+	
 # 	default = default_name_of_byzantium
+
 # 	default_name_of_byzantium = {
+	
 # 	}
+	
 # 	eastern_rome_name_of_byzantium = {
+		
 # 	}
+
 # 	roman_empire_name_of_byzantium = {
+
 # 	}
+
 # 	romania_name_of_byzantium = {
+
 # 	}
+
 # 	empire_of_the_greeks_name_of_byzantium = {
+
 # 	}
+
 # 	rhomaion_name_of_byzantium = {
+
 # 	}
+
 # 	unholy_roman_empire_name_of_byzantium = {
+
 # 	}
 # }
 
@@ -670,97 +690,6 @@ hybrid_and_divergence_cooldowns = {
 	}
 }
 
-branched_rite_frequency = {
-	
-	categories = {
-		ai faith
-	}
-	
-	default = default_branched_rite_frequency
-
-	default_branched_rite_frequency = {
-
-	}
-
-	less_branched_rite_frequency = {
-
-	}
-
-	much_less_branched_rite_frequency = {
-
-	}
-
-	none_branched_rite_frequency = {
-
-	}
-
-	much_more_branched_rite_frequency = {
-
-	}
-
-	more_branched_rite_frequency = {
-
-	}
-}
-
-branched_rite_amount = {
-	
-	categories = {
-		tweaks faith
-	}
-	
-	default = default_branched_rite_amount
-
-	default_branched_rite_amount = {
-
-	}
-
-	fewer_branched_rite_amount = {
-
-	}
-
-	much_fewer_branched_rite_amount = {
-
-	}
-
-	much_more_branched_rite_amount = {
-
-	}
-
-	more_branched_rite_amount = {
-
-	}
-}
-
-heresy_outbreak_frequency = {
-	
-	categories = {
-		ai faith
-	}
-	
-	default = default_heresy_outbreak_frequency
-
-	default_heresy_outbreak_frequency = {
-
-	}
-
-	less_heresy_outbreak_frequency = {
-
-	}
-
-	much_less_heresy_outbreak_frequency = {
-
-	}
-
-	much_more_heresy_outbreak_frequency = {
-
-	}
-
-	more_heresy_outbreak_frequency = {
-
-	}
-}
-
 regional_heresy = {
 	
 	categories = {
@@ -782,18 +711,24 @@ regional_heresy = {
 	}
 }
 
-# mongol_invasion = {	
+# mongol_invasion = {
+	
 # 	categories = {
 # 		difficulty historicity
-# 	}	
-# 	default = default_mongol_invasion
-# 	default_mongol_invasion = {
-
 # 	}
+	
+# 	default = default_mongol_invasion
+
+# 	default_mongol_invasion = {
+	
+# 	}
+	
 # 	never_mongol_invasion = {
 # 		flag = blocks_achievements
 # 	}
+	
 # 	random_mongol_invasion = {
+	
 # 	}
 # }
 
@@ -1142,10 +1077,12 @@ domain_limit_tweaks = {
 	}
 }
 
-#hungarian_migration = {	
+#hungarian_migration = {
+	
 # 	categories = {
 # 		historicity flavor
-# 	}	
+# 	}
+	
 # 	default = launch_immediate
 # 	launch_historical = {}
 # 	launch_immediate = {}
@@ -1153,10 +1090,12 @@ domain_limit_tweaks = {
 # 	launch_off = { flag = blocks_achievements }
 # }
 
-# dlc_fp1_scandinavian_adventurers = {	
+# dlc_fp1_scandinavian_adventurers = {
+	
 # 	categories = {
 # 		difficulty historicity flavor
-# 	}	
+# 	}
+	
 # 	default = fp1_scandi_adventurers_frequent
 # 	#dlc = "The Northern Lords"
 # 	fp1_scandi_adventurers_rare = { flag = blocks_achievements }
@@ -1166,10 +1105,12 @@ domain_limit_tweaks = {
 # 	fp1_scandi_adventurers_off = { flag = blocks_achievements }
 # }
 
-# dissolution_umayyad = {	
+# dissolution_umayyad = {
+	
 # 	categories = {
 # 		historicity flavor
-# 	}	
+# 	}
+	
 # 	default = dissolution_unconstrained
 # 	dissolution_unconstrained = {}
 # 	dissolution_after_caliph_death = {}
@@ -1177,56 +1118,88 @@ domain_limit_tweaks = {
 # }
 
 # dlc_fp3_seljuk_invasion = {
+
 # 	categories = {
 # 		difficulty historicity
-# 	}	
+# 	}
+	
 # 	default = default_seljuk_invasion
-# 	default_seljuk_invasion = {}	
+
+# 	default_seljuk_invasion = {}
+	
 # 	never_seljuk_invasion = {
 # 		flag = blocks_achievements
 # 	}
+
 # 	random_seljuk_invasion = {}
 # }
 
-# situation_the_great_steppe = {	
-# 	categories = { southern_land game_modes }	
+# situation_the_great_steppe = {
+	
+# 	categories = { southern_land game_modes }
+	
 # 	default = situation_the_great_steppe_toggle_on
+
 # 	situation_the_great_steppe_toggle_on = {}
+
 # 	situation_the_great_steppe_toggle_off = {}
 # }
 
-# struggle_iberia = {	
-# 	categories = { historicity game_modes }	
+# struggle_iberia = {
+	
+# 	categories = { historicity game_modes }
+	
 # 	default = struggle_iberia_toggle_on
+
 # 	struggle_iberia_toggle_on = {}
+
 # 	struggle_iberia_toggle_off = {}
 # }
 
 # struggle_persia = {
+	
 # 	categories = { historicity game_modes }
+	
 # 	default = struggle_persia_toggle_on
+
 # 	struggle_persia_toggle_on = {}
+
 # 	struggle_persia_toggle_off = {}
 # }
 
-# historicity_ruler_of_munster = {	
-# 	categories = { historicity flavor }	
+# historicity_ruler_of_munster = {
+	
+# 	categories = { historicity flavor }
+	
 # 	default = historicity_ruler_of_munster_classic_murchad
+
 # 	historicity_ruler_of_munster_classic_murchad = {}
+
 # 	historicity_ruler_of_munster_historical_toirdelbach = {}
 # }
 
-# historicity_norman_conquest = {	
-# 	categories = { historicity }	
+# historicity_norman_conquest = {
+	
+# 	categories = { historicity }
+	
 # 	default = historicity_norman_conquest_default_random
+
 # 	historicity_norman_conquest_default_random = {}
-# 	historicity_norman_conquest_determined_harold ={}	
-# 	historicity_norman_conquest_determined_harald = {}	
-# 	historicity_norman_conquest_determined_william = {}	
-# 	historicity_norman_conquest_determined_edgar = {}	
-# 	historicity_norman_conquest_determined_margaret = {}	
-# 	historicity_norman_conquest_determined_aelfwine = {}	
-# 	historicity_norman_conquest_determined_svend = {}	
+
+# 	historicity_norman_conquest_determined_harold = {}
+	
+# 	historicity_norman_conquest_determined_harald = {}
+	
+# 	historicity_norman_conquest_determined_william = {}
+	
+# 	historicity_norman_conquest_determined_edgar = {}
+	
+# 	historicity_norman_conquest_determined_margaret = {}
+	
+# 	historicity_norman_conquest_determined_aelfwine = {}
+	
+# 	historicity_norman_conquest_determined_svend = {}
+	
 # 	historicity_norman_conquest_determined_cadoc = {}
 # }
 

@@ -1,0 +1,71 @@
+﻿tgp_natural_disaster_tornado_1_county_modifier = {
+	icon = county_modifier_development_negative
+	development_growth_factor = -5
+	build_speed = 0.3
+	holding_build_speed = 0.3
+	monthly_county_control_decline_add = -0.2
+	epidemic_resistance = -3
+	county_opinion_add = -20
+	supply_limit_mult = -0.4
+	travel_danger = 20
+}
+
+tgp_natural_disaster_tornado_2_county_modifier = {
+	icon = county_modifier_development_negative
+	development_growth_factor = -5
+	build_speed = 0.4
+	holding_build_speed = 0.4
+	monthly_county_control_decline_add = -0.4
+	epidemic_resistance = -6
+	county_opinion_add = -25
+	supply_limit_mult = -0.5
+	travel_danger = 30
+}
+
+tgp_natural_disaster_tornado_3_county_modifier = {
+	icon = county_modifier_development_negative
+	development_growth_factor = -5
+	build_speed = 0.5
+	holding_build_speed = 0.5
+	monthly_county_control_decline_add = -0.6
+	epidemic_resistance = -9
+	county_opinion_add = -30
+	supply_limit_mult = -0.6
+	travel_danger = 40
+}
+
+tgp_natural_disaster_hurricane_1_county_modifier = {
+	icon = county_modifier_development_negative
+	development_growth_factor = -5
+	build_speed = 0.3
+	holding_build_speed = 0.3
+	monthly_county_control_decline_add = -0.2
+	epidemic_resistance = -3
+	county_opinion_add = -20
+	supply_limit_mult = -0.4
+	travel_danger = 20
+}
+
+tgp_natural_disaster_hurricane_2_county_modifier = {
+	icon = county_modifier_development_negative
+	development_growth_factor = -5
+	build_speed = 0.4
+	holding_build_speed = 0.4
+	monthly_county_control_decline_add = -0.4
+	epidemic_resistance = -6
+	county_opinion_add = -25
+	supply_limit_mult = -0.5
+	travel_danger = 30
+}
+
+tgp_natural_disaster_hurricane_3_county_modifier = {
+	icon = county_modifier_development_negative
+	development_growth_factor = -5
+	build_speed = 0.5
+	holding_build_speed = 0.5
+	monthly_county_control_decline_add = -0.6
+	epidemic_resistance = -9
+	county_opinion_add = -30
+	supply_limit_mult = -0.6
+	travel_danger = 40
+}

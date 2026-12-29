@@ -1,0 +1,511 @@
+﻿outbreak_chance_red_death_default_value = {
+	value = outbreak_chance_base_extra_low
+
+	#Buildings
+	if = {
+		limit = {
+			num_buildings >= 20
+		}
+		add = {
+			value = num_buildings
+			multiply = outbreak_increase_add_medium
+		}
+	}
+
+	if = {
+		limit = {
+			has_game_rule = rd_occurrence_random
+		}
+		add = outbreak_increase_add_high
+	}
+
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_03
+		}
+		add = outbreak_increase_add_medium
+	}
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_04
+		}
+		add = outbreak_increase_add_medium
+	}
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_05
+		}
+		add = outbreak_increase_add_high
+	}
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_06
+		}
+		add = outbreak_increase_add_high
+	}
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_07
+		}
+		add = outbreak_increase_add_high
+	}
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_08
+		}
+		add = outbreak_increase_add_high
+	}
+
+	if = {
+		limit = {
+			OR = {
+				has_global_variable = is_in_tutorial
+				AND = {
+					has_global_variable = start_epidemic_grace
+					OR = {
+						county.holder = { is_ai = no }
+						county.holder = {
+							any_liege_or_above = { is_ai = no }
+						}
+					}
+				}
+			}
+		}
+		multiply = 0
+	}
+}
+
+outbreak_chance_red_death_mult_value = {
+	value = 1
+	min = 0.001
+	#Development
+	add = {
+		value = county.development_level
+		multiply = 0.08
+	}
+
+	# Game rules
+	if = {
+		limit = {
+			has_game_rule = epidemic_frequency_often
+		}
+		add = outbreak_increase_mult_low
+	}
+	else_if = {
+		limit = {
+			has_game_rule = epidemic_frequency_very_often
+		}
+		add = outbreak_increase_mult_medium
+	}
+	else_if = {
+		limit = {
+			has_game_rule = epidemic_frequency_doomsday
+		}
+		add = outbreak_increase_mult_high
+	}
+	else_if = {
+		limit = {
+			has_game_rule = epidemic_frequency_rare
+		}
+		add = outbreak_decrease_mult_medium
+	}
+	else_if = {
+		limit = {
+			has_game_rule = epidemic_frequency_very_rare
+		}
+		add = outbreak_decrease_mult_high
+	}
+
+	#Era pacing
+	if = {
+		limit = {
+			NOR = {
+				has_game_rule = rd_occurrence_random
+				has_game_rule = rd_frequency_unlimited
+			}
+		}
+		if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+			}
+			add = outbreak_decrease_mult_low
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+			}
+			add = outbreak_decrease_mult_medium
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+			}
+			add = outbreak_decrease_mult_high
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_tribal
+				}
+			}
+			add = outbreak_decrease_mult_unlikely
+		}
+	}
+
+	#Terrain
+	if = {
+		limit = {
+			OR = {
+				terrain = hills
+				terrain = forest
+				terrain = desert
+				terrain = desert_mountains
+				terrain = mountains
+			}
+		}
+		add = outbreak_decrease_mult_low
+	}
+	else_if = {
+		limit = {
+			OR = {
+				terrain = jungle
+				terrain = taiga
+			}
+		}
+		add = outbreak_increase_mult_low
+	}
+
+	#Developed places
+	if = {
+		limit = {
+			has_holding = yes
+		}
+		add = outbreak_increase_mult_low
+	}
+	if = {
+		limit = {
+			has_holding_type = city_holding
+		}
+		add = outbreak_increase_mult_low
+	}
+}
+
+spread_chance_marsh_fever_mult_value = {
+	if = {
+		limit = {
+			OR = {
+				terrain = desert
+				terrain = desert_mountains
+				terrain = drylands
+				terrain = mountains
+				terrain = steppe
+			}
+		}
+		add = spread_decrease_mult_medium
+	}
+	else_if = {
+		limit = {
+			OR = {
+				terrain = hills
+				terrain = taiga
+			}
+		}
+		add = spread_decrease_mult_low
+	}
+	else_if = {
+		limit = {
+			OR = {
+				terrain = farmlands
+				terrain = oasis
+				terrain = tundra
+			}
+		}
+		add = spread_increase_mult_medium
+	}
+	else_if = {
+		limit = {
+			OR = {
+				terrain = floodplains
+				terrain = jungle
+				terrain = wetlands
+			}
+		}
+		add = spread_increase_mult_high
+	}
+	else_if = {
+		limit = {
+			is_riverside_province = yes
+			is_coastal = yes
+		}
+		add = spread_increase_mult_very_high
+	}
+}
+
+
+outbreak_chance_marsh_fever_default_value = {
+	value = outbreak_chance_base_medium
+
+	#Terrain
+	if = {
+		limit = {
+			OR = {
+				terrain = farmlands
+				terrain = oasis
+				terrain = tundra
+			}
+		}
+		add = outbreak_increase_add_low
+	}
+	else_if = {
+		limit = {
+			OR = {
+				terrain = floodplains
+				terrain = jungle
+				terrain = wetlands
+			}
+		}
+		add = outbreak_increase_add_high
+	}
+	#Being next to the coast/river's will increase the likelihood of an outbreak
+	else_if = {
+		limit = {
+			is_riverside_province = yes
+			is_coastal = yes
+		}
+		add = outbreak_increase_add_very_high
+	}
+
+	#Undeveloped places will be worse effected
+	if = {
+		limit = {
+			has_holding = no
+		}
+		add = outbreak_increase_add_medium
+	}
+
+	#Tradeports
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_01
+		}
+		add = outbreak_increase_add_low
+	}
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_02
+		}
+		add = outbreak_increase_add_medium
+	}
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_03
+		}
+		add = outbreak_increase_add_low
+	}
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_04
+		}
+		add = outbreak_increase_add_medium
+	}
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_05
+		}
+		add = outbreak_increase_add_medium
+	}
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_06
+		}
+		add = outbreak_increase_add_medium
+	}
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_07
+		}
+		add = outbreak_increase_add_medium
+	}
+	if = {
+		limit = {
+			has_building_or_higher = common_tradeport_08
+		}
+		add = outbreak_increase_add_medium
+	}
+
+	#Markets
+	if = {
+		limit = {
+			has_building_or_higher = market_villages_01
+		}
+		add = outbreak_increase_add_low
+	}
+	if = {
+		limit = {
+			has_building_or_higher = market_villages_02
+		}
+		add = outbreak_increase_add_low
+	}
+
+	#Guild Halls
+	if = {
+		limit = {
+			has_building_or_higher = guild_halls_01
+		}
+		add = outbreak_increase_add_medium
+	}
+	if = {
+		limit = {
+			has_building_or_higher = guild_halls_02
+		}
+		add = outbreak_increase_add_medium
+	}
+	if = {
+		limit = {
+			has_building_or_higher = guild_halls_03
+		}
+		add = outbreak_increase_add_medium
+	}
+	if = {
+		limit = {
+			has_building_or_higher = guild_halls_04
+		}
+		add = outbreak_increase_add_medium
+	}
+
+	#Tribes
+	if = {
+		limit = {
+			has_building_or_higher = tribe_01
+		}
+		add = outbreak_increase_add_low
+	}
+	#Tribes
+	if = {
+		limit = {
+			has_building_or_higher = tribe_02
+		}
+		add = outbreak_increase_add_low
+	}
+
+
+	if = {
+		limit = {
+			OR = {
+				has_global_variable = is_in_tutorial
+				AND = {
+					has_global_variable = start_epidemic_grace
+					OR = {
+						county.holder = { is_ai = no }
+						county.holder = {
+							any_liege_or_above = { is_ai = no }
+						}
+					}
+				}
+			}
+		}
+		multiply = 0
+	}
+}
+
+outbreak_chance_marsh_fever_mult_value = {
+	value = 0.5
+	min = 0.001
+	# Game rules
+	if = {
+		limit = {
+			has_game_rule = epidemic_frequency_often
+		}
+		add = outbreak_increase_mult_low
+	}
+	else_if = {
+		limit = {
+			has_game_rule = epidemic_frequency_very_often
+		}
+		add = outbreak_increase_mult_medium
+	}
+	else_if = {
+		limit = {
+			has_game_rule = epidemic_frequency_doomsday
+		}
+		add = outbreak_increase_mult_high
+	}
+	else_if = {
+		limit = {
+			has_game_rule = epidemic_frequency_rare
+		}
+		add = outbreak_decrease_mult_medium
+	}
+	else_if = {
+		limit = {
+			has_game_rule = epidemic_frequency_very_rare
+		}
+		add = outbreak_decrease_mult_high
+	}
+
+	#Terrain
+	if = {
+		limit = {
+			OR = {
+				terrain = desert
+				terrain = desert_mountains
+				terrain = drylands
+				terrain = mountains
+				terrain = steppe
+			}
+		}
+		add = outbreak_decrease_mult_very_high
+	}
+	else_if = {
+		limit = {
+			OR = {
+				terrain = forest
+				terrain = hills
+				terrain = plains
+				terrain = taiga
+			}
+		}
+		add = outbreak_decrease_mult_high
+	}
+	else_if = {
+		limit = {
+			OR = {
+				terrain = farmlands
+				terrain = oasis
+				terrain = tundra
+			}
+		}
+		add = outbreak_increase_mult_low
+	}
+	else_if = {
+		limit = {
+			OR = {
+				terrain = floodplains
+				terrain = jungle
+				terrain = wetlands
+			}
+		}
+		add = outbreak_increase_mult_high
+	}
+	else_if = {
+		limit = {
+			is_riverside_province = yes
+			is_coastal = yes
+		}
+		add = outbreak_increase_mult_very_high
+	}
+
+	#Undeveloped places
+	if = {
+		limit = {
+			has_holding = no
+		}
+		add = outbreak_increase_mult_low
+	}
+}

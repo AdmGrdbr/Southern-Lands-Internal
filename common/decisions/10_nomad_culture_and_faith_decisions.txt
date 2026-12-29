@@ -1,102 +1,4 @@
-﻿### Embrace Tengriism ###
-embrace_tengriism_decision = {
-	picture = {
-		reference = "gfx/interface/illustrations/event_scenes/mpo_temple_steppe.dds"
-	}
-	decision_group_type = nomad_minor
-	desc = embrace_tengriism_decision_desc
-	selection_tooltip = embrace_tengriism_decision_tooltip
-
-	is_shown = {
-		government_has_flag = government_is_nomadic
-		NOT = {
-			faith = faith:tengri_pagan
-		}
-		OR = {
-			culture ?= { has_cultural_pillar = heritage_turkic }
-			culture ?= { has_cultural_pillar = heritage_mongolic }
-			domicile.domicile_culture ?= { has_cultural_pillar = heritage_turkic }
-			domicile.domicile_culture ?= { has_cultural_pillar = heritage_mongolic }
-		}
-		#Cheaper to just switch to domicile's tengriism
-		trigger_if = {
-			limit = {
-				exists = domicile.domicile_faith
-			}
-			NOT = { domicile.domicile_faith = faith:tengri_pagan }
-		}
-		is_playable_character = yes
-	}
-
-	is_valid_showing_failures_only = {
-		is_physically_able_adult = yes
-		is_at_war = no
-		custom_tooltip = {
-			text = not_of_a_steppe_faith_tt
-			NOT = {
-				religion = religion:tengrism_religion
-			}
-		}
-	}
-
-	cost = {
-		piety = {
-			value = {
-				add = major_piety_value
-				if = { # Cost increases if you're reverting to pagan
-					limit = {
-						faith = {
-							NOT = {
-								has_doctrine_parameter = unreformed
-							}
-						}
-					}
-					multiply = 4
-				}
-			}
-		}
-	}
-
-	effect = {
-		root.domicile.domicile_culture = { save_scope_as = domicile_culture }
-		set_character_faith = faith:tengri_pagan
-		domicile = {
-			set_domicile_faith = faith:tengri_pagan
-		}
-		every_held_title = {
-			limit = {
-				tier = tier_county
-				is_landless_type_title = no
-				culture = scope:domicile_culture
-			}
-			set_county_faith = faith:tengri_pagan
-		}
-		# Spouses convert
-		every_spouse = {
-			limit = {
-				is_courtier_of = root
-				NOT = { faith = root.faith }
-			}
-			add_to_list = spouses_and_family_to_convert
-		}
-		# Family at court also convert
-		every_close_or_extended_family_member = {
-			limit = {
-				is_courtier_of = root
-				NOT = { faith = root.faith }
-			}
-			add_to_list = spouses_and_family_to_convert
-		}
-		every_in_list = {
-			list = spouses_and_family_to_convert
-			set_character_faith = faith:tengri_pagan
-		}
-	}
-	
-	ai_check_interval = 0
-}
-
-### Spread [ROOT.Char.GetFaith.GetNameNoTooltip] to your People ###
+﻿
 proselytize_to_your_people_decision = {
 	picture = {
 		reference = "gfx/interface/illustrations/event_scenes/ep2_holysite_tribal.dds"
@@ -106,12 +8,12 @@ proselytize_to_your_people_decision = {
 	selection_tooltip = proselytize_to_your_people_decision_tooltip
 
 	is_shown = {
-				government_has_flag = government_is_nomadic
-		exists = domicile.domicile_rite
+		is_playable_character = yes
+		government_has_flag = government_is_nomadic
+		exists = domicile.domicile_faith
 		NOT = {
-			rite = domicile.domicile_rite
+			faith = domicile.domicile_faith
 		}
-is_playable_character = yes
 	}
 
 	is_valid_showing_failures_only = {
@@ -141,9 +43,9 @@ is_playable_character = yes
 	effect = {
 		root.domicile.domicile_culture = { save_scope_as = domicile_culture }
 		domicile = {
-			set_domicile_rite = root.rite
+			set_domicile_faith = root.faith
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			cynical = medium_stress_impact_gain
 		}
 		every_held_title = {
@@ -152,7 +54,7 @@ is_playable_character = yes
 				is_landless_type_title = no
 				culture = scope:domicile_culture
 			}
-			set_county_rite = root.rite
+			set_county_faith = root.faith
 		}
 		# Spouses convert
 		every_spouse = {
@@ -172,7 +74,7 @@ is_playable_character = yes
 		}
 		every_in_list = {
 			list = spouses_and_family_to_convert
-			set_character_rite = root.rite
+			set_character_faith = root.faith
 		}
 	}
 	
@@ -195,7 +97,7 @@ is_playable_character = yes
 	}
 }
 
-### Convert to [ROOT.Char.GetDomicile.GetRite.GetNameNoTooltip] through your People ###
+### Convert to [ROOT.Char.GetDomicile.GetFaith.GetNameNoTooltip] through your People ###
 adopt_domicile_faith_decision = {
 	picture = {
 		reference = "gfx/interface/illustrations/decisions/decision_personal_religious.dds"
@@ -205,12 +107,12 @@ adopt_domicile_faith_decision = {
 	selection_tooltip = adopt_domicile_faith_decision_tooltip
 
 	is_shown = {
-				government_has_flag = government_is_nomadic
-		exists = domicile.domicile_rite
+		is_playable_character = yes
+		government_has_flag = government_is_nomadic
+		exists = domicile.domicile_faith
 		NOT = {
-			rite = domicile.domicile_rite
+			faith = domicile.domicile_faith
 		}
-is_playable_character = yes
 	}
 
 	is_valid_showing_failures_only = {
@@ -219,15 +121,15 @@ is_playable_character = yes
 	}
 
 	effect = {
-		set_character_rite = root.domicile.domicile_rite
-		stress_and_fulfillment_impact = {
+		set_character_faith = root.domicile.domicile_faith
+		stress_impact = {
 			zealous = major_stress_impact_gain
 		}
 		# Spouses convert
 		every_spouse = {
 			limit = {
 				is_courtier_of = root
-				NOT = { rite = root.domicile.domicile_rite }
+				NOT = { faith = root.domicile.domicile_faith }
 			}
 			add_to_list = spouses_and_family_to_convert
 		}
@@ -235,22 +137,22 @@ is_playable_character = yes
 		every_close_or_extended_family_member = {
 			limit = {
 				is_courtier_of = root
-				NOT = { rite = root.domicile.domicile_rite }
+				NOT = { faith = root.domicile.domicile_faith }
 			}
 			add_to_list = spouses_and_family_to_convert
 		}
 		every_in_list = {
 			list = spouses_and_family_to_convert
-			set_character_rite = root.domicile.domicile_rite
+			set_character_faith = root.domicile.domicile_faith
 		}
 		every_held_title = {
 			limit = {
 				tier = tier_county
 				is_landless_type_title = no
 				culture = root.domicile.domicile_culture
-				NOT = { rite = root.domicile.domicile_rite }
+				NOT = { faith = root.domicile.domicile_faith }
 			}
-			set_county_rite = root.domicile.domicile_rite
+			set_county_faith = root.domicile.domicile_faith
 		}
 	}
 	
@@ -273,7 +175,6 @@ is_playable_character = yes
 	}
 }
 
-### Adopt [ROOT.Char.GetDomicile.GetCulture.GetNameNoTooltip] Traditions ###
 adopt_domicile_culture_decision = {
 	picture = {
 		reference = "gfx/interface/illustrations/activity_splash_screens/tour_arrival_tribal_neutral.dds"
@@ -283,12 +184,12 @@ adopt_domicile_culture_decision = {
 	selection_tooltip = adopt_domicile_culture_decision_tooltip
 
 	is_shown = {
-				government_has_flag = government_is_nomadic
+		is_playable_character = yes
+		government_has_flag = government_is_nomadic
 		exists = domicile.domicile_culture
 		NOT = {
 			culture = domicile.domicile_culture
 		}
-is_playable_character = yes
 	}
 
 	is_valid_showing_failures_only = {
@@ -301,16 +202,15 @@ is_playable_character = yes
 	}
 
 	effect = {
-culture = { save_temporary_scope_as = old_culture }
 		set_culture = root.domicile.domicile_culture
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			arrogant = medium_stress_impact_gain
 		}
 		# Family at court convert
 		every_close_or_extended_family_member = {
 			limit = {
 				is_courtier_of = root
-				culture = scope:old_culture
+				culture = root.culture
 			}
 			add_to_list = spouses_and_family_to_convert
 		}
@@ -338,7 +238,6 @@ culture = { save_temporary_scope_as = old_culture }
 	}
 }
 
-### Blend [ROOT.Char.GetCulture.GetNameNoTooltip] and [ROOT.Char.GetDomicile.GetCulture.GetNameNoTooltip] Traditions ###
 blend_traditions_decision = {
 	picture = {
 		reference = "gfx/interface/illustrations/activity_splash_screens/tour_arrival_tribal_welcome.dds"
@@ -348,11 +247,12 @@ blend_traditions_decision = {
 	selection_tooltip = blend_traditions_decision_tooltip
 
 	is_shown = {
-				government_has_flag = government_is_nomadic
-		exists = domicile.domicile_culture
-		game_rule_can_create_hybird_culture_trigger = yes
-			culture != domicile.domicile_culture
 		is_playable_character = yes
+		government_has_flag = government_is_nomadic
+		exists = domicile.domicile_culture
+		NOT = {
+			culture = domicile.domicile_culture
+		}
 	}
 
 	is_valid_showing_failures_only = {
@@ -486,7 +386,6 @@ blend_traditions_decision = {
 	}
 }
 
-### Promote [ROOT.Char.GetCulture.GetNameNoTooltip] Traditions ###
 enforce_traditions_decision = {
 	picture = {
 		reference = "gfx/interface/illustrations/activity_splash_screens/tour_arrival_tribal_suspicious.dds"
@@ -496,12 +395,12 @@ enforce_traditions_decision = {
 	selection_tooltip = enforce_traditions_decision_tooltip
 
 	is_shown = {
-				government_has_flag = government_is_nomadic
+		is_playable_character = yes
+		government_has_flag = government_is_nomadic
 		exists = domicile.domicile_culture
 		NOT = {
 			culture = domicile.domicile_culture
 		}
-is_playable_character = yes
 	}
 
 	is_valid_showing_failures_only = {
@@ -534,7 +433,7 @@ is_playable_character = yes
 		domicile = {
 			set_domicile_culture = root.culture
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			humble = medium_stress_impact_gain
 		}
 		every_held_title = {

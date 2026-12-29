@@ -4,7 +4,7 @@
 
 alexandra_father = {
     name = "Phil"
-    rite = pyroclast
+    religion = pyroclast
     culture = mackie
     dynasty = alexandrine #This is to prevent the family tree from fucking up
 
@@ -29,7 +29,7 @@ alexandra_father = {
 
 alexandra_mother = {
     name = "Helen"
-    rite = pyroclast
+    religion = pyroclast
     culture = rockie
 	
 	female = yes
@@ -57,7 +57,7 @@ alexandra_thegreat = {
     name = "Alexandra"
     dynasty = alexandrine
     female = yes
-    rite = pyroclast
+    religion = pyroclast
     culture = mackie
 
     martial = 15
@@ -97,7 +97,7 @@ alexandra_lover_hester = {
     name = "Hester"
     dynasty = clermont
 	female = yes
-    rite = pyroclast
+    religion = pyroclast
     culture = fitzroyne
     sexuality = bisexual
 	
@@ -115,7 +115,7 @@ alexandrine1 = {
     name = "Calypso"
     female = yes
     dynasty = alexandrine
-    rite = pyroclast
+    religion = pyroclast
     culture = fitzroyne
 	
 	trait = education_diplomacy_2
@@ -131,7 +131,7 @@ alexandrine1 = {
 alexandrine2 = {
     name = "Glenn"
     dynasty = alexandrine
-    rite = pyroclast
+    religion = pyroclast
     culture = fitzroyne
 	
 	trait = fecund
@@ -155,7 +155,7 @@ alexandrine2 = {
 alexandrine3 = {
     name = "Ivy"
     dynasty = alexandrine
-    rite = pyroclast
+    religion = pyroclast
     culture = fitzroyne
 	
 	trait = education_stewardship_2
@@ -180,7 +180,7 @@ alexandrine4 = {
     name = "Charlotte"
     female = yes
     dynasty = alexandrine
-    rite = pyroclast
+    religion = pyroclast
     culture = mackie
 	#dna = dna_charlotte
 	
@@ -202,7 +202,7 @@ clermont1 = {
 	name = "Amber"
 	female = yes
 	dynasty = clermont
-	rite = pyroclast
+	religion = pyroclast
 	culture = fitzroyne
 	dna = dna_amber
 	
@@ -218,7 +218,7 @@ clermont1 = {
 bender0 = {
     name = "Abram"
     dynasty = beak
-    rite = pyroclast
+    religion = pyroclast
     culture = fitzroyne
 	
 	trait = deceitful
@@ -230,7 +230,7 @@ bender0 = {
 banana_0 = {
     name = "Tomer"
     dynasty = bender
-    rite= pyroclast
+    religion= pyroclast
     culture = fitzroyne
     2650.1.1 = { 
         birth = yes 
@@ -244,7 +244,7 @@ banana_0 = {
 mackay_0 = {
     name = "Conway"
     dynasty = waters
-    rite= intertidal
+    religion= intertidal
     culture = mackie
     
 	trait = zealous
@@ -263,7 +263,7 @@ mackay_0 = {
 whitsunday_0 = {
     name = "Kai"
     dynasty = waters
-    rite = anthozoan
+    religion = anthozoan
     culture = mackie
 	
 	trait = content
@@ -279,7 +279,7 @@ whitsunday_0 = {
 waters0 = {
     name = "Cordelia"
     dynasty = waters
-    rite = anthozoan
+    religion = anthozoan
 	female = yes
     culture = mackie
     2651.8.14 = {
@@ -292,7 +292,7 @@ waters0 = {
 butcher1 = {
     name = "Frank"
     dynasty = butcher
-    rite = elizabethan
+    religion = elizabethan
     culture = rockie
 	
 	trait = zealous
@@ -318,7 +318,7 @@ rockhampton_0 = {
 
     name = "Brook"
     dynasty = keppel
-    rite = pyroclast
+    religion = pyroclast
     culture = rockie
     2650.1.1 = { birth = yes }
 }
@@ -327,14 +327,14 @@ livingstone0 = {
     name = "Poppy"
     female = yes
     dynasty_house = fowler
-    rite = anthozoan
+    religion = anthozoan
     culture = rockie
     2635.2.21 = { birth = yes }
 }
 fowler0 = {
     name = "Luca"
     dynasty_house = fowler
-    rite = anthozoan
+    religion = anthozoan
     culture = rockie
 	
 	mother = livingstone0
@@ -350,7 +350,7 @@ murchinson0 = {
     name = "Tammy"
     female = yes
     dynasty_house = fowler
-    rite = intertidal
+    religion = intertidal
     culture = rockie
     2650.1.1 = { birth = yes }
 }
@@ -359,7 +359,7 @@ broadsound0 = {
     name = "Lotus"
     dynasty = keppel
     female = yes
-    rite = intertidal
+    religion = intertidal
     culture = fitzroyne
     2650.1.1 = { birth = yes }
 }
@@ -370,7 +370,7 @@ winton_0 = {
     dynasty = harper
     female = yes
 
-    rite = ballader
+    religion = ballader
     culture = artesian
     
     2650.1.1 = {
@@ -379,21 +379,21 @@ winton_0 = {
 }
 jericho0 = {
     name = "Joshua"
-    rite = speewah
+    religion = speewah
     culture = cooper
     dynasty = garfield
     2650.1.1 = { birth = yes }
 }
 iningai0 = {
     name = "Gregory"
-    rite = striker
+    religion = striker
     culture = cooper
     dynasty = farway
     2630.1.1 = { birth = yes }
 }
 adavale0 = {
     name = "Constance"
-    rite = striker
+    religion = striker
     culture = cooper
     dynasty = farway
     father = iningai0
@@ -401,7 +401,7 @@ adavale0 = {
 }
 kargool0 = {
     name = "Alison"
-    rite = striker
+    religion = striker
     culture = cooper
     dynasty = farway
     father = iningai0
@@ -410,7 +410,7 @@ kargool0 = {
 gemhands0 = {
     name = "Gideon"
 	dynasty = gemhands
-    rite = pyroclast
+    religion = pyroclast
     culture = fitzroyne
 	
 	trait = education_stewardship_2
@@ -421,7 +421,7 @@ gemhands0 = {
 mountyman0 = {
     name = "Wyatt"
 	dynasty = mountyman
-    rite = speewah
+    religion = speewah
     culture = burdekin
 	
 	trait = education_martial_2
@@ -432,7 +432,7 @@ mountyman0 = {
 twinriver0 = {
     name = "Magnolia"
 	dynasty = twinriver
-    rite = speewah
+    religion = speewah
     culture = burdekin
 	female = yes
 	
@@ -445,7 +445,7 @@ collinsville0 = {
     name = "Charles"
     dynasty = gapper
     culture = mackie
-	rite = intertidal
+	religion = intertidal
     2637.3.14 = { birth = yes }
 }
 
@@ -453,14 +453,14 @@ starvation0 = {
     name = "Ernest"
     dynasty = gapper
     culture = mackie
-	rite = intertidal
+	religion = intertidal
     2633.5.16 = { birth = yes }
 }
 
 minerva0 = {
     name = "Edward"
     culture = fitzroyne
-	rite = pyroclast
+	religion = pyroclast
 	dynasty = rolleston
 	trait = cynical
 	trait = lustful

@@ -1,11 +1,35 @@
 ﻿## ATE
 high_republic_vassal = {
-	admin_province_contract = high_republic_provinces
-
 	contracts = {
-		high_republic_obligations
-		high_republic_provinces
+		feudal_government_taxes
+		feudal_government_levies
+		high_republic_gerrymandering
+		#religious_rights_imperial #religious freedom by default
+		#fortification_rights
+		#coinage_rights
+		#succession_rights
+		#war_declaration_rights
+		#council_rights
+		#title_revocation_rights
+		#jizya_special_rights
 	}
-
+	
 	modify_contract_layout = admin
+}
+
+
+vanilla_high_republic_vassal = {
+	contracts = {
+		feudal_government_taxes
+		feudal_government_levies
+		high_republic_gerrymandering
+		#religious_rights_imperial #religious freedom by default
+		fortification_rights
+		coinage_rights
+		succession_rights
+		war_declaration_rights
+		council_rights
+		title_revocation_rights
+		#jizya_special_rights
+	}
 }

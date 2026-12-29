@@ -1,0 +1,57 @@
+﻿l_english:
+# l_spanish:
+# l_german:
+# l_french:
+# l_russian:
+# l_simp_chinese:
+# l_korean:
+
+ cannot_do_funeral_activity_name:0 "Taboo Funeral [doctrine|E]"
+
+ wakename_water_burial:0 "Final Preparations"
+ wakedesc_water_burial:0 "This is the time for the body to be readied for its final voyage and for the mourners to help prepare the vessel which will carry the deceased to [ROOT.Char.GetFaith.PositiveAfterLife]."
+ ceremonyname_water_burial:0 "Water Burial"
+ ceremonydesc_water_burial:0 "The body is sent off to the waters, to drift where it may in its final journey."
+
+ ceremonyname_nature_burial:0 "Nature Burial"
+ ceremonydesc_nature_burial:0 "The body is interred in the earth and a seed is planted above it, so that the deceased might continue the cycle of life."
+
+ wakename_consecrative:0 "Ceremonial Procession"
+ wakedesc_consecrative:0 "This is the time for mourners to gather and express their emotions as the deceased, flanked by an honor guard and draped in the banner of their country, travels to their final resting place."
+ ceremonyname_consecrative:0 "Lying in State"
+ ceremonydesc_consecrative:0 "The body is placed inside its coffin and kept in a public space, so that attendants and the general public can come and honor the deceased's service to the realm."
+
+ wakename_celebration_of_life:0 "Open Reading"
+ wakedesc_celebration_of_life:0 "This is the time for celebrants to honor the life of the deceased and reminisce about the good times, the bad times, and everything in between."
+ ceremonyname_celebration_of_life:0 "Final Farewell"
+ ceremonydesc_celebration_of_life:0 "The family of the deceased gives their closing remarks, and the body is interred in the way that the deceased wished for."
+
+ activity_funeral_water_access:0 "#P ++ Water Access#!\n"
+ activity_funeral_realm_capital:0 "#P ++ Realm Capital#!\n"
+ 
+ funeral.0100.desc.intro2.water_burial:0 "As we gather at the shoreline to send [ROOT.Var('ancestor_to_bury').Char.GetFirstNamePossessive] to the waters, I hear the sound of the gently rolling waves as the funerary boat is prepared for its maiden - and final - voyage."
+ funeral.0100.desc.outro.water_burial:0 "Finally, the signal is given, and the boat, containing [ROOT.Char.Custom2('RelationToMe', ROOT.Var('ancestor_to_bury').Char)]'s body, departs for [ROOT.Char.GetFaith.PositiveAfterLife] and [ROOT.Char.GetFaith.WaterGodNamePossessive] embrace."
+ funeral.0100.option.water_burial:0 "May your journey be calm..."
+ funeral.0101.desc.intro2.water_burial:0 "$funeral.0101.desc.intro2.water_burial$"
+ funeral.0101.desc.outro.water_burial:0 "Finally, the signal is given, and the boat, containing [deceased.GetHerHis] body, departs for [ROOT.Char.GetFaith.PositiveAfterLife] and [ROOT.Char.GetFaith.WaterGodNamePossessive] embrace."
+
+ funeral.0100.desc.intro2.consecrative:0 "[deceased.GetFirstName|U], having been brought to the mausoleum in a grand and solemn procession, now stands before us in stately repose. Each attendant has gone forward and paid their respects."
+ funeral.0100.desc.outro.consecrative:0 "With the private ceremony complete, [deceased.GetFirstNamePossessive|U] name is inscribed into the great wall of the mausoleum, and the doors are opened for the public to enter. For generations after, people can come here and remember [deceased.GetFirstNamePossessive|U] deeds."
+ funeral.0101.desc.intro2.consecrative:0 "$funeral.0100.desc.intro2.consecrative$"
+ funeral.0101.desc.outro.consecrative:0 "$funeral.0100.desc.outro.consecrative$"
+
+ funeral.1000.celebration_of_life.a:0 "We all have memories to share."
+ funeral.0100.t.celebration_of_life:0 "One Last Speech"
+ funeral.0101.t.celebration_of_life:0 "$funeral.0100.t.celebration_of_life$"
+ funeral.0100.desc.intro2.celebration_of_life:0 "The celebrations are beginning to wind down, and each attendant, having given their remarks on [deceased.GetFirstName|U] and their memories of [deceased.GetHerHim], is gathering for the final sendoff to be given."
+ funeral.0100.desc.outro.celebration_of_life:0 "Before a great portrait of the deceased in their prime, I climb to the podium and turn towards the crowd of attendants. Despite the happy atmosphere of the preceding events, some attendants are beginning to tear up as the emotions surge. I take a deep breath, and begin my eulogy with..."
+ funeral.0100.option.celebration_of_life:0 "Thank you, [deceased.GetFirstName|U]."
+ funeral.0101.desc.intro2.celebration_of_life:0 "$funeral.0101.desc.intro2.celebration_of_life$"
+ funeral.0101.desc.outro.celebration_of_life:0 "Before a great portrait of the deceased in their prime, [host.GetFirstName|U] climbs to podium and turns towards the crowd of attendants. Despite the happy atomosphere of the preceding events, some attendants, myself included, are beginning to tear up as the emotions surge. [host.GetFirstName|U] steels themselves, and begins their speech with a simple phrase: Thank you, [deceased.GetFirstName|U]."
+
+ funeral.0100.desc.intro2.nature_burial:0 "Laid in a simple coffin designed to quickly decompose, the other mourners and myself watch as [deceased.GetFirstName|U] is lowered into the ground, then covered with the dirt exhumed to make space for the casket."
+ funeral.0100.desc.outro.nature_burial:0 "Finally, a seed of a local tree is planted in the soil above [deceased.GetHerHim], so that [deceased.GetSheHe] can become part of nature in full."
+ funeral.0101.desc.intro2.nature_burial:0 "$funeral.0100.desc.intro2.nature_burial$"
+ funeral.0101.desc.outro.nature_burial:0 "$funeral.0100.desc.outro.nature_burial$"
+ funeral.0100.nature_burial.a:0 "Life springs from death, as always."
+ funeral.0100.nature_burial.b:0 "[deceased.GetFirstNamePossessive|U] resting space will be a park, so others can enjoy nature with [deceased.GetHerHim]."

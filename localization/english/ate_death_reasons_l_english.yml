@@ -1,0 +1,38 @@
+﻿l_english:
+# l_spanish:
+# l_german:
+# l_french:
+# l_russian:
+# l_simp_chinese:
+# l_korean:
+ death_ants:0 "was devoured by ants"
+ death_went_old_world:0 "abdicated for the old world"
+ death_left_life_entered_history:0 "left life to enter history"
+ death_went_on_a_pilgrimage:0 "went on a pilgrimage for a far away land"
+ death_ritually_consumed:0 "was consumed in a ritual"
+ death_ritually_consumed_killer:0 "was consumed in a ritual by [TARGET_CHARACTER.GetUIName]"
+ death_venomous_snake_accident:0 "died in a drunken game of hot potato with a venomous snake"
+ death_whale:0 "was eaten by a whale"
+ death_knife_juggling:0 "died in a drunken game of knife juggling"
+ death_left_behind:0 "was abandoned to die by his men"
+ death_throat_slit:0 "had [CHARACTER.GetHerHis] throat slit"
+ death_throat_slit_killer:0 "had [CHARACTER.GetHerHis] throat slit by [TARGET_CHARACTER.GetUIName]"
+ death_disemboweled:0 "was disemboweled"
+ death_disemboweled_killer:0 "was disemboweled by [TARGET_CHARACTER.GetUIName]"
+ death_neck_broken:0 "had [CHARACTER.GetHerHis] neck broken"
+ death_neck_broken_killer:0 "had [CHARACTER.GetHerHis] neck broken by [TARGET_CHARACTER.GetUIName]"
+ death_shot:0 "was shot with an arrow"
+ death_shot_killer:0 "was shot with an arrow by [TARGET_CHARACTER.GetUIName]"
+ death_execution_crossbow:0 "was executed by crossbowmen"
+ death_execution_crossbow_killer:0 "was executed by crossbowmen on the orders of [TARGET_CHARACTER.GetUIName]"
+ death_caffiene:0 "died from a caffeine-induced heart attack"
+ death_jaguar:0 "was killed by a jaguar during a hunt"
+ death_hippo:0 "had a very disastrous encounter with a hippo during a hunt"
+
+ death_atom:0 "was taken by the Atom"
+ death_killed_by_inca:0 "was slain in battle against the expanding Incan Empire"
+
+ #Red Death
+ death_red_death:0 "died from the [GetTrait('red_death').GetName( CHARACTER.Self )]"
+ death_influenza:0 "died from a bout of [GetTrait('influenza').GetName( CHARACTER.Self )]"
+ death_marsh_fever:0 "died from a bout of [GetTrait('marsh_fever').GetName( CHARACTER.Self )]"

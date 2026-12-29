@@ -1,0 +1,103 @@
+
+tgp_natural_disaster_bushfire_1_county_modifier = {
+	icon = county_modifier_development_negative
+	development_growth_factor = -5
+	county_fertility_growth_mult = -1
+	build_speed = 0.3
+	holding_build_speed = 0.3
+	monthly_county_control_decline_add = -0.2
+	epidemic_resistance = -3
+	county_opinion_add = -20
+	supply_limit_mult = -0.4
+	travel_danger = 20
+}
+
+tgp_natural_disaster_bushfire_2_county_modifier = {
+	icon = county_modifier_development_negative
+	development_growth_factor = -5
+	county_fertility_growth_mult = -2
+	build_speed = 0.4
+	holding_build_speed = 0.4
+	monthly_county_control_decline_add = -0.4
+	epidemic_resistance = -6
+	county_opinion_add = -25
+	supply_limit_mult = -0.5
+	travel_danger = 30
+}
+
+tgp_natural_disaster_bushfire_3_county_modifier = {
+	icon = county_modifier_development_negative
+	defender_holding_advantage = -5
+	development_growth_factor = -10
+	county_fertility_growth_mult = -3
+	build_speed = 0.5
+	holding_build_speed = 0.5
+	monthly_county_control_decline_add = -0.6
+	epidemic_resistance = -9
+	county_opinion_add = -30
+	supply_limit_mult = -0.7
+	travel_danger = 40
+}
+tgp_natural_disaster_volcanic_eruption_1_county_modifier = {
+	icon = county_modifier_development_negative
+	development_growth_factor = -5
+	build_speed = 0.3
+	holding_build_speed = 0.3
+	monthly_county_control_decline_add = -0.2
+	epidemic_resistance = -3
+	county_opinion_add = -20
+	supply_limit_mult = -0.4
+	travel_danger = 20
+}
+
+tgp_natural_disaster_volcanic_eruption_2_county_modifier = {
+	icon = county_modifier_development_negative
+	development_growth_factor = -5
+	build_speed = 0.4
+	holding_build_speed = 0.4
+	monthly_county_control_decline_add = -0.4
+	epidemic_resistance = -6
+	county_opinion_add = -25
+	supply_limit_mult = -0.5
+	travel_danger = 30
+}
+
+tgp_natural_disaster_volcanic_eruption_3_county_modifier = {
+	icon = county_modifier_development_negative
+	defender_holding_advantage = -5
+	development_growth_factor = -9
+	build_speed = 0.5
+	holding_build_speed = 0.5
+	monthly_county_control_decline_add = -0.6
+	epidemic_resistance = -9
+	county_opinion_add = -30
+	supply_limit_mult = -0.7
+	travel_danger = 40
+}
+tgp_natural_disaster_volcanic_global_fallout_county_modifier = {
+	icon = county_modifier_development_negative
+	development_growth_factor = -10
+	build_speed = 10
+	holding_build_speed = 10
+	monthly_county_control_decline_add = -1.5
+	epidemic_resistance = -100
+	county_opinion_add = -100
+	supply_limit_mult = -10
+	travel_danger = 100
+	tax_mult = -2
+}
+tgp_natural_disaster_famine_county_modifier = {
+	icon = county_modifier_development_negative
+	development_growth_factor = -1
+	build_speed = 1
+	development_decline = -2
+	levy_reinforcement_rate = -0.3
+	levy_size = -0.25
+	holding_build_speed = 1
+	monthly_county_control_decline_add = -0.5
+	epidemic_resistance = -50
+	county_opinion_add = -80
+	supply_limit_mult = -1
+	travel_danger = 30
+	tax_mult = -0.25
+}

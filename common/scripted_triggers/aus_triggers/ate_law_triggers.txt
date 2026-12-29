@@ -1,0 +1,116 @@
+﻿
+# HIGH REPUBLC
+
+can_keep_high_republic_single_heir_succession_law_trigger = {
+	# The 'can_keep' triggers are dependent on actually having the law. If they aren't, the trigger breakdown for the player breaks and shows incomplete information.
+	trigger_if = {
+		limit = {
+			has_realm_law = single_heir_succession_law
+		}
+		OR = {
+			can_have_high_republic_single_heir_succession_law_trigger = yes
+		}
+	}
+}
+
+can_have_high_republic_single_heir_succession_law_trigger = { # Primogeniture # EDITED
+	government_has_flag = government_is_high_republic
+	# high republic only
+	custom_description = {
+		text = succession_laws_must_have_organised_government_tooltip
+		AND = {
+			is_high_republic_government_type = yes
+		}
+	}
+}
+
+can_keep_high_republic_single_heir_youngest_succession_law_trigger = {
+	# The 'can_keep' triggers are dependent on actually having the law. If they aren't, the trigger breakdown for the player breaks and shows incomplete information.
+	trigger_if = {
+		limit = {
+			has_realm_law = single_heir_succession_law_youngest
+		}
+		OR = {
+			can_have_high_republic_single_heir_youngest_succession_law_trigger = yes
+		}
+	}
+}
+
+can_have_high_republic_single_heir_youngest_succession_law_trigger = { # Ultimogeniture # EDITED
+	government_has_flag = government_is_high_republic
+	# high republic only
+	custom_description = {
+		text = succession_laws_must_have_organised_government_tooltip
+		AND = {
+			is_high_republic_government_type = yes
+		}
+	}
+}
+
+can_keep_high_republic_single_heir_dynasty_house_trigger = {
+	# The 'can_keep' triggers are dependent on actually having the law. If they aren't, the trigger breakdown for the player breaks and shows incomplete information.
+	trigger_if = {
+		limit = {
+			has_realm_law = single_heir_dynasty_house
+		}
+		OR = {
+			can_have_high_republic_single_heir_dynasty_house_trigger = yes
+			historical_succession_access_single_heir_dynasty_house_trigger = yes
+		}
+	}
+}
+
+can_have_high_republic_single_heir_dynasty_house_trigger = { # Seniority
+	government_has_flag = government_is_high_republic
+	# high republic only
+	exists = house
+	trigger_if = {
+		limit = {
+			culture = {
+				NOT = {
+					has_innovation = innovation_heraldry
+				}
+			}
+		}
+	}
+	trigger_else = {
+		culture = {
+			has_innovation = innovation_heraldry
+		}
+	}
+	custom_description = {
+		text = succession_laws_must_have_organised_government_tooltip
+		AND = {
+			is_high_republic_government_type = yes
+		}
+	}
+}
+
+
+
+
+
+has_appointment_type_succession = {
+	OR = {
+		has_title_law = acclamation_succession_law
+		has_title_law = appointment_succession_law
+		has_title_law = high_republic_appointment_succession_law
+	}
+}
+
+
+opposes_elective_term_law_change_trigger = {
+	is_imprisoned = no
+	opinion = {
+		target = liege
+		value < 0
+	}
+	custom_description = {
+		text = law_change_approval_is_cowed
+		has_dread_level_towards = {
+			target = liege
+			level < 2
+		}
+	}
+}
+

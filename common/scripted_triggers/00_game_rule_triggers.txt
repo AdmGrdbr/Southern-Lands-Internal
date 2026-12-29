@@ -52,22 +52,23 @@ exclave_independence_trigger = {
 # Sometimes we disable these events for specific characters.
 harm_game_rule_enablement_trigger = {
 	# Disable entirely if harm_safe.
-switch = {
-	trigger = has_game_rule
-harm_safe = {
+	trigger_if = {
+		limit = { has_game_rule = harm_safe }
 		always = no
 	}
-	harm_target_player_only = {
+	# harm_target_player_only
+	trigger_else_if = {
+		limit = { has_game_rule = harm_target_player_only }
 		is_ai = no
 	}
-	harm_target_ai_only = {
+	# harm_target_ai_only
+	trigger_else_if = {
+		limit = { has_game_rule = harm_target_ai_only }
 		is_ai = yes
-}
-		fallback = {
-			always = yes
-		}
 	}
-		# Never just kill the player if it'd utterly game-over them.
+	# harm_target_all
+	trigger_else = { always = yes }
+	# Never just kill the player if it'd utterly game-over them.
 	trigger_if = {
 		limit = { is_ai = no }
 		# Either because they have no heir.
@@ -116,24 +117,10 @@ rule_title_creation_imperial_power_projection_title_creation_targeting_trigger =
 rule_title_creation_imperial_power_projection_title_creation_trigger = {
 	trigger_if = {
 		limit = {
-			empire_faith_gate_enabled_trigger = yes
-		}
-		can_create_empire_faith_gate_trigger = yes
-		empire_creation_hof_requirements_trigger = yes
-		trigger_if = {
-			limit = { is_ai = yes }
-			ai_only_check_stronger_same_faith_empire_exists_trigger = no
-		}
-	}
-
-	trigger_if = {
-		limit = {
+			has_game_rule = title_creation_imperial_power_projection_any_power_advantage
 			rule_title_creation_imperial_power_projection_title_creation_targeting_trigger = yes
 			highest_held_title_tier <= tier_kingdom
 		}
-		switch = {
-			trigger = has_game_rule
-			title_creation_imperial_power_projection_any_power_advantage = {
 		custom_tooltip = {
 			text = rule_title_creation_imperial_power_projection_title_creation_trigger.tt.any_power_advantage
 			any_neighboring_top_liege_realm_owner = {
@@ -147,10 +134,16 @@ rule_title_creation_imperial_power_projection_title_creation_trigger = {
 						root.current_military_strength >= scope:char_temp.fifty_percent_more_of_current_military_strength
 					}
 				}
+				trigger_else = { always = yes }
 			}
 		}
 	}
-	title_creation_imperial_power_projection_hard_power_only = {
+	trigger_else_if = {
+		limit = {
+			has_game_rule = title_creation_imperial_power_projection_hard_power_only
+			rule_title_creation_imperial_power_projection_title_creation_targeting_trigger = yes
+			highest_held_title_tier <= tier_kingdom
+		}
 		custom_tooltip = {
 			text = rule_title_creation_imperial_power_projection_title_creation_trigger.tt.hard_power_only
 			any_neighboring_top_liege_realm_owner = {
@@ -160,10 +153,16 @@ rule_title_creation_imperial_power_projection_title_creation_trigger = {
 					save_temporary_scope_as = char_temp
 					root.current_military_strength >= scope:char_temp.fifty_percent_more_of_current_military_strength
 				}
-							}
+				trigger_else = { always = yes }
+			}
 		}
 	}
-			title_creation_imperial_power_projection_soft_power_only = {
+	trigger_else_if = {
+		limit = {
+			has_game_rule = title_creation_imperial_power_projection_soft_power_only
+			rule_title_creation_imperial_power_projection_title_creation_targeting_trigger = yes
+			highest_held_title_tier <= tier_kingdom
+		}
 		custom_tooltip = {
 			text = rule_title_creation_imperial_power_projection_title_creation_trigger.tt.soft_power_only
 			any_neighboring_top_liege_realm_owner = {
@@ -176,10 +175,16 @@ rule_title_creation_imperial_power_projection_title_creation_trigger = {
 						root = { has_strong_hook = scope:char_temp }
 					}
 				}
+				trigger_else = { always = yes }
 			}
 		}
 	}
-	title_creation_imperial_power_projection_hard_power_only_strict = {
+	trigger_else_if = {
+		limit = {
+			has_game_rule = title_creation_imperial_power_projection_hard_power_only_strict
+			rule_title_creation_imperial_power_projection_title_creation_targeting_trigger = yes
+			highest_held_title_tier <= tier_kingdom
+		}
 		custom_tooltip = {
 			text = rule_title_creation_imperial_power_projection_title_creation_trigger.tt.hard_power_only_strict.neighbours
 			any_neighboring_top_liege_realm_owner = {
@@ -189,7 +194,8 @@ rule_title_creation_imperial_power_projection_title_creation_trigger = {
 					save_temporary_scope_as = char_temp
 					root.current_military_strength >= scope:char_temp.fifty_percent_more_of_current_military_strength
 				}
-							}
+				trigger_else = { always = yes }
+			}
 		}
 		custom_tooltip = {
 			text = rule_title_creation_imperial_power_projection_title_creation_trigger.tt.hard_power_only_strict.de_jure_sharers
@@ -207,7 +213,12 @@ rule_title_creation_imperial_power_projection_title_creation_trigger = {
 			}
 		}
 	}
-			title_creation_imperial_power_projection_any_power_strict = {
+	trigger_else_if = {
+		limit = {
+			has_game_rule = title_creation_imperial_power_projection_any_power_strict
+			rule_title_creation_imperial_power_projection_title_creation_targeting_trigger = yes
+			highest_held_title_tier <= tier_kingdom
+		}
 		custom_tooltip = {
 			text = rule_title_creation_imperial_power_projection_title_creation_trigger.tt.any_power_strict.neighbours
 			any_neighboring_top_liege_realm_owner = {
@@ -244,9 +255,7 @@ rule_title_creation_imperial_power_projection_title_creation_trigger = {
 			}
 		}
 	}
-			fallback = { always = yes }
-		}
-	}
+	trigger_else = { always = yes }
 }
 
 game_rule_rig_norman_conquest_for_hereward_trigger = {

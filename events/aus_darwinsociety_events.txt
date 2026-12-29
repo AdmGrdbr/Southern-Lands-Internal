@@ -1,0 +1,105 @@
+namespace = darwinsociety_event
+
+darwinsociety_event.0001 = {
+	type = character_event
+	title = darwinsociety_event.0001.t
+	desc = darwinsociety_event.0001.desc
+	theme = diplomacy
+
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	right_portrait = {
+		character = scope:template_kalymnian
+		animation = friendly
+	}
+
+	immediate = {
+		create_character = {
+		template = template_character_kalymnian
+		location = root.capital_province
+		save_scope_as = template_kalymnian
+		}
+	}
+
+	option = {
+		name = darwinsociety_event.0001.a
+		add_short_term_gold = 50
+		add_prestige = -50
+		hidden_effect = {
+			scope:template_kalymnian = {
+    			death = { death_reason = disappeared }
+			}
+		}
+	}
+
+	option = {
+		name = darwinsociety_event.0001.b
+		add_courtier = scope:template_kalymnian
+		add_gold = -50
+	}
+
+	option = {
+		name = darwinsociety_event.0001.c
+		add_prestige = -1
+		hidden_effect = {
+			scope:template_kalymnian = {
+    			death = { death_reason = disappeared }
+			}
+		}
+	}
+}
+
+darwinsociety_event.0002 = {
+	type = character_event
+	title = darwinsociety_event.0002.t
+	desc = darwinsociety_event.0002.desc
+	theme = diplomacy
+
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	right_portrait = {
+		character = scope:template_chungwah
+		animation = friendly
+	}
+
+	immediate = {
+		create_character = {
+		template = template_character_chungwah
+		location = root.capital_province
+		save_scope_as = template_chungwah
+		}
+	}
+
+	option = {
+		name = darwinsociety_event.0002.a
+		add_short_term_gold = 50
+		add_prestige = -50
+		hidden_effect = {
+			scope:template_chungwah = {
+    			death = { death_reason = disappeared }
+			}
+		}
+	}
+
+	option = {
+		name = darwinsociety_event.0002.b
+		add_courtier = scope:template_chungwah
+		add_gold = -50
+	}
+
+	option = {
+		name = darwinsociety_event.0002.c
+		add_prestige = -1
+		hidden_effect = {
+			scope:template_chungwah = {
+    			death = { death_reason = disappeared }
+			}
+		}
+	}
+}

@@ -1,0 +1,80 @@
+﻿name_list_straitsmen = {
+
+	#compiled by Wave
+
+	male_names = {
+		Amphorn Anchor Andrew
+		Benjamin
+		Caspian Chris Clarke
+		David Drake
+		Erasmus Eric
+		Gill Gull
+		Huxley
+		Jason John
+		Keanu
+		Mark Moses
+		Neptune
+		Pasco
+		Tobias
+		Van
+		Zephyr
+	}
+	female_names = {
+		Aquamarine Aura Aurora
+		Babel
+		Ceres Calypso
+		Dima Dolly
+		Elizabeth
+		Goose
+		Helen
+		Iris Isabella Isla
+		Julie
+		Kate
+		Marina Misty
+		Neophema
+		Sirene Sue
+		Robin
+		Wybaleena
+	}
+
+	cadet_dynasty_names = {
+		"dynn_Barron"
+		"dynn_Cataraqi"
+		"dynn_Dalrymple"
+		"dynn_Hawkins"
+		"dynn_Hurley"
+		"dynn_New_Year"
+		"dynn_Riptide"
+		"dynn_Stonehaven"
+		"dynn_Vansittart"
+	}
+	dynasty_names = {
+		"dynn_Barron"
+		"dynn_Cataraqi"
+		"dynn_Dalrymple"
+		"dynn_Hawkins"
+		"dynn_Hurley"
+		"dynn_New_Year"
+		"dynn_Riptide"
+		"dynn_Stonehaven"
+		"dynn_Vansittart"
+	}
+
+	dynasty_of_location_prefix = "dynnp_from"
+	bastard_dynasty_prefix = "dynnp_Fish"
+	patronym_suffix_male = "dynnpat_suf_son"
+	patronym_suffix_female = "dynnpat_suf_son"
+	
+	pat_grf_name_chance = 45
+	mat_grf_name_chance = 20
+	father_name_chance = 20
+	pat_grm_name_chance = 45
+	mat_grm_name_chance = 15
+	mother_name_chance = 15
+	
+	mercenary_names = {
+		{ name = "mercenary_company_zephyrs" }
+		{ name = "mercenary_company_king_island_elephants" }
+	}
+	
+}

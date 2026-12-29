@@ -1,0 +1,87 @@
+﻿name_list_goldfielder = {
+
+	#compiled by Wave
+
+	male_names = {
+		Oliver William Henry Jack Benjamin Alexander Thomas Edward Arthur Samuel Cooper Lachlan Ethan Liam Noah James Jackson Mason Jacob Lucas Aarav Arjun Kabir Aryan Vikram Raj Jai Karan Rohan Dev Wei Tao Chen Jia Jun Liang Ming Xin Yu Zhi Thaung Htoo Saw Eh Nay Ler Hser Thaw Thein Ler
+        Vine Harrow Silt Luster Ochre Hargreaves Avon Ascot Creswick
+
+	}
+	female_names = {
+		Charlotte Isabella Mia Ava Ruby Emily Chloe Zoe Sophie Harper Matilda Amelia Grace Lily Olivia Lucy Ella Jessica Madison Savannah Aisha Kiran Meera Jasleen Simran Amrita Amanpreet Navneet Kiranjit Rajinder Li Jing Mei Xin Fang Ying Hua Wei Chen Ling Hsa Gay Naw Win Mi Lay May Htoo Tha Thae
+        Aurelia Glimmer Gemma Jewel Olive Lydiard Mair Avon
+    }
+
+	cadet_dynasty_names = {
+		"dynn_Beaufort"
+		"dynn_Ampitheatre"
+        "dynn_Rheola"
+        "dynn_Burrumbeet"
+        "dynn_Waubra"
+        "dynn_Clunes"
+        "dynn_Verdant"
+        "dynn_Ingot"
+        "dynn_Nugget"
+        "dynn_Fallow"
+        "dynn_O'Brien"
+        "dynn_Schneider"
+        "dynn_Patel"
+        "dynn_Wong"
+        "dynn_Kelly"
+        "dynn_MU_ller"
+        "dynn_Singh"
+        "dynn_O'Connor"
+        "dynn_Li"
+        "dynn_Gallagher"
+        "dynn_Huang"
+        "dynn_Doyle"
+        "dynn_Schmitt"
+        "dynn_Kaur"
+        "dynn_Smith"
+	}
+	dynasty_names = {
+		"dynn_Beaufort"
+		"dynn_Ampitheatre"
+        "dynn_Rheola"
+        "dynn_Burrumbeet"
+        "dynn_Waubra"
+        "dynn_Clunes"
+        "dynn_Verdant"
+        "dynn_Ingot"
+        "dynn_Nugget"
+        "dynn_Fallow"
+        "dynn_O'Brien"
+        "dynn_Schneider"
+        "dynn_Patel"
+        "dynn_Wong"
+        "dynn_Kelly"
+        "dynn_MU_ller"
+        "dynn_Singh"
+        "dynn_O'Connor"
+        "dynn_Li"
+        "dynn_Gallagher"
+        "dynn_Huang"
+        "dynn_Doyle"
+        "dynn_Schmitt"
+        "dynn_Kaur"
+        "dynn_Smith"
+	}
+
+	dynasty_of_location_prefix = "dynnp_from"
+	bastard_dynasty_prefix = ""
+	patronym_suffix_male = ""
+	patronym_suffix_female = ""
+	
+	pat_grf_name_chance = 40
+	mat_grf_name_chance = 20
+	father_name_chance = 30
+	pat_grm_name_chance = 40
+	mat_grm_name_chance = 20
+	mother_name_chance = 40
+	
+	mercenary_names = {
+		{ name = mercenary_company_bendigo_braves }
+        { name = mercenary_company_ballarat_rush }
+        { name = mercenary_company_bendigo_spirit }
+	}
+}

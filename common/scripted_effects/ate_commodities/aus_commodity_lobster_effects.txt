@@ -126,7 +126,7 @@ export_commodity_lobster_effect = {
 					}
 					AND = {
 						highest_held_title_tier = tier_duchy
-						government_has_mechanic = administrative
+						government_allows = administrative
 						is_landed = no
 					}
 				}

@@ -1,0 +1,35 @@
+﻿
+##AtE - Archaeology
+
+apa_visited_archaeological_site = {
+	icon = learning
+	is_valid = {
+		scope:host = {
+			location = scope:province
+		}
+		is_current_phase_active = yes
+		has_activity_option = {
+			category = special_type
+			option = mining_type_archaeology
+		}
+	}
+
+	weight = { value = 10 }
+
+	effect = {
+		scope:host = {
+			save_scope_as = first
+		}
+
+		add_activity_log_entry = {
+			key = apa_visited_archaeological_site
+			tags = { pulse_action }
+			character = scope:first
+			
+			scope:first = {
+				add_prestige = minor_prestige_gain
+				add_learning_lifestyle_xp = medium_lifestyle_xp
+			}
+		}
+	}
+}

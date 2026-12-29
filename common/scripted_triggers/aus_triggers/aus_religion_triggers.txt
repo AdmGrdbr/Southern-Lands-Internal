@@ -1,0 +1,148 @@
+﻿faiths_are_in_west_australia_commonwealth_group = {
+    OR = {
+        $FAITH_1$ = faith:dominionist
+    }
+    OR = {
+        #$FAITH_2$ = faith:victorian
+        $FAITH_2$ = faith:elizabethan
+        $FAITH_2$ = faith:dominionist
+    }
+}
+
+faiths_are_in_east_australia_commonwealth_group = {
+    OR = {
+        $FAITH_1$ = faith:phillipic
+        $FAITH_1$ = faith:oxleyite
+        $FAITH_1$ = faith:macquarian
+    }
+    OR = {
+        #$FAITH_2$ = faith:victorian
+        $FAITH_2$ = faith:elizabethan
+        $FAITH_2$ = faith:phillipic
+        $FAITH_2$ = faith:oxleyite
+        $FAITH_2$ = faith:macquarian
+    }
+}
+
+faiths_are_in_west_australia_unionist_group = {
+    OR = {
+        $FAITH_1$ = faith:striker
+        $FAITH_1$ = faith:walker
+    }
+    OR = {
+        $FAITH_2$ = faith:striker
+        $FAITH_2$ = faith:walker
+    }
+}
+
+faiths_are_in_east_australia_unionist_group = {
+    OR = {
+        $FAITH_1$ = faith:battler
+        $FAITH_1$ = faith:labourer
+        $FAITH_1$ = faith:amalgamater
+    }
+    OR = {
+        $FAITH_2$ = faith:battler
+        $FAITH_2$ = faith:labourer
+        $FAITH_2$ = faith:amalgamater
+    }
+}
+
+faiths_are_in_west_australia_memorial_group = {
+    OR = {
+        $FAITH_1$ = faith:nackeroo
+        $FAITH_1$ = faith:anzus
+        $FAITH_1$ = faith:flying_doctors
+    }
+    OR = {
+        $FAITH_2$ = faith:nackeroo
+        $FAITH_2$ = faith:anzus
+        $FAITH_2$ = faith:flying_doctors
+        $FAITH_2$ = faith:returned
+    }
+}
+
+faiths_are_in_east_australia_memorial_group = {
+    OR = {
+        $FAITH_1$ = faith:tombed
+        $FAITH_1$ = faith:marcher
+        $FAITH_1$ = faith:sunraised
+    }
+    OR = {
+        $FAITH_2$ = faith:tombed
+        $FAITH_2$ = faith:marcher
+        $FAITH_2$ = faith:sunraised
+        $FAITH_2$ = faith:returned
+    }
+}
+
+mining_mineral_matches_faith = {
+    OR = {
+        AND = {
+    		has_province_modifier = mining_gems_province_modifier
+            faith = faith:lapidarian
+        }
+        AND = {
+            has_province_modifier = mining_gold_province_modifier
+            faith = faith:lasseterite
+        }
+        AND = {
+    		has_province_modifier = mining_coal_province_modifier
+            faith = faith:pyroclast
+        }
+        AND = {
+            has_province_modifier = mining_iron_province_modifier
+            faith = faith:ironband
+        }
+    }
+}
+
+faiths_are_in_anglican_christianity_group = {
+	OR = {
+		$FAITH_1$ = faith:anglican
+		$FAITH_1$ = { has_doctrine = communion_anglican_doctrine }
+	}
+	OR = {
+		$FAITH_2$ = { has_doctrine = communion_anglican_doctrine }
+	}
+}
+
+faiths_are_in_protestant_christianity_group = {
+	OR = {
+		$FAITH_1$ = faith:uniting_church
+		$FAITH_1$ = { has_doctrine = communion_protestant_doctrine }
+	}
+	OR = {
+		$FAITH_2$ = { has_doctrine = communion_protestant_doctrine }
+	}
+}
+
+faiths_are_in_aboriginal_christianity_group = {
+	OR = {
+		$FAITH_1$ = faith:indigenous
+		$FAITH_1$ = { has_doctrine = communion_indigenous_doctrine }
+	}
+	OR = {
+		$FAITH_2$ = { has_doctrine = communion_indigenous_doctrine }
+	}
+}
+
+faiths_are_in_catholic_christianity_group = {
+	OR = {
+		$FAITH_1$ = faith:catholic
+		$FAITH_1$ = { has_doctrine = communion_catholic_doctrine }
+	}
+	OR = {
+		$FAITH_2$ = { has_doctrine = communion_catholic_doctrine }
+	}
+}
+
+faiths_are_in_orthodox_christianity_group = {
+	OR = {
+		$FAITH_1$ = faith:orthodox
+		$FAITH_1$ = { has_doctrine = communion_orthodox_doctrine }
+	}
+	OR = {
+		$FAITH_2$ = { has_doctrine = communion_orthodox_doctrine }
+	}
+}

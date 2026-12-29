@@ -2,7 +2,7 @@
 @illustration_generic_grass = "gfx/interface/illustrations/holding_types/temple_generic_grass.dds"
 @illustration_generic_arid = "gfx/interface/illustrations/holding_types/temple_generic_arid.dds"
 @illustration_india = "gfx/interface/illustrations/holding_types/temple_india.dds"
-@illustration_chinese = "gfx/interface/illustrations/holding_types/tgp_chinese_pagoda.dds"
+@illustration_china = "gfx/interface/illustrations/holding_types/tgp_chinese_pagoda.dds"
 @illustration_shinto = "gfx/interface/illustrations/holding_types/tgp_shinto_temple.dds"
 @illustration_seasia = "gfx/interface/illustrations/holding_types/tgp_castle_se_asia.dds"
 @illustration_islamic = "gfx/interface/illustrations/holding_types/temple_islamic.dds"
@@ -12,19 +12,17 @@
 @illustration_iberian_islamic = "gfx/interface/illustrations/holding_types/fp2_temple_iberian_islamic.dds"
 @illustration_iranian_zoroastrian = "gfx/interface/illustrations/holding_types/fp3_temple_iranian_zoroastrian.dds"
 @illustration_tengri = "gfx/interface/illustrations/holding_types/mpo_temple_steppe.dds"
-@illustration_southeast_asian_pagan = "gfx/interface/illustrations/holding_types/tgp_temple_pagan_se_asia.dds"
 
 temple_citadel_01 = {
 	construction_time = slow_construction_time
 
-	assets = {
-		#Generic Base:
+	#Meshes (Indented for readability)
+		### GENERIC ### 
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_generic_01_mesh"
 			illustration = @illustration_generic_grass
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia graphical_siberia }
 		}
 		asset = {
 			type = pdxmesh
@@ -48,48 +46,76 @@ temple_citadel_01 = {
 			graphical_regions = { "graphical_mena" }
 		}
 
-		### Orthodox ###
-
-		#Unique:
-		### Caucasian Orthodox
 		asset = {
 			type = pdxmesh
-			name = "cp6_building_caucasian_temple_orthodox_01_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_orthodox
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { caucasian_building_gfx } #+2 compared to building_mediterranean_temple_orthodox_01_mesh
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
+			name = "building_western_temple_pagan_01_mesh"
+			illustration = @illustration_northern_pagan
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "pagan_gfx" }
 		}
 
-		### Slavic Orthodox
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_eastern_slavic_temple_orthodox_01_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_orthodox
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { "east_slavic_building_gfx" } #+2 compared to base
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
-		}
 
-		#Base:
+		# TGP China
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_chinese_pagoda_01_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_china
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 0 } }
+		# 	graphical_faiths = { dharmic_gfx }
+		# 	graphical_cultures = { chinese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+		# # TGP China
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_chinese_temple_01_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_china
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 0 } }
+			
+		# 	graphical_cultures = { chinese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+		# TGP Japan
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_japanese_pagoda_01_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_china
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 0 } }
+		# 	graphical_faiths = { dharmic_gfx }
+		# 	graphical_cultures = { japanese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+		# # TGP Japan
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_japanese_temple_01_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_shinto
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 0 } }
+		# 	graphical_cultures = { japanese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+
+		### SOUTHEAST ASIA ###
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_se_asia_temple_01_mesh"
+		# 	illustration = @illustration_seasia
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/dharmic_temple" soundparameter = { "Tier" = 0 } }
+		# 	graphical_cultures = { southeast_asian_building_gfx }
+		# 	graphical_regions = { "graphical_east_asia" "graphical_mediterranean" "graphical_india" "graphical_mena" }
+		# }
+
+		### ORTHODOX ###
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_orthodox_01_mesh"
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#If you have no DLC:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia graphical_siberia }
 		}
 		asset = {
 			type = pdxmesh
@@ -97,13 +123,6 @@ temple_citadel_01 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#If you have no DLC:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
 			graphical_regions = { "graphical_mediterranean" }
 		}
 		asset = {
@@ -112,13 +131,6 @@ graphical_cultures = { #Note this is all the graphical cultures that have unique
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#If you have no DLC:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
 			graphical_regions = { "graphical_india" }
 		}
 		asset = {
@@ -127,39 +139,73 @@ graphical_cultures = { #Note this is all the graphical cultures that have unique
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
 			graphical_regions = { "graphical_mena" }
 		}
 
-		### Catholic ###
-#Unique:
-		### Western Catholic
+		### CATHOLIC ###
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_christian_01_mesh"
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { western_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
-
-		### Italian Catholic
 		asset = {
 			type = pdxmesh
-			name = "cp6_building_italian_temple_christian_01_mesh"
-			requires_dlc_flag = holy_buildings
+			name = "building_mediterranean_temple_christian_01_mesh"
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" } #+1
-			graphical_cultures = { mediterranean_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
+			graphical_faiths = { "catholic_gfx" }
+			graphical_regions = { "graphical_mediterranean" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_indian_temple_christian_01_mesh"
+			illustration = @illustration_christian
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "catholic_gfx" }
+			graphical_regions = { "graphical_india" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_mena_temple_christian_01_mesh"
+			illustration = @illustration_christian
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "catholic_gfx" }
+			graphical_regions = { "graphical_mena" }
+		}
+
+		### ISLAMIC ###
+		asset = {
+			type = pdxmesh
+			name = "building_western_temple_islamic_01_mesh"
+			illustration = @illustration_islamic
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "islamic_gfx" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_mediterranean_temple_islamic_01_mesh"
+			illustration = @illustration_islamic
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "islamic_gfx" }
+			graphical_regions = { "graphical_mediterranean" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_indian_temple_islamic_01_mesh"
+			illustration = @illustration_islamic
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "islamic_gfx" }
+			graphical_regions = { "graphical_india" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_mena_temple_islamic_01_mesh"
+			illustration = @illustration_islamic
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "islamic_gfx" }
+			graphical_regions = { "graphical_mena" }
 		}
 
 		# FP2 Catholic variant for Iberia
@@ -169,462 +215,63 @@ graphical_cultures = { western_building_gfx } #+2
 			requires_dlc_flag = the_fate_of_iberia
 			illustration = @illustration_iberian_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" } #+1
-			graphical_cultures = { iberian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia  } #+4
+			graphical_faiths = { "catholic_gfx" }
+			graphical_cultures = { iberian_building_gfx }
+			graphical_regions = { graphical_mediterranean }
 		}
 
-		#Base:
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_christian_01_mesh"
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia graphical_siberia }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_mediterranean_temple_christian_01_mesh"
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
-			graphical_regions = { "graphical_mediterranean" }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_indian_temple_christian_01_mesh"
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
-			graphical_regions = { "graphical_india" }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_mena_temple_christian_01_mesh"
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
-			graphical_regions = { "graphical_mena" }
-		}
-
-		### Zoroastrian ###
-		#Iranian
-		asset = {
-			type = entity
-			name = "fp3_building_persian_temple_01_a_01_entity"
-			requires_dlc_flag = legacy_of_persia
-			illustration = @illustration_iranian_zoroastrian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "zoroastrian_gfx" } #+1
-			graphical_cultures = { iranian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-		#Base:
-		asset = {
-			type = entity
-			name = "fp3_building_persian_temple_01_a_01_entity"
-			requires_dlc_flag = legacy_of_persia
-			illustration = @illustration_iranian_zoroastrian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "zoroastrian_gfx" } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Zoroastrian
-				tibetan_building_gfx southeast_asian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-
-		### Islamic ###
-		#Unique:
-		### FP2 Islamic variant for Iberia
+		# FP2 Islamic variant for Iberia
 		asset = {
 			type = pdxmesh
 			name = "fp2_building_iberian_mosque_01_mesh"
 			requires_dlc_flag = the_fate_of_iberia
 			illustration = @illustration_iberian_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" } #+1
-			graphical_cultures = { iberian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-
-		### Southeast Asian Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_se_asia_temple_islamic_01_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "islamic_gfx" }
-graphical_cultures = { southeast_asian_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
+			graphical_cultures = { iberian_building_gfx }
+			graphical_regions = { graphical_mediterranean }
 		}
 
-		### Persian Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_persian_temple_islamic_01_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" } #+1
-			graphical_cultures = { iranian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
+		# # FP3 Zoroastrian
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "building_mena_temple_islamic_01_mesh"
+		# 	requires_dlc_flag = legacy_of_persia
+		# 	illustration = @illustration_islamic
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
+		# 	graphical_faiths = { "islamic_gfx" }
+		# 	graphical_cultures = { iranian_building_gfx }
+		# 	graphical_regions = { graphical_mena }
+		# }
+		# asset = {
+		# 	type = entity
+		# 	name = "fp3_building_persian_temple_01_a_01_entity"
+		# 	requires_dlc_flag = legacy_of_persia
+		# 	illustration = @illustration_iranian_zoroastrian
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
+		# 	graphical_faiths = { "zoroastrian_gfx" }
+		# 	graphical_cultures = { iranian_building_gfx }
+		# 	graphical_regions = { graphical_mena }
+		# }
 
-		### African Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_african_temple_islamic_01_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { african_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
-		}
-
-		### Turkish Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_turkish_temple_islamic_01_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { steppe_building_gfx byzantine_building_gfx }  
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
-		}
-
-		### Indian Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_indian_temple_islamic_01_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { indian_building_gfx tibetan_building_gfx }  
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
-		}
-		#General:
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_islamic_01_mesh"
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx
-				iberian_building_gfx southeast_asian_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia graphical_siberia }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_mediterranean_temple_islamic_01_mesh"
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-}
-			graphical_regions = { "graphical_mediterranean" }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_indian_temple_islamic_01_mesh"
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-}
-			graphical_regions = { "graphical_india" }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_mena_temple_islamic_01_mesh"
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-}
-			graphical_regions = { "graphical_mena" }
-		}
-
-		### Tengri ###
+		# MPO Tengri
 		asset = {
 			type = entity
 			name = "mpo_mongol_temple_01_entity"
 			illustration = @illustration_tengri
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "tengrism_gfx" } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Tengri
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
+			graphical_faiths = { "tengrism_gfx" }
 		}
 
-		### Kamuyism
-		asset = {
-			type = entity
-			name = "building_emishi_temple_01_entity"
-			illustration = @illustration_shinto
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			requires_dlc_flag = north_pacific_attire
-			graphical_faiths = { "kamuyism_gfx" } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its kamuyism
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-
-		asset = { #Emishi temple is also used as a fallback for Emishi building gfx cultures for pagan_gfx
-			type = entity
-			name = "building_emishi_temple_01_entity"
-			illustration = @illustration_shinto
-soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-		requires_dlc_flag = north_pacific_attire
-graphical_faiths = { "pagan_gfx" } #+1
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its kamuyism
-				emishi_building_gfx amuric_building_gfx
-			}
-graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-
-		asset = { #Also fallback for pagans in the steppe
-			type = entity
-			name = "mpo_mongol_temple_01_entity"
-			illustration = @illustration_tengri
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "tengrism_gfx" "pagan_gfx" } #+1
-			graphical_cultures = { steppe_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-
-		### Shinto ###
-		#Uniquely Japanese:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_japanese_temple_01_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_shinto 
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { shinto_gfx } #+1
-			graphical_cultures = { japanese_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-		#Generic:
-		asset = { #Same used everywhere that shinto exists
-			type = pdxmesh
-			name = "tgp_building_japanese_temple_01_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_shinto 
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				shinto_gfx
-				#DLC Fallback
-				kamuyism_gfx
-			} #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Shinto
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-
-		### Non-European pagan
+		# TGP Asian Pagan
 		asset = {
 			type = pdxmesh
 			name = "tgp_building_se_asia_pagan_temple_01_mesh"
 			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_southeast_asian_pagan
+			illustration = @illustration_china
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				pagan_gfx
-			}
-			graphical_cultures = { japanese_building_gfx indian_building_gfx southeast_asian_building_gfx chinese_building_gfx african_building_gfx tibetan_building_gfx mena_building_gfx iranian_building_gfx arabic_group_building_gfx berber_group_building_gfx  } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_east_asia graphical_siberia } #+4
-		}
-
-		#Generic Pagan:
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_pagan_01_mesh"
-			illustration = @illustration_northern_pagan
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "pagan_gfx" } #+1
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_pagan_01_mesh"
-			illustration = @illustration_northern_pagan
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				pagan_gfx
-				#DLC Fallback:
-				kamuyism_gfx
-			} #+1
-			graphical_cultures = {
-				western_building_gfx byzantine_building_gfx
-				#DLC Fallback:
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx japanese_building_gfx indian_building_gfx southeast_asian_building_gfx chinese_building_gfx african_building_gfx tibetan_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx
-				iranian_building_gfx iberian_building_gfx mediterranean_building_gfx norse_building_gfx
-			} #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-
-
-		### Sinitic ###
-		#Unique:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_chinese_temple_01_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_chinese
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { sinitic_gfx } #+1
-			graphical_cultures = { chinese_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-		#Base:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_chinese_temple_01_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_chinese
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { sinitic_gfx } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Sinitic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-
-		### Dharmic ###
-		#All Dharmics try to use the General Tempel Citadel look
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_se_asia_temple_01_mesh"
-			illustration = @illustration_seasia
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "dharmic_gfx" }
-			graphical_cultures = { indian_building_gfx southeast_asian_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
-		}
-
-		#Tibetan Graphical Culture
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_tibetan_temple_dharmic_01_mesh"
-			illustration = @illustration_india
-			requires_dlc_flag = holy_buildings
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/dharmic_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "dharmic_gfx" }
-			graphical_cultures = { tibetan_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-		#General:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_se_asia_temple_01_mesh"
-			illustration = @illustration_seasia
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				"dharmic_gfx"
-				#DLC Fallbacks:
-				sinitic_gfx shinto_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Dharmic
-				iranian_building_gfx african_building_gfx steppe_building_gfx
-				east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				southeast_asian_building_gfx tibetan_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia graphical_siberia graphical_mediterranean graphical_india graphical_mena }
-		}
+			graphical_faiths = { pagan_gfx }
+			graphical_regions = { graphical_east_asia graphical_india }
 		}
 
 	can_construct_potential = {
@@ -704,7 +351,7 @@ graphical_regions = { graphical_western graphical_mena graphical_india graphical
 	province_terrain_modifier = {
 		parameter = castle_holding_fort_level_in_jungle_bonus
 		terrain = jungle
-		additional_fort_level = 1
+		additional_fort_level = castle_holding_fort_level_in_jungle_bonus_value
 	}
 
 	province_terrain_modifier = {
@@ -750,7 +397,7 @@ graphical_regions = { graphical_western graphical_mena graphical_india graphical
 				}
 				faith = {
 					change_fervor = {
-						value = notable_fervor_gain
+						value = 5
 						desc = fervor_gain_built_temple_holding
 					}
 				}
@@ -758,7 +405,7 @@ graphical_regions = { graphical_western graphical_mena graphical_india graphical
 			else = {
 				faith = {
 					change_fervor = {
-						value = trivial_fervor_gain
+						value = 1
 						desc = fervor_gain_built_temple_holding
 					}
 				}
@@ -926,15 +573,13 @@ graphical_regions = { graphical_western graphical_mena graphical_india graphical
 temple_citadel_02 = {
 	construction_time = slow_construction_time
 
-	assets = {
+	#Meshes (Indented for readability)
 		### GENERIC ###
-#Generic Base:
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_generic_01_mesh"
 			illustration = @illustration_generic_grass
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
-graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
 		asset = {
 			type = pdxmesh
@@ -958,46 +603,76 @@ graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 			graphical_regions = { "graphical_mena" }
 		}
 
-### Orthodox ###
-		#Unique:
-		### Caucasian Orthodox
 		asset = {
 			type = pdxmesh
-			name = "cp6_building_caucasian_temple_orthodox_01_mesh"
-		requires_dlc_flag = holy_buildings
-illustration = @illustration_orthodox
-soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
-		graphical_faiths = { "orthodox_gfx" }
-		graphical_cultures = { caucasian_building_gfx } #+2 compared to building_mediterranean_temple_orthodox_01_mesh
-graphical_regions = { "graphical_mediterranean" }
+			name = "building_western_temple_pagan_01_mesh"
+			illustration = @illustration_northern_pagan
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "pagan_gfx" }
 		}
 
-		### Slavic Orthodox
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_eastern_slavic_temple_orthodox_01_mesh"
-			requires_dlc_flag = holy_buildings
-illustration = @illustration_orthodox
-soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
-		graphical_faiths = { "orthodox_gfx" }
-		graphical_cultures = { "east_slavic_building_gfx" } #+2 compared to base
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-		#Base:
+
+		# TGP China
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_chinese_pagoda_01_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_china
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 1 } }
+		# 	graphical_faiths = { dharmic_gfx }
+		# 	graphical_cultures = { chinese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+		# # TGP China
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_chinese_temple_01_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_china
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 1 } }
+			
+		# 	graphical_cultures = { chinese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+		# # TGP Japan
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_japanese_pagoda_01_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_china
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 1 } }
+		# 	graphical_faiths = { dharmic_gfx }
+		# 	graphical_cultures = { japanese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+		# # TGP Japan
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_japanese_temple_01_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_shinto
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 1 } }
+		# 	graphical_cultures = { japanese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+
+		# ### SOUTHEAST ASIA ###
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_se_asia_temple_02_mesh"
+		# 	illustration = @illustration_seasia
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/dharmic_temple" soundparameter = { "Tier" = 1 } }
+		# 	graphical_cultures = { southeast_asian_building_gfx }
+		# 	graphical_regions = { "graphical_east_asia" "graphical_mediterranean" "graphical_india" "graphical_mena" }
+		# }
+
+		### ORTHODOX ###
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_orthodox_01_mesh"
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
 		asset = {
 			type = pdxmesh
@@ -1005,13 +680,6 @@ graphical_cultures = { #Note this is all the graphical cultures that have unique
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
 			graphical_regions = { "graphical_mediterranean" }
 		}
 		asset = {
@@ -1020,13 +688,6 @@ graphical_cultures = { #Note this is all the graphical cultures that have unique
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
 			graphical_regions = { "graphical_india" }
 		}
 		asset = {
@@ -1035,39 +696,73 @@ graphical_cultures = { #Note this is all the graphical cultures that have unique
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
 			graphical_regions = { "graphical_mena" }
 		}
 
-		### Catholic ###
-#Unique:
-		### Western Catholic
+		### CATHOLIC ###
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_christian_01_mesh"
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { western_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
-
-		### Italian Catholic
 		asset = {
 			type = pdxmesh
-			name = "cp6_building_italian_temple_christian_01_mesh"
-			requires_dlc_flag = holy_buildings
+			name = "building_mediterranean_temple_christian_01_mesh"
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" } #+1
-			graphical_cultures = { mediterranean_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
+			graphical_faiths = { "catholic_gfx" }
+			graphical_regions = { "graphical_mediterranean" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_indian_temple_christian_01_mesh"
+			illustration = @illustration_christian
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "catholic_gfx" }
+			graphical_regions = { "graphical_india" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_mena_temple_christian_01_mesh"
+			illustration = @illustration_christian
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "catholic_gfx" }
+			graphical_regions = { "graphical_mena" }
+		}
+
+		### ISLAMIC ###
+		asset = {
+			type = pdxmesh
+			name = "building_western_temple_islamic_01_mesh"
+			illustration = @illustration_islamic
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "islamic_gfx" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_mediterranean_temple_islamic_01_mesh"
+			illustration = @illustration_islamic
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "islamic_gfx" }
+			graphical_regions = { "graphical_mediterranean" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_indian_temple_islamic_01_mesh"
+			illustration = @illustration_islamic
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "islamic_gfx" }
+			graphical_regions = { "graphical_india" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_mena_temple_islamic_01_mesh"
+			illustration = @illustration_islamic
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
+			graphical_faiths = { "islamic_gfx" }
+			graphical_regions = { "graphical_mena" }
 		}
 
 		# FP2 Catholic variant for Iberia
@@ -1077,459 +772,62 @@ graphical_cultures = { western_building_gfx } #+2
 			requires_dlc_flag = the_fate_of_iberia
 			illustration = @illustration_iberian_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" } #+1
-			graphical_cultures = { iberian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-		#General:
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_christian_01_mesh"
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_mediterranean_temple_christian_01_mesh"
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
-			graphical_regions = { "graphical_mediterranean" }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_indian_temple_christian_01_mesh"
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
-			graphical_regions = { "graphical_india" }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_mena_temple_christian_01_mesh"
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
-			graphical_regions = { "graphical_mena" }
+			graphical_cultures = { iberian_building_gfx }
+			graphical_regions = { graphical_mediterranean }
 		}
 
-		### Zoroastrian ###
-		#Unique:
-		asset = {
-			type = entity
-			name = "fp3_building_persian_temple_01_a_01_entity"
-			requires_dlc_flag = legacy_of_persia
-			illustration = @illustration_iranian_zoroastrian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "zoroastrian_gfx" } #+1
-			graphical_cultures = { iranian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-		#Base:
-		asset = {
-			type = entity
-			name = "fp3_building_persian_temple_01_a_01_entity"
-			requires_dlc_flag = legacy_of_persia
-			illustration = @illustration_iranian_zoroastrian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "zoroastrian_gfx" } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Zoroastrian
-				tibetan_building_gfx southeast_asian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		### Islamic ###
-		#Unique:
-		### FP2 Islamic variant for Iberia
+		# FP2 Islamic variant for Iberia
 		asset = {
 			type = pdxmesh
 			name = "fp2_building_iberian_mosque_01_mesh"
 			requires_dlc_flag = the_fate_of_iberia
 			illustration = @illustration_iberian_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" } #+1
-			graphical_cultures = { iberian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		### Southeast Asian Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_se_asia_temple_islamic_01_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "islamic_gfx" }
-graphical_cultures = { southeast_asian_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
+			graphical_cultures = { iberian_building_gfx }
+			graphical_regions = { graphical_mediterranean }
 		}
 
-		### Persian Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_persian_temple_islamic_01_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" } #+1
-			graphical_cultures = { iranian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
+		# # FP3 Zoroastrian
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "building_mena_temple_islamic_01_mesh"
+		# 	requires_dlc_flag = legacy_of_persia
+		# 	illustration = @illustration_islamic
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
+		# 	graphical_faiths = { "islamic_gfx" }
+		# 	graphical_cultures = { iranian_building_gfx }
+		# 	graphical_regions = { graphical_mena }
+		# }
+		# asset = {
+		# 	type = entity
+		# 	name = "fp3_building_persian_temple_01_a_01_entity"
+		# 	requires_dlc_flag = legacy_of_persia
+		# 	illustration = @illustration_iranian_zoroastrian
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
+		# 	graphical_faiths = { "zoroastrian_gfx" }
+		# 	graphical_cultures = { iranian_building_gfx }
+		# 	graphical_regions = { graphical_mena }
+		# }
 
-		### African Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_african_temple_islamic_01_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { african_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-
-		### Turkish Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_turkish_temple_islamic_01_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { steppe_building_gfx byzantine_building_gfx }  
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-
-		### Indian Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_indian_temple_islamic_01_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { indian_building_gfx tibetan_building_gfx }  
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-		#General:
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_islamic_01_mesh"
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx
-				iberian_building_gfx southeast_asian_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_mediterranean_temple_islamic_01_mesh"
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-}
-			graphical_regions = { "graphical_mediterranean" }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_indian_temple_islamic_01_mesh"
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-}
-			graphical_regions = { "graphical_india" }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_mena_temple_islamic_01_mesh"
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-}
-			graphical_regions = { "graphical_mena" }
-		}
-
-		### Tengri ###
-
-
+		# MPO Tengri
 		asset = {
 			type = entity
 			name = "mpo_mongol_temple_01_entity"
 			illustration = @illustration_tengri
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "tengrism_gfx" } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Tengri
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
+			graphical_faiths = { "tengrism_gfx" }
 		}
-		### Kamuyism
-		asset = {
-			type = entity
-			name = "building_emishi_temple_01_entity"
-			illustration = @illustration_shinto
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			requires_dlc_flag = north_pacific_attire
-			graphical_faiths = { "kamuyism_gfx" } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its kamuyism
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-
-		asset = { #Emishi temple is also used as a fallback for Emishi building gfx cultures for pagan_gfx
-			type = entity
-			name = "building_emishi_temple_01_entity"
-			illustration = @illustration_shinto
-soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-		requires_dlc_flag = north_pacific_attire
-graphical_faiths = { "pagan_gfx" } #+1
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its kamuyism
-				emishi_building_gfx amuric_building_gfx
-			}
-graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-
-		asset = {
-			type = entity
-			name = "mpo_mongol_temple_01_entity"
-			illustration = @illustration_tengri
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "tengrism_gfx" "pagan_gfx" } #+1
-			graphical_cultures = { steppe_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		### Shinto ###
-		#Unique:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_japanese_temple_01_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_shinto 
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { shinto_gfx } #+1
-			graphical_cultures = { japanese_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_east_asia } #+4
-		}
-		#Base:
-		asset = { #Same used everywhere that shinto exists
-			type = pdxmesh
-			name = "tgp_building_japanese_temple_01_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_shinto 
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				shinto_gfx
-				#DLC Fallback
-				kamuyism_gfx
-			} #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Shinto
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		### Non-European pagan
+		# TGP Asian Pagan
 		asset = {
 			type = pdxmesh
 			name = "tgp_building_se_asia_pagan_temple_01_mesh"
 			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_southeast_asian_pagan
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_pagan_temple" soundparameter = { "Tier" = 0 } }
+			illustration = @illustration_china
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_pagan_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { pagan_gfx }
-			graphical_cultures = { japanese_building_gfx indian_building_gfx southeast_asian_building_gfx chinese_building_gfx african_building_gfx tibetan_building_gfx mena_building_gfx iranian_building_gfx arabic_group_building_gfx berber_group_building_gfx  }  #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_east_asia } #+4
-		}
-
-		#Generic Pagan:
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_pagan_01_mesh"
-			illustration = @illustration_northern_pagan
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "pagan_gfx" } #+1
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_pagan_01_mesh"
-			illustration = @illustration_northern_pagan
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				pagan_gfx
-				#DLC Fallback:
-				kamuyism_gfx
-			} #+1
-			graphical_cultures = {
-				western_building_gfx byzantine_building_gfx
-				#DLC Fallback:
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx japanese_building_gfx indian_building_gfx southeast_asian_building_gfx chinese_building_gfx african_building_gfx tibetan_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx
-				iranian_building_gfx iberian_building_gfx mediterranean_building_gfx norse_building_gfx
-			} #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-
-
-		### Sinitic ###
-		#Unique:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_chinese_temple_01_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_chinese
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { sinitic_gfx } #+1
-			graphical_cultures = { chinese_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-		#Base:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_chinese_temple_01_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_chinese
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { sinitic_gfx } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Sinitic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		### Dharmic ###
-		#All Dharmics try to use the General Tempel Citadel look
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_se_asia_temple_02_mesh"
-			illustration = @illustration_seasia
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "dharmic_gfx" }
-			graphical_cultures = { indian_building_gfx southeast_asian_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
-		}
-		#Tibetan Graphical Culture
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_tibetan_temple_dharmic_01_mesh"
-			illustration = @illustration_india
-			requires_dlc_flag = holy_buildings
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/dharmic_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "dharmic_gfx" }
-			graphical_cultures = { tibetan_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-		#General:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_se_asia_temple_02_mesh"
-			illustration = @illustration_seasia
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				"dharmic_gfx"
-				#DLC Fallbacks:
-				sinitic_gfx shinto_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Dharmic
-				iranian_building_gfx african_building_gfx steppe_building_gfx
-				east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				southeast_asian_building_gfx tibetan_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia graphical_siberia graphical_mediterranean graphical_india graphical_mena }
-}
+			graphical_regions = { graphical_east_asia graphical_india }
 		}
 
 	can_construct_potential = {
@@ -1616,7 +914,7 @@ graphical_regions = { graphical_western graphical_mena graphical_india graphical
 	province_terrain_modifier = {
 		parameter = castle_holding_fort_level_in_jungle_bonus
 		terrain = jungle
-		additional_fort_level = 2
+		additional_fort_level = castle_holding_fort_level_in_jungle_bonus_value
 	}
 
 	province_terrain_modifier = {
@@ -1646,7 +944,7 @@ graphical_regions = { graphical_western graphical_mena graphical_india graphical
 				}
 				faith = {
 					change_fervor = {
-						value = small_fervor_gain
+						value = 2
 						desc = fervor_gain_upgraded_temple_holding_culture_parameter
 					}
 				}
@@ -1700,21 +998,6 @@ graphical_regions = { graphical_western graphical_mena graphical_india graphical
 				mandala_upgraded_temple_holding_effect = yes
 			}
 		}
-
-		# Building Oath
-		hidden_effect = {
-			if = {
-				limit = {
-					county.holder = {
-						has_character_modifier = oath_of_buildings
-					}
-				}
-				county.holder = { save_scope_as = holder }
-				add_random_economic_building_effect = yes
-				add_random_military_building_effect = yes
-				add_random_fortification_building_effect = yes
-			}
-		}
 	}
 
 	ai_value = {
@@ -1753,147 +1036,195 @@ graphical_regions = { graphical_western graphical_mena graphical_india graphical
 temple_citadel_03 = {
 	construction_time = slow_construction_time
 
-	assets = {
+	#Meshes (Indented for readability)
 		### GENERIC ###
-#Generic Base:
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_generic_02_mesh"
 			illustration = @illustration_generic_grass
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
-graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 1 } }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_mediterranean_temple_generic_02_mesh"
 			illustration = @illustration_generic_grass
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 1 } }
 			graphical_regions = { "graphical_mediterranean" }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_indian_temple_generic_02_mesh"
 			illustration = @illustration_generic_arid
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 1 } }
 			graphical_regions = { "graphical_india" }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_mena_temple_generic_02_mesh"
 			illustration = @illustration_generic_arid
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 1 } }
 			graphical_regions = { "graphical_mena" }
 		}
 
-### Orthodox ###
-		#Unique:
-		### Caucasian Orthodox
 		asset = {
 			type = pdxmesh
-			name = "cp6_building_caucasian_temple_orthodox_02_mesh"
-		requires_dlc_flag = holy_buildings
-illustration = @illustration_orthodox
-soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
-		graphical_faiths = { "orthodox_gfx" }
-		graphical_cultures = { caucasian_building_gfx } #+2 compared to building_mediterranean_temple_orthodox_01_mesh
-graphical_regions = { "graphical_mediterranean" }
+			name = "building_western_temple_pagan_02_mesh"
+			illustration = @illustration_northern_pagan
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "pagan_gfx" }
 		}
 
-		### Slavic Orthodox
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_eastern_slavic_temple_orthodox_02_mesh"
-			requires_dlc_flag = holy_buildings
-illustration = @illustration_orthodox
-soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
-		graphical_faiths = { "orthodox_gfx" }
-		graphical_cultures = { "east_slavic_building_gfx" } #+2 compared to base
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-		#Base:
+		# TGP China
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_chinese_pagoda_02_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_china
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 2 } }
+		# 	graphical_faiths = { dharmic_gfx }
+		# 	graphical_cultures = { chinese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+		# # TGP China
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_chinese_temple_02_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_china
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 2 } }
+			
+		# 	graphical_cultures = { chinese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+		# # TGP Japan
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_japanese_pagoda_02_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_china
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 2 } }
+		# 	graphical_faiths = { dharmic_gfx }
+		# 	graphical_cultures = { japanese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+		# # TGP Japan
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_japanese_temple_02_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_shinto
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 2 } }
+		# 	graphical_cultures = { japanese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+
+		# ### SOUTHEAST ASIA ###
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_se_asia_temple_03_mesh"
+		# 	illustration = @illustration_seasia
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/dharmic_temple" soundparameter = { "Tier" = 2 } }
+		# 	graphical_cultures = { southeast_asian_building_gfx }
+		# 	graphical_regions = { "graphical_east_asia" "graphical_mediterranean" "graphical_india" "graphical_mena" }
+		# }
+
+		### ORTHODOX ###
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_orthodox_02_mesh"
 			illustration = @illustration_orthodox
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#If you have no DLC:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_mediterranean_temple_orthodox_02_mesh"
 			illustration = @illustration_orthodox
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#If you have no DLC:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
 			graphical_regions = { "graphical_mediterranean" }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_indian_temple_orthodox_02_mesh"
 			illustration = @illustration_orthodox
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#If you have no DLC:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
 			graphical_regions = { "graphical_india" }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_mena_temple_orthodox_02_mesh"
 			illustration = @illustration_orthodox
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
 			graphical_regions = { "graphical_mena" }
 		}
 
-		### Catholic ###
-### Western Catholic
+		### CATHOLIC ###
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_christian_02_mesh"
 			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { western_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
-
-		### Italian Catholic
 		asset = {
 			type = pdxmesh
-			name = "cp6_building_italian_temple_christian_02_mesh"
-			requires_dlc_flag = holy_buildings
+			name = "building_mediterranean_temple_christian_02_mesh"
 			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" } #+1
-			graphical_cultures = { mediterranean_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "catholic_gfx" }
+			graphical_regions = { "graphical_mediterranean" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_indian_temple_christian_02_mesh"
+			illustration = @illustration_christian
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "catholic_gfx" }
+			graphical_regions = { "graphical_india" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_mena_temple_christian_02_mesh"
+			illustration = @illustration_christian
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "catholic_gfx" }
+			graphical_regions = { "graphical_mena" }
+		}
+
+		### ISLAMIC ###
+		asset = {
+			type = pdxmesh
+			name = "building_western_temple_islamic_02_mesh"
+			illustration = @illustration_islamic
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "islamic_gfx" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_mediterranean_temple_islamic_02_mesh"
+			illustration = @illustration_islamic
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "islamic_gfx" }
+			graphical_regions = { "graphical_mediterranean" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_indian_temple_islamic_02_mesh"
+			illustration = @illustration_islamic
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "islamic_gfx" }
+			graphical_regions = { "graphical_india" }
+		}
+		asset = {
+			type = pdxmesh
+			name = "building_mena_temple_islamic_02_mesh"
+			illustration = @illustration_islamic
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "islamic_gfx" }
+			graphical_regions = { "graphical_mena" }
 		}
 
 		# FP2 Catholic variant for Iberia
@@ -1902,462 +1233,63 @@ graphical_cultures = { western_building_gfx } #+2
 			name = "fp2_building_iberian_christian_02_mesh"
 			requires_dlc_flag = the_fate_of_iberia
 			illustration = @illustration_iberian_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" } #+1
-			graphical_cultures = { iberian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-		#Base:
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_christian_02_mesh"
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_mediterranean_temple_christian_02_mesh"
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
-			graphical_regions = { "graphical_mediterranean" }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_indian_temple_christian_02_mesh"
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
-			graphical_regions = { "graphical_india" }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_mena_temple_christian_02_mesh"
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
-			graphical_regions = { "graphical_mena" }
+			graphical_cultures = { iberian_building_gfx }
+			graphical_regions = { graphical_mediterranean }
 		}
 
-		### Zoroastrian ###
-		#Unique:
-		asset = {
-			type = entity
-			name = "fp3_building_persian_temple_02_a_01_entity"
-			requires_dlc_flag = legacy_of_persia
-			illustration = @illustration_iranian_zoroastrian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "zoroastrian_gfx" } #+1
-			graphical_cultures = { iranian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-		#Base:
-		asset = {
-			type = entity
-			name = "fp3_building_persian_temple_02_a_01_entity"
-			requires_dlc_flag = legacy_of_persia
-			illustration = @illustration_iranian_zoroastrian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			} #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Zoroastrian
-				tibetan_building_gfx southeast_asian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		### Islamic ###
-		### FP2 Islamic variant for Iberia
+		# FP2 Islamic variant for Iberia
 		asset = {
 			type = pdxmesh
 			name = "fp2_building_iberian_mosque_02_mesh"
 			requires_dlc_flag = the_fate_of_iberia
 			illustration = @illustration_iberian_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" } #+1
-			graphical_cultures = { iberian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		### Southeast Asian Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_se_asia_temple_islamic_02_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "islamic_gfx" }
-graphical_cultures = { southeast_asian_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
+			graphical_cultures = { iberian_building_gfx }
+			graphical_regions = { graphical_mediterranean }
 		}
 
-		### Persian Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_persian_temple_islamic_02_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" } #+1
-			graphical_cultures = { iranian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
+		# FP3 Zoroastrian
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "building_mena_temple_islamic_02_mesh"
+		# 	requires_dlc_flag = legacy_of_persia
+		# 	illustration = @illustration_islamic
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
+		# 	graphical_faiths = { "islamic_gfx" }
+		# 	graphical_cultures = { iranian_building_gfx }
+		# 	graphical_regions = { graphical_mena }
+		# }
+		# asset = {
+		# 	type = entity
+		# 	name = "fp3_building_persian_temple_02_a_01_entity"
+		# 	requires_dlc_flag = legacy_of_persia
+		# 	illustration = @illustration_iranian_zoroastrian
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
+		# 	graphical_faiths = { "zoroastrian_gfx" }
+		# 	graphical_cultures = { iranian_building_gfx }
+		# 	graphical_regions = { graphical_mena }
+		# }
 
-		### African Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_african_temple_islamic_02_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { african_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-
-		### Turkish Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_turkish_temple_islamic_02_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { steppe_building_gfx }  
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-
-		### Indian Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_indian_temple_islamic_02_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { indian_building_gfx tibetan_building_gfx }  
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-		#General:
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_islamic_02_mesh"
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx
-				iberian_building_gfx southeast_asian_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_mediterranean_temple_islamic_02_mesh"
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx
-				iberian_building_gfx southeast_asian_building_gfx
-}
-			graphical_regions = { "graphical_mediterranean" }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_indian_temple_islamic_02_mesh"
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx
-				iberian_building_gfx southeast_asian_building_gfx
-}
-			graphical_regions = { "graphical_india" }
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_mena_temple_islamic_02_mesh"
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx southeast_asian_building_gfx
-}
-			graphical_regions = { "graphical_mena" }
-		}
-
-		### Tengri ###
+		# MPO Tengri
 		asset = {
 			type = entity
 			name = "mpo_mongol_temple_01_entity"
 			illustration = @illustration_tengri
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "tengrism_gfx" } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Tengri
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
+			graphical_faiths = { "tengrism_gfx" }
 		}
-
-		### Kamuyism
-		asset = {
-			type = entity
-			name = "building_emishi_temple_02_entity"
-			illustration = @illustration_shinto
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			requires_dlc_flag = north_pacific_attire
-			graphical_faiths = { "kamuyism_gfx" } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its kamuyism
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-
-		asset = { #Emishi temple is also used as a fallback for Emishi building gfx cultures for pagan_gfx
-			type = entity
-			name = "building_emishi_temple_02_entity"
-			illustration = @illustration_shinto
-soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-		requires_dlc_flag = north_pacific_attire
-graphical_faiths = { "pagan_gfx" } #+1
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its kamuyism
-				emishi_building_gfx amuric_building_gfx
-			}
-graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-
-		asset = {
-			type = entity
-			name = "mpo_mongol_temple_01_entity"
-			illustration = @illustration_tengri
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "tengrism_gfx" "pagan_gfx" } #+1
-			graphical_cultures = { steppe_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		### Shinto ###
-		#Unique:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_japanese_temple_02_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_shinto 
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { shinto_gfx } #+1
-			graphical_cultures = { japanese_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-		#Base:
-		asset = { #Same used everywhere that shinto exists
-			type = pdxmesh
-			name = "tgp_building_japanese_temple_02_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_shinto 
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				shinto_gfx
-				#DLC Fallback
-				kamuyism_gfx
-			} #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Shinto
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-		### Non-European pagan
+		# TGP Asian Pagan
 		asset = {
 			type = pdxmesh
 			name = "tgp_building_se_asia_pagan_temple_02_mesh"
 			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_southeast_asian_pagan
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_pagan_temple" soundparameter = { "Tier" = 0 } }
+			illustration = @illustration_china
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_pagan_temple" soundparameter = { "Tier" = 2 } }
 			graphical_faiths = { pagan_gfx }
-			graphical_cultures = { japanese_building_gfx indian_building_gfx southeast_asian_building_gfx chinese_building_gfx african_building_gfx tibetan_building_gfx mena_building_gfx iranian_building_gfx arabic_group_building_gfx berber_group_building_gfx  } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_east_asia } #+4
-		}
-		#Generic Pagan:
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_pagan_02_mesh"
-			illustration = @illustration_northern_pagan
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "pagan_gfx" } #+1
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_pagan_02_mesh"
-			illustration = @illustration_northern_pagan
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				pagan_gfx
-				#DLC Fallback:
-				kamuyism_gfx
-			} #+1
-			graphical_cultures = {
-				western_building_gfx byzantine_building_gfx
-				#DLC Fallback:
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx japanese_building_gfx indian_building_gfx southeast_asian_building_gfx chinese_building_gfx african_building_gfx tibetan_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx
-				iranian_building_gfx iberian_building_gfx mediterranean_building_gfx norse_building_gfx
-			} #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-
-
-		### Sinitic ###
-		#Unique:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_chinese_temple_02_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_chinese
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { sinitic_gfx } #+1
-			graphical_cultures = { chinese_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-		#Base:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_chinese_temple_02_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_chinese
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { sinitic_gfx } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Sinitic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		#All Dharmics try to use the General Tempel Citadel look
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_se_asia_temple_03_mesh"
-			illustration = @illustration_seasia
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "dharmic_gfx" }
-			graphical_cultures = { indian_building_gfx southeast_asian_building_gfx chinese_building_gfx japanese_building_gfx }
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia graphical_mediterranean graphical_india graphical_mena }
-		}
-
-		#Tibetan Graphical Culture
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_tibetan_temple_dharmic_01_mesh"
-			illustration = @illustration_india
-			requires_dlc_flag = holy_buildings
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/dharmic_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "dharmic_gfx" }
-			graphical_cultures = { tibetan_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-
-		#General:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_se_asia_temple_03_mesh"
-			illustration = @illustration_seasia
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				"dharmic_gfx"
-				#DLC Fallbacks:
-				sinitic_gfx shinto_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Dharmic
-				iranian_building_gfx african_building_gfx steppe_building_gfx
-				east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				southeast_asian_building_gfx tibetan_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia graphical_mediterranean graphical_india graphical_mena }
-}
+			graphical_regions = { graphical_east_asia graphical_india }
 		}
 
 	can_construct_potential = {
@@ -2444,7 +1376,7 @@ graphical_regions = { graphical_western graphical_mena graphical_india graphical
 	province_terrain_modifier = {
 		parameter = castle_holding_fort_level_in_jungle_bonus
 		terrain = jungle
-		additional_fort_level = 3
+		additional_fort_level = castle_holding_fort_level_in_jungle_bonus_value
 	}
 
 	province_terrain_modifier = {
@@ -2474,7 +1406,7 @@ graphical_regions = { graphical_western graphical_mena graphical_india graphical
 				}
 				faith = {
 					change_fervor = {
-						value = small_fervor_gain
+						value = 2
 						desc = fervor_gain_upgraded_temple_holding_culture_parameter
 					}
 				}
@@ -2556,615 +1488,259 @@ graphical_regions = { graphical_western graphical_mena graphical_india graphical
 temple_citadel_04 = {
 	construction_time = slow_construction_time
 
-	assets = {
+	#Meshes (Indented for readability)
 		### GENERIC ###
-#Generic Base:
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_generic_02_mesh"
 			illustration = @illustration_generic_grass
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
-graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 1 } }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_mediterranean_temple_generic_02_mesh"
 			illustration = @illustration_generic_grass
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 1 } }
 			graphical_regions = { "graphical_mediterranean" }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_indian_temple_generic_02_mesh"
 			illustration = @illustration_generic_arid
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 1 } }
 			graphical_regions = { "graphical_india" }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_mena_temple_generic_02_mesh"
 			illustration = @illustration_generic_arid
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 1 } }
 			graphical_regions = { "graphical_mena" }
 		}
 
-### Orthodox ###
-		#Unique:
-		### Caucasian Orthodox
 		asset = {
 			type = pdxmesh
-			name = "cp6_building_caucasian_temple_orthodox_02_mesh"
-		requires_dlc_flag = holy_buildings
-illustration = @illustration_orthodox
-soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
-		graphical_faiths = { "orthodox_gfx" }
-		graphical_cultures = { caucasian_building_gfx } #+2 compared to building_mediterranean_temple_orthodox_01_mesh
-graphical_regions = { "graphical_mediterranean" }
+			name = "building_western_temple_pagan_02_mesh"
+			illustration = @illustration_northern_pagan
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "pagan_gfx" }
 		}
 
-		### Slavic Orthodox
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_eastern_slavic_temple_orthodox_02_mesh"
-			requires_dlc_flag = holy_buildings
-illustration = @illustration_orthodox
-soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
-		graphical_faiths = { "orthodox_gfx" }
-		graphical_cultures = { "east_slavic_building_gfx" } #+2 compared to base
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-		#Base:
+		# TGP China
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_chinese_pagoda_02_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_china
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 3 } }
+		# 	graphical_faiths = { dharmic_gfx }
+		# 	graphical_cultures = { chinese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+		# # TGP China
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_chinese_temple_02_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_china
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 3 } }
+			
+		# 	graphical_cultures = { chinese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+		# # TGP Japan
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_japanese_pagoda_02_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_china
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 3 } }
+		# 	graphical_faiths = { dharmic_gfx }
+		# 	graphical_cultures = { japanese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+		# # TGP Japan
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_japanese_temple_02_mesh"
+		# 	requires_dlc_flag = all_under_heaven
+		# 	illustration = @illustration_shinto
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 3 } }
+		# 	graphical_cultures = { japanese_building_gfx }
+		# 	graphical_regions = { graphical_east_asia }
+		# }
+
+		# ### SOUTHEAST ASIA ###
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "tgp_building_se_asia_temple_04_mesh"
+		# 	illustration = @illustration_seasia
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/dharmic_temple" soundparameter = { "Tier" = 3 } }
+		# 	graphical_cultures = { southeast_asian_building_gfx }
+		# 	graphical_regions = { "graphical_east_asia" "graphical_mediterranean" "graphical_india" "graphical_mena" }
+		# }
+
+		### ORTHODOX ###
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_orthodox_02_mesh"
 			illustration = @illustration_orthodox
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#If you have no DLC:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_mediterranean_temple_orthodox_02_mesh"
 			illustration = @illustration_orthodox
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#If you have no DLC:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
 			graphical_regions = { "graphical_mediterranean" }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_indian_temple_orthodox_02_mesh"
 			illustration = @illustration_orthodox
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#If you have no DLC:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
 			graphical_regions = { "graphical_india" }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_mena_temple_orthodox_02_mesh"
 			illustration = @illustration_orthodox
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "orthodox_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
-				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#If you have no DLC:
-				east_slavic_building_gfx caucasian_building_gfx
-			}
 			graphical_regions = { "graphical_mena" }
 		}
 
-		### Catholic ###
-#Unique:
-		### Western Catholic
+		### CATHOLIC ###
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_christian_02_mesh"
 			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { western_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
-		}
-
-		### Italian Catholic
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_italian_temple_christian_02_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" } #+1
-			graphical_cultures = { mediterranean_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		# FP2 Catholic variant for Iberia
-		asset = {
-			type = pdxmesh
-			name = "fp2_building_iberian_christian_02_mesh"
-			requires_dlc_flag = the_fate_of_iberia
-			illustration = @illustration_iberian_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" } #+1
-			graphical_cultures = { iberian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-		#Base:
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_christian_02_mesh"
-			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_mediterranean_temple_christian_02_mesh"
 			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
 			graphical_regions = { "graphical_mediterranean" }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_indian_temple_christian_02_mesh"
 			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
 			graphical_regions = { "graphical_india" }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_mena_temple_christian_02_mesh"
 			illustration = @illustration_christian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 1 } }
 			graphical_faiths = { "catholic_gfx" }
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC fallbacks:
-				iberian_building_gfx mediterranean_building_gfx western_building_gfx
-			}
 			graphical_regions = { "graphical_mena" }
 		}
 
-		### Zoroastrian ###
-		#Unique:
-		asset = {
-			type = entity
-			name = "fp3_building_persian_temple_02_a_01_entity"
-			requires_dlc_flag = legacy_of_persia
-			illustration = @illustration_iranian_zoroastrian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "zoroastrian_gfx" } #+1
-			graphical_cultures = { iranian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-		#Base:
-		asset = {
-			type = entity
-			name = "fp3_building_persian_temple_02_a_01_entity"
-			requires_dlc_flag = legacy_of_persia
-			illustration = @illustration_iranian_zoroastrian
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "zoroastrian_gfx" } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Zoroastrian
-				tibetan_building_gfx southeast_asian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-
-		### Islamic ###
-		#Unique:
-		### FP2 Islamic variant for Iberia
-		asset = {
-			type = pdxmesh
-			name = "fp2_building_iberian_mosque_02_mesh"
-			requires_dlc_flag = the_fate_of_iberia
-			illustration = @illustration_iberian_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" } #+1
-			graphical_cultures = { iberian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		### Southeast Asian Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_se_asia_temple_islamic_02_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" }
-graphical_cultures = { southeast_asian_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-
-		### Persian Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_persian_temple_islamic_02_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" } #+1
-			graphical_cultures = { iranian_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		### African Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_african_temple_islamic_02_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { african_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-
-		### Turkish Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_turkish_temple_islamic_02_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { steppe_building_gfx byzantine_building_gfx }  
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-
-		### Indian Mosques
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_indian_temple_islamic_02_mesh"
-			requires_dlc_flag = holy_buildings
-			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { indian_building_gfx tibetan_building_gfx }  
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-
-		#General:
+		### ISLAMIC ###
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_islamic_02_mesh"
 			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx
-				iberian_building_gfx southeast_asian_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "islamic_gfx" }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_mediterranean_temple_islamic_02_mesh"
 			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-}
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "islamic_gfx" }
 			graphical_regions = { "graphical_mediterranean" }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_indian_temple_islamic_02_mesh"
 			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-}
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "islamic_gfx" }
 			graphical_regions = { "graphical_india" }
 		}
 		asset = {
 			type = pdxmesh
 			name = "building_mena_temple_islamic_02_mesh"
 			illustration = @illustration_islamic
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-"islamic_gfx"
-				#Dlc fallback
-				zoroastrian_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Islamic
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-}
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "islamic_gfx" }
 			graphical_regions = { "graphical_mena" }
 		}
-		
-		
-		### Tengri ###
+		# FP2 Catholic variant for Iberia
+		asset = {
+			type = pdxmesh
+			name = "fp2_building_iberian_christian_02_mesh"
+			requires_dlc_flag = the_fate_of_iberia
+			illustration = @illustration_iberian_christian
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "catholic_gfx" }
+			graphical_cultures = { iberian_building_gfx }
+			graphical_regions = { graphical_mediterranean }
+		}
+
+		# FP2 Islamic variant for Iberia
+		asset = {
+			type = pdxmesh
+			name = "fp2_building_iberian_mosque_02_mesh"
+			requires_dlc_flag = the_fate_of_iberia
+			illustration = @illustration_iberian_islamic
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
+			graphical_faiths = { "islamic_gfx" }
+			graphical_cultures = { iberian_building_gfx }
+			graphical_regions = { graphical_mediterranean }
+		}
+
+		# # FP3 Zoroastrian
+		# asset = {
+		# 	type = pdxmesh
+		# 	name = "building_mena_temple_islamic_02_mesh"
+		# 	requires_dlc_flag = legacy_of_persia
+		# 	illustration = @illustration_islamic
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
+		# 	graphical_faiths = { "islamic_gfx" }
+		# 	graphical_cultures = { iranian_building_gfx }
+		# 	graphical_regions = { graphical_mena }
+		# }
+		# asset = {
+		# 	type = entity
+		# 	name = "fp3_building_persian_temple_02_a_01_entity"
+		# 	requires_dlc_flag = legacy_of_persia
+		# 	illustration = @illustration_iranian_zoroastrian
+		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 1 } }
+		# 	graphical_faiths = { "zoroastrian_gfx" }
+		# 	graphical_cultures = { iranian_building_gfx }
+		# 	graphical_regions = { graphical_mena }
+		# }
+
+		# MPO Tengri
 		asset = {
 			type = entity
 			name = "mpo_mongol_temple_01_entity"
 			illustration = @illustration_tengri
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "tengrism_gfx" } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Tengri
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
+			graphical_faiths = { "tengrism_gfx" }
 		}
-
-		### Kamuyism
-		asset = {
-			type = entity
-			name = "building_emishi_temple_02_entity"
-			illustration = @illustration_shinto
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			requires_dlc_flag = north_pacific_attire
-			graphical_faiths = { "kamuyism_gfx" } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its kamuyism
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx
-				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-
-		asset = { #Emishi temple is also used as a fallback for Emishi building gfx cultures for pagan_gfx
-			type = entity
-			name = "building_emishi_temple_02_entity"
-			illustration = @illustration_shinto
-soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-		requires_dlc_flag = north_pacific_attire
-graphical_faiths = { "pagan_gfx" } #+1
-graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its kamuyism
-				emishi_building_gfx amuric_building_gfx
-			}
-graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-
-		asset = {
-			type = entity
-			name = "mpo_mongol_temple_01_entity"
-			illustration = @illustration_tengri
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "tengrism_gfx" "pagan_gfx" } #+1
-			graphical_cultures = { steppe_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		### Shinto ###
-		#Unique:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_japanese_temple_02_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_shinto 
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { shinto_gfx } #+1
-			graphical_cultures = { japanese_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-		#Base:
-		asset = { #Same used everywhere that shinto exists
-			type = pdxmesh
-			name = "tgp_building_japanese_temple_02_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_shinto 
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/japanese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				shinto_gfx
-				#DLC Fallback
-				kamuyism_gfx
-			} #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Shinto
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-
-		### Non-European pagan
+		# TGP Asian Pagan
 		asset = {
 			type = pdxmesh
 			name = "tgp_building_se_asia_pagan_temple_02_mesh"
 			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_southeast_asian_pagan
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_pagan_temple" soundparameter = { "Tier" = 0 } }
+			illustration = @illustration_china
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_pagan_temple" soundparameter = { "Tier" = 3 } }
 			graphical_faiths = { pagan_gfx }
-			graphical_cultures = { japanese_building_gfx indian_building_gfx southeast_asian_building_gfx chinese_building_gfx african_building_gfx tibetan_building_gfx mena_building_gfx iranian_building_gfx arabic_group_building_gfx berber_group_building_gfx  } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_east_asia } #+4
-		}
-
-		#Generic Pagan:
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_pagan_01_mesh"
-			illustration = @illustration_northern_pagan
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "pagan_gfx" } #+1
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
-		}
-		asset = {
-			type = pdxmesh
-			name = "building_western_temple_pagan_01_mesh"
-			illustration = @illustration_northern_pagan
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				pagan_gfx
-				#DLC Fallback:
-				kamuyism_gfx
-			} #+1
-			graphical_cultures = {
-				western_building_gfx byzantine_building_gfx
-				#DLC Fallback:
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx japanese_building_gfx indian_building_gfx southeast_asian_building_gfx chinese_building_gfx african_building_gfx tibetan_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx
-				iranian_building_gfx iberian_building_gfx mediterranean_building_gfx norse_building_gfx
-			} #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia
-			} #+4
-		}
-
-
-		### Sinitic ###
-		#Unique:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_chinese_temple_02_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_chinese
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { sinitic_gfx } #+1
-			graphical_cultures = { chinese_building_gfx } #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-		#Base:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_chinese_temple_02_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @illustration_chinese
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { sinitic_gfx } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Sinitic
-				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
-				japanese_building_gfx east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia } #+4
-		}
-
-		### Dharmic ###
-
-		#All Dharmics try to use the General Tempel Citadel look
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_se_asia_temple_04_mesh"
-			illustration = @illustration_seasia
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "dharmic_gfx" }
-			graphical_cultures = { indian_building_gfx southeast_asian_building_gfx chinese_building_gfx japanese_building_gfx }
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia graphical_mediterranean graphical_india graphical_mena }
-		}
-
-		#Tibetan Graphical Culture
-		asset = {
-			type = pdxmesh
-			name = "cp6_building_tibetan_temple_dharmic_01_mesh"
-			illustration = @illustration_india
-			requires_dlc_flag = holy_buildings
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/dharmic_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "dharmic_gfx" }
-			graphical_cultures = { tibetan_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia }
-		}
-
-		#General:
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_se_asia_temple_04_mesh"
-			illustration = @illustration_seasia
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = {
-				"dharmic_gfx"
-				#DLC Fallbacks:
-				sinitic_gfx shinto_gfx
-			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Dharmic
-				iranian_building_gfx african_building_gfx steppe_building_gfx
-				east_slavic_building_gfx caucasian_building_gfx
-				western_building_gfx mediterranean_building_gfx iberian_building_gfx byzantine_building_gfx
-				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-				#DLC Fallbacks:
-				southeast_asian_building_gfx tibetan_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
-			}
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia graphical_mediterranean graphical_india graphical_mena }
-		}
+			graphical_regions = { graphical_east_asia graphical_india }
 		}
 
 	can_construct_potential = {
@@ -3250,7 +1826,7 @@ graphical_regions = { graphical_western graphical_mena graphical_india graphical
 	province_terrain_modifier = {
 		parameter = castle_holding_fort_level_in_jungle_bonus
 		terrain = jungle
-		additional_fort_level = 4
+		additional_fort_level = castle_holding_fort_level_in_jungle_bonus_value
 	}
 
 	province_terrain_modifier = {
@@ -3280,7 +1856,7 @@ graphical_regions = { graphical_western graphical_mena graphical_india graphical
 				}
 				faith = {
 					change_fervor = {
-						value = small_fervor_gain
+						value = 2
 						desc = fervor_gain_upgraded_temple_holding_culture_parameter
 					}
 				}
@@ -3428,14 +2004,14 @@ citadel_shrine_02 = {
 
 	can_construct_potential = {
 		has_building_or_higher = temple_citadel_01
-				has_dlc = "All Under Heaven"
+		culture = {
+			has_innovation = innovation_city_planning
+		}
+		has_dlc = "All Under Heaven"
 	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
-culture = {
-			has_innovation = innovation_city_planning
-		}
 	}
 
 	cost_gold = normal_building_tier_2_cost
@@ -3473,16 +2049,13 @@ culture = {
 citadel_shrine_03 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_02
 		culture = {
 			has_innovation = innovation_manorialism
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -3523,16 +2096,13 @@ citadel_shrine_03 = {
 citadel_shrine_04 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_02
 		culture = {
 			has_innovation = innovation_manorialism
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -3573,16 +2143,13 @@ citadel_shrine_04 = {
 citadel_shrine_05 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_03
 		culture = {
 			has_innovation = innovation_windmills
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -3623,16 +2190,13 @@ citadel_shrine_05 = {
 citadel_shrine_06 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_03
 		culture = {
 			has_innovation = innovation_windmills
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -3673,16 +2237,13 @@ citadel_shrine_06 = {
 citadel_shrine_07 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_04
 		culture = {
 			has_innovation = innovation_cranes
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -3723,16 +2284,13 @@ citadel_shrine_07 = {
 citadel_shrine_08 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_03
 		culture = {
 			has_innovation = innovation_cranes
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -3844,11 +2402,6 @@ sacred_pool_02 = {
 
 	can_construct_potential = {
 		has_building_or_higher = temple_citadel_01
-has_dlc = "All Under Heaven"
-	}
-
-	can_construct_showing_failures_only = {
-		building_requirement_tribal = no
 		trigger_if = {
 			limit = {
 				NOT = {
@@ -3866,7 +2419,12 @@ has_dlc = "All Under Heaven"
 				has_cultural_parameter = may_build_sacred_pools_ahead_of_time
 			}
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
+
+	can_construct_showing_failures_only = {
+		building_requirement_tribal = no
+	}
 
 	cost_gold = normal_building_tier_2_cost
 
@@ -3909,10 +2467,6 @@ has_dlc = "All Under Heaven"
 sacred_pool_03 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_02
 		trigger_if = {
@@ -3935,7 +2489,9 @@ sacred_pool_03 = {
 				has_innovation = innovation_city_planning
 			}
 		}
-			}
+		
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -3982,10 +2538,6 @@ sacred_pool_03 = {
 sacred_pool_04 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_02
 		trigger_if = {
@@ -4008,7 +2560,8 @@ sacred_pool_04 = {
 				has_innovation = innovation_city_planning
 			}
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -4055,10 +2608,6 @@ sacred_pool_04 = {
 sacred_pool_05 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_03
 		trigger_if = {
@@ -4081,7 +2630,8 @@ sacred_pool_05 = {
 				has_innovation = innovation_manorialism
 			}
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -4128,10 +2678,6 @@ sacred_pool_05 = {
 sacred_pool_06 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_03
 		trigger_if = {
@@ -4154,7 +2700,8 @@ sacred_pool_06 = {
 				has_innovation = innovation_manorialism
 			}
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -4201,10 +2748,6 @@ sacred_pool_06 = {
 sacred_pool_07 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_04
 		trigger_if = {
@@ -4227,7 +2770,8 @@ sacred_pool_07 = {
 				has_innovation = innovation_windmills
 			}
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -4274,10 +2818,6 @@ sacred_pool_07 = {
 sacred_pool_08 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_03
 		trigger_if = {
@@ -4300,7 +2840,8 @@ sacred_pool_08 = {
 				has_innovation = innovation_windmills
 			}
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -4419,14 +2960,14 @@ vihara_halls_02 = {
 
 	can_construct_potential = {
 		has_building_or_higher = temple_citadel_01
-				has_dlc = "All Under Heaven"
+		culture = {
+			has_innovation = innovation_city_planning
+		}
+		has_dlc = "All Under Heaven"
 	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
-culture = {
-			has_innovation = innovation_city_planning
-		}
 	}
 
 	cost_gold = normal_building_tier_2_cost
@@ -4470,16 +3011,13 @@ culture = {
 vihara_halls_03 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_02
 		culture = {
 			has_innovation = innovation_manorialism
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -4526,16 +3064,13 @@ vihara_halls_03 = {
 vihara_halls_04 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_02
 		culture = {
 			has_innovation = innovation_manorialism
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -4582,16 +3117,13 @@ vihara_halls_04 = {
 vihara_halls_05 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_03
 		culture = {
 			has_innovation = innovation_windmills
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -4638,16 +3170,13 @@ vihara_halls_05 = {
 vihara_halls_06 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_03
 		culture = {
 			has_innovation = innovation_windmills
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -4694,16 +3223,13 @@ vihara_halls_06 = {
 vihara_halls_07 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_04
 		culture = {
 			has_innovation = innovation_cranes
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
@@ -4750,16 +3276,13 @@ vihara_halls_07 = {
 vihara_halls_08 = {
 	construction_time = standard_construction_time
 
-	can_construct_potential = {
-		has_dlc = "All Under Heaven"
-	}
-
 	can_construct = {
 		has_building_or_higher = temple_citadel_03
 		culture = {
 			has_innovation = innovation_cranes
 		}
-			}
+		has_dlc = "All Under Heaven"
+	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no

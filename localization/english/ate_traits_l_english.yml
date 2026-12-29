@@ -1,0 +1,25 @@
+﻿l_english:
+
+ #faith healing
+ trait_miraculously_cured:0 "Miraculously Cured"
+ trait_miraculously_cured_desc:0 "This character is a living proof that the practices of their faith can heal the body as well as the soul."
+ 
+ trait_shunned:0 "Ritually Shunned"
+ trait_shunned_desc:0 "This character has been shunned by society for their religious impiety"
+ trait_shunned_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] has been shunned from society for their religious impiety"
+ 
+
+ trait_coffee_drinker:0 "Coffee Drinker"
+ trait_coffee_drinker_desc:0 "This character regularly drinks coffee, energizing them to handle the daily grind."
+ trait_coffee_drinker_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] regularly drinks coffee, energizing [ROOT.GetCharacter.GetHerHim] to handle the daily grind."
+
+ trait_smoker:0 "Smoker"
+ trait_smoker_desc:0 "This character regularly smokes tobacco, calming their nerves at the cost of leaving them with a lingering unpleasant scent and hacking cough"
+ trait_smoker_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] regularly smokes tobacco, calming [ROOT.GetCharacter.GetHerHis] nerves at the cost of leaving [ROOT.GetCharacter.GetHerHim] with a lingering unpleasant scent and hacking cough"
+ 
+
+ #Holy Place Custodian Trait
+ trait_holy_place_custodian:0 "Custodian of the Holy Place"
+ #trait_holy_place_custodian_defined:0 "Custodian of [ROOT.Char.GetFaith.MakeScope.Var('mandatory_pilgrimage_site').GetProvince.GetTitle.GetNameNoTierNoTooltip]"
+ #trait_holy_place_custodian_desc:0 "[ROOT.GetCharacter.GetTitledFirstNameNoTooltip] rules over [ROOT.Char.GetFaith.MakeScope.Var('mandatory_pilgrimage_site').GetProvince.GetTitle.GetNameNoTierNoTooltip], the holiest place of the [ROOT.Char.GetFaith.GetAdjectiveNoTooltip] faith, and is in charge of maintaining its sacred sites."
+ #trait_holy_place_custodian_character_desc:0 "[ROOT.GetCharacter.GetTitledFirstNameNoTooltip] rules [ROOT.Char.GetFaith.MakeScope.Var('mandatory_pilgrimage_site').GetProvince.GetTitle.GetNameNoTierNoTooltip], the holiest place of the [ROOT.Char.GetFaith.GetAdjectiveNoTooltip] faith, and is in charge of maintaining its sacred sites."

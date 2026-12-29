@@ -12,7 +12,7 @@
 
 	is_shown = {
 		has_tgp_dlc_trigger = yes
-		government_has_mechanic = administrative
+		government_allows = administrative
 		highest_held_title_tier >= tier_kingdom
 		any_realm_province = {
 			geographical_region = ate_highway_region

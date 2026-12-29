@@ -663,7 +663,7 @@ consolidate_rule_decision = {
 	}
 
 	is_valid = {
-		government_has_mechanic = administrative
+		government_allows = administrative
 	}
 
 	is_valid_showing_failures_only = {
@@ -784,14 +784,14 @@ convert_to_administrative_decision = {
 		}
 		trigger_if = {
 			limit = { top_liege != this }
-			liege = { government_has_mechanic = administrative }
+			liege = { government_allows = administrative }
 		}
 	}
 
 	is_valid = {
 		trigger_if = {
 			limit = { top_liege != this }
-			liege = { government_has_mechanic = administrative }
+			liege = { government_allows = administrative }
 		}
 		trigger_else = {
 			OR = {
@@ -1326,7 +1326,7 @@ convert_to_feudalism_from_administrative_decision = {
 		# 	limit = { has_title = title:h_china }
 		# 	NOT = { government_has_flag = government_is_celestial }
 		# }
-		government_has_mechanic = administrative
+		government_allows = administrative
 		tgp_is_ceremonial_liege_trigger = no
 		tgp_is_ceremonial_regent_trigger = no
 		tgp_is_any_minister = no

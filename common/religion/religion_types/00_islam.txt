@@ -1,9 +1,8 @@
 ﻿islam_religion = {
-    religion_details = {
-        family = rf_abrahamic
-        graphical_faith = "islamic_gfx"
-        piety_icon_group = "islam"
-    }
+	family = rf_abrahamic
+
+	graphical_faith = "islamic_gfx"
+
 
 	doctrine_background_icon = core_tenet_banner_islam.dds
 	#STANDARD DOCTRINES:
@@ -48,7 +47,7 @@
 	doctrine = doctrine_funeral_stoic
 	#Coronation tradition
 	doctrine = doctrine_no_anointment
-
+	
 	doctrine = doctrine_building_mosque
 
 	#Special Doctrine for Islamic Syncretism
@@ -240,5 +239,424 @@
 
 		GHWName = ghw_jihad
 		GHWNamePlural = ghw_jihads
+	}
+
+	piety_icon_group = "islam"
+
+	faiths = {
+		ummah = {
+			color = { 0 153 0 }
+			icon = ummah
+
+			holy_site = sydney
+			holy_site = canberra
+			holy_site = broken_hill
+			holy_site = marree
+			holy_site = adelaide
+
+			doctrine = muhammad_succession_salaf_doctrine
+			religious_head = d_grand_mufti
+
+			#Tenet:
+			doctrine = tenet_pacifism
+			doctrine = tenet_adaptive
+			doctrine = tenet_literalism
+
+			#DOCTRINES:
+			doctrine = doctrine_pluralism_pluralistic 
+
+			#Leadership
+			doctrine = doctrine_spiritual_head
+		}
+		
+		ghanziyya = {
+			color = { 119 153 0 }
+			icon = ghanziyya
+			reformed_icon = ghanziyya
+			
+			holy_site = bourke
+			holy_site = broken_hill
+			holy_site = marree
+			holy_site = mildura
+			holy_site = uluru
+			
+			doctrine = unreformed_faith_doctrine
+
+			#Tenet:
+			doctrine = tenet_mendicant_preachers
+			doctrine = tenet_ancestor_worship
+			doctrine = tenet_adaptive
+
+			doctrine = muhammad_succession_salaf_doctrine
+
+			doctrine = doctrine_pluralism_pluralistic
+			doctrine = doctrine_witchcraft_shunned
+			
+			#Leadership
+			doctrine = doctrine_no_head
+			
+			localization = {
+				#HighGod
+				HighGodName = ghanziyya_high_god_name
+				HighGodNamePossessive = ghanziyya_high_god_name_possessive
+				HighGodNameSheHe = CHARACTER_SHEHE_HE
+				HighGodHerselfHimself = CHARACTER_HIMSELF
+				HighGodHerHis = CHARACTER_HERHIS_HIS
+				HighGodNameAlternate = ghanziyya_high_god_name_alternate
+				HighGodNameAlternatePossessive = ghanziyya_high_god_name_alternate_possessive
+
+				#Creator
+				CreatorName = ghanziyya_creator_god_name
+				CreatorNamePossessive = ghanziyya_creator_god_name_possessive
+				CreatorSheHe = CHARACTER_SHEHE_HE
+				CreatorHerHis = CHARACTER_HERHIS_HIS
+				CreatorHerHim = CHARACTER_HERHIM_HIM
+
+				#HealthGod
+				HealthGodName = ghanziyya_health_god_name
+				HealthGodNamePossessive = ghanziyya_health_god_name_possessive
+				HealthGodSheHe = CHARACTER_SHEHE_HE
+				HealthGodHerHis = CHARACTER_HERHIS_HIS
+				HealthGodHerHim = CHARACTER_HERHIM_HIM
+
+				#FertilityGod
+				FertilityGodName = ghanziyya_fertility_god_name
+				FertilityGodNamePossessive = ghanziyya_fertility_god_name_possessive
+				FertilityGodSheHe = CHARACTER_SHEHE_HE
+				FertilityGodHerHis = CHARACTER_HERHIS_HIS
+				FertilityGodHerHim = CHARACTER_HERHIM_HIM
+
+				#WealthGod
+				WealthGodName = ghanziyya_wealth_god_name
+				WealthGodNamePossessive = ghanziyya_wealth_god_name_possessive
+				WealthGodSheHe = CHARACTER_SHEHE_HE
+				WealthGodHerHis = CHARACTER_HERHIS_HIS
+				WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+				#HouseholdGod
+				HouseholdGodName = ghanziyya_household_god_name
+				HouseholdGodNamePossessive = ghanziyya_household_god_name_possessive
+				HouseholdGodSheHe = CHARACTER_SHEHE_HE
+				HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+				HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+				#FateGod
+				FateGodName = ghanziyya_fate_god_name
+				FateGodNamePossessive = ghanziyya_fate_god_name_possessive
+				FateGodSheHe = CHARACTER_SHEHE_HE
+				FateGodHerHis = CHARACTER_HERHIS_HIS
+				FateGodHerHim = CHARACTER_HERHIM_HIM
+
+				#KnowledgeGod
+				KnowledgeGodName = ghanziyya_knowledge_god_name
+				KnowledgeGodNamePossessive = ghanziyya_knowledge_god_name_possessive
+				KnowledgeGodSheHe = CHARACTER_SHEHE_HE
+				KnowledgeGodHerHis = CHARACTER_HERHIS_HIS
+				KnowledgeGodHerHim = CHARACTER_HERHIM_HIM
+
+				#WarGod
+				WarGodName = ghanziyya_war_god_name
+				WarGodNamePossessive = ghanziyya_war_god_name_possessive
+				WarGodSheHe = CHARACTER_SHEHE_HE
+				WarGodHerHis = CHARACTER_HERHIS_HIS
+				WarGodHerHim = CHARACTER_HERHIM_HIM
+
+				#TricksterGod
+				TricksterGodName = ghanziyya_trickster_god_name
+				TricksterGodNamePossessive = ghanziyya_trickster_god_name_possessive
+				TricksterGodSheHe = CHARACTER_SHEHE_HE
+				TricksterGodHerHis = CHARACTER_HERHIS_HIS
+				TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+				#NightGod
+				NightGodName = ghanziyya_night_god_name
+				NightGodNamePossessive = ghanziyya_night_god_name_possessive
+				NightGodSheHe = CHARACTER_SHEHE_HE
+				NightGodHerHis = CHARACTER_HERHIS_HIS
+				NightGodHerHim = CHARACTER_HERHIM_HIM
+
+				#WaterGod
+				WaterGodName = ghanziyya_water_god_name
+				WaterGodNamePossessive = ghanziyya_water_god_name_possessive
+				WaterGodSheHe = CHARACTER_SHEHE_HE
+				WaterGodHerHis = CHARACTER_HERHIS_HIS
+				WaterGodHerHim = CHARACTER_HERHIM_HIM
+
+				PantheonTerm = ghanziyya_high_god_name
+				PantheonTerm2 = ghanziyya_high_god_name
+				PantheonTerm3 = ghanziyya_high_god_name
+				PantheonTermHasHave = pantheon_term_has
+				GoodGodNames = {
+					ghanziyya_high_god_name
+					islam_good_god_the_prophet
+					islam_good_god_muhammad
+				}
+				DevilName = ghanziyya_devil_name
+				DevilNamePossessive = ghanziyya_devil_name_possessive
+				DevilSheHe = CHARACTER_SHEHE_HE
+				DevilHerHis = CHARACTER_HERHIS_HIS
+				DevilHerselfHimself = CHARACTER_HIMSELF
+				EvilGodNames = {
+					ghanziyya_devil_name
+				}
+				HouseOfWorship = ghanziyya_house_of_worship
+				HouseOfWorship2 = ghanziyya_house_of_worship
+				HouseOfWorship3 = ghanziyya_house_of_worship
+				HouseOfWorshipPlural = ghanziyya_house_of_worship_plural
+				ReligiousSymbol  = ghanziyya_religious_symbol
+				ReligiousSymbol2 = ghanziyya_religious_symbol
+				ReligiousSymbol3 = ghanziyya_religious_symbol
+				ReligiousText = ghanziyya_religious_text
+				ReligiousText2 = ghanziyya_religious_text
+				ReligiousText3 = ghanziyya_religious_text
+				ReligiousHeadName = ghanziyya_religious_head_title
+				ReligiousHeadTitleName = ghanziyya_religious_head_title_name
+				DevoteeMale = ghanziyya_devotee
+				DevoteeMalePlural = ghanziyya_devotee_plural
+				DevoteeFemale = ghanziyya_devotee
+				DevoteeFemalePlural = ghanziyya_devotee_plural
+				DevoteeNeuter = ghanziyya_devotee
+				DevoteeNeuterPlural = ghanziyya_devotee_plural
+				PriestMale = ghanziyya_priest
+				PriestMalePlural = ghanziyya_priest_plural
+				PriestFemale = ghanziyya_priest
+				PriestFemalePlural = ghanziyya_priest_plural
+				PriestNeuter = ghanziyya_priest
+				PriestNeuterPlural = ghanziyya_priest_plural
+				AltPriestTermPlural = ghanziyya_priest_alternate_plural
+				BishopMale = ghanziyya_bishop
+				BishopMalePlural = ghanziyya_bishop_plural
+				BishopFemale = ghanziyya_bishop
+				BishopFemalePlural = ghanziyya_bishop_plural
+				BishopNeuter = ghanziyya_bishop
+				BishopNeuterPlural = ghanziyya_bishop_plural
+				DivineRealm = ghanziyya_positive_afterlife
+				DivineRealm2 = ghanziyya_positive_afterlife
+				DivineRealm3 = ghanziyya_positive_afterlife
+				PositiveAfterLife = ghanziyya_positive_afterlife
+				PositiveAfterLife2 = ghanziyya_positive_afterlife
+				PositiveAfterLife3 = ghanziyya_positive_afterlife
+				NegativeAfterLife = ghanziyya_negative_afterlife
+				NegativeAfterLife2 = ghanziyya_negative_afterlife
+				NegativeAfterLife3 = ghanziyya_negative_afterlife
+				DeathDeityName = ghanziyya_death_deity_name
+				DeathDeityNamePossessive = ghanziyya_death_deity_name_possessive
+				DeathDeitySheHe = CHARACTER_SHEHE_HE
+				DeathDeityHerHis = CHARACTER_HERHIS_HIS
+				WitchGodName = christianity_witchgodname_iblis
+				WitchGodNamePossessive = christianity_witchgodname_iblis_possessive
+				WitchGodHerHis = CHARACTER_HERHIS_HIS
+				WitchGodSheHe = CHARACTER_SHEHE_HE
+				WitchGodHerHim = CHARACTER_HERHIM_HIM
+			}
+		}
+		
+		alawite = {
+			color = { 0.2 0.4 0.1 }
+			icon = alawite
+
+			holy_site = coburg
+			holy_site = hume
+			holy_site = sydney
+			holy_site = hobart
+			holy_site = marree
+
+			doctrine = tenet_esotericism
+			doctrine = tenet_reincarnation
+			doctrine = tenet_false_conversion_sanction
+
+			#Shia
+			#No head of faith
+			#Monogamy
+			#Free divorce
+			#Adultery is a crime
+			#Clergy - equal
+			doctrine = muhammad_succession_salaf_doctrine 
+			doctrine = doctrine_monogamy
+			doctrine = doctrine_divorce_allowed
+			doctrine = doctrine_adultery_men_crime
+			doctrine = doctrine_no_head
+			doctrine = doctrine_adultery_women_crime
+			doctrine = doctrine_clerical_gender_either
+			doctrine = doctrine_pilgrimage_forbidden
+
+			localization = {		
+				PriestMale = islam_shia_priest
+				PriestMalePlural = islam_shia_priest_plural
+				PriestFemale = islam_shia_priest
+				PriestFemalePlural = islam_shia_priest_plural
+				PriestNeuter = islam_shia_priest
+				PriestNeuterPlural = islam_shia_priest_plural
+				ReligiousHeadName = islam_shia_religious_head_title
+				ReligiousHeadTitleName = islam_shia_religious_head_title_name
+			}
+		}
+		
+		hussainiyya = {
+			color = { 226 51 54 }
+			icon = hussainiyya
+			#<a href='https://pngtree.com/freepng/ya-hussain-red-flag_8924298.html'>png image from pngtree.com/</a>#
+			
+			holy_site = coburg
+			holy_site = sydney
+			holy_site = marree
+			holy_site = paramatta
+			holy_site = brisbane
+
+			#Tenet:
+			doctrine = tenet_fair_go
+			doctrine = tenet_struggle_submission
+			doctrine = tenet_unionist_syncretism
+
+			doctrine = muhammad_succession_shia_doctrine 
+			
+			doctrine = doctrine_pluralism_fundamentalist
+			doctrine = doctrine_witchcraft_shunned
+			
+			#Leadership
+			doctrine = doctrine_temporal_head
+			doctrine = doctrine_pilgrimage_encouraged
+		}
+
+		akhirahtiyya = {
+			color = { 255 255 255 }
+			icon = akhirahtiyya
+			
+			holy_site = coburg
+			holy_site = sydney
+			holy_site = marree
+			holy_site = paramatta
+			holy_site = hume
+
+			#Tenet:
+			doctrine = tenet_legalism
+			doctrine = tenet_religious_legal_pronouncements
+			doctrine = tenet_pastoral_isolation 
+
+			doctrine = doctrine_pluralism_fundamentalist
+			
+			#Leadership
+			doctrine = doctrine_no_head
+			doctrine = doctrine_pilgrimage_forbidden
+		}
+		
+		johnniyya = {
+			color = { 148 166 23 }
+			icon = johniyya
+
+			religious_head = d_johnny_caliph
+
+			holy_site = sorrento
+			holy_site = melbourne
+			holy_site = broken_hill
+			holy_site = canberra
+			holy_site = hume
+			holy_site = marree
+
+			#Tenet:
+			doctrine = tenet_memorial_syncretism
+			doctrine = tenet_struggle_submission
+			doctrine = tenet_lest_we_forget
+			
+			#Special Tolerance
+			doctrine = muhammad_succession_ustrali_doctrine
+			
+			#Leadership
+			doctrine = doctrine_monogamy
+			doctrine = doctrine_temporal_head
+			doctrine = doctrine_pilgrimage_mandatory
+			doctrine = doctrine_clerical_function_recruitment
+			doctrine = doctrine_kinslaying_any_dynasty_member_crime
+		}
+	
+		rubaiyatti = {
+			color = { 0.2 0.7 0.1 }
+			icon = nizari
+			#religious_head = d_nizari
+
+			holy_site = adelaide
+			holy_site = sydney
+			holy_site = marree
+			holy_site = paramatta
+			holy_site = hume
+
+			doctrine = tenet_religious_legal_pronouncements
+			doctrine = tenet_false_conversion_sanction
+			# Fedayeen, else Struggle & Submission
+			doctrine_selection_pair = {
+				requires_dlc_flag = legacy_of_persia
+				doctrine = tenet_fp3_fedayeen
+				fallback_doctrine = tenet_struggle_submission
+			}
+
+			#Special Tolerance
+			doctrine = muhammad_succession_ustrali_doctrine
+			
+			#Hereditary clerical succession
+			doctrine = doctrine_clerical_succession_spiritual_fixed_appointment
+
+			localization = {		
+				PriestMale = islam_shia_priest
+				PriestMalePlural = islam_shia_priest_plural
+				PriestFemale = islam_shia_priest
+				PriestFemalePlural = islam_shia_priest_plural
+				PriestNeuter = islam_shia_priest
+				PriestNeuterPlural = islam_shia_priest_plural
+				ReligiousHeadName = islam_shia_religious_head_title
+				ReligiousHeadTitleName = islam_shia_religious_head_title_name
+			}
+
+			holy_order_names = {
+				{ name = "holy_order_hashshashin" }
+			}
+		}
+		fianziyya = {
+			color = { 0 167 154 }
+			icon = fianziyya
+			
+			# Tenets
+			doctrine = tenet_adaptive
+			doctrine = tenet_alexandrian_catechism
+			doctrine = tenet_pacifism
+			
+			# Main
+			doctrine = doctrine_gender_equal
+			doctrine = doctrine_pluralism_pluralistic 
+			doctrine = doctrine_spiritual_head
+			doctrine = doctrine_pilgrimage_encouraged
+			
+			# Crimes
+			doctrine = doctrine_homosexuality_accepted
+
+			# Regional Tolerance
+			doctrine = special_doctrine_treaty_of_waitangi
+			
+			religious_head = d_fianz
+			
+			holy_site = auckland
+			holy_site = canterbury
+			holy_site = nz_wellington
+			holy_site = nz_hamilton
+			holy_site = palmerston_north
+			holy_site = dunedin
+			
+			holy_order_names = {
+				{ name = "holy_order_new_zealand_muslim_association" }
+				{ name = "holy_order_south_auckland_muslim_association" }
+				{ name = "holy_order_waikato_muslim_association" }
+				{ name = "holy_order_manawatu_muslim_association" }
+				{ name = "holy_order_muslim_association_of_new_zealand" }
+				{ name = "holy_order_muslim_association_of_canterbury" }
+				{ name = "holy_order_otago_muslim_association" }
+				{ name = "holy_order_anjuman_himayat_al_islam" }
+				{ name = "holy_order_ahmadiyya_jamaat_new_zealand" }	
+				{ name = "holy_order_southland_muslim_association" }
+			}
+			
+			localization = {
+			ReligiousHeadName = "fianziyya_religious_head_name"
+			ReligiousHeadTitleName = "fianziyya_religious_head_title"
+			}
+		}
 	}
 }

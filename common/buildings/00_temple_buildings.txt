@@ -15,7 +15,7 @@
 
 temple_01 = {
 	construction_time = slow_construction_time
-
+		
 	assets = {
 		#Generic Base:
 		#Note Generic Base is only used for cultures that lack culturally unique temples for at least one faith - if they do then they must have an entry for graphical_faiths for all other religions.
@@ -47,8 +47,8 @@ temple_01 = {
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
 			graphical_regions = { "graphical_mena" }
 		}
-
-		### Orthodox ###
+		
+### Orthodox ###
 
 		#Unique:
 		### Caucasian Orthodox
@@ -62,7 +62,7 @@ temple_01 = {
 			graphical_cultures = { caucasian_building_gfx } #+2 compared to building_mediterranean_temple_orthodox_01_mesh
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
-
+		
 		### Slavic Orthodox
 		asset = {
 			type = pdxmesh
@@ -74,7 +74,7 @@ temple_01 = {
 			graphical_cultures = { "east_slavic_building_gfx" } #+2 compared to base
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
-
+		
 		#Base:
 		asset = {
 			type = pdxmesh
@@ -82,7 +82,7 @@ temple_01 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -97,7 +97,7 @@ temple_01 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -112,7 +112,7 @@ temple_01 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -127,7 +127,7 @@ temple_01 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -136,9 +136,9 @@ temple_01 = {
 			}
 			graphical_regions = { "graphical_mena" }
 		}
-
+		
 		### Catholic ###
-		#Unique:
+#Unique:
 		### Western Catholic
 		asset = {
 			type = pdxmesh
@@ -146,7 +146,7 @@ temple_01 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { western_building_gfx } #+2
+graphical_cultures = { western_building_gfx } #+2
 			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
 
@@ -196,7 +196,7 @@ temple_01 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
 				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -211,7 +211,7 @@ temple_01 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
 				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -226,7 +226,7 @@ temple_01 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
 				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -235,7 +235,7 @@ temple_01 = {
 			}
 			graphical_regions = { "graphical_mena" }
 		}
-
+		
 		### Zoroastrian ###
 		#Iranian
 		asset = {
@@ -287,7 +287,7 @@ temple_01 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { southeast_asian_building_gfx }
+graphical_cultures = { southeast_asian_building_gfx }
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
 
@@ -365,7 +365,7 @@ temple_01 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
-				"islamic_gfx"
+"islamic_gfx"
 				#Dlc fallback
 				zoroastrian_gfx
 			}
@@ -375,7 +375,7 @@ temple_01 = {
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
 				#DLC Fallbacks:
 				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-			}
+}
 			graphical_regions = { "graphical_mediterranean" }
 		}
 		asset = {
@@ -384,7 +384,7 @@ temple_01 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
-				"islamic_gfx"
+"islamic_gfx"
 				#Dlc fallback
 				zoroastrian_gfx
 			}
@@ -394,7 +394,7 @@ temple_01 = {
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
 				#DLC Fallbacks:
 				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-			}
+}
 			graphical_regions = { "graphical_india" }
 		}
 		asset = {
@@ -403,7 +403,7 @@ temple_01 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
-				"islamic_gfx"
+"islamic_gfx"
 				#Dlc fallback
 				zoroastrian_gfx
 			}
@@ -413,12 +413,12 @@ temple_01 = {
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
 				#DLC Fallbacks:
 				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-			}
+}
 			graphical_regions = { "graphical_mena" }
 		}
 
 		### Tengri ###
-		asset = { 
+		asset = {
 			type = entity
 			name = "mpo_mongol_temple_01_entity"
 			illustration = @illustration_tengri
@@ -429,12 +429,12 @@ temple_01 = {
 				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
 				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
+}
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
 		}
 
 		### Kamuyism
-		asset = { 
+		asset = {
 			type = entity
 			name = "building_emishi_temple_01_entity"
 			illustration = @illustration_shinto
@@ -454,20 +454,20 @@ temple_01 = {
 			type = entity
 			name = "building_emishi_temple_01_entity"
 			illustration = @illustration_shinto
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
+soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
 			requires_dlc_flag = north_pacific_attire
-			graphical_faiths = { "pagan_gfx" } #+1
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its kamuyism 
+graphical_faiths = { "pagan_gfx" } #+1
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its kamuyism 
 				emishi_building_gfx amuric_building_gfx
 			}
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
+graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
 		}
 
 		asset = { #Tengri is also fallback for pagans in the steppe
 			type = entity
 			name = "mpo_mongol_temple_01_entity"
 			illustration = @illustration_tengri
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } } 
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/pagan_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "tengrism_gfx" "pagan_gfx"} #+1
 			graphical_cultures = { steppe_building_gfx } #+2
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
@@ -722,7 +722,7 @@ temple_01 = {
 	}
 
 
-
+		
 	can_construct_potential = {
 		barony_cannot_construct_holding = no
 		scope:holder = {
@@ -808,12 +808,7 @@ temple_01 = {
 		parameter = government_is_mandala
 		monthly_piety = 0.01
 	}
-
-	province_rite_modifier = {
-		parameter = tenet_tax_increase_per_piety_level
-		tax_per_piety_level = 0.1
-	}
-
+	
 	# AUS added
 	province_terrain_modifier = {
 		parameter = fluvial_rule_holdings
@@ -826,33 +821,6 @@ temple_01 = {
 	type_icon = "icon_building_monastic_schools.dds"
 
 	on_complete = {
-		save_scope_as = temple_location
-		county.holder ?= {
-			# By God Alone - Secular Faith & Rite: raising a temple lifts a demon's torment (0048)...
-			if = {
-				limit = { has_character_modifier = pam_sf_demon_torment_modifier }
-				send_interface_toast = {
-					type = event_toast_effect_good
-					title = pam_sf_demon_torment_lifted_toast
-					left_icon = this
-					remove_character_modifier = pam_sf_demon_torment_modifier
-					change_spiritual_fulfillment = major_spiritual_fulfillment_value
-				}
-			}
-			# ...and a first church fires the consecration event (0020).
-			if = {
-				limit = {
-					pam_secular_faith_christian_actor_trigger = yes
-					NOT = { has_character_flag = pam_sf_first_church_consecrated }
-				}
-				root.county = { save_scope_as = pam_sf_consecrated_county }
-				#Delayed so it doesn't happen simultaneous with order creation
-				trigger_event = {
-					id = pam_secular_faith_events.0020
-					days = 2
-				} 
-			}
-		}
 		if = {
 			limit = {
 				county.holder.culture = {
@@ -873,6 +841,7 @@ temple_01 = {
 		else = {
 			county.holder ?= { add_piety = massive_piety_gain }
 		}
+		save_scope_as = temple_location
 		if = {
 			limit = {
 				county.holder.culture = {
@@ -881,7 +850,7 @@ temple_01 = {
 			}
 			county.holder.faith = {
 				change_fervor = {
-					value = notable_fervor_gain
+					value = 5
 					desc = fervor_gain_built_temple_holding
 				}
 			}
@@ -889,7 +858,7 @@ temple_01 = {
 		else = {
 			county.holder.faith = {
 				change_fervor = {
-					value = trivial_fervor_gain
+					value = 1
 					desc = fervor_gain_built_temple_holding
 				}
 			}
@@ -1072,16 +1041,16 @@ temple_01 = {
 
 temple_02 = {
 	construction_time = slow_construction_time
-
-	assets = {
+		
+assets = {
 		### GENERIC ###
-		#Generic Base:
+#Generic Base:
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_generic_01_mesh"
 			illustration = @illustration_generic_grass
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
+graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
 		asset = {
 			type = pdxmesh
@@ -1104,8 +1073,8 @@ temple_02 = {
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
 			graphical_regions = { "graphical_mena" }
 		}
-
-		### Orthodox ###
+		
+### Orthodox ###
 		#Unique:
 		### Caucasian Orthodox
 		asset = {
@@ -1118,7 +1087,7 @@ temple_02 = {
 			graphical_cultures = { caucasian_building_gfx } #+2 compared to building_mediterranean_temple_orthodox_01_mesh
 			graphical_regions = { "graphical_mediterranean" }
 		}
-
+		
 		### Slavic Orthodox
 		asset = {
 			type = pdxmesh
@@ -1137,7 +1106,7 @@ temple_02 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -1152,7 +1121,7 @@ temple_02 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -1167,7 +1136,7 @@ temple_02 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -1182,7 +1151,7 @@ temple_02 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -1193,7 +1162,7 @@ temple_02 = {
 		}
 
 		### Catholic ###
-		#Unique:
+#Unique:
 		### Western Catholic
 		asset = {
 			type = pdxmesh
@@ -1201,7 +1170,7 @@ temple_02 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { western_building_gfx } #+2
+graphical_cultures = { western_building_gfx } #+2
 			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
 
@@ -1250,7 +1219,7 @@ temple_02 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
 				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -1265,7 +1234,7 @@ temple_02 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
 				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -1280,7 +1249,7 @@ temple_02 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
 				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -1341,7 +1310,7 @@ temple_02 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { southeast_asian_building_gfx }
+graphical_cultures = { southeast_asian_building_gfx }
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
 
@@ -1419,7 +1388,7 @@ temple_02 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
-				"islamic_gfx"
+"islamic_gfx"
 				#Dlc fallback
 				zoroastrian_gfx
 			}
@@ -1429,7 +1398,7 @@ temple_02 = {
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
 				#DLC Fallbacks:
 				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-			}
+}
 			graphical_regions = { "graphical_mediterranean" }
 		}
 		asset = {
@@ -1438,7 +1407,7 @@ temple_02 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
-				"islamic_gfx"
+"islamic_gfx"
 				#Dlc fallback
 				zoroastrian_gfx
 			}
@@ -1448,7 +1417,7 @@ temple_02 = {
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
 				#DLC Fallbacks:
 				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-			}
+}
 			graphical_regions = { "graphical_india" }
 		}
 		asset = {
@@ -1457,7 +1426,7 @@ temple_02 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
-				"islamic_gfx"
+"islamic_gfx"
 				#Dlc fallback
 				zoroastrian_gfx
 			}
@@ -1467,7 +1436,7 @@ temple_02 = {
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
 				#DLC Fallbacks:
 				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-			}
+}
 			graphical_regions = { "graphical_mena" }
 		}
 
@@ -1553,7 +1522,7 @@ temple_02 = {
 				chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
 				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
+}
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
 		}
 
@@ -1566,7 +1535,7 @@ temple_02 = {
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/sea_pagan_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { pagan_gfx }
 			graphical_cultures = { japanese_building_gfx indian_building_gfx southeast_asian_building_gfx chinese_building_gfx african_building_gfx tibetan_building_gfx mena_building_gfx iranian_building_gfx arabic_group_building_gfx berber_group_building_gfx  }  #+2
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_east_asia } #+4
+graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_east_asia } #+4
 		}
 
 		#Generic Pagan:
@@ -1766,7 +1735,7 @@ temple_02 = {
 			}
 			graphical_regions = { "graphical_mena" }
 		}
-	}
+		}
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -1831,12 +1800,7 @@ temple_02 = {
 		parameter = government_is_mandala
 		monthly_piety = 0.02
 	}
-
-	province_rite_modifier = {
-		parameter = tenet_tax_increase_per_piety_level
-		tax_per_piety_level = 0.1
-	}
-
+	
 	# AUS added
 	province_terrain_modifier = {
 		parameter = fluvial_rule_holdings
@@ -1864,7 +1828,7 @@ temple_02 = {
 			}
 			county.holder.faith = {
 				change_fervor = {
-					value = small_fervor_gain
+					value = 2
 					desc = fervor_gain_upgraded_temple_holding_culture_parameter
 				}
 			}
@@ -1939,16 +1903,16 @@ temple_02 = {
 
 temple_03 = {
 	construction_time = slow_construction_time
-
-	assets = {
+		
+assets = {
 		### GENERIC ###
-		#Generic Base:
+#Generic Base:
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_generic_02_mesh"
 			illustration = @illustration_generic_grass
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
+graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
 		asset = {
 			type = pdxmesh
@@ -1971,8 +1935,8 @@ temple_03 = {
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
 			graphical_regions = { "graphical_mena" }
 		}
-
-		### Orthodox ###
+		
+### Orthodox ###
 		#Unique:
 		### Caucasian Orthodox
 		asset = {
@@ -1985,7 +1949,7 @@ temple_03 = {
 			graphical_cultures = { caucasian_building_gfx } #+2 compared to building_mediterranean_temple_orthodox_01_mesh
 			graphical_regions = { "graphical_mediterranean" }
 		}
-
+		
 		### Slavic Orthodox
 		asset = {
 			type = pdxmesh
@@ -2004,7 +1968,7 @@ temple_03 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -2019,7 +1983,7 @@ temple_03 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -2034,7 +1998,7 @@ temple_03 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -2049,7 +2013,7 @@ temple_03 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -2058,16 +2022,16 @@ temple_03 = {
 			}
 			graphical_regions = { "graphical_mena" }
 		}
-
+		
 		### Catholic ###
-		### Western Catholic
+### Western Catholic
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_christian_02_mesh"
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { western_building_gfx } #+2
+graphical_cultures = { western_building_gfx } #+2
 			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
 
@@ -2116,7 +2080,7 @@ temple_03 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
 				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -2131,7 +2095,7 @@ temple_03 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
 				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -2146,7 +2110,7 @@ temple_03 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
 				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -2155,7 +2119,7 @@ temple_03 = {
 			}
 			graphical_regions = { "graphical_mena" }
 		}
-
+		
 		### Zoroastrian ###
 		#Unique:
 		asset = {
@@ -2206,7 +2170,7 @@ temple_03 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { southeast_asian_building_gfx }
+graphical_cultures = { southeast_asian_building_gfx }
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
 
@@ -2284,7 +2248,7 @@ temple_03 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
-				"islamic_gfx"
+"islamic_gfx"
 				#Dlc fallback
 				zoroastrian_gfx
 			}
@@ -2295,7 +2259,7 @@ temple_03 = {
 				#DLC Fallbacks:
 				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx
 				iberian_building_gfx southeast_asian_building_gfx
-			}
+}
 			graphical_regions = { "graphical_mediterranean" }
 		}
 		asset = {
@@ -2304,7 +2268,7 @@ temple_03 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
-				"islamic_gfx"
+"islamic_gfx"
 				#Dlc fallback
 				zoroastrian_gfx
 			}
@@ -2315,7 +2279,7 @@ temple_03 = {
 				#DLC Fallbacks:
 				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx
 				iberian_building_gfx southeast_asian_building_gfx
-			}
+}
 			graphical_regions = { "graphical_india" }
 		}
 		asset = {
@@ -2324,7 +2288,7 @@ temple_03 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
-				"islamic_gfx"
+"islamic_gfx"
 				#Dlc fallback
 				zoroastrian_gfx
 			}
@@ -2334,7 +2298,7 @@ temple_03 = {
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx
 				#DLC Fallbacks:
 				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx southeast_asian_building_gfx
-			}
+}
 			graphical_regions = { "graphical_mena" }
 		}
 
@@ -2532,11 +2496,11 @@ temple_03 = {
 			name = "tgp_building_chinese_pagoda_02_mesh"
 			requires_dlc_flag = all_under_heaven
 			illustration = @illustration_chinese
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { dharmic_gfx }
-			graphical_cultures = { chinese_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
-		}
+soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 0 } }
+		graphical_faiths = { dharmic_gfx }
+		graphical_cultures = { chinese_building_gfx }
+		graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
+}
 		#Japanese Graphical Culture
 		asset = {
 			type = pdxmesh
@@ -2574,7 +2538,7 @@ temple_03 = {
 		asset = {
 			type = pdxmesh
 			name = "building_mediterranean_temple_dharmic_02_mesh"
-			illustration = @illustration_india
+illustration = @illustration_india
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/dharmic_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
 				"dharmic_gfx"
@@ -2621,7 +2585,7 @@ temple_03 = {
 				#DLC Fallbacks:
 				sinitic_gfx shinto_gfx
 			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Dharmic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Dharmic
 				iranian_building_gfx african_building_gfx steppe_building_gfx
 				east_slavic_building_gfx caucasian_building_gfx
 				western_building_gfx mediterranean_building_gfx iberian_building_gfx byzantine_building_gfx
@@ -2629,12 +2593,12 @@ temple_03 = {
 				#DLC Fallbacks:
 				southeast_asian_building_gfx tibetan_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
 			}
-			graphical_regions = { "graphical_mena" }
+graphical_regions = { "graphical_mena" }
 		}
-
+		
 	can_construct_potential = {
 		building_requirement_tribal = no
-		scope:holder = {
+scope:holder = {
 			NOT = { government_has_flag = government_is_mandala }
 		}
 	}
@@ -2694,11 +2658,6 @@ temple_03 = {
 		parameter = government_is_mandala
 		monthly_piety = 0.03
 	}
-
-	province_rite_modifier = {
-		parameter = tenet_tax_increase_per_piety_level
-		tax_per_piety_level = 0.1
-	}
 	
 	# AUS added
 	province_terrain_modifier = {
@@ -2727,7 +2686,7 @@ temple_03 = {
 			}
 			county.holder.faith = {
 				change_fervor = {
-					value = small_fervor_gain
+					value = 2
 					desc = fervor_gain_upgraded_temple_holding_culture_parameter
 				}
 			}
@@ -2794,16 +2753,16 @@ temple_03 = {
 
 temple_04 = {
 	construction_time = slow_construction_time
-
-	assets = {
+		
+assets = {
 		### GENERIC ###
-		#Generic Base:
+#Generic Base:
 		asset = {
 			type = pdxmesh
 			name = "building_western_temple_generic_02_mesh"
 			illustration = @illustration_generic_grass
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
-			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
+graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
 		asset = {
 			type = pdxmesh
@@ -2826,8 +2785,8 @@ temple_04 = {
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/generic_temple" soundparameter = { "Tier" = 0 } }
 			graphical_regions = { "graphical_mena" }
 		}
-
-		### Orthodox ###
+		
+### Orthodox ###
 		#Unique:
 		### Caucasian Orthodox
 		asset = {
@@ -2840,7 +2799,7 @@ temple_04 = {
 			graphical_cultures = { caucasian_building_gfx } #+2 compared to building_mediterranean_temple_orthodox_01_mesh
 			graphical_regions = { "graphical_mediterranean" }
 		}
-
+		
 		### Slavic Orthodox
 		asset = {
 			type = pdxmesh
@@ -2859,7 +2818,7 @@ temple_04 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -2874,7 +2833,7 @@ temple_04 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -2889,7 +2848,7 @@ temple_04 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -2904,7 +2863,7 @@ temple_04 = {
 			illustration = @illustration_orthodox
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/orthodox_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "orthodox_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Orthodox
 				tibetan_building_gfx mediterranean_building_gfx iberian_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx western_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -2913,9 +2872,9 @@ temple_04 = {
 			}
 			graphical_regions = { "graphical_mena" }
 		}
-
+		
 		### Catholic ###
-		#Unique:
+#Unique:
 		### Western Catholic
 		asset = {
 			type = pdxmesh
@@ -2923,7 +2882,7 @@ temple_04 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { western_building_gfx } #+2
+graphical_cultures = { western_building_gfx } #+2
 			graphical_regions = { graphical_western graphical_steppe graphical_east_asia }
 		}
 
@@ -2972,7 +2931,7 @@ temple_04 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
 				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -2987,7 +2946,7 @@ temple_04 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
 				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -3002,7 +2961,7 @@ temple_04 = {
 			illustration = @illustration_christian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "catholic_gfx" }
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Catholic
 				tibetan_building_gfx southeast_asian_building_gfx iranian_building_gfx african_building_gfx steppe_building_gfx
 				japanese_building_gfx chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
@@ -3011,7 +2970,7 @@ temple_04 = {
 			}
 			graphical_regions = { "graphical_mena" }
 		}
-
+		
 		### Zoroastrian ###
 		#Unique:
 		asset = {
@@ -3064,7 +3023,7 @@ temple_04 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { "islamic_gfx" }
-			graphical_cultures = { southeast_asian_building_gfx }
+graphical_cultures = { southeast_asian_building_gfx }
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
 
@@ -3143,7 +3102,7 @@ temple_04 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
-				"islamic_gfx"
+"islamic_gfx"
 				#Dlc fallback
 				zoroastrian_gfx
 			}
@@ -3153,7 +3112,7 @@ temple_04 = {
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
 				#DLC Fallbacks:
 				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-			}
+}
 			graphical_regions = { "graphical_mediterranean" }
 		}
 		asset = {
@@ -3162,7 +3121,7 @@ temple_04 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
-				"islamic_gfx"
+"islamic_gfx"
 				#Dlc fallback
 				zoroastrian_gfx
 			}
@@ -3172,7 +3131,7 @@ temple_04 = {
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
 				#DLC Fallbacks:
 				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-			}
+}
 			graphical_regions = { "graphical_india" }
 		}
 		asset = {
@@ -3181,7 +3140,7 @@ temple_04 = {
 			illustration = @illustration_islamic
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/mosque_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
-				"islamic_gfx"
+"islamic_gfx"
 				#Dlc fallback
 				zoroastrian_gfx
 			}
@@ -3191,10 +3150,10 @@ temple_04 = {
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
 				#DLC Fallbacks:
 				african_building_gfx steppe_building_gfx byzantine_building_gfx indian_building_gfx tibetan_building_gfx iranian_building_gfx iberian_building_gfx southeast_asian_building_gfx
-			}
+}
 			graphical_regions = { "graphical_mena" }
 		}
-
+		
 		
 		### Tengri ###
 		asset = { 
@@ -3277,7 +3236,7 @@ temple_04 = {
 				chinese_building_gfx east_slavic_building_gfx caucasian_building_gfx
 				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
+}
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
 		}
 
@@ -3348,7 +3307,7 @@ temple_04 = {
 				japanese_building_gfx east_slavic_building_gfx caucasian_building_gfx
 				western_building_gfx mediterranean_building_gfx iberian_building_gfx indian_building_gfx byzantine_building_gfx
 				arabic_group_building_gfx berber_group_building_gfx mena_building_gfx norse_building_gfx
-			}
+}
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #+4
 		}
 
@@ -3382,9 +3341,9 @@ temple_04 = {
 			name = "cp6_building_tibetan_temple_dharmic_02_mesh"
 			illustration = @illustration_india
 			requires_dlc_flag = holy_buildings
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/dharmic_temple" soundparameter = { "Tier" = 0 } }
-			graphical_faiths = { "dharmic_gfx" }
-			graphical_cultures = { tibetan_building_gfx }
+soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/dharmic_temple" soundparameter = { "Tier" = 0 } }
+		graphical_faiths = { "dharmic_gfx" }
+		graphical_cultures = { tibetan_building_gfx }
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
 		#Chinese Graphical Culture
@@ -3396,8 +3355,8 @@ temple_04 = {
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/chinese_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = { dharmic_gfx }
 			graphical_cultures = { chinese_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
-		}
+graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
+}
 		#Japanese Graphical Culture
 		asset = {
 			type = pdxmesh
@@ -3433,7 +3392,7 @@ temple_04 = {
 		asset = {
 			type = pdxmesh
 			name = "building_mediterranean_temple_dharmic_02_mesh"
-			illustration = @illustration_india
+illustration = @illustration_india
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/dharmic_temple" soundparameter = { "Tier" = 0 } }
 			graphical_faiths = {
 				"dharmic_gfx"
@@ -3480,7 +3439,7 @@ temple_04 = {
 				#DLC Fallbacks:
 				sinitic_gfx shinto_gfx
 			}
-			graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Dharmic
+graphical_cultures = { #Note this is all the graphical cultures that have unique temples for any faith - unless its Dharmic
 				iranian_building_gfx african_building_gfx steppe_building_gfx
 				east_slavic_building_gfx caucasian_building_gfx
 				western_building_gfx mediterranean_building_gfx iberian_building_gfx byzantine_building_gfx
@@ -3488,13 +3447,13 @@ temple_04 = {
 				#DLC Fallbacks:
 				southeast_asian_building_gfx tibetan_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
 			}
-			graphical_regions = { "graphical_mena" }
+graphical_regions = { "graphical_mena" }
 		}
-	}
-
+}
+		
 	can_construct_potential = {
 		building_requirement_tribal = no
-		scope:holder = {
+scope:holder = {
 			NOT = { government_has_flag = government_is_mandala }
 		}
 	}
@@ -3553,12 +3512,7 @@ temple_04 = {
 		parameter = government_is_mandala
 		monthly_piety = 0.05
 	}
-
-	province_rite_modifier = {
-		parameter = tenet_tax_increase_per_piety_level
-		tax_per_piety_level = 0.1
-	}
-	
+		
 	# AUS added
 	province_terrain_modifier = {
 		parameter = fluvial_rule_holdings
@@ -3586,7 +3540,7 @@ temple_04 = {
 			}
 			county.holder.faith = {
 				change_fervor = {
-					value = small_fervor_gain
+					value = 2
 					desc = fervor_gain_upgraded_temple_holding_culture_parameter
 				}
 			}
@@ -3664,11 +3618,8 @@ scriptorium_01 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		OR = {
-			has_building_or_higher = temple_01
-			has_building_or_higher = temple_citadel_01
-		}
-		has_dlc_feature = legends
+					has_building_or_higher = temple_01
+					has_dlc_feature = legends
 	}
 
 	can_construct_showing_failures_only = {
@@ -3753,16 +3704,13 @@ scriptorium_02 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		OR = {
-			has_building_or_higher = temple_01
-			has_building_or_higher = temple_citadel_01
-		}
-		has_dlc_feature = legends
+					has_building_or_higher = temple_01
+					has_dlc_feature = legends
 	}
 
 	can_construct_showing_failures_only = {
 		building_requirement_tribal = no
-		culture = {
+culture = {
 			has_innovation = innovation_city_planning
 		}
 	}
@@ -3813,11 +3761,8 @@ scriptorium_03 = {
 	construction_time = standard_construction_time
 
 	can_construct = {
-		OR = {
-			has_building_or_higher = temple_02
-			has_building_or_higher = temple_citadel_02
-		}
-		culture = {
+					has_building_or_higher = temple_02
+					culture = {
 			has_innovation = innovation_manorialism
 		}
 		has_dlc_feature = legends
@@ -3873,11 +3818,8 @@ scriptorium_04 = {
 	construction_time = standard_construction_time
 
 	can_construct = {
-		OR = {
-			has_building_or_higher = temple_02
-			has_building_or_higher = temple_citadel_02
-		}
-		culture = {
+					has_building_or_higher = temple_02
+					culture = {
 			has_innovation = innovation_manorialism
 		}
 		has_dlc_feature = legends
@@ -3933,11 +3875,8 @@ scriptorium_05 = {
 	construction_time = standard_construction_time
 
 	can_construct = {
-		OR = {
-			has_building_or_higher = temple_03
-			has_building_or_higher = temple_citadel_03
-		}
-		culture = {
+					has_building_or_higher = temple_03
+					culture = {
 			has_innovation = innovation_windmills
 		}
 		has_dlc_feature = legends
@@ -3993,11 +3932,8 @@ scriptorium_06 = {
 	construction_time = standard_construction_time
 
 	can_construct = {
-		OR = {
-			has_building_or_higher = temple_03
-			has_building_or_higher = temple_citadel_03
-		}
-		culture = {
+					has_building_or_higher = temple_03
+					culture = {
 			has_innovation = innovation_windmills
 		}
 		has_dlc_feature = legends
@@ -4052,11 +3988,8 @@ scriptorium_07 = {
 	construction_time = standard_construction_time
 
 	can_construct = {
-		OR = {
-			has_building_or_higher = temple_04
-			has_building_or_higher = temple_citadel_04
-		}
-		culture = {
+					has_building_or_higher = temple_04
+					culture = {
 			has_innovation = innovation_cranes
 		}
 		has_dlc_feature = legends
@@ -4112,10 +4045,7 @@ scriptorium_08 = {
 	construction_time = standard_construction_time
 
 	can_construct = {
-		OR = {
-			has_building_or_higher = temple_04
-			has_building_or_higher = temple_citadel_04
-		}
+					has_building_or_higher = temple_03
 		culture = {
 			has_innovation = innovation_cranes
 		}
@@ -4173,16 +4103,13 @@ monastic_schools_01 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		trigger_if = {
+				trigger_if = {
 			limit = {
-				scope:holder.rite = {
-					NOT = { rite_has_parameter = monastic_schools_allowed_in_every_holding_type }
-				}
+				scope:holder.faith = {
+					NOT = { has_doctrine_parameter = monastic_schools_allowed_in_every_holding_type }
 			}
-			OR = {
-				has_holding_type = church_holding
-				has_holding_type = temple_citadel_holding
-			}
+					}
+has_holding_type = church_holding
 		}
 		building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 01 }
 	}
@@ -4251,27 +4178,24 @@ monastic_schools_02 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		trigger_if = {
-			limit = {
-				scope:holder.rite = {
-					NOT = { rite_has_parameter = monastic_schools_allowed_in_every_holding_type }
+					trigger_if = {
+				limit = {
+					scope:holder.faith = {
+					NOT = { has_doctrine_parameter = monastic_schools_allowed_in_every_holding_type }
+}
+			}
+			has_holding_type = church_holding
 				}
-			}
-			OR = {
-				has_holding_type = church_holding
-				has_holding_type = temple_citadel_holding
-			}
-		}
 		building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 01 }
 	}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
-			trigger_if = {
-				limit = { NOT = { has_cultural_parameter = next_level_monasteries } }
+scope:holder.culture = {
+		trigger_if = {
+			limit = { NOT = { has_cultural_parameter = next_level_monasteries } }
 				has_innovation = innovation_city_planning
 			}
-		}
+					}
 	}
 
 	cost_gold = normal_building_tier_2_cost
@@ -4327,16 +4251,13 @@ monastic_schools_03 = {
 	construction_time = standard_construction_time
 
 	can_construct = {
-		trigger_if = {
+trigger_if = {
 			limit = {
-				scope:holder.rite = {
-					NOT = { rite_has_parameter = monastic_schools_allowed_in_every_holding_type }
+				scope:holder.faith = {
+					NOT = { has_doctrine_parameter = monastic_schools_allowed_in_every_holding_type }
 				}
 			}
-			OR = {
-				has_holding_type = church_holding
-				has_holding_type = temple_citadel_holding
-			}
+			has_holding_type = church_holding
 		}
 		trigger_if = {
 			limit = {
@@ -4349,12 +4270,12 @@ monastic_schools_03 = {
 			culture = {
 				has_innovation = innovation_manorialism
 			}
-			building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 02 }
+								building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 02 }
 		}
 		trigger_else = {
 			culture = {
 				has_innovation = innovation_city_planning
-				has_cultural_parameter = next_level_monasteries
+							has_cultural_parameter = next_level_monasteries
 			}
 			building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 01 }
 		}
@@ -4413,16 +4334,13 @@ monastic_schools_04 = {
 	construction_time = standard_construction_time
 
 	can_construct = {
-		trigger_if = {
+trigger_if = {
 			limit = {
-				scope:holder.rite = {
-					NOT = { rite_has_parameter = monastic_schools_allowed_in_every_holding_type }
+				scope:holder.faith = {
+					NOT = { has_doctrine_parameter = monastic_schools_allowed_in_every_holding_type }
 				}
 			}
-			OR = {
-				has_holding_type = church_holding
-				has_holding_type = temple_citadel_holding
-			}
+			has_holding_type = church_holding
 		}
 		trigger_if = {
 			limit = {
@@ -4435,12 +4353,12 @@ monastic_schools_04 = {
 			culture = {
 				has_innovation = innovation_manorialism
 			}
-			building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 02 }
+								building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 02 }
 		}
 		trigger_else = {
 			culture = {
 				has_innovation = innovation_city_planning
-				has_cultural_parameter = next_level_monasteries
+							has_cultural_parameter = next_level_monasteries
 			}
 			building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 01 }
 		}
@@ -4499,16 +4417,13 @@ monastic_schools_05 = {
 	construction_time = standard_construction_time
 
 	can_construct = {
-		trigger_if = {
+trigger_if = {
 			limit = {
-				scope:holder.rite = {
-					NOT = { rite_has_parameter = monastic_schools_allowed_in_every_holding_type }
+				scope:holder.faith = {
+					NOT = { has_doctrine_parameter = monastic_schools_allowed_in_every_holding_type }
 				}
 			}
-			OR = {
-				has_holding_type = church_holding
-				has_holding_type = temple_citadel_holding
-			}
+			has_holding_type = church_holding
 		}
 		trigger_if = {
 			limit = {
@@ -4521,12 +4436,12 @@ monastic_schools_05 = {
 			culture = {
 				has_innovation = innovation_windmills
 			}
-			building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 03 }
+								building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 03 }
 		}
 		trigger_else = {
 			culture = {
 				has_innovation = innovation_city_planning
-				has_cultural_parameter = next_level_monasteries
+							has_cultural_parameter = next_level_monasteries
 			}
 			building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 02 }
 		}
@@ -4585,16 +4500,13 @@ monastic_schools_06 = {
 	construction_time = standard_construction_time
 
 	can_construct = {
-		trigger_if = {
+trigger_if = {
 			limit = {
-				scope:holder.rite = {
-					NOT = { rite_has_parameter = monastic_schools_allowed_in_every_holding_type }
+				scope:holder.faith = {
+					NOT = { has_doctrine_parameter = monastic_schools_allowed_in_every_holding_type }
 				}
 			}
-			OR = {
-				has_holding_type = church_holding
-				has_holding_type = temple_citadel_holding
-			}
+			has_holding_type = church_holding
 		}
 		trigger_if = {
 			limit = {
@@ -4607,7 +4519,7 @@ monastic_schools_06 = {
 			culture = {
 				has_innovation = innovation_windmills
 			}
-			building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 03 }
+								building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 03 }
 		}
 		trigger_else = {
 			culture = {
@@ -4671,16 +4583,13 @@ monastic_schools_07 = {
 	construction_time = standard_construction_time
 
 	can_construct = {
-		trigger_if = {
+trigger_if = {
 			limit = {
-				scope:holder.rite = {
-					NOT = { rite_has_parameter = monastic_schools_allowed_in_every_holding_type }
+				scope:holder.faith = {
+					NOT = { has_doctrine_parameter = monastic_schools_allowed_in_every_holding_type }
 				}
 			}
-			OR = {
-				has_holding_type = church_holding
-				has_holding_type = temple_citadel_holding
-			}
+			has_holding_type = church_holding
 		}
 		trigger_if = {
 			limit = {
@@ -4693,12 +4602,12 @@ monastic_schools_07 = {
 			culture = {
 				has_innovation = innovation_cranes
 			}
-			building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 04 }
+								building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 04 }
 		}
 		trigger_else = {
 			culture = {
 				has_innovation = innovation_windmills
-				has_cultural_parameter = next_level_monasteries
+							has_cultural_parameter = next_level_monasteries
 			}
 			building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 03 }
 		}
@@ -4757,16 +4666,13 @@ monastic_schools_08 = {
 	construction_time = standard_construction_time
 
 	can_construct = {
-		trigger_if = {
+trigger_if = {
 			limit = {
-				scope:holder.rite = {
-					NOT = { rite_has_parameter = monastic_schools_allowed_in_every_holding_type }
+				scope:holder.faith = {
+					NOT = { has_doctrine_parameter = monastic_schools_allowed_in_every_holding_type }
 				}
 			}
-			OR = {
-				has_holding_type = church_holding
-				has_holding_type = temple_citadel_holding
-			}
+			has_holding_type = church_holding
 		}
 		trigger_if = {
 			limit = {
@@ -4779,12 +4685,12 @@ monastic_schools_08 = {
 			culture = {
 				has_innovation = innovation_cranes
 			}
-			building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 04 }
+								building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 04 }
 		}
 		trigger_else = {
 			culture = {
 				has_innovation = innovation_windmills
-				has_cultural_parameter = next_level_monasteries
+							has_cultural_parameter = next_level_monasteries
 			}
 			building_requirement_castle_city_church_temple_citadel_tribe = { LEVEL = 03 }
 		}
@@ -4844,12 +4750,9 @@ megalith_01 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		OR = {
-			has_building_or_higher = temple_01
-			has_building_or_higher = temple_citadel_01
-		}
-		scope:holder.rite = {
-			rite_has_parameter = can_build_megaliths
+					has_building_or_higher = temple_01
+					scope:holder.faith = {
+			has_doctrine_parameter = can_build_megaliths
 		}
 	}
 
@@ -4860,7 +4763,7 @@ megalith_01 = {
 	is_enabled = {
 		custom_tooltip = {
 			text = province_is_of_a_megalith_faith_tt
-			county.rite = { rite_has_parameter = can_build_megaliths }
+			county.faith = { has_doctrine_parameter = can_build_megaliths }
 		}
 	}
 
@@ -4917,12 +4820,9 @@ megalith_02 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		OR = {
-			has_building_or_higher = temple_01
-			has_building_or_higher = temple_citadel_01
-		}
-		scope:holder.rite = {
-			rite_has_parameter = can_build_megaliths
+					has_building_or_higher = temple_01
+					scope:holder.faith = {
+			has_doctrine_parameter = can_build_megaliths
 		}
 	}
 
@@ -4933,7 +4833,7 @@ megalith_02 = {
 	is_enabled = {
 		custom_tooltip = {
 			text = province_is_of_a_megalith_faith_tt
-			county.rite = { rite_has_parameter = can_build_megaliths }
+			county.faith = { has_doctrine_parameter = can_build_megaliths }
 		}
 	}
 
@@ -4969,17 +4869,14 @@ megalith_03 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		OR = {
-			has_building_or_higher = temple_01
-			has_building_or_higher = temple_citadel_01
+					has_building_or_higher = temple_01
+					scope:holder.faith = {
+			has_doctrine_parameter = can_build_megaliths
 		}
-		scope:holder.rite = {
-			rite_has_parameter = can_build_megaliths
-		}
-	}
+			}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
+scope:holder.culture = {
 			has_innovation = innovation_city_planning
 		}
 		building_requirement_tribal = no
@@ -4988,7 +4885,7 @@ megalith_03 = {
 	is_enabled = {
 		custom_tooltip = {
 			text = province_is_of_a_megalith_faith_tt
-			county.rite = { rite_has_parameter = can_build_megaliths }
+			county.faith = { has_doctrine_parameter = can_build_megaliths }
 		}
 	}
 
@@ -5024,17 +4921,14 @@ megalith_04 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		OR = {
-			has_building_or_higher = temple_02
-			has_building_or_higher = temple_citadel_02
+					has_building_or_higher = temple_02
+					scope:holder.faith = {
+			has_doctrine_parameter = can_build_megaliths
 		}
-		scope:holder.rite = {
-			rite_has_parameter = can_build_megaliths
-		}
-	}
+			}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
+scope:holder.culture = {
 			has_innovation = innovation_city_planning
 		}
 		building_requirement_tribal = no
@@ -5043,7 +4937,7 @@ megalith_04 = {
 	is_enabled = {
 		custom_tooltip = {
 			text = province_is_of_a_megalith_faith_tt
-			county.rite = { rite_has_parameter = can_build_megaliths }
+			county.faith = { has_doctrine_parameter = can_build_megaliths }
 		}
 	}
 
@@ -5080,17 +4974,14 @@ megalith_05 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		OR = {
-			has_building_or_higher = temple_02
-			has_building_or_higher = temple_citadel_02
+					has_building_or_higher = temple_02
+					scope:holder.faith = {
+			has_doctrine_parameter = can_build_megaliths
 		}
-		scope:holder.rite = {
-			rite_has_parameter = can_build_megaliths
-		}
-	}
+			}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
+scope:holder.culture = {
 			has_innovation = innovation_city_planning
 		}
 		building_requirement_tribal = no
@@ -5099,7 +4990,7 @@ megalith_05 = {
 	is_enabled = {
 		custom_tooltip = {
 			text = province_is_of_a_megalith_faith_tt
-			county.rite = { rite_has_parameter = can_build_megaliths }
+			county.faith = { has_doctrine_parameter = can_build_megaliths }
 		}
 	}
 
@@ -5137,17 +5028,14 @@ megalith_06 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		OR = {
-			has_building_or_higher = temple_02
-			has_building_or_higher = temple_citadel_02
+					has_building_or_higher = temple_02
+					scope:holder.faith = {
+			has_doctrine_parameter = can_build_megaliths
 		}
-		scope:holder.rite = {
-			rite_has_parameter = can_build_megaliths
-		}
-	}
+			}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
+scope:holder.culture = {
 			has_innovation = innovation_city_planning
 		}
 		building_requirement_tribal = no
@@ -5156,7 +5044,7 @@ megalith_06 = {
 	is_enabled = {
 		custom_tooltip = {
 			text = province_is_of_a_megalith_faith_tt
-			county.rite = { rite_has_parameter = can_build_megaliths }
+			county.faith = { has_doctrine_parameter = can_build_megaliths }
 		}
 	}
 
@@ -5194,17 +5082,14 @@ megalith_07 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		OR = {
-			has_building_or_higher = temple_02
-			has_building_or_higher = temple_citadel_02
+					has_building_or_higher = temple_02
+					scope:holder.faith = {
+			has_doctrine_parameter = can_build_megaliths
 		}
-		scope:holder.rite = {
-			rite_has_parameter = can_build_megaliths
-		}
-	}
+			}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
+scope:holder.culture = {
 			has_innovation = innovation_city_planning
 		}
 		building_requirement_tribal = no
@@ -5213,7 +5098,7 @@ megalith_07 = {
 	is_enabled = {
 		custom_tooltip = {
 			text = province_is_of_a_megalith_faith_tt
-			county.rite = { rite_has_parameter = can_build_megaliths }
+			county.faith = { has_doctrine_parameter = can_build_megaliths }
 		}
 	}
 
@@ -5251,17 +5136,14 @@ megalith_08 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		OR = {
-			has_building_or_higher = temple_02
-			has_building_or_higher = temple_citadel_02
+					has_building_or_higher = temple_02
+					scope:holder.faith = {
+			has_doctrine_parameter = can_build_megaliths
 		}
-		scope:holder.rite = {
-			rite_has_parameter = can_build_megaliths
-		}
-	}
+			}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
+scope:holder.culture = {
 			has_innovation = innovation_city_planning
 		}
 		building_requirement_tribal = no
@@ -5270,7 +5152,7 @@ megalith_08 = {
 	is_enabled = {
 		custom_tooltip = {
 			text = province_is_of_a_megalith_faith_tt
-			county.rite = { rite_has_parameter = can_build_megaliths }
+			county.faith = { has_doctrine_parameter = can_build_megaliths }
 		}
 	}
 
@@ -5357,11 +5239,11 @@ breweries_02 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		building_breweries_requirement = { NUMBER = 01 }
+				building_breweries_requirement = { NUMBER = 01 }
 	}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
+scope:holder.culture = {
 			has_innovation = innovation_city_planning
 		}
 		building_requirement_tribal = no
@@ -5407,11 +5289,11 @@ breweries_03 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		building_breweries_requirement = { NUMBER = 02 }
+				building_breweries_requirement = { NUMBER = 02 }
 	}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
+scope:holder.culture = {
 			has_innovation = innovation_city_planning
 		}
 		building_requirement_tribal = no
@@ -5448,11 +5330,11 @@ breweries_04 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		building_breweries_requirement = { NUMBER = 02 }
+				building_breweries_requirement = { NUMBER = 02 }
 	}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
+scope:holder.culture = {
 			has_innovation = innovation_manorialism
 		}
 		building_requirement_tribal = no
@@ -5489,11 +5371,11 @@ breweries_05 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		building_breweries_requirement = { NUMBER = 03 }
+				building_breweries_requirement = { NUMBER = 03 }
 	}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
+scope:holder.culture = {
 			has_innovation = innovation_windmills
 		}
 		building_requirement_tribal = no
@@ -5530,11 +5412,11 @@ breweries_06 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		building_breweries_requirement = { NUMBER = 03 }
+				building_breweries_requirement = { NUMBER = 03 }
 	}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
+scope:holder.culture = {
 			has_innovation = innovation_windmills
 		}
 		building_requirement_tribal = no
@@ -5571,11 +5453,11 @@ breweries_07 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		building_breweries_requirement = { NUMBER = 04 }
+				building_breweries_requirement = { NUMBER = 04 }
 	}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
+scope:holder.culture = {
 			has_innovation = innovation_cranes
 		}
 		building_requirement_tribal = no
@@ -5612,11 +5494,11 @@ breweries_08 = {
 	construction_time = standard_construction_time
 
 	can_construct_potential = {
-		building_breweries_requirement = { NUMBER = 04 }
+				building_breweries_requirement = { NUMBER = 04 }
 	}
 
 	can_construct_showing_failures_only = {
-		scope:holder.culture = {
+scope:holder.culture = {
 			has_innovation = innovation_cranes
 		}
 		building_requirement_tribal = no

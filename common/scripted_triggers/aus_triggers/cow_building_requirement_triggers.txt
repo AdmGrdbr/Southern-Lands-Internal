@@ -1,0 +1,59 @@
+﻿barony_is_hist_vanilla_cow_university_trigger = {
+	always = no
+}
+
+barony_has_hist_cow_library_trigger = {
+	always = no
+}
+
+#barony_has_hist_cow_temple_trigger = {
+#	OR = {
+#		barony = title:b_alexandria
+#		barony = title:b_athens
+#		barony = title:b_roma
+#		barony = title:b_cordoba
+#	}
+#}
+
+#barony_has_hist_cow_mosque_trigger = {
+#	OR = {
+#		barony = title:b_cordoba
+#		barony = title:b_marrakesh
+#	}
+#}
+
+barony_has_hist_cow_royal_palace_trigger = {
+	always = no
+}
+
+barony_has_hist_cow_great_harbor_trigger = {
+	always = no
+}
+
+barony_has_hist_cow_lighthouse_trigger = {
+	always = no
+}
+
+barony_has_hist_cow_amphitheater_trigger = {
+	always = no
+}
+
+barony_has_hist_cow_great_walls_trigger = {
+	always = no
+}
+
+barony_has_hist_cow_grand_fortress_trigger = {
+	always = no
+}
+
+has_university_building_trigger = {
+	OR = {
+		has_building_or_higher = generic_university
+		has_building_or_higher = cow_generic_university_01
+		has_building_or_higher = cow_generic_library_01
+	}
+}
+
+has_cow_library_building_trigger = {
+	has_building_or_higher = cow_generic_library_01
+}

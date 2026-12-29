@@ -5,13 +5,12 @@
 	# Character must have a valid reasion to be naked.
 	OR = {
 		has_character_modifier = diplomacy_majesty_4090_no_raiment_modifier # Lunatic event where character goes naked instead of buying new clothes.
-has_character_modifier = natural_primitivism_court_naturism_modifier
 		has_character_flag = is_naked # Special flag used in certain events.
-		rite = { rite_has_parameter = naked_adherents_active }
+		faith = { has_doctrine_parameter = naked_adherents_active }
 		culture = { has_cultural_parameter = naked_culture_active }
 		trigger_if = {
 			limit = {
-				rite = { rite_has_parameter = naked_priests_active }
+				faith = { has_doctrine_parameter = naked_priests_active }
 			}
 			OR = {
 				government_has_flag = government_is_theocracy
@@ -21,25 +20,6 @@ has_character_modifier = natural_primitivism_court_naturism_modifier
 				ai_zeal >= 50
 			}
 		}
-	}
-}
-
-natural_primitivism_supports_naturism_trigger = {
-	exists = this
-	OR = {
-		should_be_naked_trigger = yes
-		rite = { rite_has_parameter = naked_adherents_active }
-		rite = { rite_has_parameter = naked_priests_active }
-		culture = { has_cultural_parameter = naked_culture_active }
-		has_personal_tenet_flag = tenet_natural_primitivism_promote_naturism_decision
-	}
-}
-
-natural_primitivism_fulfillment_trigger = {
-	exists = this
-	OR = {
-		rite = { rite_has_parameter = naked_adherents_active }
-		has_personal_tenet_flag = tenet_natural_primitivism_promote_naturism_decision
 	}
 }
 
@@ -1947,8 +1927,7 @@ portrait_imperial_trigger = {
 					highest_held_title_tier <= primary_spouse.highest_held_title_tier
 				}
 				primary_spouse = {
-					is_governor = no
-					tgp_portrait_liege_or_ceremonial_liege_emperor_trigger = yes
+					highest_held_title_tier = tier_empire
 					NOR = {
 						AND = {
 							government_has_flag = government_is_republic
@@ -1965,7 +1944,7 @@ portrait_imperial_trigger = {
 		}
 	}
 	trigger_else = {
-		scope:highest_held_title_tier >= tier_empire
+		scope:highest_held_title_tier = tier_empire
 		portrait_$CULTURE_INPUT$_clothing_trigger = yes
 	}
 }
@@ -2130,14 +2109,14 @@ portrait_war_nobles_helmet_trigger = {
 	NOR = {
 		AND = {
 			religion = religion:christianity_religion
-			government_has_flag = government_is_military_holy_order
+			government_has_flag = government_is_holy_order
 		}
 		AND = {
 			religion = religion:christianity_religion
 			is_playable_character = no
 			portrait_wear_armor_trigger = yes
 			liege ?= {
-				government_has_flag = government_is_military_holy_order
+				government_has_flag = government_is_holy_order
 			}
 		}
 		AND = {
@@ -2191,14 +2170,14 @@ portrait_western_crusades_trigger = {
 	OR = {
 		AND = {
 			religion = religion:christianity_religion
-			government_has_flag = government_is_military_holy_order
+			government_has_flag = government_is_holy_order
 		}
 		AND = {
 			religion = religion:christianity_religion
 			is_playable_character = no
 			portrait_wear_armor_trigger = yes
 			liege ?= {
-				government_has_flag = government_is_military_holy_order
+				government_has_flag = government_is_holy_order
 			}
 		}
 		AND = {
@@ -2286,19 +2265,6 @@ portrait_prisoner_trigger = {
 }
 
 
-# Saints count as beautified even if Beautify Deceased is off, but de-aging still needs the setting
-portrait_beautified_trigger = {
-	exists = this
-	OR = {
-		AND = {
-			is_alive = no
-			should_limit_age_for_dead_portraits = yes
-		}
-		has_trait = saint
-	}
-}
-
-
 portrait_sickness_trigger = {
 	exists = this
 	OR = {
@@ -2343,31 +2309,20 @@ portrait_religious_devoted_trigger = {
 	OR = {
 		AND = {
 			has_character_flag = need_priest_outfit
-			rite = {
-rite_				has_parameter = vows_of_poverty_active
+			faith = {
+				has_doctrine_parameter = vows_of_poverty_active
 			}
 		}
 		portrait_has_trait_trigger = { TRAIT = devoted }
-# Clerics with a poverty rite take the habit, because portrait_religious_high bars the priestly look
 		AND = {
-			portrait_has_trait_trigger = { TRAIT = cleric }
-			rite = {
-rite_				has_parameter = vows_of_poverty_active
-			}
-			OR = {
-				is_ruler = no
-				pam_is_clergy_ruler_trigger = yes
-			}
-		}
-		AND = {
-			rite = {
-				rite_has_parameter = vows_of_poverty_active
+			faith = {
+				has_doctrine_parameter = vows_of_poverty_active
 			}
 			OR = {
 				AND = {
 					has_council_position = councillor_court_chaplain
-					rite = {
-rite_						has_doctrine = doctrine_theocracy_lay_clergy
+					faith = {
+						has_doctrine = doctrine_theocracy_lay_clergy
 					}
 				}
 				is_theocratic_lessee = yes
@@ -2386,7 +2341,7 @@ portrait_religious_high_trigger = {
 		has_character_flag = need_priest_outfit
 		is_theocratic_lessee = yes
 		AND = {
-			exists = primary_title # Check exists = primary_title instead of is_ruler, as dead characters aren't rulers
+			is_ruler = yes
 			government_has_flag = government_is_theocracy
 		}
 		AND = {
@@ -2398,97 +2353,10 @@ portrait_religious_high_trigger = {
 				}
 			}
 		}
-		# Ordained clerics dress as priests, unless they rise to lay rule
-		AND = {
-			portrait_has_trait_trigger = { TRAIT = cleric }
-			OR = {
-				is_ruler = no
-				pam_is_clergy_ruler_trigger = yes
-			}
-		}
 	}
 	NOT = {
-		rite = {
-			rite_has_parameter = vows_of_poverty_active
-		}
-	}
-}
-
-portrait_is_archbishop_trigger = {
-	exists = this
-	exists = primary_title # Check exists = primary_title instead of is_ruler, as dead characters aren't rulers
-	government_has_flag = government_is_theocracy
-	OR = {
-		any_held_title = {
-			has_clerical_region = yes
-		}
-		primary_title = {
-			has_clerical_region = yes
-		}
-	}
-}
-
-portrait_is_prince_bishop_trigger = {
-	exists = this
-	is_landed = yes
-	government_has_flag = government_is_theocracy
-	any_held_title = {
-		tier = tier_county
-	}
-	portrait_is_archbishop_trigger = no
-}
-
-portrait_is_kingdom_bishop_trigger = {
-	exists = this
-	highest_held_title_tier < tier_county
-	has_council_position = councillor_court_chaplain
-	liege ?= {
-		highest_held_title_tier >= tier_kingdom
-	}
-}
-
-portrait_is_cardinal_trigger = {
-	exists = this
-	has_pam_dlc_trigger = yes
-	exists = clerical_elector_title
-	portrait_religious_head_no_poverty_trigger = no
-	NOT = {
-		rite = {
-			rite_has_parameter = vows_of_poverty_active
-		}
-	}
-}
-
-# Shared with the no_cloak weight cut in 06_cloaks_special.txt
-portrait_pam_prelate_cope_trigger = {
-	exists = this
-	has_pam_dlc_trigger = yes
-	is_female = no # The cope has no female variant
-	portrait_religious_western_christian_trigger = yes
-	portrait_is_cardinal_trigger = no
-	NOT = {
-		rite = {
-			rite_has_parameter = vows_of_poverty_active
-		}
-	}
-	OR = {
-		portrait_religious_head_popes_trigger = yes
-		AND = {
-			portrait_religious_high_trigger = yes
-			OR = {
-				portrait_is_archbishop_trigger = yes
-				portrait_is_prince_bishop_trigger = yes
-				portrait_is_kingdom_bishop_trigger = yes
-			}
-		}
-	}
-	NOR = {
-		has_character_modifier = vow_of_poverty_modifier
-		should_be_naked_trigger = yes
-		portrait_wear_armor_trigger = yes
-		AND = {
-			portrait_sickness_trigger = yes
-			portrait_beautified_trigger = no
+		faith = {
+			has_doctrine_parameter = vows_of_poverty_active
 		}
 	}
 }
@@ -2496,7 +2364,7 @@ portrait_pam_prelate_cope_trigger = {
 portrait_iconoclast_high_trigger = {
 	exists = this
 	AND = {
-		rite = { rite_has_tenet = tenet_aniconism }
+		faith = { has_doctrine = tenet_aniconism }
 		faith = { religion_tag = christianity_religion }
 	}
 	OR = {
@@ -2509,8 +2377,8 @@ portrait_iconoclast_high_trigger = {
 		has_council_position = councillor_court_chaplain
 	}
 	NOT = {
-		rite = {
-			rite_has_parameter = vows_of_poverty_active
+		faith = {
+			has_doctrine_parameter = vows_of_poverty_active
 		}
 	}
 }
@@ -2555,60 +2423,45 @@ portrait_religious_high_headgear_trigger = {
 		}
 	}
 	NOT = {
-		rite = {
-rite_			has_parameter = vows_of_poverty_active
+		faith = {
+			has_doctrine_parameter = vows_of_poverty_active
 		}
 	}
 }
 
-# Includes Challenger HoFs
 portrait_religious_head_trigger = {
 	exists = this
-OR = {
 	primary_title ?= {
 		is_head_of_faith = yes
-}
-		has_character_flag = antipope_flag
 	}
 	NOT = {
-		rite = {
-rite_			has_parameter = vows_of_poverty_active
+		faith = {
+			has_doctrine_parameter = vows_of_poverty_active
 		}
 	}
 }
 
 portrait_religious_head_no_poverty_trigger = {
 	exists = this
-OR = {
 	primary_title ?= {
 		is_head_of_faith = yes
-}
-		has_character_flag = antipope_flag
 	}
 }
 
 portrait_religious_head_popes_trigger = {
 	exists = this
-# Every held-title check is paired with a primary_title one, as dead characters hold no titles
 	OR = {
 		AND = {
 			faith = faith:catholic
 			is_adult = yes
 			religion = religion:christianity_religion
-OR = {
-				any_held_title ?= {
-					is_head_of_faith = yes
-				}
 			primary_title ?= {
 				is_head_of_faith = yes
 			}
 		}
-		}
-		# any_equipped_character_artifact = {
-		# 	has_variable = pope_hat
+		# 	any_equipped_character_artifact = {
+		# 		has_variable = pope_hat
 		# }
-		# has_title = title:k_papal_state
-		# primary_title ?= title:k_papal_state
 	}
 }
 
@@ -2619,8 +2472,8 @@ portrait_religious_head_ruler_trigger = {
 	}
 	is_ruler = yes
 	NOT = {
-		rite = {
-			rite_has_parameter = vows_of_poverty_active
+		faith = {
+			has_doctrine_parameter = vows_of_poverty_active
 		}
 	}
 }

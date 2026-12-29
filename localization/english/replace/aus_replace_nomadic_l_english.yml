@@ -1,0 +1,214 @@
+﻿l_english:
+ RULER_DESIGNER_YURT_LOCATION: "#low Caravan Location:#! [LobbyView.GetSelectedPlayable.GetCharacter.GetCapitalLocation.GetNameNoTooltip]"
+ MY_REALM_WINDOW_KURULTAI_APPROVAL: "Council Succession Approval"
+ MY_REALM_WINDOW_KURULTAI_ELECTORS: "Councillors and other people who have impact on this succession"
+
+ message_filter_yurt_yearly_benefits: "@government_type_nomad! Caravan [domicile|E] Yearly Effect"
+ message_filter_great_steppe: "@banner_icon! The Australian Outback"
+ trait_greatest_of_khans:0 "Immortann"
+
+ councillor_kurultai: "Council Member"
+ councillor_kurultai_possessive: "Council Member's"
+
+ kurultai_rights: "Council Rights"
+
+ game_concept_kurultai: "Nomadic Council"
+ game_concept_kurultais: "Nomadic Councils"
+ game_concept_kurultai_member: "Nomadic Council Member"
+ game_concept_kurultai_members: "Nomadic Council Members"
+ game_concept_kurultai_desc: "In a [nomadic_government|E], instead of a structured [council|E], advisory leadership tends to be much more flexible and informal, going by many different terms. Members are among the elite of the realm, and should either be appeased or forced into [obedience|E] to assure a smooth [succession|E].\n\nAfter the event of a chaotic succession, they may steal some [herd|E], abandon their new [liege|E], they will gain a [claim|E] on the [realm|E] [title|E]."
+
+ game_concept_the_great_steppe: "The Australian Outback"
+ game_concept_the_great_steppe_desc: "$game_concept_the_great_steppe$ represents the endless red plains of the Australian Interior, and the climate conditions that shape it, and is divided into three regions: Western, Central and Eastern.\n\nThe different [steppe_seasons|E] depict these both positive and adverse events, offering opportunities for special actions only available during that time, and modifying the [county_fertility|E] of each region.\n\nOnly [GetGovernment( 'nomad_government' ).GetName] and [herder|E] [rulers|E] take part in this [situation|E] and the [gurkhan|E] represents the most powerful ruler in the entire region."
+
+ game_concept_steppe_season: "Outback Season"
+ game_concept_steppe_season_desc: "A $game_concept_steppe_season$ represents the current climate of [australian_outback|E], and the effects that this has on [county_fertility|E], as well as the actions that are available to involved [situation|E] [rulers|E].\n\n$game_concept_steppe_seasons$ are independent to each region, and [GetGovernment( 'nomad_government' ).GetName] Rulers may want to move to those with positive active Seasons.\n\nOn occasion, the same Season may occur in more than one [situation_sub_region|E] at a time."
+ game_concept_steppe_seasons: "Outback Seasons"
+ game_concept_steppe_seasons_desc: "$game_concept_steppe_season_desc$"
+
+ game_concept_gurkhan: "Imperator"
+ game_concept_gurkhan_desc: "The biggest threat of [australian_outback|E]. The $game_concept_gurkhan$ is that [GetGovernment( 'nomad_government' ).GetName] [ruler|E] with the biggest [herd|E] in the entire region, marking them as a powerful ally or a dreadful enemy.\n\nOnly the $game_concept_gurkhan$ may reach the highest level of [nomadic_authority|E], allowing them to become the [GetTrait('greatest_of_khans').GetName( GetNullCharacter )] and marking them as a target."
+
+ game_concept_yurt_buildings: "Caravan Buildings"
+ game_concept_yurt_building: "Caravan Building"
+
+ game_concept_nerge: "Roundup"
+ game_concept_nerge_outcome: "Roundup Outcome"
+ game_concept_nerge_desc: "The Roundup is a special type of [GetActivityType('activity_hunt').GetName] that can be undertaken by [GetGovernment( 'nomad_government' ).GetName] [rulers|E]. Instead of hunting a single animal, it is a large scale hunt where hundreds, if not thousands, of animals are slaughtered.\n\nInstead of using the regular [hunt_success_chance|E], it instead tracks a Roundup Outcome score based on how many animals are killed, which decides the kind of rewards the [activity_host_short|E] and [activity_guests_short|E] will get.\n\nA successful Roundup will usually reward:\n$BULLET_WITH_TAB$[legitimacy_i][legitimacy|E]\n$BULLET_WITH_TAB$[prestige_i][prestige|E]\n$BULLET_WITH_TAB$[dread_i][dread|E]\n$BULLET_WITH_TAB$[gold_i][gold|E]\nAnd in some cases it may reward:\n$BULLET_WITH_TAB$[martial_i][martial|E]\n$BULLET_WITH_TAB$[command_modifier_i][commander_trait|E] or [trait_level_track_xp|E]"
+
+ game_concept_paiza: "Passport"
+ game_concept_paiza_desc: "A Passport is a small metal tablet issued by powerful [characters|E] in the [the_great_steppe|E], which extends the Khans' power to the carrier.\n\nMechanically, they are [artifacts|E] that a powerful [GetGovernment( 'nomad_government' ).GetName] ruler issues to their favorites via the #V$mpo_interaction_grant_paiza$#! [character_interaction|E].\nAfter taking the #V $mpo_establish_paiza_system_decision$#! [decision|E], you get access to #V $mpo_call_for_merchants_decision$#! [decision|E] that allows you to engage in trade with settled people, improved by the various [internal_upgrades|E] to the [GetDomicileBuilding('trade_yurt_01').GetName] [yurt_buildings|E]\n\nHowever, [characters|E] carrying Passport [artifacts|E] bearing the name of a living [gurkhan|E] have access to #V $mpo_abuse_authority_paiza_decision$#! [decision|E] and #V $mpo_interaction_leverage_khan_authority$#! [character_interaction|E]\n\n#weak By the power of Eternal Heaven. By the protection of the Imperial Good Fortune. An edict of the Khan; any person whosoever who does not respect it shall be punished, shall die.#!"
+
+ mpo_interaction_grant_paiza: "Grant Passport"
+ mpo_interaction_grant_paiza_desc: "Grant [recipient.GetShortUIName] a Passport [artifact|E] and make [recipient.GetHerHim] [obedient|E] to you, if possible"
+
+ mpo_interaction_ask_for_paiza: "Ask for Passport"
+ mpo_interaction_ask_for_paiza_desc: "Makes you [obedient|E] and grants you a Passport artifact"
+ mpo_decisions_events.paiza_granted: "Passport granted"
+ interaction_nonnomad_vs_nomad: "You are Chief of all [nomads|E]: $VALUE|=+0$"
+
+ vassal_directive_manage_fertility: "[recipient.GetUIName] will focus on increasing [county_fertility|E] by instructing [recipient.GetHerHis] Council Members to use #V $task_kurultai_fertility_1$#! [councillor_task|E]"
+ vassal_directive_explore_cultures: "[recipient.GetUIName] will focus on local [cultures|E] by instructing [recipient.GetHerHis] Council Members to use #V $task_kurultai_culture_1$#! [councillor_task|E]"
+
+
+ task_kurultai_default_modifier: "$task_kurultai_default_1$ #weak (Nomad Councillor Task)#!"
+ task_kurultai_fertility_modifier: "$task_kurultai_fertility_1$ #weak (Nomad Councillor Task)#!"
+ task_kurultai_court_astrologer_modifier: "$task_kurultai_court_astrologer_1$ #weak (Nomad Councillor Task)#!"
+ task_kurultai_exploit_modifier: "$task_kurultai_exploit_area_1$ #weak (Nomad Councillor Task)#!"
+ task_kurultai_raider_modifier: "$task_kurultai_raider_1$ #weak (Nomad Councillor Task)#!"
+
+ had_chaotic_kurultai_succession: "Chaotic Nomadic succession"
+ had_chaotic_kurultai_succession_desc: "I experienced a chaotic Nomadic succession"
+ had_chaotic_kurultai_succession_desc_second_perspective: "you experienced a chaotic Nomadic succession"
+ had_chaotic_kurultai_succession_desc_third_perspective: "[owner.GetName] experienced a chaotic Nomadic succession"
+
+ had_stable_kurultai_succession: "Stable Nomadic succession"
+ had_stable_kurultai_succession_desc: "I experienced a stable Nomadic succession"
+ had_stable_kurultai_succession_desc_second_perspective: "you experienced a stable Nomadic succession"
+ had_stable_kurultai_succession_desc_third_perspective: "[owner.GetName] experienced a stable Nomadic succession"
+
+ gok_called_the_clans: "Claimed to be Immortal Mann"
+ gok_called_the_clans_desc: "I named myself the Immortal Mann, and called on all the clans of The Outback to submit"
+
+ gok_defeated_defiance_war_defenders: "Failed the Imperator"
+
+ lover_made_love_on_yurt_wagon: "Within a great tent, pulled by a team of oxen, [CHARACTER.GetShortUIName] and [TARGET_CHARACTER.GetShortUIName] shared an #EMP especially#! bumpy ride."
+ lover_made_love_on_yurt_wagon_corresponding: "Within a great tent, pulled by a team of oxen, [TARGET_CHARACTER.GetShortUIName] and [CHARACTER.GetShortUIName] shared an #EMP especially#! bumpy ride."
+
+ rival_humiliated_at_nerge: "[CHARACTER.GetShortUIName|U] humiliated [TARGET_CHARACTER.GetShortUIName|U] during a Roundup."
+ rival_humiliated_at_nerge_corresponding: "[TARGET_CHARACTER.GetShortUIName|U] humiliated [CHARACTER.GetShortUIName|U] [CHARACTER.GetHerHim] during a Roundup."
+
+ rival_led_coalition_against_me: "[CHARACTER.GetShortUIName|U] called all the clans to be acclaimed as the Immortal Mann — and [TARGET_CHARACTER.GetShortUIName] raised a great coalition in defiance."
+ rival_led_coalition_against_me_corresponding: "[TARGET_CHARACTER.GetShortUIName|U] demanded the title of Immortal Mann, and the submission of the steppe — and [CHARACTER.GetShortUIName] raised a great coalition in defiance."
+
+ hunt.0550.nerge.host.desc: "As we await the arrival of the rest of the guests, my [ROOT.Char.Custom('GetServants')] can get started on the preparations. The [ROOT.Char.Custom('GetGameKeepers')] are figuring out which area our participants will gather all the animals for the great Roundup. Knowing the land is the first of many steps towards success.\n\n"
+ hunt.0550.nerge.guest.desc: "As we await the arrival of the rest of the guests, [host.GetTitledFirstName] has started on the preparations. [host.GetHerHis|U] [host.Custom('GetGameKeepers')] are figuring out which area the participants will gather all the animals for the great Roundup. Knowing the land is the first of many steps towards success.\n\n"
+
+ mpo_establish_paiza_system_decision.paiza_obedient: "Characters receiving Passport [artifacts|E] become [obedient|E] to you."
+ mpo_establish_paiza_system_decision.paiza_abuse_authority_unlocked: "@alert_icon! Characters bearing Passports get access to the #V $mpo_abuse_authority_paiza_decision$#! [decision]"
+ mpo_establish_paiza_system_decision.leverage_khan_authority_unlocked: "@alert_icon! Characters bearing Passports get access to the #V $mpo_interaction_leverage_khan_authority$#! [interaction]"
+ mpo_establish_paiza_system_decision.call_for_merchants_decision_unlocked: "Unlocks the [GetDecisionWithKey('mpo_call_for_merchants_decision').GetName] [decision|E]"
+ mpo_establish_paiza_system_decision.paiza_recently_established: "Passport System was already established by [THIS.Char.GetName]. [THIS.Char.GetHerHis|U] life prevents you from establishing a new one. Each of [THIS.Char.GetHerHis] pitiful breaths is an insult to your authority."
+
+ mpo_decisions_events.0099.t: "Passport System Established"
+ mpo_decisions_events.0099.desc: "My power is like the steppe itself: endlessly stretching beyond the horizon. Yet I am like a single drop of water in the rain, fixed to only one place.\n\nBeyond the steppe, people of the cities are using ledgers to carry knowledge beyond their finite gaze. I will use their idea and give away Passports. My loyal subjects will carry the most important words of all: #EMP my name.#!\n\n[ROOT.Char.GetTitledFirstNameNoTooltip]: those runes etched on the artifact shall bring fear and absolute obedience."
+ mpo_decisions_events.0099.a: "My will made manifest."
+
+ paiza_artifact_title: "[patron.GetTitledFirstNameNoTooltip] Passport"
+ mpo_call_for_merchants_decision: "$mpo_call_for_merchants$: Passport"
+
+ mpo_abuse_authority_paiza_decision: "Abuse Imperator's Authority"
+ mpo_abuse_authority_paiza_decision_tooltip: "The [gurkhan|E] speaks through me!"
+ mpo_abuse_authority_paiza_decision_desc: "I carry the name of the Imperator with me. The runes etched in my paiza strike fear in people's hearts. The land around me is fertile, yet the people living here are weak. I shall take from them what I can, not by my indomitable might, but through the name of the Imperator."
+ mpo_decisions_events.0110.desc: "I am [paiza_patron.GetTitledFirstNamePossessive] #EMP loyal#! subject. I carry [paiza_patron.GetHerHis] name etched in metal and [paiza_patron.GetHerHis] will in my words and deeds. My strength is [paiza_patron.GetHerHis].\n\nThe weak [local_boi.GetName] can beg as much as I please. It will not change the Imperator's decree coming from my mouth.\n\nAll wealth, all suitable animals from these lands, must be gathered immediately and brought to me. For your weakness insults [paiza_patron.GetTitleAsNamePossessiveNoTooltip] authority and I shall put it all to... a #EMP better#! use."
+
+
+ mpo_decisions_events.0111.t: "The Wrath of the Imperator"
+ mpo_decisions_events.0111.desc: "The Imperator is like the steppe itself. [paiza_patron.GetNamePossessive] might and will stretch across it all. [paiza_patron.GetHerHis|U] name is whispered by the wind.\n\nI carried [paiza_patron.GetHerHis] name with me, etched in the metal of the Passport. I have used it to bring fear and obedience into people's hearts. One time too many, it seems.\n\nNow it is my turn to fear. The Imperator has heard of my deeds and calls them an abuse of [paiza_patron.GetHerHis] word, of [paiza_patron.GetHerHis] name. And for that, I will become a gruesome example for all the steppe to see."
+ mpo_decisions_events.0111.a: "I welcome judgement."
+ mpo_decisions_events.0111.b: ""Ah, but my deeds were righteous, you see...""
+
+ mpo_decisions_events.0112.t: "$mpo_decisions_events.0111.t$"
+ mpo_decisions_events.0112.desc: "I am like the steppe itself. My might and will stretch across it all. My name is whispered by the wind.\n\nRiders carry my name with them, etched in the metal of their Passports. Yet some of them twist it like serpents, greedy fools like [paiza_abuser.GetName] and [paiza_abuser_1.GetName]. Not so long ago [paiza_abuser.GetSheHe] prostrated [paiza_abuser.GetHerHis|U] wormlike body before me, now [paiza_abuser.GetSheHe]  abuses my loyal subjects, who are looking to me for answers, for justice. Let the wind carry my true will now!\n\n"The word just got back to me. Let them know [ROOT.Char.GetTitledFirstNameNoTooltip] step up to any castrated cur, [paiza_abuser.GetFirstNameNoTooltip], [paiza_abuser_1.GetFirstNameNoTooltip], whomever. My name is my name!""
+
+ mpo_decisions_events.0111.a.survived_khans_wrath: "Despite surviving the Imperator's wrath, you will not be able to abuse his authority again."
+
+ mpo_call_for_merchants_decision_is_gurkhan: "You are the [gurkhan|E]"
+
+ mpo_paiza_abused_county_modifier: "Imperator Authority Abused"
+ mpo_paiza_abused_county_modifier_desc: "[Passport|E]: Land has been plundered by its own populace in fear of the Imperator's name"
+ will_abuse_paiza_reason: "Plans to abuse Passport: $VALUE|=+0$"
+
+ single_heir_succession_kurultai_law: "Nomad Council"
+ single_heir_succession_kurultai_subname: "Oldest Child Inherits"
+ single_heir_succession_kurultai_law_effects: "Under the Nomad Council succession the [council|E] plays an important role in decision who will be next in line. If there are disagreeing voices amoung the [kurultai|E], it will lead to a Chaotic Succession.\n\nUnder a Chaotic Succession the line is unclear, and the [heir|E] will experience some negative effects at the start of their rule.\n\nIf all the Nomad Council fall in line, the realm will experience a Stable Succession where the [heir|E] will take the throne with the support of all their most powerful supporters."
+
+
+ mpo_pax_mongolica_decision: "$mpo_nomad_legacy_5_name$"
+ mpo_pax_mongolica_decision_desc: "The splendor of our dynasty shines over the Australian Outback. Cities will flourish there where ashes were left.\n\nOutposts will be established that sing of the compassion of the Khan of Khans."
+ mpo_pax_mongolica_decision_confirm: "No time to waste"
+ mpo_pax_mongolica_decision_tooltip: "Help build the cities of the Australian Outback"
+ pax_mongolica_ruler_modifier: "$mpo_nomad_legacy_5_name$"
+ pax_mongolica_ruler_modifier_desc: "This character has ensured that the cities of the Australian Outback are well-connected."
+
+ expand_the_steppe_decision_generic: "Expand the Outback"
+ expand_the_steppe_decision_desc: "We grew strong in our homeland, but conquests and adventures have taken us farther and farther away from our old pastures and hunting grounds, and towards lands filled with settled peoples and sedentary customs.\n\nWe should introduce our way of life to these new and strange lands."
+ expand_the_steppe_decision_tooltip: "Add new regions to [the_great_steppe|E]"
+ outback_bonus_middlensw_tooltip: "Central West"
+ outback_bonus_northnsw_tooltip: "Borderlands"
+ outback_bonus_middleqld_tooltip: "Capricornia"
+ outback_bonus_southqld_tooltip: "The Darling Downs"
+ outback_bonus_riverina_tooltip: "The Riverina"
+ australia_wetnorth_capeyork_tooltip: "Cape York"
+ australia_northaus_topend_tooltip: "The Top-End"
+ australia_northaus_kimberley_north_tooltip: "North Kimberley"
+ outback_bonus_eyre_pen_tooltip: "Eyre Penninsula"
+ outback_bonus_yorke_pen_tooltip: "Greater Adelaide"
+ australia_metrowesternaus_peelharvey_tooltip: "Peel-Harvey Region"
+ australia_metrowesternaus_perth_tooltip: "Greater Perth"
+ australia_westernaus_southwest_tooltip: "The South-West"
+
+ expand_the_steppe_decision_notification_toast: "[ROOT.Char.GetShortUINameNoTooltip|U] expanded [the_great_steppe|E]"
+ expand_the_steppe_decision_confirm: "The sky knows no limits!"
+ outback_bonus_middlensw_expand_steppe_tt: "No [realm|E] lands in the [GetGeographicalRegion('world_outback_bonus_middlensw').GetName]"
+ outback_bonus_northnsw_expand_steppe_tt: "No [realm|E] lands in the [GetGeographicalRegion('world_outback_bonus_northnsw').GetName]"
+ outback_bonus_middleqld_expand_steppe_tt: "No [realm|E] lands in [GetGeographicalRegion('world_outback_bonus_middleqld').GetName]"
+ outback_bonus_southqld_expand_steppe_tt: "No [realm|E] lands in [GetGeographicalRegion('world_outback_bonus_southqld').GetName]"
+ outback_bonus_riverina_expand_steppe_tt: "No [realm|E] lands in [GetGeographicalRegion('world_outback_bonus_riverina').GetName]"
+ australia_wetnorth_capeyork_expand_steppe_tt: "No [realm|E] lands in [GetGeographicalRegion('world_australia_wetnorth_capeyork').GetName]"
+ australia_northaus_topend_expand_steppe_tt: "No [realm|E] lands in [GetGeographicalRegion('world_australia_northaus_topend').GetName]"
+ australia_southaustralia_adelaidemountlofty_expand_steppe_tt: "No [realm|E] lands in the [GetGeographicalRegion('world_australia_southaustralia_adelaidemountlofty').GetName]"
+ australia_northaus_kimberley_north_expand_steppe_tt: "No [realm|E] lands in [GetGeographicalRegion('world_australia_northaus_kimberley_north').GetName]"
+ outback_bonus_eyre_pen_expand_steppe_tt: "No [realm|E] lands in the [GetGeographicalRegion('world_outback_bonus_eyre_pen').GetName]"
+ outback_bonus_yorke_pen_expand_steppe_tt: "No [realm|E] lands in the [GetGeographicalRegion('world_outback_bonus_yorke_pen').GetName]"
+ australia_metrowesternaus_peelharvey_expand_steppe_tt: "No [realm|E] lands in the [GetGeographicalRegion('world_australia_metrowesternaus_peelharvey').GetName]"
+ australia_metrowesternaus_perth_expand_steppe_tt: "No [realm|E] lands in the [GetGeographicalRegion('world_australia_metrowesternaus_perth').GetName]"
+ australia_westernaus_southwest_expand_steppe_tt: "No [realm|E] lands in [GetGeographicalRegion('world_australia_westernaus_southwest').GetName]"
+ 
+ mpo_become_greatest_of_khans_decision: "Become the Immortal Mann"
+ mpo_become_greatest_of_khans_decision_desc: "Call the clans! Proclaim that the world is yours, O Lord of Lords, and that — though warlords and chieftains rise to deny you — you will become the Immortann, [ROOT.Char.GetLadyLord|U] of all under the Sky."
+
+ mpo_gok_world_conquest_decision: "Reform the Immortann's Empire" #todo loc
+
+
+ nomad_events.0150.desc: "The [ROOT.Char.Custom('RegionalAlcoholicDrink')] gets passed around in bowls filled to the brim. "Here, here!", [companion.GetTitledFirstName] gestures, trying to get some more. "Your [ROOT.Char.GetTitleAsNameNoTooltip] demands it!" [companion.GetSheHe] laughs, smiling at me. "You're slow as foals! Make haste!"\n\n"Ah!" Finally, a bowl gets passed to [companion.GetHerHis] hands, and [companion.GetSheHe] promptly offers it to me.\n\n"Let us now drink, my good [ROOT.Char.GetTitleAsNameNoTooltip], for the night is young and soon we will not be!""
+
+ mpo_nomad_events.1080.desc_high_intro: "[neighbor_ruler.GetTitledFirstName], whose tent stands in nearby [neighbor_county.GetBaseNameNoTier], rides my grazelands unbidden. And, like wolves to the kill, my riders surround [neighbor_ruler.GetHerHis] armed band.\n\n"Great [ROOT.Char.GetTitleAsNameNoTooltip]!""
+
+mpo_nomad_events.1091.desc: "My [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('dead_husband'))|l] is dead. [dead_husband.GetFirstName] belongs to the breeze. [dead_husband.GetHerHis|U] widow, [widow.GetName], a part of our family since first [widow.GetSheHe] entered my [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('dead_husband'))|l]'s tent, mourns and weeps.\n\n[widow.GetFirstNamePossessiveNoTooltip|U] heart may belong to the [ROOT.Char.GetHouse.GetName], but [widow.GetHerHis] place with us, [widow.GetHerHis] protection, now depends on me... on my duty to take on what my [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('dead_husband'))|l] has left behind.\n\n"
+
+ mpo_nomad_events.1100.desc: "Dutiful herds of livestock, shepherds, and riders roam the [capital_province.GetTerrain.GetNameNoTooltip|l] around my great tent. We are using this land, [capital_province.GetTitle.GetNameNoTier], for every scrubby bush and blade of grass it has.\n\n"
+
+ mpo_greatest_of_khans.0101.desc_gok_opponent: "[primary_coalition_defender.GetName]. And [gok_opponent.GetPrimaryTitle.GetNameNoTier]'s armies join them — [gok_opponent.GetTitledFirstName] is desperate to see the Australian Outback divided!"
+
+ mpo_greatest_of_khans.0103.t: "The Mortal Mann"
+
+ mpo_greatest_of_khans.0103.desc_defender_intro: "I, the mightiest of all nomads — the great snow tiger that dared call every wolf and wildcat to heel — am defeated, bound in chains.\n\n[defender.GetFirstName], [defender.GetLadyLord] of [defender.GetDomicile.GetCulture.GetCollectiveNoun], will not be the Immortal Mann.\n\nThe steppe falls once more into anarchy."
+
+ mpo_greatest_of_khans.0001.t: "My War-Council Speaks — For All the World!"
+ mpo_greatest_of_khans.0001.desc: "In the Heavens are many great lights. In the Heavens, the sun, moon, and stars. But on earth, there can be only one Khan.\n\nI, [ROOT.Char.GetFirstName], am that Khan — the Greatest of All Khans.\n\nAfter my victory over the snakes that coiled round my feet, none dare speak against me at the Council of all the clans. Eagerly, their chieftains submit and give their oaths, hungry for the conquest of the universe.\n\nThe first rays of the morning sun breach the horizon. I mount my horse, and all the armies of [ROOT.Char.GetPrimaryTitle.GetNameNoTier] roar."
+
+ mpo_greatest_of_khans.0003.a: "I am #EMP $nick_genghis_khan$#!." #Todo
+ mpo_greatest_of_khans.0003.b: "I am #EMP $nick_immortann$ [ROOT.Char.GetFirstNameNoTooltip]#!."
+ mpo_greatest_of_khans.0003.c: "I am #EMP $nick_imperator$ [ROOT.Char.GetFirstNameNoTooltip]#!."
+ mpo_greatest_of_khans.0003.d: "I am the #EMP $nick_dementus$#!."
+ mpo_greatest_of_khans.0003.e: "I am #EMP $nick_lisan_al_gaib$#!."
+ mpo_greatest_of_khans.0003.f: "I am #EMP $nick_pr_governator$#!."
+ mpo_greatest_of_khans.0003.g: "I am #EMP $nick_furiosa$#!"
+
+gok_house_modifier: "The Golden Lineage"
+gok_house_modifier_desc: "What this bloodline has wrought on the world cannot be forgotten. They are the golden scions of fire and conquest."
+
+ mpo_gok_onslaught_cb: "Immortal Manns' Onslaught"
+
+refused_the_great_khan_opinion: "Spurned the Immortal Manns' Mercy"
+tried_to_become_gok_opinion: "Tried to Become the Immortal Mann"
+
+ activity_hunt_destination_selection_nomadic: "Some ground is more suitable for hunting than others. For regular hunts you will receive higher [hunt_success_chance_no_prefix|E] from wild, remote provinces, as for Roundups you want high [fertility|E] provinces which have not seen a Roundup in a long time."
+
+ mpo_divination_love_modifier: "Loved by the Stars"
+ mpo_divination_love_modifier_desc: "The stars augured a warm love for this character."
+ mpo_divination_war_modifier: "Warrior of the Stars"
+ mpo_divination_war_modifier_desc: "The stars augured a victorious battle for this character."
+ mpo_divination_life_modifier: "Blessed by the Stars"
+ mpo_divination_life_modifier_desc: "The stars augured a long life for this character."

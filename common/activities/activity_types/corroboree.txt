@@ -4,7 +4,7 @@
 		is_landed = yes
 		OR = {
 			culture = { has_cultural_parameter = can_hold_corroboree }
-			rite ?= { rite_has_parameter = faith_has_corroboree }
+			faith = { has_doctrine_parameter = faith_has_corroboree }
 		}
         trigger_if = {
 			limit = {
@@ -37,7 +37,7 @@
 			NOT = { is_incapable = yes }
 			OR = {
 				culture = { has_cultural_parameter = can_hold_corroboree }
-				rite ?= { rite_has_parameter = faith_has_corroboree }
+				faith = { has_doctrine_parameter = faith_has_corroboree }
 			}
 		}
 		# If no one shows up

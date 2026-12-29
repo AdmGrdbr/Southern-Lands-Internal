@@ -1,0 +1,132 @@
+language_kiwii = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_kiwii
+		}
+	}
+	# parameters = {
+	# 	language_family_aenglish = yes
+	# 	language_group_strayan = yes
+	# }
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_kiwii }
+			multiply = 10
+		}
+	}
+	
+	color = green_light
+}
+
+language_te_reo = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_te_reo
+		}
+	}
+	# parameters = {
+	# 	language_family_aenglish = yes
+	# 	language_group_strayan = yes
+	# }
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_te_reo }
+			multiply = 10
+		}
+	}
+	
+	color = green_light
+}
+
+
+language_moriori = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_moriori
+		}
+	}
+	# parameters = {
+	# 	language_family_aenglish = yes
+	# 	language_group_strayan = yes
+	# }
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_moriori }
+			multiply = 10
+		}
+	}
+	
+	color = green_light
+}
+
+language_skandi = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_skandi
+		}
+	}
+	# parameters = {
+	# 	language_family_aenglish = yes
+	# 	language_group_strayan = yes
+	# }
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_skandi }
+			multiply = 5
+		}
+	}
+	
+	color = blue_light
+}
+
+language_norfuk = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_norfuk
+		}
+	}
+	# parameters = {
+	# 	language_family_aenglish = yes
+	# 	language_group_strayan = yes
+	# }
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_norfuk }
+			multiply = 5
+		}
+	}
+	
+	color = yellow_light
+}
+
+language_lordtongue = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_lordtongue
+		}
+	}
+	# parameters = {
+	# 	language_family_aenglish = yes
+	# 	language_group_strayan = yes
+	# }
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_lordtongue }
+			multiply = 5
+		}
+	}
+	
+	color = blue_light
+}

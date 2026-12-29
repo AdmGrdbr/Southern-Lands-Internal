@@ -1,0 +1,172 @@
+﻿disburse_corroboree_activity_rewards = {
+	# for the loc
+	save_scope_as = root_scope
+
+	# Rewards based on Activity Options
+
+
+	# If you have an Estate, with the relevant upgrade, you get additional opinion
+	# This does create a duplicate opinion entry in the list of effects, but is easier for script maintenance
+	if = {
+		limit = {
+			scope:host = {
+				domicile ?= {
+					has_domicile_parameter = estate_improved_feast_opinion
+					domicile_location = scope:activity_location
+				}
+			}
+		}
+		scope:activity = {
+			add_activity_log_entry = {
+				key = feast_estate_reward_tt
+				tags = { completed }
+				character = scope:root_scope
+				show_in_conclusion = yes
+				score = 50
+
+				root = {
+					scope:activity = {
+						every_attending_character = {
+							limit = {
+								this != root
+							}
+							custom = custom.every_attending_character
+							add_opinion = {
+								target = root
+								modifier = impressed_opinion
+								opinion = 5
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+
+	# We give you the regular rewards
+	hosted_successful_feast_new_effect = yes
+	# We give out the Reveler trait/xp
+	disburse_corroboree_reveler_rewards = yes
+	#Accolade glory gain
+	accolades_activity_complete_feast_glory_effect = yes
+	#Stress loss
+	if = {
+		limit = {
+			OR = {
+				has_trait = shy
+				has_trait = reclusive
+			}
+		}
+		custom_tooltip = host_feast_decision_desc_shy
+	}
+	else = {
+		if = {
+			limit = {
+				has_royal_court = yes
+				has_dlc_feature = royal_court
+					amenity_level = { target = court_food_quality value >= 5 }
+			}
+			stress_impact = {
+				base = exotic_feast_stress_loss_value
+				gluttonous = feast_stress_loss_value
+				gregarious = feast_stress_loss_value
+				lifestyle_reveler = feast_stress_loss_value
+				drunkard = feast_stress_loss_value
+				comfort_eater = feast_stress_loss_value
+				generous = feast_stress_loss_value
+				greedy = activity_stress_gain_impact
+			}
+		}
+		else_if = {
+			limit = {
+				has_royal_court = yes
+				has_dlc_feature = royal_court
+				amenity_level = { target = court_food_quality value >= 4 }
+			}
+			stress_impact = {
+				base = lavish_feast_stress_loss_value
+				gluttonous = feast_stress_loss_value
+				gregarious = feast_stress_loss_value
+				lifestyle_reveler = feast_stress_loss_value
+				drunkard = feast_stress_loss_value
+				comfort_eater = feast_stress_loss_value
+				generous = feast_stress_loss_value
+				greedy = activity_stress_gain_impact
+			}
+		}
+	    else_if = {
+			limit = {
+				has_royal_court = yes
+				has_dlc_feature = royal_court
+				amenity_level = { target = court_food_quality value >= 3 }
+			}
+			stress_impact = {
+				base = medium_feast_stress_loss_value
+				gluttonous = feast_stress_loss_value
+				gregarious = feast_stress_loss_value
+				lifestyle_reveler = feast_stress_loss_value
+				drunkard = feast_stress_loss_value
+				comfort_eater = feast_stress_loss_value
+				generous = feast_stress_loss_value
+				greedy = activity_stress_gain_impact
+			}
+		}
+		else_if = {
+			limit = {
+				has_royal_court = yes
+				has_dlc_feature = royal_court
+				amenity_level = { target = court_food_quality value <= 1 }
+			}
+			stress_impact = {
+				base = meager_feast_stress_loss_value
+				gluttonous = feast_stress_loss_value
+				gregarious = feast_stress_loss_value
+				lifestyle_reveler = feast_stress_loss_value
+				drunkard = feast_stress_loss_value
+				comfort_eater = feast_stress_loss_value
+				generous = feast_stress_loss_value
+				greedy = activity_stress_gain_impact
+			}
+		}
+		else = {
+			stress_impact = {
+				base = feast_stress_loss_value
+				gluttonous = activity_stress_loss_impact
+				gregarious = activity_stress_loss_impact
+				lifestyle_reveler = feast_stress_loss_value
+				drunkard = activity_stress_loss_impact
+				comfort_eater = activity_stress_loss_impact
+				generous = activity_stress_loss_impact
+				greedy = activity_stress_gain_impact
+			}
+		}
+	}
+
+	# Remove strife if relevant.
+	remove_strife_per_invited_powerful_vassal_effect = yes
+}
+
+
+disburse_corroboree_reveler_rewards = {
+	if = {
+		limit = {
+			has_trait = lifestyle_reveler
+		}
+		add_trait_xp = {
+			trait = lifestyle_reveler
+			value = 10
+		}
+	}
+	else = { #progress towards reveler
+		custom_tooltip = {
+			text = progress_towards_reveler_tt
+			reveler_points_gain_effect = {
+				CHANGE = 1
+				RANDOM_CHANGE = 1
+			}
+		}
+	}
+	# LEGITIMACY GAIN FOR STANDARD ACTIVITY PARTICIPATION - FEAST
+	standard_activity_participation_legitimacy_effect = yes
+}

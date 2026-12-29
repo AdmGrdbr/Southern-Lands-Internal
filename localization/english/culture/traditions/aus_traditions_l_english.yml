@@ -1,0 +1,93 @@
+﻿l_english:
+ tradition_corroboree_name: "Corroboree"
+ tradition_corroboree_desc: "Corroborees are scared meetings, festive celebrations and communal gatherings, regardless of circumstance, it involves costume, dance and music."
+ culture_parameter_can_hold_corroboree:0 "[rulers|E] may hold Corroborees, earning [prestige_i][prestige|E], [legitimacy_i][legitimacy|E] and [piety_i][piety|E]."
+
+ tradition_sheep_stations_name: "Stock Stations"
+ tradition_sheep_stations_desc: "This [culture|E] has a long tradition of droving large herds of sheep and cattle in remote stations, be it for their meat, or far more commonly, for their prized wool."
+
+ tradition_always_was_name:0 "Always Was"
+ tradition_always_was_desc:1 "This [culture|E] has an oral tradition tracing their connection to the land to the beginning of time, and despite all that has happened, be it the declaration of Terra Nullius or the Event, their connection to Country is unbroken, as it Always Was,and as it Always Will Be."
+
+ tradition_cafe_culture_name: "Cafe Culture"
+ tradition_cafe_culture_desc: "This [culture|E] takes great pride in their coffee drinking, especially in a public setting. One only has to come across a street corner or laneway to receive a freshly brewed cup."
+#  culture_parameter_can_drink_coffee:0 "[characters|E] of this [culture|E] can drink coffee."
+#  culture_parameter_can_build_coffee_houses:0 "[characters|E] of this [culture|E] can build coffeehouses in their county capitals."
+ hill_or_farmland_percentage_desc: "The [culture|E] does not have #V 30%#! of its [counties|E] in Hill or Farmland [terrain|E]"
+
+ tradition_social_drinking_name: "Social Drinking"
+ tradition_social_drinking_desc: "Rather than a private vice, drinking alcohol in this [culture|E] is a public pastime, with consumption of conspicuous amounts of alcohol being a particular point of pride, often immortalised in tales shared around the table."
+ tradition_sportsmen_name: "Sportsmen"
+ tradition_sportsmen_desc: "Athletes in this [culture|E] occupy a heroic position, with exploits on the sporting field equalling and sometimes surpassing those of warriors on the battlefield in the hearts and minds of the masses, and the greatest of all athletes approaching the status of saints."
+
+ tradition_clan_estates_name: "Clan Estates" 
+ tradition_clan_estates_desc: "" # todo
+
+ tradition_yolngu_law_name: "Yolngu Law"
+ tradition_yolngu_law_desc: "" # todo
+
+ tradition_active_songlines_name:0 "Active Songlines"
+ tradition_active_songlines_desc:0 ""
+
+ tradition_mining_fervour_name:0 "Mining Fervour"
+ tradition_mining_fervour_desc:0 "This culture's enthusiasm for mining courses through its very blood. Great mining traditions have been passed down from generation to generation, with large parts of society dedicated to the pursuit and processing of the riches below ground." 
+ culture_parameter_more_frequent_mining_expeditions: "Delay between [GetActivityType('activity_mining').GetName] [activities|E]: #P -50% #!"
+ culture_parameter_mining_traits_more_valued:3 "[GetTrait('lifestyle_miner').GetName( GetNullCharacter )] [trait|E] is seen as [prestige_i][prestigious|E]"
+ culture_parameter_mining_traits_more_common:1 "[characters|E] gain [GetTrait('lifestyle_miner').GetName( GetNullCharacter )] [traits|E] more often"
+
+ tradition_miners_name:0 "Miners"
+ tradition_miners_desc:0 "This culture has a rich tradition of mining, showcasing remarkable skill in extracting valuable ores and minerals from their surroundings, contributing significantly to their society's prosperity."
+
+ tradition_pearl_diving_name: "Pearl Diving"
+ tradition_pearl_diving_desc: "Pearl Diving" # todo
+
+ tradition_six_seasons_name: "Six Season Model"
+ tradition_six_seasons_desc: "Unlike the static four-season European model, many Aboriginals utilise a dynamic six-season calendar, with no defined start or end. Subtle signs in the land, water and sky help foretell when the unpredictable Australian weather is about to make a sudden turn."
+ culture_parameter_increased_astronomer_aptitude: "Increased [GetCourtPositionType('court_astrologer_court_position').GetName()] [aptitude|E]"
+
+
+ tradition_fluvial_rule_name: "Fluvial Rule"
+ tradition_fluvial_rule_desc: "Whom controls the water, controls the people. As masters of the river, distant lieges and even kings may willingly recognise us as their overlords."
+ culture_parameter_fluvial_rule_tributes: "Can demand neighbouring [rulers|E] become their [tributary|E]."
+ culture_parameter_fluvial_rule_holdings: "Riverside [holdings|E] in [counties|E] of this [culture|E] provide an additional #P +[EmptyScope.ScriptValue('maritime_mercantilism_coastal_holdings_value_tt')|0]%#! [gold_i][tax|E]"
+
+ tradition_tyranny_of_distance_name: "Tyranny of Distance"
+ tradition_tyranny_of_distance_desc: "It is common for distant lieges, even kings, to recognise us as the Overkings. Partly due to our historic hegemony over the region, mainly because there is nowhere else to go."
+ culture_parameter_hereditary_tributaries: "Allows the creation of Hereditary Tributaries."
+
+ tradition_apple_islander_name: "Apple Islanders"
+ tradition_apple_islander_desc: "People of this culture have a long history of planting great Orchards in their relative rural isolation. This communal practice, for which they are sometimes mocked, has lent to a suspicion of distant outsiders - and often their rival neighbours as well."
+ tradition_apple_islander_vic_name: "Cabbage Patchers"
+ tradition_apple_islander_qld_name: "Banana Benders"
+
+ tradition_armed_constabulary_name: "Armed Constabulary"
+ tradition_armed_constabulary_desc: "This [culture|E] maintain the old ways of their forefather's elite troops, the armed constabulary. These ancient warriors knew better than any other pakeha how to truly fight in this land."
+
+ tradition_lobster_fishing: "Lobster Fishing"
+ tradition_lobster_fishing_desc: "Lobster Fishing" # todo
+
+ tradition_wagyu_breeding: "Wagyu Breeding"
+ tradition_wagyu_breeding_desc: "Wagyu Breeding" # todo
+ culture_head_has_wagyu_house_modifier:0 "The [house|E] of your [cultural_head|E] must have the [GetModifier('wagyu_domicile_house_modifier').GetNameWithTooltip] to unlock this tradition"
+ 
+ tradition_cosmopolitan_elitism_name: "Cosmopolitan Elitism"
+ tradition_cosmopolitan_elitism_desc: "This [culture|E] has a proud history of living in densely-packed metropoli, and they look down on those who are not from 'the city.'"
+
+ tradition_henotheistic_tendencies_name: "Henotheistic Tendencies"
+ tradition_henotheistic_tendencies_desc: "This [culture|E] acknowledges that while their faith may be the correct one, other faiths may contain truths their's do not. They regularly invite and consult people with different faiths than their own in order to learn more of the divine truths."
+
+ tradition_brewery_name:0 "Brewmasters"
+ tradition_brewery_desc:1 "This [culture|E] is famed for the quality of their alcoholic beverages, prized by local nobles and distant rulers alike."
+ culture_parameter_drunkard_trait_more_common:1 "The [GetTrait('drunkard').GetName( GetNullCharacter )] [trait|E] is more common."
+
+ tradition_malleable_subjects_name: "Malleable Subjects"
+ tradition_malleable_subjects_desc: "Who's to say what freedom is? One king is much like another regardless of culture. True freedom comes from learning how to live with any liege."
+
+ tradition_defiant_ambushers_name: "Defiant Ambushers"
+ tradition_defiant_ambushers_desc: "Ever-harried by encroaching invaders, mastery of the land and guerilla tactics allowed limited numbers to be used to devastating effect in hit-and-run raiding and ambushes."
+
+
+#Single Lines
+ pakeha_heritage_trigger:0 "The [culture|E] must be of Pakeha [heritage|E]"
+ culture_parameter_unlock_hike_activity: "Unlocks the Hike Activity"
+ culture_parameter_hike_grant_prestige: "Performing Hikes grant Prestige"

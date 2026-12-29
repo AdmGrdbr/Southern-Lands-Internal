@@ -1,0 +1,206 @@
+﻿story_cycle_apocalyptic_disease = {
+	# by Nick Meredith - modified by Haghog for AtE
+	
+	on_setup = { #check if the plague is close enough
+		#debug_log = "Apocalyptic Disease story started on:"
+		#debug_log_date = yes
+		#debug_log_scopes = yes
+		story_owner = {
+			trigger_event = {
+				id = epidemic_events.5998
+				days = { 21 37 }
+			}
+		}
+	}
+
+	on_end = {
+		#debug_log = "Apocalyptic Disease story ended on:"
+		#debug_log_date = yes
+	}
+
+	on_owner_death = {
+		# Should be inherited, so transfer to heir
+		if = {
+			limit = {
+				exists = story_owner.player_heir
+			}
+			make_story_owner = story_owner.player_heir
+		}
+		# Or destroy
+		else = {
+			end_story = yes
+		}
+	}
+
+	#check if the plague is close enough
+	effect_group = {
+		months = { 2 4 }
+
+		trigger = {
+			OR = {
+				has_global_variable = black_death
+				#has_global_variable = red_death
+			}
+			story_owner = {
+				NOR = {
+					has_character_flag = black_death_nearby
+					has_character_flag = black_death_splash
+					#has_character_flag = red_death_nearby
+					#has_character_flag = red_death_splash
+				}
+			}
+		}
+
+		first_valid = {
+			triggered_effect = {
+				trigger = { always = yes }
+				effect = {
+					story_owner = {
+						trigger_event = {
+							id = epidemic_events.5998
+							days = { 2 4 }
+						}
+					}
+				}
+			}
+		}
+	}
+
+	#IT IS GETTING CLOSER!
+	effect_group = {
+		months = { 2 4 }
+
+		trigger = {
+			OR = {
+				has_global_variable = black_death
+				#has_global_variable = red_death
+			}
+			story_owner = {
+				OR = {
+					has_character_flag = black_death_closer
+					#has_character_flag = red_death_closer
+				}
+				NOR = {
+					has_character_flag = black_death_nearby
+					has_character_flag = black_death_splash
+					#has_character_flag = red_death_nearby
+					#has_character_flag = red_death_splash
+				}
+			}
+		}
+
+		first_valid = {
+			triggered_effect = {
+				trigger = { always = yes }
+				effect = {
+					save_scope_as = story_scope
+					story_owner = {
+						trigger_event = {
+							on_action = ongoing_apocalyptic_disease_events
+						}
+					}
+				}
+			}
+		}
+
+	}
+
+	#ALMOST THERE!
+	effect_group = {
+		months = { 1 2 }
+
+		trigger = {
+			OR = {
+				has_global_variable = black_death
+				#has_global_variable = red_death
+			}
+			story_owner = {
+				OR = {
+					has_character_flag = black_death_closer
+					#has_character_flag = red_death_closer
+				}
+				NOR = {
+					has_character_flag = black_death_nearby
+					has_character_flag = black_death_splash
+					#has_character_flag = red_death_nearby
+					#has_character_flag = red_death_splash
+				}
+			}
+		}
+
+		first_valid = {
+			triggered_effect = {
+				trigger = { always = yes }
+				effect = {
+					save_scope_as = story_scope
+					story_owner = {
+						trigger_event = {
+							id = epidemic_events.5998
+							days = { 4 8 }
+						}
+					}
+				}
+			}
+		}
+	}
+
+	#YIKES, IT IS NEAR
+	effect_group = {
+		days = { 21 37 }
+
+		trigger = {
+			OR = {
+				has_global_variable = black_death
+				#has_global_variable = red_death
+			}
+			story_owner = {
+				OR = {
+					has_character_flag = black_death_nearby
+					#has_character_flag = red_death_nearby
+				}
+			}
+		}
+
+		first_valid = {
+			triggered_effect = {
+				trigger = { always = yes }
+				effect = {
+					save_scope_as = story_scope
+					story_owner = {
+						trigger_event = {
+							on_action = ongoing_apocalyptic_disease_events
+						}
+					}
+				}
+			}
+		}
+
+	}
+
+	# We can stop worrying about plague coming to us, because...
+	effect_group = {
+		days = { 30 60 }
+
+		trigger = {
+			OR = {
+				NAND = { #...all the apocalyptic plagues are gone...
+					has_global_variable = black_death
+					#has_global_variable = red_death
+				}
+				story_owner = {
+					has_character_flag = black_death_splash #... IT IS HERE OH GOD OH HECK
+					#has_character_flag = red_death_splash #... IT IS HERE OH GOD OH H E DOUBLE HOCKEYSTICKS
+				}
+			}
+		}
+
+		first_valid = {
+			triggered_effect = {
+				trigger = { always = yes }
+				effect = {
+					end_story = yes
+				}
+			}
+		}
+	}
+}

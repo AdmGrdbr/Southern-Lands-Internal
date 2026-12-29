@@ -1,0 +1,135 @@
+﻿sanitation_improved = {
+	icon = rat_positive
+	epidemic_resistance = 10
+	county_opinion_add = 10
+	development_growth_factor = 0.1
+}
+
+local_pharmacies = {
+	icon = tea_positive
+	epidemic_resistance = 15
+	county_opinion_add = 10
+	development_growth = 0.2
+}
+
+building_inspectors = {
+	icon = county_modifier_development_mixed
+	epidemic_resistance = 10
+	build_speed = 0.1
+	development_growth = 0.2
+}
+
+ate_ancient_highway = {
+	icon = county_modifier_development_positive
+    supply_limit = 150
+	travel_danger = -5
+}
+
+ate_highway_decaying = {
+    icon = county_modifier_development_mixed
+    supply_limit = 500
+	travel_danger = -10
+}
+
+ate_highway_maintained = {
+    icon = county_modifier_development_positive
+    tax_mult = 0.05
+    build_speed = -0.05
+    supply_limit = 1000
+	travel_danger = -20
+}
+
+irrigation_expanded = {
+	icon = compass_positive
+	epidemic_resistance = 10
+	tax_mult = 0.10
+	development_growth_factor = 0.2
+}
+
+poverty_relief = {
+	icon = county_fertility_positive
+	monthly_county_control_growth_factor = 0.1
+	county_opinion_add = 10
+}
+
+ate_project_development_modifier = { # Develop Communities
+	icon = county_modifier_development_positive
+	development_growth_factor = 0.1
+	county_opinion_add = 10
+	build_gold_cost = -0.1
+}
+
+corruption_targeted = {
+	icon = administrative_positive
+	county_opinion_add = 10
+	development_growth_factor = medium_development_growth_gain
+	monthly_county_control_growth_factor = 0.2
+}
+
+record_hall_burned = {
+	icon = administrative_negative
+	county_opinion_add = -10
+	development_growth_factor = medium_development_growth_loss
+	monthly_county_control_growth_factor = -0.2
+}
+
+# Conduct Census Great Project
+ate_project_conduct_census_modifier = {
+	icon = government_positive
+	tax_mult = 0.1
+	county_opinion_add = 10
+	development_growth_factor = 0.1
+}
+ate_project_project_conduct_census_purge_treasury_debt_modifier = {
+	icon = imperial_treasury_positive
+	monthly_treasury_from_salary_budget_mult = 0.2
+}
+ate_project_project_conduct_census_natural_disaster_insurance_modifier = {
+	icon = imperial_treasury_positive
+}
+
+underground_priests_modifier = {
+	icon = piety_negative
+	county_opinion_add = -20
+}
+
+ate_holy_site_province_modifier = {
+	icon = piety_positive
+}
+
+ate_military_parade_modifier = {
+	icon = byzantine_eagle_positive
+	county_opinion_add = 20
+	monthly_county_control_growth_add = 0.5
+	travel_danger = -10
+	levy_size = 0.2
+	levy_reinforcement_rate = 0.5
+}
+
+ate_fortify_capital_modifier = {
+	icon = county_modifier_control_mixed
+	fort_level = 1
+	development_growth = -0.5
+	monthly_county_control_growth_add = 0.25
+	levy_size = 0.1
+	levy_reinforcement_rate = 0.2
+}
+
+ate_ongoing_californication_modifier = {
+	icon = bear_mixed
+	development_growth = 0.1
+	monthly_county_control_growth_add = 0.2
+	county_opinion_add = -50
+}
+
+ate_ongoing_conversions_modifier = {
+	icon = piety_mixed
+	monthly_county_control_growth_add = 0.2
+	county_opinion_add = -50
+}
+
+week_22_prepared_modifier = {
+	icon = administrative_positive
+	development_growth = 0.1
+	county_opinion_add = 10
+}

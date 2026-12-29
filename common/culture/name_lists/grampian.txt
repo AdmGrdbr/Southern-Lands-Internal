@@ -1,0 +1,107 @@
+﻿name_list_grampian = {
+
+	#compiled by Wave
+
+	male_names = {
+		Athol Andrew
+		Banjo Brad Brambuk Bunjil
+		Chenyang Coleraine
+		Fraser
+		Gariward
+		Haiming Haoyu Heath Hengyu Horatio Hugh Hunter
+		James Jamieson Joseph
+		Kaiwen
+		Kieran Kishore
+		Lachlan Lannuo Luke
+		Marlo
+		Oliver Orval
+		Prasad
+		Russell
+		Seaby Sloane
+		Taolei
+		Vijay
+		Wannon William
+		Xingchen Xiongwei 
+		Yulan
+		Zhiqing Zihao
+	}
+	female_names = {
+		Aihua Alison Ansett Aradale Avoca
+		Billiminia Boronia
+		Chenxi 
+		Dasyornis Dioica Divya
+		Eumeralla
+		Feixiang
+		Gunigalg
+		Hakea
+		Jieqiong Jincui Jingui
+		Lakshmi Lanmei Lulu
+		Mackenzie Manja Meili Mengjie Montara
+		Pedrina
+		Ronglan
+		Quinn
+		Rene
+		Stella Sravani
+		Thalia
+		Victoria
+		Waner Willow
+		Xinyi Xuerui
+		Yanan Yixue
+		Zhiqing
+	}
+
+	cadet_dynasty_names = {
+		"dynn_Abrupt"
+		"dynn_Alexandra"
+		"dynn_Barkly"
+		"dynn_Bellfield"
+		"dynn_Buangor"
+		"dynn_Bullrush"
+		"dynn_Drumborg"
+		"dynn_Grange"
+		"dynn_Guo"
+		"dynn_Kofoed"
+		"dynn_Li"
+		"dynn_Ma"
+		"dynn_Scoresby"
+		"dynn_Skene"
+		"dynn_Streatham"
+		"dynn_Wartook"
+	}
+	dynasty_names = {
+		"dynn_Abrupt"
+		"dynn_Alexandra"
+		"dynn_Barkly"
+		"dynn_Bellfield"
+		"dynn_Buangor"
+		"dynn_Bullrush"
+		"dynn_Drumborg"
+		"dynn_Grange"
+		"dynn_Guo"
+		"dynn_Kofoed"
+		"dynn_Li"
+		"dynn_Ma"
+		"dynn_Scoresby"
+		"dynn_Skene"
+		"dynn_Streatham"
+		"dynn_Wartook"
+	}
+
+	dynasty_of_location_prefix = "dynnp_of"
+	bastard_dynasty_prefix = "dynnp_Fin"
+	patronym_suffix_male = "dynnpat_suf_son"
+	patronym_suffix_female = "dynnpat_suf_son"
+	
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 15
+	father_name_chance = 20
+	pat_grm_name_chance = 45
+	mat_grm_name_chance = 15
+	mother_name_chance = 15
+	
+	mercenary_names = {
+		{ name = "mercenary_company_ararat_rats" }
+		{ name = "mercenary_company_rovers" }
+	}
+	
+}

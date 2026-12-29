@@ -1,0 +1,64 @@
+Epidemic Design Key Elements
+
+-This does not include graphical elements and localization which need to be added on as well
+-You will need to go through each section and add your disease to the sections needed; this outlines the key effects, values and events that need to be defined for a plague to spread and kill
+
+When designing a new plague:
+
+1. Epidemics - 00_epidemics.txt
+	-Use one of the plagues defined here as a model. Make sure that you have defined a trait at the top that will be associated with a new plague
+		-For this example, it will be called plague_name. Replace this in code examples with your plague's name
+
+2. Deaths - 00_natural_deaths.txt
+	-You will need to define a death reason related to your plague in order for any dead characters from it to be associated with it 
+		-Make sure the death reason has 
+			- "epidemic = plague_name"
+			- "priority = 150+"
+				-The priority should be at least this high so characters are not listed as dying from something else 
+
+3. Character Memories - ce1_memories.txt
+	-You will need to add a memory for the character contracting a disease; use the base game versions as a model
+
+4. Health Values - 10_health_values_.txt
+	-There are four key elements needed here 
+		-"plague_name_min_recovery_time = minimum_recovery_time (Defined as 51 days in 10_health_values_.txt)"
+		-"plague_name_max_recovery_time = (NUMBER - days, should be higher than 52 at minimum)"	
+		#Contagion is defined for smallpox and bubonic plague
+		-plague_name_contagion_min = 
+		-plague_name_contagion_max = 
+
+5. Epidemic Effects - 06_dlc_ce1_epidemics_effects.txt
+	-Two effects need to have your disease added here
+		-grab_epidemic_disease_effect =
+		-give_epidemic_immunity = 
+
+6. Health Effects - 20_health_effects.txt 
+	-There are five effects that will need your disease to be defined here 
+		-set_worst_disease_effect = 
+		-add_disease_treatment_modifier_effect = 
+		-contract_disease_effect =
+		-contract_disease_notify_effect = 
+		-recover_from_disease_notify_effect = 
+
+7. Health Triggers - 20_health_triggers.txt 
+	-There are at least 5 triggers that must be defined here. Make sure that you look through the other triggers here, you may want to add some to your disease depending on what you are creating 
+		-can_contract_disease_trigger =
+		-has_any_disease_trigger =
+		-has_epidemic_disease_trigger =
+		-has_contagious_disease_trigger =
+		-has_treatable_disease_trigger =
+
+8. Traits - 00_traits.txt
+	-Define your trait for plague_name here. Use the other traits as a model. Make sure you have these elements within the trait 
+		-category = health
+		-flag = illness
+		-flag = debilitating_illness
+		-flag = blocks_getting_non_epidemic_disease
+
+9. Health Events - health_events.txt
+	-You will need to define at least three events here. Use the base game events as a model 
+		-Contracting Disease Event 
+		-Recover from Disease Event 
+		-Contagion Event
+
+-This should enable your new epidemic to spread and have deaths counted as part of an outbreak.

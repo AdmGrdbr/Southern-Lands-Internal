@@ -299,7 +299,7 @@
 		
 		trigger_if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 			}
 			custom_tooltip = {
 				text = admin_high_tier_vassal_create_faction
@@ -382,7 +382,7 @@
 		
 		trigger_if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 			}
 			custom_tooltip = {
 				text = admin_high_tier_vassal_create_faction
@@ -424,7 +424,7 @@
 		
 		trigger_if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 			}
 			custom_tooltip = {
 				text = admin_high_tier_vassal_join_faction
@@ -503,9 +503,47 @@
 liberty_faction = {
 	casus_belli = liberty_faction_war
 
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					faction_target = { government_has_flag = government_is_administrative }
+				}
+				desc = liberty_faction_desc_admin
+			}
+			triggered_desc = {
+				trigger = {
+					faction_target = { government_has_flag = government_is_tribal }
+				}
+				desc = liberty_faction_desc_tribal
+			}
+			triggered_desc = {
+				trigger = {
+					faction_target = { government_has_flag = government_is_feudal }
+				}
+				desc = liberty_faction_desc_feudal
+			}
 			desc = liberty_faction_desc
+		}
+	}
 
-	short_effect_desc = liberty_faction_short_effect_desc
+	short_effect_desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					faction_target = { government_has_flag = government_is_administrative }
+				}
+				desc = liberty_faction_short_effect_desc_admin
+			}
+			triggered_desc = {
+				trigger = {
+					faction_target = { government_has_flag = government_is_tribal }
+				}
+				desc = liberty_faction_short_effect_desc_tribal
+			}
+			desc = liberty_faction_short_effect_desc
+		}
+	}
 
 	sort_order = 4
 
@@ -648,15 +686,120 @@ liberty_faction = {
 		# Bloc Cohesion requirement
 		japan_faction_cohesion_trigger = yes
 
-		has_valid_realm_laws_for_liberty_faction_trigger = {
-			TARGET = scope:target
+		trigger_if = {
+			limit = { scope:target = { realm_law_use_imperial_bureaucracy = yes } }
+			custom_description = {
+				text = has_lowest_imperial_bureaucracy
+				subject = scope:target
+				scope:target = {
+					OR = {
+						has_realm_law = imperial_bureaucracy_1
+						has_realm_law = imperial_bureaucracy_2
+						has_realm_law = imperial_bureaucracy_3
+					}
+				}
+			}
+		}
+		trigger_else_if = {
+			limit = { scope:target = { government_has_flag = government_is_tribal } }
+			custom_description = {
+				text = has_lowest_tribal_authority
+				subject = scope:target
+				scope:target = {
+					OR = {
+						has_realm_law = tribal_authority_1
+						has_realm_law = tribal_authority_2
+						has_realm_law = tribal_authority_3
+					}
+				}
+			}
+		}
+		trigger_else_if = {
+			limit = { scope:target = { realm_law_use_celestial_bureaucracy = yes } }
+			custom_description = {
+				text = has_lowest_celestial_bureaucracy
+				subject = scope:target
+				scope:target = {
+					OR = {
+						has_realm_law = celestial_bureaucracy_1
+						has_realm_law = celestial_bureaucracy_2
+						has_realm_law = celestial_bureaucracy_3
+					}
+				}
+			}
+		}
+		trigger_else_if = {
+			limit = { scope:target = { realm_law_use_meritocratic_bureaucracy = yes } }
+			custom_description = {
+				text = has_lowest_meritocratic_bureaucracy
+				subject = scope:target
+				scope:target = {
+					OR = {
+						has_realm_law = meritocratic_bureaucracy_1
+						has_realm_law = meritocratic_bureaucracy_2
+						has_realm_law = meritocratic_bureaucracy_3
+					}
+				}
+			}
+		}
+		trigger_else_if = {
+			limit = { scope:target = { realm_law_use_japanese_bureaucracy = yes } }
+			custom_description = {
+				text = has_lowest_japanese_bureaucracy
+				subject = scope:target
+				scope:target = {
+					OR = {
+						has_realm_law = japanese_bureaucracy_1
+						has_realm_law = japanese_bureaucracy_2
+						has_realm_law = japanese_bureaucracy_3
+					}
+				}
+			}
+		}
+		trigger_else_if = {
+			limit = { 
+				scope:target = { government_has_flag = government_is_high_republic }
+			}
+			custom_description = {
+				text = has_lowest_imperial_bureaucracy
+				subject = scope:target
+				scope:target = {
+					OR = {
+						has_realm_law = election_span_1
+						has_realm_law = election_span_2
+						has_realm_law = election_span_3
+						has_realm_law = metropolitan_authority_1
+						has_realm_law = metropolitan_authority_2
+						has_realm_law = metropolitan_authority_3
+						has_realm_law = executive_authority_1
+						has_realm_law = executive_authority_2
+						has_realm_law = executive_authority_3
+						has_realm_law = executive_authority_4
+					}
+				}
+			}
+		}
+		trigger_else = {
+			custom_description = {
+				text = has_lowest_crown_authority
+				subject = scope:target
+				scope:target = {
+					OR = {
+						has_realm_law = crown_authority_1
+						has_realm_law = crown_authority_2
+						has_realm_law = crown_authority_3
+					}
+				}
+			}
 		}
 		
 		trigger_if = {
 			limit = {
-				scope:target = { government_has_mechanic = administrative }
+				scope:target = { government_has_flag = government_is_administrative }
 			}
-			is_vassal_of = scope:target.top_liege
+			scope:target = {
+				top_liege = this
+			}
 		}
 	}
 
@@ -673,9 +816,11 @@ liberty_faction = {
 		
 		trigger_if = {
 			limit = {
-				scope:target = { government_has_mechanic = administrative }
+				scope:target = { government_allows = administrative }
 			}
-			is_vassal_of = scope:target.top_liege
+			scope:target = {
+				top_liege = this
+			}
 		}
 	}
 
@@ -692,9 +837,11 @@ liberty_faction = {
 		
 		trigger_if = {
 			limit = {
-				scope:faction.faction_target = { government_has_mechanic = administrative }
+				scope:faction.faction_target = { government_allows = administrative }
 			}
-			is_vassal_of = scope:faction.faction_target
+			scope:faction.faction_target = {
+				top_liege = this
+			}
 		}
 	}
 
@@ -921,15 +1068,22 @@ claimant_faction = {
 					# Ministers cannot be claimants unless we are targeting h_china
 					trigger_if = {
 						limit = {
-							tgp_has_minister_title = yes
+							OR = {
+								has_title = title:e_minister_chancellor
+								has_title = title:e_minister_censor
+								has_title = title:e_minister_grand_marshal
+								has_title = title:e_minister_of_personnel
+								has_title = title:e_minister_of_revenue
+								has_title = title:e_minister_of_rites
+								has_title = title:e_minister_of_war
+								has_title = title:e_minister_of_justice
+								has_title = title:e_minister_of_works
+							}
 						}
 						custom_description = {
 							text = target_is_a_minister_desc
 							subject = this
-							any_held_title = {
-								tgp_is_minister_title = yes
-								de_jure_liege = root.special_title
-							}
+							root.special_title = { this = title:h_china }
 						}
 					}
 				}
@@ -1068,12 +1222,12 @@ claimant_faction = {
 		
 		trigger_if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 			}
 			scope:faction.faction_target ?= {
 				OR = {
 					top_liege ?= this
-					NOT = { government_has_mechanic = administrative }
+					NOT = { government_allows = administrative }
 				}
 			}
 		}

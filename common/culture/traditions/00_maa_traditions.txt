@@ -97,7 +97,7 @@ tradition_futuwaa = {
 		}
 	}
 
-	ai_will_do = { value = 400 }
+	ai_will_do = { value = 100 }
 }
 
 tradition_mubarizuns = {
@@ -164,9 +164,11 @@ tradition_mubarizuns = {
 					NOT = {
 						any_culture_county = {
 							percent >= 0.3
-							county_has_province_with_terrain = {
+							any_county_province = {
+								OR = {
 									terrain = drylands
 									terrain = desert
+								}
 							}
 						}
 					}
@@ -199,10 +201,12 @@ tradition_mubarizuns = {
 					scope:character = {
 						any_sub_realm_county = {
 							culture = scope:character.culture
-							county_has_province_with_terrain = {
+							any_county_province = {
+								OR = {
 									terrain = drylands
 									terrain = desert
-															}
+								}
+							}
 						}
 					}
 				}
@@ -229,10 +233,12 @@ tradition_desert_ribat = {
 		custom_description = {
 			text = culture_in_dryland_desc
 			any_culture_county = {
-				county_has_province_with_terrain = {
+				any_county_province = {
+					OR = {
 						terrain = drylands
 						terrain = desert
-									}
+					}
+				}
 			}
 		}
 	}
@@ -276,10 +282,12 @@ tradition_desert_ribat = {
 					NOT = {
 						any_culture_county = {
 							percent >= 0.3
-							county_has_province_with_terrain = {
+							any_county_province = {
+								OR = {
 									terrain = drylands
 									terrain = desert
-															}
+								}
+							}
 						}
 					}
 				}
@@ -311,10 +319,12 @@ tradition_desert_ribat = {
 					scope:character = {
 						any_sub_realm_county = {
 							culture = scope:character.culture
-							county_has_province_with_terrain = {
+							any_county_province = {
+								OR = {
 									terrain = drylands
 									terrain = desert
-															}
+								}
+							}
 						}
 					}
 				}
@@ -413,7 +423,7 @@ tradition_land_of_the_bow = {
 					scope:character = {
 						any_sub_realm_county = {
 							culture = scope:character.culture
-							county_has_province_with_terrain = {
+							any_county_province = {
 								terrain = floodplains
 							}
 						}
@@ -636,10 +646,12 @@ tradition_horn_mountain_skirmishing = {
 		custom_description = {
 			text = culture_in_mountains_desc
 			any_culture_county = {
-				county_has_province_with_terrain = {
+				any_county_province = {
+					OR = {
 						terrain = mountains
 						terrain = desert_mountains
-									}
+					}
+				}
 			}
 		}
 	}
@@ -685,10 +697,12 @@ tradition_horn_mountain_skirmishing = {
 					NOT = {
 						any_culture_county = {
 							percent >= 0.3
-							county_has_province_with_terrain = {
+							any_county_province = {
+								OR = {
 									terrain = mountains
 									terrain = desert_mountains
-															}
+								}
+							}
 						}
 					}
 				}
@@ -720,10 +734,12 @@ tradition_horn_mountain_skirmishing = {
 					scope:character = {
 						any_sub_realm_county = {
 							culture = scope:character.culture
-							county_has_province_with_terrain = {
+							any_county_province = {
+								OR = {
 									terrain = mountains
 									terrain = desert_mountains
-															}
+								}
+							}
 						}
 					}
 				}
@@ -788,7 +804,7 @@ tradition_bush_hunting = {
 					NOT = {
 						any_culture_county = {
 							percent >= 0.3
-							county_has_province_with_terrain = {
+							any_county_province = {
 								terrain = jungle
 							}
 						}
@@ -822,7 +838,7 @@ tradition_bush_hunting = {
 					scope:character = {
 						any_sub_realm_county = {
 							culture = scope:character.culture
-							county_has_province_with_terrain = {
+							any_county_province = {
 								terrain = jungle
 							}
 						}
@@ -1022,7 +1038,7 @@ tradition_khadga_puja = {
 	}
 
 	ai_will_do = {
-		value = 400
+		value = 100
 	}
 }
 
@@ -1214,10 +1230,12 @@ tradition_mountain_herding = {
 		custom_description = {
 			text = culture_in_mountains_desc
 			any_culture_county = {
-				county_has_province_with_terrain = {
+				any_county_province = {
+					OR = {
 						terrain = mountains
 						terrain = desert_mountains
-									}
+					}
+				}
 			}
 		}
 	}
@@ -1266,7 +1284,7 @@ tradition_mountain_herding = {
 					NOT = {
 						any_culture_county = {
 							percent >= 0.3
-							county_has_province_with_terrain = {
+							any_county_province = {
 								terrain = desert_mountains
 							}
 						}
@@ -1299,7 +1317,7 @@ tradition_mountain_herding = {
 					scope:character = {
 						any_sub_realm_county = {
 							culture = scope:character.culture
-							county_has_province_with_terrain = {
+							any_county_province = {
 								terrain = desert_mountains
 							}
 						}
@@ -1335,10 +1353,12 @@ tradition_forest_wardens = {
 		custom_description = {
 			text = culture_in_forest_desc
 			any_culture_county = {
-				county_has_province_with_terrain = {
+				any_county_province = {
+					OR = {
 						terrain = forest
 						terrain = taiga
-									}
+					}
+				}
 			}
 		}
 	}
@@ -1391,10 +1411,12 @@ tradition_forest_wardens = {
 					NOT = {
 						any_culture_county = {
 							percent >= 0.3
-							county_has_province_with_terrain = {
+							any_county_province = {
+								OR = {
 									terrain = forest
 									terrain = taiga
-															}
+								}
+							}
 						}
 					}
 				}
@@ -1426,10 +1448,12 @@ tradition_forest_wardens = {
 					scope:character = {
 						any_sub_realm_county = {
 							culture = scope:character.culture
-							county_has_province_with_terrain = {
+							any_county_province = {
+								OR = {
 									terrain = forest
 									terrain = taiga
-															}
+								}
+							}
 						}
 					}
 				}

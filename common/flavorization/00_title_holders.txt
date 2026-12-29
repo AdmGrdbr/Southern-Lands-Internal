@@ -13,18 +13,6 @@ head_of_faith_male = {
 	}
 }
 
-head_of_faith_pope = {
-	type = character
-	gender = male
-	special = head_of_faith
-	priority = 1
-	flavourization_rules = { 
-		top_liege = no
-	}
-	governments = { theocracy_government ecclesiastical_government }
-	faith = catholic
-}
-
 head_of_faith_female = {
 	type = character
 	gender = female
@@ -3063,7 +3051,6 @@ duke_landless_adventurer_camp_explorers = {
 	special = holder
 	tier = duchy
 	domicile_type = camp
-	gender = male
 	priority = 31
 	governments = { landless_adventurer_government }
 	flag = flavourise_camp_purpose_explorers

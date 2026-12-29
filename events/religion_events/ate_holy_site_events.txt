@@ -1,0 +1,6867 @@
+﻿namespace = holy_site
+
+#Maintenance Event - used to trigger the other hidden events
+# ##This is kind of a band-aid and probably needs another go over post-Steam release
+# holy_site.5 = {
+# 	hidden = yes
+
+# 	immediate = {
+# 		debug_log = "Attempted holy_site.5 event"
+# 		debug_log_scopes = yes
+# 		scope:story = {
+# 			var:holy_site_builder = {
+# 				save_scope_as = holy_site_builder
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				scope:story = {
+# 					has_variable = building_holy_site
+# 				}
+# 			}
+# 			scope:story = {
+# 				var:chosen_holy_site_var = {
+# 					save_scope_as = chosen_holy_site
+# 				}
+# 				story_owner = {
+# 					trigger_event = holy_site.13
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				scope:story = {
+# 					has_variable = converting_holy_site
+# 				}
+# 			}
+# 			scope:story = {
+# 				var:chosen_demo_site_var = {
+# 					save_scope_as = chosen_demo_site
+# 				}
+# 				story_owner = {
+# 					trigger_event = holy_site.24
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				scope:story = {
+# 					has_variable = demolishing_holy_site
+# 				}
+# 			}
+# 			scope:story = {
+# 				var:chosen_demo_site_var = {
+# 					save_scope_as = chosen_demo_site
+# 				}
+# 				story_owner = {
+# 					trigger_event = holy_site.34
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				scope:story = {
+# 					has_variable = special_holy_site
+# 				}
+# 			}
+# 			scope:story = {
+# 				var:chosen_demo_site_var = {
+# 					save_scope_as = chosen_demo_site
+# 				}
+# 				story_owner = {
+# 					trigger_event = holy_site.103
+# 				}
+# 			}
+# 		}
+# 	}
+# }
+
+# #Select a holy site to build in
+# holy_site.11 = {
+# 	type = character_event
+# 	title = holy_site.11.t
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					is_independent_ruler = yes
+# 				}
+# 				desc = holy_site.11.desc_ruler
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					is_independent_ruler = no
+# 					faith = top_liege.faith
+# 				}
+# 				desc = holy_site.11.desc_vassal_same
+# 			}
+# 			desc = holy_site.11.desc_vassal_diff
+# 		}
+# 	}
+
+# 	left_portrait = {
+# 		character = root
+# 		animation = personality_rational
+# 	}
+# 	theme = faith
+
+# 	immediate = {
+# 		set_up_holy_sites_for_selection_effect = yes
+# 		scope:holy_site_builder = {
+# 			create_story = {
+# 				type = story_holy_site_builder
+# 				save_scope_as = story
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.11.a
+# 		custom_tooltip = holy_site.11.a.tooltip
+#         trigger = {
+#             scope:holy_site_1 ?= {
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					OR = {
+# 						has_special_building_slot = no
+# 						has_building = holy_site_ruins
+# 					}
+# 				}
+#             }
+#         }
+# 		holy_building_build_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_1
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.12 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.11.b
+# 		custom_tooltip = holy_site.11.b.tooltip
+#         trigger = {
+#             scope:holy_site_2 ?= {
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					OR = {
+# 						has_special_building_slot = no
+# 						has_building = holy_site_ruins
+# 					}
+# 				}
+#             }
+#         }
+# 		holy_building_build_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_2
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.12 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.11.c
+# 		custom_tooltip = holy_site.11.c.tooltip
+#         trigger = {
+#             scope:holy_site_3 ?= {
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					OR = {
+# 						has_special_building_slot = no
+# 						has_building = holy_site_ruins
+# 					}
+# 				}
+#             }
+#         }
+# 		holy_building_build_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_3
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.12 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.11.d
+# 		custom_tooltip = holy_site.11.d.tooltip
+#         trigger = {
+#             scope:holy_site_4 ?= {
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					OR = {
+# 						has_special_building_slot = no
+# 						has_building = holy_site_ruins
+# 					}
+# 				}
+#             }
+#         }
+# 		holy_building_build_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_4
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.12 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.11.e
+# 		custom_tooltip = holy_site.11.e.tooltip
+#         trigger = {
+#             scope:holy_site_5 ?= {
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					OR = {
+# 						has_special_building_slot = no
+# 						has_building = holy_site_ruins
+# 					}
+# 				}
+#             }
+#         }
+# 		holy_building_build_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_5
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.12 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.11.f
+# 		custom_tooltip = holy_site.11.f.tooltip
+#         trigger = {
+#             scope:holy_site_6 ?= {
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					OR = {
+# 						has_special_building_slot = no
+# 						has_building = holy_site_ruins
+# 					}
+# 				}
+#             }
+#         }
+# 		holy_building_build_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_6
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.12 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.11.g
+# 		custom_tooltip = holy_site.11.g.tooltip
+#         trigger = {
+#             scope:holy_site_7 ?= {
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					OR = {
+# 						has_special_building_slot = no
+# 						has_building = holy_site_ruins
+# 					}
+# 				}
+#             }
+#         }
+# 		holy_building_build_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_7
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.12 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.11.h
+# 		custom_tooltip = holy_site.11.h.tooltip
+#         trigger = {
+#             scope:holy_site_8 ?= {
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					OR = {
+# 						has_special_building_slot = no
+# 						has_building = holy_site_ruins
+# 					}
+# 				}
+#             }
+#         }
+# 		holy_building_build_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_8
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.12 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.11.i
+# 		custom_tooltip = holy_site.11.i.tooltip
+#         trigger = {
+#             scope:holy_site_9 ?= {
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					OR = {
+# 						has_special_building_slot = no
+# 						has_building = holy_site_ruins
+# 					}
+# 				}
+#             }
+#         }
+# 		holy_building_build_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_9
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.12 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.11.j
+# 		custom_tooltip = holy_site.11.j.tooltip
+# 		#remove_character_flag = choosing_holy_building_site
+# 		scope:story = {
+# 			end_story = yes
+# 		}
+# 		ai_chance = {
+# 			base = 0
+# 		}
+# 	}
+# }
+
+# #Decide on how much to spend for the building
+# holy_site.12 = {
+# 	type = character_event
+# 	title = holy_site.12.t
+
+# 	desc = holy_site.12.desc
+
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	theme = faith
+
+# 	immediate = {
+# 		scope:story = {
+# 			set_variable = {
+# 				name = holy_site_builder
+# 				value = scope:holy_site_builder
+# 			}
+# 			set_variable = {
+# 				name = chosen_holy_site_var
+# 				value = scope:chosen_holy_site
+# 			}
+# 			add_to_variable_list = {
+# 				name = story_holy_site_list
+# 				target = var:chosen_holy_site_var
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Vanilla Cost + Construction Time
+# 		name = holy_site.12.a
+# 		remove_short_term_gold = 1000
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.12.a.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = 4
+# 				ai_greed = -3
+# 				ai_rationality = -1
+# 			}
+# 			modifier = {
+# 				add = -50
+# 				short_term_gold <= 1000
+# 			}
+# 		}
+
+# 		scope:chosen_holy_site = {
+# 			add_holy_building_construction_modifier_effect_6_years = yes
+# 		}
+
+# 		scope:story = {
+# 			set_variable = {
+# 				name = building_holy_site
+# 			}
+# 			set_variable = {
+# 				name = chosen_holy_site_var
+# 				value = scope:chosen_holy_site
+# 			}
+# 			add_to_variable_list = {
+# 				name = story_holy_site_list
+# 				target = var:chosen_holy_site_var
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Half Vanilla Cost, Double Time
+# 		name = holy_site.12.b
+# 		remove_short_term_gold = 500
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.12.b.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = 1.5
+# 				ai_greed = -0.5
+# 				ai_rationality = 2
+# 			}
+# 			modifier = {
+# 				add = -50
+# 				short_term_gold <= 500
+# 			}
+# 		}
+
+# 		scope:chosen_holy_site = {
+# 			add_holy_building_construction_modifier_effect_12_years = yes
+# 		}
+
+# 		scope:story = {
+# 			set_variable = {
+# 				name = building_holy_site
+# 			}
+# 			set_variable = {
+# 				name = chosen_holy_site_var
+# 				value = scope:chosen_holy_site
+# 			}
+# 			add_to_variable_list = {
+# 				name = story_holy_site_list
+# 				target = var:chosen_holy_site_var
+# 			}
+# 		}
+# 	}
+
+# 	option = { #1/4th Vanilla Cost, 20 years to build
+# 		name = holy_site.12.c
+# 		remove_short_term_gold = 250
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.12.c.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = -3
+# 				ai_greed = 5
+# 				ai_rationality = -1
+# 			}
+# 		}
+
+# 		scope:chosen_holy_site = {
+# 			add_holy_building_construction_modifier_effect_20_years = yes
+# 		}
+
+# 		scope:story = {
+# 			set_variable = {
+# 				name = building_holy_site
+# 			}
+# 			set_variable = {
+# 				name = chosen_holy_site_var
+# 				value = scope:chosen_holy_site
+# 			}
+# 			add_to_variable_list = {
+# 				name = story_holy_site_list
+# 				target = var:chosen_holy_site_var
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Reconsider
+# 		name = holy_site.12.d
+# 		custom_tooltip = holy_site.12.d.tt
+# 		#remove_character_flag = choosing_holy_building_site
+# 		scope:story = {
+# 			end_story = yes
+# 		}
+# 		ai_chance = {
+# 			base = 0
+# 		}
+# 	}	
+# }
+
+# #Hidden: Effects that trigger to create the chosen holy building
+# holy_site.13 = {
+# 	hidden = yes
+
+# 	immediate = {
+# 		debug_log = "Attempted holy_site.13 event"
+# 		debug_log_scopes = yes
+
+# 		holy_site_build_correct_building_effect = yes
+# 		scope:story = {
+# 			story_owner = {
+# 				#remove_character_flag = holy_building_completed
+# 				trigger_event = {
+# 					id = holy_site.14
+# 				}
+# 			}
+# 		}
+# 	}
+# }
+
+# #The holy building is complete; inform the person who begun the buildings creation
+# holy_site.14 = { 
+# 	type = character_event
+# 	title = holy_site.14.t
+# 	desc = {
+# 		desc = holy_site.14.desc
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					root = scope:holy_site_builder
+# 				}
+# 				desc = holy_site.14.desc_builder
+# 			}
+# 			desc = holy_site.14.desc_inheritor
+# 		}
+# 	}
+
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	override_background = { reference = temple }
+# 	theme = faith
+
+# 	option = { #The holy building is the correct one for your faith
+# 		name = holy_site.14.positive
+# 		trigger = {
+# 			scope:chosen_holy_site = {
+# 				has_correct_standard_holy_building = yes
+# 				barony = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 		add_prestige = 500
+# 		add_piety = 500
+# 		root.faith = {
+# 			change_fervor = {
+# 				value = 10
+# 				desc = fervor_holy_building_built
+# 			}
+# 		}
+# 		every_player = {
+# 			limit = {
+# 				faith = {
+# 					any_holy_site = {
+# 						county = {
+# 							title_province = scope:chosen_holy_site
+# 						}
+# 					}
+# 				}
+# 				NOT = {
+# 					this = root
+# 				}
+# 			}
+# 			trigger_event = holy_site.15
+# 		}
+# 	}
+
+# 	option = { #The holy building is incorrect for your faith but you do not consider the site holy
+# 		name = holy_site.14.neutral
+# 		trigger = {
+# 			scope:chosen_holy_site = {
+# 				barony = {
+# 					NOT = {
+# 						is_holy_site_of = root.faith
+# 					}
+# 				}
+# 			}
+# 		}
+# 		add_prestige = 250
+# 		scope:holy_site_builder.faith = {
+# 			change_fervor = {
+# 				value = 10
+# 				desc = fervor_holy_building_built
+# 			}
+# 		}
+# 		every_player = {
+# 			limit = {
+# 				#OR = {
+# 					faith = {
+# 						any_holy_site = {
+# 							county = {
+# 								title_province = scope:chosen_holy_site
+# 							}
+# 						}
+# 					}
+# 					NOT = {
+# 						this = root
+# 					}
+# 					#scope:chosen_holy_site.county.holder.top_liege = ROOT (Come back and fix this
+# 				#}
+# 			}
+# 			trigger_event = holy_site.15
+# 		}
+# 	}
+
+# 	option = { #The holy building is incorrect for your faith and you do consider the site holy
+# 		name = holy_site.14.negative
+# 		trigger = {
+# 			scope:chosen_holy_site = {
+# 				has_correct_standard_holy_building = no
+# 				barony = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 		add_prestige = 250
+# 		scope:holy_site_builder.faith = {
+# 			change_fervor = {
+# 				value = 10
+# 				desc = fervor_holy_building_built
+# 			}
+# 		}
+# 		every_player = {
+# 			limit = {
+# 				faith = {
+# 					any_holy_site = {
+# 						county = {
+# 							title_province = scope:chosen_holy_site
+# 						}
+# 					}
+# 				}
+# 				NOT = {
+# 					this = root
+# 				}
+# 			}
+# 			trigger_event = holy_site.15
+# 		}
+# 	}
+
+# 	after = {
+# 		if = {
+# 			limit = {
+# 				any_owned_story = {
+# 					story_type = story_holy_site_builder
+# 					has_variable_list = story_holy_site_list
+# 					is_target_in_variable_list = {
+# 						name = story_holy_site_list
+# 						target = var:chosen_holy_site_var
+# 					}
+# 				}
+# 			}
+# 			random_owned_story = {
+# 				limit = {
+# 					story_type = story_holy_site_builder
+# 					has_variable_list = story_holy_site_list
+# 					is_target_in_variable_list = {
+# 						name = story_holy_site_list
+# 						target = var:chosen_holy_site_var
+# 					}
+# 				}
+# 				end_story = yes
+# 			}
+# 		}
+# 	}
+
+# }
+
+# #Inform other player characters about the holy building being constructed
+# holy_site.15 = {
+# 	type = character_event
+# 	title = holy_site.15.t
+# 	desc = holy_site.15.desc
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	override_background = { reference = temple }
+# 	theme = faith
+
+# 	option = {
+# 		trigger = {
+# 			scope:chosen_holy_site.barony = {
+# 				has_correct_standard_holy_building = yes
+# 			}
+# 		}
+# 		name = holy_site.15.positive
+# 	}
+
+# 	option = {
+# 		trigger = {
+# 			scope:chosen_holy_site = {
+# 				has_correct_standard_holy_building = no
+# 			}
+# 		}
+# 		name = holy_site.15.negative
+# 	}
+# }
+
+# #Convert a holy building to the correct one for your faith
+# holy_site.21 = {
+# 	type = character_event
+# 	title = holy_site.21.t
+# 	desc = {
+# 		#desc = holy_site.21.desc_intro
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					is_independent_ruler = yes
+# 				}
+# 				desc = holy_site.21.desc_ruler
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					AND = {
+# 						is_independent_ruler = no
+# 					root.faith = {
+# 						top_liege.faith = this
+# 					}
+# 					}
+# 				}
+# 				desc = holy_site.21.desc_vassal_same
+# 			}
+# 			desc = holy_site.21.desc_vassal_diff
+# 		}
+# 	}
+
+# 	left_portrait = {
+# 		character = root
+# 		animation = personality_rational
+# 	}
+# 	theme = faith
+
+# 	immediate = {
+# 		set_up_holy_sites_for_selection_effect = yes
+# 		scope:holy_site_builder = {
+# 			create_story = {
+# 				type = story_holy_site_builder
+# 				save_scope_as = story
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.21.a
+#         trigger = {
+#             scope:holy_site_1 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+#             }
+#         }
+# 		holy_building_convert_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_1
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.22 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.21.b
+#         trigger = {
+#             scope:holy_site_2 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+#             }
+#         }
+# 		holy_building_convert_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_2
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.22 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.21.c
+#         trigger = {
+#             scope:holy_site_3 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+#             }
+#         }
+# 		holy_building_convert_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_3
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.22 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.21.d
+#         trigger = {
+#             scope:holy_site_4 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+#             }
+#         }
+# 		holy_building_convert_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_4
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.22 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.21.e
+#         trigger = {
+#             scope:holy_site_5 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+#             }
+#         }
+# 		holy_building_convert_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_5
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.22 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.21.f
+#         trigger = {
+#             scope:holy_site_6 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+#             }
+#         }
+# 		holy_building_convert_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_6
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.22 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.21.g
+#         trigger = {
+#             scope:holy_site_7 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+#             }
+#         }
+# 		holy_building_convert_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_7
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.22 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.21.h
+#         trigger = {
+#             scope:holy_site_8 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+#             }
+#         }
+# 		holy_building_convert_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_8
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.22 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.21.i
+#         trigger = {
+#             scope:holy_site_9 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+#             }
+#         }
+# 		holy_building_convert_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_9
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.22 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.21.j
+# 		#remove_character_flag = choosing_holy_building_site
+# 		scope:story = {
+# 			end_story = yes
+# 		}
+# 		ai_chance = {
+# 			base = 0
+# 		}
+# 	}
+# }
+
+# #Decide on how much to spend for the building conversion
+# holy_site.22 = {
+# 	type = character_event
+# 	title = holy_site.22.t
+# 	desc = holy_site.22.desc
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	theme = faith
+# 	override_background = { reference = courtyard }
+
+# 	immediate = {
+# 		scope:story = {
+# 			set_variable = {
+# 				name = holy_site_builder
+# 				value = scope:holy_site_builder
+# 			}
+# 			set_variable = {
+# 				name = chosen_demo_site_var
+# 				value = scope:chosen_demo_site
+# 			}
+# 			add_to_variable_list = {
+# 				name = story_holy_site_list
+# 				target = scope:chosen_demo_site
+# 			}
+# 			set_variable = {
+# 				name = converting_holy_site
+# 				value = yes
+# 			}
+# 		}
+# 	}
+
+# 	# option = { #Vanilla Cost + Construction Time
+# 	# 	name = holy_site.22.a
+# 	# 	remove_short_term_gold = 500
+# 	# 	#remove_character_flag = choosing_holy_building_site
+# 	# 	custom_tooltip = holy_site.22.a.tt
+
+# 	# 	ai_chance = {
+# 	# 		base = 50
+# 	# 		ai_value_modifier = {
+# 	# 			ai_zeal = 4
+# 	# 			ai_greed = -3
+# 	# 			ai_rationality = -1
+# 	# 		}
+# 	# 		modifier = {
+# 	# 			add = -50
+# 	# 			short_term_gold <= 1000
+# 	# 		}
+# 	# 	}
+
+# 	# 	scope:chosen_demo_site = {
+# 	# 		add_holy_building_construction_modifier_effect_3_years = yes
+# 	# 	}
+# 	# 	every_player = {
+# 	# 		limit = {
+# 	# 			in_diplomatic_range = scope:holy_site_builder
+# 	# 			scope:chosen_demo_site.barony = {
+# 	# 				is_holy_site_of = prev.faith
+# 	# 			}
+# 	# 		}
+# 	# 		save_scope_as = demo_site_notifiee
+# 	# 		scope:demo_site_notifiee = {
+# 	# 			if = {
+# 	# 				limit = {
+# 	# 					scope:chosen_demo_site = {
+# 	# 						OR = {
+# 	# 							AND = {
+# 	# 								has_building = holy_site_cathedral_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_cathedral
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_mosque_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_mosque
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_synagogue_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_synagogue
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_fire_temple_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_temple_fire
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_indian_grand_temple_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_temple_harmonic
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_pagan_grand_temple_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_temple_pagan
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_other_grand_temple_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_temple_other
+# 	# 								}
+# 	# 							}
+# 	# 						}
+# 	# 					}
+# 	# 				}
+# 	# 				trigger_event = holy_site.23
+# 	# 			}
+# 	# 		}
+# 	# 	}
+# 	# }
+
+# 	# option = { #Half Vanilla Cost, Double Time
+# 	# 	name = holy_site.22.b
+# 	# 	remove_short_term_gold = 250
+# 	# 	#remove_character_flag = choosing_holy_building_site
+# 	# 	custom_tooltip = holy_site.22.b.tt
+
+# 	# 	ai_chance = {
+# 	# 		base = 50
+# 	# 		ai_value_modifier = {
+# 	# 			ai_zeal = 1.5
+# 	# 			ai_greed = -0.5
+# 	# 			ai_rationality = 2
+# 	# 		}
+# 	# 		modifier = {
+# 	# 			add = -50
+# 	# 			short_term_gold <= 250
+# 	# 		}
+# 	# 	}
+
+# 	# 	scope:chosen_demo_site = {
+# 	# 		add_holy_building_construction_modifier_effect_6_years = yes
+# 	# 	}
+# 	# 	every_player = {
+# 	# 		limit = {
+# 	# 			in_diplomatic_range = scope:holy_site_builder
+# 	# 			scope:chosen_demo_site.barony = {
+# 	# 				is_holy_site_of = prev.faith
+# 	# 			}
+# 	# 		}
+# 	# 		save_scope_as = demo_site_notifiee
+# 	# 		scope:demo_site_notifiee = {
+# 	# 			if = {
+# 	# 				limit = {
+# 	# 					scope:chosen_demo_site = {
+# 	# 						OR = {
+# 	# 							AND = {
+# 	# 								has_building = holy_site_cathedral_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_cathedral
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_mosque_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_mosque
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_synagogue_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_synagogue
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_fire_temple_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_temple_fire
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_indian_grand_temple_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_temple_harmonic
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_pagan_grand_temple_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_temple_pagan
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_other_grand_temple_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_temple_other
+# 	# 								}
+# 	# 							}
+# 	# 						}
+# 	# 					}
+# 	# 				}
+# 	# 				trigger_event = holy_site.23
+# 	# 			}
+# 	# 		}
+# 	# 	}
+# 	# }
+
+# 	# option = { #1/4th Vanilla Cost, 20 years to build
+# 	# 	name = holy_site.22.c
+# 	# 	remove_short_term_gold = 125
+# 	# 	#remove_character_flag = choosing_holy_building_site
+# 	# 	custom_tooltip = holy_site.22.c.tt
+
+# 	# 	ai_chance = {
+# 	# 		base = 50
+# 	# 		ai_value_modifier = {
+# 	# 			ai_zeal = -3
+# 	# 			ai_greed = 5
+# 	# 			ai_rationality = -1
+# 	# 		}
+# 	# 	}
+
+# 	# 	scope:chosen_demo_site = {
+# 	# 		add_holy_building_construction_modifier_effect_10_years = yes
+# 	# 	}
+# 	# 	every_player = {
+# 	# 		limit = {
+# 	# 			in_diplomatic_range = scope:holy_site_builder
+# 	# 			scope:chosen_demo_site.barony = {
+# 	# 				is_holy_site_of = prev.faith
+# 	# 			}
+# 	# 		}
+# 	# 		save_scope_as = demo_site_notifiee
+# 	# 		scope:demo_site_notifiee = {
+# 	# 			if = {
+# 	# 				limit = {
+# 	# 					scope:chosen_demo_site = {
+# 	# 						OR = {
+# 	# 							AND = {
+# 	# 								has_building = holy_site_cathedral_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_cathedral
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_mosque_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_mosque
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_synagogue_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_synagogue
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_fire_temple_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_temple_fire
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_indian_grand_temple_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_temple_harmonic
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_pagan_grand_temple_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_temple_pagan
+# 	# 								}
+# 	# 							}
+# 	# 							AND = {
+# 	# 								has_building = holy_site_other_grand_temple_01
+# 	# 								scope:demo_site_notifiee.faith = {
+# 	# 									has_doctrine = doctrine_building_temple_other
+# 	# 								}
+# 	# 							}
+# 	# 						}
+# 	# 					}
+# 	# 				}
+# 	# 				trigger_event = holy_site.23
+# 	# 			}
+# 	# 		}
+# 	# 	}
+# 	# }
+
+# 	option = { #Reconsider
+# 		name = holy_site.22.d
+# 		custom_tooltip = holy_site.22.d.tt
+# 		#remove_character_flag = choosing_holy_building_site
+# 		# scope:story = {
+# 		# 	remove_variable = chosen_demo_site
+# 		# }
+# 		scope:story = {
+# 			end_story = yes
+# 		}
+# 		ai_chance = {
+# 			base = 0
+# 		}
+# 	}	
+# }
+
+
+# holy_site.23 = { #Inform holy site believers; come back to this
+# 	type = character_event
+# 	title = holy_site.23.t
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	override_background = { reference = holy_site_generic }
+# 	theme = faith
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					any_liege_or_above = {
+# 						this = scope:holy_site_builder
+# 					}
+# 				}
+# 				desc = holy_site.23.desc_vassal
+# 			}
+# 			desc = holy_site.23.desc
+# 		}
+# 	}
+
+# 	option = { #Vassal, does not hold location, not a holy site
+# 		name = holy_site.23.a
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			NOT = {
+# 				has_title = scope:chosen_demo_site.county
+# 				scope:chosen_demo_site = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = { #Vassal, does not hold location, is a holy site
+# 		name = holy_site.23.b
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 			}
+# 			NOT = {
+# 				has_title = scope:chosen_demo_site.county
+# 			}
+# 		}
+# 	}
+# 	option = { #Vassal, holds location, not a holy site
+# 		name = holy_site.23.c
+# 		trigger = {
+# 			has_title = scope:chosen_demo_site.county
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			NOT = {
+# 				scope:chosen_demo_site = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = { #Vassal, holds location, is a holy site
+# 		name = holy_site.23.d
+# 		custom_tooltip = holy_site.23.tt_independence
+# 		trigger = {
+# 			has_title = scope:chosen_demo_site.county
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 			}
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 		}
+# 	}
+# 	option = { #Foreign ruler. is a holy site for the ruler
+# 		name = holy_site.23.e
+# 		custom_tooltip = holy_site.23.tt_protection_war
+# 		trigger = {
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 			}
+# 			NOT = {
+# 				any_liege_or_above = {
+# 					this = scope:holy_site_builder
+# 				}
+# 			}
+# 		}
+# 	}
+# }
+
+#Hidden: Effects that trigger to create the chosen holy building and remove the old one
+# holy_site.24 = {
+# 	hidden = yes
+
+# 	immediate = {
+# 		debug_log = "Attempted holy_site.24 event"
+# 		debug_log_scopes = yes
+# 		if = {
+# 			limit = {
+# 				OR = {
+# 					scope:story = {
+# 						has_variable = holy_protection_war
+# 					}
+# 					# scope:chosen_demo_site = {
+# 					# 	has_variable = stopped_holy_site_change
+# 					# }
+# 				}
+# 			}
+# 			debug_log = "Holy_site.24 event - did not end story"
+# 		}
+# 		else = {
+# 			holy_site_convert_correct_building_effect = yes
+# 			scope:story = {
+# 				story_owner = {
+# 					trigger_event = {
+# 						id = holy_site.25
+# 					}
+# 				}
+# 			}
+# 		}
+# 	}
+# }
+
+# holy_site.25 = { 
+# 	type = character_event
+# 	title = holy_site.25.t
+# 	desc = {
+# 		desc = holy_site.25.desc
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					root = scope:holy_site_builder
+# 				}
+# 				desc = holy_site.25.desc_builder
+# 			}
+# 			desc = holy_site.25.desc_inheritor
+# 		}
+# 	}
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	override_background = { reference = temple }
+# 	theme = faith
+
+# 	option = { #The holy building is the correct one for your faith
+# 		name = holy_site.25.positive
+# 		trigger = {
+# 			scope:chosen_demo_site = {
+# 				has_correct_standard_holy_building = yes
+# 				barony = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 		add_prestige = 250
+# 		add_piety = 250
+# 		root.faith = {
+# 			change_fervor = {
+# 				value = 5
+# 				desc = fervor_holy_building_converted
+# 			}
+# 		}
+# 		every_player = {
+# 			limit = {
+# 				faith = {
+# 					any_holy_site = {
+# 						county = {
+# 							title_province = scope:chosen_demo_site
+# 						}
+# 					}
+# 				}
+# 				NOT = {
+# 					this = root
+# 				}
+# 			}
+# 			trigger_event = holy_site.26
+# 		}
+# 	}
+
+# 	option = { #The holy building is incorrect for your faith but you do not consider the site holy
+# 		name = holy_site.25.neutral
+# 		trigger = {
+# 			scope:chosen_demo_site = {
+# 				barony = {
+# 					NOT = {
+# 						is_holy_site_of = root.faith
+# 					}
+# 				}
+# 			}
+# 		}
+# 		add_prestige = 250
+# 		scope:holy_site_builder.faith = {
+# 			change_fervor = {
+# 				value = 5
+# 				desc = fervor_holy_building_converted
+# 			}
+# 		}
+# 		every_player = {
+# 			limit = {
+# 				#OR = {
+# 					faith = {
+# 						any_holy_site = {
+# 							county = {
+# 								title_province = scope:chosen_demo_site
+# 							}
+# 						}
+# 					}
+# 					NOT = {
+# 						this = root
+# 					}
+# 					#scope:chosen_demo_site.county.holder.top_liege = ROOT (Come back and fix this
+# 				#}
+# 			}
+# 			trigger_event = holy_site.15
+# 		}
+# 	}
+
+# 	option = { #The holy building is incorrect for your faith and you do consider the site holy
+# 		name = holy_site.25.negative
+# 		trigger = {
+# 			scope:chosen_demo_site = {
+# 				barony = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 				has_correct_standard_holy_building = no
+# 			}
+# 		}
+# 		add_prestige = 100
+# 		scope:holy_site_builder.faith = {
+# 			change_fervor = {
+# 				value = 10
+# 				desc = fervor_holy_building_converted
+# 			}
+# 		}
+# 		every_player = {
+# 			limit = {
+# 				faith = {
+# 					any_holy_site = {
+# 						county = {
+# 							title_province = scope:chosen_demo_site
+# 						}
+# 					}
+# 				}
+# 				NOT = {
+# 					this = root
+# 				}
+# 			}
+# 			trigger_event = holy_site.15
+# 		}
+# 	}
+
+# 	after = {
+# 		if = {
+# 			limit = {
+# 				any_owned_story = {
+# 					story_type = story_holy_site_builder
+# 					has_variable_list = story_holy_site_list
+# 					is_target_in_variable_list = {
+# 						name = story_holy_site_list
+# 						target = var:chosen_demo_site_var
+# 					}
+# 				}
+# 			}
+# 			random_owned_story = {
+# 				limit = {
+# 					story_type = story_holy_site_builder
+# 					has_variable_list = story_holy_site_list
+# 					is_target_in_variable_list = {
+# 						name = story_holy_site_list
+# 						target = var:chosen_demo_site_var
+# 					}
+# 				}
+# 				end_story = yes
+# 			}
+# 		}
+# 	}
+
+# }
+
+# holy_site.26 = {
+# 	type = character_event
+# 	title = holy_site.26.t
+# 	desc = holy_site.26.desc
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	override_background = { reference = temple }
+# 	theme = faith
+
+# 	option = {
+# 		trigger = {
+# 			scope:chosen_demo_site = {
+# 				has_correct_standard_holy_building = yes
+# 				barony = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 		name = holy_site.26.positive
+# 	}
+
+# 	option = {
+# 		trigger = {
+# 			scope:chosen_demo_site = {
+# 				has_correct_standard_holy_building = no
+# 				barony = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 		name = holy_site.26.negative
+# 	}
+# }
+
+
+
+#Destroy a Holy Building within your realm
+
+# holy_site.31 = {
+# 	type = character_event
+# 	title = holy_site.31.t 
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					is_independent_ruler = yes
+# 				}
+# 				desc = holy_site.31.desc_ruler
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					is_independent_ruler = no
+# 					faith = top_liege.faith
+# 				}
+# 				desc = holy_site.31.desc_vassal_same
+# 			}
+# 			desc = holy_site.31.desc_vassal_diff
+# 		}
+# 	}
+
+# 	left_portrait = {
+# 		character = root
+# 		animation = personality_rational
+# 	}
+# 	theme = faith
+
+# 	immediate = {
+# 		set_up_temples_to_destroy_selection_effect = yes
+# 		scope:holy_site_builder = {
+# 			create_story = {
+# 				type = story_holy_site_builder
+# 				save_scope_as = story
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.31.a
+# 		trigger = {
+# 			scope:demo_site_1 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+# 			}
+# 		}
+# 		scope:demo_site_1 = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.32 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.31.b
+# 		trigger = {
+# 			scope:demo_site_2 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+# 			}
+# 		}
+# 		scope:demo_site_2 = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+		
+# 		ai_chance = {
+# 			base = 50
+# 		}
+
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.32 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.31.c
+# 		trigger = {
+# 			scope:demo_site_3 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+# 			}
+# 		}
+# 		scope:demo_site_3 = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+		
+# 		ai_chance = {
+# 			base = 50
+# 		}
+
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.32 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.31.d
+# 		trigger = {
+# 			scope:demo_site_4 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+# 			}
+# 		}
+# 		scope:demo_site_4 = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+		
+# 		ai_chance = {
+# 			base = 50
+# 		}
+
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.32 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.31.e
+# 		trigger = {
+# 			scope:demo_site_5 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+# 			}
+# 		}
+# 		scope:demo_site_5 = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+		
+# 		ai_chance = {
+# 			base = 50
+# 		}
+
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.32 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.31.f
+# 		trigger = {
+# 			scope:demo_site_6 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+# 			}
+# 		}
+# 		scope:demo_site_6 = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+		
+# 		ai_chance = {
+# 			base = 50
+# 		}
+
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.32 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.31.g
+# 		trigger = {
+# 			scope:demo_site_7 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+# 			}
+# 		}
+# 		scope:demo_site_7 = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+		
+# 		ai_chance = {
+# 			base = 50
+# 		}
+
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.32 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.31.h
+# 		trigger = {
+# 			scope:demo_site_8 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+# 			}
+# 		}
+# 		scope:demo_site_8 = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+		
+# 		ai_chance = {
+# 			base = 50
+# 		}
+
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.32 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.31.i
+# 		trigger = {
+# 			scope:demo_site_9 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+# 			}
+# 		}
+# 		scope:demo_site_9 = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+		
+# 		ai_chance = {
+# 			base = 50
+# 		}
+
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.32 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.31.j
+# 		trigger = {
+# 			scope:demo_site_10 ?= {
+# 				exists = yes
+# 				OR = {
+# 					county.holder = scope:holy_site_builder
+# 					county.holder.top_liege = scope:holy_site_builder
+# 				}
+# 				county = {
+# 					is_constructing_holy_building = no
+# 				}
+# 				title_province = {
+# 					has_standard_holy_building = yes
+# 					has_correct_standard_holy_building = no
+# 				}
+# 				holder = {
+# 					is_religiously_protected = no
+# 					is_at_war_with_liege = no
+# 				}
+# 			}
+# 		}
+# 		scope:demo_site_10 = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+		
+# 		ai_chance = {
+# 			base = 50
+# 		}
+
+# 		scope:story = {
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.32 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.31.l
+# 		#remove_character_flag = choosing_holy_building_site
+# 		ai_chance = {
+# 			base = 0
+# 		}
+# 	}
+# }
+
+# holy_site.32 = {
+# 	type = character_event
+# 	title = holy_site.32.t
+# 	desc = holy_site.32.desc
+
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	theme = faith
+
+# 	immediate = {
+# 		scope:story = {
+# 			set_variable = {
+# 				name = holy_site_builder
+# 				value = scope:holy_site_builder
+# 			}
+# 			set_variable = {
+# 				name = chosen_demo_site_var
+# 				value = scope:chosen_demo_site
+# 			}
+# 			add_to_variable_list = {
+# 				name = story_holy_site_list
+# 				target = scope:chosen_demo_site
+# 			}
+# 			set_variable = {
+# 				name = demolishing_holy_site
+# 				value = yes
+# 			}
+# 		}
+# 	}
+
+# 	#option = { #Carefully take apart the site; gain a holy relic of some kind from the building
+# 	#	name = holy_site.32.a #come back and code this in more later
+# 	# 	remove_character_flag = choosing_holy_building_site
+# 	#
+# 	#}
+
+# 	option = { #Dissassemble the site for parts to support the local construction industry
+# 		name = holy_site.32.b
+# 		#remove_character_flag = choosing_holy_building_site
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_demolishing_quarry
+# 				years = 4
+# 			}
+# 		}
+# 		scope:story = {
+# 			set_variable = {
+# 				name = holy_building_demolishing_quarry
+# 				value = yes
+# 			}
+# 		}
+# 		every_player = {
+# 			limit = {
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 				is_vassal_or_below_of = scope:holy_site_builder
+# 			}
+# 			trigger_event = holy_site.33
+# 		}
+# 		every_player = {
+# 			limit = {
+# 				in_diplomatic_range = scope:holy_site_builder
+# 				scope:chosen_demo_site = {
+# 					is_holy_site_of = prev.faith
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				if = {
+# 					limit = {
+# 						scope:chosen_demo_site.title_province = {
+# 							OR = {
+# 								AND = {
+# 									has_building = holy_site_cathedral_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_cathedral
+# 									}
+# 								}
+# 								AND = {
+# 									has_building = holy_site_mosque_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_mosque
+# 									}
+# 								}
+# 								AND = {
+# 									has_building = holy_site_synagogue_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_synagogue
+# 									}
+# 								}
+# 								AND = {
+# 									has_building = holy_site_fire_temple_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_temple_fire
+# 									}
+# 								}
+# 								AND = {
+# 									has_building = holy_site_indian_grand_temple_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_temple_harmonic
+# 									}
+# 								}
+# 								AND = {
+# 									has_building = holy_site_pagan_grand_temple_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_temple_pagan
+# 									}
+# 								}
+# 								AND = {
+# 									has_building = holy_site_other_grand_temple_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_temple_other
+# 									}
+# 								}
+# 							}
+# 						}
+# 					}
+# 					trigger_event = holy_site.33
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Rip the site to pieces and sell it for scrap
+# 		name = holy_site.32.c
+# 		#remove_character_flag = choosing_holy_building_site
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_demolishing_scrap
+# 				years = 2
+# 			}
+# 		}
+# 		scope:story = {
+# 			set_variable = {
+# 				name = holy_building_demolishing_scrap
+# 				value = yes
+# 			}
+# 		}
+# 		every_player = {
+# 			limit = {
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 				is_vassal_or_below_of = scope:holy_site_builder
+# 			}
+# 			trigger_event = holy_site.33
+# 		}
+# 		every_player = {
+# 			limit = {
+# 				in_diplomatic_range = scope:holy_site_builder
+# 				scope:chosen_demo_site = {
+# 					is_holy_site_of = prev.faith
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				if = {
+# 					limit = {
+# 						scope:chosen_demo_site.title_province = {
+# 							OR = {
+# 								AND = {
+# 									has_building = holy_site_cathedral_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_cathedral
+# 									}
+# 								}
+# 								AND = {
+# 									has_building = holy_site_mosque_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_mosque
+# 									}
+# 								}
+# 								AND = {
+# 									has_building = holy_site_synagogue_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_synagogue
+# 									}
+# 								}
+# 								AND = {
+# 									has_building = holy_site_fire_temple_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_temple_fire
+# 									}
+# 								}
+# 								AND = {
+# 									has_building = holy_site_indian_grand_temple_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_temple_harmonic
+# 									}
+# 								}
+# 								AND = {
+# 									has_building = holy_site_pagan_grand_temple_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_temple_pagan
+# 									}
+# 								}
+# 								AND = {
+# 									has_building = holy_site_other_grand_temple_01
+# 									scope:demo_site_notifiee.faith = {
+# 										has_doctrine = doctrine_building_temple_other
+# 									}
+# 								}
+# 							}
+# 						}
+# 					}
+# 					trigger_event = holy_site.33
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Back out of the whole thing
+# 		name = holy_site.32.d
+# 		#remove_character_flag = choosing_holy_building_site
+# 		ai_chance = {
+# 			base = 0
+# 		}
+# 		scope:story = {
+# 			remove_variable = chosen_demo_site
+# 			end_story = yes
+# 		}
+# 	}
+# }
+
+# holy_site.33 = { #Inform holy site believers; come back to this
+# 	type = character_event
+# 	title = holy_site.33.t
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	override_background = { reference = holy_site_generic }
+# 	theme = faith
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					any_liege_or_above = {
+# 						this = scope:holy_site_builder
+# 					}
+# 				}
+# 				desc = holy_site.33.desc_vassal
+# 			}
+# 			desc = holy_site.33.desc
+# 		}
+# 	}
+
+# 	option = { #Vassal, does not hold location, not a holy site
+# 		name = holy_site.33.a
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			NOT = {
+# 				has_title = scope:chosen_demo_site.county
+# 				scope:chosen_demo_site = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = { #Vassal, does not hold location, is a holy site
+# 		name = holy_site.33.b
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 			}
+# 			NOT = {
+# 				has_title = scope:chosen_demo_site.county
+# 			}
+# 		}
+# 	}
+# 	option = { #Vassal, holds location, not a holy site
+# 		name = holy_site.33.c
+# 		trigger = {
+# 			has_title = scope:chosen_demo_site.county
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			NOT = {
+# 				scope:chosen_demo_site = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = { #Vassal, holds location, is a holy site
+# 		name = holy_site.33.d
+# 		custom_tooltip = holy_site.33.tt_independence
+# 		trigger = {
+# 			has_title = scope:chosen_demo_site.county
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 			}
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 		}
+# 	}
+# 	option = { #Foreign ruler. is a holy site for the ruler
+# 		name = holy_site.33.e
+# 		custom_tooltip = holy_site.33.tt_protection_war
+# 		trigger = {
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 			}
+# 			NOT = {
+# 				any_liege_or_above = {
+# 					this = scope:holy_site_builder
+# 				}
+# 			}
+# 		}
+		
+# 	}
+# }
+
+# holy_site.34 = { #Behind the scenes stuff
+# 	hidden = yes
+
+# 	immediate = {
+# 		debug_log = "Attempted holy_site.34 event"
+# 		debug_log_scopes = yes
+# 		if = {
+# 			limit = {
+# 				OR = {
+# 					scope:story = {
+# 						has_variable = holy_protection_war
+# 					}
+# 					# scope:chosen_demo_site = {
+# 					# 	has_variable = stopped_holy_site_change
+# 					# }
+# 				}
+# 			}
+# 			debug_log = "Holy_site.34 event - did not end story"
+# 		}
+# 		else = {
+# 			holy_site_demolish_correct_building_effect = yes
+# 		}
+
+# 		if = {
+# 			limit = {
+# 				any_owned_story = {
+# 					story_type = story_holy_site_builder
+# 					has_variable_list = story_holy_site_list
+# 					is_target_in_variable_list = {
+# 						name = story_holy_site_list
+# 						target = var:chosen_demo_site_var
+# 					}
+# 				}
+# 			}
+# 			scope:story = {
+# 				story_owner = {
+# 					trigger_event = {
+# 						id = holy_site.35
+# 					}
+# 				}
+# 			}	
+# 		}
+# 	}
+# }
+
+# holy_site.35 = { #Outcomes
+# 	type = character_event
+# 	title = holy_site.35.t
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	override_background = { reference = courtyard }
+# 	theme = faith
+# 	desc = {
+# 		desc = holy_site.35.desc
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					root = scope:holy_site_builder
+# 				}
+# 				desc = holy_site.35.desc_builder
+# 			}
+# 			desc = holy_site.35.desc_inheritor
+# 		}
+# 		first_valid = {
+# 			#triggered_desc = {
+# 			#	trigger = {
+# 			#
+# 			#	}
+# 			#	desc = holy_site.35.desc_demolish_artifact
+# 			#}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:story = {
+# 						has_variable = holy_building_demolishing_quarry
+# 					}
+# 				}
+# 				desc = holy_site.35.desc_demolish_quarry
+# 			}
+# 			desc = holy_site.35.desc_demolish_scrap
+# 		}
+# 	}
+
+# 	#option = { #Get an artefact; to design later
+# 	#	name = holy_site.35.a
+# 	#}
+
+# 	option = { #Temple has been used as a quarry for the local county and will continue this way for some time
+# 		name = holy_site.35.b.pos
+# 		trigger = {
+# 			scope:story = {
+# 				has_variable = holy_building_demolishing_quarry
+# 			}
+# 			scope:chosen_demo_site = {
+# 				NOT = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 		add_prestige = 100
+# 		add_piety = 100
+# 		root.faith = {
+# 			change_fervor = {
+# 				value = 10
+# 				desc = fervor_holy_building_destroyed
+# 			}
+# 		}
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_site_demolished_quarry_complete
+# 				years = 10
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Demolish the temple for scrap
+# 		name = holy_site.35.c.pos
+# 		trigger = {
+# 			scope:story = {
+# 				has_variable = holy_building_demolishing_scrap
+# 			}
+# 			scope:chosen_demo_site = {
+# 				NOT = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 		add_prestige = 100
+# 		add_piety = 100
+# 		add_gold = 500
+# 		root.faith = {
+# 			change_fervor = {
+# 				value = 10
+# 				desc = fervor_holy_building_destroyed
+# 			}
+# 		}
+# 	}
+
+# 	#option = { #Get an artefact; to design later
+# 	#
+# 	#}
+
+# 	option = { #Turn the temple into a quarry for the county
+# 		name = holy_site.35.b.neg
+# 		trigger = {
+# 			scope:story = {
+# 				has_variable = holy_building_demolishing_quarry
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 			}
+# 		}
+# 		add_prestige = -250
+# 		add_piety = -500
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_site_demolished_quarry_complete
+# 				years = 10
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Demolish the temple for scrap
+# 		name = holy_site.35.c.neg
+# 		trigger = {
+# 			scope:story = {
+# 				has_variable = holy_building_demolishing_scrap
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 			}
+# 		}
+# 		add_prestige = -250
+# 		add_piety = -500
+# 		add_gold = 500
+# 	}
+
+# 	after = {
+# 		if = {
+# 			limit = {
+# 				any_owned_story = {
+# 					story_type = story_holy_site_builder
+# 					has_variable_list = story_holy_site_list
+# 					is_target_in_variable_list = {
+# 						name = story_holy_site_list
+# 						target = var:chosen_demo_site_var
+# 					}
+# 				}
+# 			}
+# 			random_owned_story = {
+# 				limit = {
+# 					story_type = story_holy_site_builder
+# 					has_variable_list = story_holy_site_list
+# 					is_target_in_variable_list = {
+# 						name = story_holy_site_list
+# 						target = var:chosen_demo_site_var
+# 					}
+# 				}
+# 				end_story = yes
+# 			}
+# 		}
+# 		every_player = {
+# 			limit = {
+# 				faith = {
+# 					any_holy_site = {
+# 						county = {
+# 							title_province = scope:chosen_demo_site
+# 						}
+# 					}
+# 				}
+# 				NOT = {
+# 					this = root
+# 				}
+# 			}
+# 			trigger_event = holy_site.36
+# 		}
+# 	}
+
+# }
+
+# holy_site.36 = { #Informed of the holy site's destruction
+# 	type = character_event
+# 	title = holy_site.36.t
+# 	desc = holy_site.36.desc
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	override_background = { reference = temple }
+# 	theme = faith
+
+# 	option = {
+# 		name = holy_site.36.a
+# 	}
+# }
+
+# holy_site.40 = { # A ruler has declared war to defend the holy site building from you
+# 	type = character_event
+# 	title = holy_site.40.t
+# 	theme = faith
+# 	override_background = { reference = holy_site_generic }
+
+# 	left_portrait = {
+# 		character = scope:attacker
+# 		animation = war_attacker
+# 	}
+# 	right_portrait = {
+# 		character = scope:defender
+# 		animation = war_defender
+# 	}
+
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:protected_holy_site_story = {
+# 						has_variable = converting_holy_site
+# 					}
+# 				}
+# 				desc = holy_site.40.desc_convert
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:protected_holy_site_story = {
+# 						OR = {
+# 							has_variable = holy_building_demolishing_quarry
+# 							has_variable = holy_building_demolishing_scrap
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.40.desc_demolish
+# 			}
+# 		}
+# 		desc = holy_site.40.desc_end
+# 	}
+
+# 	immediate = {
+# 		random_owned_story = {
+# 			limit = {
+# 				story_type = story_holy_site_builder
+# 				has_variable = chosen_demo_site_var
+# 				#var:chosen_demo_site_var = {
+# 				#	exists = yes
+# 				#	scope:attacker = {
+# 				#		any_character_war = {
+# 				#			casus_belli = {
+# 				#				any_target_title = { this = var:chosen_demo_site_var }
+# 				#			}
+# 				#		}
+# 				#	}
+# 				#}
+# 			}
+# 			save_scope_as = protected_holy_site_story
+# 		}
+# 		scope:protected_holy_site_story = {
+# 			set_variable = {
+# 				name = holy_protection_war
+# 			}
+# 			var:chosen_demo_site_var = {
+# 				save_scope_as = chosen_demo_site
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				scope:protected_holy_site_story = {
+# 					var:chosen_demo_site_var.county = {
+# 						OR = {
+# 							has_county_modifier = holy_building_construction_cathedral
+# 							has_county_modifier = holy_building_construction_mosque
+# 							has_county_modifier = holy_building_construction_synagogue
+# 							has_county_modifier = holy_building_construction_temple_fire
+# 							has_county_modifier = holy_building_construction_temple_pagan
+# 							has_county_modifier = holy_building_construction_temple_harmonic
+# 							has_county_modifier = holy_building_construction_temple_civic
+# 							has_county_modifier = holy_building_construction_temple_other
+# 						}
+# 					}
+# 				}
+# 			}
+# 			scope:protected_holy_site_story = {
+# 				set_variable = {
+# 					name = converting_holy_site
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				scope:protected_holy_site_story = {
+# 					var:chosen_demo_site_var.county = {
+# 						has_county_modifier = holy_building_demolishing_quarry
+# 					}
+# 				}
+# 			}
+# 			scope:protected_holy_site_story = {
+# 				set_variable = {
+# 					name = demolishing_holy_site
+# 				}
+# 				set_variable = {
+# 					name = holy_building_demolishing_quarry
+# 				}
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				scope:protected_holy_site_story = {
+# 					var:chosen_demo_site_var.county = {
+# 						has_county_modifier = holy_building_demolishing_scrap
+# 					}
+# 				}
+# 			}
+# 			scope:protected_holy_site_story = {
+# 				set_variable = {
+# 					name = demolishing_holy_site
+# 				}
+# 				set_variable = {
+# 					name = holy_building_demolishing_scrap
+# 				}
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				any_owned_story = {
+# 					story_type = story_holy_site_builder
+# 					var:chosen_demo_site_var.county = {
+# 						has_county_modifier = holy_building_demolishing_scrap
+# 					}
+# 				}
+# 			}
+# 			random_owned_story = {
+# 				limit = {
+# 					story_type = story_holy_site_builder
+# 				}
+# 				set_variable = {
+# 					name = holy_building_demolishing_scrap
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.40.a
+# 		custom_tooltip = holy_site.40.a.tt
+# 		scope:protected_holy_site_story.var:chosen_demo_site_var.county = {
+# 			if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_special
+# 				}
+# 				remove_county_modifier = holy_building_construction_special
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_cathedral
+# 				}
+# 				remove_county_modifier = holy_building_construction_cathedral
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_mosque
+# 				}
+# 				remove_county_modifier = holy_building_construction_mosque
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_synagogue
+# 				}
+# 				remove_county_modifier = holy_building_construction_synagogue
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_temple_fire
+# 				}
+# 				remove_county_modifier = holy_building_construction_temple_fire
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_temple_harmonic
+# 				}
+# 				remove_county_modifier = holy_building_construction_temple_harmonic
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_temple_pagan
+# 				}
+# 				remove_county_modifier = holy_building_construction_temple_pagan
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_temple_civic
+# 				}
+# 				remove_county_modifier = holy_building_construction_temple_civic
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_temple_other
+# 				}
+# 				remove_county_modifier = holy_building_construction_temple_other
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_demolishing_quarry
+# 				}
+# 				remove_county_modifier = holy_building_demolishing_quarry
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_demolishing_scrap
+# 				}
+# 				remove_county_modifier = holy_building_demolishing_scrap
+# 			}
+# 		}
+# 	}
+
+# }
+
+# holy_site.41 = {
+# 	type = character_event
+# 	hidden = yes
+
+# 	immediate = {
+# 		random_owned_story = {
+# 			limit = {
+# 				story_type = story_holy_site_builder
+# 				has_variable = chosen_demo_site_var
+# 			}
+# 			save_scope_as = protected_holy_site_story
+# 		}
+# 		scope:protected_holy_site_story = {
+# 			var:chosen_demo_site_var = {
+# 				save_scope_as = chosen_demo_site
+# 			}
+# 		}
+# 		# if = {
+# 		# 	limit = {
+# 		# 		scope:defender = {
+# 		# 			has_character_flag = lost_holy_site_war
+# 		# 		}
+# 		# 	}
+# 		# 	scope:attacker = {
+# 		# 		set_variable = {
+# 		# 			name = defeated_ruler
+# 		# 			value = scope:defender
+# 		# 			days = 30
+# 		# 		}
+# 		# 		var:defeated_ruler = {
+# 		# 			save_scope_as = defeated_ruler
+# 		# 		}
+# 		# 		set_variable = {
+# 		# 			name = protected_holy_site_var
+# 		# 			value = scope:chosen_demo_site
+# 		# 			days = 30
+# 		# 		}
+
+# 		# 		trigger_event = { id = holy_site.42 days = 3 }
+# 		# 	}
+# 		# }
+# 		# else_if = {
+# 		# 	limit = {
+# 		# 		scope:defender = {
+# 		# 			has_character_flag = won_holy_site_war
+# 		# 		}
+# 		# 	}
+# 		# 	scope:protected_holy_site_story = {
+# 		# 		set_variable = {
+# 		# 			name = defeated_holy_site_var
+# 		# 			value = scope:chosen_demo_site
+# 		# 			days = 30
+# 		# 		}
+# 		# 	}
+# 		# 	scope:defender = {
+# 		# 		set_variable = {
+# 		# 			name = defeated_ruler
+# 		# 			value = scope:attacker
+# 		# 			days = 30
+# 		# 		}
+# 		# 		set_variable = {
+# 		# 			name = defeated_holy_site_var
+# 		# 			value = scope:chosen_demo_site
+# 		# 			days = 30
+# 		# 		}
+# 		# 		var:defeated_ruler = {
+# 		# 			save_scope_as = defeated_ruler
+# 		# 		}
+# 		# 		trigger_event = { id = holy_site.44 days = 3 }
+# 		# 	}
+# 		# }
+
+# 	}
+# }
+
+# holy_site.42 = { #You have rescued a holy site building from conversion/destruction
+# 	type = character_event
+# 	title = holy_site.42.t
+# 	desc = holy_site.42.desc
+# 	theme = faith
+# 	override_background = { reference = holy_site_generic }
+
+# 	left_portrait = {
+# 		character = root
+# 		animation = idle
+# 	}
+
+# 	immediate = {
+# 		play_music_cue = "mx_cue_epic_sacral_moment"
+# 		save_scope_as = holy_site_protector
+# 		scope:holy_site_protector = {
+# 			set_variable = {
+# 				name = nick_holy_site_guardian_var
+# 				value = var:protected_holy_site_var
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				has_variable = defeated_ruler
+# 			}
+# 			var:defeated_ruler = {
+# 				save_scope_as = defeated_ruler
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				has_variable = protected_holy_site_var
+# 			}
+# 			var:protected_holy_site_var = {
+# 				save_scope_as = protected_holy_site
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				scope:defeated_ruler = {
+# 					any_owned_story = {
+# 						story_type = story_holy_site_builder
+# 						OR = {
+# 							has_variable = converting_holy_site
+# 							has_variable = special_holy_site
+# 						}
+# 					}
+# 				}
+# 			}
+# 			add_character_flag = {
+# 				flag = holy_site_protector_convert
+# 				days = 10
+# 			}
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				scope:defeated_ruler = {
+# 					any_owned_story = {
+# 						story_type = story_holy_site_builder
+# 						has_variable = demolishing_holy_site
+# 					}
+# 				}
+# 			}
+# 			add_character_flag = {
+# 				flag = holy_site_protector_demolish
+# 				days = 10
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.42.a
+# 		# set_nickname_effect = {
+# 		# 	NICKNAME = nick_holy_site_guardian
+# 		# }
+# 		add_piety_level = 1
+
+# 		every_player = {
+# 			if = {
+# 				limit = {
+# 					NOR = { 
+# 						this = root 
+# 						this = scope:defeated_ruler
+# 					}
+# 					is_within_diplo_range = { CHARACTER = root }
+# 					OR = {
+# 						faith = root.faith
+# 					}
+# 				}
+# 				trigger_event = holy_site.43
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					NOT = {
+# 						this = root
+# 					}
+# 					this = scope:defeated_ruler
+# 				}
+# 				trigger_event = holy_site.43
+# 			}
+# 		}
+# 	}
+
+# 	#option = {
+# 	#	name = holy_site.42.b
+# 	#}
+
+# }
+
+# holy_site.43 = { #Reactions to your success in 42
+# 	type = character_event
+# 	title = holy_site.43.t
+# 	desc = holy_site.43.desc
+# 	theme = faith
+# 	override_background = { reference = holy_site_generic }
+
+# 	left_portrait = {
+# 		character = scope:holy_site_protector
+# 		animation = marshal
+# 	}
+
+# 	right_portrait = {
+# 		character = scope:defeated_ruler
+# 		animation = war_over_loss
+# 	}
+
+# 	option = { #Same faith as protector/considers the holy building there to be correct
+# 		name = holy_site.43.a
+# 		trigger = {
+# 			OR = {
+# 				faith = scope:holy_site_protector.faith
+# 				scope:holy_site_protector.var:protected_holy_site_var.barony = {
+# 					is_holy_site_of = root.faith
+# 					has_correct_standard_holy_building = yes
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Considers the holy site important, not correct building
+# 		name = holy_site.43.b
+# 		trigger = {
+# 			NOT = {
+# 				faith = scope:holy_site_protector.faith
+# 			}
+# 			scope:holy_site_protector.var:protected_holy_site_var = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_standard_holy_building = no
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Former ruler of the site
+# 		name = holy_site.43.c
+# 		trigger = {
+# 			scope:holy_site_protector.var:defeated_ruler = root
+# 		}
+# 	}
+
+# 	option = { #Local ruler, uninvolved
+# 		name = holy_site.43.d
+# 		trigger = {
+# 			NOR = {
+# 				faith = scope:holy_site_protector.faith
+# 				scope:holy_site_protector.var:protected_holy_site_var = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 				scope:holy_site_protector.var:defeated_ruler = root
+# 			}
+# 		}
+# 	}
+
+# }
+
+# holy_site.44 = { #You have won a war over a holy site and successfully complete your conversion/destruction of a temple
+# 	type = character_event
+# 	title = holy_site.44.t
+# 	theme = faith
+# 	override_background = { reference = battlefield }
+
+# 	left_portrait = {
+# 		character = root
+# 		animation = marshal
+# 	}
+
+# 	right_portrait = {
+# 		character = scope:defeated_ruler
+# 		animation = war_over_loss
+# 	}
+
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:protected_holy_site_story = {
+# 						has_variable = converting_holy_site
+# 					}
+# 				}
+# 				desc = holy_site.44.desc_convert
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:protected_holy_site_story = {
+# 						has_variable = demolishing_holy_site
+# 					}
+# 				}
+# 				desc = holy_site.44.desc_demolish
+# 			}
+# 			desc = holy_site.44.desc_backup
+# 		}
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:protected_holy_site_story = {
+# 						has_variable = holy_building_demolishing_quarry
+# 					}
+# 				}
+# 				desc = holy_site.44.desc.materials
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:protected_holy_site_story = {
+# 						has_variable = holy_building_demolishing_scrap
+# 					}
+# 				}
+# 				desc = holy_site.44.desc.scrap
+# 			}
+# 			desc = holy_site.44.desc_backup
+# 		}
+# 	}
+
+# 	immediate = {
+# 		play_music_cue = "mx_cue_epic_sacral_moment"
+# 		save_scope_as = holy_site_destroyer
+# 		#scope:holy_site_destroyer = {
+# 		#	set_variable = {
+# 		#		name = nick_holy_site_guardian_var
+# 		#		value = var:protected_holy_site_var
+# 		#	}
+# 		#}
+# 		# scope:protected_holy_site_story = {
+# 		# 	if = {
+# 		# 		limit = {
+# 		# 			has_variable = converting_holy_site
+# 		# 		}
+# 		# 		root = {
+# 		# 			add_character_flag = {
+# 		# 				flag = holy_site_destroyer_convert
+# 		# 				days = 20
+# 		# 			}
+# 		# 		}
+# 		# 		var:defeated_holy_site_var = {
+# 		# 			save_scope_as = chosen_demo_site
+# 		# 		}
+# 		# 		scope:chosen_demo_site = {
+# 		# 			holy_site_convert_correct_building_effect = yes
+# 		# 		}
+# 		# 	}
+# 		# 	else_if = {
+# 		# 		limit = {
+# 		# 			has_variable = demolishing_holy_site
+# 		# 		}
+# 		# 		root = {
+# 		# 			add_character_flag = {
+# 		# 				flag = holy_site_destroyer_demolish
+# 		# 				days = 20
+# 		# 			}
+# 		# 		}
+# 		# 		var:defeated_holy_site_var = {
+# 		# 			save_scope_as = chosen_demo_site
+# 		# 		}
+# 		# 		scope:chosen_demo_site = {
+# 		# 			holy_site_demolish_correct_building_effect = yes
+# 		# 		}
+# 		# 	}
+# 		# }
+# 	}
+
+# 	option = {
+# 		name = holy_site.44.a
+# 		#set_nickname todo
+# 		add_piety_level = 1
+# 		# scope:protected_holy_site_story = {
+# 		# 	if = {
+# 		# 		limit = {
+# 		# 			has_variable = holy_building_demolishing_quarry
+# 		# 		}
+# 		# 		var:defeated_holy_site_var = {
+# 		# 			add_county_modifier = {
+# 		# 				modifier = holy_site_demolished_quarry_complete
+# 		# 				years = 10
+# 		# 			}
+# 		# 		}
+# 		# 	}
+# 		# 	else_if = {
+# 		# 		limit = {
+# 		# 			has_variable = holy_building_demolishing_scrap
+# 		# 		}
+# 		# 		root = {
+# 		# 			add_gold = 500
+# 		# 		}
+# 		# 	}
+# 		# }
+# 		every_player = {
+# 			limit = {
+# 				NOT = { 
+# 					this = root
+# 				}
+# 				is_within_diplo_range = { CHARACTER = root }
+# 			}
+# 			trigger_event = holy_site.45
+# 		}
+# 	}
+
+# 	after = {
+# 		if = {
+# 			limit = {
+# 				any_owned_story = {
+# 					story_type = story_holy_site_builder
+# 					has_variable = chosen_demo_site_var
+# 					var:chosen_demo_site_var = scope:chosen_demo_site
+# 				}
+# 			}
+# 			random_owned_story = {
+# 				limit = {
+# 					story_type = story_holy_site_builder
+# 					has_variable = chosen_demo_site_var
+# 					var:chosen_demo_site_var = scope:chosen_demo_site
+# 				}
+# 				end_story = yes
+# 			}
+# 		}
+# 	}
+# }
+
+# holy_site.45 = { #Reactions to your success in 45
+# 	type = character_event
+# 	title = holy_site.45.t
+# 	theme = faith
+# 	override_background = { reference = battlefield }
+
+# 	left_portrait = {
+# 		character = scope:holy_site_destroyer
+# 		animation = marshal
+# 	}
+
+# 	right_portrait = {
+# 		character = scope:defeated_ruler
+# 		animation = war_over_loss
+# 	}
+
+# 	desc = {
+# 		first_valid = {
+# 			# triggered_desc = {
+# 			# 	trigger = {
+# 			# 		scope:holy_site_destroyer = {
+# 			# 			has_character_flag = holy_site_destroyer_convert
+# 			# 		}
+# 			# 	}
+# 			# 	desc = holy_site.45.desc_convert
+# 			# }
+# 			# triggered_desc = {
+# 			# 	trigger = {
+# 			# 		scope:holy_site_destroyer = {
+# 			# 			has_character_flag = holy_site_destroyer_demolish
+# 			# 		}
+# 			# 	}
+# 			# 	desc = holy_site.45.desc_demolish
+# 			# }
+# 			desc = holy_site.45.desc_backup
+# 		}
+# 	}
+
+# 	option = { #Same faith as destroyer/considers the holy building there to be correct
+# 		name = holy_site.45.a
+# 		trigger = {
+# 			OR = {
+# 				faith = scope:holy_site_destroyer.faith
+# 				# scope:holy_site_destroyer.var:defeated_holy_site_var.barony = {
+# 				# 	is_holy_site_of = root.faith
+# 				# 	has_correct_standard_holy_building = yes
+# 				# }
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Considers the holy site important, not correct building
+# 		name = holy_site.45.b
+# 		trigger = {
+# 			NOT = {
+# 				faith = scope:holy_site_destroyer.faith
+# 			}
+# 			NOT = {
+# 				scope:holy_site_destroyer.var:defeated_ruler = root
+# 			}
+# 			# scope:holy_site_destroyer.var:defeated_holy_site_var = {
+# 			# 	is_holy_site_of = root.faith
+# 			# 	has_correct_standard_holy_building = no
+# 			# }
+# 		}
+# 	}
+
+# 	option = { #Former ruler of the site
+# 		name = holy_site.45.c
+# 		trigger = {
+# 			scope:holy_site_destroyer.var:defeated_ruler = root
+# 		}
+# 	}
+
+# 	# option = { #Local ruler, uninvolved
+# 	# 	name = holy_site.45.d
+# 	# 	trigger = {
+# 	# 		NOR = {
+# 	# 			faith = scope:holy_site_destroyer.faith
+# 	# 			scope:holy_site_destroyer.var:defeated_holy_site_var = {
+# 	# 				is_holy_site_of = root.faith
+# 	# 			}
+# 	# 			scope:holy_site_destroyer.var:defeated_ruler = root
+# 	# 		}
+# 	# 	}
+# 	# }
+# }
+
+# holy_site.50 = { #You have chosen to stop a holy_site from being destroyed
+# 	type = character_event
+# 	title = holy_site.50.t
+# 	theme = faith
+# 	override_background = { reference = holy_site_generic }
+# 	left_portrait = {
+# 		character = root
+# 		animation = personality_rational
+# 	}
+
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = tenet_inter_faith_services
+# 					}
+# 				}
+# 				desc = holy_site.50.desc_ifs
+# 			}
+# 			desc = holy_site.50.desc_own
+# 		}
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					any_character_war = {
+# 						using_cb = independence_war
+# 					}
+# 				}
+# 				desc = holy_site.50.desc_liege
+# 			}
+# 			desc = holy_site.50.desc_end
+# 		}
+# 	}
+
+# 	immediate = {
+# 		set_up_holy_sites_to_protect_effect = yes
+# 		scope:holy_site_protector = {
+# 			create_story = {
+# 				type = story_holy_site_protector
+# 				save_scope_as = story
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.50.a
+# 		trigger = {
+# 			scope:protect_site_1 ?= {
+# 				exists = yes
+# 			}
+# 		}
+# 		scope:protect_site_1 = {
+# 			save_scope_as = protected_holy_site
+# 		}
+
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			set_variable = {
+# 				name = protected_holy_site_var
+# 				value = scope:protected_holy_site
+# 			}
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.51 days = 3}
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.50.b
+# 		trigger = {
+# 			scope:protect_site_2 ?= {
+# 				exists = yes
+# 			}
+# 		}
+# 		scope:protect_site_2 = {
+# 			save_scope_as = protected_holy_site
+# 		}
+
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			set_variable = {
+# 				name = protected_holy_site_var
+# 				value = scope:protected_holy_site
+# 			}
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.51 days = 3}
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.50.c
+# 		trigger = {
+# 			scope:protect_site_3 ?= {
+# 				exists = yes
+# 			}
+# 		}
+# 		scope:protect_site_3 = {
+# 			save_scope_as = protected_holy_site
+# 		}
+
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			set_variable = {
+# 				name = protected_holy_site_var
+# 				value = scope:protected_holy_site
+# 			}
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.51 days = 3}
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.50.d
+# 		trigger = {
+# 			scope:protect_site_4 ?= {
+# 				exists = yes
+# 			}
+# 		}
+# 		scope:protect_site_4 = {
+# 			save_scope_as = protected_holy_site
+# 		}
+
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			set_variable = {
+# 				name = protected_holy_site_var
+# 				value = scope:protected_holy_site
+# 			}
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.51 days = 3}
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.50.e
+# 		trigger = {
+# 			scope:protect_site_5 ?= {
+# 				exists = yes
+# 			}
+# 		}
+# 		scope:protect_site_5 = {
+# 			save_scope_as = protected_holy_site
+# 		}
+
+# 		ai_chance = {
+# 			base = 50
+# 		}
+# 		scope:story = {
+# 			set_variable = {
+# 				name = protected_holy_site_var
+# 				value = scope:protected_holy_site
+# 			}
+# 			story_owner = {
+# 				trigger_event = { id = holy_site.51 days = 3}
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.50.f
+# 		#remove_character_flag = choosing_holy_building_site
+# 		scope:story = {
+# 			end_story = yes
+# 		}
+# 		ai_chance = {
+# 			base = 0
+# 		}
+# 	}
+
+# }
+
+# holy_site.51 = { #Your selected holy site is now protected from being destroyed
+# 	type = character_event
+# 	title = holy_site.51.t
+# 	theme = faith
+# 	override_background = { reference = temple }
+# 	left_portrait = {
+# 		character = root
+# 		animation = personality_rational
+# 	}
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = tenet_inter_faith_services
+# 					}
+# 				}
+# 				desc = holy_site.51.desc_ifs
+# 			}
+# 			desc = holy_site.51.desc_own
+# 		}
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					any_character_war = {
+# 						using_cb = independence_war
+# 					}
+# 				}
+# 				desc = holy_site.51.desc_liege
+# 			}
+# 			desc = holy_site.51.desc_end
+# 		}
+# 	}
+
+# 	immediate = {
+# 		random_owned_story = {
+# 			limit = {
+# 				story_type = story_holy_site_protector
+# 			}
+# 			set_variable = {
+# 				name = protected_holy_site_var
+# 				value = scope:protected_holy_site
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.51.a
+# 		custom_tooltip = holy_site.50.protect_warning
+# 		scope:protected_holy_site.county = {
+# 			if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_special
+# 				}
+# 				remove_county_modifier = holy_building_construction_special
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_cathedral
+# 				}
+# 				remove_county_modifier = holy_building_construction_cathedral
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_mosque
+# 				}
+# 				remove_county_modifier = holy_building_construction_mosque
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_synagogue
+# 				}
+# 				remove_county_modifier = holy_building_construction_synagogue
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_temple_fire
+# 				}
+# 				remove_county_modifier = holy_building_construction_temple_fire
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_temple_harmonic
+# 				}
+# 				remove_county_modifier = holy_building_construction_temple_harmonic
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_temple_pagan
+# 				}
+# 				remove_county_modifier = holy_building_construction_temple_pagan
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_temple_civic
+# 				}
+# 				remove_county_modifier = holy_building_construction_temple_civic
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_construction_temple_other
+# 				}
+# 				remove_county_modifier = holy_building_construction_temple_other
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_demolishing_quarry
+# 				}
+# 				remove_county_modifier = holy_building_demolishing_quarry
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					has_county_modifier = holy_building_demolishing_scrap
+# 				}
+# 				remove_county_modifier = holy_building_demolishing_scrap
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				top_liege = {
+# 					any_owned_story = {
+# 						story_type = story_holy_site_builder
+# 						has_variable = chosen_demo_site_var
+# 						var:chosen_demo_site_var ?= scope:protected_holy_site
+# 					}
+# 				}
+# 			}
+# 			top_liege = {
+# 				save_scope_as = holy_site_destroyer
+# 			}
+# 		}
+# 		scope:holy_site_destroyer = {
+# 			trigger_event = holy_site.52
+# 		}
+# 		every_player = {
+# 			limit = {
+# 				AND = {
+# 					NOR = {
+# 						this = root
+# 						this = scope:holy_site_destroyer
+# 					}
+# 					OR = {
+# 						is_within_diplo_range = { CHARACTER = root }
+# 						faith = root.faith
+# 						faith = scope:holy_site_destroyer.faith
+# 					}
+# 				}
+# 			}
+# 			trigger_event = holy_site.53
+# 		}
+# 	}
+# }
+
+# holy_site.52 = { #Event for Liege
+# 	type = character_event
+# 	title = holy_site.52.t
+# 	theme = faith
+# 	override_background = { reference = holy_site_generic }
+
+# 	left_portrait = {
+# 		character = scope:holy_site_protector
+# 		animation = war_attacker
+# 	}
+# 	right_portrait = {
+# 		character = root
+# 		animation = war_defender
+# 	}
+
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:contested_holy_site_story = {
+# 						has_variable = converting_holy_site
+# 					}
+# 				}
+# 				desc = holy_site.52.desc_convert
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:contested_holy_site_story = {
+# 						OR = {
+# 							has_variable = demolishing_holy_site
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.52.desc_demolish
+# 			}
+# 		}
+# 		desc = holy_site.52.desc_end
+# 	}
+
+# 	immediate = {
+# 		if = {
+# 			limit = {
+# 				any_owned_story = {
+# 					story_type = story_holy_site_builder
+# 					OR = {
+# 						has_variable = converting_holy_site
+# 						has_variable = demolishing_holy_site
+# 					}
+# 				}
+# 			}
+# 			random_owned_story = {
+# 				limit = {
+# 					story_type = story_holy_site_builder
+# 					OR = {
+# 						has_variable = converting_holy_site
+# 						has_variable = demolishing_holy_site
+# 					}
+# 				}
+# 				save_scope_as = contested_holy_site_story
+# 				set_variable = {
+# 					name = holy_protection_war
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.52.a
+# 		custom_tooltip = holy_site.52.a.tt
+# 	}
+# }
+
+# holy_site.53 = { #Inform the world of the war taking place
+# 	type = character_event
+# 	title = holy_site.53.t
+# 	theme = faith
+# 	override_background = { reference = holy_site_generic }
+# 	desc = holy_site.53.desc
+# 	left_portrait = {
+# 		character = scope:holy_site_protector
+# 		animation = personality_rational
+# 	}
+# 	right_portrait = {
+# 		trigger = { exists = scope:holy_site_destroyer }
+# 		character = scope:holy_site_destroyer
+# 		animation = war_defender
+# 	}
+
+# 	option = { #Same faith as protector/considers the holy building there to be correct
+# 		name = holy_site.53.a
+# 		trigger = {
+# 			OR = {
+# 				faith = scope:holy_site_protector.faith
+# 				scope:story.var:protected_holy_site_var.barony = {
+# 					is_holy_site_of = root.faith
+# 					has_correct_standard_holy_building = yes
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Considers the holy site important, not correct building
+# 		name = holy_site.53.b
+# 		trigger = {
+# 			NOT = {
+# 				faith = scope:holy_site_protector.faith
+# 			}
+# 			scope:story.var:protected_holy_site_var = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_standard_holy_building = no
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Local ruler, uninvolved
+# 		name = holy_site.53.c
+# 		trigger = {
+# 			NOR = {
+# 				OR = {
+# 					faith = scope:holy_site_protector.faith
+# 					faith = scope:holy_site_destroyer.faith
+# 				}
+				
+# 				scope:story.var:protected_holy_site_var = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 	}
+
+# }
+
+# holy_site.54 = {
+# 	type = character_event
+# 	hidden = yes
+# 	immediate = {
+# 		random_owned_story = {
+# 			limit = {
+# 				story_type = story_holy_site_protector
+# 				has_variable = protected_holy_site_var
+# 			}
+# 			save_scope_as = protected_holy_site_story
+# 		}
+# 		scope:protected_holy_site_story = {
+# 			var:protected_holy_site_var = {
+# 				save_scope_as = chosen_demo_site
+# 			}
+# 			var:protected_holy_site_var = {
+# 				save_scope_as = protected_holy_site
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				has_character_flag = won_holy_site_war
+# 			}
+# 			set_variable = {
+# 				name = defeated_ruler
+# 				value = scope:defender
+# 				days = 30
+# 			}
+# 			var:defeated_ruler = {
+# 				save_scope_as = defeated_ruler
+# 			}
+# 			set_variable = {
+# 				name = protected_holy_site_var
+# 				value = scope:protected_holy_site
+# 				days = 30
+# 			}
+# 			trigger_event = { id = holy_site.55 days = 3 }
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_character_flag = white_peace_holy_site_war
+# 			}
+# 			set_variable = {
+# 				name = protected_holy_site_var
+# 				value = scope:chosen_demo_site
+# 				days = 30
+# 			}
+# 			trigger_event = { id = holy_site.59 days = 3 }
+# 		}
+# 		# else_if = {
+# 		# 	limit = {
+# 		# 		has_character_flag = lost_holy_site_war
+# 		# 	}
+# 		# 	scope:defender = {
+# 		# 		set_variable = {
+# 		# 			name = defeated_ruler
+# 		# 			value = scope:attacker
+# 		# 			days = 30
+# 		# 		}
+# 		# 		var:defeated_ruler = {
+# 		# 			save_scope_as = defeated_ruler
+# 		# 		}
+# 		# 		set_variable = {
+# 		# 			name = defeated_holy_site_var
+# 		# 			value = scope:chosen_demo_site
+# 		# 			days = 30
+# 		# 		}
+# 		# 		trigger_event = { id = holy_site.57 days = 3 }
+# 		# 	}
+# 		# }
+# 	}
+# }
+
+# holy_site.55 = { #The war has ended - vassal is now independent
+# 	type = character_event
+# 	title = holy_site.55.t
+# 	desc = holy_site.55.desc
+# 	theme = faith
+# 	override_background = { reference = holy_site_generic }
+
+# 	left_portrait = {
+# 		character = root
+# 		animation = idle
+# 	}
+
+# 	immediate = {
+# 		play_music_cue = "mx_cue_epic_sacral_moment"
+# 		save_scope_as = holy_site_protector
+# 		#scope:protected_holy_site_story = {
+# 		#	var:protected_holy_site_var = {
+# 		#		save_scope_as = protected_holy_site
+# 		#	}
+# 		#}
+# 		scope:holy_site_protector = {
+# 			set_variable = {
+# 				name = nick_holy_site_guardian_var
+# 				value = var:protected_holy_site_var
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				scope:defeated_ruler = {
+# 					any_owned_story = {
+# 						story_type = story_holy_site_builder
+# 						OR = {
+# 							has_variable = converting_holy_site
+# 							has_variable = special_holy_site
+# 						}
+# 					}
+# 				}
+# 			}
+# 			add_character_flag = holy_site_protector_convert
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				scope:defeated_ruler = {
+# 					any_owned_story = {
+# 						story_type = story_holy_site_builder
+# 						has_variable = demolishing_holy_site
+# 					}
+# 				}
+# 			}
+# 			add_character_flag = holy_site_protector_demolish
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.55.a
+# 		# set_nickname_effect = {
+# 		# 	NICKNAME = nick_holy_site_guardian
+# 		# }
+# 		add_piety_level = 1
+# 		every_player = {
+# 			if = {
+# 				limit = {
+# 					NOT = { 
+# 						this = root 
+# 					}
+# 					is_within_diplo_range = { CHARACTER = root }
+# 					OR = {
+# 						faith = root.faith
+# 						this = scope:defeated_ruler
+# 					}
+# 				}
+# 				trigger_event = holy_site.56
+# 			}
+# 		}
+# 	}
+
+# 	after = {
+# 		random_owned_story = {
+# 			limit = {
+# 				story_type = story_holy_site_protector
+# 				has_variable = protected_holy_site_var
+# 				var:protected_holy_site_var = scope:protected_holy_site
+# 			}
+# 			end_story = yes
+# 		}
+# 	}
+
+# }
+
+# holy_site.56 = { #Inform the world
+# 	type = character_event
+# 	title = holy_site.56.t
+# 	desc = holy_site.56.desc
+# 	theme = faith
+# 	override_background = { reference = holy_site_generic }
+
+# 	left_portrait = {
+# 		character = scope:holy_site_protector
+# 		animation = marshal
+# 	}
+
+# 	right_portrait = {
+# 		character = scope:defeated_ruler
+# 		animation = war_over_loss
+# 	}
+
+# 	option = { #Same faith as protector/considers the holy building there to be correct
+# 		name = holy_site.56.a
+# 		trigger = {
+# 			OR = {
+# 				faith = scope:holy_site_protector.faith
+# 				scope:holy_site_protector.var:protected_holy_site_var.barony = {
+# 					is_holy_site_of = root.faith
+# 					has_correct_standard_holy_building = yes
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Considers the holy site important, not correct building
+# 		name = holy_site.56.b
+# 		trigger = {
+# 			NOT = {
+# 				faith = scope:holy_site_protector.faith
+# 			}
+# 			scope:holy_site_protector.var:protected_holy_site_var = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_standard_holy_building = no
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Former ruler of the site
+# 		name = holy_site.56.c
+# 		trigger = {
+# 			scope:holy_site_protector.var:defeated_ruler = root
+# 		}
+# 	}
+
+# 	option = { #Local ruler, uninvolved
+# 		name = holy_site.56.d
+# 		trigger = {
+# 			NOR = {
+# 				faith = scope:holy_site_protector.faith
+# 				scope:holy_site_protector.var:protected_holy_site_var = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 				scope:holy_site_protector.var:defeated_ruler = root
+# 			}
+# 		}
+# 	}
+# }
+
+# holy_site.57 = { #The war has ended - the temple is destroyed
+# 	type = character_event
+# 	title = holy_site.57.t
+# 	theme = faith
+# 	override_background = { reference = battlefield }
+
+# 	left_portrait = {
+# 		character = root
+# 		animation = marshal
+# 	}
+
+# 	right_portrait = {
+# 		character = scope:defeated_ruler
+# 		animation = war_over_loss
+# 	}
+
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					any_owned_story = {
+# 						story_type = story_holy_site_builder
+# 						OR = {
+# 							has_variable = converting_holy_site
+# 							has_variable = special_holy_site
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.57.desc_convert
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					any_owned_story = {
+# 						story_type = story_holy_site_builder
+# 						has_variable = demolishing_holy_site
+# 					}
+# 				}
+# 				desc = holy_site.57.desc_demolish
+# 			}
+# 			desc = holy_site.57.desc_backup
+# 		}
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					has_variable = holy_building_demolishing_quarry
+# 				}
+# 				trigger = {
+# 					has_variable = holy_building_demolishing_scrap
+# 				}
+# 			}
+# 			desc = holy_site.57.desc_backup
+# 		}
+# 	}
+
+# 	immediate = {
+# 		play_music_cue = "mx_cue_epic_sacral_moment"
+# 		save_scope_as = holy_site_destroyer
+# 		#scope:holy_site_destroyer = {
+# 		#	set_variable = {
+# 		#		name = nick_holy_site_guardian_var
+# 		#		value = var:protected_holy_site_var
+# 		#	}
+# 		#}
+# 		if = {
+# 			limit = {
+# 				has_variable = defeated_ruler
+# 			}
+# 			var:defeated_ruler = {
+# 				save_scope_as = defeated_ruler
+# 			}
+# 		}
+# 		# if = {
+# 		# 	limit = {
+# 		# 		has_variable = defeated_holy_site_var
+# 		# 	}
+# 		# 	var:defeated_holy_site_var = {
+# 		# 		save_scope_as = defeated_holy_site
+# 		# 	}
+# 		# }
+# 		# if = {
+# 		# 	limit = {
+# 		# 		any_owned_story = {
+# 		# 			story_type = story_holy_site_builder
+# 		# 			OR = {
+# 		# 				has_variable = converting_holy_site
+# 		# 				has_variable = special_holy_site
+# 		# 			}
+# 		# 		}
+# 		# 	}
+# 		# 	add_character_flag = holy_site_destroyer_convert
+# 		# 	var:defeated_holy_site_var = {
+# 		# 		save_scope_as = chosen_demo_site
+# 		# 	}
+# 		# 	scope:chosen_demo_site = {
+# 		# 		holy_site_convert_correct_building_effect = yes
+# 		# 	}
+# 		# }
+# 		# else_if = {
+# 		# 	limit = {
+# 		# 		any_owned_story = {
+# 		# 			story_type = story_holy_site_builder
+# 		# 			has_variable = demolishing_holy_site
+# 		# 		}
+# 		# 	}
+# 		# 	add_character_flag = holy_site_destroyer_demolish
+# 		# 	var:defeated_holy_site_var = {
+# 		# 		save_scope_as = chosen_demo_site
+# 		# 	}
+# 		# 	scope:chosen_demo_site = {
+# 		# 		holy_site_demolish_correct_building_effect = yes
+# 		# 	}
+# 		# }
+# 	}
+
+# 	option = {
+# 		name = holy_site.57.a
+# 		#set_nickname todo
+# 		add_piety_level = 1
+# 		# if = {
+# 		# 	limit = {
+# 		# 		has_variable = holy_building_demolishing_quarry
+# 		# 	}
+# 		# 	var:defeated_holy_site_var = {
+# 		# 		add_county_modifier = {
+# 		# 			modifier = holy_site_demolished_quarry_complete
+# 		# 			years = 10
+# 		# 		}
+# 		# 	}
+# 		# }
+# 		if = {
+# 			limit = {
+# 				scope:story = {
+# 					has_variable = holy_building_demolishing_scrap
+# 				}
+# 			}
+# 			add_gold = 500
+# 		}
+# 		every_player = {
+# 			if = {
+# 				limit = {
+# 					NOR = { 
+# 						this = root 
+# 						this = scope:defeated_ruler
+# 					}
+# 					is_within_diplo_range = { CHARACTER = root }
+# 					OR = {
+# 						faith = root.faith
+# 					}
+# 				}
+# 				trigger_event = holy_site.58
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					this = scope:defeated_ruler
+# 				}
+# 				trigger_event = holy_site.58
+# 			}
+			
+# 		}
+# 	}
+
+# 	after = {
+# 		if = {
+# 			limit = {
+# 				any_owned_story = {
+# 					story_type = story_holy_site_builder
+# 					has_variable_list = story_holy_site_list
+# 					is_target_in_variable_list = {
+# 						name = story_holy_site_list
+# 						target = var:chosen_demo_site_var
+# 					}
+# 				}
+# 			}
+# 			random_owned_story = {
+# 				limit = {
+# 					story_type = story_holy_site_builder
+# 					has_variable_list = story_holy_site_list
+# 					is_target_in_variable_list = {
+# 						name = story_holy_site_list
+# 						target = var:chosen_demo_site_var
+# 					}
+# 				}
+# 				end_story = yes
+# 			}
+# 		}
+# 	}
+# }
+
+# holy_site.58 = { #Inform the world
+# 	type = character_event
+# 	title = holy_site.58.t
+# 	theme = faith
+# 	override_background = { reference = battlefield }
+
+# 	left_portrait = {
+# 		character = scope:holy_site_destroyer
+# 		animation = marshal
+# 	}
+
+# 	right_portrait = {
+# 		character = scope:defeated_ruler
+# 		animation = war_over_loss
+# 	}
+
+# 	desc = {
+# 		first_valid = {
+# 			# triggered_desc = {
+# 			# 	trigger = {
+# 			# 		scope:holy_site_destroyer = {
+# 			# 			has_character_flag = holy_site_destroyer_convert
+# 			# 		}
+# 			# 	}
+# 			# 	desc = holy_site.58.desc_convert
+# 			# }
+# 			# triggered_desc = {
+# 			# 	trigger = {
+# 			# 		scope:holy_site_destroyer = {
+# 			# 			has_character_flag = holy_site_destroyer_demolish
+# 			# 		}
+# 			# 	}
+# 			# 	desc = holy_site.58.desc_demolish
+# 			# }
+# 			desc = holy_site.58.desc_backup
+# 		}
+# 	}
+
+# 	# option = { #Same faith as destroyer/considers the holy building there to be correct
+# 	# 	name = holy_site.58.a
+# 	# 	trigger = {
+# 	# 		OR = {
+# 	# 			faith = scope:holy_site_destroyer.faith
+# 	# 			scope:holy_site_destroyer.var:defeated_holy_site_var.barony = {
+# 	# 				is_holy_site_of = root.faith
+# 	# 				has_correct_standard_holy_building = yes
+# 	# 			}
+# 	# 		}
+# 	# 	}
+# 	# }
+
+# 	# option = { #Considers the holy site important, not correct building
+# 	# 	name = holy_site.58.b
+# 	# 	trigger = {
+# 	# 		NOT = {
+# 	# 			faith = scope:holy_site_destroyer.faith
+# 	# 		}
+# 	# 		scope:holy_site_destroyer.var:defeated_holy_site_var = {
+# 	# 			is_holy_site_of = root.faith
+# 	# 			has_correct_standard_holy_building = no
+# 	# 		}
+# 	# 	}
+# 	# }
+
+# 	option = { #Former ruler of the site
+# 		name = holy_site.58.c
+# 		trigger = {
+# 			scope:holy_site_destroyer.var:defeated_ruler = root
+# 		}
+# 	}
+
+# 	# option = { #Local ruler, uninvolved
+# 	# 	name = holy_site.58.d
+# 	# 	trigger = {
+# 	# 		NOR = {
+# 	# 			faith = scope:holy_site_destroyer.faith
+# 	# 			scope:holy_site_destroyer.var:defeated_holy_site_var = {
+# 	# 				is_holy_site_of = root.faith
+# 	# 			}
+# 	# 			scope:holy_site_destroyer.var:defeated_ruler = root
+# 	# 		}
+# 	# 	}
+# 	# }
+# }
+
+# holy_site.59 = { #The war has ended with a truce - inform owner of the holy building
+# 	type = character_event
+# 	title = holy_site.59.t
+# 	desc = holy_site.59.desc
+# 	theme = faith
+# 	override_background = { reference = holy_site_generic }
+
+# 	left_portrait = {
+# 		character = root
+# 		animation = idle
+# 	}
+
+# 	option = {
+# 		name = holy_site.59.a
+# 		save_scope_as = holy_site_protector
+# 		scope:protected_holy_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_protected
+# 				years = 10
+# 			}
+# 		}
+# 		top_liege = {
+# 			trigger_event = {
+# 				id = holy_site.60
+# 			}
+# 		}
+# 	}
+
+# 	after = {
+# 		if = {
+# 			limit = {
+# 				any_owned_story = {
+# 					story_type = story_holy_site_protector
+# 				}
+# 			}
+# 			random_owned_story = {
+# 				limit = {
+# 					story_type = story_holy_site_protector
+# 				}
+# 				end_story = yes
+# 			}
+# 		}
+# 	}
+
+# }
+
+# holy_site.60 = { #The war has ended with a truce - inform liege
+# 	type = character_event
+# 	title = holy_site.60.t
+# 	desc = holy_site.60.desc
+# 	theme = faith
+# 	override_background = { reference = holy_site_generic }
+
+# 	left_portrait = {
+# 		character = prev
+# 		animation = idle
+# 	}
+
+# 	right_portrait = {
+# 		character = root
+# 		animation = idle
+# 	}
+
+# 	option = {
+# 		name = holy_site.60.a
+# 	}
+
+# 	after = {
+# 		if = {
+# 			limit = {
+# 				any_owned_story = {
+# 					story_type = story_holy_site_builder
+# 					has_variable = chosen_demo_site_var
+# 					var:chosen_demo_site_var = scope:chosen_demo_site
+# 				}
+# 			}
+# 			random_owned_story = {
+# 				limit = {
+# 					story_type = story_holy_site_builder
+# 					has_variable = chosen_demo_site_var
+# 					var:chosen_demo_site_var = scope:chosen_demo_site
+# 				}
+# 				end_story = yes
+# 			}
+# 		}
+		
+# 	}
+
+# }
+
+#holy_site.60 = { #The war has ended with a truce - inform the world #todo
+#	type = character_event
+#	title = holy_site.60.t
+#	theme = faith
+#	#todo I need to get this merged and tested or I am going to go mad
+#
+#}
+
+
+
+# #Elevate a Holy Site
+# holy_site.71 = {
+# 	type = character_event
+# 	title = holy_site.71.t
+# 	desc = {
+# 		desc = holy_site.71.desc_intro
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					faith = {
+# 						has_doctrine = doctrine_temporal_head 
+# 					}
+# 				}
+# 				desc = holy_site.71.desc_temporal
+# 			}
+# 			desc = holy_site.71.desc_spiritual
+# 		}
+# 	}
+# 	left_portrait = {
+# 		character = scope:pilgrimage_reformer
+# 		animation = personality_rational
+# 	}
+# 	theme = faith
+
+# 	immediate = {
+# 		set_up_holy_sites_for_selection_effect = yes
+# 	}
+
+# 	option = {
+# 		name = holy_site.71.a
+# 		trigger = {
+# 			exists = scope:holy_site_1
+# 			scope:holy_site_1 = {
+# 				OR = {
+# 					county.holder = scope:pilgrimage_reformer
+# 					county.holder.top_liege = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 		}
+# 		custom_tooltip = holy_site.71.a.tooltip
+# 		custom_tooltip = holy_site.71.explanation_tooltip
+# 		if = {
+# 			limit = {
+# 				scope:holy_site_1 = {
+# 					county.holder = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 			add_trait = holy_place_custodian
+# 		} 
+# 		holy_site_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_1
+# 		}
+# 		every_player = { #Ideally only for ruler's in adjacent regions
+# 			limit = {
+# 				in_diplomatic_range = scope:pilgrimage_reformer
+# 				NOT = { this = scope:pilgrimage_reformer }
+# 			}
+# 			trigger_event = holy_site.72
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.71.b
+# 		trigger = {
+# 			exists = scope:holy_site_2
+# 			scope:holy_site_2 = {
+# 				OR = {
+# 					county.holder = scope:pilgrimage_reformer
+# 					county.holder.top_liege = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 		}
+# 		custom_tooltip = holy_site.71.b.tooltip
+# 		custom_tooltip = holy_site.71.explanation_tooltip
+# 		if = {
+# 			limit = {
+# 				scope:holy_site_2 = {
+# 					county.holder = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 			add_trait = holy_place_custodian
+# 		} 
+# 		holy_site_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_2
+# 		}
+# 		every_player = { #Ideally only for ruler's in adjacent regions
+# 			limit = {
+# 				in_diplomatic_range = scope:pilgrimage_reformer
+# 				NOT = { this = scope:pilgrimage_reformer }
+# 			}
+# 			trigger_event = holy_site.72
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.71.c
+# 		trigger = {
+# 			exists = scope:holy_site_3
+# 			scope:holy_site_3 = {
+# 				OR = {
+# 					county.holder = scope:pilgrimage_reformer
+# 					county.holder.top_liege = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 		}
+# 		custom_tooltip = holy_site.71.c.tooltip
+# 		custom_tooltip = holy_site.71.explanation_tooltip
+# 		if = {
+# 			limit = {
+# 				scope:holy_site_3 = {
+# 					county.holder = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 			add_trait = holy_place_custodian
+# 		} 
+# 		holy_site_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_3
+# 		}
+# 		every_player = { #Ideally only for ruler's in adjacent regions
+# 			limit = {
+# 				in_diplomatic_range = scope:pilgrimage_reformer
+# 				NOT = { this = scope:pilgrimage_reformer }
+# 			}
+# 			trigger_event = holy_site.72
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.71.d
+# 		trigger = {
+# 			exists = scope:holy_site_4
+# 			scope:holy_site_4 = {
+# 				OR = {
+# 					county.holder = scope:pilgrimage_reformer
+# 					county.holder.top_liege = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 		}
+# 		custom_tooltip = holy_site.71.d.tooltip
+# 		custom_tooltip = holy_site.71.explanation_tooltip
+# 		if = {
+# 			limit = {
+# 				scope:holy_site_4 = {
+# 					county.holder = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 			add_trait = holy_place_custodian
+# 		} 
+# 		holy_site_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_4
+# 		}
+# 		every_player = { #Ideally only for ruler's in adjacent regions
+# 			limit = {
+# 				in_diplomatic_range = scope:pilgrimage_reformer
+# 				NOT = { this = scope:pilgrimage_reformer }
+# 			}
+# 			trigger_event = holy_site.72
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.71.e
+# 		trigger = {
+# 			exists = scope:holy_site_5
+# 			scope:holy_site_5 = {
+# 				OR = {
+# 					county.holder = scope:pilgrimage_reformer
+# 					county.holder.top_liege = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 		}
+# 		custom_tooltip = holy_site.71.e.tooltip
+# 		custom_tooltip = holy_site.71.explanation_tooltip
+# 		if = {
+# 			limit = {
+# 				scope:holy_site_5 = {
+# 					county.holder = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 			add_trait = holy_place_custodian
+# 		} 
+# 		holy_site_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_5
+# 		}
+# 		every_player = { #Ideally only for ruler's in adjacent regions
+# 			limit = {
+# 				in_diplomatic_range = scope:pilgrimage_reformer
+# 				NOT = { this = scope:pilgrimage_reformer }
+# 			}
+# 			trigger_event = holy_site.72
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.71.f
+# 		trigger = {
+# 			exists = scope:holy_site_6
+# 			scope:holy_site_6 = {
+# 				OR = {
+# 					county.holder = scope:pilgrimage_reformer
+# 					county.holder.top_liege = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 		}
+# 		custom_tooltip = holy_site.71.f.tooltip
+# 		custom_tooltip = holy_site.71.explanation_tooltip
+# 		if = {
+# 			limit = {
+# 				scope:holy_site_6 = {
+# 					county.holder = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 			add_trait = holy_place_custodian
+# 		} 
+# 		holy_site_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_6
+# 		}
+# 		every_player = { #Ideally only for ruler's in adjacent regions
+# 			limit = {
+# 				in_diplomatic_range = scope:pilgrimage_reformer
+# 				NOT = { this = scope:pilgrimage_reformer }
+# 			}
+# 			trigger_event = holy_site.72
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.71.g
+# 		trigger = {
+# 			exists = scope:holy_site_7
+# 			scope:holy_site_7 = {
+# 				OR = {
+# 					county.holder = scope:pilgrimage_reformer
+# 					county.holder.top_liege = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 		}
+# 		custom_tooltip = holy_site.71.g.tooltip
+# 		custom_tooltip = holy_site.71.explanation_tooltip
+# 		if = {
+# 			limit = {
+# 				scope:holy_site_7 = {
+# 					county.holder = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 			add_trait = holy_place_custodian
+# 		} 
+# 		holy_site_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_7
+# 		}
+# 		every_player = { #Ideally only for ruler's in adjacent regions
+# 			limit = {
+# 				in_diplomatic_range = scope:pilgrimage_reformer
+# 				NOT = { this = scope:pilgrimage_reformer }
+# 			}
+# 			trigger_event = holy_site.72
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.71.h
+# 		trigger = {
+# 			exists = scope:holy_site_8
+# 			scope:holy_site_8 = {
+# 				OR = {
+# 					county.holder = scope:pilgrimage_reformer
+# 					county.holder.top_liege = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 		}
+# 		custom_tooltip = holy_site.71.h.tooltip
+# 		custom_tooltip = holy_site.71.explanation_tooltip
+# 		if = {
+# 			limit = {
+# 				scope:holy_site_8 = {
+# 					county.holder = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 			add_trait = holy_place_custodian
+# 		} 
+# 		holy_site_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_8
+# 		}
+# 		every_player = { #Ideally only for ruler's in adjacent regions
+# 			limit = {
+# 				in_diplomatic_range = scope:pilgrimage_reformer
+# 				NOT = { this = scope:pilgrimage_reformer }
+# 			}
+# 			trigger_event = holy_site.72
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.71.i
+# 		trigger = {
+# 			exists = scope:holy_site_9
+# 			scope:holy_site_9 = {
+# 				OR = {
+# 					county.holder = scope:pilgrimage_reformer
+# 					county.holder.top_liege = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 		}
+# 		custom_tooltip = holy_site.71.i.tooltip
+# 		custom_tooltip = holy_site.71.explanation_tooltip
+# 		if = {
+# 			limit = {
+# 				scope:holy_site_9 = {
+# 					county.holder = scope:pilgrimage_reformer
+# 				}
+# 			}
+# 			add_trait = holy_place_custodian
+# 		} 
+# 		holy_site_selection_event_option_effect = {
+# 			HOLY_SITE = scope:holy_site_9
+# 		}
+# 		every_player = { #Ideally only for ruler's in adjacent regions
+# 			limit = {
+# 				in_diplomatic_range = scope:pilgrimage_reformer
+# 				NOT = { this = scope:pilgrimage_reformer }
+# 			}
+# 			trigger_event = holy_site.72
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.71.j
+# 	}
+# }
+
+# holy_site.72 = {
+# 	type = character_event
+# 	title = holy_site.72.t
+# 	desc = holy_site.72.desc
+# 	left_portrait = {
+# 		character = scope:pilgrimage_reformer
+# 		animation = personality_rational
+# 	}
+# 	theme = faith
+
+# 	option = {
+# 		name = holy_site.72.a
+# 		trigger = {
+# 			NOT = { faith = scope:pilgrimage_reformer.faith }
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.72.b
+# 		trigger = {
+# 			faith = scope:pilgrimage_reformer.faith
+# 		}
+# 	}
+	
+# }
+
+#Check to see if any rulers need the Holy City Keeper trait
+holy_site.81 = {
+	hidden = yes 
+	scope = character
+	# trigger = {
+	# 	faith = {
+	# 		has_variable = mandatory_pilgrimage_site
+	# 	}
+	# 	faith.var:mandatory_pilgrimage_site.county.holder = this
+	# 	NOT = { has_trait = holy_place_custodian }
+	# 	NOT = {
+	# 		has_character_flag = holy_site_custodian_event
+	# 	}
+	# }
+	# immediate = {
+	# 	trigger_event = holy_site.82
+	# 	add_character_flag = {
+	# 		flag = holy_site_custodian_event
+	# 		days = 7
+	# 	}
+	# }
+}
+
+#Add the Holy City Keeper Trait when someone takes a holy city as their capital
+# holy_site.82 = {
+# 	type = character_event
+# 	title = holy_site.82.t
+# 	desc = holy_site.82.desc
+# 	theme = faith
+# 	left_portrait = {
+# 		character = root
+# 		triggered_animation = {
+# 			trigger = {
+# 				OR = {
+# 					has_trait = cynical
+# 					any_secret = { type = secret_non_believer }
+# 				}
+# 			}
+# 			animation = boredom
+# 		}
+# 		animation = personality_content
+# 	}
+# 	immediate = {
+# 		add_trait = holy_place_custodian
+# 		#Set up the memory in case we change capital and want to go on a second Hajj
+# 		create_character_memory = { type = ate_became_custodian }
+# 		scope:new_memory = {
+# 			set_variable = {
+# 				name = custodian_faith
+# 				value = root.faith
+# 			}
+# 			set_variable = {
+# 				name = custodian_place
+# 				value = root.faith.var:mandatory_pilgrimage_site
+# 			}
+# 		}
+# 	}
+# 	#Guess that's done
+# 	option = {
+# 		name = {
+# 			trigger = {
+# 				OR = {
+# 					has_trait = cynical
+# 					any_secret = { type = secret_non_believer }
+# 				}
+# 			}
+# 			text = holy_site.82.a_cynical
+# 		}
+# 		name = holy_site.82.a
+# 		ai_chance = {
+# 			base = 100
+# 		}
+# 	}
+# }
+
+
+#Check to see if any rulers need the Holy Place Custodian trait to be removed
+# holy_site.83 = {
+# 	hidden = yes 
+# 	scope = character
+# 	# trigger = {
+# 	# 	faith = {
+# 	# 		has_variable = mandatory_pilgrimage_site
+# 	# 	}
+# 	# 	NOT = {
+# 	# 		faith.var:mandatory_pilgrimage_site.county.holder = this
+# 	# 	}
+# 	# 	has_trait = holy_place_custodian
+# 	# 	NOT = {
+# 	# 		has_character_flag = holy_site_custodian_removal_event
+# 	# 	}
+# 	# }
+# 	# immediate = {
+# 	# 	send_interface_toast = {
+# 	# 		title = holy_site.83.tt.no_longer_custodian
+# 	# 		left_icon = root
+# 	# 		remove_trait = holy_place_custodian
+# 	# 	}
+# 	# 	create_character_memory = { type = ate_lost_custodianship }
+# 	# 	scope:new_memory = {
+# 	# 		set_variable = {
+# 	# 			name = custodian_faith
+# 	# 			value = root.faith
+# 	# 		}
+# 	# 		set_variable = {
+# 	# 			name = custodian_place
+# 	# 			value = root.faith.var:mandatory_pilgrimage_site
+# 	# 		}
+# 	# 	}
+# 	# 	add_character_flag = {
+# 	# 		flag = holy_site_custodian_removal_event
+# 	# 		days = 7
+# 	# 	}
+# 	# }
+# }
+
+# #Holy Site Building Conversion - Washington DC
+# #Use this event as a model for how to approach this
+# holy_site.101 = {
+# 	type = character_event
+# 	title = holy_site.101.t
+# 	desc = {
+# 		desc = holy_site.101.start
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = doctrine_building_cathedral
+# 					}
+# 				}
+# 				desc = holy_site.101.cathedral
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = doctrine_building_mosque
+# 					}
+# 				}
+# 				desc = holy_site.101.mosque
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = doctrine_building_synagogue
+# 					}
+# 				}
+# 				desc = holy_site.101.synagogue
+# 			}
+# 				#triggered_desc = {
+# 				#	trigger = {
+# 				#		root.faith = {
+# 				#			has_doctrine = doctrine_building_temple_fire
+# 				#		}
+# 				#	}
+# 				#	desc = holy_site.101.fire
+# 				#}
+# 				#triggered_desc = {
+# 				#	trigger = {
+# 				#		root.faith = {
+# 				#			has_doctrine = doctrine_building_temple_harmonic
+# 				#		}
+# 				#	}
+# 				#	desc = holy_site.101.harmonic
+# 				#}
+# 				#triggered_desc = {
+# 				#	trigger = {
+# 				#		root.faith = {
+# 				#			has_doctrine = doctrine_building_temple_pagan
+# 				#		}
+# 				#	}
+# 				#	desc = holy_site.101.pagan
+# 				#}
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = doctrine_building_temple_civic
+# 					}
+# 				}
+# 				desc = holy_site.101.civic
+# 			}
+# 		}
+# 		desc = holy_site.101.end
+# 	}
+# 	theme = faith
+# 	left_portrait = {
+# 		character = root
+# 		animation = personality_rational
+# 	}
+	
+# 	immediate = {
+# 		scope:chosen_holy_site = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+# 		scope:holy_site_builder = {
+# 			create_story = {
+# 				type = story_holy_site_builder
+# 				save_scope_as = story
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.101.a
+# 		remove_short_term_gold = 1000
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.101.a.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = 4
+# 				ai_greed = -3
+# 				ai_rationality = -1
+# 			}
+# 			modifier = {
+# 				add = -50
+# 				short_term_gold <= 1000
+# 			}
+# 		}
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_special
+# 				years = 5
+# 			}
+# 		}
+	
+# 		every_player = {
+# 			limit = {
+# 				OR = {
+# 					in_diplomatic_range = scope:holy_site_builder
+# 					scope:chosen_demo_site = {
+# 						is_holy_site_of = prev.faith
+# 					}
+# 				}
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				trigger_event = { id = holy_site.102 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.101.b
+# 		remove_short_term_gold = 500
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.101.b.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = 1.5
+# 				ai_greed = -0.5
+# 				ai_rationality = 2
+# 			}
+# 			modifier = {
+# 				add = -50
+# 				short_term_gold <= 250
+# 			}
+# 		}
+
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_special
+# 				years = 10
+# 			}
+# 		}
+	
+# 		every_player = {
+# 			limit = {
+# 				OR = {
+# 					in_diplomatic_range = scope:holy_site_builder
+# 					scope:chosen_demo_site = {
+# 						is_holy_site_of = prev.faith
+# 					}
+# 				}
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				trigger_event = { id = holy_site.102 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.101.c
+# 		remove_short_term_gold = 250
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.101.c.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = -3
+# 				ai_greed = 5
+# 				ai_rationality = -1
+# 			}
+# 		}
+
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_special
+# 				years = 20
+# 			}
+# 		}
+	
+
+# 		every_player = {
+# 			limit = {
+# 				OR = {
+# 					in_diplomatic_range = scope:holy_site_builder
+# 					scope:chosen_demo_site = {
+# 						is_holy_site_of = prev.faith
+# 					}
+# 				}
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				trigger_event = { id = holy_site.102 }
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Reconsider
+# 		name = holy_site.101.d
+# 		custom_tooltip = holy_site.101.d.tt
+# 		custom_tooltip = holy_site.101.d.tt_flav
+# 		#remove_character_flag = choosing_holy_building_site
+# 		scope:story = {
+# 			end_story = yes
+# 		}
+# 		ai_chance = {
+# 			base = 0
+# 		}
+# 	}
+
+# 	after = {
+# 		scope:story = {
+# 			set_variable = {
+# 				name = holy_site_builder
+# 				value = scope:holy_site_builder
+# 			}
+# 			set_variable = {
+# 				name = chosen_demo_site_var
+# 				value = scope:chosen_demo_site
+# 			}
+# 			add_to_variable_list = {
+# 				name = story_holy_site_list
+# 				target = scope:chosen_demo_site
+# 			}
+# 			set_variable = {
+# 				name = special_holy_site
+# 				value = yes
+# 			}
+# 		}
+# 	}
+# }
+
+# #Inform other players about the building being converted
+# holy_site.102 = {
+# 	type = character_event
+# 	title = holy_site.102.t
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	override_background = { reference = holy_site_generic }
+# 	theme = faith
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_cathedral
+# 					}
+# 					any_liege_or_above = {
+# 						this = scope:holy_site_builder
+# 					}
+# 				}
+# 				desc = holy_site.102.desc.cathedral_vassal
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_mosque
+# 					}
+# 					any_liege_or_above = {
+# 						this = scope:holy_site_builder
+# 					}
+# 				}
+# 				desc = holy_site.102.desc.mosque_vassal
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_synagogue
+# 					}
+# 					any_liege_or_above = {
+# 						this = scope:holy_site_builder
+# 					}
+# 				}
+# 				desc = holy_site.102.desc.synagogue_vassal
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_civic
+# 					}
+# 					any_liege_or_above = {
+# 						this = scope:holy_site_builder
+# 					}
+# 				}
+# 				desc = holy_site.102.desc.civic_vassal
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_cathedral
+# 					}
+# 					NOT = {
+# 						any_liege_or_above = {
+# 							this = scope:holy_site_builder
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.102.desc.cathedral
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_mosque
+# 					}
+# 					NOT = {
+# 						any_liege_or_above = {
+# 							this = scope:holy_site_builder
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.102.desc.mosque
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_synagogue
+# 					}
+# 					NOT = {
+# 						any_liege_or_above = {
+# 							this = scope:holy_site_builder
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.102.desc.synagogue
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_civic
+# 					}
+# 					NOT = {
+# 						any_liege_or_above = {
+# 							this = scope:holy_site_builder
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.102.desc.civic
+# 			}
+# 			desc = holy_site.102.desc.debug
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.102.a
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			NOT = {
+# 				has_title = scope:chosen_demo_site.county
+# 				scope:chosen_demo_site = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.102.b
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			has_title = scope:chosen_demo_site.county
+# 			NOT = {
+# 				scope:chosen_demo_site = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.102.c
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = no
+# 			}
+# 			NOT = {
+# 				has_title = scope:chosen_demo_site.county
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.102.d
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			has_title = scope:chosen_demo_site.county
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = no
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.102.e
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = yes
+# 			}
+# 			NOT = {
+# 				has_title = scope:chosen_demo_site.county
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.102.f
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			has_title = scope:chosen_demo_site.county
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = yes
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.102.g
+# 		trigger = {
+# 			NOT = {
+# 				any_liege_or_above = {
+# 					this = scope:holy_site_builder
+# 				}
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = no
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.102.h
+# 		trigger = {
+# 			NOT = {
+# 				any_liege_or_above = {
+# 					this = scope:holy_site_builder
+# 				}
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = yes
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.102.i
+# 	}
+# }
+
+# #Apply the effects here if not otherwise interrupted
+# holy_site.103 = {
+# 	hidden = yes
+
+# 	immediate = {
+# 		debug_log = "Attempted holy_site.103 event"
+# 		debug_log_scopes = yes
+# 		if = {
+# 			limit = {
+# 				OR = {
+# 					scope:story = {
+# 						has_variable = holy_protection_war
+# 					}
+# 					# scope:chosen_demo_site = {
+# 					# 	has_variable = stopped_holy_site_change
+# 					# }
+# 				}
+# 			}
+# 			debug_log = "Holy_site.103 event - did not end story"
+# 		}
+# 		else = {
+# 			#holy_site_convert_special_building_effect = yes
+# 			scope:story = {
+# 				story_owner = {
+# 					trigger_event = {
+# 						id = holy_site.104
+# 					}
+# 				}
+# 			}
+# 		}
+# 	}
+
+# }
+
+# #Give player info about what has happened
+
+# holy_site.104 = {
+# 	type = character_event
+# 	title = holy_site.104.t
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	override_background = { reference = holy_site_generic }
+# 	theme = faith
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:chosen_demo_site = {
+# 						barony = {
+# 							NOT = {
+# 								is_holy_site_of = root.faith
+# 							}
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.104.neutral
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:chosen_demo_site = {
+# 						has_correct_special_holy_building = yes
+# 						barony = {
+# 							is_holy_site_of = root.faith
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.104.positive
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:chosen_demo_site = {
+# 						has_correct_special_holy_building = no
+# 						barony = {
+# 							is_holy_site_of = root.faith
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.104.negative
+# 			}
+# 		}
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					root = scope:holy_site_builder
+# 				}
+# 				desc = holy_site.104.desc_builder
+# 			}
+# 			desc = holy_site.104.desc_inheritor
+# 		}
+# 	}
+
+# 	option = { #Positive
+# 		name = holy_site.104.a
+# 		trigger = {
+# 			scope:chosen_demo_site = {
+# 				has_correct_special_holy_building = yes
+# 				barony = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 		add_prestige = 1000
+# 		add_piety = 1000
+# 		root.faith = {
+# 			change_fervor = {
+# 				value = 10
+# 				desc = fervor_holy_building_built
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Neutral
+# 		name = holy_site.104.b
+# 		trigger = {
+# 			scope:chosen_demo_site = {
+# 				barony = {
+# 					NOT = {
+# 						is_holy_site_of = root.faith
+# 					}
+# 				}
+# 			}
+# 		}
+# 		add_prestige = 250
+# 		scope:holy_site_builder.faith = {
+# 			change_fervor = {
+# 				value = 10
+# 				desc = fervor_holy_building_built
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Bad
+# 		name = holy_site.104.c
+# 		trigger = {
+# 			scope:chosen_demo_site = {
+# 				has_correct_special_holy_building = no
+# 				barony = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 		add_prestige = -250
+# 		scope:holy_site_builder.faith = {
+# 			change_fervor = {
+# 				value = 10
+# 				desc = fervor_holy_building_built
+# 			}
+# 		}
+# 	}
+
+# 	after = {
+# 		every_player = {
+# 			limit = {
+# 				OR = {
+# 					is_within_diplo_range = { CHARACTER = root }
+# 					scope:chosen_demo_site = {
+# 						is_holy_site_of = prev.faith
+# 					}
+# 				}
+# 				NOT = {
+# 					this = root
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				trigger_event = { id = holy_site.105 }
+# 			}
+# 		}
+# 		if = {
+# 			limit = {
+# 				any_owned_story = {
+# 					story_type = story_holy_site_builder
+# 					has_variable_list = story_holy_site_list
+# 					is_target_in_variable_list = {
+# 						name = story_holy_site_list
+# 						target = var:chosen_demo_site_var
+# 					}
+# 				}
+# 			}
+# 			random_owned_story = {
+# 				limit = {
+# 					story_type = story_holy_site_builder
+# 					has_variable_list = story_holy_site_list
+# 					is_target_in_variable_list = {
+# 						name = story_holy_site_list
+# 						target = var:chosen_demo_site_var
+# 					}
+# 				}
+# 				end_story = yes
+# 			}
+# 		}
+# 	}
+# }
+
+# #Inform other players about what has happened
+
+# holy_site.105 = {
+# 	type = character_event
+# 	title = holy_site.105.t
+# 	desc = holy_site.105.desc
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	override_background = { reference = holy_site_generic }
+# 	theme = faith
+
+# 	option = { #Positive
+# 		name = holy_site.105.a
+# 		trigger = {
+# 			scope:chosen_demo_site = {
+# 				has_correct_special_holy_building = yes
+# 				barony = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Negative
+# 		name = holy_site.105.b
+# 		trigger = {
+# 			scope:chosen_demo_site = {
+# 				has_correct_special_holy_building = no
+# 				barony = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Neutral
+# 		name = holy_site.105.c
+# 		trigger = {
+# 			scope:chosen_demo_site = {
+# 				NOT = {
+# 					barony = {
+# 						is_holy_site_of = root.faith
+# 					}
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.105.d
+# 	}
+
+# }
+
+# #Holy Site Building Swapping - Detroit
+# holy_site.111 = {
+# 	type = character_event
+# 	title = holy_site.111.t
+# 	desc = {
+# 		desc = holy_site.111.start
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = doctrine_building_cathedral
+# 					}
+# 				}
+# 				desc = holy_site.111.cathedral
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = doctrine_building_mosque
+# 					}
+# 				}
+# 				desc = holy_site.111.mosque
+# 			}
+# 			#	triggered_desc = {
+# 			#		trigger = {
+# 			#			root.faith = {
+# 			#				has_doctrine = doctrine_building_synagogue
+# 			#			}
+# 			#		}
+# 			#		desc = holy_site.111.synagogue
+# 			#	}
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = doctrine_building_temple_fire
+# 					}
+# 				}
+# 				desc = holy_site.111.fire
+# 			}
+# 			#	triggered_desc = {
+# 			#		trigger = {
+# 			#			root.faith = {
+# 			#				has_doctrine = doctrine_building_temple_harmonic
+# 			#			}
+# 			#		}
+# 			#		desc = holy_site.111.pagan
+# 			#	}
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = doctrine_building_temple_pagan
+# 					}
+# 				}
+# 				desc = holy_site.111.pagan
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = doctrine_building_temple_civic
+# 					}
+# 				}
+# 				desc = holy_site.111.civic
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = doctrine_building_temple_other
+# 					}
+# 				}
+# 				desc = holy_site.111.other
+# 			}
+# 		}
+# 		desc = holy_site.111.end
+# 	}
+# 	theme = faith
+# 	left_portrait = {
+# 		character = root
+# 		animation = personality_rational
+# 	}
+	
+# 	immediate = {
+# 		scope:chosen_holy_site = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+# 		scope:holy_site_builder = {
+# 			create_story = {
+# 				type = story_holy_site_builder
+# 				save_scope_as = story
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.111.a
+# 		remove_short_term_gold = 1000
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.111.a.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = 4
+# 				ai_greed = -3
+# 				ai_rationality = -1
+# 			}
+# 			modifier = {
+# 				add = -50
+# 				short_term_gold <= 1000
+# 			}
+# 		}
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_special
+# 				years = 5
+# 			}
+# 		}
+	
+# 		every_player = {
+# 			limit = {
+# 				OR = {
+# 					in_diplomatic_range = scope:holy_site_builder
+# 					scope:chosen_demo_site = {
+# 						is_holy_site_of = prev.faith
+# 					}
+# 				}
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				trigger_event = { id = holy_site.112 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.111.b
+# 		remove_short_term_gold = 500
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.111.b.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = 1.5
+# 				ai_greed = -0.5
+# 				ai_rationality = 2
+# 			}
+# 			modifier = {
+# 				add = -50
+# 				short_term_gold <= 250
+# 			}
+# 		}
+
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_special
+# 				years = 10
+# 			}
+# 		}
+	
+# 		every_player = {
+# 			limit = {
+# 				OR = {
+# 					in_diplomatic_range = scope:holy_site_builder
+# 					scope:chosen_demo_site = {
+# 						is_holy_site_of = prev.faith
+# 					}
+# 				}
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				trigger_event = { id = holy_site.112 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.111.c
+# 		remove_short_term_gold = 250
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.111.c.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = -3
+# 				ai_greed = 5
+# 				ai_rationality = -1
+# 			}
+# 		}
+
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_special
+# 				years = 20
+# 			}
+# 		}
+	
+# 		every_player = {
+# 			limit = {
+# 				OR = {
+# 					in_diplomatic_range = scope:holy_site_builder
+# 					scope:chosen_demo_site = {
+# 						is_holy_site_of = prev.faith
+# 					}
+# 				}
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				trigger_event = { id = holy_site.112 }
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Reconsider
+# 		name = holy_site.111.d
+# 		custom_tooltip = holy_site.111.d.tt
+# 		custom_tooltip = holy_site.111.d.tt_flav
+# 		#remove_character_flag = choosing_holy_building_site
+# 		scope:story = {
+# 			end_story = yes
+# 		}
+# 		ai_chance = {
+# 			base = 0
+# 		}
+# 	}
+
+# 	after = {
+# 		scope:story = {
+# 			set_variable = {
+# 				name = holy_site_builder
+# 				value = scope:holy_site_builder
+# 			}
+# 			set_variable = {
+# 				name = chosen_demo_site_var
+# 				value = scope:chosen_demo_site
+# 			}
+# 			add_to_variable_list = {
+# 				name = story_holy_site_list
+# 				target = scope:chosen_demo_site
+# 			}
+# 			set_variable = {
+# 				name = special_holy_site
+# 				value = yes
+# 			}
+# 		}
+# 	}
+# }
+
+# #Inform other players about the building being converted
+# holy_site.112 = {
+# 	type = character_event
+# 	title = holy_site.112.t
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	override_background = { reference = holy_site_generic }
+# 	theme = faith
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_cathedral
+# 					}
+# 					any_liege_or_above = {
+# 						this = scope:holy_site_builder
+# 					}
+# 				}
+# 				desc = holy_site.112.desc.cathedral_vassal
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_mosque
+# 					}
+# 					any_liege_or_above = {
+# 						this = scope:holy_site_builder
+# 					}
+# 				}
+# 				desc = holy_site.112.desc.mosque_vassal
+# 			}
+# 			#triggered_desc = {
+# 			#	trigger = {
+# 			#		scope:holy_site_builder.faith = {
+# 			#			has_doctrine = doctrine_building_synagogue
+# 			#		}
+# 			#		any_liege_or_above = {
+# 			#			this = scope:holy_site_builder
+# 			#		}
+# 			#	}
+# 			#	desc = holy_site.112.desc.synagogue_vassal
+# 			#}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_fire
+# 					}
+# 					any_liege_or_above = {
+# 						this = scope:holy_site_builder
+# 					}
+# 				}
+# 				desc = holy_site.112.desc.fire_vassal
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_civic
+# 					}
+# 					any_liege_or_above = {
+# 						this = scope:holy_site_builder
+# 					}
+# 				}
+# 				desc = holy_site.112.desc.civic_vassal
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_other
+# 					}
+# 					any_liege_or_above = {
+# 						this = scope:holy_site_builder
+# 					}
+# 				}
+# 				desc = holy_site.112.desc.other_vassal
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_cathedral
+# 					}
+# 					NOT = {
+# 						any_liege_or_above = {
+# 							this = scope:holy_site_builder
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.112.desc.cathedral
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_mosque
+# 					}
+# 					NOT = {
+# 						any_liege_or_above = {
+# 							this = scope:holy_site_builder
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.112.desc.mosque
+# 			}
+# 			#triggered_desc = {
+# 			#	trigger = {
+# 			#		scope:holy_site_builder.faith = {
+# 			#			has_doctrine = doctrine_building_synagogue
+# 			#		}
+# 			#		NOT = {
+# 			#			any_liege_or_above = {
+# 			#				this = scope:holy_site_builder
+# 			#			}
+# 			#		}
+# 			#	}
+# 			#	desc = holy_site.112.desc.synagogue
+# 			#}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_fire
+# 					}
+# 					NOT = {
+# 						any_liege_or_above = {
+# 							this = scope:holy_site_builder
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.112.desc.fire
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_civic
+# 					}
+# 					NOT = {
+# 						any_liege_or_above = {
+# 							this = scope:holy_site_builder
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.112.desc.civic
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_other
+# 					}
+# 					NOT = {
+# 						any_liege_or_above = {
+# 							this = scope:holy_site_builder
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.112.desc.other
+# 			}
+# 			desc = holy_site.112.desc.debug
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.112.a
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			NOT = {
+# 				has_title = scope:chosen_demo_site.county
+# 				scope:chosen_demo_site = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.112.b
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			has_title = scope:chosen_demo_site.county
+# 			NOT = {
+# 				scope:chosen_demo_site = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.112.c
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = no
+# 			}
+# 			NOT = {
+# 				has_title = scope:chosen_demo_site.county
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.112.d
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			has_title = scope:chosen_demo_site.county
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = no
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.112.e
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = yes
+# 			}
+# 			NOT = {
+# 				has_title = scope:chosen_demo_site.county
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.112.f
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			has_title = scope:chosen_demo_site.county
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = yes
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.112.g
+# 		trigger = {
+# 			NOT = {
+# 				any_liege_or_above = {
+# 					this = scope:holy_site_builder
+# 				}
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = no
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.112.h
+# 		trigger = {
+# 			NOT = {
+# 				any_liege_or_above = {
+# 					this = scope:holy_site_builder
+# 				}
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = yes
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.112.i
+# 	}
+# }
+
+# #Holy Site Building Swapping - S.Paulo
+# holy_site.113 = {
+# 	type = character_event
+# 	title = holy_site.113.t
+# 	desc = {
+# 		desc = holy_site.113.start
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = doctrine_building_cathedral
+# 					}
+# 				}
+# 				desc = holy_site.113.cathedral
+# 			}
+			
+# 			triggered_desc = {
+# 				trigger = {
+# 					root.faith = {
+# 						has_doctrine = doctrine_building_temple_civic
+# 					}
+# 				}
+# 				desc = holy_site.113.civic
+# 			}
+# 		}
+# 		desc = holy_site.113.end
+# 	}
+# 	theme = faith
+# 	left_portrait = {
+# 		character = root
+# 		animation = personality_rational
+# 	}
+	
+# 	immediate = {
+# 		scope:chosen_holy_site = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+# 		scope:holy_site_builder = {
+# 			create_story = {
+# 				type = story_holy_site_builder
+# 				save_scope_as = story
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.113.a
+# 		remove_short_term_gold = 1000
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.113.a.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = 4
+# 				ai_greed = -3
+# 				ai_rationality = -1
+# 			}
+# 			modifier = {
+# 				add = -50
+# 				short_term_gold <= 1000
+# 			}
+# 		}
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_special
+# 				years = 5
+# 			}
+# 		}
+	
+# 		every_player = {
+# 			limit = {
+# 				OR = {
+# 					in_diplomatic_range = scope:holy_site_builder
+# 					scope:chosen_demo_site = {
+# 						is_holy_site_of = prev.faith
+# 					}
+# 				}
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				trigger_event = { id = holy_site.114 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.113.b
+# 		remove_short_term_gold = 500
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.113.b.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = 1.5
+# 				ai_greed = -0.5
+# 				ai_rationality = 2
+# 			}
+# 			modifier = {
+# 				add = -50
+# 				short_term_gold <= 250
+# 			}
+# 		}
+
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_special
+# 				years = 10
+# 			}
+# 		}
+	
+# 		every_player = {
+# 			limit = {
+# 				OR = {
+# 					in_diplomatic_range = scope:holy_site_builder
+# 					scope:chosen_demo_site = {
+# 						is_holy_site_of = prev.faith
+# 					}
+# 				}
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				trigger_event = { id = holy_site.114 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.113.c
+# 		remove_short_term_gold = 250
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.113.c.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = -3
+# 				ai_greed = 5
+# 				ai_rationality = -1
+# 			}
+# 		}
+
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_special
+# 				years = 20
+# 			}
+# 		}
+	
+# 		every_player = {
+# 			limit = {
+# 				OR = {
+# 					in_diplomatic_range = scope:holy_site_builder
+# 					scope:chosen_demo_site = {
+# 						is_holy_site_of = prev.faith
+# 					}
+# 				}
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				trigger_event = { id = holy_site.114 }
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Reconsider
+# 		name = holy_site.113.d
+# 		custom_tooltip = holy_site.113.d.tt
+# 		custom_tooltip = holy_site.113.d.tt_flav
+# 		#remove_character_flag = choosing_holy_building_site
+# 		scope:story = {
+# 			end_story = yes
+# 		}
+# 		ai_chance = {
+# 			base = 0
+# 		}
+# 	}
+
+# 	after = {
+# 		scope:story = {
+# 			set_variable = {
+# 				name = holy_site_builder
+# 				value = scope:holy_site_builder
+# 			}
+# 			set_variable = {
+# 				name = chosen_demo_site_var
+# 				value = scope:chosen_demo_site
+# 			}
+# 			add_to_variable_list = {
+# 				name = story_holy_site_list
+# 				target = scope:chosen_demo_site
+# 			}
+# 			set_variable = {
+# 				name = special_holy_site
+# 				value = yes
+# 			}
+# 		}
+# 	}
+# }
+
+# #Inform other players about the building being converted
+# holy_site.114 = {
+# 	type = character_event
+# 	title = holy_site.114.t
+# 	left_portrait = {
+# 		character = scope:holy_site_builder
+# 		animation = personality_rational
+# 	}
+# 	override_background = { reference = holy_site_generic }
+# 	theme = faith
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_cathedral
+# 					}
+# 					any_liege_or_above = {
+# 						this = scope:holy_site_builder
+# 					}
+# 				}
+# 				desc = holy_site.114.desc.cathedral_vassal
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_civic
+# 					}
+# 					any_liege_or_above = {
+# 						this = scope:holy_site_builder
+# 					}
+# 				}
+# 				desc = holy_site.114.desc.civic_vassal
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_cathedral
+# 					}
+# 					NOT = {
+# 						any_liege_or_above = {
+# 							this = scope:holy_site_builder
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.114.desc.cathedral
+# 			}
+# 			triggered_desc = {
+# 				trigger = {
+# 					scope:holy_site_builder.faith = {
+# 						has_doctrine = doctrine_building_temple_civic
+# 					}
+# 					NOT = {
+# 						any_liege_or_above = {
+# 							this = scope:holy_site_builder
+# 						}
+# 					}
+# 				}
+# 				desc = holy_site.114.desc.civic
+# 			}
+# 			desc = holy_site.114.desc.debug
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.114.a
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			NOT = {
+# 				has_title = scope:chosen_demo_site.county
+# 				scope:chosen_demo_site = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.114.b
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			has_title = scope:chosen_demo_site.county
+# 			NOT = {
+# 				scope:chosen_demo_site = {
+# 					is_holy_site_of = root.faith
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.114.c
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = no
+# 			}
+# 			NOT = {
+# 				has_title = scope:chosen_demo_site.county
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.114.d
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			has_title = scope:chosen_demo_site.county
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = no
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.114.e
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = yes
+# 			}
+# 			NOT = {
+# 				has_title = scope:chosen_demo_site.county
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.114.f
+# 		trigger = {
+# 			any_liege_or_above = {
+# 				this = scope:holy_site_builder
+# 			}
+# 			has_title = scope:chosen_demo_site.county
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = yes
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.114.g
+# 		trigger = {
+# 			NOT = {
+# 				any_liege_or_above = {
+# 					this = scope:holy_site_builder
+# 				}
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = no
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.114.h
+# 		trigger = {
+# 			NOT = {
+# 				any_liege_or_above = {
+# 					this = scope:holy_site_builder
+# 				}
+# 			}
+# 			scope:chosen_demo_site = {
+# 				is_holy_site_of = root.faith
+# 				has_correct_special_holy_building = yes
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = holy_site.114.i
+# 	}
+# }
+
+# #Holy Site Building Swapping - Chicago
+# holy_site.115 = {
+# 	type = character_event
+# 	title = holy_site.115.t
+# 	desc = {
+# 		desc = holy_site.115.start
+# 		desc = holy_site.115.middle
+# 		desc = holy_site.115.end
+# 	}
+# 	theme = faith
+# 	left_portrait = {
+# 		character = root
+# 		animation = personality_rational
+# 	}
+	
+# 	immediate = {
+# 		scope:chosen_holy_site = {
+# 			save_scope_as = chosen_demo_site
+# 		}
+# 		scope:holy_site_builder = {
+# 			create_story = {
+# 				type = story_holy_site_builder
+# 				save_scope_as = story
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.115.a
+# 		remove_short_term_gold = 1000
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.115.a.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = 4
+# 				ai_greed = -3
+# 				ai_rationality = -1
+# 			}
+# 			modifier = {
+# 				add = -50
+# 				short_term_gold <= 1000
+# 			}
+# 		}
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_special
+# 				years = 5
+# 			}
+# 		}
+	
+# 		every_player = {
+# 			limit = {
+# 				OR = {
+# 					in_diplomatic_range = scope:holy_site_builder
+# 					scope:chosen_demo_site = {
+# 						is_holy_site_of = prev.faith
+# 					}
+# 				}
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				trigger_event = { id = holy_site.112 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.115.b
+# 		remove_short_term_gold = 500
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.115.b.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = 1.5
+# 				ai_greed = -0.5
+# 				ai_rationality = 2
+# 			}
+# 			modifier = {
+# 				add = -50
+# 				short_term_gold <= 250
+# 			}
+# 		}
+
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_special
+# 				years = 10
+# 			}
+# 		}
+	
+# 		every_player = {
+# 			limit = {
+# 				OR = {
+# 					in_diplomatic_range = scope:holy_site_builder
+# 					scope:chosen_demo_site = {
+# 						is_holy_site_of = prev.faith
+# 					}
+# 				}
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				trigger_event = { id = holy_site.112 }
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = holy_site.115.c
+# 		remove_short_term_gold = 250
+# 		#remove_character_flag = choosing_holy_building_site
+# 		custom_tooltip = holy_site.115.c.tt
+
+# 		ai_chance = {
+# 			base = 50
+# 			ai_value_modifier = {
+# 				ai_zeal = -3
+# 				ai_greed = 5
+# 				ai_rationality = -1
+# 			}
+# 		}
+
+# 		scope:chosen_demo_site.county = {
+# 			add_county_modifier = {
+# 				modifier = holy_building_construction_special
+# 				years = 20
+# 			}
+# 		}
+	
+# 		every_player = {
+# 			limit = {
+# 				OR = {
+# 					in_diplomatic_range = scope:holy_site_builder
+# 					scope:chosen_demo_site = {
+# 						is_holy_site_of = prev.faith
+# 					}
+# 				}
+# 				NOT = {
+# 					scope:holy_site_builder = this
+# 				}
+# 			}
+# 			save_scope_as = demo_site_notifiee
+# 			scope:demo_site_notifiee = {
+# 				trigger_event = { id = holy_site.112 }
+# 			}
+# 		}
+# 	}
+
+# 	option = { #Reconsider
+# 		name = holy_site.115.d
+# 		custom_tooltip = holy_site.115.d.tt
+# 		custom_tooltip = holy_site.115.d.tt_flav
+# 		#remove_character_flag = choosing_holy_building_site
+# 		scope:story = {
+# 			end_story = yes
+# 		}
+# 		ai_chance = {
+# 			base = 0
+# 		}
+# 	}
+
+# 	after = {
+# 		scope:story = {
+# 			set_variable = {
+# 				name = holy_site_builder
+# 				value = scope:holy_site_builder
+# 			}
+# 			set_variable = {
+# 				name = chosen_demo_site_var
+# 				value = scope:chosen_demo_site
+# 			}
+# 			add_to_variable_list = {
+# 				name = story_holy_site_list
+# 				target = scope:chosen_demo_site
+# 			}
+# 			set_variable = {
+# 				name = special_holy_site
+# 				value = yes
+# 			}
+# 		}
+# 	}
+# }

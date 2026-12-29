@@ -26,11 +26,34 @@
 # > world_australia_steppe
 # > world_australia_westernaus
 # > world_australia_metrowesternaus
+# > world_australia_mainland
 # world_zealandia
 # > world_zealandia_ni
 # > world_zealandia_si
 
 
+world_australia_mainland = {
+	empires = {
+		e_riverina
+		e_new_england
+		e_darling_downs
+		e_carpentaria
+		e_territoria
+		e_victoria
+		e_capricornia
+		e_orana
+		e_red_west
+		e_princeland
+		e_centralia
+		e_outback
+		e_wales
+		e_queensland
+		e_acterria
+		e_south_australia
+		e_bight
+		e_westralia
+	}
+}
 world_australia_tasmania_north = {
 	duchies = {
 		d_launceston
@@ -852,7 +875,6 @@ world_australia_metrowesternaus = {
 		world_australia_metrowesternaus_peelharvey
 	}
 }
-##
 
 world_zealandia_ni = {
 	kingdoms = {

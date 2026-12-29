@@ -60,46 +60,6 @@ building_requirement_herder_holding_in_county = {
 	}
 }
 
-holding_is_tribal = {
-	OR = {
-		has_holding_type = tribal_holding
-		has_holding_type = nomad_holding
-		has_holding_type = herder_holding
-	}
-}
-
-holding_is_nomad = {
-	OR = {
-		has_holding_type = nomad_holding
-		has_holding_type = herder_holding
-	}
-}
-
-holding_is_castle = {
-	OR = {
-		has_holding_type = castle_holding
-		has_holding_type = temple_citadel_holding
-	}
-}
-holding_is_church = {
-	OR = {
-		has_holding_type = church_holding
-		has_holding_type = temple_citadel_holding
-	}
-}
-holding_is_city = {
-	has_holding_type = city_holding
-}
-
-holding_is_feudalized = {
-	OR = {
-		has_holding_type = castle_holding
-		has_holding_type = city_holding
-		has_holding_type = church_holding
-		has_holding_type = temple_citadel_holding
-	}
-}
-
 ######################################################################
 # Holding Level
 ######################################################################
@@ -210,10 +170,10 @@ building_pastures_requirement_terrain = {
 		terrain = desert_mountains
 		terrain = hills
 		terrain = floodplains
-		terrain = jungle
-		# AND = {
-		# 	NOT = { geographical_region = world_innovation_elephants }
-		# }
+		AND = {
+			terrain = jungle
+			#NOT = { geographical_region = world_innovation_elephants }
+		}
 	}
 }
 
@@ -242,16 +202,7 @@ building_orchards_requirement_terrain = {
 }
 
 building_farm_estates_requirement_terrain = {
-OR = {
 	terrain = farmlands
-AND = {
-			OR = {
-				terrain = hills
-				terrain = jungle
-			}
-			county.culture = { has_cultural_parameter = rice_cultivators_can_construct_paddy_fields_in_hills_and_jungle }
-		}
-	}
 }
 
 building_military_camps_requirement_terrain = {
@@ -890,21 +841,6 @@ religious_special_building_exclusion_trigger = { # checks if any special buildin
 	}
 }
 
-building_monastic_schools_holding_level_requirement_trigger = {
-	trigger_if = {
-		limit = { scope:holder.rite = { rite_has_parameter = monastic_schools_allowed_in_every_holding_type } }
-		OR = {
-			has_building_or_higher = castle_$LEVEL$
-			has_building_or_higher = city_$LEVEL$
-			has_building_or_higher = temple_$LEVEL$
-			has_building_or_higher = temple_citadel_$LEVEL$
-		}
-	}
-	trigger_else = {
-		has_building_or_higher = temple_$LEVEL$
-	}
-}
-
 building_murex_farm_requirement_terrain = {
 	is_county_capital = yes
 	is_coastal = yes
@@ -954,19 +890,19 @@ building_examination_hall_requirement_terrain = {
 }
 
 building_breweries_requirement = {
-	trigger_if = {
-		limit = {
+	OR = {
+		AND = {
 			has_building_or_higher = temple_$NUMBER$
-}
 			OR = {
 				faith = faith:catholic
-				rite = { rite_has_parameter = allows_brewery }
+				faith = { has_doctrine_parameter = allows_brewery }
 			}
 		}
-		trigger_else = {
-			building_requirement_castle_city_church = { LEVEL = $NUMBER$ }
+		AND = {
+			has_building_or_higher = city_$NUMBER$
 			culture = { has_cultural_parameter = allows_brewery }
-			}
+		}
+	}
 }
 
 #building_powder_magazine_requirement = {

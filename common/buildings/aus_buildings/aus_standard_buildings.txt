@@ -1,0 +1,66 @@
+﻿# chinatown_01 = {
+# 	construction_time = slow_construction_time
+    
+#     levy = normal_building_levy_tier_3
+# 	max_garrison = good_building_max_garrison_tier_1
+# 	garrison_reinforcement_factor = building_garrison_reinforcement_factor_tier_1
+# 	province_modifier = {
+# 		monthly_income = poor_building_tax_tier_1
+# 		fort_level = 1
+# 		stationed_maa_damage_mult = normal_maa_damage_tier_2
+# 		stationed_maa_toughness_mult = normal_maa_toughness_tier_2
+# 	}
+# }
+
+##Pub line
+
+# pub_01 = {
+	# construction_time = quick_construction_time
+
+	# can_construct_potential = {
+		# building_pastures_requirement_terrain = yes
+		# building_requirement_castle_city_church = { LEVEL = 01 }
+	# }
+
+	# can_construct_showing_failures_only = {
+		# building_requirement_tribal = no
+	# }
+
+	# show_disabled = yes
+	
+	# cost_gold = normal_building_tier_1_cost
+	
+	# levy = small_building_levy_tier_1
+	# province_modifier = {
+		# monthly_income = normal_building_tax_tier_1
+		# supply_limit = normal_building_supply_limit_tier_1
+	# }
+	
+	# parameters = {
+		# pub_unlock_drinking_activity = yes
+	# }
+	
+	# character_culture_modifier = {
+		# parameter = pub_building_bonuses
+		# stress_loss_mult = 0.2
+	# }
+
+	# next_building = pub_02
+
+	# type_icon = "icon_building_pub.dds"
+	
+	# ai_value = {
+		# base = 10
+		# ai_tier_1_building_modifier = yes
+		# ai_tier_1_economical_building_preference_modifier = yes
+		# ai_pasture_improvement_from_culture_modifier = yes # Only on the level 1 to secure having pasture when the AI is from an appropriate culture
+		# ai_general_building_modifier = yes
+		# directive_to_build_economy_modifier = yes
+		# modifier = {
+			# factor = 4
+			# culture = {
+				# has_cultural_parameter = pub_building_bonuses
+			# }
+		# }
+	# }
+# }

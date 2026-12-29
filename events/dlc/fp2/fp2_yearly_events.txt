@@ -5,7 +5,7 @@
 ## 1001	- 1001	Chess Two by Daniel Moore
 ## 1002	- 1002	Compromising Position by Daniel Moore
 ## 1003	- 1003	Tilting at Giants by Daniel Moore
-## 1004	- 1004	The Hawk of Quraysh by Daniel Moore
+## 1004	- 1004	The Hawk of Quarysh by Daniel Moore
 ## 1005	- 1005	Lost Viking by Daniel Moore
 ## 1006	- 1007	Viking Cheese by Daniel Moore
 ## 1008	- 1008	Consuming the Cheese by Daniel Moore
@@ -223,7 +223,7 @@ fp2_yearly.1002 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			deviant = medium_stress_gain
 		}
 
@@ -231,7 +231,7 @@ fp2_yearly.1002 = {
 
 	option = {
 		name = fp2_yearly.1002.c
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			deviant = medium_stress_loss
 		}
 
@@ -265,7 +265,7 @@ fp2_yearly.1002 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			deviant = medium_stress_gain
 
 		}
@@ -629,7 +629,7 @@ fp2_yearly.1006 = {
 		name = fp2_yearly.1006.a
 		remove_short_term_gold = minor_gold_value
 		#Cheese based bonus
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = miniscule_stress_impact_loss
 			gluttonous = minor_stress_impact_loss
 			comfort_eater = minor_stress_impact_loss
@@ -668,7 +668,7 @@ fp2_yearly.1006 = {
 
 	option = { #Nothing happens you hate cheese and having fun
 		name = fp2_yearly.1006.c
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			gluttonous = miniscule_stress_impact_gain
 			comfort_eater = miniscule_stress_impact_gain
 			eccentric = miniscule_stress_impact_gain
@@ -741,7 +741,7 @@ fp2_yearly.1007 = {
 
 	option = {
 		name = fp2_yearly.1007.b
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			gluttonous = major_stress_loss
 		}
 
@@ -951,7 +951,7 @@ override_background = { reference = bp1_wine_cellar }
 # 		name = fp2_struggle.2020.c
 # 		flavor = fp2_struggle.2020.c.desc
 
-# 		stress_and_fulfillment_impact = { gluttonous = minor_stress_impact_gain } # As you need to be glut to trigger the event, the stress is reduced to compensate
+# 		stress_impact = { gluttonous = minor_stress_impact_gain } # As you need to be glut to trigger the event, the stress is reduced to compensate
 # 		if = {
 # 			limit = { has_trait = gluttonous }
 # 			add_prestige = medium_prestige_gain # Resisting is very difficult
@@ -1267,7 +1267,7 @@ fp2_yearly.3000 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = massive_stress_impact_gain
 			zealous = major_stress_impact_gain
 			deceitful = medium_stress_impact_gain
@@ -1350,7 +1350,7 @@ fp2_yearly.3000 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			paranoid = massive_stress_impact_gain
 			impatient = major_stress_impact_gain
 			shy = major_stress_impact_gain
@@ -1429,7 +1429,7 @@ fp2_yearly.3000 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			honest = massive_stress_impact_gain
 			generous = major_stress_impact_gain
 			craven = medium_stress_impact_gain
@@ -1455,7 +1455,7 @@ fp2_yearly.3000 = {
 	option = {
 		name = fp2_flavor.0001.d
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			diligent = major_stress_impact_gain
 			ambitious = major_stress_impact_gain
 			generous = medium_stress_impact_gain
@@ -1582,7 +1582,7 @@ fp2_yearly.3001 = {
 
 	option = { #your language + vulgar (Latin + Castillian / Hebrew + Sephardí / Arabic + Mozarabic )
 		name = fp2_flavor.3001.c
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_loss
 			zealous = medium_stress_gain
 		}
@@ -1606,7 +1606,7 @@ fp2_yearly.3001 = {
 			years = 5
 		}
 		add_piety = minor_piety_loss
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_gain
 			zealous = minor_stress_impact_gain
 		}
@@ -1739,7 +1739,7 @@ fp2_yearly.3002 = {
 					}
 				}
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = medium_stress_impact_gain
 				zealous = medium_stress_impact_gain #some extra stress
 			}
@@ -1779,7 +1779,7 @@ fp2_yearly.3002 = {
 
 	option = { #allowe them to move in but stay as friends
 		name = fp2_flavor.3011.b
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = medium_stress_loss
 			lustful = medium_stress_impact_gain
 		}
@@ -1833,7 +1833,7 @@ fp2_yearly.3002 = {
 			}
 			text = fp2_flavor.3011.c
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = medium_stress_impact_gain #you get stressed at losing your bff
 			lustful = minor_stress_impact_gain
 			callous = minor_stress_loss
@@ -1929,7 +1929,7 @@ fp2_yearly.3003 = {
 
 	option = { #pretend nothing's wrong
 		name = fp2_flavor.3021.a
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = medium_stress_impact_gain
 			compassionate = minor_stress_impact_gain
 			honest = minor_stress_impact_gain
@@ -1994,7 +1994,7 @@ fp2_yearly.3003 = {
 				send_interface_toast = {
 					title = fp2_flavor.3021.b.success
 					left_icon = ROOT
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = minor_stress_impact_gain
 						compassionate = minor_stress_impact_gain
 						honest = minor_stress_impact_gain
@@ -2013,7 +2013,7 @@ fp2_yearly.3003 = {
 							opinion = -20
 						}
 					}
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = medium_stress_impact_gain
 						compassionate = minor_stress_impact_gain
 						honest = minor_stress_impact_gain
@@ -2068,7 +2068,7 @@ fp2_yearly.3003 = {
 						opinion = -30
 					}
 				}
-				stress_and_fulfillment_impact = {
+				stress_impact = {
 					base = medium_stress_impact_gain
 				}
 			}
@@ -2101,7 +2101,7 @@ fp2_yearly.3003 = {
 				opinion = -50
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_loss
 			brave = minor_stress_impact_gain
 			honest = minor_stress_impact_gain
@@ -2169,7 +2169,7 @@ fp2_yearly.4001 = {
 
 		add_prestige = minor_prestige_gain
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = medium_stress_impact_gain
 			lazy = medium_stress_impact_gain
 			diligent = major_stress_impact_loss
@@ -2187,7 +2187,7 @@ fp2_yearly.4001 = {
 	option = { #a little nap can't hurt anyone
 		name = fp2_yearly.4001.b
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_loss
 			diligent = massive_stress_impact_gain
 		}
@@ -2275,7 +2275,7 @@ fp2_yearly.4002 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = major_stress_gain
 			cynical = minor_stress_loss
 			arrogant = medium_stress_gain
@@ -2317,7 +2317,7 @@ fp2_yearly.4002 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = medium_stress_loss
 			cynical = medium_stress_gain
 			forgiving = major_stress_gain
@@ -2494,7 +2494,7 @@ fp2_yearly.4002 = {
 
 # 		remove_short_term_gold = major_gold_value
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			greedy = major_stress_impact_gain
 # 			arbitrary = medium_stress_impact_gain
 # 			cynical = medium_stress_impact_gain
@@ -2518,7 +2518,7 @@ fp2_yearly.4002 = {
 
 # 		add_piety = medium_piety_loss
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			base = miniscule_stress_impact_gain
 # 			zealous = major_stress_impact_gain
 # 			humble = medium_stress_impact_gain
@@ -2667,7 +2667,7 @@ fp2_yearly.4004 = {
 
 		add_piety = minor_piety_loss
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_gain
 			zealous = major_stress_impact_gain
 			stubborn = minor_stress_impact_gain
@@ -2937,7 +2937,7 @@ fp2_yearly.4005 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = major_stress_impact_gain
 			greedy = major_stress_impact_gain
 			arrogant = medium_stress_impact_gain
@@ -2998,7 +2998,7 @@ fp2_yearly.4005 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = medium_stress_loss
 			cynical = medium_stress_gain
 			forgiving = major_stress_gain
@@ -3159,7 +3159,7 @@ fp2_yearly.4006 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = major_stress_impact_gain
 			greedy = major_stress_impact_gain
 			arrogant = medium_stress_impact_gain
@@ -3213,7 +3213,7 @@ fp2_yearly.4006 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = medium_stress_loss
 			compassionate = massive_stress_gain
 			generous = major_stress_gain
@@ -3331,7 +3331,7 @@ fp2_yearly.4006 = {
 # 			}
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			zealous = massive_stress_impact_gain
 # 			honest = massive_stress_impact_gain
 # 			just = major_stress_impact_gain
@@ -3361,7 +3361,7 @@ fp2_yearly.4006 = {
 
 # 		add_piety = miniscule_piety_value
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			base = miniscule_stress_impact_loss
 # 			cynical = massive_stress_impact_gain
 # 			deceitful = massive_stress_impact_gain
@@ -3397,7 +3397,7 @@ fp2_yearly.4006 = {
 # 			}
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			base = miniscule_stress_impact_gain
 # 			zealous = massive_stress_impact_gain
 # 			honest = massive_stress_impact_gain
@@ -3644,7 +3644,7 @@ fp2_yearly.4008 = {
 
 		add_prestige = minor_prestige_value
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			cynical = miniscule_stress_impact_loss
 			arrogant = miniscule_stress_impact_loss
 			stubborn = miniscule_stress_impact_loss
@@ -3770,7 +3770,7 @@ fp2_yearly.4008 = {
 # 			}
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			calm = medium_stress_impact_gain
 # 			craven = medium_stress_impact_gain
 # 			content = major_stress_impact_gain
@@ -3820,7 +3820,7 @@ fp2_yearly.4008 = {
 # 			}
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			ambitious = minor_stress_impact_loss
 # 			calm = medium_stress_impact_gain
 # 			craven = medium_stress_impact_gain
@@ -3978,7 +3978,7 @@ fp2_yearly.4008 = {
 # 					title = fp2_yearly.4010.a.fail
 # 					type = event_toast_effect_bad
 # 					left_icon = root
-# 					stress_and_fulfillment_impact = {
+# 					stress_impact = {
 # 						base = medium_stress_gain
 # 						ambitious = major_stress_impact_gain
 # 						zealous = medium_stress_impact_gain
@@ -4015,7 +4015,7 @@ fp2_yearly.4008 = {
 # 			}
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			ambitious = miniscule_stress_impact_loss
 # 			calm = medium_stress_impact_gain
 # 			content = medium_stress_impact_gain
@@ -4054,7 +4054,7 @@ fp2_yearly.4008 = {
 # 			}
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			zealous = minor_stress_impact_loss
 # 			cynical = medium_stress_impact_gain
 # 			lazy = medium_stress_impact_gain
@@ -4261,7 +4261,7 @@ fp2_yearly.4008 = {
 #         	}
 #    		}
 
-#    		stress_and_fulfillment_impact = { 
+#    		stress_impact = { 
 #    			craven = minor_stress_impact_gain
 #    			temperate = medium_stress_impact_gain
 #    			trusting = minor_stress_impact_gain
@@ -4297,7 +4297,7 @@ fp2_yearly.4008 = {
 # 			}
 #    		}
 
-#    		stress_and_fulfillment_impact = { 
+#    		stress_impact = { 
 #    			compassionate = minor_stress_impact_gain
 #    			cynical = minor_stress_impact_gain
 #    			gluttonous = medium_stress_impact_gain 
@@ -4347,7 +4347,7 @@ fp2_yearly.4008 = {
 # 			}
 #    		}
 
-#    		stress_and_fulfillment_impact = {
+#    		stress_impact = {
 #    			craven = minor_stress_impact_gain
 #    			temperate = minor_stress_impact_gain
 #    			trusting = minor_stress_impact_gain
@@ -4471,7 +4471,7 @@ scripted_trigger people_loving_councillor_trigger = {
 # 			}
 #    		}
 
-#    		stress_and_fulfillment_impact = {
+#    		stress_impact = {
 # 			# Characters who are set in their ways or have no respect for common folk find this a very unappealing option.
 # 			arrogant = medium_stress_impact_gain
 # 			august = minor_stress_impact_gain
@@ -4519,7 +4519,7 @@ scripted_trigger people_loving_councillor_trigger = {
 # 			}
 #    		}
 
-#    		stress_and_fulfillment_impact = {
+#    		stress_impact = {
 # 			# Characters who are careful or hate the masses find this a very unappealing option.
 # 			eccentric = minor_stress_impact_loss
 # 			craven = minor_stress_impact_gain
@@ -4555,7 +4555,7 @@ scripted_trigger people_loving_councillor_trigger = {
 # 			}
 #    		}
 
-#    		stress_and_fulfillment_impact = {
+#    		stress_impact = {
 # 			# Characters who likes efficiency and democracy dislikes this option
 # 			ambitious = medium_stress_impact_gain
 # 			compassionate = minor_stress_impact_gain
@@ -4655,7 +4655,7 @@ fp2_yearly.8002 = {
 			}
    		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			# Craven character's don't wanna take the risk, and humble and trusting doesn't want to undermine the ulama
 			craven = minor_stress_impact_gain
 			humble = minor_stress_impact_gain
@@ -4709,7 +4709,7 @@ fp2_yearly.8002 = {
         	}
    		}
 
-		stress_and_fulfillment_impact = { #temperate or cautious characters don't wanna eat strange blobs washed up from the Atlantic 
+		stress_impact = { #temperate or cautious characters don't wanna eat strange blobs washed up from the Atlantic 
 			inappetetic = medium_stress_impact_gain 
 			temperate = minor_stress_impact_gain
 			paranoid = minor_stress_impact_gain 
@@ -4740,7 +4740,7 @@ fp2_yearly.8002 = {
 			}
    		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			# Ambitious or Impatient characters don't wanna wait for the ulama
 			ambitious = minor_stress_impact_gain
 			arbitrary = minor_stress_impact_gain
@@ -4783,7 +4783,7 @@ fp2_yearly.8002 = {
 			}
    		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			# Rational characters find this to be total overkill
 			cynical = minor_stress_impact_gain
 
@@ -4968,7 +4968,7 @@ fp2_yearly.8003 = {
 			}
    		}
 
-   		stress_and_fulfillment_impact = { #Compassionate people worry about bystanders getting hurt
+   		stress_impact = { #Compassionate people worry about bystanders getting hurt
    			compassionate = minor_stress_impact_gain
    			craven = minor_stress_impact_gain
    		}
@@ -5035,7 +5035,7 @@ fp2_yearly.8003 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = { #cravens, contents and the bedridden don't wanna take the risk
+		stress_impact = { #cravens, contents and the bedridden don't wanna take the risk
    			craven = medium_stress_impact_gain
    			content = minor_stress_impact_gain
    			ill = minor_stress_impact_gain
@@ -5055,7 +5055,7 @@ fp2_yearly.8003 = {
 			}
    		}
 
-   		stress_and_fulfillment_impact = {
+   		stress_impact = {
    			ambitious = minor_stress_impact_gain
    			brave = minor_stress_impact_gain
    			curious = minor_stress_impact_gain
@@ -5145,7 +5145,7 @@ fp2_yearly.8004 = {
 		# 		name = "Gherardo da Cremona" #Gerard of Cremona
 		# 		gender = male
 		# 		template = scholar_character
-		# 		trait = erudite
+		# 		trait = scholar
 		# 		trait = education_learning_4
 		# 		random_traits_list = { #his personality
 		# 			count = 3
@@ -5223,7 +5223,7 @@ fp2_yearly.8004 = {
 				}
 				modifier = {
 					add = 40
-					has_trait = erudite
+					has_trait = scholar
 				}
 				modifier = {
 					add = 40
@@ -5298,7 +5298,7 @@ fp2_yearly.8004 = {
 			}
    		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			# Content or lazy characters don't want to make the effort
 			content = minor_stress_impact_gain
 			lazy = minor_stress_impact_gain
@@ -5346,7 +5346,7 @@ fp2_yearly.8004 = {
 			}
    		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			# self-absorbed cheapskates still don't want to pay for this
 			arrogant = minor_stress_impact_gain
 			greedy = minor_stress_impact_gain
@@ -5393,7 +5393,7 @@ fp2_yearly.8004 = {
 			}
    		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			# ambitious or learned characters cry from this
 			ambitious = minor_stress_impact_gain
 			diligent = minor_stress_impact_gain
@@ -5491,7 +5491,7 @@ fp2_yearly.8005 = {
 			}
    		}
 
-   		stress_and_fulfillment_impact = {
+   		stress_impact = {
    			chaste = major_stress_impact_gain
    			content = minor_stress_impact_gain
    			arrogant = major_stress_impact_gain
@@ -5511,7 +5511,7 @@ fp2_yearly.8005 = {
 			}
    		}
 
-   		stress_and_fulfillment_impact = {
+   		stress_impact = {
    			greedy = minor_stress_impact_gain
    			impatient = minor_stress_impact_gain
    			paranoid = minor_stress_impact_gain
@@ -5545,7 +5545,7 @@ fp2_yearly.8005 = {
 			}
    		}
 
-   		stress_and_fulfillment_impact = {
+   		stress_impact = {
    			content = minor_stress_impact_gain
    			greedy = minor_stress_impact_gain
    			lazy = minor_stress_impact_gain
@@ -5577,7 +5577,7 @@ fp2_yearly.8005 = {
 			}
    		}
 
-   		stress_and_fulfillment_impact = {
+   		stress_impact = {
    			base = minor_stress_impact_gain
    			calm = medium_stress_impact_gain
    			compassionate = medium_stress_impact_gain
@@ -5762,7 +5762,7 @@ fp2_yearly.8005 = {
 # 			}
 #    		}
 
-#    		stress_and_fulfillment_impact = {
+#    		stress_impact = {
 #    			content = minor_stress_impact_gain
 #    			craven = minor_stress_impact_gain
 #    			paranoid = minor_stress_impact_gain
@@ -5795,7 +5795,7 @@ fp2_yearly.8005 = {
 # 			}
 #    		}
 
-#    		stress_and_fulfillment_impact = {
+#    		stress_impact = {
 #    			ambitious = minor_stress_impact_gain
 #    			compassionate = minor_stress_impact_gain
 #    			generous = major_stress_impact_gain
@@ -5839,7 +5839,7 @@ fp2_yearly.8005 = {
 # 			}
 #    		}
 
-#    		stress_and_fulfillment_impact = {
+#    		stress_impact = {
 #    			ambitious = minor_stress_impact_gain
 #    			compassionate = massive_stress_impact_gain
 #    			generous = massive_stress_impact_gain
@@ -5927,7 +5927,7 @@ fp2_yearly.9000 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			callous = minor_stress_impact_loss
 			greedy = minor_stress_impact_gain
 			compassionate = medium_stress_impact_gain
@@ -5986,7 +5986,7 @@ fp2_yearly.9000 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			compassionate = minor_stress_impact_loss
 			greedy = minor_stress_impact_loss
 		}
@@ -6016,7 +6016,7 @@ fp2_yearly.9000 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			compassionate = minor_stress_impact_loss
 			greedy = minor_stress_impact_loss
 		}
@@ -6190,7 +6190,7 @@ scripted_effect fp2_polish_should_heritage_israelite_get_upset_effect = {
 # 			fp2_polish_should_heritage_israelite_get_upset_effect = yes
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			zealous = medium_stress_impact_gain
 # 		}
 # 		ai_chance = {
@@ -6283,7 +6283,7 @@ scripted_effect fp2_polish_should_heritage_israelite_get_upset_effect = {
 # 			}
 # 		}
 
-# 		stress_and_fulfillment_impact = { compassionate = medium_stress_impact_gain }
+# 		stress_impact = { compassionate = medium_stress_impact_gain }
 # 		ai_chance = {
 # 			base = 10
 # 			ai_value_modifier = {
@@ -6306,7 +6306,7 @@ scripted_effect fp2_polish_should_heritage_israelite_get_upset_effect = {
 # 			}
 # 			fp2_polish_should_heritage_israelite_get_upset_effect = yes
 
-# 			stress_and_fulfillment_impact = {
+# 			stress_impact = {
 # 				compassionate = medium_stress_impact_gain
 # 				diligent = medium_stress_impact_gain
 # 				just = medium_stress_impact_gain
@@ -6525,7 +6525,7 @@ scripted_effect fp2_polish_should_heritage_israelite_get_upset_effect = {
 # 			}
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			callous = minor_stress_impact_gain
 # 			greedy = minor_stress_impact_gain
 # 			compassionate = medium_stress_impact_loss
@@ -6545,7 +6545,7 @@ scripted_effect fp2_polish_should_heritage_israelite_get_upset_effect = {
 # 		name = fp2_james.0003.b
 # 		scope:fp2_james_003_jewish_refugee_leader = { silent_disappearance_effect = yes }
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			paranoid = minor_stress_impact_loss
 # 			zealous = minor_stress_impact_loss
 # 		}
@@ -6652,7 +6652,7 @@ scripted_effect fp2_polish_should_heritage_israelite_get_upset_effect = {
 # 			target = scope:fp2_james_0004_murder_baron
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			just = massive_stress_impact_gain
 # 			compassionate = major_stress_impact_gain
 # 			forgiving = major_stress_impact_gain
@@ -6785,7 +6785,7 @@ fp2_yearly.9006 = {
 			opinion = 20
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = medium_stress_impact_gain
 			zealous = minor_stress_impact_loss
 		}
@@ -6807,7 +6807,7 @@ fp2_yearly.9006 = {
 			opinion = -25
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = medium_stress_impact_gain
 		}
 		ai_chance = {

@@ -6,18 +6,18 @@
 # l_simp_chinese:
 # l_korean:
  
-#  INCOMPATIBLE_TENET_DEFENSIVE_SHIELD_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetTenetType('tenet_defensive_shield').GetName( GetPlayer.GetFaith )]"
-#  INCOMPATIBLE_TENET_ATOM_WORSHIP_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetTenetType('tenet_atom_worship').GetName( GetPlayer.GetFaith )]"
+#  INCOMPATIBLE_TENET_DEFENSIVE_SHIELD_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetFaithDoctrine('tenet_defensive_shield').GetName( GetPlayer.GetFaith )]"
+#  INCOMPATIBLE_TENET_ATOM_WORSHIP_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetFaithDoctrine('tenet_atom_worship').GetName( GetPlayer.GetFaith )]"
  
- INCOMPATIBLE_TENET_SKY_BURIALS_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetTenetType('tenet_sky_burials').GetName( GetPlayer.GetFaith )]"
- #INCOMPATIBLE_TENET_SHORELINE_REVERENCE_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetTenetType('tenet_shoreline_reverence').GetName( GetPlayer.GetFaith )]"
+ INCOMPATIBLE_TENET_SKY_BURIALS_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetFaithDoctrine('tenet_sky_burials').GetName( GetPlayer.GetFaith )]"
+ #INCOMPATIBLE_TENET_SHORELINE_REVERENCE_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetFaithDoctrine('tenet_shoreline_reverence').GetName( GetPlayer.GetFaith )]"
  
- #INCOMPATIBLE_TENET_JUS_AD_BELLUM_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetTenetType('tenet_jus_ad_bellum').GetName( GetPlayer.GetFaith )]"
- INCOMPATIBLE_TENET_FLICKER_OF_YOUTH_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetTenetType('tenet_flicker_of_youth').GetName( GetPlayer.GetFaith )]"
- INCOMPATIBLE_TENET_WARMONGER_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetTenetType('tenet_warmonger').GetName( GetPlayer.GetFaith )]"
- INCOMPATIBLE_TENET_PURSUIT_OF_POWER_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetTenetType('tenet_pursuit_of_power').GetName( GetPlayer.GetFaith )]"
+ #INCOMPATIBLE_TENET_JUS_AD_BELLUM_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetFaithDoctrine('tenet_jus_ad_bellum').GetName( GetPlayer.GetFaith )]"
+ INCOMPATIBLE_TENET_FLICKER_OF_YOUTH_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetFaithDoctrine('tenet_flicker_of_youth').GetName( GetPlayer.GetFaith )]"
+ INCOMPATIBLE_TENET_WARMONGER_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetFaithDoctrine('tenet_warmonger').GetName( GetPlayer.GetFaith )]"
+ INCOMPATIBLE_TENET_PURSUIT_OF_POWER_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetFaithDoctrine('tenet_pursuit_of_power').GetName( GetPlayer.GetFaith )]"
 
- INCOMPATIBLE_TENET_ANICONISM_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetTenetType('tenet_aniconism').GetName( GetPlayer.GetFaith )]"
+ INCOMPATIBLE_TENET_ANICONISM_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetFaithDoctrine('tenet_aniconism').GetName( GetPlayer.GetFaith )]"
 
  WITHIN_REASONABLE_BOUNDS:0 "Certain practices or beliefs are too obscene or divergent to maintain good relations with our predecessors in faith. "
  
@@ -28,19 +28,19 @@
 
  WITCHCRAFT_MUST_BE_VIRTUOUS_TRIGGER:0 "Must have [GetFaithDoctrine('doctrine_witchcraft_virtuous').GetName( GetPlayer.GetFaith )]"
 
- # Requires the [core_tenet|E] [GetTenetType('tenet_pursuit_of_power').GetName( GetPlayer.GetFaith )]
- #REQUIRES_OPTION_FOR_THE_POOR_OR_COMMUNAL_POSSESSIONS_TRIGGER:0 "Requires the [core_tenet|E] [GetTenetType('tenet_option_for_the_poor').GetName( GetPlayer.GetFaith )] or [GetTenetType('tenet_communal_possessions').GetName( GetPlayer.GetFaith )]"
- #REQUIRES_GNOSTICISM_ATOM_WORSHIP_OR_DEFENSIVE_SHIELD_TRIGGER:0 "Requires the [core_tenet|E] [GetTenetType('tenet_gnosticism').GetName( GetPlayer.GetFaith )], [GetTenetType('tenet_atom_worship').GetName( GetPlayer.GetFaith )], or [GetTenetType('tenet_defensive_shield').GetName( GetPlayer.GetFaith )]"
- #REQUIRES_HUMAN_SACRIFICE_TRIGGER:0 "Requires the [core_tenet|E] [GetTenetType('tenet_human_sacrifice').GetName( GetPlayer.GetFaith )], [GetTenetType('tenet_gruesome_festivals').GetName( GetPlayer.GetFaith )], [GetTenetType('tenet_ritual_cannibalism').GetName( GetPlayer.GetFaith )], or [GetTenetType('tenet_sacrificial_ceremonies').GetName( GetPlayer.GetFaith )]"
- #REQUIRES_PURSUIT_OF_POWER_OR_CARNAL_EXALTATION_TRIGGER:0 "Requires the [core_tenet|E] [GetTenetType('tenet_pursuit_of_power').GetName( GetPlayer.GetFaith )] or [GetTenetType('tenet_carnal_exaltation').GetName( GetPlayer.GetFaith )]"
- #REQUIRES_SACRED_SHADOWS_TRIGGER:0 "Requires the [core_tenet|E] [GetTenetType('tenet_sacred_shadows').GetName( GetPlayer.GetFaith )]"
- #INCOMPATIBLE_TENET_BRITANNIC_SYNCRETISM_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetTenetType('tenet_britannic_syncretism').GetName( GetPlayer.GetFaith )]"
- #REQUIRES_LAS_VEINTE_VERDADES_TRIGGER:0 "Requires the [core_tenet|E] [GetTenetType('tenet_las_veinte_verdades').GetName( GetPlayer.GetFaith )]"
- #INCOMPATIBLE_TENET_LAS_VEINTE_VERDADES_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetTenetType('tenet_las_veinte_verdades').GetName( GetPlayer.GetFaith )]"
- #INCOMPATIBLE_SPECIAL_DOCTRINE_FREEDOM_OF_SPEECH_TRIGGER:0 "Incompatible with the [doctrine|E] [GetTenetType('special_doctrine_freedom_of_speech').GetName( GetPlayer.GetFaith )]"
- #REQUIRES_FREEDOM_OF_SPEECH_TRIGGER:0 "Requires the [doctrine|E] [GetTenetType('special_doctrine_freedom_of_speech').GetName( GetPlayer.GetFaith )]"
- #DOCTRINE_REQUIRES_PACIFISM_TRIGGER:0 "Requires the [core_tenet|E] [GetTenetType('tenet_pacifism').GetName( GetPlayer.GetFaith )] or [GetTenetType('tenet_dharmic_pacifism').GetName( GetPlayer.GetFaith )]"
- #INQUISITION_REQUIRES_APOSTATE_TO_FUNCTION:0 "Requires the [doctrine|E] [GetTenetType('special_doctrine_apostate').GetName( GetPlayer.GetFaith )]"
+ # Requires the [core_tenet|E] [GetFaithDoctrine('tenet_pursuit_of_power').GetName( GetPlayer.GetFaith )]
+ #REQUIRES_OPTION_FOR_THE_POOR_OR_COMMUNAL_POSSESSIONS_TRIGGER:0 "Requires the [core_tenet|E] [GetFaithDoctrine('tenet_option_for_the_poor').GetName( GetPlayer.GetFaith )] or [GetFaithDoctrine('tenet_communal_possessions').GetName( GetPlayer.GetFaith )]"
+ #REQUIRES_GNOSTICISM_ATOM_WORSHIP_OR_DEFENSIVE_SHIELD_TRIGGER:0 "Requires the [core_tenet|E] [GetFaithDoctrine('tenet_gnosticism').GetName( GetPlayer.GetFaith )], [GetFaithDoctrine('tenet_atom_worship').GetName( GetPlayer.GetFaith )], or [GetFaithDoctrine('tenet_defensive_shield').GetName( GetPlayer.GetFaith )]"
+ #REQUIRES_HUMAN_SACRIFICE_TRIGGER:0 "Requires the [core_tenet|E] [GetFaithDoctrine('tenet_human_sacrifice').GetName( GetPlayer.GetFaith )], [GetFaithDoctrine('tenet_gruesome_festivals').GetName( GetPlayer.GetFaith )], [GetFaithDoctrine('tenet_ritual_cannibalism').GetName( GetPlayer.GetFaith )], or [GetFaithDoctrine('tenet_sacrificial_ceremonies').GetName( GetPlayer.GetFaith )]"
+ #REQUIRES_PURSUIT_OF_POWER_OR_CARNAL_EXALTATION_TRIGGER:0 "Requires the [core_tenet|E] [GetFaithDoctrine('tenet_pursuit_of_power').GetName( GetPlayer.GetFaith )] or [GetFaithDoctrine('tenet_carnal_exaltation').GetName( GetPlayer.GetFaith )]"
+ #REQUIRES_SACRED_SHADOWS_TRIGGER:0 "Requires the [core_tenet|E] [GetFaithDoctrine('tenet_sacred_shadows').GetName( GetPlayer.GetFaith )]"
+ #INCOMPATIBLE_TENET_BRITANNIC_SYNCRETISM_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetFaithDoctrine('tenet_britannic_syncretism').GetName( GetPlayer.GetFaith )]"
+ #REQUIRES_LAS_VEINTE_VERDADES_TRIGGER:0 "Requires the [core_tenet|E] [GetFaithDoctrine('tenet_las_veinte_verdades').GetName( GetPlayer.GetFaith )]"
+ #INCOMPATIBLE_TENET_LAS_VEINTE_VERDADES_TRIGGER:0 "Incompatible with the [core_tenet|E] [GetFaithDoctrine('tenet_las_veinte_verdades').GetName( GetPlayer.GetFaith )]"
+ #INCOMPATIBLE_SPECIAL_DOCTRINE_FREEDOM_OF_SPEECH_TRIGGER:0 "Incompatible with the [doctrine|E] [GetFaithDoctrine('special_doctrine_freedom_of_speech').GetName( GetPlayer.GetFaith )]"
+ #REQUIRES_FREEDOM_OF_SPEECH_TRIGGER:0 "Requires the [doctrine|E] [GetFaithDoctrine('special_doctrine_freedom_of_speech').GetName( GetPlayer.GetFaith )]"
+ #DOCTRINE_REQUIRES_PACIFISM_TRIGGER:0 "Requires the [core_tenet|E] [GetFaithDoctrine('tenet_pacifism').GetName( GetPlayer.GetFaith )] or [GetFaithDoctrine('tenet_dharmic_pacifism').GetName( GetPlayer.GetFaith )]"
+ #INQUISITION_REQUIRES_APOSTATE_TO_FUNCTION:0 "Requires the [doctrine|E] [GetFaithDoctrine('special_doctrine_apostate').GetName( GetPlayer.GetFaith )]"
 
 #  INCOMPATIBLE_ALREADY_HAVE_AFRO_DIASPORIC_DOCTRINE_TRIGGER:0 "You already have a [doctrine|E] associated with the [GetReligionByKey('afro_diasporic_religion').GetAdjective] [religion|E]"
 #  INCOMPATIBLE_ALREADY_HAVE_RASTAFARI_DOCTRINE_TRIGGER:0 "You already have a [doctrine|E] associated with the [GetReligionByKey('rastafari_religion').GetAdjective] [religion|E]"

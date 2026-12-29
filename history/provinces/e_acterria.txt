@@ -1,11 +1,11 @@
-﻿##### e_acterria #####
+##### e_acterria #####
 	#k_capital_territory
 		##d_canberra
 			###c_namadgi
 
 			529 = {		# b_shannons_flat
 				culture = canberran
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = castle_holding
 			}
 			530 = {		# b_yaouk
@@ -22,12 +22,12 @@
 
 			399 = {		# b_kowen
 				culture = canberran
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = castle_holding
 			}
 			701 = {		# b_city_hill
 				culture = canberran
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = city_holding
 				1941.11.11 = {
 					special_building = australian_war_memorial
@@ -44,7 +44,7 @@
 
 			401 = {		# b_queanbeyan
 				culture = canberran
-				rite = anglo_catholic_rite
+				religion = episcopalian
 				holding = castle_holding
 			}
 			404 = {		# b_captains_flat
@@ -58,7 +58,7 @@
 
 			400 = {		# b_parliament_hill
 				culture = canberran
-				rite = parliamentarian
+				religion = parliamentarian
 				holding = castle_holding
 				1927.5.9 = {
 					special_building = parliament_house_old
@@ -79,12 +79,12 @@
 
 			728 = {		# b_galong
 				culture = murrumbidgeean
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			729 = {		# b_binalong
 				culture = murrumbidgeean
-				rite = tombed
+				religion = tombed
 				holding = castle_holding
 			}
 			730 = {		# b_harden
@@ -95,22 +95,22 @@
 
 			1441 = {		# b_concordia
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			1480 = {		# b_boorowa
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = castle_holding
 			}
 			1482 = {		# b_redland
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			1483 = {		# b_hovells_creek
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 
@@ -118,22 +118,22 @@
 
 			724 = {		# b_west_jugiong
 				culture = murrumbidgeean
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			725 = {		# b_east_jugiong
 				culture = murrumbidgeean
-				rite = tombed
+				religion = tombed
 				holding = tribal_holding
 			}
 			731 = {		# b_two_creeks
 				culture = murrumbidgeean
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			732 = {		# b_wombat
 				culture = murrumbidgeean
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 
@@ -141,17 +141,17 @@
 
 			1446 = {		# b_cucumgilliga
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			1447 = {		# b_gungewalla
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			1475 = {		# b_murringo
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = castle_holding
 			}
 
@@ -159,27 +159,27 @@
 
 			1443 = {		# b_bribbaree
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			1477 = {		# b_monteagle
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			1478 = {		# b_young
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = castle_holding
 			}
 			1479 = {		# b_thuddungra
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			1481 = {		# b_weedallion
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 
@@ -188,22 +188,22 @@
 
 			423 = {		# b_mongarlowe_river
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			424 = {		# b_mongarlowe
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			430 = {		# b_braidwood
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = castle_holding
 			}
 			431 = {		# b_kings_highway
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -211,22 +211,22 @@
 
 			403 = {		# b_bungendore
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = castle_holding
 			}
 			405 = {		# b_tallaganda
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			406 = {		# b_manar
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			408 = {		# b_nadgigomar
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -234,12 +234,12 @@
 
 			391 = {		# b_mount_marulan
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 			392 = {		# b_goulburn
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = castle_holding
 				1985.1.1 = {
 					special_building = big_merino
@@ -247,12 +247,12 @@
 			}
 			393 = {		# b_tirrannaville
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 			397 = {		# b_parkesbourne
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 
@@ -260,22 +260,22 @@
 
 			385 = {		# b_marulan
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 			386 = {		# b_wingello
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			388 = {		# b_tolwong
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			390 = {		# b_tarlo_river
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -283,22 +283,22 @@
 
 			410 = {		# b_jerralong
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			411 = {		# b_nerrimunga
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 			412 = {		# b_coolumburra
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			422 = {		# b_bindi_brook
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -306,22 +306,22 @@
 
 			394 = {		# b_tarago
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = castle_holding
 			}
 			395 = {		# b_lake_george
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			396 = {		# b_terramungula
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			409 = {		# b_windellama
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -330,12 +330,12 @@
 
 			1439 = {		# b_cooks_vale
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			1442 = {		# b_bigga
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = tribal_holding
 			}
 
@@ -343,27 +343,27 @@
 
 			1435 = {		# b_grabben_gullen
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 			1436 = {		# b_binda
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 			1440 = {		# b_razorback
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 			1486 = {		# b_pejar
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 			1487 = {		# b_crookwell
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = castle_holding
 			}
 
@@ -371,17 +371,17 @@
 
 			398 = {		# b_breadalbane
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 			711 = {		# b_gunning
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = castle_holding
 			}
 			712 = {		# b_dalton
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 
@@ -389,22 +389,22 @@
 
 			1432 = {		# b_abercrombie_source
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 			1433 = {		# b_taralga
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = tribal_holding
 			}
 			1434 = {		# b_vookbundoon
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 			1485 = {		# b_bolong
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 
@@ -412,17 +412,17 @@
 
 			1437 = {		# b_fullerton
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 			1438 = {		# b_tuena
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = tribal_holding
 			}
 			1484 = {		# b_abercrombie_park
 				culture = lachlanite
-				rite = meriner
+				religion = meriner
 				holding = none
 			}
 
@@ -431,17 +431,17 @@
 
 			707 = {		# b_yass_junction
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			722 = {		# b_burrinjuck
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = tribal_holding
 			}
 			723 = {		# b_bookham
 				culture = lachlanite
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 
@@ -449,17 +449,17 @@
 
 			535 = {		# b_goodradigbee_river
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			713 = {		# b_wee_jasper
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 			714 = {		# b_lake_burrinjuck
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -467,27 +467,27 @@
 
 			703 = {		# b_nutter_hill
 				culture = canberran
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			704 = {		# b_mount_narrangullen
 				culture = canberran
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			705 = {		# b_murrumbateman
 				culture = canberran
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 			706 = {		# b_yass
 				culture = canberran
-				rite = tombed
+				religion = tombed
 				holding = castle_holding
 			}
 			710 = {		# b_mundoonan
 				culture = canberran
-				rite = tombed
+				religion = tombed
 				holding = none
 			}
 
@@ -497,22 +497,22 @@
 
 			442 = {		# b_tathra
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 			447 = {		# b_double_creek
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 			448 = {		# b_bega
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = castle_holding
 			}
 			449 = {		# b_merimbula
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 
@@ -520,22 +520,22 @@
 
 			450 = {		# b_candelo
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 			451 = {		# b_bemboka
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = tribal_holding
 			}
 			452 = {		# b_bemboka_river
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 			453 = {		# b_brogo_river
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 
@@ -543,17 +543,17 @@
 
 			441 = {		# b_bermagui
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = tribal_holding
 			}
 			443 = {		# b_mimosa_rocks
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 			445 = {		# b_murrah_forest
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 
@@ -562,27 +562,27 @@
 
 			432 = {		# b_araluen
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = castle_holding
 			}
 			433 = {		# b_cooranbene_mountain
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			434 = {		# b_krawarree
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			467 = {		# b_jinden_creek
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			468 = {		# b_ballalaba
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -590,22 +590,22 @@
 
 			438 = {		# b_dampier_forest
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			439 = {		# b_wandella_forest
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			444 = {		# b_cobargo
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = castle_holding
 			}
 			446 = {		# b_wadbiliga
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -613,22 +613,22 @@
 
 			426 = {		# b_tomakin
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 			427 = {		# b_moruya
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = tribal_holding
 			}
 			428 = {		# b_deua
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 			429 = {		# b_merricumbene
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 
@@ -636,22 +636,22 @@
 
 			435 = {		# b_narooma
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = tribal_holding
 			}
 			436 = {		# b_tuross_head
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 			437 = {		# b_moruya_forest
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 			440 = {		# b_tilba_tilba
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 
@@ -660,17 +660,17 @@
 
 			262 = {		# b_mount_everard
 				culture = gippslander
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			263 = {		# b_cann_river
 				culture = gippslander
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			264 = {		# b_point_hicks
 				culture = gippslander
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 
@@ -678,32 +678,32 @@
 
 			456 = {		# b_pambula
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 			457 = {		# b_eden
 				culture = illawarran
-				rite = tongue_law
+				religion = tongue_law
 				holding = castle_holding
 			}
 			458 = {		# b_nullica_forest
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 			460 = {		# b_beowa_park
 				culture = illawarran
-				rite = tongue_law
+				religion = tongue_law
 				holding = none
 			}
 			461 = {		# b_wonboyn
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 			465 = {		# b_dinner_gully
 				culture = illawarran
-				rite = gnarlist
+				religion = gnarlist
 				holding = none
 			}
 
@@ -711,22 +711,22 @@
 
 			454 = {		# b_towamba_river
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			455 = {		# b_gnupa_forest
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			459 = {		# b_egan_peaks
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 			491 = {		# b_pheasants_peak
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -734,17 +734,17 @@
 
 			266 = {		# b_genoa_river
 				culture = gippslander
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 			267 = {		# b_coopracambra
 				culture = gippslander
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			466 = {		# b_yambulla
 				culture = gippslander
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -752,22 +752,22 @@
 
 			265 = {		# b_mallacoota
 				culture = gippslander
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = castle_holding
 			}
 			462 = {		# b_nadgee
 				culture = gippslander
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			463 = {		# b_marshmead
 				culture = gippslander
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			464 = {		# b_maramingo
 				culture = gippslander
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -777,17 +777,17 @@
 
 			473 = {		# b_bredbo
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 			474 = {		# b_billilingra
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			475 = {		# b_rose_valley
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -795,22 +795,22 @@
 
 			476 = {		# b_cooma
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = castle_holding
 			}
 			482 = {		# b_dangelong
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			483 = {		# b_binjura
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			514 = {		# b_the_twins
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 				1972.10.21 = {
 					special_building = snowy_mountains_scheme
@@ -821,17 +821,17 @@
 
 			471 = {		# b_round_hill
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			477 = {		# b_jerangle
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 			478 = {		# b_gourock
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -839,17 +839,17 @@
 
 			469 = {		# b_captains_flat_town
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			470 = {		# b_yanununbeyan
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			472 = {		# b_michelago
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = castle_holding
 			}
 
@@ -857,17 +857,17 @@
 
 			479 = {		# b_numeralla
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 			480 = {		# b_badja_forest
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			481 = {		# b_the_jackass
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -876,27 +876,27 @@
 
 			515 = {		# b_berridale
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			517 = {		# b_lake_eucumbene
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			518 = {		# b_eucumbene_river
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 			527 = {		# b_big_bugtown_hill
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			528 = {		# b_queengallery
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -904,22 +904,22 @@
 
 			506 = {		# b_paupong
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			507 = {		# b_yellow_crossing
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			509 = {		# b_shaws_hill
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			510 = {		# b_dalgety
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 
@@ -927,17 +927,17 @@
 
 			500 = {		# b_jindabyne
 				culture = alpine
-				rite = montane
+				religion = montane
 				holding = tribal_holding
 			}
 			503 = {		# b_rendezvous_creek
 				culture = alpine
-				rite = montane
+				religion = montane
 				holding = none
 			}
 			504 = {		# b_mount_kosciuszko
 				culture = alpine
-				rite = montane
+				religion = montane
 				holding = church_holding
 				1.1.1 = {
 					special_building = mt_kosciuszko
@@ -945,7 +945,7 @@
 			}
 			505 = {		# b_perisher
 				culture = alpine
-				rite = montane
+				religion = montane
 				holding = none
 			}
 
@@ -953,17 +953,17 @@
 
 			516 = {		# b_nimmo
 				culture = alpine
-				rite = montane
+				religion = montane
 				holding = tribal_holding
 			}
 			520 = {		# b_valentine_creek
 				culture = alpine
-				rite = montane
+				religion = montane
 				holding = none
 			}
 			521 = {		# b_tumut_river
 				culture = alpine
-				rite = montane
+				religion = montane
 				holding = none
 			}
 
@@ -972,27 +972,27 @@
 
 			489 = {		# b_yellow_waterhole
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			490 = {		# b_bombala
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 			492 = {		# b_nalbaugh_forest
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			493 = {		# b_bondi_gulf
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			497 = {		# b_mount_piper
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -1000,22 +1000,22 @@
 
 			508 = {		# b_merriangaah
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			511 = {		# b_horse_hill
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			512 = {		# b_ironmungy
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 			513 = {		# b_bobundara
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 
@@ -1023,27 +1023,27 @@
 
 			484 = {		# b_nimmitabel
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = tribal_holding
 			}
 			485 = {		# b_bombala_river
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			486 = {		# b_native_dog_creek
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			487 = {		# b_boco
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 			488 = {		# b_boco_creek
 				culture = alpine
-				rite = bushwhacker
+				religion = bushwhacker
 				holding = none
 			}
 

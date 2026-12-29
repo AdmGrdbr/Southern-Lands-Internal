@@ -1,0 +1,89 @@
+﻿
+namespace = ATE_animal_sacrifice_activity
+
+
+# Goat sacrifice start
+ATE_animal_sacrifice_activity.0001 = {
+	type = activity_event
+	title = ATE_animal_sacrifice_activity.0001.t
+	theme = faith
+	desc = {
+		first_valid = {
+			desc = ATE_animal_sacrifice_activity.0001.generic.desc
+		}
+	}
+	#theme = animal_sacrifice
+	
+	right_portrait = {
+		character = root
+		animation = personality_rational
+	}
+	
+	option = { # Small
+		name = ATE_animal_sacrifice_activity.0001.a
+	}	
+
+	after = {
+		trigger_event = {
+			id = ATE_animal_sacrifice_activity.0002
+			days = { 3 7 }
+		}
+	}
+}
+
+
+# Sacrifice time
+ATE_animal_sacrifice_activity.0002 = {
+	type = activity_event
+	title = ATE_animal_sacrifice_activity.0002.t
+	theme = faith
+	desc = {
+		first_valid = {
+			desc = ATE_animal_sacrifice_activity.0002.generic.desc
+		}
+	}
+	#theme = animal_sacrifice
+	
+	right_portrait = {
+		character = root
+		animation = personality_zealous
+	}
+	
+	option = {
+		name = ATE_animal_sacrifice_activity.0002.a
+		ATE_animal_sacrifice_boons_effect = yes
+	}
+	
+	after = {
+		show_as_tooltip = {
+			if = {
+				limit = {
+					has_activity_intent = ATE_animal_sacrifice_piety_intent
+				}
+				add_piety = 100
+			}
+			else_if = {
+				limit = {
+					has_activity_intent = ATE_animal_sacrifice_glory_intent
+				}
+				add_prestige = 100
+			}
+		}
+		trigger_event = {
+			id = ATE_animal_sacrifice_activity.0003
+			days = 1
+		}
+	}
+	
+}
+
+# Misc cleanup
+ATE_animal_sacrifice_activity.0003 = {
+	hidden = yes	
+	immediate = {
+		ATE_animal_sacrifice_completed_log_entry_effect = yes
+		scope:activity = {
+			hidden_effect = { skip_activity_phase = yes }
+		}
+	}
+}

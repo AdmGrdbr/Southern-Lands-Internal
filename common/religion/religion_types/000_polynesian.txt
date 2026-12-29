@@ -1,12 +1,11 @@
 ﻿polynesian_religion = {
-    religion_details = {
-        family = rf_indigenous
-        graphical_faith = pagan_gfx
-        pagan_roots = yes
-    }
+	family = rf_indigenous
+	graphical_faith = pagan_gfx
+
+	pagan_roots = yes
 
 	doctrine = indigenous_hostility_doctrine
-
+	
 	#Main Group
 	doctrine = doctrine_polytheist
 	doctrine = doctrine_no_head
@@ -39,7 +38,7 @@
 	doctrine = doctrine_no_anointment
 
 	doctrine = doctrine_building_temple_polynesian
-
+	
 	#syncretism
 	doctrine = special_doctrine_is_dreamtime_faith
 
@@ -49,7 +48,7 @@
 	}
 
 	holy_order_maa = { bush_hunter }
-
+	
 	custom_faith_icons = {
 		custom_faith_1 custom_faith_2 custom_faith_3 custom_faith_4 custom_faith_5 custom_faith_6 custom_faith_7 custom_faith_8 custom_faith_9 custom_faith_10 dualism_custom_1 zoroastrian_custom_1 zoroastrian_custom_2 buddhism_custom_1 buddhism_custom_2 buddhism_custom_3 buddhism_custom_4 taoism_custom_1 yazidi_custom_1 sunni_custom_2 sunni_custom_3 sunni_custom_4 muhakkima_1 muhakkima_2 muhakkima_4 muhakkima_5 muhakkima_6 judaism_custom_1 custom_faith_fp1_fenrir custom_faith_fp1_irminsul custom_faith_fp1_jormungandr custom_faith_fp1_odins_ravens custom_faith_fp1_runestone_moon custom_faith_fp1_thors_hammer custom_faith_fp1_valknut custom_faith_fp1_yggdrasil custom_faith_boromian_circles custom_faith_lotus custom_faith_aum_tibetan custom_faith_pentagram custom_faith_pentagram_inverted custom_faith_burning_bush custom_faith_allah custom_faith_gankyil custom_faith_eye_of_providence custom_faith_dove custom_faith_ichthys custom_faith_lamb custom_faith_black_sheep custom_faith_ankh custom_faith_chi_rho custom_faith_hamsa custom_faith_cool_s
 	}
@@ -58,7 +57,7 @@
 		HighGodName = polynesian_high_god_name
 		HighGodName2 = polynesian_high_god_name
 		HighGodName3 = polynesian_high_god_name
-
+		
 		HighGodNamePossessive = polynesian_high_god_name_possessive
 		HighGodNameSheHe = CHARACTER_SHEHE_HIM
 		HighGodHerselfHimself = CHARACTER_HIMSELF
@@ -79,7 +78,7 @@
 		HealthGodSheHe = CHARACTER_SHEHE_HE
 		HealthGodHerHis = CHARACTER_HERHIS_HIS
 		HealthGodHerHim = CHARACTER_HERHIM_HIM
-
+		
 		#FertilityGod
 		FertilityGodName = polynesian_fertility_god_name
 		FertilityGodNamePossessive = polynesian_fertility_god_name_possessive
@@ -220,4 +219,225 @@
 		GHWName = ghw_polynesian
 		GHWNamePlural = ghws_polynesian
 	}
+	
+	faiths = {
+		
+		te_ao_maori = { 
+			color =  { 181 230 246 }
+			icon = te_ao_maori
+			reformed_icon = te_ao_maori
+			
+			
+			doctrine = unreformed_faith_doctrine
+			
+			doctrine = tenet_communal_identity
+			doctrine = tenet_sanctity_of_nature
+			doctrine = tenet_ritual_celebrations
+			
+			doctrine = doctrine_gender_equal
+			doctrine = doctrine_monogamy
+			doctrine = doctrine_pilgrimage_local_rites
+			
+			doctrine = doctrine_homosexuality_accepted
+			
+			holy_site = eltham
+			holy_site = matata
+			holy_site = tarawera
+			holy_site = nz_wellington
+			holy_site = tongariro
+			holy_site = aoraki
+			
+			# Regional Tolerance
+			doctrine = special_doctrine_treaty_of_waitangi
+
+			holy_order_names = {
+				{ name = "holy_order_united_tribes" }
+				{ name = "holy_order_te_ika_a_maui_rangers" }
+			}
+			
+		}
+		patupaiarehe = { 
+			color =  { 111 230 146 }
+			icon = patupaiarehe
+			reformed_icon = patupaiarehe
+			
+			doctrine = unreformed_faith_doctrine
+			
+			doctrine = tenet_communal_identity
+			doctrine = tenet_pastoral_isolation
+			doctrine = tenet_just_exchange
+			
+			# Main
+			doctrine = doctrine_gender_equal
+			doctrine = doctrine_pilgrimage_local_rites
+		
+			#Marriage
+			doctrine = doctrine_monogamy
+			doctrine = doctrine_divorce_approval
+			doctrine = doctrine_bastardry_legitimization
+		
+			#Crimes
+			doctrine = doctrine_homosexuality_accepted
+			doctrine = doctrine_witchcraft_accepted
+		
+			#Clerical Functions
+			doctrine = doctrine_clerical_function_alms_and_pacification
+			doctrine = doctrine_clerical_gender_either
+			doctrine_clerical_succession_spiritual_fixed_appointment
+			doctrine = doctrine_funeral_bewailment
+			
+			holy_site = hobbiton
+			holy_site = auckland
+			holy_site = nz_wellington
+			holy_site = dunedin
+			holy_site = waimahora
+			
+			# Regional Tolerance
+			doctrine = special_doctrine_treaty_of_waitangi
+
+			holy_order_names = { 
+				{ name = "holy_order_fellowship" }
+				{ name = "holy_order_te_ika_a_maui_rangers" }
+			}
+			
+			localization = {
+				#HighGodName
+				HighGodName = patupaiarehe_hobbits
+				HighGodName2 = patupaiarehe_hobbits
+				HighGodName3 = patupaiarehe_hobbits
+				HighGodNameSheHe = CHARACTER_SHEHE_THEY
+				HighGodHerselfHimself = CHARACTER_THEMSELVES
+				HighGodHerHis = CHARACTER_HERHIS_HIS
+				
+				HighGodNamePossessive = patupaiarehe_hobbits_possessive
+				HighGodNameAlternate = patupaiarehe_high_god_name_2
+				HighGodNameAlternatePossessive = patupaiarehe_high_god_name_2_possessive
+			
+				#Creator
+				CreatorName = patupaiarehe_creator_god_name
+				CreatorNamePossessive = patupaiarehe_creator_god_name_possessive
+				CreatorSheHe = CHARACTER_SHEHE_HE
+				CreatorHerHis = CHARACTER_HERHIS_HIS
+				CreatorHerHim = CHARACTER_HERHIM_HIM
+			
+				#HealthGod
+				HealthGodName = patupaiarehe_hobbits
+				HealthGodNamePossessive = patupaiarehe_hobbits_possessive
+				HealthGodSheHe = CHARACTER_SHEHE_THEY
+				HealthGodHerHis = CHARACTER_HERHIS_THEIR
+				HealthGodHerHim = CHARACTER_HERHIM_THEM
+	
+				#WealthGod
+				WealthGodName = patupaiarehe_wealth_god_name
+				WealthGodNamePossessive = patupaiarehe_wealth_god_name_possessive
+				WealthGodSheHe = CHARACTER_SHEHE_THEY
+				WealthGodHerHis = CHARACTER_HERHIS_THEIR
+				WealthGodHerHim = CHARACTER_HERHIM_THEM
+			
+				#HouseholdGod
+				HouseholdGodName = patupaiarehe_hobbits
+				HouseholdGodNamePossessive = patupaiarehe_hobbits_possessive
+				HouseholdGodSheHe = CHARACTER_SHEHE_THEY
+				HouseholdGodHerHis = CHARACTER_HERHIS_THEIR
+				HouseholdGodHerHim = CHARACTER_HERHIM_THEM
+			
+				#FateGod
+				FateGodName = patupaiarehe_hobbits_name
+				FateGodNamePossessive = patupaiarehe_hobbits_possessive
+				FateGodSheHe = CHARACTER_SHEHE_THEY
+				FateGodHerHis = CHARACTER_HERHIS_THEIR
+				FateGodHerHim = CHARACTER_HERHIM_THEM
+			
+				#KnowledgeGod
+				KnowledgeGodName = patupaiarehe_knowledge_god_name
+				KnowledgeGodNamePossessive = patupaiarehe_knowledge_god_name_possessive
+				KnowledgeGodSheHe = CHARACTER_SHEHE_THEY
+				KnowledgeGodHerHis = CHARACTER_HERHIS_THEIR
+				KnowledgeGodHerHim = CHARACTER_HERHIM_THEM
+			
+				#WarGod
+				WarGodName = patupaiarehe_knowledge_god_name
+				WarGodNamePossessive = patupaiarehe_knowledge_god_name
+				WarGodSheHe = CHARACTER_SHEHE_HE
+				WarGodHerHis = CHARACTER_HERHIS_HIS
+				WarGodHerHim = CHARACTER_HERHIM_HIM
+			
+				#TricksterGod
+				TricksterGodName = patupaiarehe_hobbits
+				TricksterGodNamePossessive = patupaiarehe_hobbits_possessive
+				TricksterGodSheHe = CHARACTER_SHEHE_THEY
+				TricksterGodHerHis = CHARACTER_HERHIS_THEIR
+				TricksterGodHerHim = CHARACTER_HERHIM_THEM
+				
+				#NightGod
+				NightGodName = patupaiarehe_hobbits_name
+				NightGodNamePossessive = patupaiarehe_hobbits_possessive
+				NightGodSheHe = CHARACTER_SHEHE_THEY
+				NightGodHerHis = CHARACTER_HERHIS_THEIR
+				NightGodHerHim = CHARACTER_HERHIM_THEM
+			
+				#WaterGod
+				WaterGodName = patupaiarehe_water_god_name
+				WaterGodNamePossessive = patupaiarehe_water_god_name_possessive
+				WaterGodSheHe = CHARACTER_SHEHE_IT
+				WaterGodHerHis = CHARACTER_HERHIS_ITS
+				WaterGodHerHim = CHARACTER_HERHIM_HIT
+				
+				GoodGodNames = {
+					patupaiarehe_hobbits
+					patupaiarehe_creator_god_name
+					patupaiarehe_knowledge_god_name
+				}
+				EvilGodNames = {
+					patupaiarehe_evil_god_name_1
+					patupaiarehe_devil_god_name
+				}
+				
+				DevilName = patupaiarehe_devil_god_name
+				DevilNamePossessive = patupaiarehe_devil_god_name_possessive
+				
+				HouseOfWorship = polynesian_house_of_worship
+				HouseOfWorship2 = polynesian_house_of_worship
+				HouseOfWorship3 = polynesian_house_of_worship
+				HouseOfWorshipPlural = polynesian_house_of_worship_plural
+				ReligiousSymbol = patupaiarehe_religious_symbol
+				ReligiousSymbol2 = patupaiarehe_religious_symbol
+				ReligiousSymbol3 = patupaiarehe_religious_symbol
+				ReligiousText = patupaiarehe_religious_text
+				ReligiousText2 = patupaiarehe_religious_text
+				ReligiousText3 = patupaiarehe_religious_text
+				
+				ReligiousHeadName = patupaiarehe_religious_head_title
+				ReligiousHeadTitleName = patupaiarehe_religious_head_title_name
+			}
+		}
+		te_ture_a_nunuku = { 
+			color =  { 181 230 246 }
+			icon = rakau_momori
+			reformed_icon = rakau_momori
+			
+			
+			doctrine = unreformed_faith_doctrine
+			
+			doctrine = tenet_adorcism
+			doctrine = tenet_pacifism
+			doctrine = tenet_meritocracy
+			
+			# AUS TODO
+			holy_site = kaingaroa
+			holy_site = nz_wellington
+			holy_site = auckland
+			holy_site = christchurch
+			holy_site = kerikeri
+			
+			# Regional Tolerance
+			doctrine = special_doctrine_treaty_of_waitangi
+
+			holy_order_names = {
+				{ name = "holy_order_silence_of_Nunuku" }
+			}
+			
+		}
+	}
 }
+	

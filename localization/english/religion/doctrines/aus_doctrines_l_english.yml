@@ -1,0 +1,145 @@
+﻿l_english:
+
+ # New Standard Doctrines
+ ## Gender Doctrines
+ doctrine_gender_business_name:0 "People's Business"
+ doctrine_gender_business_desc:0 "Although Men and Women are equal in our laws and ways, social cohesion demands they remain to their respective gender roles."
+
+ ## Funeral Doctrines
+ doctrine_funeral_water_burial_name:0 "Water Burial"
+ doctrine_funeral_water_burial_desc:0 "The current of water, be it the greatest ocean or the smallest stream, carries in its flows the spirits of the dead. It is our duty to send them on their way."
+ doctrine_parameter_water_burials_active:2 "Conducting a [funeral|E] increases [vassal|E] Opinion"
+
+ doctrine_funeral_celebration_of_life_name:0 "Celebration of Life"
+ doctrine_funeral_celebration_of_life_desc:0 "Death is not a time of sadness, but a time to celebrate the life of the passed and the joy they brought to our lives. They would want us to be happy, after all."
+ doctrine_parameter_celebration_of_life_funeral:2 "The [funeral|E] [activity|E] will have Feast events and offer many more opportunities to lose [stress|E], but will provide no [piety|E]"
+
+ doctrine_funeral_consecrative_name:0 "Consecrative"
+ doctrine_funeral_consecrative_desc:0 "The honored dead deserved to be remembered for their deeds in the name of [ROOT.Faith.PantheonTerm] and sacrifices for us all. They will be publicly honored in a state ceremony, and then laid to rest in a place where future generations can come to remember them."
+ doctrine_parameter_consecrative_funeral:2 "The [funeral|E] [activity|E] costs more gold and offers more opportunities to gain [legitimacy|E]"
+
+ doctrine_funeral_nature_burial_name:0 "Nature Burial"
+ doctrine_funeral_nature_burial_desc:0 "We arose from the earth, and in death we are returned to the soil. Rather than imprison the body in a casket or destroy it in fire, the body is interred in the earth simply, so it might continue the natural cycle. Plants may be seeded above the location, so life can spring from death."
+ doctrine_parameter_nature_burials_active:0 "The [funeral|E] [activity|E], on conclusion, applies a [county_modifier|E] to the [location|E] of the [activity|E]"
+
+ doctrine_funeral_taboo_name:0 "Taboo"
+ doctrine_funeral_taboo_desc:0 "Death is something to be feared and reviled. The unclean bodies of the deceased must be disposed of quickly, and then those close to them must clean themselves of the whole affair, lest [ROOT.Faith.DeathDeityName] bring ill omens upon them."
+ doctrine_parameter_cannot_do_funeral_activity:0 "Cannot conduct nor attend [funeral|E] [activities|E]"
+
+
+ # Hostility Doctrines
+ anachronous_hostility_doctrine_name:0 "Anachronous Hostility Doctrine"
+ anachronous_hostility_doctrine_desc:0 "Anachronous Hostility Doctrine"
+ indigenous_hostility_doctrine_name:0 "Indigenous Hostility Doctrine"
+ indigenous_hostility_doctrine_desc:0 "Indigenous Hostility Doctrine" 
+
+## Abrahamic Special Doctrines
+#Christian Communions
+ doctrine_christian_communion_name:0 "Christian Denomination"
+ doctrine_christian_communion_desc:0 "Our religious leaders have historically been engaged in inter-faith dialogs to increase cooperation amongst the different Christian denominations."
+
+ communion_anglican_doctrine_name:0 "Anglican Communion"
+ communion_anglican_doctrine_desc:0 "This church is in communion with the Anglican church, founded by the monarchy of England as a via media between Catholic and Protestant doctrine."
+ #communion_bilateral_doctrine_name:0 "Bilateral Communion"
+ #communion_bilateral_doctrine_desc:0 "This church finds the anglican and catholic doctrines to be equally valid, though they may disagree"
+ communion_catholic_doctrine_name:0 "Catholic Communion"
+ communion_catholic_doctrine_desc:0 "This church is in communion with the Catholic church, founded by St. Peter and kept by the Vatican as the one true universal church of Christ."
+ communion_divergent_doctrine_name:0 "Divergent Communion"
+ communion_divergent_doctrine_desc:0 "This church emerged as a product of [Concept('the_event_ate','Deluge')|E] and is in communion with no church other than their own."
+ communion_indigenous_doctrine_name:0 "Indigenous Communion"
+ communion_indigenous_doctrine_desc:0 "This church, by whatever means it started, is uniquely intwined with the ancient practices of native Australasian cultures."
+ communion_protestant_doctrine_name:0 "Protestant Communion"
+ communion_protestant_doctrine_desc:0 "This church shares with others a foundation in the Protestant Reformation, started by Martin Luther and continued by many more."
+ communion_orthodox_doctrine_name:0 "Orthodox Communion"
+ communion_orthodox_doctrine_desc:0 "This church shares similar doctrine with other Eastern churches, each claiming descent of the original and unchanged church of Christ."
+ communion_radical_doctrine_name:0 "Radical Communion"
+ communion_radical_doctrine_desc:0 "This church is entirely seperated from other mainstream communions, and if they even are a Christian faith is the subject of debate."
+ communion_reformed_doctrine_name:0 "Reformed Communion"
+ communion_reformed_doctrine_desc:0 "This church finds its foundation in the teachings of John Calvin, among others."
+ 
+ doctrine_parameter_hostility_override_communion_catholic_doctrine_1: "Considers other Catholic [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_communion_catholic_doctrine: "Considers other Catholic [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_communion_anglican_doctrine_1: "Considers other Anglican [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_communion_anglican_doctrine: "Considers other Anglican [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_communion_bilateral_doctrine_1: "Considers other Bilateral [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_communion_bilateral_doctrine: "Considers other Bilateral [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_communion_indigenous_doctrine_1: "Considers other Indigenous [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_communion_indigenous_doctrine: "Considers other Indigenous [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_communion_protestant_doctrine_1: "Considers other Protestant [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_communion_protestant_doctrine: "Considers other Protestant [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_communion_orthodox_doctrine_1: "Considers other Orthodox [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_communion_orthodox_doctrine: "Considers other Orthodox [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_communion_reformed_doctrine_1: "Considers other Reformed [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_communion_reformed_doctrine: "Considers other Reformed [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+
+#Islam Schools
+ doctrine_islam_school_name:0 "Schools of Thought"
+ doctrine_islam_school_desc:0 "Distanced by both time and space from the centres of the Muslim world, the faithful must decide to keep to their traditions of thought, or make comprimise for peace among the ummah."
+
+ islam_school_sunni_doctrine_name:0 "School of Sunnah"
+ islam_school_sunni_doctrine_desc:0 "Despite the ravages of the Event, we continue to maintain the tradition of the Sunnah, recognize the Khutub Al Sittah as holy and believe the first four Caliphs are the rightful successors of Muhammad."
+
+ islam_school_salaf_doctrine_name:0 "School of Salafi"
+ islam_school_salaf_doctrine_desc:0 "We are tired of these divides over laws and doctrine; we must return to the path of our pious predeccessors. This desert land, far isolated from the bid'ah of the old world shall provide us the perfect chance."
+
+ islam_school_shia_doctrine_name:0 "School of Shi'a"
+ islam_school_shia_doctrine_desc:0 "Through many hardships and times of change, we still hold true that Ali was the rightfully named heir to Muhammad, and it is from his lineage that spiritual authority of the Ummah can be traced."
+ 
+ islam_school_sufi_doctrine_name:0 "School of Sufis"
+ islam_school_sufi_doctrine_desc:0 "The arguments of succession have blinded Muslims to the true meaning of Islam; to seek a true personal experiance with Allah. It is the difference in thought that makes our Ummah stronger, not blind obedience to a singular doctrine."
+ 
+ islam_school_straya_doctrine_name:0 "School of Straya"
+ islam_school_straya_doctrine_desc:0 "Our faith is defined by its genesis in the throes of the Event and the shaping of Oceania, rather than tracing its origin to far off lands. Our interpretation of Islam has made us heretics to other Muslims, but we will wear this label with pride."
+
+ doctrine_parameter_hostility_override_islam_school_sunni_doctrine_1: "Considers other Sunni-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_islam_school_sunni_doctrine: "Considers other Sunni-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_islam_school_salaf_doctrine_1: "Considers other Salafi-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_islam_school_salaf_doctrine: "Considers other Salafi-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_islam_school_shia_doctrine_1: "Considers other Shia-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_islam_school_shia_doctrine: "Considers other Shia-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_islam_school_sufi_doctrine_1: "Considers other Sufi-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_islam_school_sufi_doctrine: "Considers other Sufi-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_islam_school_straya_doctrine_1: "Considers other Straya-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_islam_school_straya_doctrine: "Considers other Straya-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+
+# Judaism
+
+ special_doctrine_shema_yisrael_name:0 "Shema Yisrael"
+ special_doctrine_shema_yisrael_desc:0 "Although we Jews may disagree on the particulars of each other's practices, we are united in our worship of the One God of Israel. We must set aside our differences in these strange times, for we are all children of Israel."
+ doctrine_parameter_hostility_override_special_doctrine_shema_yisrael: "$doctrine_parameter_hostility_override_same_doctrine$"
+
+# Universal
+ special_doctrine_progressive_revelation_name:0 "Progressive Revelation"
+ special_doctrine_progressive_revelation_desc:0 "All religions are part of the same universal spiritual truth, which has merely been expressed in different ways by different teachers. Therefore, we should treat followers of other traditions with kindness and understanding."
+
+ special_doctrine_supreme_being_name:0 "Masonic Influence"
+ special_doctrine_supreme_being_desc:0 "Our faith has its origins intertwined with the enigmatic orders of Freemasonry. While members of the faith may or may not participate in these fraternities, there is no denying their influence on our rites and practices. Our relation to these Masonic bodies has given our faith some common ground with others scattered across the world who are like us in this way, resulting in a unique interfaith tolerance."
+ 
+## Dharmic Special Doctrines
+#nanakapanthi (Sikh)
+ doctrine_sikh_tolerance_name:0 "sikh tolerance"
+ special_doctrine_ik_onkar_name:0 "Ik Onkar"
+ special_doctrine_ik_onkar_desc:0 "There is only one Creator; this is a central tenet of Sikh faith. With this in mind, new and old relationships alike have blossomed in these strange times, and shown us that there are those among our diverse neighbors who are not necessarily our enemies." 
+ doctrine_parameter_hostility_override_special_doctrine_ik_onkar:0 "Considers Sikh [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]" 
+
+ # Apostate
+ special_doctrine_apostate_name:0 "Apostate"
+ special_doctrine_apostate_desc:0 "Though our faith might once have fallen in line with more traditional theologies, our divergent beliefs have caused others to brand us Apostates."
+
+
+## FOLKLORIC
+
+ doctrine_parameter_diggy_diggy_faith: "Members of Faith may perform the Mining Activity"
+
+ doctrine_parameter_faith_has_corroboree: "Members of Faith may perform the Corroboree Activity"
+
+ ifs_override_doctrine_group_name: ""
+ ifs_override_doctrine_name:0 "Inter-Faith Services Override"
+ ifs_override_doctrine_desc:0 "Inter-Faith Services Override"
+
+## REGIONAL TOLERANCE DOCTRINES
+ doctrine_parameter_hostility_override_same_doctrine: "Considers other [faiths|E] with the same doctrine to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_regional_tolerance_name: "Regional Tolerance"
+ special_doctrine_treaty_of_waitangi_name: "Treaty of Waitangi"
+ special_doctrine_treaty_of_waitangi_desc: "The ancient peace purchased at Waitangi has led to understanding between the peoples of Aotearoa New Zealand. Time and isolation have created shared traditions, and tolerance - by necessity, if nothing else."
+ doctrine_parameter_hostility_override_special_doctrine_treaty_of_waitangi: "$doctrine_parameter_hostility_override_same_doctrine$"

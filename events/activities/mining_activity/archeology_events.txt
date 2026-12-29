@@ -1,0 +1,2277 @@
+﻿namespace = archaeology
+
+#test event
+# archaeology.2 = {
+#  	type = activity_event
+#  	title = archaeology.2.t
+#  	desc = {
+#  		desc = archaeology.2.desc.intro
+#  		first_valid = {
+#  			triggered_desc = {
+#  				trigger = {
+#  					faith = { has_doctrine = special_doctrine_is_christian_faith }
+#  				}
+#  				desc = archaeology.2.desc.christian
+#  			}
+#  			desc = archaeology.2.desc.fallback
+#  		}
+#  		desc = archaeology.2.desc.outro
+#  	}
+#  	theme = pilgrimage_destination
+#  	override_background = { reference = market }
+#  	left_portrait = {
+#  		character = root
+#  		animation = thinking
+#  	}
+#  	trigger = {
+#  		scope:activity = {
+#  			has_activity_option = {
+#  				category = special_type
+#  				option = mining_type_archaeology
+#  			}
+#  		}
+#  	}
+#  	artifact = {
+#  		target = scope:minor_artifact
+#  		position = lower_center_portrait
+#  	}
+ 	
+#  	immediate = {
+#  		location = { save_scope_as = relic_location }
+#  		hidden_effect_new_object = {
+#  			create_artifact = {
+#  				name = minor_artifact_artifact
+#  				description = minor_artifact_artifact_desc
+# 				type = miscellaneous
+#  				visuals = book #replace with something else
+#  				modifier = artifact_monthly_piety_2_modifier
+#  				modifier = artifact_diplomacy_1_modifier
+#  				save_scope_as = minor_artifact
+#  			}
+#  		}
+#  	}
+#  	weight_multiplier = {
+#  		base = 1
+#  		modifier = {
+#  			factor = 2
+#  			scope:activity = {
+#  				has_activity_option = {
+#  					category = special_type
+#  					option = mining_type_archaeology
+#  				}
+#  			}
+#  		}
+#  	}
+#  	#Buy
+#  	option = {
+#  		name = archaeology.2.a
+#  		bonus_to_all_types_effect = yes
+#  		involved_activity ?= {
+#  			add_activity_log_entry = {
+#  				key = pilgrimage_acquired_relic_log
+#  				tags = { relic }
+#  				score = 50
+#  				character = root
+#  				artifact = scope:newly_created_artifact
+#  				location = scope:relic_location
+#  				show_in_conclusion = yes
+#  				# Effects
+#  				root = { pilgrimage_6770_relic_effect = yes }
+#  				#scope:minor_artifact = { set_owner = root }
+#  			}
+#  		}
+#  		stress_impact = {
+#  			lazy = minor_stress_impact_gain
+#  		}
+#  		ai_chance = {
+#  			base = 100
+#  			modifier = {
+#  				factor = 0
+#  				OR = {
+#  					has_trait = lazy
+#  				}
+#  			}
+#  		}
+#  	}
+#  	#Nah
+#  	option = {
+#  		name = archaeology.2.c
+#  		stress_impact = {
+#  			zealous = minor_stress_impact_gain
+#  		}
+#  		ai_chance = {
+#  			base = 100
+#  			modifier = {
+#  				factor = 0
+#  				has_trait = zealous
+#  			}
+#  		}
+#  	}
+#  	#Is this... a real piece?
+#  	option = {
+#  		name = archaeology.2.d
+#  		trigger = { learning >= high_skill_rating }
+#  		bonus_to_all_types_effect = yes
+#  		if = {
+#  			limit = { has_lifestyle = learning_lifestyle }
+#  			add_learning_lifestyle_xp = major_lifestyle_experience
+#  		}
+#  		else = {
+#  			add_character_modifier = keen_eye_modifier
+#  		}
+#  		stress_impact = {
+#  			base = major_stress_impact_loss
+#  			zealous = medium_stress_impact_gain
+#  		}
+#  		ai_chance = {
+#  			base = 100
+#  			modifier = {
+#  				factor = 0
+#  				has_trait = zealous
+#  			}
+#  		}
+#  	}
+#  	after = {
+#  	}
+# }
+
+#Decide if you're going to excavate
+archaeology.10 = {
+	type = activity_event
+	title = archaeology.10.t
+	desc = {
+		desc = archaeology.10.desc.intro
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					faith = {
+						religion = { is_in_family = rf_anachronous }
+					}
+				}
+				desc = archaeology.10.desc.anachronous
+			}
+			desc = archaeology.10.desc.fallback
+		}
+		desc = archaeology.10.desc.outro
+	}
+	theme = pilgrimage_destination
+	override_background = { reference = market } #TODO replace with cave?
+	left_portrait = {
+		character = root
+		animation = thinking
+	}
+	trigger = {
+		scope:activity = {
+			has_activity_option = {
+				category = special_type
+				option = mining_type_archaeology
+			}
+		}
+	}
+	cooldown = { months = 3 }
+	immediate = {
+		location = { save_scope_as = relic_location }
+	}
+	weight_multiplier = {
+		base = 1
+		modifier = {
+			factor = 2
+			scope:activity = {
+				has_activity_option = {
+					category = special_type
+					option = mining_type_archaeology
+				}
+			}
+		}
+	}
+	#Excavate!
+	option = {
+		name = archaeology.10.a
+		bonus_to_all_types_effect = yes #replace with arch bonus only
+		#involved_activity ?= {
+		#	add_activity_log_entry = {
+		#		key = pilgrimage_acquired_relic_log
+		#		tags = { relic }
+		#		score = 50
+		#		character = root
+		#		artifact = scope:newly_created_artifact
+		#		location = scope:relic_location
+		#		show_in_conclusion = yes
+		#		# Effects
+		#		root = { pilgrimage_6770_relic_effect = yes }
+		#		#scope:minor_artifact = { set_owner = root }
+		#	}
+		#}
+		random_list = {
+			50 = {
+				trigger_event = {
+					id = archaeology.101 #cheap trinket
+					days = 10
+				}
+			}
+			25 = {
+				trigger_event = {
+					id = archaeology.102 #nothing :(
+					days = 10
+				}
+			}
+			14 = {
+				trigger_event = {
+					id = archaeology.103 #cool thingy
+					days = 10
+				}
+			}
+			8 = {
+				trigger_event = {
+					id = archaeology.104 #awesome stuff
+					days = 10
+				}
+			}
+			3 = {
+				trigger_event = {
+					id = archaeology.105 #very rare artifact
+					days = 10
+				}
+			}
+		}
+		stress_impact = {
+			lazy = minor_stress_impact_gain
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_trait = lazy
+				}
+			}
+		}
+	}
+	#Nah
+	option = {
+		name = archaeology.10.b
+		stress_impact = {
+			base = medium_stress_impact_loss
+			lazy = major_stress_impact_loss
+			zealous = minor_stress_impact_gain
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				has_trait = zealous
+			}
+		}
+	}
+	#Is this... a real piece?
+	#option = {
+	#	name = pilgrimage.6770.d
+	#	trigger = { learning >= high_skill_rating }
+	#	bonus_to_all_types_effect = yes
+	#	if = {
+	#		limit = { has_lifestyle = learning_lifestyle }
+	#		add_learning_lifestyle_xp = major_lifestyle_experience
+	#	}
+	#	else = {
+	#		add_character_modifier = keen_eye_modifier
+	#	}
+	#	stress_impact = {
+	#		base = major_stress_impact_loss
+	#		zealous = medium_stress_impact_gain
+	#	}
+	#	ai_chance = {
+	#		base = 100
+	#		modifier = {
+	#			factor = 0
+	#			has_trait = zealous
+	#		}
+	#	}
+	#}
+	after = {
+
+	}
+}
+
+####Spawn artifacts!
+archaeology.101 = { #cheap trinket
+	type = activity_event
+	title = archaeology.101.t
+	desc = {
+		desc = archaeology.101.desc.intro
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					faith = {
+						religion = { is_in_family = rf_anachronous }
+					}
+				}
+				desc = archaeology.101.desc.anachronous
+			}
+			desc = archaeology.101.desc.fallback
+		}
+		desc = archaeology.101.desc.outro
+	}
+	theme = pilgrimage_destination
+	override_background = { reference = market } #replace with cave
+	left_portrait = {
+		character = root
+		animation = thinking
+	}
+	#trigger = {
+	#	scope:activity = {
+	#		has_activity_option = {
+	#			category = special_type
+	#			option = mining_type_archaeology
+	#		}
+	#	}
+	#}
+	artifact = {
+		target = scope:archaeology_item
+		position = lower_center_portrait
+	}
+	
+	immediate = {
+		location = { save_scope_as = relic_location }
+		
+		random_list = {
+			###Tier: common
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_broken_cog
+						description = archaeology_item_broken_cog_desc
+						type = miscellaneous
+						visuals = medallion
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_learning_lifestyle_xp_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_numerological_plate
+						description = archaeology_item_numerological_plate_desc
+						type = miscellaneous
+						visuals = cabinet_trinket
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_versatile_helvetic_blade
+						description = archaeology_item_versatile_helvetic_blade_desc
+						type = dagger
+						visuals = dagger
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_iridescent_disk
+						description = archaeology_item_iridescent_disk_desc
+						type = miscellaneous
+						visuals = medallion
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_betting_chips_poker_chips
+						description = archaeology_item_betting_chips_poker_chips_desc
+						type = miscellaneous
+						visuals = brooch
+						modifier = artifact_stewardship_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_yellow_book_of_names
+						description = archaeology_item_yellow_book_of_names_desc
+						type = miscellaneous
+						visuals = book
+						modifier = artifact_learning_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_articulated_idol
+						description = archaeology_item_articulated_idol_desc
+						type = miscellaneous
+						visuals = pocket_figurine
+						modifier = artifact_stress_gain_1_modifier
+						modifier = artifact_child_opinion_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_kitchen_sarcophagus
+						description = archaeology_item_kitchen_sarcophagus_desc
+						type = miscellaneous
+						visuals = cabinet_trinket
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_antedilluvian_silk
+						description = archaeology_item_antedilluvian_silk_desc
+						type = miscellaneous
+						visuals = fabric_roll
+						modifier = artifact_monthly_prestige_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_glitterdust
+						description = archaeology_item_glitterdust_desc
+						type = miscellaneous
+						visuals = pocket_pouch
+						modifier = artifact_diplomacy_2_modifier
+						modifier = artifact_owned_scheme_secrecy_add_2_negative_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_broken_revolver
+						description = archaeology_item_broken_revolver_desc
+						type = regalia
+						visuals = pocket_fancy_case
+						modifier = artifact_monthly_prestige_1_modifier
+						modifier = artifact_martial_2_modifier						
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_copper_and_lead_teeth
+						description = archaeology_item_copper_and_lead_teeth_desc
+						type = miscellaneous
+						visuals = pocket_basic_case
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_ancient_amber
+						description = archaeology_item_ancient_amber_desc
+						type = miscellaneous
+						visuals = small_box
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_handheld_chronometer
+						description = archaeology_item_handheld_chronometer_desc
+						type = miscellaneous
+						visuals = medallion
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_onyx_sphere
+						description = archaeology_item_onyx_sphere_desc
+						type = miscellaneous
+						visuals = cabinet_trinket
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_avian_statue_
+						description = archaeology_item_avian_statue__desc
+						type = miscellaneous
+						visuals = statuette
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_general_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_antediluvian_coin
+						description = archaeology_item_antediluvian_coin_desc
+						type = miscellaneous
+						visuals = brooch
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_stewardship_lifestyle_xp_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_general_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_dumbbell
+						description = archaeology_item_dumbbell_desc
+						type = miscellaneous
+						visuals = pocket_basic_case
+						modifier = artifact_duel_weapon_3_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_general_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_loyal_pet_s_collar_
+						description = archaeology_item_loyal_pet_s_collar__desc
+						type = miscellaneous
+						visuals = pocket_basic_case
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_industrialist_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_courage_reactor
+						description = archaeology_item_courage_reactor_desc
+						type = miscellaneous
+						visuals = cabinet_trinket
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_industrialist_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_mechanical_heart
+						description = archaeology_item_mechanical_heart_desc
+						type = miscellaneous
+						visuals = chest
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_natural_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_predator_s_tooth
+						description = archaeology_item_predator_s_tooth_desc
+						type = miscellaneous
+						visuals = bone
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_martial_lifestyle_xp_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_natural_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_prehistoric_flora
+						description = archaeology_item_prehistoric_flora_desc
+						type = miscellaneous
+						visuals = flowers
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_natural_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_kaleidoscopic_spirit_remains
+						description = archaeology_item_kaleidoscopic_spirit_remains_desc
+						type = miscellaneous
+						visuals = pocket_fancy_case
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_religious_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_pottery_fragment
+						description = archaeology_item_pottery_fragment_desc
+						type = miscellaneous
+						visuals = pocket_basic_case
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_diplomacy_lifestyle_xp_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					#NOT = {
+					#	is_interested_in_saurian_archaeology_trigger = yes
+					#}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_common = yes
+					create_artifact = {
+						name = archaeology_item_sauric_idol
+						description = archaeology_item_sauric_idol_desc
+						type = miscellaneous
+						visuals = pocket_figurine
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			##generic
+			#1 = {
+			#	modifier = {
+			#		NOT = {
+			#			is_interested_in_general_archaeology_trigger = yes
+			#		}
+			#		factor = 0
+			#	}
+			#	hidden_effect_new_object = {
+			#		set_artifact_rarity_common = yes
+			#		create_artifact = {
+			#			name = archaeology_item_common_general_artifact
+			#			description = archaeology_item_common_general_artifact_desc
+			#			type = miscellaneous
+			#			visuals = pocket_basic_case
+			#			modifier = artifact_monthly_piety_1_modifier
+			#			wealth = scope:wealth
+			#			quality = scope:quality
+			#			save_scope_as = archaeology_item
+			#		}
+			#	}
+			#}
+    
+
+			
+			
+		}
+	}
+	weight_multiplier = {
+		base = 1
+		modifier = {
+			factor = 2
+			scope:activity = {
+				has_activity_option = {
+					category = special_type
+					option = mining_type_archaeology
+				}
+			}
+		}
+	}
+	#Jackpot!
+	option = {
+		name = archaeology.101.a
+		bonus_to_all_types_effect = yes
+		involved_activity ?= {
+			add_activity_log_entry = {
+				key = pilgrimage_acquired_common_log
+				tags = { relic } #?
+				score = 50
+				character = root
+				artifact = scope:archaeology_item
+				location = scope:relic_location
+				show_in_conclusion = yes
+				# Effects
+				#not sure what this does
+				#root = { pilgrimage_6770_relic_effect = yes }
+				#scope:minor_artifact = { set_owner = root }
+			}
+		}
+		stress_impact = {
+			lazy = minor_stress_impact_gain
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_trait = lazy
+				}
+			}
+		}
+	}
+	#Is this... a real piece?
+	option = {
+		name = archaeology.101.b
+		trigger = { learning >= high_skill_rating }
+		bonus_to_all_types_effect = yes
+		if = {
+			limit = { has_lifestyle = learning_lifestyle }
+			add_learning_lifestyle_xp = major_lifestyle_experience
+		}
+		else = {
+			add_character_modifier = keen_eye_modifier
+		}
+		stress_impact = {
+			base = major_stress_impact_loss
+			zealous = medium_stress_impact_gain
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				has_trait = zealous
+			}
+		}
+	}
+	
+	option = {
+		name = archaeology.101.c
+		bonus_to_all_types_effect = yes
+		
+		random_list = {
+			40 = {
+				trigger_event = {
+					id = archaeology.101 #cheap trinket
+					days = 10
+				}
+			}
+			35 = {
+				trigger_event = {
+					id = archaeology.102 #nothing :(
+					days = 10
+				}
+			}
+			14 = {
+				trigger_event = {
+					id = archaeology.103 #cool thingy
+					days = 10
+				}
+			}
+			8 = {
+				trigger_event = {
+					id = archaeology.104 #awesome stuff
+					days = 10
+				}
+			}
+			3 = {
+				trigger_event = {
+					id = archaeology.105 #very rare artifact
+					days = 10
+				}
+			}
+		}
+		
+		stress_impact = {
+			base = major_stress_impact_gain
+		}
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 20
+				has_trait = zealous
+			}
+		}
+	}
+	
+	after = {
+
+	}
+}
+
+
+####Nothing here :(
+archaeology.102 = {
+	type = activity_event
+	title = archaeology.102.t
+	desc = {
+		desc = archaeology.102.desc.intro
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					faith = {
+						religion = { is_in_family = rf_anachronous }
+					}
+				}
+				desc = archaeology.102.desc.anachronous
+			}
+			desc = archaeology.102.desc.fallback
+		}
+		desc = archaeology.102.desc.outro
+	}
+	theme = pilgrimage_destination
+	override_background = { reference = market } #replace with cave
+	left_portrait = {
+		character = root
+		animation = thinking
+	}
+	#trigger = {
+	#	scope:activity = {
+	#		has_activity_option = {
+	#			category = special_type
+	#			option = mining_type_archaeology
+	#		}
+	#	}
+	#}
+	artifact = {
+		target = scope:common
+		position = lower_center_portrait
+	}
+	
+	immediate = {
+	}
+	weight_multiplier = {
+		base = 1
+		modifier = {
+			factor = 2
+			scope:activity = {
+				has_activity_option = {
+					category = special_type
+					option = mining_type_archaeology
+				}
+			}
+		}
+	}
+	#Nothing here :(
+	option = {
+		name = archaeology.102.a
+		stress_impact = {
+			ambitious = minor_stress_impact_gain
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+	
+	option = {
+		name = archaeology.102.c
+		
+		random_list = {
+			40 = {
+				trigger_event = {
+					id = archaeology.101 #cheap trinket
+					days = 10
+				}
+			}
+			35 = {
+				trigger_event = {
+					id = archaeology.102 #nothing :(
+					days = 10
+				}
+			}
+			14 = {
+				trigger_event = {
+					id = archaeology.103 #cool thingy
+					days = 10
+				}
+			}
+			8 = {
+				trigger_event = {
+					id = archaeology.104 #awesome stuff
+					days = 10
+				}
+			}
+			3 = {
+				trigger_event = {
+					id = archaeology.105 #very rare artifact
+					days = 10
+				}
+			}
+		}
+		
+		stress_impact = {
+			base = medium_stress_impact_gain
+		}
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 100
+				has_trait = zealous
+			}
+		}
+	}
+
+	after = {
+
+	}
+}
+
+archaeology.103 = { #masterwork
+	type = activity_event
+	title = archaeology.103.t
+	desc = {
+		desc = archaeology.103.desc.intro
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					faith = {
+						religion = { is_in_family = rf_anachronous }
+					}
+				}
+				desc = archaeology.103.desc.anachronous
+			}
+			desc = archaeology.103.desc.fallback
+		}
+		desc = archaeology.103.desc.outro
+	}
+	theme = pilgrimage_destination
+	override_background = { reference = market } #replace with cave
+	left_portrait = {
+		character = root
+		animation = thinking
+	}
+	artifact = {
+		target = scope:archaeology_item
+		position = lower_center_portrait
+	}
+	
+	immediate = {
+		location = { save_scope_as = relic_location }
+		
+		random_list = {
+			###Tier: masterwork
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_masterwork = yes
+					create_artifact = {
+						name = archaeology_item_graphic_manuscript_
+						description = archaeology_item_graphic_manuscript__desc
+						type = miscellaneous
+						visuals = pocket_book
+						modifier = artifact_monthly_piety_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_masterwork = yes
+					create_artifact = {
+						name = archaeology_item_sealed_flask_of_cola
+						description = archaeology_item_sealed_flask_of_cola_desc
+						type = miscellaneous
+						visuals = flask
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_masterwork = yes
+					create_artifact = {
+						name = archaeology_item_standardizing_ribbon
+						description = archaeology_item_standardizing_ribbon_desc
+						type = miscellaneous
+						visuals = cabinet_trinket
+						modifier = artifact_learning_1_modifier
+						modifier = artifact_monthly_stewardship_lifestyle_xp_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_masterwork = yes
+					create_artifact = {
+						name = archaeology_item_waterfowl_effigy
+						description = archaeology_item_waterfowl_effigy_desc
+						type = miscellaneous
+						visuals = animal_trinket
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_general_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_masterwork = yes
+					create_artifact = {
+						name = archaeology_item_petrified_fairy
+						description = archaeology_item_petrified_fairy_desc
+						type = miscellaneous
+						visuals = statuette
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_general_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_masterwork = yes
+					create_artifact = {
+						name = archaeology_item_game_pieces
+						description = archaeology_item_game_pieces_desc
+						type = miscellaneous
+						visuals = fp2_2p_chess_board
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_general_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_masterwork = yes
+					create_artifact = {
+						name = archaeology_item_harp_of_the_west
+						description = archaeology_item_harp_of_the_west_desc
+						type = miscellaneous
+						visuals = pocket_fancy_case
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_1_modifier
+						modifier = artifact_befriend_scheme_phase_duration_add_4_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_general_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_masterwork = yes
+					create_artifact = {
+						name = archaeology_item_antediluvian_cutlery
+						description = archaeology_item_antediluvian_cutlery_desc
+						type = miscellaneous
+						visuals = pocket_basic_case
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_industrialist_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_masterwork = yes
+					create_artifact = {
+						name = archaeology_item_fordite_jewel
+						description = archaeology_item_fordite_jewel_desc
+						type = miscellaneous
+						visuals = necklace
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					#NOT = {
+					#	is_interested_in_saurian_archaeology_trigger = yes
+					#}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_masterwork = yes
+					create_artifact = {
+						name = archaeology_item_spiral_squid_s_shell
+						description = archaeology_item_spiral_squid_s_shell_desc
+						type = miscellaneous
+						visuals = rock
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					#NOT = {
+					#	is_interested_in_saurian_archaeology_trigger = yes
+					#}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_masterwork = yes
+					create_artifact = {
+						name = archaeology_item_primordial_ocean_spirit
+						description = archaeology_item_primordial_ocean_spirit_desc
+						type = miscellaneous
+						visuals = rock
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_3_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+			
+			##generic
+			#1 = {
+			#	modifier = {
+			#		NOT = {
+			#			is_interested_in_general_archaeology_trigger = yes
+			#		}
+			#		factor = 0
+			#	}
+			#	hidden_effect_new_object = {
+			#		set_artifact_rarity_masterwork = yes
+			#		create_artifact = {
+			#			name = archaeology_item_masterwork_general_artifact
+			#			description = archaeology_item_masterwork_general_artifact_desc
+			#			type = miscellaneous
+			#			visuals = pocket_fancy_case
+			#			modifier = artifact_monthly_piety_1_modifier
+			#			modifier = artifact_learning_1_modifier
+			#			wealth = scope:wealth
+			#			quality = scope:quality
+			#			save_scope_as = archaeology_item
+			#		}
+			#	}
+			#}
+			
+		}
+	}
+	weight_multiplier = {
+		base = 1
+		modifier = {
+			factor = 2
+			scope:activity = {
+				has_activity_option = {
+					category = special_type
+					option = mining_type_archaeology
+				}
+			}
+		}
+	}
+	#Jackpot!
+	option = {
+		name = archaeology.103.a
+		bonus_to_all_types_effect = yes
+		involved_activity ?= {
+			add_activity_log_entry = {
+				key = pilgrimage_acquired_masterwork_item_log
+				tags = { relic } #?
+				score = 75
+				character = root
+				artifact = scope:archaeology_item
+				location = scope:relic_location
+				show_in_conclusion = yes
+				# Effects
+				#not sure what this does
+				#root = { pilgrimage_6770_relic_effect = yes }
+				#scope:minor_artifact = { set_owner = root }
+			}
+		}
+		stress_impact = {
+			lazy = minor_stress_impact_gain
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_trait = lazy
+				}
+			}
+		}
+	}
+	#Is this... a real piece?
+	option = {
+		name = archaeology.103.b
+		trigger = { learning >= high_skill_rating }
+		bonus_to_all_types_effect = yes
+		if = {
+			limit = { has_lifestyle = learning_lifestyle }
+			add_learning_lifestyle_xp = major_lifestyle_experience
+		}
+		else = {
+			add_character_modifier = keen_eye_modifier
+		}
+		stress_impact = {
+			base = major_stress_impact_loss
+			zealous = medium_stress_impact_gain
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				has_trait = zealous
+			}
+		}
+	}
+	
+	option = {
+		name = archaeology.103.c
+		bonus_to_all_types_effect = yes
+		
+		random_list = {
+			40 = {
+				trigger_event = {
+					id = archaeology.101 #cheap trinket
+					days = 10
+				}
+			}
+			35 = {
+				trigger_event = {
+					id = archaeology.102 #nothing :(
+					days = 10
+				}
+			}
+			14 = {
+				trigger_event = {
+					id = archaeology.103 #cool thingy
+					days = 10
+				}
+			}
+			8 = {
+				trigger_event = {
+					id = archaeology.104 #awesome stuff
+					days = 10
+				}
+			}
+			3 = {
+				trigger_event = {
+					id = archaeology.105 #very rare artifact
+					days = 10
+				}
+			}
+		}
+		
+		stress_impact = {
+			base = major_stress_impact_gain
+		}
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 20
+				has_trait = zealous
+			}
+		}
+	}
+	
+	after = {
+
+	}
+}
+
+archaeology.104 = { #famed
+	type = activity_event
+	title = archaeology.104.t
+	desc = {
+		desc = archaeology.104.desc.intro
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					faith = {
+						religion = { is_in_family = rf_anachronous }
+					}
+				}
+				desc = archaeology.104.desc.anachronous
+			}
+			desc = archaeology.104.desc.fallback
+		}
+		desc = archaeology.104.desc.outro
+	}
+	theme = pilgrimage_destination
+	override_background = { reference = market } #replace with cave
+	left_portrait = {
+		character = root
+		animation = thinking
+	}
+	artifact = {
+		target = scope:archaeology_item
+		position = lower_center_portrait
+	}
+	
+	immediate = {
+		location = { save_scope_as = relic_location }
+		
+		random_list = {
+		###Tier: famed
+
+			# 1 = {
+			# 	modifier = {
+			# 		NOT = {
+			# 			is_interested_in_anachronous_archaeology_trigger = yes
+			# 		}
+			# 		factor = 0
+			# 	}
+			# 	hidden_effect_new_object = {
+			# 		set_artifact_rarity_famed = yes
+			# 		create_artifact = {
+			# 			name = archaeology_item_shaded_spectacles
+			# 			description = archaeology_item_shaded_spectacles_desc
+			# 			type = helmet
+			# 			visuals = pocket_basic_case
+			# 			modifier = artifact_monthly_prestige_3_modifier
+			# 			modifier = artifact_intrigue_1_modifier
+			# 			modifier = artifact_attraction_opinion_2_modifier
+			# 			modifier = artifact_seduce_scheme_phase_duration_add_4_modifier
+			# 			wealth = scope:wealth
+			# 			quality = scope:quality
+
+						
+			# 			save_scope_as = archaeology_item
+			# 		}
+			# 	}
+			# 	scope:archaeology_item = {
+			# 		set_variable = {
+			# 			name = sunglasses_var
+			# 			value = yes
+			# 		}
+			# 	}				
+			# }
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_famed = yes
+					create_artifact = {
+						name = archaeology_item_sorcerous-guitar
+						description = archaeology_item_sorcerous-guitar_desc
+						type = miscellaneous
+						visuals = wall_shield
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_3_modifier
+						modifier = artifact_courting_scheme_phase_duration_add_4_modifier
+						modifier = artifact_court_grandeur_baseline_add_3_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_industrialist_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_famed = yes
+					create_artifact = {
+						name = archaeology_item_searean_tome
+						description = archaeology_item_searean_tome_desc
+						type = miscellaneous
+						visuals = book
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_2_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_religious_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_famed = yes
+					create_artifact = {
+						name = archaeology_item_oracle_s_onyx_sphere_
+						description = archaeology_item_oracle_s_onyx_sphere__desc
+						type = miscellaneous
+						visuals = medium_box
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_2_modifier
+						modifier = artifact_enemy_hostile_scheme_success_chance_add_minus_10_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				modifier = {
+					#NOT = {
+					#	is_interested_in_saurian_archaeology_trigger = yes
+					#}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_famed = yes
+					create_artifact = {
+						name = archaeology_item_saurian_tooth
+						description = archaeology_item_saurian_tooth_desc
+						type = miscellaneous
+						visuals = tusk
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_2_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+		##generic
+		#	1 = {
+		#		modifier = {
+		#			NOT = {
+		#				is_interested_in_general_archaeology_trigger = yes
+		#			}
+		#			factor = 0
+		#		}
+		#		hidden_effect_new_object = {
+		#			set_artifact_rarity_famed = yes
+		#			create_artifact = {
+		#				name = archaeology_item_famed_general_artifact
+		#				description = archaeology_item_famed_general_artifact_desc
+		#				type = miscellaneous
+		#				visuals = pocket_fancy_case
+		#				modifier = artifact_monthly_piety_2_modifier
+		#			modifier = artifact_learning_1_modifier
+		#				wealth = scope:wealth
+		#				quality = scope:quality
+		#				save_scope_as = archaeology_item
+		#			}
+		#		}
+		#	}
+		}
+	}
+	weight_multiplier = {
+		base = 1
+		modifier = {
+			factor = 2
+			scope:activity = {
+				has_activity_option = {
+					category = special_type
+					option = mining_type_archaeology
+				}
+			}
+		}
+	}
+	#Jackpot!
+	option = {
+		name = archaeology.104.a
+		bonus_to_all_types_effect = yes
+		involved_activity ?= {
+			add_activity_log_entry = {
+				key = pilgrimage_acquired_famed_item_log
+				tags = { relic } #?
+				score = 100
+				character = root
+				artifact = scope:archaeology_item
+				location = scope:relic_location
+				show_in_conclusion = yes
+				# Effects
+				#not sure what this does
+				#root = { pilgrimage_6770_relic_effect = yes }
+				#scope:minor_artifact = { set_owner = root }
+			}
+		}
+		stress_impact = {
+			lazy = minor_stress_impact_gain
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_trait = lazy
+				}
+			}
+		}
+	}
+	#Is this... a real piece?
+	option = {
+		name = archaeology.104.b
+		trigger = { learning >= high_skill_rating }
+		bonus_to_all_types_effect = yes
+		if = {
+			limit = { has_lifestyle = learning_lifestyle }
+			add_learning_lifestyle_xp = major_lifestyle_experience
+		}
+		else = {
+			add_character_modifier = keen_eye_modifier
+		}
+		stress_impact = {
+			base = major_stress_impact_loss
+			zealous = medium_stress_impact_gain
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				has_trait = zealous
+			}
+		}
+	}
+	
+	option = {
+		name = archaeology.104.c
+		bonus_to_all_types_effect = yes
+		
+		random_list = {
+			40 = {
+				trigger_event = {
+					id = archaeology.101 #cheap trinket
+					days = 10
+				}
+			}
+			35 = {
+				trigger_event = {
+					id = archaeology.102 #nothing :(
+					days = 10
+				}
+			}
+			14 = {
+				trigger_event = {
+					id = archaeology.103 #cool thingy
+					days = 10
+				}
+			}
+			8 = {
+				trigger_event = {
+					id = archaeology.104 #awesome stuff
+					days = 10
+				}
+			}
+			3 = {
+				trigger_event = {
+					id = archaeology.105 #very rare artifact
+					days = 10
+				}
+			}
+		}
+		
+		stress_impact = {
+			base = massive_stress_impact_gain
+		}
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 20
+				has_trait = zealous
+			}
+		}
+	}
+	after = {
+
+	}
+}
+
+archaeology.105 = { #Illustrious
+	type = activity_event
+	title = archaeology.105.t
+	desc = {
+		desc = archaeology.105.desc.intro
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					faith = {
+						religion = { is_in_family = rf_anachronous }
+					}
+				}
+				desc = archaeology.105.desc.anachronous
+			}
+			desc = archaeology.105.desc.fallback
+		}
+		desc = archaeology.105.desc.outro
+	}
+	theme = pilgrimage_destination
+	override_background = { reference = market } #replace with cave
+	left_portrait = {
+		character = root
+		animation = thinking
+	}
+	artifact = {
+		target = scope:archaeology_item
+		position = lower_center_portrait
+	}
+	
+	immediate = {
+		location = { save_scope_as = relic_location }
+		
+		random_list = {
+    
+		###Tier: illustrious
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_anachronous_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_illustrious = yes
+					create_artifact = {
+						name = archaeology_item_impossibly_complex_machine
+						description = archaeology_item_impossibly_complex_machine_desc
+						type = miscellaneous
+						visuals = fp2_armillary_sphere
+						modifier = artifact_monthly_piety_5_modifier
+						modifier = artifact_monthly_prestige_5_modifier
+						modifier = artifact_learning_2_modifier
+						modifier = artifact_monthly_learning_lifestyle_xp_1_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+
+			1 = {
+				modifier = {
+					NOT = {
+						is_interested_in_religious_archaeology_trigger = yes
+					}
+					factor = 0
+				}
+				hidden_effect_new_object = {
+					set_artifact_rarity_illustrious = yes
+					create_artifact = {
+						name = archaeology_item_ludonic_reliquary
+						description = archaeology_item_ludonic_reliquary_desc
+						type = miscellaneous
+						visuals = reliquary
+						modifier = artifact_owned_hostile_scheme_success_chance_add_5_modifier
+						modifier = artifact_max_murder_schemes_add_1_modifier
+						modifier = artifact_monthly_prestige_gain_per_dread_add_4_modifier
+						modifier = artifact_stress_gain_8_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				# modifier = {
+				# 	NOT = {
+				# 		is_interested_in_saurian_archaeology_trigger = yes
+				# 	}
+				# 	factor = 0
+				# }
+				hidden_effect_new_object = {
+					set_artifact_rarity_illustrious = yes
+					create_artifact = {
+						name = archaeology_item_saurian_visage_
+						description = archaeology_item_saurian_visage__desc
+						type = miscellaneous
+						visuals = animal_trophy
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_monthly_prestige_3_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+
+			1 = {
+				# modifier = {
+				# 	NOT = {
+				# 		is_interested_in_saurian_archaeology_trigger = yes
+				# 	}
+				# 	factor = 0
+				# }
+				hidden_effect_new_object = {
+					set_artifact_rarity_illustrious = yes
+					create_artifact = {
+						name = archaeology_item_stone_sea-saurian
+						description = archaeology_item_stone_sea-saurian_desc
+						type = miscellaneous
+						visuals = bone
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_coastal_advantage_2_modifier
+						modifier = artifact_court_grandeur_baseline_add_4_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+		##generic
+			1 = {
+				# modifier = {
+				# 	NOT = {
+				# 		is_interested_in_saurian_archaeology_trigger = yes
+				# 	}
+				# 	factor = 0
+				# }
+				hidden_effect_new_object = {
+					set_artifact_rarity_illustrious = yes
+					create_artifact = {
+						name = archaeology_item_stone_sea-saurian
+						description = archaeology_item_stone_sea-saurian_desc
+						type = miscellaneous
+						visuals = bone
+						modifier = artifact_monthly_piety_1_modifier
+						modifier = artifact_coastal_advantage_2_modifier
+						modifier = artifact_court_grandeur_baseline_add_4_modifier
+						wealth = scope:wealth
+						quality = scope:quality
+						save_scope_as = archaeology_item
+					}
+				}
+			}
+    
+			
+			#1 = {
+			#	modifier = {
+			#		NOT = {
+			#			is_interested_in_general_archaeology_trigger = yes
+			#		}
+			#		factor = 0
+			#	}
+			#	hidden_effect_new_object = {
+			#		set_artifact_rarity_illustrious = yes
+			#		create_artifact = {
+			#			name = archaeology_item_illustrious_general_artifact
+			#			description = archaeology_item_illustrious_general_artifact_desc
+			#			type = miscellaneous
+			#			visuals = pocket_fancy_case
+			#			modifier = artifact_monthly_piety_3_modifier
+			#			modifier = artifact_learning_2_modifier
+			#			wealth = scope:wealth
+			#			quality = scope:quality
+			#			save_scope_as = archaeology_item
+			#		}
+			#	}
+			#}
+			
+		}
+	}
+	weight_multiplier = {
+		base = 1
+		modifier = {
+			factor = 2
+			scope:activity = {
+				has_activity_option = {
+					category = special_type
+					option = mining_type_archaeology
+				}
+			}
+		}
+	}
+	#Jackpot!
+	option = {
+		name = archaeology.105.a
+		bonus_to_all_types_effect = yes
+		involved_activity ?= {
+			add_activity_log_entry = {
+				key = pilgrimage_acquired_illustrious_item_log
+				tags = { relic } #?
+				score = 150
+				character = root
+				artifact = scope:archaeology_item
+				location = scope:relic_location
+				show_in_conclusion = yes
+				# Effects
+				#not sure what this does
+				#root = { pilgrimage_6770_relic_effect = yes }
+				#scope:minor_artifact = { set_owner = root }
+			}
+		}
+		stress_impact = {
+			lazy = minor_stress_impact_gain
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_trait = lazy
+				}
+			}
+		}
+	}
+	#Is this... a real piece?
+	option = {
+		name = archaeology.105.b
+		trigger = { learning >= high_skill_rating }
+		bonus_to_all_types_effect = yes
+		if = {
+			limit = { has_lifestyle = learning_lifestyle }
+			add_learning_lifestyle_xp = major_lifestyle_experience
+		}
+		else = {
+			add_character_modifier = keen_eye_modifier
+		}
+		stress_impact = {
+			base = major_stress_impact_loss
+			zealous = medium_stress_impact_gain
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				has_trait = zealous
+			}
+		}
+	}
+	
+	option = {
+		name = archaeology.105.c
+		bonus_to_all_types_effect = yes
+		
+		random_list = {
+			40 = {
+				trigger_event = {
+					id = archaeology.101 #cheap trinket
+					days = 10
+				}
+			}
+			35 = {
+				trigger_event = {
+					id = archaeology.102 #nothing :(
+					days = 10
+				}
+			}
+			14 = {
+				trigger_event = {
+					id = archaeology.103 #cool thingy
+					days = 10
+				}
+			}
+			8 = {
+				trigger_event = {
+					id = archaeology.104 #awesome stuff
+					days = 10
+				}
+			}
+			3 = {
+				trigger_event = {
+					id = archaeology.105 #very rare artifact
+					days = 10
+				}
+			}
+		}
+		
+		stress_impact = {
+			base = massive_stress_impact_gain
+		}
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 20
+				has_trait = zealous
+			}
+		}
+	}
+}

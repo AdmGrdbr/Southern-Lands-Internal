@@ -68,7 +68,6 @@ scripted_trigger ep3_laamp_conquest_title_trigger = {
 ep3_laamps.0001 = {
 	type = character_event
 	window = fullscreen_event
-	queue_icon = "gfx/interface/icons/splash_icons/splash_laamp.dds"
 	title = {
 		desc = {
 			first_valid = {
@@ -205,17 +204,6 @@ ep3_laamps.0002 = {
 
 	immediate = {
 		save_scope_as = adventurer
-		# destroy any title you keep - you should not bring them to laamp!
-		if = {
-			limit = {
-				is_landed = no
-				NOT = { has_variable = deposed_primary_title }
-			}
-			every_held_title = {
-				limit = { is_landless_type_title = no }
-				prev = { destroy_title = prev }
-			}
-		}
 		# AI chance
 		if = {
 			limit = {
@@ -877,7 +865,7 @@ ep3_laamps.0020 = {
 		hidden_effect = {
 			if = {
 				limit = {
-					government_has_mechanic = administrative
+					government_allows = administrative
 				}
 				force_step_down_landed_titles = yes
 			}
@@ -892,7 +880,7 @@ ep3_laamps.0020 = {
 		hidden_effect = {
 			if = {
 				limit = {
-					government_has_mechanic = administrative
+					government_allows = administrative
 				}
 				force_step_down_landed_titles = yes
 			}
@@ -909,7 +897,7 @@ ep3_laamps.0020 = {
 		hidden_effect = {
 			if = {
 				limit = {
-					government_has_mechanic = administrative
+					government_allows = administrative
 				}
 				force_step_down_landed_titles = yes
 			}
@@ -923,7 +911,7 @@ ep3_laamps.0020 = {
 		hidden_effect = {
 			if = {
 				limit = {
-					government_has_mechanic = administrative
+					government_allows = administrative
 				}
 				force_step_down_landed_titles = yes
 			}
@@ -945,7 +933,7 @@ ep3_laamps.0021 = {
 	on_trigger_fail = {
 		if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 			}
 			force_step_down_landed_titles = yes
 		}
@@ -1026,7 +1014,7 @@ ep3_laamps.0021 = {
 				}
 				if = {
 					limit = {
-						government_has_mechanic = administrative
+						government_allows = administrative
 					}
 					force_step_down_landed_titles = yes
 				}
@@ -1477,7 +1465,7 @@ ep3_laamps.0050 = {
 		scope:potential_laamp = { 
 			create_landless_adventurer_title_tooltip_effect = yes 
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			arrogant = medium_stress_impact_gain
 			craven = minor_stress_impact_gain
 		}
@@ -1500,7 +1488,7 @@ ep3_laamps.0050 = {
 			name = runaway_laamp_encourager
 			value = scope:potential_laamp
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			arrogant = medium_stress_impact_gain
 			craven = minor_stress_impact_gain
 		}
@@ -1562,7 +1550,7 @@ ep3_laamps.0050 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			brave = medium_stress_impact_gain
 		}
 		ai_chance = {
@@ -2129,7 +2117,7 @@ ep3_laamps.0402 = {
 				exists = scope:death
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = medium_stress_impact_gain
 			ambitious = medium_stress_impact_gain
 			arrogant = minor_stress_impact_gain
@@ -2145,7 +2133,7 @@ ep3_laamps.0402 = {
 	option = {
 		name = ep3_laamps.0402.b
 		trigger = { exists = scope:imprison }
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = medium_stress_impact_gain
 			ambitious = medium_stress_impact_gain
 			arrogant = minor_stress_impact_gain
@@ -3977,7 +3965,7 @@ ep3_laamps.1011 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			just = major_stress_impact_loss
 			arbitrary = major_stress_impact_gain
 		}
@@ -4476,7 +4464,7 @@ ep3_laamps.5000 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			honest = miniscule_stress_impact_loss
 			deceitful = medium_stress_impact_gain
 		}
@@ -4567,7 +4555,7 @@ ep3_laamps.5000 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			honest = medium_stress_impact_gain
 			deceitful = miniscule_stress_impact_loss
 		}
@@ -4767,7 +4755,7 @@ ep3_laamps.5005 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			generous = miniscule_stress_impact_loss
 			callous = medium_stress_impact_gain
 		}
@@ -4815,7 +4803,7 @@ ep3_laamps.5005 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			paranoid = minor_stress_impact_gain
 			trusting = miniscule_stress_impact_loss
 		}
@@ -4996,7 +4984,7 @@ ep3_laamps.5010 = {
 			}
 		}		
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = medium_stress_impact_loss
 			generous = miniscule_stress_impact_loss
 			greedy = medium_stress_impact_gain
@@ -5040,7 +5028,7 @@ ep3_laamps.5010 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			ambitious = miniscule_stress_impact_loss
 			content = minor_stress_impact_gain
 		}
@@ -5297,7 +5285,7 @@ ep3_laamps.5015 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = miniscule_stress_impact_loss
 			compassionate = medium_stress_impact_gain
 			just = medium_stress_impact_gain
@@ -5333,7 +5321,7 @@ ep3_laamps.5015 = {
 
 		remove_short_term_gold = { 10 30 }
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			generous = miniscule_stress_impact_loss
 			greedy = medium_stress_impact_gain
 			compassionate = miniscule_stress_impact_loss
@@ -5357,7 +5345,7 @@ ep3_laamps.5015 = {
 			set_knight_status = force
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			generous = miniscule_stress_impact_loss
 			paranoid = minor_stress_impact_gain
 		}
@@ -5392,7 +5380,7 @@ ep3_laamps.5015 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = miniscule_stress_impact_loss
 			generous = minor_stress_impact_gain
 		}
@@ -5525,7 +5513,7 @@ ep3_laamps.5020 = {
 			years = 10
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = medium_stress_impact_loss
 		}
 
@@ -5577,7 +5565,7 @@ ep3_laamps.5020 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_loss
 			gluttonous = medium_stress_impact_loss
 			inappetetic = medium_stress_impact_gain
@@ -5641,7 +5629,7 @@ ep3_laamps.5020 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			gluttonous = minor_stress_impact_loss
 			arrogant = minor_stress_impact_gain
 			humble = miniscule_stress_impact_loss
@@ -5675,7 +5663,7 @@ ep3_laamps.5020 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			generous = miniscule_stress_impact_loss
 			paranoid = minor_stress_impact_gain
 		}
@@ -5762,7 +5750,7 @@ ep3_laamps.5025 = {
 			years = 35
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = miniscule_stress_impact_loss
 			ambitious = minor_stress_impact_loss
 			humble = medium_stress_impact_gain
@@ -5829,7 +5817,7 @@ ep3_laamps.5025 = {
 			add_prestige = medium_prestige_gain
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			ambitious = medium_stress_impact_gain
 			humble = minor_stress_impact_loss
 		}
@@ -5873,7 +5861,7 @@ ep3_laamps.5025 = {
 			change_provisions = medium_provisions_gain
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			fickle = medium_stress_impact_loss
 			stubborn = medium_stress_impact_gain
 		}
@@ -5989,7 +5977,7 @@ ep3_laamps.5030 = {
 			years = 3
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = major_stress_impact_loss
 		}
 
@@ -6033,7 +6021,7 @@ ep3_laamps.5030 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_loss
 			arrogant = minor_stress_impact_loss
 			humble = medium_stress_impact_gain
@@ -6160,7 +6148,7 @@ ep3_laamps.5030 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			generous = miniscule_stress_impact_loss
 			paranoid = minor_stress_impact_gain
 		}
@@ -6232,7 +6220,7 @@ ep3_laamps.5030 = {
 	option = { 
 		name = tournament_events.0161.c
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_gain
 			arrogant = minor_stress_impact_gain
 		}
@@ -6414,7 +6402,7 @@ ep3_laamps.5035 = {
 			CANDIDATE = scope:guide
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			trusting = minor_stress_impact_loss
 			paranoid = minor_stress_impact_gain
 		}
@@ -6440,7 +6428,7 @@ ep3_laamps.5035 = {
 			set_owner = root
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			trusting = minor_stress_impact_gain
 			paranoid = minor_stress_impact_loss
 		}
@@ -6509,7 +6497,7 @@ ep3_laamps.5035 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			generous = miniscule_stress_impact_loss
 			paranoid = minor_stress_impact_gain
 		}
@@ -6664,7 +6652,7 @@ ep3_laamps.5040 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			trusting = miniscule_stress_impact_loss
 			paranoid = minor_stress_impact_gain
 			brave = miniscule_stress_impact_loss
@@ -6689,7 +6677,7 @@ ep3_laamps.5040 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = minor_stress_impact_gain
 			generous = minor_stress_impact_loss
 		}
@@ -6892,7 +6880,7 @@ ep3_laamps.5045 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			ambitious = miniscule_stress_impact_loss
 			content = minor_stress_impact_gain
 			diligent = miniscule_stress_impact_loss
@@ -6920,7 +6908,7 @@ ep3_laamps.5045 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = miniscule_stress_impact_loss
 		}
 
@@ -6949,7 +6937,7 @@ ep3_laamps.5045 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			ambitious = minor_stress_impact_gain
 			content = miniscule_stress_impact_loss
 			greedy = miniscule_stress_impact_loss
@@ -6978,7 +6966,7 @@ ep3_laamps.5045 = {
 			SPAWN_CONTRACTS = 2
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			ambitious = miniscule_stress_impact_loss
 			content = minor_stress_impact_gain
 			brave = miniscule_stress_impact_loss
@@ -7070,7 +7058,7 @@ ep3_laamps.5045 = {
 # 			return_trip = no # One way
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			ambitious = minor_stress_impact_loss
 # 		}
 
@@ -7118,7 +7106,7 @@ ep3_laamps.5045 = {
 # 			return_trip = no # One way
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			ambitious = minor_stress_impact_loss
 # 		}
 
@@ -7136,7 +7124,7 @@ ep3_laamps.5045 = {
 
 # 		add_prestige = major_prestige_gain
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			ambitious = minor_stress_impact_gain
 # 		}
 
@@ -7210,7 +7198,7 @@ ep3_laamps.5045 = {
 # 			}
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			ambitious = minor_stress_impact_loss
 # 			gregarious = minor_stress_impact_loss
 # 		}
@@ -7233,7 +7221,7 @@ ep3_laamps.5045 = {
 # 			opinion = -20
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			compassionate = minor_stress_impact_gain
 # 			callous = minor_stress_impact_loss
 # 		}
@@ -7324,7 +7312,7 @@ ep3_laamps.5045 = {
 
 # 		ep3_laamps_7002_ai_siward_leaves_effect = yes
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			compassionate = minor_stress_impact_loss
 # 		}
 
@@ -7469,7 +7457,7 @@ ep3_laamps.5045 = {
 # 			return_trip = no # One way
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			ambitious = minor_stress_impact_loss
 # 		}
 
@@ -7747,7 +7735,7 @@ ep3_laamps.5045 = {
 # 			new_england_holding_names_effect = yes
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			ambitious = minor_stress_impact_loss
 # 			greedy = medium_stress_impact_gain
 # 		}
@@ -7766,7 +7754,7 @@ ep3_laamps.5045 = {
 # 			target_title = title:c_zichia
 # 		}
 
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			ambitious = minor_stress_impact_loss
 # 			greedy = minor_stress_impact_loss
 # 			craven = medium_stress_impact_gain
@@ -7803,7 +7791,6 @@ ep3_laamps.9971 = {
 				location = root.location
 				culture = root.location.culture
 				faith = root.location.faith
-rite = root.location.rite
 				gender_female_chance = 50
 			}
 			create_character = {
@@ -7811,7 +7798,6 @@ rite = root.location.rite
 				location = root.location
 				culture = root.location.culture
 				faith = root.location.faith
-rite = root.location.rite
 				gender_female_chance = 50
 			}
 			create_character = {
@@ -7819,7 +7805,6 @@ rite = root.location.rite
 				location = root.location
 				culture = root.location.culture
 				faith = root.location.faith
-rite = root.location.rite
 				gender_female_chance = 50
 			}
 			create_character = {
@@ -7827,7 +7812,6 @@ rite = root.location.rite
 				location = root.location
 				culture = root.location.culture
 				faith = root.location.faith
-rite = root.location.rite
 				gender_female_chance = 50
 			}
 			create_character = {
@@ -7835,7 +7819,6 @@ rite = root.location.rite
 				location = root.location
 				culture = root.location.culture
 				faith = root.location.faith
-rite = root.location.rite
 				gender_female_chance = 50
 			}
 			create_character = {
@@ -7843,7 +7826,6 @@ rite = root.location.rite
 				location = root.location
 				culture = root.location.culture
 				faith = root.location.faith
-rite = root.location.rite
 				gender_female_chance = 50
 			}
 		}

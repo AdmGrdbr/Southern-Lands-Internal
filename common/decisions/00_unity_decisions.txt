@@ -26,9 +26,9 @@ unity_reinforce_army_decision = {
 
 	is_shown = {
 		government_has_flag = government_is_clan
-exists = house
 		is_landed = yes
-			}
+		exists = house
+	}
 
 	is_valid = {
 		house = {
@@ -107,9 +107,9 @@ unity_establish_network_decision = {
 
 	is_shown = {
 		government_has_flag = government_is_clan
-exists = house
 		is_landed = yes
-			}
+		exists = house
+	}
 
 	is_valid = {
 		house = {
@@ -188,9 +188,9 @@ unity_improve_taxation_decision = {
 
 	is_shown = {
 		government_has_flag = government_is_clan
-exists = house
 		is_landed = yes
-			}
+		exists = house
+	}
 
 	is_valid = {
 		house = {
@@ -266,9 +266,9 @@ unity_send_bailiffs_decision = {
 
 	is_shown = {
 		government_has_flag = government_is_clan
-exists = house
 		is_landed = yes
-			}
+		exists = house
+	}
 
 	is_valid = {
 		house = {
@@ -350,9 +350,9 @@ unity_placate_vassals_decision = {
 
 	is_shown = {
 		government_has_flag = government_is_clan
-exists = house
 		is_landed = yes
-			}
+		exists = house
+	}
 
 	is_valid = {
 		house = {
@@ -431,9 +431,9 @@ unity_organize_house_for_war_decision = {
 
 	is_shown = {
 		government_has_flag = government_is_clan
-exists = house
 		is_landed = yes
-			}
+		exists = house
+	}
 	
 	is_valid_showing_failures_only = {
 		house = {
@@ -504,9 +504,9 @@ unity_encourage_house_economy_decision = {
 
 	is_shown = {
 		government_has_flag = government_is_clan
-exists = house
 		is_landed = yes
-			}
+		exists = house
+	}
 	
 	is_valid_showing_failures_only = {
 		house = {
@@ -575,9 +575,9 @@ unity_steer_house_direction_decision = {
 
 	is_shown = {
 		government_has_flag = government_is_clan
-exists = house
 		is_landed = yes
-			}
+		exists = house
+	}
 	
 	is_valid_showing_failures_only = {
 		is_house_head = yes
@@ -840,9 +840,9 @@ unity_search_for_administrators_decision = {
 
 	is_shown = {
 		government_has_flag = government_is_clan
-exists = house
 		is_landed = yes
-			}
+		exists = house
+	}
 
 	is_valid = {
 	}
@@ -876,15 +876,14 @@ exists = house
 					template = administrator_character
 					employer = root
 					faith = root.faith
-rite = root.rite
 					culture = root.culture
 					gender_female_chance = {
 						if = {
-							limit = { root.rite = { rite_has_doctrine = doctrine_gender_male_dominated } }
+							limit = { root.faith = { has_doctrine = doctrine_gender_male_dominated } }
 							add = 0
 						}
 						else_if = {
-							limit = { root.rite = { rite_has_doctrine = doctrine_gender_female_dominated } }
+							limit = { root.faith = { has_doctrine = doctrine_gender_female_dominated } }
 							add = 100
 						}
 						else = {
@@ -971,12 +970,12 @@ unity_improve_logistics_decision = {
 	cooldown = { years = 20 }
 
 	is_shown = {
-		government_has_flag = government_is_clan
-		#culture ?= { has_cultural_pillar = heritage_iranian }
 		has_fp3_dlc_trigger = yes
-		exists = house
+		#culture = { has_cultural_pillar = heritage_iranian }
+		government_has_flag = government_is_clan
 		is_landed = yes
-			}
+		exists = house
+	}
 
 	is_valid = {
 		# We show the culture requirement here to tell the player why they have the decision available
@@ -1062,16 +1061,16 @@ unity_promote_development_decision = {
 	cooldown = { years = 20 }
 
 	is_shown = {
-		#government_has_flag = government_is_clan
-		culture ?= { has_cultural_pillar = heritage_iranian }
 		has_fp3_dlc_trigger = yes
-		exists = house
+		#culture = { has_cultural_pillar = heritage_iranian }
+		government_has_flag = government_is_clan
 		is_landed = yes
-			}
+		exists = house
+	}
 
 	is_valid = {
 		# We show the culture requirement here to tell the player why they have the decision available
-		culture = { has_cultural_pillar = heritage_iranian }
+		#culture = { has_cultural_pillar = heritage_iranian }
 		house = {
 			OR = {
 				has_house_unity_stage = friendly
@@ -1152,9 +1151,9 @@ unity_consult_house_decision = {
 
 	is_shown = {
 		government_has_flag = government_is_clan
-		exists = house
 		is_landed = yes
-			}
+		exists = house
+	}
 
 	is_valid = {
 		house = {
@@ -1241,7 +1240,7 @@ unity_establish_futuwaa_lodges_decision = {
 							has_dlc_feature = diverge_culture
 							culture = { has_cultural_parameter = martial_custom_equal_combatant } 
 						}
-						rite = { rite_has_parameter = combatant_can_be_either_gender_if_no_roco }
+						faith = { has_doctrine_parameter = combatant_can_be_either_gender_if_no_roco }
 						has_character_modifier = ignores_gender_army_rules
 						culture = { 
 							OR = {
@@ -1261,7 +1260,7 @@ unity_establish_futuwaa_lodges_decision = {
 							has_dlc_feature = diverge_culture
 							culture = { has_cultural_parameter = martial_custom_female_only_combatant } 
 						}
-						rite = { rite_has_parameter = combatant_must_be_female_if_no_roco }
+						faith = { has_doctrine_parameter = combatant_must_be_female_if_no_roco }
 					}
 				}
 				desc = women
@@ -1274,7 +1273,7 @@ unity_establish_futuwaa_lodges_decision = {
 							has_dlc_feature = diverge_culture
 							culture = { has_cultural_parameter = martial_custom_male_only_combatant } 
 						}
-						rite = { rite_has_parameter = combatant_must_be_male_if_no_roco }
+						faith = { has_doctrine_parameter = combatant_must_be_male_if_no_roco }
 					}
 				}
 				desc = loc_men
@@ -1287,10 +1286,10 @@ unity_establish_futuwaa_lodges_decision = {
 
 	is_shown = {
 		government_has_flag = government_is_clan
-		culture ?= { has_cultural_tradition = tradition_futuwaa }
+		is_landed = yes
 		exists = house
 		exists = capital_province
-		is_landed = yes
+		culture = { has_cultural_tradition = tradition_futuwaa }
 	}
 
 	is_valid = {
@@ -1313,7 +1312,7 @@ unity_establish_futuwaa_lodges_decision = {
 						has_dlc_feature = diverge_culture
 						culture = { has_cultural_parameter = martial_custom_equal_combatant } 
 					}
-					rite = { rite_has_parameter = combatant_can_be_either_gender_if_no_roco }
+					faith = { has_doctrine_parameter = combatant_can_be_either_gender_if_no_roco }
 					has_character_modifier = ignores_gender_army_rules
 					culture = {
 						OR = {
@@ -1333,7 +1332,7 @@ unity_establish_futuwaa_lodges_decision = {
 						has_dlc_feature = diverge_culture
 						culture = { has_cultural_parameter = martial_custom_female_only_combatant } 
 					}
-					rite = { rite_has_parameter = combatant_must_be_female_if_no_roco }
+					faith = { has_doctrine_parameter = combatant_must_be_female_if_no_roco }
 				}
 			}
 			save_scope_as = female_combatants
@@ -1346,7 +1345,7 @@ unity_establish_futuwaa_lodges_decision = {
 						has_dlc_feature = diverge_culture
 						culture = { has_cultural_parameter = martial_custom_male_only_combatant } 
 					}
-					rite = { rite_has_parameter = combatant_must_be_male_if_no_roco }
+					faith = { has_doctrine_parameter = combatant_must_be_male_if_no_roco }
 				}
 			}
 			save_scope_as = male_combatants
@@ -1465,10 +1464,10 @@ unity_educate_youth_in_madrasas_decision = {
 
 	is_shown = {
 		government_has_flag = government_is_clan
-		culture ?= { has_cultural_tradition = tradition_fp3_beacon_of_learning }
+		is_landed = yes
 		exists = house
 		exists = capital_province # Sanity check
-		is_landed = yes
+		culture = { has_cultural_tradition = tradition_fp3_beacon_of_learning }
 	}
 
 	is_valid = {

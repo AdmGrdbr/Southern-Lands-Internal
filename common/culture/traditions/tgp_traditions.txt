@@ -1521,11 +1521,11 @@ tradition_fortress_mastery = {
 	}
 
 	is_shown = {
-		always = no # has_tgp_dlc_trigger = yes
-		# OR = {
-		# 	has_cultural_pillar = heritage_korean
-		# 	has_cultural_pillar = heritage_buyeo
-		# }
+		has_tgp_dlc_trigger = yes
+		OR = {
+			has_cultural_pillar = heritage_korean
+			has_cultural_pillar = heritage_buyeo
+		}
 	}
 
 	parameters = {
@@ -1668,7 +1668,7 @@ tradition_tgp_art_of_war = {
 		if = {
 			limit = { # Admin should be more into this
 				scope:character = {
-					government_has_mechanic = administrative
+					government_allows = administrative
 				}
 			}
 			multiply = 2
@@ -1815,7 +1815,7 @@ tradition_tgp_court_machinations = {
 		if = {
 			limit = { # Admin should be more into this
 				scope:character = {
-					government_has_mechanic = administrative
+					government_allows = administrative
 				}
 			}
 			multiply = 2
@@ -1896,7 +1896,7 @@ tradition_scholar_officials = {
 			if = {
 				limit = {
 					scope:character = {
-						has_trait = erudite
+						has_trait = scholar
 					}
 				}
 				multiply = {
@@ -1978,7 +1978,7 @@ tradition_sinophilic = {
 								count >= 5
 								culture = prev
 								primary_title.tier >= tier_county
-								has_trait = erudite
+								has_trait = scholar
 							}
 						}
 					}
@@ -2149,7 +2149,7 @@ tradition_cultivation = {
 								count >= 5
 								culture = prev
 								primary_title.tier >= tier_county
-								has_trait = erudite
+								has_trait = scholar
 							}
 						}
 					}

@@ -1,0 +1,58 @@
+﻿
+## LOTR Mining ##
+
+# mining_flourishing_garden_modifier = {
+# 	icon = fertility_positive
+# 	court_grandeur_baseline_add = 5
+# 	monthly_prestige = 0.1
+# }
+
+# mining_stocked_medicus_modifier = {
+# 	icon = health_positive
+# 	negate_health_penalty_add = 0.5
+# 	learning = 1
+# }
+
+mining_punished_locals_modifier = {
+	icon = economy_positive
+	tax_mult = 0.05
+	county_opinion_add = -20
+}
+
+mining_upset_mining_county_modifier = {
+	icon = rock_negative
+	county_opinion_add = -30
+}
+
+mining_oppostunistic_miner_training_modifier = {
+	icon = prowess_positive
+	prowess = 2
+	trait_track_hewer_xp_gain_mult = 0.1
+}
+
+mining_rat_meat_modifier = {
+	icon = health_positive
+	health = 0.5
+}
+
+mining_well_stocked_larder_modifier = {
+	icon = martial_positive
+	supply_duration = 0.5
+}
+
+mining_plundered_bodies_modifier = {
+	icon = piety_negative
+	same_faith_opinion = -30
+}
+
+## Corroboree ##
+
+standard_corroboree_modifier = {
+	icon = outdoors_positive
+	raid_speed = 0.3
+	vassal_opinion = 25
+	tyranny_gain_mult = -0.1
+	monthly_prestige = 0.5
+	title_creation_cost_mult = 0.1
+}
+

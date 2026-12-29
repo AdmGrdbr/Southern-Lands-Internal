@@ -1,0 +1,438 @@
+﻿######################################################################
+# Special
+######################################################################
+
+building_hall_of_heroes_requirement = {	
+	custom_description = {	
+		text = building_requirement_hall_of_heroes_failed	
+		has_variable = hall_of_heroes	
+		scope:holder = {	
+			always = no	
+		}	
+	}	
+}
+
+building_university_requirement = {
+	#has_variable = university
+}
+
+######################################################################
+# Terrain
+######################################################################
+
+building_pastures_requirement_terrain = {	
+	OR = {	
+		terrain = farmlands	
+		terrain = plains	
+		terrain = steppe	
+		terrain = desert	
+		terrain = drylands	
+		terrain = oasis	
+		terrain = mountains	
+		terrain = desert_mountains	
+		terrain = hills	
+		terrain = floodplains
+	}	
+}
+
+building_ramparts_requirement_terrain = {	
+	OR = {	
+		terrain = taiga	
+		terrain = forest	
+	}	
+}	
+
+building_watchtowers_requirement_terrain = {	
+	OR = {	
+		terrain = desert	
+		terrain = salt_flats	
+		terrain = drylands	
+		terrain = oasis	
+		terrain = floodplains
+		terrain = jungle
+		#terrain = deep_jungle	
+		terrain = steppe	
+	}	
+}
+
+building_cereal_fields_requirement_terrain = {	
+	OR = {	
+		terrain = farmlands	
+		terrain = plains	
+		terrain = drylands	
+		terrain = floodplains	
+		# AND = {	
+		# 	terrain = forest	
+		# 	culture = {	
+		# 		has_cultural_parameter = can_build_farms_in_forests	
+		# 	}	
+		# }
+		# AND = {	
+		# 	terrain = jungle
+		# 	culture = {	
+		# 		has_cultural_parameter = can_build_farms_in_jungle	
+		# 	}
+		# }
+		# AND = {	
+		# 	terrain = deep_jungle
+		# 	culture = {	
+		# 		has_cultural_parameter = can_build_farms_in_jungle	
+		# 	}
+		# }
+		has_building_or_higher = qanats_05
+	}	
+}
+
+building_outposts_requirement_terrain = {	
+	OR = {	
+		terrain = steppe	
+		terrain = wetlands	
+		terrain = taiga	
+		terrain = tundra	
+		terrain = arctic	
+		terrain = forest	
+		terrain = jungle
+		#terrain = deep_jungle
+		terrain = mountains	
+		terrain = desert_mountains	
+		terrain = desert	
+		terrain = salt_flats	
+	}	
+}
+
+building_camel_farms_requirement_terrain = { #todo later?
+	# geographical_region = world_innovation_camels # new
+	OR = {
+		terrain = desert
+		terrain = desert_mountains
+		terrain = oasis
+		terrain = floodplains
+		terrain = drylands # new
+	}
+}
+
+building_peat_quarries_requirement_terrain = {	
+	OR = {	
+		terrain = wetlands	
+	}	
+}
+
+building_elephant_pens_requirement_terrain = {
+	always = no
+}
+
+building_horse_pastures_requirement_terrain = {
+	OR = {
+		terrain = steppe
+		terrain = plains
+		#geographical_region = world_steppe_east
+		culture = { has_cultural_parameter = unlock_horse_pastures_building }
+	}
+}
+
+building_wind_furnace_requirement_terrain = {
+	always = no ## AUS TODO?
+}
+
+
+building_hill_forts_requirement_terrain = {
+	OR = {
+		terrain = mountains
+		terrain = desert_mountains
+		terrain = hills
+	}
+}
+
+building_windmills_requirement_terrain = {
+	OR = {
+		terrain = farmlands
+		terrain = plains
+		terrain = hills
+		is_coastal = yes
+	}
+	NOT = {
+		has_building_or_higher = coffee_house_01
+	}
+}
+
+building_watermills_requirement_terrain = {
+	OR = {
+		terrain = mountains
+		terrain = wetlands
+		terrain = forest
+		terrain = taiga
+		terrain = jungle
+		#terrain = deep_jungle
+		is_riverside_province = yes
+	}
+	NOT = {
+		has_building_or_higher = coffee_house_01
+	}
+}
+
+building_caravanserai_requirement_terrain = {
+	OR = {
+		terrain = drylands
+		terrain = desert
+		terrain = oasis
+		terrain = floodplains
+		terrain = steppe
+		terrain = desert_mountains
+		# AND = {
+		# 	geographical_region = struggle_mexico_cornucopia
+		# 	has_global_variable = fp2_struggle_conciliation_ending
+		# }
+	}
+	NOT = {
+		has_building_or_higher = coffee_house_01
+	}
+}
+building_lighthouse_requirement_terrain = {
+	is_coastal = yes
+}
+
+#has_any_special_mine_trigger = {
+#	OR = {
+#		has_building_or_higher = malartic_mine_01
+#		has_building_or_higher = macau_salt_flats_01
+#		has_building_or_higher = ringwood_mines_01
+#		has_building_or_higher = bahia_mines_01
+#		has_building_or_higher = thermal_mines_01
+#		has_building_or_higher = porcupine_mines_01
+#		has_building_or_higher = red_lake_mines_01
+#		has_building_or_higher = cerro_ricco_mines_01
+#		has_building_or_higher = proano_mines_01
+#		has_building_or_higher = valenciana_mines_01
+#		has_building_or_higher = mesquite_mines_01
+#		has_building_or_higher = empire_mines_01
+#		has_building_or_higher = sifto_mines_01
+#		has_building_or_higher = cumberland_mines_01
+#	}
+#}
+
+
+
+
+building_coffee_house_requirement_terrain = {
+	NOR = {
+		has_building_or_higher = watermills_01
+		has_building_or_higher = windmills_01
+		has_building_or_higher = caravanserai_01
+	}
+}
+
+building_qanat_requirement_terrain = {
+	county ?= {
+		any_county_province = {
+			OR = {
+				terrain = hills
+				terrain = mountains
+				terrain = desert_mountains
+				terrain = desert
+				terrain = drylands
+			}
+		}
+	}
+}
+has_any_special_mine_trigger = {
+	OR = {
+		# has_building_or_higher = malartic_mine_01
+		# has_building_or_higher = macau_salt_flats_01
+		# has_building_or_higher = ringwood_mines_01
+		# has_building_or_higher = brucejack_mines_01
+		# has_building_or_higher = bahia_mines_01
+		# has_building_or_higher = thermal_mines_01
+		# has_building_or_higher = porcupine_mines_01
+		# has_building_or_higher = red_lake_mines_01
+		# has_building_or_higher = cerro_ricco_mines_01
+		# has_building_or_higher = proano_mines_01
+		# has_building_or_higher = valenciana_mines_01
+		# has_building_or_higher = mesquite_mines_01
+		# has_building_or_higher = empire_mines_01
+		# has_building_or_higher = sifto_mines_01
+		# has_building_or_higher = cumberland_mines_01
+		# has_building_or_higher = kelsey_mines_01
+		# has_building_or_higher = goldstrike_mines_01
+		# has_building_or_higher = bingham_mines_01
+		# has_building_or_higher = veladero_mines_01
+		# has_building_or_higher = yanacocha_mines_01
+		# has_building_or_higher = san_cristobal_mines_01
+		# has_building_or_higher = escondida_mines_01
+		# has_building_or_higher = cerro_verde_mines_01
+		# has_building_or_higher = collahuasi_mines_01
+		# has_building_or_higher = el_teniente_mines_01
+		# has_building_or_higher = carajas_mines_01
+		# has_building_or_higher = antamina_mines_01
+		# has_building_or_higher = pueblo_viejo_mines_01
+		# has_building_or_higher = pitarrilla_mines_01
+		# has_building_or_higher = penasquito_mines_01
+		# has_building_or_higher = diamentina_mines_01
+		# has_building_or_higher = paracatu_mines_01
+		# has_building_or_higher = itabira_mines_01
+		# has_building_or_higher = monclova_mines_01
+		# has_building_or_higher = lucky_friday_mine_01
+		# has_building_or_higher = butte_mine_01
+		# has_building_or_higher = kingman_mine_01
+		# has_building_or_higher = marigold_mine_01
+		# has_building_or_higher = mexican_mines_01
+		# has_building_or_higher = patagonian_mines_01
+		# has_building_or_higher = mexican_iron_mines_01
+		# has_building_or_higher = calumet_mines_01
+	}
+}
+######################################################################
+# Baronies that cannot have a holding (intended for Sahara)
+######################################################################
+
+barony_cannot_construct_holding = {	
+	#Can add effectively uninhabitables here	
+	OR = {	
+		#barony = title:b_4773	
+		always = no	
+		#TODO replace with actual unhabitable baronies	
+	}	
+}
+
+######################################################################
+# Triggers for add_random_building_effect script effect
+######################################################################
+
+# is any existing building of the checked tier? (e.g. 02)
+has_any_building_of_level_trigger = {
+	OR = {
+		has_building = outposts_$BUILDING_LEVEL$
+		has_building = logging_camps_$BUILDING_LEVEL$
+		has_building = peat_quarries_$BUILDING_LEVEL$
+		has_building = hill_forts_$BUILDING_LEVEL$
+		has_building = plantations_$BUILDING_LEVEL$
+		has_building = quarries_$BUILDING_LEVEL$
+		has_building = hunting_grounds_$BUILDING_LEVEL$
+		has_building = military_camps_$BUILDING_LEVEL$
+		has_building = pastures_$BUILDING_LEVEL$
+		has_building = ramparts_$BUILDING_LEVEL$
+		has_building = curtain_walls_$BUILDING_LEVEL$
+		has_building = watchtowers_$BUILDING_LEVEL$
+		has_building = cereal_fields_$BUILDING_LEVEL$
+		has_building = barracks_$BUILDING_LEVEL$
+		has_building = camel_farms_$BUILDING_LEVEL$
+		has_building = hill_farms_$BUILDING_LEVEL$
+		#has_building = elephant_pens_$BUILDING_LEVEL$
+		has_building = common_tradeport_$BUILDING_LEVEL$
+		has_building = orchards_$BUILDING_LEVEL$
+		has_building = farm_estates_$BUILDING_LEVEL$
+		has_building = regimental_grounds_$BUILDING_LEVEL$
+		has_building = monastic_schools_$BUILDING_LEVEL$
+	}
+}
+
+islamic_special_building_trigger = {	
+	always = no	
+	# OR = {	
+	# 	has_building = holy_site_great_mosque_of_djenne_01	
+	# 	has_building = holy_site_great_mosque_of_samarra_01	
+	# 	has_building = holy_site_prophetic_mosque_01	
+	# 	has_building = hagia_sophia_02	
+	# 	has_building = the_friday_mosque_01 # shared zoroastrian	
+	# 	has_building = holy_site_great_mosque_of_cordoba_01 # shared christian	
+	# }	
+}
+
+		
+christian_special_building_trigger = {	
+	always = no	
+	# OR = {	
+	# 	has_building = holy_site_cologne_cathedral_01	
+	# 	has_building = holy_site_canterbury_cathedral_01	
+	# 	has_building = temple_of_uppsala_01	
+	# 	has_building = temple_of_uppsala_02	
+	# 	has_building = lund_cathedral_01	
+	# 	has_building = holy_site_great_mosque_of_cordoba_01 # shared muslim	
+	# }	
+}
+	
+eastern_special_building_trigger = {	
+	always = no	
+	# OR = {	
+	# 	has_building = buddhas_of_bamian_01	
+	# 	has_building = brihadeeswarar_temple_01	
+	# 	has_building = shwedagon_pagoda_01	
+	# 	has_building = ananda_temple_01	
+	# 	has_building = khajuraho_01	
+	# }	
+}
+
+# i think this probably needs to be looked at #fune #todo	
+# Religious special building triggers	
+religious_special_building_exclusion_trigger = { # checks if any special buildings present do not fit your religion	
+	OR = {	
+		AND = { # Generic	
+			NOT = {	
+				barony = { is_holy_site_of = holder.faith }	
+			}	
+			OR = {	
+				# has_building = holy_site_cathedral_01	
+				# has_building = holy_site_mosque_01	
+				# has_building = holy_site_pagan_grand_temple_01	
+				# has_building = holy_site_indian_grand_temple_01	
+				# has_building = holy_site_other_grand_temple_01	
+				# has_building = hagia_sophia_01	
+				# has_building = holy_site_mahabodhi_temple_01	
+				# has_building = holy_site_imam_ali_mosque_01	
+				# has_building = holy_site_great_mosque_of_mecca_01	
+				islamic_special_building_trigger = yes	
+				christian_special_building_trigger = yes	
+			}	
+		}	
+		AND = { # Islamic	
+			NOT = { barony.holder.religion = religion:islam_religion }	
+			islamic_special_building_trigger = yes	
+		}	
+		AND = { # Christian	
+			# NOR = { 	
+			# 	barony.holder.religion = religion:catholic_religion 	
+			# 	barony.holder.religion = religion:protestant_religion 	
+			# 	barony.holder.religion = religion:mormon_religion 	
+			# 	barony.holder.religion = religion:eastern_christian_religion 	
+			# }	
+			christian_special_building_trigger = yes	
+		}	
+		# We dont have this building #fune	
+		# has_building = the_friday_mosque_01 # shared muslim	
+		AND = { # Eastern family	
+			NOR = {	
+				ROOT.religion = religion:hinduism_religion	
+				ROOT.religion = religion:buddhism_religion	
+				ROOT.religion = religion:jainism_religion	
+				ROOT.religion = religion:taoism_religion	
+				ROOT.religion = religion:zoroastrianism_religion	
+			}	
+			eastern_special_building_trigger = yes	
+		}	
+		# Judaism	
+		AND = {	
+			barony.holder.religion = religion:judaism_religion	
+			# We dont have this building #fune #todo?	
+			# has_building = dome_of_the_rock_01	
+		}	
+		AND = {	
+			NOT = { barony.holder.religion = religion:judaism_religion }	
+			# We dont have this building #fune #todo?	
+			# has_building = temple_in_jerusalem_01	
+		}	
+	}	
+}
+
+building_breweries_requirement = {
+	OR = {
+		AND = {
+			has_building_or_higher = temple_$NUMBER$
+			OR = {
+				faith = { has_doctrine_parameter = allows_brewery }
+			}
+		}
+		AND = {
+			has_building_or_higher = city_$NUMBER$
+			culture = { has_cultural_parameter = allows_brewery }
+		}	
+	}	
+}

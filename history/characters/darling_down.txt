@@ -1,7 +1,7 @@
 ﻿# Baskin Dynasty
 basin0 = {
     name = "Murray"
-    rite = bush_brotherhood
+    religion = bush_brotherhood
     culture = darling
     dynasty = basin
     2542.1.1 = { birth = yes }
@@ -9,7 +9,7 @@ basin0 = {
 }
 basin1 = {
     name = "James"
-    rite = bush_brotherhood
+    religion = bush_brotherhood
     culture = darling
     dynasty = basin
     2578.1.1 = { birth = yes }
@@ -17,7 +17,7 @@ basin1 = {
 }
 basin2 = {
     name = "Jackson"
-    rite = bush_brotherhood
+    religion = bush_brotherhood
     culture = darling
     dynasty = basin
     father = basin1
@@ -27,7 +27,7 @@ basin2 = {
 
 balonne0 = { #k_balonne
     name = "Isabel"
-    rite = bush_brotherhood
+    religion = bush_brotherhood
     culture = darling
     dynasty_house = eulo_gray
 	
@@ -42,7 +42,7 @@ balonne0 = { #k_balonne
 balonne_e0 = {
     name = "Grant"
     culture = darling
-	rite = bush_brotherhood
+	religion = bush_brotherhood
     mother = balonne0
     dynasty_house = eulo_gray
     2649.1.1 = {
@@ -52,7 +52,7 @@ balonne_e0 = {
 balonne_w0 = {
     name = "George"
     culture = darling
-	rite = bush_brotherhood
+	religion = bush_brotherhood
     mother = balonne0
     dynasty_house = eulo_gray
     2649.1.1 = {
@@ -62,7 +62,7 @@ balonne_w0 = {
 
 maranoa0 = { #k_maranoa
     name = "Jackson"
-    rite = bush_brotherhood
+    religion = bush_brotherhood
     culture = darling
     dynasty = basin
     father = basin2
@@ -73,7 +73,7 @@ maranoa0 = { #k_maranoa
 
 darling0 = { #k_darling_downs
     name = "James"
-    rite = salvationist
+    religion = salvationist
     culture = darling
     dynasty_house = mainside
     2612.1.1 = { birth = yes }
@@ -81,7 +81,7 @@ darling0 = { #k_darling_downs
 
 darling1A = {
     name = "Mitchell"
-    rite = salvationist
+    religion = salvationist
     culture = darling
     dynasty_house = mainside
     father = darling0
@@ -89,7 +89,7 @@ darling1A = {
 }
 darling1B = {
     name = "James"
-    rite = salvationist
+    religion = salvationist
     culture = darling
     dynasty_house = mainside
     father = darling0
@@ -97,7 +97,7 @@ darling1B = {
 }
 darling1C = {
     name = "Murray"
-    rite = oxleyite
+    religion = oxleyite
     culture = darling
     dynasty_house = mainside
     father = darling0
@@ -108,7 +108,7 @@ border0 = {
     name = "Jamie"
     dynasty_house = border
     female = yes
-    rite = salvationist
+    religion = salvationist
     culture = darling
     father = basin2
     2650.1.1 = { birth = yes }
@@ -116,7 +116,7 @@ border0 = {
 
 western0 = {
     name = "Murralina"
-    rite = bush_brotherhood
+    religion = bush_brotherhood
     culture = darling
     dynasty_house = eulo_gray
 
@@ -138,7 +138,7 @@ western0 = {
 
 western1 = {
     name = "Wester"
-    rite = bush_brotherhood
+    religion = bush_brotherhood
     culture = darling
     dynasty_house = eulo_gray
 	mother = western0
@@ -147,7 +147,7 @@ western1 = {
 
 chincilla0 = {
     name = "Ramsey"
-    rite = bush_brotherhood
+    religion = bush_brotherhood
     culture = darling
     dynasty = duhig
 
@@ -157,14 +157,14 @@ chincilla0 = {
 dawson0 = {
     name = "Samuel"
     dynasty = boggomoss
-    rite = bush_brotherhood
+    religion = bush_brotherhood
     culture = fitzroyne
     2650.1.1 = { birth = yes }
 }
 taroom0 = {
     name = "Owen"
     dynasty = boggomoss
-    rite = bush_brotherhood
+    religion = bush_brotherhood
     culture = fitzroyne
     2650.1.1 = { birth = yes }
 }
@@ -172,7 +172,7 @@ taroom0 = {
 moonie0 = {
     name = "Lincoln"
     dynasty = oyler
-    rite = bush_brotherhood
+    religion = bush_brotherhood
     culture = darling
     2650.1.1 = { birth = yes }
 }
@@ -180,14 +180,14 @@ moonie0 = {
 murweh0 = {
     name = "Hudson"
     dynasty = wragg
-    rite = hooner
+    religion = hooner
     culture = darling
     2650.1.1 = { birth = yes }
 }
 warrilla0 = {
     name = "Edward"
     dynasty = cobblegum
-    rite = bush_brotherhood
+    religion = bush_brotherhood
     culture = darling
     2650.1.1 = { birth = yes }
 }
@@ -195,7 +195,7 @@ warrilla0 = {
 paroo0 = {
     name = "Slim"
     dynasty = fella
-    rite = bush_brotherhood
+    religion = bush_brotherhood
     culture = mulga
     2644.11.21 = { birth = yes }
 }
@@ -203,7 +203,7 @@ paroo0 = {
 cowper0 = {
     name = "Percy"
     dynasty = parkes
-    rite = drover
+    religion = drover
     culture = darling
     2637.2.17 = { birth = yes }
 }

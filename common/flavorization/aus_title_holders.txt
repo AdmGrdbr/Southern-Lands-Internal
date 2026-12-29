@@ -1,0 +1,1324 @@
+﻿
+### MOD CULTURE
+
+## Kamilaroi
+	baron_male_kamilaroi = {
+		type = character
+		gender = male
+		special = holder
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	baron_female_kamilaroi = {
+		type = character
+		gender = female
+		special = holder
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	barony_kamilaroi = {
+		type = title
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	baron_theocracy_male_kamilaroi = {
+		type = character
+		gender = male
+		special = holder
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { theocracy_government }
+	}
+	baron_theocracy_female_kamilaroi = {
+		type = character
+		gender = female
+		special = holder
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { theocracy_government }
+	}
+	barony_theocracy_kamilaroi = {
+		type = title
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { theocracy_government }
+	}
+	count_male_kamilaroi = {
+		type = character
+		gender = male
+		special = holder
+		tier = county
+		priority = 28
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	count_female_kamilaroi = {
+		type = character
+		gender = female
+		special = holder
+		tier = county
+		priority = 28
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	county_kamilaroi = {
+		type = title
+		tier = county
+		priority = 28
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duke_male_kamilaroi = {
+		type = character
+		gender = male
+		special = holder
+		tier = duchy
+		priority = 30
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duke_female_kamilaroi = {
+		type = character
+		gender = female
+		special = holder
+		tier = duchy
+		priority = 30
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duchy_kamilaroi = {
+		type = title
+		tier = duchy
+		priority = 30
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	king_male_kamilaroi = {
+		type = character
+		gender = male
+		special = holder
+		tier = kingdom
+		priority = 57
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	king_female_kamilaroi = {
+		type = character
+		gender = female
+		special = holder
+		tier = kingdom
+		priority = 57
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	kingdom_kamilaroi = {
+		type = title
+		tier = kingdom
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government}
+	}
+	emperor_male_kamilaroi = {
+		type = character
+		gender = male
+		special = holder
+		tier = empire
+		priority = 102
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	emperor_female_kamilaroi = {
+		type = character
+		gender = female
+		special = holder
+		tier = empire
+		priority = 102
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	empire_kamilaroi = {
+		type = title
+		tier = empire
+		priority = 102
+		name_lists = { name_list_kamilaroi }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+
+## Iwaidja
+	baron_male_iwaidja = {
+		type = character
+		gender = male
+		special = holder
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_iwaidja }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	baron_female_iwaidja = {
+		type = character
+		gender = female
+		special = holder
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_iwaidja }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	barony_iwaidja = {
+		type = title
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_iwaidja }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	count_male_iwaidja = {
+		type = character
+		gender = male
+		special = holder
+		tier = county
+		priority = 38
+		name_lists = { name_list_iwaidja }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	count_female_iwaidja = {
+		type = character
+		gender = female
+		special = holder
+		tier = county
+		priority = 38
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_iwaidja }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	county_iwaidja = {
+		type = title
+		tier = county
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_iwaidja }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duke_male_iwaidja = {
+		type = character
+		gender = male
+		special = holder
+		tier = duchy
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_iwaidja }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duke_female_iwaidja = {
+		type = character
+		gender = female
+		special = holder
+		tier = duchy
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_iwaidja }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duchy_iwaidja = {
+		type = title
+		tier = duchy
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_iwaidja }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+
+## Arrente
+	baron_male_arrente = {
+		type = character
+		gender = male
+		special = holder
+		tier = barony
+		priority = 37
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	baron_female_arrente = {
+		type = character
+		gender = female
+		special = holder
+		tier = barony
+		priority = 37
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	barony_arrente = {
+		type = title
+		tier = barony
+		priority = 37
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	count_male_arrente = {
+		type = character
+		gender = male
+		special = holder
+		tier = county
+		priority = 48
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	count_female_arrente = {
+		type = character
+		gender = female
+		special = holder
+		tier = county
+		priority = 48
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	county_arrente = {
+		type = title
+		tier = county
+		priority = 48
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duke_male_arrente = {
+		type = character
+		gender = male
+		special = holder
+		tier = duchy
+		priority = 57
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duke_female_arrente = {
+		type = character
+		gender = female
+		special = holder
+		tier = duchy
+		priority = 57
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duchy_arrente = {
+		type = title
+		tier = duchy
+		priority = 57
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	king_male_arrente = {
+		type = character
+		gender = male
+		special = holder
+		tier = kingdom
+		priority = 57
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	king_female_arrente = {
+		type = character
+		gender = female
+		special = holder
+		tier = kingdom
+		priority = 57
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	kingdom_arrente = {
+		type = title
+		tier = kingdom
+		priority = 57
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	emperor_male_arrente = {
+		type = character
+		gender = male
+		special = holder
+		tier = empire
+		priority = 102
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	emperor_female_arrente = {
+		type = character
+		gender = female
+		special = holder
+		tier = empire
+		priority = 102
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	empire_arrente = {
+		type = title
+		tier = empire
+		priority = 102
+		name_lists = { name_list_arrente }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+
+## Yolngu
+	baron_male_yolngu = {
+		type = character
+		gender = male
+		special = holder
+		tier = barony
+		priority = 37
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government nomad_government }
+	}
+	baron_female_yolngu = {
+		type = character
+		gender = female
+		special = holder
+		tier = barony
+		priority = 37
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+	barony_yolngu = {
+		type = title
+		tier = barony
+		priority = 37
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+	count_male_yolngu = {
+		type = character
+		gender = male
+		special = holder
+		tier = county
+		priority = 38
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+	count_female_yolngu = {
+		type = character
+		gender = female
+		special = holder
+		tier = county
+		priority = 38
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+	county_yolngu = {
+		type = title
+		tier = county
+		priority = 38
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+	duke_male_yolngu = {
+		type = character
+		gender = male
+		special = holder
+		tier = duchy
+		priority = 50
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+	duke_female_yolngu = {
+		type = character
+		gender = female
+		special = holder
+		tier = duchy
+		priority = 50
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+	duchy_yolngu = {
+		type = title
+		tier = duchy
+		priority = 50
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+	king_male_yolngu = {
+		type = character
+		gender = male
+		special = holder
+		tier = kingdom
+		priority = 50
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+	king_female_yolngu = {
+		type = character
+		gender = female
+		special = holder
+		tier = kingdom
+		priority = 50
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+	kingdom_yolngu = {
+		type = title
+		tier = kingdom
+		priority = 50
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+	emperor_male_yolngu = {
+		type = character
+		gender = male
+		special = holder
+		tier = empire
+		priority = 112
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+	emperor_female_yolngu = {
+		type = character
+		gender = female
+		special = holder
+		tier = empire
+		priority = 112
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+	empire_yolngu = {
+		type = title
+		tier = empire
+		priority = 112
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_yolngu }
+		governments = { feudal_government tribal_government clan_government republic_government nomad_government }
+	}
+
+## Magaya
+
+	baron_male_magaya = {
+		type = character
+		gender = male
+		special = holder
+		tier = barony
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	baron_female_magaya = {
+		type = character
+		gender = female
+		special = holder
+		tier = barony
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	barony_magaya = {
+		type = title
+		tier = barony
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	count_male_magaya = {
+		type = character
+		gender = male
+		special = holder
+		tier = county
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	count_female_magaya = {
+		type = character
+		gender = female
+		special = holder
+		tier = county
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	county_magaya = {
+		type = title
+		tier = county
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duke_male_magaya = {
+		type = character
+		gender = male
+		special = holder
+		tier = duchy
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duke_female_magaya = {
+		type = character
+		gender = female
+		special = holder
+		tier = duchy
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duchy_magaya = {
+		type = title
+		tier = duchy
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	king_male_magaya = {
+		type = character
+		gender = male
+		special = holder
+		tier = kingdom
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	king_female_magaya = {
+		type = character
+		gender = female
+		special = holder
+		tier = kingdom
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	kingdom_magaya = {
+		type = title
+		tier = kingdom
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	emperor_male_magaya = {
+		type = character
+		gender = male
+		special = holder
+		tier = empire
+		priority = 102
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	emperor_female_magaya = {
+		type = character
+		gender = female
+		special = holder
+		tier = empire
+		priority = 102
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	empire_magaya = {
+		type = title
+		tier = empire
+		priority = 102
+		flavourization_rules = {
+			top_liege = no
+		}
+		faiths = { magaya }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+
+## Noongar
+	baron_male_nyungar = {
+		type = character
+		gender = male
+		special = holder
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	baron_female_nyungar = {
+		type = character
+		gender = female
+		special = holder
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	barony_nyungar = {
+		type = title
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	count_male_nyungar = {
+		type = character
+		gender = male
+		special = holder
+		tier = county
+		priority = 28
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	count_female_nyungar = {
+		type = character
+		gender = female
+		special = holder
+		tier = county
+		priority = 28
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	county_nyungar = {
+		type = title
+		tier = county
+		priority = 28
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duke_nyungar = {
+		type = character
+		gender = male
+		special = holder
+		tier = duchy
+		priority = 30
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duke_female_nyungar = {
+		type = character
+		gender = female
+		special = holder
+		tier = duchy
+		priority = 30
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	duchy_nyungar = {
+		type = title
+		tier = duchy
+		priority = 30
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	king_nyungar = {
+		type = character
+		gender = male
+		special = holder
+		tier = kingdom
+		priority = 57
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	king_female_nyungar = {
+		type = character
+		gender = female
+		special = holder
+		tier = kingdom
+		priority = 57
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	kingdom_nyungar = {
+		type = title
+		tier = kingdom
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government}
+	}
+	emperor_nyungar = {
+		type = character
+		gender = male
+		special = holder
+		tier = empire
+		priority = 102
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	emperor_female_nyungar = {
+		type = character
+		gender = female
+		special = holder
+		tier = empire
+		priority = 102
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+	empire_nyungar = {
+		type = title
+		tier = empire
+		priority = 102
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_nyungan }
+		governments = { feudal_government tribal_government republic_government nomad_government }
+	}
+
+	## Greek/Hellenic
+
+	baron_male_greek = {
+		type = character
+		gender = male
+		special = holder
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government  nomad_government administrative_government }
+	}
+	baron_female_greek = {
+		type = character
+		gender = female
+		special = holder
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government  nomad_government administrative_government }
+	}
+	barony_greek = {
+		type = title
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government  nomad_government administrative_government }
+	}
+	count_male_greek = {
+		type = character
+		gender = male
+		special = holder
+		tier = county
+		priority = 28
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government  nomad_government administrative_government }
+	}
+	count_female_greek = {
+		type = character
+		gender = female
+		special = holder
+		tier = county
+		priority = 28
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government  nomad_government administrative_government }
+	}
+	county_greek = {
+		type = title
+		tier = county
+		priority = 28
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government  nomad_government administrative_government }
+	}
+	duke_greek = {
+		type = character
+		gender = male
+		special = holder
+		tier = duchy
+		priority = 30
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government  nomad_government administrative_government }
+	}
+	duke_female_greek = {
+		type = character
+		gender = female
+		special = holder
+		tier = duchy
+		priority = 30
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government  nomad_government administrative_government }
+	}
+	duchy_greek = {
+		type = title
+		tier = duchy
+		priority = 30
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government  nomad_government administrative_government }
+	}
+	king_greek = {
+		type = character
+		gender = male
+		special = holder
+		tier = kingdom
+		priority = 57
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government  nomad_government administrative_government }
+	}
+	king_female_greek = {
+		type = character
+		gender = female
+		special = holder
+		tier = kingdom
+		priority = 57
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government  nomad_government administrative_government }
+	}
+	kingdom_greek = {
+		type = title
+		tier = kingdom
+		priority = 47
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government  nomad_government administrative_government }
+	}
+	emperor_greek = {
+		type = character
+		gender = male
+		special = holder
+		tier = empire
+		priority = 102
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government  nomad_government administrative_government }
+	}
+	emperor_female_greek = {
+		type = character
+		gender = female
+		special = holder
+		tier = empire
+		priority = 102
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government nomad_government administrative_government }
+	}
+	empire_greek = {
+		type = title
+		tier = empire
+		priority = 102
+		flavourization_rules = {
+			top_liege = no
+		}
+		name_lists = { name_list_hellenic }
+		governments = { feudal_government tribal_government clan_government nomad_government administrative_government }
+	}
+
+## MAORI
+	baron_male_maori = {
+		type = character
+		gender = male
+		special = holder
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		heritages = { heritage_maori }
+		
+	}
+	baron_female_maori = {
+		type = character
+		gender = female
+		special = holder
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		heritages = { heritage_maori }
+		
+	}
+	barony_maori = {
+		type = title
+		tier = barony
+		priority = 27
+		flavourization_rules = {
+			top_liege = no
+		}
+		heritages = { heritage_maori }
+		
+	}
+
+	count_male_maori = {
+		type = character
+		gender = male
+		special = holder
+		tier = county
+		priority = 28
+		heritages = { heritage_maori }
+		
+	}
+	count_female_maori = {
+		type = character
+		gender = female
+		special = holder
+		tier = county
+		priority = 28
+		heritages = { heritage_maori }
+		
+	}
+	county_maori = {
+		type = title
+		tier = county
+		priority = 28
+		heritages = { heritage_maori }
+		
+	}
+    county_maori_independent = {
+		type = title
+		tier = county
+		priority = 28
+        flavourization_rules = {
+            only_independent = yes
+        }
+		heritages = { heritage_maori }
+		
+	}
+	duke_male_maori = {
+		type = character
+		gender = male
+		special = holder
+		tier = duchy
+		priority = 30
+		heritages = { heritage_maori }
+		
+	}
+	duke_female_maori = {
+		type = character
+		gender = female
+		special = holder
+		tier = duchy
+		priority = 30
+		heritages = { heritage_maori }
+		
+	}
+	duchy_maori = {
+		type = title
+		tier = duchy
+		priority = 30
+		flavourization_rules = {
+			top_liege = no
+		}
+		heritages = { heritage_maori }
+		
+	}
+    duchy_maori_independent = {
+		type = title
+		tier = duchy
+		priority = 30
+		flavourization_rules = {
+			top_liege = no
+		}
+		heritages = { heritage_maori }
+	}
+
+	king_male_maori = {
+		type = character
+		gender = male
+		special = holder
+		tier = kingdom
+		priority = 57
+		flavourization_rules = {
+			top_liege = no
+		}
+		heritages = { heritage_maori }
+		
+	}
+	king_female_maori = {
+		type = character
+		gender = female
+		special = holder
+		tier = kingdom
+		priority = 57
+		heritages = { heritage_maori }
+		
+	}
+	kingdom_maori = {
+		type = title
+		tier = kingdom
+		priority = 47
+		heritages = { heritage_maori }
+	}
+	emperor_male_maori = {
+		type = character
+		gender = male
+		special = holder
+		tier = empire
+		priority = 102
+		flavourization_rules = {
+			top_liege = yes
+		}
+		heritages = { heritage_maori }
+		
+	}
+	emperor_female_maori = {
+		type = character
+		gender = female
+		special = holder
+		tier = empire
+		priority = 102
+		flavourization_rules = {
+			top_liege = yes
+		}
+		heritages = { heritage_maori }	
+	}
+	# empire_maori = {
+	# 	type = title
+	# 	tier = empire
+	# 	priority = 102
+	# 	flavourization_rules = {
+	# 		top_liege = no
+	# 	}
+	# 	heritages = { heritage_maori }
+		
+	# }
+

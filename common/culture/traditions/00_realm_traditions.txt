@@ -222,10 +222,22 @@ tradition_republican_legacy = {
 	}
 
 	is_shown = {
-		culture_is_or_has_ancestor_trigger = { CULTURE = culture:melburnian }
+		OR ={
+			this = culture:australian
+			any_parent_culture_or_above = {
+				this = culture:australian
+			}
+		}
 		NOT = { has_cultural_tradition = tradition_parochialism }
 	}
 	can_pick = {
+		OR ={
+			this = culture:australian
+			any_parent_culture_or_above = {
+				this = culture:australian
+			}
+		}
+		NOT = { has_cultural_tradition = tradition_parochialism }
 		custom_tooltip = {
 			text = cultrad_not_nomadic_government_type
 			scope:character = {
@@ -407,9 +419,9 @@ tradition_hereditary_hierarchy = {
 			}
 			if = {
 				limit = {
-					has_variable = {
-						name = defensive_traditionalist_discount
-						name = aggressive_traditionalist_discount
+					OR = {
+						has_variable = defensive_traditionalist_discount
+						has_variable = aggressive_traditionalist_discount
 					}
 				}
 				add = {
@@ -490,17 +502,17 @@ tradition_esteemed_hospitality = {
 					desc = not_courtly_communal_or_spiritual_desc
 				}
 			}
-			# if = {
-			# 	limit = {
-			# 		NOT = {
-			# 			has_cultural_pillar = heritage_iranian 
-			# 		}
-			# 	}
-			# 	add = {
-			# 		value = tradition_unfulfilled_criteria_penalty
-			# 		desc = iranian_desc
-			# 	}
-			# }
+			if = {
+				limit = {
+					NOT = {
+						has_cultural_pillar = heritage_iranian 
+					}
+				}
+				add = {
+					value = tradition_unfulfilled_criteria_penalty
+					desc = iranian_desc
+				}
+			}
 
 			if = {
 				limit = {
@@ -633,8 +645,14 @@ tradition_tribe_unity = {
 	
 	is_shown = { #Replaced by Strong Kinship
 		NOR = {
-			#culture_is_or_has_ancestor_trigger = { CULTURE = culture:gaelic }
-			#culture_is_or_has_ancestor_trigger = { CULTURE = culture:scottish }
+			this = culture:gaelic
+			this = culture:scottish
+			any_parent_culture_or_above = {
+				OR = {
+					this = culture:gaelic
+					this = culture:scottish
+				}
+			}
 		}
 	}
 	can_pick = {
@@ -727,10 +745,13 @@ tradition_tribe_unity = {
 		value = 200
 		if = {
 			limit = {
-				scope:character = {
-					NOR = {
-						government_has_flag = government_is_clan
-						government_has_flag = government_is_tribal
+				NOT = {
+					scope:character = {
+						OR = {
+							government_has_flag = government_is_clan
+							government_has_flag = government_is_tribal
+							government_has_flag = government_is_administrative
+						}
 					}
 				}
 			}
@@ -925,14 +946,18 @@ tradition_female_only_inheritance = {
 		custom_tooltip = {
 			NOT = { has_cultural_tradition = tradition_nubian_warrior_queens }
 			OR = {
-				# has_cultural_pillar = heritage_senegambian
-				# has_cultural_pillar = heritage_akan
-				# has_cultural_pillar = heritage_west_african
-				# has_cultural_pillar = heritage_yoruba
-				#culture_is_or_has_ancestor_trigger = { CULTURE = culture:nubian }
-				#culture_is_or_has_ancestor_trigger = { CULTURE = culture:daju 				}
-				scope:character.rite = {
-					rite_has_parameter = female_dominated_law
+				has_cultural_pillar = heritage_senegambian
+				has_cultural_pillar = heritage_akan
+				has_cultural_pillar = heritage_west_african
+				has_cultural_pillar = heritage_yoruba
+				any_parent_culture_or_above = {
+					OR = {
+						this = culture:nubian
+						this = culture:daju
+					}
+				}
+				scope:character.faith = {
+					has_doctrine_parameter = female_dominated_law
 				}
 			}
 			text = tradition_female_only_inheritance_requirements
@@ -1054,12 +1079,12 @@ tradition_equal_inheritance = {
 	parameters = {
 		gender_equal_inheritance = yes
 	}
-	faith_character_modifier = {
+	doctrine_character_modifier = {
 		name = tradition_equal_inheritance_name
 		doctrine = doctrine_gender_male_dominated
 		opinion_of_female_rulers = 10
 	}
-	faith_character_modifier = {
+	doctrine_character_modifier = {
 		name = tradition_equal_inheritance_name
 		doctrine = doctrine_gender_female_dominated
 		opinion_of_male_rulers = 10
@@ -1137,14 +1162,14 @@ tradition_equal_inheritance = {
 				NOR = {
 					scope:character = {
 						is_female = yes
-						rite = {
-							rite_has_parameter = male_dominated_law
+						faith = {
+							has_doctrine_parameter = male_dominated_law
 						}
 					}
 					scope:character = {
 						is_male = yes
-						rite = {
-							rite_has_parameter = female_dominated_law
+						faith = {
+							has_doctrine_parameter = female_dominated_law
 						}
 					}
 				}
@@ -1440,17 +1465,17 @@ tradition_family_entrepreneurship = {
 	
 	ai_will_do = {
 		value = 50
-		# if = {
-		# 	limit = {
-		# 		NOR = {
-		# 			has_cultural_pillar = heritage_west_african
-		# 			has_cultural_pillar = heritage_central_african
-		# 			has_cultural_pillar = heritage_chinese
-		# 			has_cultural_pillar = heritage_indo_aryan
-		# 		}
-		# 	}
-		# 	multiply = 0
-		# }
+		if = {
+			limit = {
+				NOR = {
+					has_cultural_pillar = heritage_west_african
+					has_cultural_pillar = heritage_central_african
+					has_cultural_pillar = heritage_chinese
+					has_cultural_pillar = heritage_indo_aryan
+				}
+			}
+			multiply = 0
+		}
 		if = {
 			limit = {
 				scope:character = {
@@ -1714,9 +1739,9 @@ tradition_isolationist = {
 			}
 			if = {
 				limit = {
-					has_variable = {
-						name = defensive_traditionalist_discount
-						name = aggressive_traditionalist_discount
+					OR = {
+						has_variable = defensive_traditionalist_discount
+						has_variable = aggressive_traditionalist_discount
 					}
 				}
 				add = {
@@ -2141,9 +2166,21 @@ tradition_parochialism = {
 
 	is_shown = { #Replaced by tradition_republican_legacy
 		NOT = { has_cultural_tradition = tradition_republican_legacy }
-		NOT = { culture_is_or_has_ancestor_trigger = { CULTURE = culture:melburnian } }
+		NOR ={
+			this = culture:australian
+			any_parent_culture_or_above = {
+				this = culture:australian
+			}
+		}
 	}
 	can_pick = {
+		NOR ={
+			this = culture:australian
+			any_parent_culture_or_above = {
+				this = culture:australian
+			}
+		}
+		NOT = { has_cultural_tradition = tradition_republican_legacy }
 		custom_tooltip = {
 			text = cultrad_not_nomadic_government_type
 			scope:character = {
@@ -2421,9 +2458,9 @@ tradition_staunch_traditionalists = {
 			}
 			if = {
 				limit = {
-					has_variable = {
-						name = defensive_traditionalist_discount
-						name = aggressive_traditionalist_discount
+					OR = {
+						has_variable = defensive_traditionalist_discount
+						has_variable = aggressive_traditionalist_discount
 					}
 				}
 				add = {
@@ -2476,7 +2513,12 @@ tradition_hill_dwellers = {
 
 	is_shown = { #Cannot be picked if you have access to Highland Farming
 		NOT = { has_cultural_tradition = tradition_amharic_highlanders }
-		#NOT = { culture_is_or_has_ancestor_trigger = { CULTURE = culture:ethiopian } }
+		NOR = {
+			this = culture:ethiopian
+			any_parent_culture_or_above = {
+				this = culture:ethiopian
+			}
+		}
 	}
 	can_pick = {
 		custom_description = {
@@ -2733,16 +2775,16 @@ tradition_mountain_homes = {
 		NOR = { #This is replaced by Himalayan Settlers, Mountaineer Ruralism and Mountain Herding. 
 			has_cultural_tradition = tradition_himalayan_settlers
 			has_cultural_tradition = tradition_mountaineer_ruralism
-			# has_cultural_pillar = heritage_arabic
-			# has_cultural_pillar = heritage_berber
-			# has_cultural_pillar = heritage_tibetan
-			# has_cultural_pillar = heritage_qiangic
-			# has_cultural_pillar = heritage_west_slavic
-			# any_culture_county = {
-			# 	title_province = {
-			# 		geographical_region = world_himalaya
-			# 	}
-			# }
+			has_cultural_pillar = heritage_arabic
+			has_cultural_pillar = heritage_berber
+			has_cultural_pillar = heritage_tibetan
+			has_cultural_pillar = heritage_qiangic
+			has_cultural_pillar = heritage_west_slavic
+			any_culture_county = {
+				title_province = {
+					geographical_region = world_himalaya
+				}
+			}
 		}
 	}
 	can_pick = {
@@ -3001,8 +3043,8 @@ tradition_jungle_dwellers = {
 	
 	is_shown = {
 		NOR = {
-			# has_cultural_pillar = heritage_akan
-			# has_cultural_pillar = heritage_yoruba
+			has_cultural_pillar = heritage_akan
+			has_cultural_pillar = heritage_yoruba
 			has_cultural_tradition = tradition_hidden_cities
 		}
 	}
@@ -3247,10 +3289,10 @@ tradition_hidden_cities = {
 	}
 
 	is_shown = {
-		# OR = {
-		# 	has_cultural_pillar = heritage_akan
-		# 	has_cultural_pillar = heritage_yoruba
-		# }
+		OR = {
+			has_cultural_pillar = heritage_akan
+			has_cultural_pillar = heritage_yoruba
+		}
 		NOT = { has_cultural_tradition = tradition_jungle_dwellers }
 	}
 	can_pick = {
@@ -3445,9 +3487,11 @@ tradition_castle_keepers = {
 		custom_tooltip = {
 			scope:character = {
 				OR = {
-					government_has_flag = government_is_feudal
-					government_has_flag = government_is_clan
-					government_has_flag = government_is_japan_feudal
+						government_has_flag = government_is_feudal
+						government_has_flag = government_is_clan #Update for FP3
+						government_has_flag = government_is_administrative
+						government_has_flag = government_has_merit
+						government_has_flag = government_is_japan_feudal
 				}
 			}
 			text = must_be_feudal_or_clan
@@ -3456,6 +3500,14 @@ tradition_castle_keepers = {
 			text = cannot_have_tradition_city_keepers
 			NOT = {
 				culture_tradition:tradition_city_keepers = { is_in_list = traits }
+			}
+		}
+		custom_tooltip = {
+			text = cultrad_not_nomadic_government_type
+			scope:character = {
+				NOT = {
+					government_has_flag = government_is_nomadic
+				}
 			}
 		}
 	}
@@ -3555,9 +3607,10 @@ tradition_city_keepers = {
 			custom_tooltip = {
 				scope:character = {
 					OR = {
-						government_has_mechanic = administrative
 						government_has_flag = government_is_feudal
 						government_has_flag = government_is_clan
+						government_has_flag = government_is_administrative
+						government_has_flag = government_has_merit
 						government_has_flag = government_is_japan_feudal
 					}
 				}
@@ -3800,8 +3853,8 @@ tradition_monastic_communities = {
 	
 	can_pick = {
 		scope:character = {
-			rite = {
-				rite_has_parameter = take_vows_active
+			faith = {
+				has_doctrine_parameter = take_vows_active
 			}
 		}
 		custom_tooltip = {
@@ -3870,12 +3923,12 @@ tradition_monastic_communities = {
 	
 	ai_will_do = {
 		value = 100
-		# if = {
-		# 	limit = {
-		# 		NOT = { has_cultural_pillar = heritage_goidelic }
-		# 	}
-		# 	multiply = 0
-		# }
+		if = {
+			limit = {
+				NOT = { has_cultural_pillar = heritage_goidelic }
+			}
+			multiply = 0
+		}
 		if = {
 			limit = {
 				culture_pillar:ethos_spiritual = { is_in_list = traits }
@@ -3893,13 +3946,23 @@ tradition_monastic_communities = {
 	}
 }
 
-tradition_brewery = {
+tradition_brewery = { #AtE adapting the brewery tradition
 	category = realm
 
 	layers = {
-		0 = diplo
-		1 = western
+		0 = steward
+		1 = mediterranean
 		4 = food.dds
+	}
+
+	is_shown = { #
+		always = yes
+	}
+
+	can_pick = {
+		culture_head = {
+			drinks_alcohol_trigger = yes
+		}
 	}
 
 	parameters = {
@@ -3921,13 +3984,14 @@ tradition_brewery = {
 			}
 			if = {
 				limit = {
-					NOT = {
+					NOR = {
 						culture_pillar:ethos_spiritual = { is_in_list = traits }
-											}
+						culture_pillar:ethos_stoic = { is_in_list = traits }
+					}
 				}
 				add = {
 					value = tradition_incompatible_ethos_penalty
-					desc = not_spiritual_desc
+					desc = not_communal_spiritual_or_stoic_desc
 				}
 			}
 			if = {
@@ -3950,21 +4014,32 @@ tradition_brewery = {
 				}
 			}
 			
-					if = {
-			limit = {
-				culture_tradition_reduction_trigger = { TRADITION = tradition_brewery }
-				}
-				multiply = {
-					value = 0.5
-					desc = inspired_by_culture_desc
-					}
-				}
-			
 			multiply = tradition_replacement_cost_if_relevant
 		}
 	}
-	
+
 	ai_will_do = {
-		value = 10
+		value = 25
+		if = {
+			limit = {
+				NOT = {
+					scope:character = {
+						any_sub_realm_county = {
+							percent >= 0.5
+							culture = scope:character.culture
+							any_county_province = {
+								OR = {
+									terrain = farmlands
+									terrain = plains
+									terrain = drylands
+									terrain = floodplains
+								}
+							}
+						}
+					}
+				}
+			}
+			multiply = 0
+		}
 	}
 }

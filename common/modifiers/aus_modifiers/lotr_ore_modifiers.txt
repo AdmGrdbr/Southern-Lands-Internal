@@ -1,0 +1,30 @@
+﻿mining_gems_province_modifier = {
+	icon = rock_positive
+	monthly_income = 0.5
+}
+mining_gold_province_modifier = {
+	icon = rock_positive
+	monthly_income = 0.3
+}
+mining_iron_province_modifier = {
+	icon = rock_positive
+	monthly_income = 0.2
+}
+mining_coal_province_modifier = {
+	icon = rock_positive
+	monthly_income = 0.2
+}
+mining_base_province_modifier = {
+	icon = rock_positive
+	monthly_income = 0.1
+}
+
+# Recently Discovered Resource
+
+mining_recent_prospecting_success_county_modifier = {
+	icon = county_modifier_opinion_positive
+	county_opinion_add = 20
+}
+
+artifact_mining_lifestyle_hewer_xp_gain_mult_modifier = { trait_track_hewer_xp_gain_mult = 0.1 }
+artifact_mining_lifestyle_prospector_xp_gain_mult_modifier = { trait_track_prospector_xp_gain_mult = 0.1 }

@@ -1,0 +1,45 @@
+﻿canberran = {
+    color = {  0 48 135  }
+
+    created = 1913.3.12
+    parents = { sydneysider melburnian }
+    history_loc_override = exactdate_hybrid_history_loc
+	ethos = ethos_bureaucratic
+    heritage = heritage_metropol
+    language = language_actarian
+    martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+    name_list = name_list_canberran
+        
+    traditions = {
+		tradition_astute_diplomats
+		tradition_talent_acquisition
+		tradition_language_scholars
+		tradition_legalistic
+		tradition_xenophilic
+		tradition_cosmopolitan_elitism
+	}
+        
+	coa_gfx = {
+		canberra_coa_gfx
+	}
+	building_gfx = {
+		western_building_gfx
+	}
+	clothing_gfx = {
+		western_clothing_gfx
+		mongol_clothing_gfx
+		indian_clothing_gfx
+		
+	}
+	unit_gfx = {
+		mongol_unit_gfx
+	}
+        
+	ethnicities = {
+		60 = caucasian
+		20 = asian
+		20 = indian
+        
+	}
+}

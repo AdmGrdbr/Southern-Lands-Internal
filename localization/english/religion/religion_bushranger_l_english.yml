@@ -37,7 +37,7 @@
  bushranger_bishop_plural:0 "Captains"
  bushranger_divine_realm:0 "The Bush"
  bushranger_positive_afterlife:0 "The Bush"
- bushranger_negative_afterlife:0 "The Gaol"
+ bushranger_negative_afterlife:0 "The Bush"
  bushranger_death_deity_name:0 "Thylacine"
  bushranger_death_deity_name_possessive:0 "Thylacine's"
 
@@ -65,28 +65,6 @@
  bushranger_water_god_name_possessive:0 "Mary Broad's"
  bushranger_pantheon:0 "The Wild Colonial Boys"
  bushranger_pantheon_possessive:0 "The Wild Colonial Boys'"
-
- southman_high_god_name:0 "Autonomy"
- southman_high_god_name_possessive:0 "Autonomy's"
- southman_devil_name:0 "Silence"
- southman_devil_name_possessive:0 "Silence's"
- southman_house_of_worship:0 "Station"
- southman_house_of_worship_plural:0 "Stations"
- southman_religious_symbol:0 "Speight's"
- southman_religious_text:0 "Man Alone"
- southman_religious_head_title:1 "Mackenzie's heir"
- southman_religious_head_title_name:0 "Mackenzie's heir"
- southman_devotee_neuter:0 "Stockie"
- southman_devotee_neuter_plural:0 "Stockies"
- southman_priest:0 "Stockies"
- southman_priest_plural:0 "Stockies"
- southman_bishop:0 "Pastoralist"
- southman_bishop_plural:0 "Pastoralist"
- southman_divine_realm:0 "The Free Lands"
- southman_negative_afterlife:0 "The Eternal Silence"
- southman_pantheon:0 "The Two"
- southman_pantheon_possessive:0 "The Two's"
- 
  
 
  thunderbolter:0 "Thunderbolters"
@@ -205,9 +183,14 @@
  jandamarran_adherent_plural:0 "Jandamarran"
  jandamarran_desc:0 "Bunuba cultural tales celebrate an ancient ancestor hero, known among his people as Jandamarra, and among his enemies as Pigeon. This warrior led a resistance against a never-setting Empire, some say he was more then a man, but a spirit of vengeance armed with a bang stick. The Jandamarrans follow his example, seeking out those who break the traditional law, defeating them in righteous duels to the death. "
 
+ #TODO
  southman:0 "Southern Men"
  southman_adj:0 "Southern Men"
  southman_adherent:0 "Southern Man"
  southman_adherent_plural:0 "Southern Men"
- southman_desc:0 "Following decades of despair after the coming of [Concept('the_silence','Silence')|E], the Southern Men found their liberation in their old saviour [Concept('autonomy','Autonomy')|E]. The old god pushes their followers to prove themselves, and they rewards those who are bold, who survive against the odds. Autonomy respects big plans and big accomplishments, leading their followers to be daring, independent and stoic creatures. "
+ southman_desc:0 ""
  
+ southman_old:0 "Old Southern Men"
+ southman_old_adj:0 "Old Southern Man"
+ southman_old_adherent:0 "Old Southern Man"
+ southman_old_adherent_plural:0 "Southern Men"

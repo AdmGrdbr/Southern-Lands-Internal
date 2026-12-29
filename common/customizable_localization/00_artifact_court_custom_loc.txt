@@ -1585,22 +1585,6 @@ ArtifactBookSubject = {
 			OR = {
 				AND = {
 					exists = scope:subject
-					scope:subject = flag:religious_text
-				}
-				AND = {
-					exists = var:book_subject
-					var:book_subject = flag:religious_text
-				}
-			}
-		}
-		localization_key = feature_book_subject_religious_text
-	}
-
-	text = {
-		trigger = {
-			OR = {
-				AND = {
-					exists = scope:subject
 					scope:subject = flag:family_epic_great
 				}
 				AND = {

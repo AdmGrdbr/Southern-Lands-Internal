@@ -50,7 +50,16 @@ great_fleet_great_projects_contribution_ai_will_do_base_value = {
 		}
 		add = 25
 	}
-
+	if = {
+		limit = {
+			culture = { has_cultural_parameter = ironborn_great_fleet_bonuses }
+			scope:great_project.great_project_owner = {
+				culture = { has_cultural_parameter = ironborn_great_fleet_bonuses }
+			}
+			is_vassal_or_below_of = scope:great_project.great_project_owner
+		}
+		add = 50
+	}
 
 	if = {
 		limit = {

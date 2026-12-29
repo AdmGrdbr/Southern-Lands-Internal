@@ -3530,7 +3530,7 @@ accolade_the_foe_of_enemy_faith = {
 					}
 					faith = {
 						NOR = {
-							has_doctrine_parameter = unreformed_syncretic_actor
+							has_doctrine_parameter = unreformed_syncretic_actor_opinion_active
 							has_doctrine_parameter = unreformed
 						}
 					}
@@ -3568,7 +3568,7 @@ accolade_the_foe_of_enemy_faith = {
 					NOR = {
 						faith.religion = religion:christianity_religion
 						faith = {
-							has_doctrine_parameter = christian_syncretic_actor
+							has_doctrine_parameter = christian_syncretic_actor_opinion_active
 						}
 					}
 				}
@@ -3579,7 +3579,7 @@ accolade_the_foe_of_enemy_faith = {
 					NOR = {
 						faith.religion = religion:christianity_religion
 						faith = {
-							has_doctrine_parameter = christian_syncretic_actor
+							has_doctrine_parameter = christian_syncretic_actor_opinion_active
 						}
 					}
 				}
@@ -3590,7 +3590,7 @@ accolade_the_foe_of_enemy_faith = {
 					NOR = {
 						faith.religion = religion:islam_religion
 						faith = {
-							has_doctrine_parameter = islamic_syncretic_actor
+							has_doctrine_parameter = islamic_syncretic_actor_opinion_active
 						}
 					}
 				}
@@ -3604,7 +3604,7 @@ accolade_the_foe_of_enemy_faith = {
 					NOR = {
 						faith.religion = religion:buddhism_religion
 						faith = {
-							has_doctrine_parameter = eastern_syncretic_actor
+							has_doctrine_parameter = eastern_syncretic_actor_opinion_active
 						}
 					}
 				}
@@ -3618,10 +3618,9 @@ accolade_the_foe_of_enemy_faith = {
 					NOR = {
 						faith.religion = religion:buddhism_religion
 						faith = {
-							has_doctrine_parameter = eastern_syncretic_actor
+							has_doctrine_parameter = eastern_syncretic_actor_opinion_active
 						}
 					}
-					
 				}
 				desc = accolade_buddhism
 			}
@@ -3633,7 +3632,7 @@ accolade_the_foe_of_enemy_faith = {
 					NOR = {
 						faith.religion = religion:hinduism_religion
 						faith = {
-							has_doctrine_parameter = eastern_syncretic_actor
+							has_doctrine_parameter = eastern_syncretic_actor_opinion_active
 						}
 					}
 				}
@@ -3649,10 +3648,10 @@ accolade_the_foe_of_enemy_faith = {
 			is_playable_character = yes
 		}
 		faith = liege.faith
-		rite = {
+		faith = {
 			NOR = {
-				rite_has_doctrine = doctrine_pluralism_pluralistic
-				rite_has_parameter = pacifist
+				has_doctrine = doctrine_pluralism_pluralistic
+				has_doctrine_parameter = pacifist_opinion_active
 				faith.religion = religion:universal_religion
 			}
 		}

@@ -1,0 +1,72 @@
+﻿gui_coffee_holdings = {
+	scope = province
+	is_shown = {
+		barony.title_province = { building_plantation_coffee_requirement_terrain = yes }
+	}
+	is_valid = {
+		barony.title_province = { building_plantation_coffee_requirement_terrain = yes }
+	}
+}
+gui_wine_holdings = {
+	scope = province
+	is_shown = {
+		barony.title_province = { building_plantation_wine_requirement_terrain = yes }
+	}
+	is_valid = {
+		barony.title_province = { building_plantation_wine_requirement_terrain = yes }
+	}
+}
+gui_olive_holdings = {
+	scope = province
+	is_shown = {
+		barony.title_province = { building_plantation_olive_requirement_terrain = yes }
+	}
+	is_valid = {
+		barony.title_province = { building_plantation_olive_requirement_terrain = yes }
+	}
+}
+gui_sugar_holdings = {
+	scope = province
+	is_shown = {
+		barony.title_province = { building_plantation_sugar_cane_requirement_terrain = yes }
+	}
+	is_valid = {
+		barony.title_province = { building_plantation_sugar_cane_requirement_terrain = yes }
+	}
+}
+gui_coffee_holdings = {
+	scope = province
+	is_shown = {
+		barony.title_province = { building_plantation_coffee_requirement_terrain = yes }
+	}
+	is_valid = {
+		barony.title_province = { building_plantation_coffee_requirement_terrain = yes }
+	}
+}
+gui_pearl_holdings = {
+	scope = province
+	is_shown = {
+		barony.title_province = { building_pearl_requirement_terrain = yes }
+	}
+	is_valid = {
+		barony.title_province = { building_pearl_requirement_terrain = yes }
+	}
+}
+gui_lobster_holdings = {
+	scope = province
+	is_shown = {
+		barony.title_province = { building_lobster_requirement_terrain = yes }
+	}
+	is_valid = {
+		barony.title_province = { building_lobster_requirement_terrain = yes }
+	}
+}
+gui_wagyu_holdings = {
+	scope = province
+	is_shown = {
+		barony.title_province = { building_wagyu_requirement_terrain = yes }
+	}
+	is_valid = {
+		barony.title_province = { building_wagyu_requirement_terrain = yes }
+	}
+}

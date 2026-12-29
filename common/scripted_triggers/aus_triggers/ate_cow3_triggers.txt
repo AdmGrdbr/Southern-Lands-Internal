@@ -1,0 +1,25 @@
+﻿cow_metropolis_limit = {
+	OR = {
+		AND = {
+			has_province_modifier = city_of_wonder_modifier
+			has_building_with_flag = {
+				count >= 1
+				flag = cow_metro_building
+			}
+		}
+		AND = {
+			has_province_modifier = city_of_wonder_2_modifier
+			has_building_with_flag = {
+				count >= 2
+				flag = cow_metro_building
+			}
+		}
+		AND = {
+			has_province_modifier = city_of_wonder_3_modifier
+			has_building_with_flag = {
+				count >= 3
+				flag = cow_metro_building
+			}
+		}
+	}
+}

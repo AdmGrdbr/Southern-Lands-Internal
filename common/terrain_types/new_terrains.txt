@@ -1,0 +1,167 @@
+﻿@provisions_cost_minimal = 25
+@provisions_cost_light = 50
+@provisions_cost_medium = 80
+@provisions_cost_high = 100
+@provisions_cost_extreme = 150
+
+arctic = {
+	color = { 230 250 250 }
+	
+	travel_danger_color = hsv { 0.37 0.8 0.5 }
+	travel_danger_score = arctic_danger_value
+	
+	province_modifier = {
+		supply_limit_mult = -0.5
+		development_growth_factor = -0.6
+		travel_danger = arctic_danger_value
+	}
+	
+	#defender_combat_effects = {
+	#	name = combat_taiga
+	#	image = defender_taiga
+	#	advantage = 4
+	#}
+	
+	movement_speed = 0.7
+	combat_width = 1.0
+	
+	audio_parameter = 9.0
+}
+
+tundra = {
+	color = { 150 100 170 }
+	
+	travel_danger_color = hsv { 0.37 0.8 0.5 }
+	travel_danger_score = tundra_danger_value
+	
+	province_modifier = {
+		supply_limit_mult = -0.5
+		development_growth_factor = -0.25
+		travel_danger = tundra_danger_value
+	}
+	
+	#defender_combat_effects = {
+	#	name = combat_taiga
+	#	image = defender_taiga
+	#	advantage = 4
+	#}
+	
+	movement_speed = 1.0
+	combat_width = 0.8
+	
+	audio_parameter = 9.0
+}
+
+salt_flats = {
+	color = { 200 230 150 }
+	
+	travel_danger_color = hsv { 0.16 0.7 0.8 }
+	travel_danger_score = salt_flats_danger_value
+	
+	province_modifier = {
+		supply_limit_mult = -0.5
+		development_growth_factor = -0.5
+		travel_danger = salt_flats_danger_value
+	}
+	
+	#defender_combat_effects = {
+	#	name = combat_taiga
+	#	image = defender_taiga
+	#	advantage = 4
+	#}
+	
+	movement_speed = 1.0
+	combat_width = 1.0
+	
+	audio_parameter = 9.0
+}
+
+# flooded_forests = {
+# 	color = { 90 230 130 }
+	
+# 	travel_danger_color = hsv { 0.25 0.5 0.35 }
+# 	travel_danger_score = flooded_forests_danger_value
+	
+# 	province_modifier = {
+# 		supply_limit_mult = -0.25
+# 		development_growth_factor = -0.25
+# 		travel_danger = flooded_forests_danger_value
+# 	}
+	
+# 	attacker_modifier = {
+# 		hard_casualty_modifier = 0.2
+# 		retreat_losses = 0.25
+# 	}
+	
+# 	defender_modifier = {
+# 		hard_casualty_modifier = 0.2
+# 		retreat_losses = 0.25
+# 	}
+	
+# 	defender_combat_effects = {
+# 		name = combat_wetlands
+# 		image = defender_wetlands
+# 		advantage = 6
+# 	}
+	
+# 	movement_speed = 0.5
+# 	combat_width = 0.6
+	
+# 	audio_parameter = 3.0
+# }
+
+desert_hills = {
+	color = { 190 40 10 }
+	travel_danger_color = hsv { 0.22 0.9 0.75 }
+	travel_danger_score = desert_danger_value
+	provision_cost = @provisions_cost_extreme
+	
+	province_modifier = {
+		supply_limit_mult = -0.4
+		travel_danger = desert_danger_value
+	}
+
+	county_capital_modifier = {
+		development_growth_factor = -0.5
+	}
+	
+	defender_combat_effects = {
+		name = combat_hills
+		image = combat_hills
+		advantage = 5
+	}
+
+	movement_speed = 0.8
+	combat_width = 0.8
+	
+	audio_parameter = 2.0
+}
+
+# deep_desert = {
+# 	color = { 200 150 100 }
+# 	travel_danger_color = hsv { 0.22 0.9 0.75 }
+# 	travel_danger_score = desert_danger_value
+# 	provision_cost = @provisions_cost_extreme
+	
+# 	province_modifier = {
+# 		supply_limit_mult = -0.4
+# 		travel_danger = desert_danger_value
+# 	}
+
+# 	county_capital_modifier = {
+# 		development_growth_factor = -0.5
+# 	}
+	
+# 	defender_combat_effects = {
+# 		name = combat_hills
+# 		image = combat_hills
+# 		advantage = 5
+# 	}
+
+# 	movement_speed = 0.8
+# 	combat_width = 0.8
+	
+# 	audio_parameter = 2.0
+# }
+
+

@@ -1,0 +1,108 @@
+﻿# ###############################################################################
+
+
+# namespace = spirit_lights
+
+
+# # Horse sacrifice start
+# spirit_lights.0010 = {
+# 	type = activity_event
+# 	title = spirit_lights.0010.t
+# 	override_background = { reference = bp1_courtyard_mena }
+# 	desc = spirit_lights.0010.desc
+# 	theme = faith
+	
+# 	left_portrait = root
+	
+# 	immediate = {
+# 		scope:activity = { activity_location = { save_scope_as = location } }
+# 	}
+	
+# 	option = { # Ok
+# 		name = spirit_lights.0010.a
+# 	}
+# }
+
+
+# # 
+# spirit_lights.0011 = {
+# 	type = activity_event
+# 	title = spirit_lights.0011.t
+# 	desc = spirit_lights.0011.desc
+# 	theme = faith
+# 	override_background = { reference = bp1_courtyard_mena }
+	
+# 	right_portrait = {
+# 		character = root
+# 		animation = personality_zealous
+# 	}
+	
+# 	immediate = {
+# 		play_music_cue = mx_cue_sacredrite
+
+# 		if = {
+# 			limit = {
+# 				root = scope:host
+# 			}
+# 			if = {
+# 				limit = {
+# 					scope:activity = {
+# 						activity_location = {
+# 							county.development_level >= medium_development_level
+# 						}
+# 					}
+# 				}
+# 				add_piety = { 200 300 }
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:activity = {
+# 						activity_location = {
+# 							county.development_level < medium_development_level
+# 							county.development_level >= bad_development_level
+# 						}
+# 					}
+# 				}
+# 				add_piety = { 300 400 }
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					scope:activity = {
+# 						activity_location = {
+# 							county.development_level < bad_development_level
+# 							county.development_level >= terrible_development_level
+# 						}
+# 					}
+# 				}
+# 				add_piety = { 400 500 }
+# 			}
+# 		}
+# 	}
+	
+# 	option = { # Ok
+# 		name = spirit_lights.0011.a		
+# 	}
+
+	
+# 	after = {		
+# 		if = {
+# 			limit = {
+# 				root = scope:host
+# 			}
+# 			trigger_event = {
+# 				id = spirit_lights.0012
+# 				days = 1
+# 			}
+# 		}
+# 	}
+# }
+
+# spirit_lights.0012 = {
+# 	hidden = yes	
+# 	immediate = {
+# 		scope:activity = {
+# 			hidden_effect = { skip_activity_phase = yes }
+# 		}
+# 	}
+# }
+

@@ -1,0 +1,556 @@
+﻿namespace = commodity_silk
+
+####################
+#########Exporter is active
+####################
+#hidden: trigger exporter's offer on target
+commodity_silk.001 = {
+	hidden = yes
+	
+	immediate = {
+		scope:importer = {
+			trigger_event = commodity_silk.002
+		}
+		
+		scope:exporter = {
+			current_travel_plan ?= {
+				delay_travel_plan = { days = 7 }
+			}
+			
+			add_merchant_xp_effect = { VALUE = 2 }
+			
+			#TODO add a couple of options for other businesses here
+			#And perhaps link it to some actions before travel?
+			trigger_event = commodity_silk.005
+		}
+	}
+}
+#Receive an exporter's offer
+commodity_silk.002 = {
+	type = character_event
+	title = commodity_silk.002.title
+	desc = commodity_silk.002.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	left_portrait = {
+		character = scope:importer
+		animation = thinking
+	}
+	right_portrait = {
+		character = scope:exporter
+		animation = flirtation
+	}
+	
+	option = { 
+		name = commodity_silk.002.a
+		
+		
+		scope:exporter = {
+			#if they already export, stop it
+			if = {
+				limit = {
+					has_variable = exports_commodity_silk
+					NOT = {
+						var:exports_commodity_silk = scope:importer
+					}
+				}
+				remove_all_export_commodity_silk_modifier_effect = yes
+				var:exports_commodity_silk = {
+					remove_relation_exporter = scope:exporter
+				}
+				remove_relation_importer = var:exports_commodity_silk
+				remove_variable = exports_commodity_silk
+			}
+			
+			export_commodity_silk_effect = yes
+		}
+
+		scope:importer = {
+		
+			#if they already import, stop it
+			if = {
+				limit = {
+					has_variable = imports_commodity_silk
+					NOT = {
+						var:imports_commodity_silk = scope:exporter
+					}
+				}
+				remove_all_import_commodity_silk_modifier_effect = yes
+				var:imports_commodity_silk = {
+					remove_relation_importer = scope:importer
+				}
+				remove_relation_exporter = var:imports_commodity_silk
+				remove_variable = imports_commodity_silk
+			}
+		
+			import_commodity_silk_effect = yes
+			
+			add_merchant_xp_effect = { VALUE = 2 }
+		}
+		
+		scope:exporter = {
+			#trigger_event = commodity_silk.003
+			send_interface_toast = {
+				title = commodity_silk.export_accepted
+				left_icon = root
+				
+				add_merchant_xp_effect = { VALUE = 5 }
+			}
+		}
+		
+		ai_chance = {
+			base = 90 
+			opinion_modifier = {
+				who = root
+				opinion_target = scope:exporter
+			}
+		}
+		
+	}
+	
+	#no deal
+	option = { 
+		name = commodity_silk.002.b
+		
+		ai_chance = {
+			base = 10 
+			opinion_modifier = {
+				who = root
+				opinion_target = scope:exporter
+				multiplier = -1
+			}
+		}
+		
+		scope:exporter = {
+			#trigger_event = commodity_silk.004
+			send_interface_toast = {
+				title = commodity_silk.export_rejected
+				left_icon = root
+				
+				add_merchant_xp_effect = { VALUE = 2 }
+			}
+		}
+	}
+	
+	#give me a break!
+	option = { 
+		name = commodity_silk.002.c
+		scope:importer = {
+			set_variable = {
+				name = denied_exporter_commodity_silk
+				days = 3650
+			}
+		}
+		
+		scope:exporter = {
+			#trigger_event = commodity_silk.004
+			send_interface_toast = {
+				title = commodity_silk.export_rejected
+				left_icon = root
+				
+				add_merchant_xp_effect = { VALUE = 2 }
+			}
+		}
+		
+		ai_chance = {
+			base = 0 
+		}
+	}
+}
+
+
+#deal!
+#unused
+commodity_silk.003 = {
+	type = character_event
+	title = commodity_silk.003.title
+	desc = commodity_silk.003.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	left_portrait = {
+		character = scope:importer
+		animation = happiness
+	}
+	right_portrait = {
+		character = scope:exporter
+		animation = chancellor
+	}
+	
+	option = { 
+		name = commodity_silk.003.a
+		
+		add_merchant_xp_effect = { VALUE = 5 }
+		
+		ai_chance = {
+			base = 100 
+		}
+		
+	}
+
+}
+
+#no deal!
+#unused
+commodity_silk.004 = {
+	type = character_event
+	title = commodity_silk.004.title
+	desc = commodity_silk.004.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	left_portrait = {
+		character = scope:importer
+		animation = disapproval
+	}
+	right_portrait = {
+		character = scope:exporter
+		animation = disappointed
+	}
+	
+	option = { 
+		name = commodity_silk.004.a
+		
+		add_merchant_xp_effect = { VALUE = 2 }
+		
+		ai_chance = {
+			base = 100 
+		}
+		
+	}
+
+}
+
+#Business, Leisure or neither?
+commodity_silk.005 = {
+	type = character_event
+	title = commodity_silk.005.title
+	desc = commodity_silk.005.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	right_portrait = {
+		character = root
+		animation = thinking
+	}
+	
+	immediate = {
+		save_scope_as = trader
+		scope:importer = {
+			save_scope_as = target
+		}
+	}
+	
+	#Business
+	option = { 
+		name = commodity_silk.005.a
+		ate_commodity_business_effect = yes
+		ai_chance = {
+			base = 50 
+		}
+	}
+	
+	#Leisure
+	option = { 
+		name = commodity_silk.005.b
+		
+		ate_commodity_leisure_effect = yes
+		
+		ai_chance = {
+			base = 50 
+			modifier = {
+				factor = 0
+				stress_level < 1
+			}
+		}
+	}
+	
+	#Neither
+	option = { 
+		name = commodity_silk.005.c
+		ai_chance = {
+			base = 0 
+		}
+	}
+
+}
+
+####################
+#########Importer is active
+####################
+#hidden: trigger importer's offer on target
+commodity_silk.011 = {
+	hidden = yes
+	
+	immediate = {
+		scope:exporter = {
+			trigger_event = commodity_silk.012
+		}
+		
+		scope:importer = {
+			current_travel_plan ?= {
+				delay_travel_plan = { days = 7 }
+			}
+			add_merchant_xp_effect = { VALUE = 2 }
+			#TODO add a couple of options for other businesses here
+			#And perhaps link it to some actions before travel?
+			trigger_event = commodity_silk.015
+		}
+	}
+}
+#Receive an importer's offer
+commodity_silk.012 = {
+	type = character_event
+	title = commodity_silk.012.title
+	desc = commodity_silk.012.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	left_portrait = {
+		character = scope:exporter
+		animation = thinking
+	}
+	right_portrait = {
+		character = scope:importer
+		animation = steward
+	}
+	
+	option = { 
+		name = commodity_silk.012.a
+		
+		scope:exporter = {
+		
+			#if they already export, stop it
+			#TODO once we add multi-exports, this must be updated
+			if = {
+				limit = {
+					has_variable = exports_commodity_silk
+					NOT = {
+						var:exports_commodity_silk = scope:importer
+					}
+				}
+				remove_all_export_commodity_silk_modifier_effect = yes
+				var:exports_commodity_silk = {
+					remove_relation_importer = scope:exporter
+				}
+				remove_relation_exporter = var:exports_commodity_silk
+				remove_variable = exports_commodity_silk
+			}
+		
+			add_merchant_xp_effect = { VALUE = 2 }
+			export_commodity_silk_effect = yes
+		}
+
+		scope:importer = {
+			#if they already import, stop it
+			if = {
+				limit = {
+					has_variable = imports_commodity_silk
+					NOT = {
+						var:imports_commodity_silk = scope:exporter
+					}
+				}
+				remove_all_import_commodity_silk_modifier_effect = yes
+				var:imports_commodity_silk = {
+					remove_relation_importer = scope:importer
+				}
+				remove_relation_exporter = var:imports_commodity_silk
+				remove_variable = imports_commodity_silk
+			}
+			
+			import_commodity_silk_effect = yes
+		}
+		
+		scope:importer = {
+			#trigger_event = commodity_silk.013
+			send_interface_toast = {
+				title = commodity_silk.import_accepted
+				left_icon = root
+				
+				add_merchant_xp_effect = { VALUE = 5 }
+			}
+		}
+		
+		ai_chance = {
+			base = 90 
+			opinion_modifier = {
+				who = root
+				opinion_target = scope:importer
+			}
+		}
+		
+	}
+	
+	#no deal
+	option = { 
+		name = commodity_silk.012.b
+		
+				
+		scope:importer = {
+			#trigger_event = commodity_silk.014
+			send_interface_toast = {
+				title = commodity_silk.import_rejected
+				left_icon = root
+				
+				add_merchant_xp_effect = { VALUE = 2 }
+			}
+		}
+		
+		ai_chance = {
+			base = 10
+			opinion_modifier = {
+				who = root
+				opinion_target = scope:importer
+				multiplier = -1
+			}
+		}
+	}
+	
+	#give me a break!
+	option = { 
+		name = commodity_silk.012.c
+		scope:importer = {
+			set_variable = {
+				name = denied_importer_commodity_silk
+				days = 3650
+			}
+		}
+		
+		scope:importer = {
+			#trigger_event = commodity_silk.014
+			send_interface_toast = {
+				title = commodity_silk.import_rejected
+				left_icon = root
+				
+				add_merchant_xp_effect = { VALUE = 2 }
+			}
+		}
+		
+		ai_chance = {
+			base = 0 
+		}
+	}
+}
+
+
+
+
+
+#deal!
+#unused
+commodity_silk.013 = {
+	type = character_event
+	title = commodity_silk.013.title
+	desc = commodity_silk.013.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	left_portrait = {
+		character = scope:exporter
+		animation = happiness
+	}
+	right_portrait = {
+		character = scope:importer
+		animation = chancellor
+	}
+	
+	option = { 
+		name = commodity_silk.013.a
+		add_merchant_xp_effect = { VALUE = 5 }
+		
+		ai_chance = {
+			base = 100 
+		}
+		
+	}
+
+}
+
+#no deal!
+#unused
+commodity_silk.014 = {
+	type = character_event
+	title = commodity_silk.014.title
+	desc = commodity_silk.014.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	left_portrait = {
+		character = scope:exporter
+		animation = disapproval
+	}
+	right_portrait = {
+		character = scope:importer
+		animation = disappointed
+	}
+	
+	option = { 
+		name = commodity_silk.014.a
+		
+		ai_chance = {
+			base = 100 
+		}
+		
+	}
+
+}
+
+#Other businesses in the target port
+#Business, Leisure or neither?
+commodity_silk.015 = {
+	type = character_event
+	title = commodity_silk.015.title
+	desc = commodity_silk.015.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	right_portrait = {
+		character = root
+		animation = thinking
+	}
+	
+	immediate = {
+		save_scope_as = trader
+		scope:exporter = {
+			save_scope_as = target
+		}
+	}
+	
+	#Business
+	option = { 
+		name = commodity_silk.015.a
+		ate_commodity_business_effect = yes
+		ai_chance = {
+			base = 50 
+		}
+	}
+	
+	#Leisure
+	option = { 
+		name = commodity_silk.015.b
+		
+		ate_commodity_leisure_effect = yes
+		
+		ai_chance = {
+			base = 50 
+		}
+	}
+	
+	#Neither
+	option = { 
+		name = commodity_silk.015.c
+		ai_chance = {
+			base = 0 
+		}
+	}
+
+}

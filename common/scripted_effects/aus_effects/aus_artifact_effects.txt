@@ -1,0 +1,162 @@
+﻿create_artifact_aus_constitution_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	# Create the artifact
+	create_artifact = {
+		type = pedestal
+		visuals = scroll
+		wealth = scope:wealth
+		template = general_unique_template
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = caligraphy_modifier
+		save_scope_as = newly_created_artifact
+		name = artifact_aus_constitution_name
+		description = artifact_aus_constitution_desc
+	}
+
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = aus_constitution
+		add_2_scaled_artifact_modifier_rulership_effect = yes
+		save_scope_as = epic
+		set_variable = {
+        	name = artifact_succession_title
+        	value = title:d_prime_ministry
+    	}
+	}
+    
+}
+
+create_artifact_aus_letters_patent_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	# Create the artifact
+	create_artifact = {
+		type = pedestal
+		visuals = scroll
+		wealth = scope:wealth
+		template = general_unique_template
+		quality = scope:quality
+		history = {
+			type = created_before_history
+		}
+		modifier = caligraphy_modifier
+		save_scope_as = newly_created_artifact
+		name = artifact_aus_letters_patent_name
+		description = artifact_aus_letters_patent_desc
+	}
+
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = aus_letters_patent
+		add_2_scaled_artifact_modifier_rulership_effect = yes
+		save_scope_as = epic
+		set_variable = {
+        	name = artifact_succession_title
+        	value = title:d_governor_general_aus
+    	}
+	}
+    
+}
+
+create_artifact_union_jack_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	# Create the artifact
+	create_artifact = {	
+		name = artifact_union_jack_name
+		description = artifact_union_jack_desc
+		template = banner_union_jack
+		type = wall_big
+		#visuals = banner_islam
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = banner_thankfulness
+		template = banner_union_jack
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+	scope:newly_created_artifact = {
+		set_variable = banner_thankfulness
+		save_scope_as = epic
+	}
+}
+
+create_artifact_victoria_cross_effect = {
+    	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+    create_artifact = {
+        name = artifact_victoria_cross_name
+        description = artifact_victoria_cross_desc
+        type = miscellaneous
+        visuals = diamond
+        wealth = scope:wealth
+		quality = scope:quality
+		template = victoria_cross
+        save_scope_as = newly_created_artifact
+		decaying = no
+    }
+	scope:newly_created_artifact = {
+		set_variable = banner_thankfulness
+		save_scope_as = epic
+	}     
+}
+# AUS TODO 
+create_artifact_kelly_holy_armour_effect = {
+	# Create the artifact
+	create_artifact = {
+		name = artifact_kelly_holy_armour_name
+		description = artifact_kelly_holy_armour_desc
+		type = armor_plate
+		visuals = armor
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = artifact_prowess_1_modifier
+		template = kelly_holy_armour
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+
+	scope:newly_created_artifact = {
+		set_variable = { name = historical_unique_artifact value = yes }
+		#set_variable = mithril_mail
+		equip_artifact_to_owner = yes
+		#set_variable = lotr_unique
+		#save_scope_as = epic
+	}
+}
+
+create_artifact_sikh_kirpan_effect = {
+	create_artifact = {
+		name = artifact_sikh_kirpan_name
+		description = artifact_sikh_kirpan_desc
+		visuals = dagger
+		type = dagger
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = artifact_prowess_1_modifier
+		template = sikh_kirpan
+		save_scope_as = newly_created_artifact
+		history = {
+			location = scope:location
+			actor = scope:adventurer
+			recipient = root
+			type = discovered
+		}
+	}
+}

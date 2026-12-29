@@ -1,0 +1,215 @@
+﻿hike_athletic = {
+	icon = outdoors_positive
+	health = 0.25
+	prowess = 3
+}
+hike_herbalism = {
+	icon = outdoors_positive
+	health = 0.25
+	learning = 2
+}
+hike_gardener = {
+	icon = outdoors_positive
+	health = 0.25
+	stewardship = 2
+}
+antediluvian_shrine_prayer = {
+	icon = piety_positive
+	learning = 3
+	monthly_lifestyle_xp_gain_mult = 0.2
+	zealot_opinion = -10
+}
+antediluvian_shrine_curse = {
+	icon = stress_negative
+	stress_gain_mult = 0.1
+}
+hike_hired_bandits = {
+	icon = martial_positive
+	mercenary_hire_cost_mult = -0.3
+	advantage = 3
+}
+hike_shunning_food = {
+	icon = prowess_negative
+	prowess = -3
+}
+hike_sweaty_stench = {
+	icon = fertility_negative
+	attraction_opinion = -10
+}
+hike_risk_taker = {
+	icon = prowess_positive
+	glory_hound_opinion = 10
+}
+hike_show_off = {
+	icon = fertility_positive
+	attraction_opinion = 10
+}
+
+
+good_soup_modifier = {
+	icon = health_positive
+	health = 0.5
+}
+
+garibaldi_modifier = {
+	icon = martial_positive
+	stewardship = 2
+}
+
+st_helens_modifier = {
+	icon = outdoors_positive
+	learning = 2
+}
+
+sacajawea_modifier = {
+	icon = health_positive
+	health = 0.05
+}
+
+golden_hind_modifier = {
+	icon = learning_positive
+	stewardship = 1
+	prowess = 3
+}
+
+celilo_falls_modifier = {
+	icon = stewardship_positive
+	martial = 1
+	siege_phase_time = -0.10
+}
+
+pend_orielle_modifier = {
+	icon = magic_positive
+	diplomacy = 2
+}
+
+crater_lake_modifier = {
+	icon = county_modifier_opinion_positive
+	general_opinion = 10
+}
+
+pacific_rim_modifier = {
+	icon = prowess_positive
+	martial = 1
+	diplomacy = 1
+}
+
+hoh_modifier = {
+	icon = stewardship_positive
+	learning = 2
+}
+
+carmanah_modifier = {
+	icon = magic_positive
+	learning = 3
+}
+
+redwoods_modifier = {
+	icon = fertility_positive
+	stewardship = 2
+	monthly_piety = 1
+}
+
+umatilla_modifier = {
+	icon = health_positive
+	health = 0.5
+}
+
+dry_modifier = {
+	icon = health_positive
+	health = 0.5
+}
+
+wet_modifier = {
+	icon = health_negative
+	health = -0.5
+}
+
+bigfoot_blessing_modifier = {
+	icon = magic_positive
+	monthly_piety = 2
+	intrigue = 1
+}
+defend_forest_modifier = {
+	icon = prowess_positive
+	monthly_piety = 1
+	clergy_opinion = 10
+}
+heard_scary_story_modifier = {
+	icon = social_positive
+	monthly_prestige = 0.3
+}
+terrifying_story_modifier = {
+	icon = social_negative
+	stress_gain_mult = 0.2
+}
+stories_of_far_away_modifier = {
+	icon = social_positive
+	different_culture_opinion = 10
+	opinion_of_different_culture = 10
+}
+
+
+coffee_cooldown = {
+	icon = county_modifier_control_positive
+}
+
+stress_coffee_boost = {
+	icon = drink_positive
+	monthly_lifestyle_xp_gain_mult = 0.05
+}
+
+stress_coffee_buzz = {
+	icon = drink_positive
+	monthly_lifestyle_xp_gain_mult = 0.10
+	diplomacy = 1
+	stewardship = 1
+	learning = 1
+}
+
+stress_coffee_high = {
+	icon = drink_positive
+	monthly_lifestyle_xp_gain_mult = 0.20
+	diplomacy = 1
+	martial = 1
+	stewardship = 2
+	intrigue = 1
+	learning = 1
+}
+
+stress_coffee_addict = {
+	icon = stress_positive
+	general_opinion = -5
+}
+
+stress_coffee_headache = {
+	icon = stress_negative
+	stress_gain_mult = 0.10
+	diplomacy = -1
+	stewardship = -1
+	learning = -1
+}
+
+stress_coffee_crash = {
+	icon = stress_negative
+	monthly_lifestyle_xp_gain_mult = -0.05
+	stress_gain_mult = 0.10
+	diplomacy = -1
+	martial = -1
+	stewardship = -2
+	intrigue = -1
+	learning = -1
+}
+
+stress_coffee_jitters = {
+	icon = health_negative
+	stress_gain_mult = 0.30
+	health = medium_health_penalty
+	general_opinion = -10
+}
+
+stress_smokers_cough = {
+	icon = health_negative
+	health = minor_health_penalty
+	attraction_opinion = -10
+}

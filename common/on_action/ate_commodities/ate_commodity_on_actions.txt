@@ -1,0 +1,493 @@
+﻿### AUS DEBIG
+##COMMODITY RELATIONS ## AUS TODO THIS
+on_death_relation_exporter = {
+	#Root is the dying character
+	#scope:target is the exporter
+	effect = {
+		
+		#remove_character_modifier = import_commodity_coffee_modifier
+		
+		remove_all_import_commodity_coffee_modifier_effect = yes
+		remove_all_import_commodity_sugar_cane_modifier_effect = yes
+		remove_all_import_commodity_wine_modifier_effect = yes
+		remove_all_import_commodity_olives_modifier_effect = yes
+		remove_all_import_commodity_silk_modifier_effect = yes
+		remove_all_import_commodity_honey_modifier_effect = yes
+		#cocoa
+		#sugar_cane
+		#tobacco
+		#maple_syrup
+		#mate
+		#wine
+		#olives
+		#cochineal
+		#tixinda
+		#silk
+		#honey
+		# AUS TODO add others
+		scope:target = {
+			if = {
+				limit = {
+					has_variable = exports_commodity_coffee
+					var:exports_commodity_coffee = root
+				}
+				remove_variable = exports_commodity_coffee
+				#remove_character_modifier = export_commodity_coffee_modifier
+				remove_all_export_commodity_coffee_modifier_effect = yes
+				#TODO trigger event to refresh contract?
+			}
+			#TODO add other commodities
+			if = {
+				limit = {
+					has_variable = exports_commodity_sugar_cane
+					var:exports_commodity_sugar_cane = root
+				}
+				remove_variable = exports_commodity_sugar_cane
+				#remove_character_modifier = export_commodity_sugar_cane_modifier
+				remove_all_export_commodity_sugar_cane_modifier_effect = yes
+			}
+			if = {
+				limit = {
+					has_variable = exports_commodity_wine
+					var:exports_commodity_wine = root
+				}
+				remove_variable = exports_commodity_wine
+				#remove_character_modifier = export_commodity_wine_modifier
+				remove_all_export_commodity_wine_modifier_effect = yes
+			}
+			if = {
+				limit = {
+					has_variable = exports_commodity_olives
+					var:exports_commodity_olives = root
+				}
+				remove_variable = exports_commodity_olives
+				#remove_character_modifier = export_commodity_olives_modifier
+				remove_all_export_commodity_olives_modifier_effect = yes
+			}
+			if = {
+				limit = {
+					has_variable = exports_commodity_silk
+					var:exports_commodity_silk = root
+				}
+				remove_variable = exports_commodity_silk
+				#remove_character_modifier = export_commodity_silk_modifier
+				remove_all_export_commodity_silk_modifier_effect = yes
+			}
+			if = {
+				limit = {
+					has_variable = exports_commodity_honey
+					var:exports_commodity_honey = root
+				}
+				remove_variable = exports_commodity_honey
+				#remove_character_modifier = export_commodity_honey_modifier
+				remove_all_export_commodity_honey_modifier_effect = yes
+			}
+		}
+	}
+}
+
+on_death_relation_importer = {
+	#Root is the dying character
+	#scope:target is the importer
+	effect = {
+		#remove_character_modifier = export_commodity_coffee_modifier
+		
+		remove_all_export_commodity_coffee_modifier_effect = yes
+		remove_all_export_commodity_sugar_cane_modifier_effect = yes
+		remove_all_export_commodity_wine_modifier_effect = yes
+		remove_all_export_commodity_olives_modifier_effect = yes
+		remove_all_export_commodity_silk_modifier_effect = yes
+		remove_all_export_commodity_honey_modifier_effect = yes
+		#TODO add others
+		scope:target = {
+			if = {
+				limit = {
+					has_variable = imports_commodity_coffee
+					var:imports_commodity_coffee = root
+				}
+				remove_variable = imports_commodity_coffee
+				#remove_character_modifier = import_commodity_coffee_modifier
+				remove_all_import_commodity_coffee_modifier_effect = yes
+				#TODO trigger event to refresh contract?
+			}
+			#Add other commodities
+			if = {
+				limit = {
+					has_variable = imports_commodity_sugar_cane
+					var:imports_commodity_sugar_cane = root
+				}
+				remove_variable = imports_commodity_sugar_cane
+				#remove_character_modifier = import_commodity_sugar_cane_modifier
+				remove_all_import_commodity_sugar_cane_modifier_effect = yes
+			}
+			if = {
+				limit = {
+					has_variable = imports_commodity_wine
+					var:imports_commodity_wine = root
+				}
+				remove_variable = imports_commodity_wine
+				#remove_character_modifier = import_commodity_wine_modifier
+				remove_all_import_commodity_wine_modifier_effect = yes
+			}
+			if = {
+				limit = {
+					has_variable = imports_commodity_olives
+					var:imports_commodity_olives = root
+				}
+				remove_variable = imports_commodity_olives
+				#remove_character_modifier = import_commodity_olives_modifier
+				remove_all_import_commodity_olives_modifier_effect = yes
+			}
+			if = {
+				limit = {
+					has_variable = imports_commodity_silk
+					var:imports_commodity_silk = root
+				}
+				remove_variable = imports_commodity_silk
+				#remove_character_modifier = import_commodity_silk_modifier
+				remove_all_import_commodity_silk_modifier_effect = yes
+			}
+			if = {
+				limit = {
+					has_variable = imports_commodity_honey
+					var:imports_commodity_honey = root
+				}
+				remove_variable = imports_commodity_honey
+				#remove_character_modifier = import_commodity_honey_modifier
+				remove_all_import_commodity_honey_modifier_effect = yes
+			}
+		}
+	}
+}
+
+#Error suppression for the moment - starting event will be needed in future
+export_commodity_travel_start = {
+	effect = {
+
+	}
+}
+
+
+on_remove_relation_exporter = {
+	#Root is the dealbreaker
+	#scope:target is the exporter
+	effect = {
+		#TODO add others
+		scope:target = {
+			if = {
+				limit = {
+					has_variable = exports_commodity_coffee
+					var:exports_commodity_coffee = root
+				}
+				remove_variable = exports_commodity_coffee
+				#remove_character_modifier = export_commodity_coffee_modifier
+				remove_all_export_commodity_coffee_modifier_effect = yes
+				root = {
+					remove_all_import_commodity_coffee_modifier_effect = yes
+					remove_variable = imports_commodity_coffee
+				}
+			}
+			#TODO add other commodities
+			if = {
+				limit = {
+					has_variable = exports_commodity_sugar_cane
+					var:exports_commodity_sugar_cane = root
+				}
+				remove_variable = exports_commodity_sugar_cane
+				#remove_character_modifier = export_commodity_sugar_cane_modifier
+				remove_all_export_commodity_sugar_cane_modifier_effect = yes
+				root = {
+					remove_all_import_commodity_sugar_cane_modifier_effect = yes
+					remove_variable = imports_commodity_sugar_cane
+				}
+			}
+			if = {
+				limit = {
+					has_variable = exports_commodity_wine
+					var:exports_commodity_wine = root
+				}
+				remove_variable = exports_commodity_wine
+				#remove_character_modifier = export_commodity_wine_modifier
+				remove_all_export_commodity_wine_modifier_effect = yes
+				root = {
+					remove_all_import_commodity_wine_modifier_effect = yes
+					remove_variable = imports_commodity_wine
+				}
+			}
+			if = {
+				limit = {
+					has_variable = exports_commodity_olives
+					var:exports_commodity_olives = root
+				}
+				remove_variable = exports_commodity_olives
+				#remove_character_modifier = export_commodity_olives_modifier
+				remove_all_export_commodity_olives_modifier_effect = yes
+				root = {
+					remove_all_import_commodity_olives_modifier_effect = yes
+					remove_variable = imports_commodity_olives
+				}
+			}
+			if = {
+				limit = {
+					has_variable = exports_commodity_silk
+					var:exports_commodity_silk = root
+				}
+				remove_variable = exports_commodity_silk
+				#remove_character_modifier = export_commodity_silk_modifier
+				remove_all_export_commodity_silk_modifier_effect = yes
+				root = {
+					remove_all_import_commodity_silk_modifier_effect = yes
+					remove_variable = imports_commodity_silk
+				}
+			}
+			if = {
+				limit = {
+					has_variable = exports_commodity_honey
+					var:exports_commodity_honey = root
+				}
+				remove_variable = exports_commodity_honey
+				#remove_character_modifier = export_commodity_honey_modifier
+				remove_all_export_commodity_honey_modifier_effect = yes
+				root = {
+					remove_all_import_commodity_honey_modifier_effect = yes
+					remove_variable = imports_commodity_honey
+				}
+			}
+		}
+	}
+}
+
+on_remove_relation_importer = {
+	#Root is the dealbreaker
+	#scope:target is the importer
+	effect = {
+		remove_all_export_commodity_coffee_modifier_effect = yes
+		remove_all_export_commodity_sugar_cane_modifier_effect = yes
+		remove_all_export_commodity_wine_modifier_effect = yes
+		remove_all_export_commodity_olives_modifier_effect = yes
+		remove_all_export_commodity_silk_modifier_effect = yes
+		remove_all_export_commodity_honey_modifier_effect = yes
+		
+		#TODO add others
+		scope:target = {
+			if = {
+				limit = {
+					has_variable = imports_commodity_coffee
+					var:imports_commodity_coffee = root
+				}
+				remove_variable = imports_commodity_coffee
+				#remove_character_modifier = import_commodity_coffee_modifier
+				remove_all_import_commodity_coffee_modifier_effect = yes
+			}
+			#add other commodities
+			if = {
+				limit = {
+					has_variable = imports_commodity_sugar_cane
+					var:imports_commodity_sugar_cane = root
+				}
+				remove_variable = imports_commodity_sugar_cane
+				#remove_character_modifier = import_commodity_sugar_cane_modifier
+				remove_all_import_commodity_sugar_cane_modifier_effect = yes
+			}
+			if = {
+				limit = {
+					has_variable = imports_commodity_wine
+					var:imports_commodity_wine = root
+				}
+				remove_variable = imports_commodity_wine
+				#remove_character_modifier = import_commodity_wine_modifier
+				remove_all_import_commodity_wine_modifier_effect = yes
+			}
+			if = {
+				limit = {
+					has_variable = imports_commodity_olives
+					var:imports_commodity_olives = root
+				}
+				remove_variable = imports_commodity_olives
+				#remove_character_modifier = import_commodity_olives_modifier
+				remove_all_import_commodity_olives_modifier_effect = yes
+			}
+			if = {
+				limit = {
+					has_variable = imports_commodity_silk
+					var:imports_commodity_silk = root
+				}
+				remove_variable = imports_commodity_silk
+				#remove_character_modifier = import_commodity_silk_modifier
+				remove_all_import_commodity_silk_modifier_effect = yes
+			}
+			if = {
+				limit = {
+					has_variable = imports_commodity_honey
+					var:imports_commodity_honey = root
+				}
+				remove_variable = imports_commodity_honey
+				#remove_character_modifier = import_commodity_honey_modifier
+				remove_all_import_commodity_honey_modifier_effect = yes
+			}
+		}
+	}
+}
+
+
+
+# ##COMMODITY RELATIONS
+# on_death_relation_exporter = {
+# 	#Root is the dying character
+# 	#scope:target is the exporter
+# 	effect = {
+		
+# 		#remove_character_modifier = import_commodity_coffee_modifier
+		
+# 		remove_all_import_commodity_coffee_modifier_effect = yes
+# 		remove_all_import_commodity_sugar_cane_modifier_effect = yes
+# 		remove_all_import_commodity_wine_modifier_effect = yes
+# 		remove_all_import_commodity_olives_modifier_effect = yes
+# 		remove_all_import_commodity_silk_modifier_effect = yes
+# 		remove_all_import_commodity_honey_modifier_effect = yes
+# 		#cocoa
+# 		#sugar_cane
+# 		#tobacco
+# 		#maple_syrup
+# 		#mate
+# 		#wine
+# 		#olives
+# 		#cochineal
+# 		#tixinda
+# 		#silk
+# 		#honey
+# 		# add others
+# 		scope:target = {
+# 			if = {
+# 				limit = {
+# 					has_variable = exports_commodity_coffee
+# 					var:exports_commodity_coffee = root
+# 				}
+# 				remove_variable = exports_commodity_coffee
+# 				#remove_character_modifier = export_commodity_coffee_modifier
+# 				remove_all_export_commodity_coffee_modifier_effect = yes
+# 				#TODO trigger event to refresh contract?
+# 			}
+# 			#TODO add other commodities
+# 			if = {
+# 				limit = {
+# 					has_variable = exports_commodity_sugar_cane
+# 					var:exports_commodity_sugar_cane = root
+# 				}
+# 				remove_variable = exports_commodity_sugar_cane
+# 				#remove_character_modifier = export_commodity_sugar_cane_modifier
+# 				remove_all_export_commodity_sugar_cane_modifier_effect = yes
+# 			}
+# 			if = {
+# 				limit = {
+# 					has_variable = exports_commodity_wine
+# 					var:exports_commodity_wine = root
+# 				}
+# 				remove_variable = exports_commodity_wine
+# 				#remove_character_modifier = export_commodity_wine_modifier
+# 				remove_all_export_commodity_wine_modifier_effect = yes
+# 			}
+# 			if = {
+# 				limit = {
+# 					has_variable = exports_commodity_olives
+# 					var:exports_commodity_olives = root
+# 				}
+# 				remove_variable = exports_commodity_olives
+# 				#remove_character_modifier = export_commodity_olives_modifier
+# 				remove_all_export_commodity_olives_modifier_effect = yes
+# 			}
+# 			if = {
+# 				limit = {
+# 					has_variable = exports_commodity_silk
+# 					var:exports_commodity_silk = root
+# 				}
+# 				remove_variable = exports_commodity_silk
+# 				#remove_character_modifier = export_commodity_silk_modifier
+# 				remove_all_export_commodity_silk_modifier_effect = yes
+# 			}
+# 			if = {
+# 				limit = {
+# 					has_variable = exports_commodity_honey
+# 					var:exports_commodity_honey = root
+# 				}
+# 				remove_variable = exports_commodity_honey
+# 				#remove_character_modifier = export_commodity_honey_modifier
+# 				remove_all_export_commodity_honey_modifier_effect = yes
+# 			}
+# 		}
+# 	}
+# }
+
+# on_death_relation_importer = {
+# 	#Root is the dying character
+# 	#scope:target is the importer
+# 	effect = {
+# 		#remove_character_modifier = export_commodity_coffee_modifier
+		
+# 		remove_all_export_commodity_coffee_modifier_effect = yes
+# 		remove_all_export_commodity_sugar_cane_modifier_effect = yes
+# 		remove_all_export_commodity_wine_modifier_effect = yes
+# 		remove_all_export_commodity_olives_modifier_effect = yes
+# 		remove_all_export_commodity_silk_modifier_effect = yes
+# 		remove_all_export_commodity_honey_modifier_effect = yes
+# 		#TODO add others
+# 		scope:target = {
+# 			if = {
+# 				limit = {
+# 					has_variable = imports_commodity_coffee
+# 					var:imports_commodity_coffee = root
+# 				}
+# 				remove_variable = imports_commodity_coffee
+# 				#remove_character_modifier = import_commodity_coffee_modifier
+# 				remove_all_import_commodity_coffee_modifier_effect = yes
+# 				#TODO trigger event to refresh contract?
+# 			}
+# 			#Add other commodities
+# 			if = {
+# 				limit = {
+# 					has_variable = imports_commodity_sugar_cane
+# 					var:imports_commodity_sugar_cane = root
+# 				}
+# 				remove_variable = imports_commodity_sugar_cane
+# 				#remove_character_modifier = import_commodity_sugar_cane_modifier
+# 				remove_all_import_commodity_sugar_cane_modifier_effect = yes
+# 			}
+# 			if = {
+# 				limit = {
+# 					has_variable = imports_commodity_wine
+# 					var:imports_commodity_wine = root
+# 				}
+# 				remove_variable = imports_commodity_wine
+# 				#remove_character_modifier = import_commodity_wine_modifier
+# 				remove_all_import_commodity_wine_modifier_effect = yes
+# 			}
+# 			if = {
+# 				limit = {
+# 					has_variable = imports_commodity_olives
+# 					var:imports_commodity_olives = root
+# 				}
+# 				remove_variable = imports_commodity_olives
+# 				#remove_character_modifier = import_commodity_olives_modifier
+# 				remove_all_import_commodity_olives_modifier_effect = yes
+# 			}
+# 			if = {
+# 				limit = {
+# 					has_variable = imports_commodity_silk
+# 					var:imports_commodity_silk = root
+# 				}
+# 				remove_variable = imports_commodity_silk
+# 				#remove_character_modifier = import_commodity_silk_modifier
+# 				remove_all_import_commodity_silk_modifier_effect = yes
+# 			}
+# 			if = {
+# 				limit = {
+# 					has_variable = imports_commodity_honey
+# 					var:imports_commodity_honey = root
+# 				}
+# 				remove_variable = imports_commodity_honey
+# 				#remove_character_modifier = import_commodity_honey_modifier
+# 				remove_all_import_commodity_honey_modifier_effect = yes
+# 			}
+# 		}
+# 	}
+# }

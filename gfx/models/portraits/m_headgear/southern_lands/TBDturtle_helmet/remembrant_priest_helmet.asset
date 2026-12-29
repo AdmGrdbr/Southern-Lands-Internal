@@ -1,0 +1,19 @@
+pdxmesh = {
+	name = "remembrant_priest_helmet_mesh"
+	file = "remembrant_priest_helmet.mesh"
+
+	meshsettings = {
+		name = "remembrant_priest_helmetShape"
+		index = 0
+		texture_diffuse = "remembrant_priest_helmet_diffuse.dds"
+		texture_normal = "remembrant_priest_helmet_normal.dds"
+		texture_specular = "remembrant_priest_helmet_properties.dds"
+		shader = "portrait_attachment"
+		shader_file = "gfx/FX/jomini/portrait.shader"
+	}
+}
+
+entity = {
+	name = "remembrant_priest_helmet_entity"
+	pdxmesh = "remembrant_priest_helmet_mesh"
+}

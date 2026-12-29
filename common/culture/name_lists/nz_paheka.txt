@@ -1,0 +1,706 @@
+﻿name_list_scorse = {
+	cadet_dynasty_names = {
+		{ "dynnp_mak" "dynn_Kenzin" }
+		{ "dynnp_mak" "dynn_Leod" }
+		{ "dynnp_mak" "dynn_Frasir" }
+		{ "dynnp_of" "dynn_Dunridge" }
+		{ "dynnp_of" "dynn_Stormbrae" }
+		{ "dynnp_of" "dynn_Glenward" }
+		{ "dynnp_of" "dynn_Lochmere" }
+		{ "dynnp_of" "dynn_Redbrae" }
+		{ "dynnp_of" "dynn_Muirwatch" }
+		{ "dynnp_de" "dynn_Brannoch" }
+		{ "dynnp_de" "dynn_Ravenglen" }
+	}
+
+	dynasty_names = {
+	dynn_Smit
+	dynn_Todd
+	dynn_Wilson
+	dynn_Makdonald
+	dynn_King
+	dynn_Brown
+	dynn_Campbell
+	dynn_Makleod
+	dynn_Anderson
+	dynn_Buchanan
+	dynn_Molloi
+	dynn_Walker
+	dynn_Tayler
+	dynn_Hoffman
+	dynn_Dawsen
+	dynn_Munro
+	dynn_Johnston
+	dynn_Stevens
+	dynn_DeJoux
+	dynn_Miller
+	dynn_Dikson
+	dynn_Camron
+	dynn_Scott
+	dynn_Baits
+	dynn_Bailey
+	dynn_Marshal
+	dynn_Hendersen
+	dynn_Makenzie
+	dynn_Thomsen
+	dynn_Watsen
+	dynn_Hamilten
+	dynn_Akker
+	dynn_Tomas
+	dynn_Stark
+	dynn_Tomsen
+	dynn_Wibrow
+	dynn_Soper
+	dynn_Stewart
+	dynn_Donaldsen
+	dynn_Cavanagh
+	dynn_Robertsen
+	dynn_Mathesen
+	dynn_Cook
+	dynn_Milne
+	dynn_Stukk
+	dynn_Ward
+	dynn_Gibbs
+	dynn_Gregori
+	dynn_Maklean
+	dynn_Clark
+	dynn_Fraser
+	dynn_White
+	dynn_Crighten
+	dynn_Dewe
+	dynn_Wiliams
+	dynn_Barlow
+	dynn_Ritchi
+	dynn_Jones
+	dynn_Ross
+	dynn_Cooper
+	dynn_Morten
+	dynn_Evans
+	dynn_Martyn
+	dynn_Skully
+	dynn_Wixsen
+	dynn_Young
+	dynn_Makkay
+	dynn_Maklea
+	dynn_Shirli
+	dynn_Russel
+	dynn_Wilkinsen
+	dynn_Clearwater
+	dynn_Swain
+	dynn_Richardsen
+	dynn_Simpsen
+	dynn_Bonifais
+	dynn_Gibsen
+	dynn_Jenkins
+	dynn_Sinclair
+	dynn_Aitken
+	dynn_Blakk
+	dynn_Bell
+	dynn_Newten
+	dynn_Sutherlend
+	dynn_Wright
+	dynn_Goodsir
+	dynn_Goodwili
+	dynn_Lee
+	dynn_Beer
+	dynn_Calder
+	dynn_Gray
+	dynn_Rose
+	dynn_Makkay
+	dynn_Knight
+	dynn_Fillips
+	dynn_Makdowell
+	dynn_Makewan
+	dynn_Maknaughten
+	dynn_Mitchel
+	dynn_Fontar 
+	dynn_Fonter 
+	dynn_Silvern 
+	dynn_Fernen 
+	dynn_Silfer
+    dynn_Allian 
+    dynn_Southren 
+	dynn_Silvarn 
+	dynn_Makmori
+	dynn_Makmori
+	dynn_Makki
+	dynn_Makkaitu
+	dynn_Makkatimo
+	dynn_Makwaita
+	dynn_Makwaiponam
+	}
+	
+	male_names = {
+    	Jon Wiliam Jaims Davit Robart Mikael Peder Tomas Geord Richart Andru Pual 
+		Charls Christfer Danial Marc Matheu Stefen Artur Samual Iain Josef Edwart 
+		Henrie Brien Alexaner Antonie Josua Benjamen Kevan Raimond Frederic Jakk 
+		Ronalt Jasen Kennet Allan Donalt Collen Albertt Bruse Nikolas Craeg Fransis 
+		Patrik Alfrid Allain Timothe Lesli Douglass
+	}
+	female_names = {
+		Mari Margret Elizabet Sara Patrisha Catherin Suzan Alis Jenifer 
+		Cristine Karena Katheleen Dorothe Anni Emili Judit Barbra Mishel 
+		Jesika Rebekka Jaine Liza Elen Shirli Ana Rachael Grais Hana Charlot 
+		Florens Anjela Aimi Joann Nikola Jesi Juli Sandra Linda Fransis Izabella 
+		Hedder Ann Janett Edit Debora Jeen Olivia
+	}
+	
+	dynasty_of_location_prefix = "dynnp_o"
+	bastard_dynasty_prefix = "dynnp_pre_By"
+
+	patronym_prefix_male = "dynnpat_pre_Mak"
+	patronym_prefix_female = "dynnpat_pre_Mak"
+	
+	
+	pat_grf_name_chance = 40
+	mat_grf_name_chance = 20
+	father_name_chance = 10
+	
+	pat_grm_name_chance = 40
+	mat_grm_name_chance = 20
+	mother_name_chance = 10
+
+	mercenary_names = {
+		{ name = mercenary_company_green_host }
+		{ name = mercenary_company_brae_sons }
+		{ name = mercenary_company_storm_men }
+		{ name = mercenary_company_red_lances }
+		{ name = mercenary_company_company_of_iron_glen }
+		{ name = mercenary_company_writhe }
+		{ name = mercenary_company_meridians }
+		{ name = mercenary_company_broken_grid }
+	}
+}
+
+name_list_southren_kiwi = {
+
+	cadet_dynasty_names = {
+		{ "dynnp_south" "dynn_Otagen" }
+		{ "dynnp_glen" "dynn_Southren" }
+		{ "dynnp_river" "dynn_Canteren" }
+		{ "dynnp_kin" "dynn_Westen" }
+		{ "dynnp_kin" "dynn_Inveran" }
+		{ "dynnp_kin" "dynn_Tekan" }
+		{ "dynnp_kin" "dynn_Wanen" }
+		{ "dynnp_kin" "dynn_Cluthen" }
+		{ "dynnp_kin" "dynn_Taeren" }
+		{ "dynnp_kin" "dynn_Taylen" }
+		{ "dynnp_kin" "dynn_Walken" }
+		{ "dynnp_kin" "dynn_Carten" }
+		{ "dynnp_kin" "dynn_Wilsen" }
+		{ "dynnp_kin" "dynn_Hallen" }
+		{ "dynnp_kin" "dynn_Parken" }
+		{ "dynnp_kin" "dynn_Meridan" }
+		{ "dynnp_kin" "dynn_Genar" }
+		{ "dynnp_of" "dynn_Transpor" }
+		{ "dynnp_of" "dynn_Contar" }
+		{ "dynnp_of" "dynn_Fontar" }
+		{ "dynnp_of" "dynn_Silvern" }
+		{ "dynnp_of" "dynn_Ravend" }
+		{ "dynnp_of" "dynn_Ballan" }
+		{ "dynnp_de" "dynn_Otagen" }
+		{ "dynnp_de" "dynn_Southren" }
+		{ "dynnp_de" "dynn_Inveran" }
+		{ "dynnp_de" "dynn_Cluthen" }
+	}
+
+	dynasty_names = {
+	dynn_Smith
+	dynn_Haris
+	dynn_Wright
+	dynn_Brown
+	dynn_Wilson
+	dynn_Wiliams
+	dynn_Clark
+	dynn_Mils
+	dynn_Thomsen
+	dynn_Tailer
+	dynn_Libeau
+	dynn_Jones
+	dynn_Scott
+	dynn_White
+	dynn_King
+	dynn_Hunt
+	dynn_Moore
+	dynn_Cupa
+	dynn_Andersen
+	dynn_Campbel
+	dynn_Tomas
+	dynn_Roberts
+	dynn_Chapmen
+	dynn_Benet
+	dynn_Hamilten
+	dynn_Hil
+	dynn_Hendersen
+	dynn_Walka
+	dynn_Murfi
+	dynn_Ward
+	dynn_Robinsen
+	dynn_Watsen
+	dynn_Cox
+	dynn_Jaksen
+	dynn_Baka
+	dynn_Atkinsen
+	dynn_Green
+	dynn_Johnsen
+	dynn_Clarke
+	dynn_Curi
+	dynn_Mila
+	dynn_Palma
+	dynn_Stuart
+	dynn_Dobs
+	dynn_Dean
+	dynn_Chaini
+	dynn_Martyn
+	dynn_Burnet
+	dynn_Fraisa
+	dynn_Pears
+	dynn_Cross
+	dynn_Woods
+	dynn_Bel
+	dynn_Beri
+	dynn_Dawsen
+	dynn_Grai
+	dynn_Devis
+	dynn_Lee
+	dynn_Ford
+	dynn_Macdonald
+	dynn_Smal
+	dynn_Collins
+	dynn_Smart
+	dynn_Mansen
+	dynn_Hamond
+	dynn_Turna
+	dynn_Johnsten
+	dynn_Cata
+	dynn_Adams
+	dynn_Camren
+	dynn_Radford
+	dynn_Devidsen
+	dynn_Pattersen
+	dynn_Shaw
+	dynn_Candi
+	dynn_Kenedi
+	dynn_Robertsen
+	dynn_Cain
+	dynn_Earnsha
+	dynn_Saunders
+	dynn_Wels
+	dynn_Bailey
+	dynn_Hal
+	dynn_Wood
+	dynn_Barka
+	dynn_Marshal
+	dynn_Price
+	dynn_Armstrong
+	dynn_Fletcha
+	dynn_Simpsen
+	dynn_Beati
+	dynn_LeLiever
+	dynn_Streeta
+	dynn_Morgan
+	dynn_Nelsen
+	dynn_Fergussen
+	dynn_Johnsten
+	dynn_Mesen
+	dynn_Thomsen
+	dynn_Morikin
+	dynn_Kiviki
+	dynn_Kaitakin
+	dynn_Katimakin
+	dynn_Waitakin
+	dynn_Waipokin
+	}
+	
+	
+	male_names = {
+   	 	Noa Luka Oliva Jorj Theodor Leo Jak Charli Elija Theo Artur 
+		Hudsen Jaims Henri Cupa Wiliam Lachlen Lukas Archi Liam Osca 
+		Hugo Levi Bo Ezra Hunta Tomas Benjamen Archa Lui Feliks Ethen 
+		Cata Maks Luis Asha Fin Arlo Mesen Ezekial Austyn Alexandar Luka 
+		Hari Isak Luk Eli Joshua Elias Zaion
+	}
+	female_names = {
+   		 Isla Charlot Amilia Hazal Oliva Lili Luci Mila Mia Aria Sofi Sofia 
+		 Ela Rubi Izabela Mili Harpa Freia Saidi Ava Grais Matilda Evelin Kloi 
+		 Florens Emili Wilo Violett Ivi Maev Oliv Leila Maia Bili Aroa Daisi Aila 
+		 Eden Franki Margo Siena Elsi Sofia Penelopi Kaia Eli Fibi Alis 
+		 Zoi Railei Luna
+	}
+	
+	dynasty_of_location_prefix = "dynnp_of"
+	bastard_dynasty_prefix = "dynnp_kin"
+
+	patronym_suffix_male = "dynnpat_suf_s"
+	patronym_suffix_female = "dynnpat_suf_s"
+	
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 20
+	mat_grm_name_chance = 40
+	mother_name_chance = 5
+	
+	
+
+	mercenary_names = {
+		{ name = mercenary_company_nomads }
+		{ name = mercenary_company_lowland_spears }
+		{ name = mercenary_company_road_wardens }
+		{ name = mercenary_company_southern_crosses }
+		{ name = mercenary_company_shepherd_guards }
+		{ name = mercenary_company_grazers }
+		{ name = mercenary_company_shearers }
+		{ name = mercenary_company_south_coast_company }
+		{ name = mercenary_company_storemen }
+		{ name = mercenary_company_bloody_ferns }
+		{ name = mercenary_company_grid_wardens }
+	}
+}
+
+name_list_northren_kiwi = {
+
+	cadet_dynasty_names = {
+		{ "dynnp_south" "dynn_Fletcher" }
+		{ "dynnp_glen" "dynn_Northren" }
+		{ "dynnp_river" "dynn_Canteren" }
+		{ "dynnp_ofa" "dynn_Ensee" }
+		{ "dynnp_ofa" "dynn_Inveran" }
+		{ "dynnp_ofa" "dynn_Tekan" }
+		{ "dynnp_ofa" "dynn_Wanen" }
+		{ "dynnp_ofa" "dynn_Cluthen" }
+		{ "dynnp_ofa" "dynn_Taeren" }
+		{ "dynnp_ofa" "dynn_Taylen" }
+		{ "dynnp_ofa" "dynn_Walken" }
+		{ "dynnp_ofa" "dynn_Carten" }
+		{ "dynnp_ofa" "dynn_Wilsen" }
+		{ "dynnp_ofa" "dynn_Hallen" }
+		{ "dynnp_ofa" "dynn_Parken" }
+		{ "dynnp_ofa" "dynn_Meridan" }
+		{ "dynnp_ofa" "dynn_Genar" }
+		{ "dynnp_of" "dynn_Transpor" }
+		{ "dynnp_of" "dynn_Contar" }
+		{ "dynnp_of" "dynn_Fontar" }
+		{ "dynnp_of" "dynn_Silvern" }
+		{ "dynnp_of" "dynn_Ravend" }
+		{ "dynnp_of" "dynn_Ballan" }
+		{ "dynnp_de" "dynn_Northren" }
+		{ "dynnp_de" "dynn_Inveran" }
+		{ "dynnp_de" "dynn_Cluthen" }
+	}
+
+	dynasty_names = {
+	dynn_Smit
+	dynn_Wiliams
+	dynn_Braithwait
+	dynn_Vilers
+	dynn_Harpa
+	dynn_Jaksen
+	dynn_Ormond
+	dynn_Bois
+	dynn_Floid
+	dynn_Oliva
+	dynn_Wilsen
+	dynn_Johnsen
+	dynn_Makurdi
+	dynn_Makai
+	dynn_Dean
+	dynn_Franklen
+	dynn_Gurni
+	dynn_Nelsen
+	dynn_Ramaj
+	dynn_Ros
+	dynn_Carmikel
+	dynn_Cata
+	dynn_Kosgrove
+	dynn_Elmars
+	dynn_Hopkins
+	dynn_Jones
+	dynn_Makleod
+	dynn_Pikeren
+	dynn_Shaw
+	dynn_Tomas
+	dynn_Wels
+	dynn_Batchela
+	dynn_Bek
+	dynn_Beer
+	dynn_Berden
+	dynn_Godwin
+	dynn_Hanken
+	dynn_Hil
+	dynn_Lee
+	dynn_Marshal
+	dynn_Profet
+	dynn_Raile
+	dynn_Saunders
+	dynn_Simons
+	dynn_Tims
+	dynn_Trask
+	dynn_White
+	dynn_Wright
+	dynn_Andersen
+	dynn_Arneld
+	dynn_Ailward
+	dynn_Barnes
+	dynn_Begli
+	dynn_Brien
+	dynn_Brighous
+	dynn_Berk
+	dynn_Burns
+	dynn_Burten
+	dynn_Clarke
+	dynn_Kolej
+	dynn_Kolis
+	dynn_Dimant
+	dynn_Drinkwater
+	dynn_Dutoi
+	dynn_Farel
+	dynn_Fusard
+	dynn_Garet
+	dynn_Gilgren
+	dynn_Goodga
+	dynn_Groenwald
+	dynn_Hana
+	dynn_Hanan
+	dynn_Hastens
+	dynn_Haikok
+	dynn_Haiden
+	dynn_Heberli
+	dynn_Hendersen
+	dynn_Heritaj
+	dynn_Holis
+	dynn_Jois
+	dynn_Keli
+	dynn_Ker
+	dynn_Keis
+	dynn_Kuri
+	dynn_Lomas
+	dynn_Luk
+	dynn_Maret
+	dynn_Makenzi
+	dynn_Moris
+	dynn_Morisen
+	dynn_Morten
+	dynn_Moil
+	dynn_Munro
+	dynn_Murai
+	dynn_Napia
+	dynn_Pilcha
+	dynn_Reev
+	dynn_Richards
+	dynn_Richardsen
+	dynn_Ofamori
+	dynn_Ofakiwi
+	dynn_Ofamaui
+	}
+	
+	
+	male_names = {
+   	 	Joshua Jak Samuela Jaims Matiu Liam Danel Tomas Jakob Benjen Camren Itana
+		Kaleb Dilan Wiliam Mikaera Joran Raian Luka Konar Jaidena Natan Josef
+		Nikol Aleksana Olivan Kalam Logan David Geor Aisak Hamis Ander Jaksen Mitchel
+		Laklan Harisen Blaik Maks Tailer Jesi Baili Kodi Kristofer Bradin Adam Haiden Jaimi
+		Levi Johna Ruben Sean Sakari Fin Patrik Kristen Henri Haria Jasen Sam Joel
+		Jonatan Aron Ben Jaik Jared Kail Antoni Timoti Sain Robert Alek Elija Scot
+		Aiden Angis Branden Kol Tailor Peta Savier Flin Dominik Tairon Campel
+		Hunta Josh Kiaren Mark Taine Troia Luis Sione Isaia Justen Mason
+		Regan Raile Kigana Seth
+	}
+	female_names = {
+   		 Jesika Olivan Hana Georia Grais Sofi Ema Emili Sara Samanta Kaitlin Ela
+		Aimi Kait Sharlot Rebeca Kortni Holi Madisen Paige Brook Jaid Lusi Ana
+		Laura Isabela Danelle Soi Jasmin Kloi Rubi Taila Ashlei Loren Lili Aleksandra
+		Kaila Amber Nikol Shania Kati Amelia Rashel Elizabet Mikaela Tailor Viktoria
+		Britani Moli Hailei Madisen Megan Briana Natasa Chelsi Nikita Rose Aime
+		Paris Angel Ashlei Shanen Klaudia Sofia Eden Britni Gabriela Abigail Leah
+		Monik Fibi Suma Maria Rene Alisa Destini Tesa Mikaela Stefani Jena Maia
+		Alis Melisa Tiana Tila Kaisi Jema Hope Brooklin Kaitlen Sheyen Faith Briana
+		Niev Julia Natali Kaitlin Kristal Kaitlen Madelaine
+	}
+	
+	dynasty_of_location_prefix = "dynnp_of"
+	bastard_dynasty_prefix = "dynnp_ofa"
+
+	patronym_suffix_male = "dynnpat_suf_s"
+	patronym_suffix_female = "dynnpat_suf_s"
+	
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 20
+	mat_grm_name_chance = 40
+	mother_name_chance = 5
+	
+	
+
+	mercenary_names = {
+		{ name = mercenary_company_fern_guards }
+		{ name = mercenary_company_bohemian_celtics }
+		{ name = mercenary_company_manawatu_lunderers }
+		{ name = mercenary_company_thistles }
+		{ name = mercenary_company_western_rangers }
+		{ name = mercenary_company_hutts }
+		{ name = mercenary_company_en_seers }
+		{ name = mercenary_company_north_coast_company }
+		{ name = mercenary_company_Haasters }
+		{ name = mercenary_company_searchers_of_moas }
+		{ name = mercenary_company_focks }
+	}
+}
+
+name_list_jaffa = {
+
+	cadet_dynasty_names = {
+		{ "dynnp_south" "dynn_Fletcher" }
+		{ "dynnp_glen" "dynn_Northren" }
+		{ "dynnp_river" "dynn_Magnolia" }
+		{ "dynnp_ta" "dynn_Kauri" }
+		{ "dynnp_ta" "dynn_Auck" }
+		{ "dynnp_ta" "dynn_Hauraki" }
+		{ "dynnp_ta" "dynn_Hunua" }
+		{ "dynnp_ta" "dynn_Dilworth" }
+		{ "dynnp_ta" "dynn_Taeren" }
+		{ "dynnp_ta" "dynn_Taylen" }
+		{ "dynnp_ta" "dynn_Walken" }
+		{ "dynnp_ta" "dynn_Carten" }
+		{ "dynnp_ta" "dynn_Wilsen" }
+		{ "dynnp_ta" "dynn_Hallen" }
+		{ "dynnp_ta" "dynn_Parken" }
+		{ "dynnp_ta" "dynn_Meridan" }
+		{ "dynnp_ta" "dynn_Genar" }
+		{ "dynnp_of" "dynn_Transpor" }
+		{ "dynnp_of" "dynn_Contar" }
+		{ "dynnp_of" "dynn_Fontar" }
+		{ "dynnp_of" "dynn_Silvern" }
+		{ "dynnp_of" "dynn_Ravend" }
+		{ "dynnp_of" "dynn_Ballan" }
+		{ "dynnp_de" "dynn_Jaffa" }
+		{ "dynnp_de" "dynn_Inveran" }
+		{ "dynnp_de" "dynn_Cluthen" }
+	}
+
+	dynasty_names = {
+	dynn_Smit
+	dynn_Singa
+	dynn_Li
+	dynn_Brano
+	dynn_Wilsen
+	dynn_Patel
+	dynn_Wiliam
+	dynn_Jons
+	dynn_Taila
+	dynn_Kuma
+	dynn_Skot
+	dynn_Kaura
+	dynn_Walka
+	dynn_Chanda
+	dynn_Clarke
+	dynn_Tomsen
+	dynn_Andersen
+	dynn_Wa
+	dynn_Yonga
+	dynn_Yanga
+	dynn_Miklen
+	dynn_Lala
+	dynn_Tana
+	dynn_Martin
+	dynn_Munro
+	dynn_Wilkinsen
+	dynn_Pears
+	dynn_Huan
+	dynn_Wu
+	dynn_Sincla
+	dynn_Patersen
+	dynn_Lorens
+	dynn_Makgrega
+	dynn_Harisa
+	dynn_Lin
+	dynn_Sarma
+	dynn_Fletcha
+	dynn_Websta
+	dynn_Baili
+	dynn_Dankan
+	dynn_Jamisen
+	dynn_Dana
+	dynn_Chen
+	dynn_Kampel
+	dynn_Kola
+	dynn_Li
+	dynn_Stuart
+	dynn_Grifis
+	dynn_Nelsen
+	dynn_Wiliam
+	dynn_Won
+	dynn_Sutherlen
+	dynn_Aleksana
+	dynn_Peri
+	dynn_Tomas
+	dynn_Zana
+	dynn_Barka
+	dynn_Hansen
+	dynn_Makai
+	dynn_Blaka
+	dynn_Jenkin
+	dynn_Tamori
+	dynn_Takiwi
+	dynn_Tamaui
+	dynn_Tawhatu
+	dynn_Tatawhaki
+	}
+	
+	
+	male_names = {
+   	 	Josua Jaka Samua Jaims Mateu Liam Danial Toma Jakob Benjen Kamron Itan Kaleb
+		Dilan Wiliam Mikaela Jodan Raian Luka Kona Jaden Natan Josef Nikora Aleksana 
+		Oliva Kalum Logen Davin JoaAisa Hamisa Andru Jasen Laklan Harisen Belaik
+		Maks Taila Jesi Baili Kodi Kristofa Bradli Adem Haiden Jaimi Levi Jona
+		Rubena Sean Sakari Fin Patre Kristen Henri Hari Jasen Sam Joela Jonatan 
+		Aron Ben Jaik Jare Kaila Antoni Timoti Sain Robe Alek Elija Seta
+		Ajuna Haprit Wai Aarava Vihaan
+	}
+	female_names = {
+   		Jesika Oliva Hana Jojia Greisa Sofi Ema Emili Sara Samanta Kaitlin Ela Aimi
+		Kaita Shalote Rebeka Kortni Holi Madisen Paiji Bruka Jeida Lusi Ana Laura
+		Isabela Daniela Zoi Jasmin Kloi Rubi Taila Ashli Loren Lili Aleksana Kaila
+		Amba Nikola Shania Kati Amelia Rashel Elizabeta Mikaela Taila Viktoria
+		Britani Moli Haili Madisen Megan Briana Natasa Chelsi Nikita Rosa
+		Aimi Pari Anjela Ashli Shanen Klaudia Sofia Eden Britni Gabriela Abigael
+		Aisha Fatima Mariama Aaliya
+	}
+	
+	dynasty_of_location_prefix = "dynnp_of"
+	bastard_dynasty_prefix = "dynnp_ta"
+
+	patronym_suffix_male = "dynnpat_suf_s"
+	patronym_suffix_female = "dynnpat_suf_s"
+	
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 20
+	mat_grm_name_chance = 40
+	mother_name_chance = 5
+	
+	
+
+	mercenary_names = {
+		{ name = mercenary_company_bankers_of_auckland }
+		{ name = mercenary_company_magnolia_pressers }
+		{ name = mercenary_company_fonts_of_fonterra }
+		{ name = mercenary_company_thedownlows }
+		{ name = mercenary_company_blues_bastards }
+		{ name = mercenary_company_northern_mystics }
+		{ name = mercenary_company_southern_mystics }
+		{ name = mercenary_company_northern_stars }
+		{ name = mercenary_company_botany_swarm }
+	}
+}

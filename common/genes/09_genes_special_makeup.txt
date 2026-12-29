@@ -266,224 +266,221 @@ special_genes = {
 				girl = female
 			}
 
-		#ATE Additions
+			#ATE Additions
 
-		#Aboriginal test
-			facepaint_candomble_01 = {
-				index = 38
-				male = {
-					decal = {
-						body_part = head
-						textures = { 
-							diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_01.dds" 
-						}
-						blend_modes = { diffuse = replace }
-						priority = 0
-						decal_apply_order = post_skin_color
-					}					
+			#Aboriginal test
+				facepaint_candomble_01 = {
+					index = 38
+					male = {
+						decal = {
+							body_part = head
+							textures = { 
+								diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_01.dds" 
+							}
+							blend_modes = { diffuse = replace }
+							priority = 0
+							decal_apply_order = post_skin_color
+						}					
+					}
+					female = male
+					boy = male
+					girl = male
 				}
-				female = male
-				boy = male
-				girl = male
-			}
 
-			facepaint_candomble_02 = {
-				index = 39
-				male = {
-					decal = {
-						body_part = head
-						textures = { 
-							diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_02.dds" 
-						}
-						blend_modes = { diffuse = replace }
-						priority = 0
-						decal_apply_order = post_skin_color
-					}					
+				facepaint_candomble_02 = {
+					index = 39
+					male = {
+						decal = {
+							body_part = head
+							textures = { 
+								diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_02.dds" 
+							}
+							blend_modes = { diffuse = replace }
+							priority = 0
+							decal_apply_order = post_skin_color
+						}					
+					}
+					female = male
+					boy = male
+					girl = male
 				}
-				female = male
-				boy = male
-				girl = male
-			}
 
-			facepaint_candomble_03 = {
-				index = 40
-				male = {
-					decal = {
-						body_part = head
-						textures = { 
-							diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_03.dds" 
-						}
-						blend_modes = { diffuse = replace }
-						priority = 0
-						decal_apply_order = post_skin_color
-					}					
+				facepaint_candomble_03 = {
+					index = 40
+					male = {
+						decal = {
+							body_part = head
+							textures = { 
+								diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_03.dds" 
+							}
+							blend_modes = { diffuse = replace }
+							priority = 0
+							decal_apply_order = post_skin_color
+						}					
+					}
+					female = male
+					boy = male
+					girl = male
 				}
-				female = male
-				boy = male
-				girl = male
-			}
 
-			facepaint_candomble_04 = {
-				index = 41
-				male = {
-					decal = {
-						body_part = head
-						textures = { 
-							diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_04.dds" 
-						}
-						blend_modes = { diffuse = replace }
-						priority = 0
-						decal_apply_order = post_skin_color
-					}					
+				facepaint_candomble_04 = {
+					index = 41
+					male = {
+						decal = {
+							body_part = head
+							textures = { 
+								diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_04.dds" 
+							}
+							blend_modes = { diffuse = replace }
+							priority = 0
+							decal_apply_order = post_skin_color
+						}					
+					}
+					female = male
+					boy = male
+					girl = male
 				}
-				female = male
-				boy = male
-				girl = male
-			}
 
-			facepaint_candomble_05 = {
-				index = 42
-				male = {
-					decal = {
-						body_part = head
-						textures = { 
-							diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_05.dds" 
-						}
-						blend_modes = { diffuse = replace }
-						priority = 0
-						decal_apply_order = post_skin_color
-					}					
+				facepaint_candomble_05 = {
+					index = 42
+					male = {
+						decal = {
+							body_part = head
+							textures = { 
+								diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_05.dds" 
+							}
+							blend_modes = { diffuse = replace }
+							priority = 0
+							decal_apply_order = post_skin_color
+						}					
+					}
+					female = male
+					boy = male
+					girl = male
 				}
-				female = male
-				boy = male
-				girl = male
-			}
 
-			facepaint_candomble_06 = {
-				index = 43
-				male = {
-					decal = {
-						body_part = head
-						textures = { 
-							diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_06.dds" 
-						}
-						blend_modes = { diffuse = replace }
-						priority = 0
-						decal_apply_order = post_skin_color
-					}					
+				facepaint_candomble_06 = {
+					index = 43
+					male = {
+						decal = {
+							body_part = head
+							textures = { 
+								diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_06.dds" 
+							}
+							blend_modes = { diffuse = replace }
+							priority = 0
+							decal_apply_order = post_skin_color
+						}					
+					}
+					female = male
+					boy = male
+					girl = male
 				}
-				female = male
-				boy = male
-				girl = male
-			}
 
-			facepaint_candomble_07 = {
-				index = 44
-				male = {
-					decal = {
-						body_part = head
-						textures = { 
-							diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_07.dds" 
-						}
-						blend_modes = { diffuse = replace }
-						priority = 0
-						decal_apply_order = post_skin_color
-					}					
+				facepaint_candomble_07 = {
+					index = 44
+					male = {
+						decal = {
+							body_part = head
+							textures = { 
+								diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_07.dds" 
+							}
+							blend_modes = { diffuse = replace }
+							priority = 0
+							decal_apply_order = post_skin_color
+						}					
+					}
+					female = male
+					boy = male
+					girl = male
 				}
-				female = male
-				boy = male
-				girl = male
-			}
 
-			facepaint_candomble_08 = {
-				index = 45
-				male = {
-					decal = {
-						body_part = head
-						textures = { 
-							diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_08.dds" 
-						}
-						blend_modes = { diffuse = replace }
-						priority = 0
-						decal_apply_order = post_skin_color
-					}					
+				facepaint_candomble_08 = {
+					index = 45
+					male = {
+						decal = {
+							body_part = head
+							textures = { 
+								diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_08.dds" 
+							}
+							blend_modes = { diffuse = replace }
+							priority = 0
+							decal_apply_order = post_skin_color
+						}					
+					}
+					female = male
+					boy = male
+					girl = male
 				}
-				female = male
-				boy = male
-				girl = male
-			}
 
-			facepaint_candomble_09 = {
-				index = 46
-				male = {
-					decal = {
-						body_part = head
-						textures = { 
-							diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_09.dds" 
-						}
-						blend_modes = { diffuse = replace }
-						priority = 0
-						decal_apply_order = post_skin_color
-					}					
+				facepaint_candomble_09 = {
+					index = 46
+					male = {
+						decal = {
+							body_part = head
+							textures = { 
+								diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_09.dds" 
+							}
+							blend_modes = { diffuse = replace }
+							priority = 0
+							decal_apply_order = post_skin_color
+						}					
+					}
+					female = male
+					boy = male
+					girl = male
 				}
-				female = male
-				boy = male
-				girl = male
-			}
 
-			facepaint_candomble_10 = {
-				index = 47
-				male = {
-					decal = {
-						body_part = head
-						textures = { 
-							diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_10.dds" 
-						}
-						blend_modes = { diffuse = replace }
-						priority = 0
-						decal_apply_order = post_skin_color
-					}					
+				facepaint_candomble_10 = {
+					index = 47
+					male = {
+						decal = {
+							body_part = head
+							textures = { 
+								diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_10.dds" 
+							}
+							blend_modes = { diffuse = replace }
+							priority = 0
+							decal_apply_order = post_skin_color
+						}					
+					}
+					female = male
+					boy = male
+					girl = male
 				}
-				female = male
-				boy = male
-				girl = male
-			}
 
-			facepaint_candomble_11 = {
-				index = 48
-				male = {
-					decal = {
-						body_part = head
-						textures = { 
-							diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_11.dds" 
-						}
-						blend_modes = { diffuse = replace }
-						priority = 0
-						decal_apply_order = post_skin_color
-					}					
+				facepaint_candomble_11 = {
+					index = 48
+					male = {
+						decal = {
+							body_part = head
+							textures = { 
+								diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_11.dds" 
+							}
+							blend_modes = { diffuse = replace }
+							priority = 0
+							decal_apply_order = post_skin_color
+						}					
+					}
+					female = male
+					boy = male
+					girl = male
 				}
-				female = male
-				boy = male
-				girl = male
-			}
 
-			facepaint_candomble_12 = {
-				index = 49
-				male = {
-					decal = {
-						body_part = head
-						textures = { 
-							diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_12.dds" 
-						}
-						blend_modes = { diffuse = replace }
-						priority = 0
-						decal_apply_order = post_skin_color
-					}					
+				facepaint_candomble_12 = {
+					index = 49
+					male = {
+						decal = {
+							body_part = head
+							textures = { 
+								diffuse = "gfx/models/portraits/decals/aboriginal_facepaint/candomble_facepaint_12.dds" 
+							}
+							blend_modes = { diffuse = replace }
+							priority = 0
+							decal_apply_order = post_skin_color
+						}					
+					}
+					female = male
+					boy = male
+					girl = male
 				}
-				female = male
-				boy = male
-				girl = male
-			}
-		}
-	}
-}

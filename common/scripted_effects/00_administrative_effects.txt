@@ -20,30 +20,6 @@ change_to_administrative_hereditary_effect = {
 	}
 }
 
-change_to_administrative_holding_effect = {
-	# Structured like this for clean tooltips
-	capital_province = {
-		if = {
-			limit = { holding_is_tribal = yes }
-			county.holder = { custom_tooltip = change_to_administrative_holding_tt }
-			hidden_effect = {
-				holding_pre_feudalize_effect = yes
-				set_holding_type = castle_holding
-			}
-		}
-		county = {
-			if = {
-				limit = { has_county_modifier = mpo_siberian_permafrost_modifier }
-				holder = { custom_tooltip = change_to_administrative_permafrost_tt }
-			}
-			else_if = {
-				limit = { has_county_modifier = mpo_siberian_permafrost_modifier_bad }
-				holder = { custom_tooltip = change_to_administrative_permafrost_bad_tt }
-			}
-		}
-	}
-}
-
 change_to_administrative_effect = {
 	save_scope_as = governor
 	if = {
@@ -53,24 +29,30 @@ change_to_administrative_effect = {
 	else = {
 		top_liege = { save_scope_as = governor_liege }
 	}
-# exactly 0 treasury,  i.e. newly get this feature
-	if = {
-		limit = {
-			OR = {
-				has_treasury = no
-				treasury = 0
-			}
-		}
-		save_scope_as = new_treasury
-	}
 	# Set the correct government
 	if = {
 		limit = {
 			OR = {
-				NOT = { government_has_mechanic = administrative }
+				NOT = { government_allows = administrative }
 				AND = {
-										scope:governor_liege = { government_has_mechanic = administrative }
-government_type != scope:governor_liege.government_type
+					government_allows = administrative
+					scope:governor_liege = { government_has_flag = government_is_japan_administrative }
+					NOT = { government_has_flag = government_is_japan_administrative }
+				}
+				AND = {
+					government_allows = administrative
+					scope:governor_liege = { government_has_flag = government_is_meritocratic }
+					NOT = { government_has_flag = government_is_meritocratic }
+				}
+				AND = {
+					government_allows = administrative
+					scope:governor_liege = { government_has_flag = government_is_celestial }
+					NOT = { government_has_flag = government_is_celestial }
+				}
+				AND = {
+					government_allows = administrative
+					scope:governor_liege = { government_has_flag = government_is_steppe_admin }
+					NOT = { government_has_flag = government_is_steppe_admin }
 				}
 			}
 		}
@@ -123,7 +105,6 @@ government_type != scope:governor_liege.government_type
 					scope:governor_liege = { government_has_flag = government_is_japan_administrative }
 				}
 			}
-			change_to_administrative_holding_effect = yes
 			tgp_domicile_conversion_when_changing_government_type = {
 				NEW_DOMICILE_TYPE = japanese_manor
 				NEW_GOVERNMENT_TYPE = japan_administrative_government
@@ -157,7 +138,18 @@ government_type != scope:governor_liege.government_type
 					scope:governor_liege = { government_has_flag = government_is_celestial }
 				}
 			}
-			change_to_administrative_holding_effect = yes
+			capital_province = {
+				if = {
+					limit = {
+						OR = {
+							has_holding_type = tribal_holding
+							has_holding_type = herder_holding
+							has_holding_type = nomad_holding
+						}
+					}
+					set_holding_type = castle_holding
+				}
+			}
 			tgp_domicile_conversion_when_changing_government_type = {
 				NEW_DOMICILE_TYPE = east_asian_estate
 				NEW_GOVERNMENT_TYPE = celestial_government
@@ -177,7 +169,18 @@ government_type != scope:governor_liege.government_type
 					scope:governor_liege = { government_has_flag = government_is_steppe_admin }
 				}
 			}
-			change_to_administrative_holding_effect = yes
+			capital_province = {
+				if = {
+					limit = {
+						OR = {
+							has_holding_type = tribal_holding
+							has_holding_type = herder_holding
+							has_holding_type = nomad_holding
+						}
+					}
+					set_holding_type = castle_holding
+				}
+			}
 			tgp_domicile_conversion_when_changing_government_type = {
 				NEW_DOMICILE_TYPE = east_asian_estate
 				NEW_GOVERNMENT_TYPE = steppe_admin_government
@@ -203,7 +206,18 @@ government_type != scope:governor_liege.government_type
 					scope:governor_liege = { government_has_flag = government_is_meritocratic }
 				}
 			}
-			change_to_administrative_holding_effect = yes
+			capital_province = {
+				if = {
+					limit = {
+						OR = {
+							has_holding_type = tribal_holding
+							has_holding_type = herder_holding
+							has_holding_type = nomad_holding
+						}
+					}
+					set_holding_type = castle_holding
+				}
+			}
 			tgp_domicile_conversion_when_changing_government_type = {
 				NEW_DOMICILE_TYPE = east_asian_estate
 				NEW_GOVERNMENT_TYPE = meritocratic_government
@@ -211,8 +225,19 @@ government_type != scope:governor_liege.government_type
 			change_government = meritocratic_government
 		}
 		else = { # Administrative
+			capital_province = {
+				if = {
+					limit = {
+						OR = {
+							has_holding_type = tribal_holding
+							has_holding_type = herder_holding
+							has_holding_type = nomad_holding
+						}
+					}
+					set_holding_type = castle_holding
+				}
+			}
 			add_character_flag = new_government_is_byz_admin
-			change_to_administrative_holding_effect = yes
 			tgp_domicile_conversion_when_changing_government_type = {
 				NEW_DOMICILE_TYPE = estate
 				NEW_GOVERNMENT_TYPE = administrative_government
@@ -227,7 +252,7 @@ government_type != scope:governor_liege.government_type
 			primary_title.tier >= min_appointment_tier
 			liege = {
 				scope:governor_liege = this
-				government_allows = noble_families
+				government_allows = administrative
 			}
 			house.house_head = {
 				top_liege = scope:governor_liege
@@ -261,7 +286,6 @@ government_type != scope:governor_liege.government_type
 	if = {
 		limit = {
 			has_treasury = yes
-			exists = scope:new_treasury  # do not give it mutiple times
 		}
 		add_treasury = {
 			value = gold
@@ -346,7 +370,7 @@ change_to_administrative_interaction_effect = {
 		hidden_effect = {
 			every_vassal_or_below = {
 				limit = {
-					government_has_mechanic = administrative
+					government_allows = administrative
 					is_ai = yes #Humans get to be asked directly
 				}
 				change_to_administrative_effect = yes
@@ -379,20 +403,31 @@ give_new_noble_family_title_effect = {
 	if = {
 		limit = {
 			is_house_head = yes
-government_allows = noble_families
 			trigger_if = {
 				limit = {
-					government_has_flag = government_has_county_tier_noble_families
+					government_has_flag = government_is_japan_feudal
 				}
 				highest_held_title_tier >= tier_county
 			}
-						trigger_else = { highest_held_title_tier >= tier_duchy }
-			liege = {
-				government_allows = noble_families
+			trigger_else_if = {
+				# To avoid noble family spam, we only create family titles for county tier if that is also the primary governor tier.
+				limit = { main_administrative_tier = tier_county }
+				highest_held_title_tier >= tier_county
 			}
-			trigger_if = {
-				limit = { any_held_title = { is_noble_family_title = yes } }
-				has_domicile = no
+			trigger_else = { highest_held_title_tier >= tier_duchy }
+			liege = {
+				OR = {
+					government_allows = administrative
+					government_has_flag = government_is_japan_feudal
+				}
+			}
+			NOR = {
+				any_held_title = { is_noble_family_title = yes }
+				house = {
+					any_house_member = {
+						any_held_title = { is_noble_family_title = yes }
+					}
+				}
 			}
 		}
 		create_noble_family_effect = { GOVERNMENT_GIVER = this }

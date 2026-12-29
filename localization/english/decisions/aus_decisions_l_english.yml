@@ -1,0 +1,219 @@
+﻿l_english:
+
+ aus_form.coa_outro: "In the triumph of the moment, one nagging question remains; under which banner shall our people stand united?"
+ aus_form.coa_union: "As in olden days, the Union Jack will fly."
+ form_coa_union_tooltip: "Your new Coat of Arms will bear the Union Jack."
+ aus_form.coa_cross: "Beneath our radiant Southern Cross."
+ form_coa_cross_tooltip: "Your new Coat of Arms will bear the Southern Cross."
+ form_coa_new_tooltip: "A new Coat of Arms will be formed."
+ aus_form.coa_old: "Our current banner will do fine."
+ form_coa_old_tooltip: "Your Coat of Arms will remain the same."
+
+ form_australia_decision: "Reform Australia"
+ form_australia_decision_desc:0 "The time has come to reunite the country, the continent, the commonwealth beneath a single banner once more."
+ form_australia_decision_confirm:0 "Advance, Australia!"
+ form_australia_decision_tooltip:0 "The Nation of Australia will be reformed." 
+
+ aus_form.0001.t: "The Southern Land"
+ aus_form.0001.intro:0 "Australia is ancient among continents, young amoung countries. No other nation can claim such soverainty as the realm that is both. Now, it has been restored by my hand."
+ aus_form.0001.culture:0 "The people of the East Coast, the true inheritors of the country, have led its reconstruction in the name of the one true faith. In [ROOT.Char.GetFaith.HighGodName] we trust!"
+ aus_form.0001.commonwealth:0 "While [the_event_ate|E] may have destroyed what the ancient fathers had built, we, the People, remembered. Since then, we have worked diligently to restore our country to its former glory. Our hard work has born fruit, and once more will one Commonwealth reign across this land."
+ aus_form.0001.a:0 "$aus_form.coa_union$"
+ aus_form.0001.b:0 "$aus_form.coa_cross$"
+ aus_form.0001.c:0 "The emblem of our land's first nations."
+ aus_form.0001.d:0 "$aus_form.coa_old$"
+
+
+ form_nsw_state_decision: "Reform New South Wales"
+ form_new_south_wales_decision_tt: "You [hold|E] at least #Z [SCOPE.ScriptValue('aus_formable_target_percent_decimal_value_tooltip')|0]%#! of [counties|E] in the [GetGeographicalRegion('custom_new_south_wales').GetName] [region|E] (Current: [SCOPE.ScriptValue('aus_formable_new_south_wales_percent_value')|0]%)\n"
+ form_nsw_state_decision_desc:0 "The time has come to reunite the premier state, first amongst the Australian Realms."
+ form_nsw_state_decision_confirm:0 "Newly Risen, How Brightly You Shine!"
+ form_nsw_state_decision_tooltip:0 "The State of New South Wales will be reformed." 
+
+ aus_form.0002.t:0 "The Premier State"
+ aus_form.0002.intro:0 "First among the States of Australia, New South Wales is now reunited by my hand."
+ aus_form.0002.outro:0 "$aus_form.coa_outro$"
+ aus_form.0002.culture:0 ""
+ aus_form.0002.commonwealth:0 ""
+ aus_form.0002.a:0 "$aus_form.coa_union$"
+ aus_form.0002.b:0 "$aus_form.coa_cross$"
+ aus_form.0002.c:0 "$aus_form.coa_old$"
+
+
+ form_vic_state_decision: "Reform Victoria"
+ form_victoria_decision_tt: "You [hold|E] at least #Z [SCOPE.ScriptValue('aus_formable_target_percent_decimal_value_tooltip')|0]%#! of [counties|E] in the [GetGeographicalRegion('custom_victoria').GetName] [region|E] (Current: [SCOPE.ScriptValue('aus_formable_victoria_percent_value')|0]%)\n"
+ form_vic_state_decision_desc:0 "The time has come to reunite the garden state, most grand of all the Australian Realms."
+ form_vic_state_decision_confirm:0 "Peace and Prosperity!"
+ form_vic_state_decision_tooltip:0 "The State of Victoria will be reformed."
+
+ aus_form.0003.t:0 "The Garden State"
+ aus_form.0003.intro:0 "As Lieutenant-Governor David Collins once proclaimed, Victoria is now reunited by my hand."
+ aus_form.0003.culture:0 ""
+ aus_form.0003.commonwealth:0 ""
+ aus_form.0003.outro:0 "$aus_form.coa_outro$"
+ aus_form.0003.a:0 "$aus_form.coa_union$"
+ aus_form.0003.b:0 "$aus_form.coa_cross$"
+ aus_form.0003.c:0 "$aus_form.coa_old$"
+
+
+ form_qld_state_decision: "Reform Queensland"
+ form_queensland_decision_tt: "You [hold|E] at least #Z [SCOPE.ScriptValue('aus_formable_target_percent_decimal_value_tooltip')|0]%#! of [counties|E] in the [GetGeographicalRegion('custom_queensland').GetName] [region|E] (Current: [SCOPE.ScriptValue('aus_formable_queensland_percent_value')|0]%)\n"
+ form_qld_state_decision_desc:0 "The time has come to reunite the sunshine state, most sublime of all the Australian Realms."
+ form_qld_state_decision_confirm:0 "Bold, but Faithful!"
+ form_qld_state_decision_tooltip:0 "The State of Queensland will be reformed."
+ 
+ aus_form.0004.t:0 "The Sunshine State"
+ aus_form.0004.intro:0 "Where once John Oxley landed, Queensland is now reunited by my hand."
+ aus_form.0004.culture:0 ""
+ aus_form.0004.commonwealth:0 ""
+ aus_form.0004.outro:0 "$aus_form.coa_outro$"
+ aus_form.0004.a:0 "$aus_form.coa_union$"
+ aus_form.0004.b:0 "$aus_form.coa_cross$"
+ aus_form.0004.c:0 "$aus_form.coa_old$"
+
+ form_wa_state_decision: "Reform Western Australia"
+ form_western_australia_decision_tt: "You [hold|E] at least #Z [SCOPE.ScriptValue('aus_formable_target_percent_decimal_value_tooltip')|0]%#! of [counties|E] in the [GetGeographicalRegion('custom_western_australia').GetName] [region|E] (Current: [SCOPE.ScriptValue('aus_formable_western_australia_percent_value')|0]%)\n"
+ form_wa_state_decision_desc:0 "The time has come to reunite the wildflower state, most wide-ranging of all the Australian Realms."
+ form_wa_state_decision_confirm:0 "Cygnis Insignis!"
+ form_wa_state_decision_tooltip:0 "The State of Western Australia will be reformed."
+
+ aus_form.0005.t:0 "The Wildflower State"
+ aus_form.0005.intro:0 "Where once Dirk Hartog landed, Western Australia is now reunited by my hand."
+ aus_form.0005.culture:0 ""
+ aus_form.0005.commonwealth:0 ""
+ aus_form.0005.outro:0 "$aus_form.coa_outro$"
+ aus_form.0005.a:0 "$aus_form.coa_union$"
+ aus_form.0005.b:0 "$aus_form.coa_cross$"
+ aus_form.0005.c:0 "Let us go back further - be once again New Holland."
+ aus_form.0005.d:0 "$aus_form.coa_old$"
+ form_rename_new_holland_tt: "Your Empire is renamed 'New Holland'."
+
+
+
+
+ form_sa_state_decision: "Reform South Australia"
+ form_south_australia_decision_tt: "You [hold|E] at least #Z [SCOPE.ScriptValue('aus_formable_target_percent_decimal_value_tooltip')|0]%#! of [counties|E] in the [GetGeographicalRegion('custom_south_australia').GetName] [region|E] (Current: [SCOPE.ScriptValue('aus_formable_south_australia_percent_value')|0]%)\n"
+ form_sa_state_decision_desc:0 "The time has come to reunite the festive state, most fine of all the Australian Realms."
+ form_sa_state_decision_confirm:0 "Faith and Courage!"
+ form_sa_state_decision_tooltip:0 "The State of South Australia will be reformed."
+
+ aus_form.0006.t:0 "The Festival State"
+ aus_form.0006.intro:0 "Where once François Thijssen landed, South Australia is now reunited by my hand." 
+ aus_form.0006.culture:0 ""
+ aus_form.0006.commonwealth:0 ""
+ aus_form.0006.outro:0 "$aus_form.coa_outro$"
+ aus_form.0006.a:0 "$aus_form.coa_union$"
+ aus_form.0006.b:0 "$aus_form.coa_cross$"
+ aus_form.0006.c:0 "$aus_form.coa_old$"
+
+ form_nt_state_decision: "Reform the Northern Territory"
+ form_northern_territory_decision_tt: "You [hold|E] at least #Z [SCOPE.ScriptValue('aus_formable_target_percent_decimal_value_tooltip')|0]%#! of [counties|E] in the [GetGeographicalRegion('custom_northern_territory').GetName] [region|E] (Current: [SCOPE.ScriptValue('aus_formable_northern_territory_percent_value')|0]%)\n"
+ form_nt_state_decision_desc:0 "The time has come to reunite the northern territory."
+ form_nt_state_decision_confirm:0 "Progrediamur!"
+ form_nt_state_decision_tooltip:0 "The Northern Territory will be reformed."
+
+ aus_form.0007.t:0 "The Territory"
+ aus_form.0007.intro:0 "Where once John Stuart roamed, the Northern Territory is now reunited by my hand."
+ aus_form.0007.culture:0 ""
+ aus_form.0007.commonwealth:0 ""
+ aus_form.0007.outro:0 "$aus_form.coa_outro$"
+ aus_form.0007.a:0 "$aus_form.coa_union$"
+ aus_form.0007.b:0 "$aus_form.coa_cross$"
+ aus_form.0007.c:0 "One for our culture and people."
+ aus_form.0007.d:0 "$aus_form.coa_old$"
+
+
+ restore_lutruwita_decision: "Restore the Lutruwita"
+ restore_lutruwita_decision_desc:0 "The time has come to restore the Lutruwita"
+ restore_lutruwita_decision_confirm:0 "Restore the Lutruwita"
+ restore_lutruwita_decision_tooltip:0 "The old Lutruwita will be restored."
+
+ aus_form.0008.t:0 "The Old Lutruwita"
+ aus_form.0008.intro:0 "From the edge of society and the brink of annihilation, we have returned to bring the old order to its former glory."
+ aus_form.0008.a:0 "Ubertas et Fidelitas."
+
+ unify_murray_darling_decision: "Unify the Murray-Darling Basin"
+ unify_murray_darling_decision_desc:0 "The time has come to unify the Murray-Darling River Basins"
+ unify_murray_darling_decision_confirm:0 "Unify the Murray-Darling"
+ unify_murray_darling_decision_tooltip:0 "A new realm will be formed across the Murray-Darling River Basin."
+
+ aus_form.1001.t:0 "Two Rivers, One Ruler"
+ aus_form.1001.intro:0 "Across wide sweeping territory, the two basins of the Murray and Darling now belong to me, and with the greater part of Australia's water and fertile soil."
+ aus_form.1001.a:0 "Whom controls the water controls the continent."
+
+ unify_murray_basin_decision: "Unify the Murray Basin"
+ unify_murray_basin_decision_desc:0 "The time has come to unify the Murray River Basin."
+ unify_murray_basin_decision_confirm:0 "Unify the Murray"
+ unify_murray_basin_decision_tooltip:0 "A new realm will be formed across the Murray River Basin."
+
+ aus_form.1002.t:0 "The Mighty Murray"
+ aus_form.1002.intro:0 "Across great distances, the longest river in Australia and all its tributaries now belong to me."
+ aus_form.1002.a:0 "Forward to the sea!"
+
+ unify_darling_basin_decision: "Unify the Darling Basin"
+ unify_darling_basin_decision_desc:0 "The time has come to unify the Darling River Basin."
+ unify_darling_basin_decision_confirm:0 "Unify the Darling"
+ unify_darling_basin_decision_tooltip:0 "A new realm will be formed across the Darling River Basin."
+
+ aus_form.1003.t:0 "The Darling Dearest"
+ aus_form.1003.intro:0 "Across great distances, the largest river-basin in Australia in its entirety now belongs to me."
+ aus_form.1003.a:0 "Forward to the sea!"
+
+ form_gold_tweed_decision: "Unite the Gold Coast and Tweed Heads"
+ form_gold_tweed_decision_desc:0 "Our two cities have been seperate too long. Let them now unify!"
+ form_gold_tweed_decision_confirm:0 "Across the borderline!"
+ form_gold_tweed_decision_tooltip:0 "The Kingdom of Gold-Tweed will be formed."
+
+ aus_form.2001.t:0 "Gold Coast and Tweed united"
+ aus_form.2001.desc:0 "Though split apart by the trepidations of an arbitrary line, the cities of Albury and Wodonga have ever been more alike than apart."
+ aus_form.2001.a:0 "An Exciting Adventure!"
+
+ form_albury_wodonga_decision: "Unite Albury and Wodonga"
+ form_albury_wodonga_decision_desc:0 "Our two cities have been seperate too long. Let them now unify!"
+ form_albury_wodonga_decision_confirm:0 "Across the borderline!"
+ form_albury_wodonga_decision_tooltip:0 "The Kingdom of Albury-Wodonga will be formed."
+
+ aus_form.2002.t:0 "Albury-Wodonga united"
+ aus_form.2002.intro:0 "Though split apart by the Murray River and the trepidations of an invisible border, the cities of Albury and Wodonga have ever been more alike than apart."
+ aus_form.2002.culture:0 ""
+ aus_form.2002.commonwealth:0 ""
+ aus_form.2002.a:0 "An Exciting Adventure!"
+
+ form_wa_auralia_decision: "Form the State of Auralia"
+ form_wa_auralia_decision_desc:0 "Though the foundation of Auralia was rejected once, our hearts still yearn for independance. Now at last a new Kingdom is declared, with golden soil and wealth for toil."
+ form_wa_auralia_decision_confirm:0 "Let the lands of gold be unified!"
+ form_wa_auralia_decision_tooltip:0 "The Kingdom of Auralia will be formed."
+
+ form_wa_peel_decision: "Form the Region of Peel"
+ form_wa_peel_decision_desc:0 "No longer will our people be trapped in the orbit of Greater Perth. It is time to look to ourselves, and our own region."
+ form_wa_peel_decision_confirm:0 "It shall be done."
+ form_wa_peel_decision_tooltip:0 "The Kingdom of Peel will be formed."
+
+ form_wa_south_west_decision: "Form the Region of South-West"
+ form_wa_south_west_decision_desc:0 "No longer will our people be trapped in the orbit of Greater Perth. It is time to look to ourselves, and our own region."
+ form_wa_south_west_decision_confirm:0 "It shall be done."
+ form_wa_south_west_decision_tooltip:0 "The Kingdom of South West will be formed."
+
+ form_wa_great_south_decision: "Form the Region of Great Southern"
+ form_wa_great_south_decision_desc:0 "No longer will our people be trapped in the orbit of Greater Perth. It is time to look to ourselves, and our own region."
+ form_wa_great_south_decision_confirm:0 "It shall be done."
+ form_wa_great_south_decision_tooltip:0 "The Kingdom of Great Southern will be formed."
+
+ form_nt_arnhem_land: "Unite Arnhem Land"
+ form_nt_arnhem_land_tooltip:0 "You shall piece together the Land of the Ochre"
+ form_nt_arnhem_land_desc:0 "Since Time Immemorial, Arnhem Land has either been divided or ruled over by lords from Darwin. By proclaiming Arnhem Land's independence, no more shall foreign yoke weigh down on the Arnhem!"
+ form_nt_arnhem_land_confirm:0 "I shall do what none before me have done!"
+
+ form_australia_decision: "Reform Australia"
+ form_australia_decision_desc:0 "The time has come to reunite the country, the continent, the commonwealth beneath a single banner once more."
+ form_australia_decision_confirm:0 "Advance, Australia!"
+ form_australia_decision_tooltip:0 "The Nation of Australia will be reformed." 
+
+ aus_form.3000.t: "The Long White Cloud" #TODO
+ aus_form.3000.intro:0 "Australia is ancient among continents, young amoung countries. No other nation can claim such soverainty as the realm that is both. Now, it has been restored by my hand."
+ aus_form.3000.culture:0 "The people of the East Coast, the true inheritors of the country, have led its reconstruction in the name of the one true faith. In [ROOT.Char.GetFaith.HighGodName] we trust!"
+ aus_form.3000.commonwealth:0 "While the [Concept('the_event_ate','Event')|E] may have destroyed what the ancient fathers had built, we, the People, remembered. Since then, we have worked diligently to restore our country to its former glory. Our hard work has born fruit, and once more will one Commonwealth reign across this land."
+ aus_form.3000.a:0 "$aus_form.coa_union$"
+ aus_form.3000.b:0 "$aus_form.coa_cross$"
+ aus_form.3000.c:0 "The emblem of our land's first nations."
+ aus_form.3000.d:0 "$aus_form.coa_old$"

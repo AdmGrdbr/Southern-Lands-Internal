@@ -394,7 +394,7 @@ tradition_fp3_beacon_of_learning = { # Offshoot of tradition_philosopher_culture
 								count >= 5
 								culture = prev
 								primary_title.tier >= tier_county
-								has_trait = erudite
+								has_trait = scholar
 							}
 						}
 					}

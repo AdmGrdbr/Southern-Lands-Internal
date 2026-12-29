@@ -1,0 +1,305 @@
+﻿agot_barony_can_host_voyage = {
+	save_temporary_scope_as = location
+	scope:host = {
+		any_held_county = {
+			any_county_province = {
+				this = scope:location
+				OR = {
+					has_building_or_higher = common_tradeport_01
+					has_sailing_special_building = yes
+					# agot_is_important_coast_north_city = yes
+					# agot_is_important_coast_iron_island_city = yes
+					# agot_is_important_coast_westerlands_city = yes
+					# agot_is_important_coast_riverlands_city = yes
+					# agot_is_important_coast_vale_city = yes
+					# agot_is_important_coast_crownlands_city = yes
+					# agot_is_important_coast_stormlands_city = yes
+					# agot_is_important_coast_reach_city = yes
+					# agot_is_important_coast_dorne_city = yes
+					# agot_is_important_coast_lys_city = yes
+					# agot_is_important_coast_tyrosh_city = yes
+					# agot_is_important_coast_myr_city = yes
+					# agot_is_important_coast_pentos_city = yes
+					# agot_is_important_coast_braavos_city = yes
+				}
+			}
+		}
+	}
+}
+
+is_valid_held_province_for_sailing = {
+	scope:host = {
+		any_realm_province = {
+			this = root
+			is_coastal = yes
+			has_holding = yes
+			OR = {
+				barony.county.holder = scope:host
+				barony.county.holder = {
+					any_liege_or_above = { this = scope:host }
+				}
+			}
+		}
+	}
+}
+
+
+agot_sailing_location_is_valid = {
+	has_holding = yes
+	trigger_if = {
+		limit = { is_coastal = no }
+		OR = {
+			has_building_or_higher = common_tradeport_01
+			has_sailing_special_building = yes
+			has_building_or_higher = agot_great_fleet_01
+		}
+	}
+	trigger_if = { # Fallback
+		OR = {
+			this = title:c_sydney.title_province
+			agot_barony_can_host_voyage = yes
+		}
+	}
+}
+
+agot_sailing_location_is_valid_landless = {
+	trigger_if = {
+		# limit = {
+		# 	scope:host = {
+		# 		domicile.domicile_location = { geographical_region = world_stepstones }
+		# 	}
+		# }
+		this = scope:host.domicile.domicile_location
+		OR = {
+			has_building_or_higher = common_tradeport_01
+			has_sailing_special_building = yes
+			#has_building_or_higher = agot_great_fleet_01
+		}
+	}
+	trigger_else = { # Fallback
+		this = title:c_sydney.title_province
+	}
+}
+
+# agot_is_recoverable_weapon = {
+# 	OR = {
+# 		has_artifact_modifier = vs_adders_fang_modifier
+# 		has_artifact_modifier = vs_blackfyre_modifier
+# 		has_artifact_modifier = vs_brightroar_modifier
+# 		has_artifact_modifier = vs_cloudbreak_modifier
+# 		has_artifact_modifier = vs_dancer_modifier
+# 		has_artifact_modifier = vs_dark_sister_modifier
+# 		has_artifact_modifier = vs_darktalon_modifier
+# 		has_artifact_modifier = vs_dawn_modifier
+# 		has_artifact_modifier = vs_defiance_modifier
+# 		has_artifact_modifier = vs_disputant_modifier
+# 		has_artifact_modifier = vs_evergold_modifier
+# 		has_artifact_modifier = vs_heartsbane_modifier
+# 		has_artifact_modifier = vs_ice_modifier
+# 		has_artifact_modifier = vs_iron_will_modifier
+# 		has_artifact_modifier = vs_lady_forlorn_modifier
+# 		has_artifact_modifier = vs_lamentation_modifier
+# 		has_artifact_modifier = vs_longclaw_modifier
+# 		has_artifact_modifier = vs_longthorn_modifier
+# 		has_artifact_modifier = vs_longthorn_generic_modifier
+# 		has_artifact_modifier = vs_longthorn_ruined_modifier
+# 		has_artifact_modifier = vs_nightfall_modifier
+# 		has_artifact_modifier = vs_orphan_maker_modifier
+# 		has_artifact_modifier = vs_pincer_modifier
+# 		has_artifact_modifier = vs_pride_modifier
+# 		has_artifact_modifier = vs_red_rain_modifier
+# 		has_artifact_modifier = vs_remige_modifier
+# 		has_artifact_modifier = vs_seafoam_modifier
+# 		has_artifact_modifier = vs_skullcleaver_modifier
+# 		has_artifact_modifier = vs_stalwart_modifier
+# 		has_artifact_modifier = vs_supremacy_modifier
+# 		has_artifact_modifier = vs_swansong_modifier
+# 		has_artifact_modifier = vs_swordfish_modifier
+# 		has_artifact_modifier = vs_tranquility_modifier
+# 		has_artifact_modifier = vs_truth_modifier
+# 		has_artifact_modifier = vs_vigilance_modifier
+# 		has_artifact_modifier = vs_widestripe_modifier
+# 		has_artifact_modifier = vs_widows_wail_modifier
+# 		has_artifact_modifier = vs_wyrmfang_modifier
+
+# 		# I'm a just and merciful god
+# 		has_artifact_modifier = vs_black_death_modifier
+# 		has_artifact_modifier = vs_dark_moon_modifier
+# 		has_artifact_modifier = vs_dragonbane_modifier
+# 		has_artifact_modifier = vs_glory_modifier
+# 		has_artifact_modifier = vs_iron_price_modifier
+# 		has_artifact_modifier = vs_mothers_grief_modifier
+# 		has_artifact_modifier = vs_skinpeeler_modifier
+# 		has_artifact_modifier = vs_stormy_nights_modifier
+# 		has_artifact_modifier = vs_strangers_touch_modifier
+# 		has_artifact_modifier = vs_talon_modifier
+
+# 		has_artifact_modifier = bobby_hammer_modifier
+# 		has_artifact_modifier = bobby_hammer_cooler_modifier
+# 		has_artifact_modifier = emoBoy_sword_modifier
+# 		has_artifact_modifier = maekar_mace_modifier
+# 		has_artifact_modifier = bloodraven_longbow_modifier
+# 		has_artifact_modifier = redbeard_axe_modifier
+# 	}
+# }
+
+# is_vermax_grave = {
+# 	OR = {
+# 		this = title:b_high_tide.title_province
+# 		this = title:b_spicetown.title_province
+# 		this = title:b_castle_driftmark.title_province
+# 		this = title:b_hull.title_province
+# 		this = title:b_gullet_tower.title_province
+# 	}
+# }
+
+harbormaster_court_position_apptitude_check = {
+	any_court_position_holder = {
+		type = harbormaster_court_position
+		aptitude = {
+			court_position = harbormaster_court_position
+			value = $VALUE$
+		}
+	}
+}
+
+has_map_here = {
+	any_character_artifact = {
+		has_variable = sunken_ship
+		var:sunken_ship = $LOCATION$
+	}
+}
+
+has_access_to_a_ship = {
+	OR = {
+		house ?= { has_house_modifier = owns_small_ship }
+		house ?= { has_house_modifier = owns_big_ship }
+		house ?= { has_house_modifier = owns_small_ship_diving }
+		house ?= { has_house_modifier = owns_big_ship_diving }
+		domicile ?= { has_domicile_building_or_higher = agot_pirate_ship_main_01 }
+	}
+}
+
+has_access_to_a_small_ship = {
+	OR = {
+		house ?= { has_house_modifier = owns_small_ship }
+		house ?= { has_house_modifier = owns_small_ship_diving }
+		domicile ?= {
+			has_domicile_building_or_higher = agot_pirate_ship_main_01
+			NOT = { has_domicile_building_or_higher = agot_pirate_ship_main_05 }
+		}
+	}
+}
+
+has_access_to_a_big_ship = {
+	OR = {
+		house ?= { has_house_modifier = owns_big_ship }
+		house ?= { has_house_modifier = owns_big_ship_diving }
+		domicile ?= { has_domicile_building_or_higher = agot_pirate_ship_main_05 }
+	}
+}
+
+has_access_to_a_diving_ship = {
+	OR = {
+		house ?= { has_house_modifier = owns_small_ship_diving }
+		house ?= { has_house_modifier = owns_big_ship_diving }
+		domicile ?= { has_domicile_building = agot_pirate_diving_bell }
+	}
+}
+
+has_sailing_special_building = {
+	has_building_with_flag = port_building
+}
+
+agot_prefers_sailing = {
+	OR = {
+
+		AND = {
+			NOT = { has_trait = lifestyle_hunter }
+			has_trait = lifestyle_mariner
+		}
+	}
+}
+
+agot_sailing_type_hunt_requirements = {
+	custom_tooltip = {
+		text = HAS_TRADEPORT
+		trigger_if = {
+			limit = { is_landed = yes }
+			trigger_if = {
+				limit = { highest_held_title_tier < tier_kingdom }
+				any_held_county = {
+					any_county_province = {
+						OR = {
+							has_building_or_higher = common_tradeport_01
+							has_sailing_special_building = yes
+							has_building_or_higher = agot_great_fleet_01
+						}
+					}
+				}
+			}
+			trigger_else = { always = yes }
+		}
+		trigger_else = { always = yes }
+	}
+}
+
+agot_sailing_type_raid_requirements = {
+	custom_tooltip = {
+		text = agot_can_raid
+		can_raid_trigger = yes
+	}
+	custom_tooltip = {
+		text = NEED_A_SHIP_FOR_RAID
+		has_access_to_a_ship = yes
+	}
+}
+
+# agot_sailing_type_valyria_requirements = {
+# 	custom_tooltip = {
+# 		text = SAILING_VALYRIA_HEALTHY
+# 		is_healthy = yes
+# 	}
+# 	custom_tooltip = {
+# 		text = SAILING_VALYRIA_EXPERIENCED
+# 		has_trait_xp = {
+# 			trait = lifestyle_mariner
+# 			value >= 50
+# 		}
+# 	}
+# 	custom_tooltip = {
+# 		text = ATTEMPTED_VALYRIA
+# 		NOT = { has_variable = attempted_valyria }
+# 	}
+# 	NOT = { has_trait = craven }
+# 	custom_tooltip = {
+# 		text = NEED_A_SHIP_FOR_VALYRIA
+# 		has_access_to_a_ship = yes
+# 	}
+# }
+
+agot_sailing_type_treasure_requirements = {
+	trigger_if = {
+		limit = {
+			is_landed = yes
+			#NOT = { government_has_flag = government_is_pirate }
+		}
+		custom_description = {
+			text = "agot_sailing_landed_diving"
+			has_access_to_a_diving_ship = yes
+		}
+	}
+	trigger_else = {
+		custom_description = {
+			text = "agot_sailing_landless_diving"
+			has_access_to_a_diving_ship = yes
+		}
+	}
+	custom_description = {
+		text = "agot_sailing_location_requirements"
+		OR = {
+			any_province = { has_province_modifier = sunken_ship_sighted }
+			any_character_artifact = { has_variable = sunken_ship }
+		}
+	}
+}

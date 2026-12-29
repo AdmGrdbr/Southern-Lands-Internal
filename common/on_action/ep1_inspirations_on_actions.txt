@@ -39,7 +39,6 @@ inspiration_completed_events = {
 		fund_inspiration.1071 #Smith
 		fund_inspiration.1081 #Alchemist
 		fund_inspiration.1091 #Bow
-		pam_religious_artifact_events.0002 #Religious Artifact
 		fund_inspiration.1001 #Fallback
 	}
 }
@@ -131,7 +130,6 @@ inspiration_ongoing_events = {
 		# Adventurers (Adventurers only pull from this pool), their weights should be higher than for other events by roughly *4
 		100 = fund_inspiration.6400 #Adventurer boozing in the tavern nearby
 		200 = fund_inspiration.5021 #Adventurer gets lost
-		#TODO ATESL
 		# 200 = fund_inspiration.6001 #Adventurer postcard from the Steppe
 		# 200 = fund_inspiration.6002 #Adventurer postcard from India
 		# 200 = fund_inspiration.6003 #Adventurer postcard from Africa

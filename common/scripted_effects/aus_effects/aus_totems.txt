@@ -1,0 +1,121 @@
+﻿assign_totem_flag = {
+	if = {
+		limit = {
+			NOR = {
+				has_character_flag = totem_kangaroo
+				has_character_flag = totem_wallaby
+				has_character_flag = totem_snake
+				has_character_flag = totem_lizard
+				has_character_flag = totem_bird
+				has_character_flag = totem_fish
+				has_character_flag = totem_dingo
+				has_character_flag = totem_tree
+				has_character_flag = totem_emu
+				has_character_flag = totem_insect
+			}
+		}
+		random_list = {
+			14 = {add_character_flag = totem_kangaroo}
+			14 = {add_character_flag = totem_wallaby}
+			14 = {add_character_flag = totem_snake}
+			14 = {add_character_flag = totem_lizard}
+			14 = {add_character_flag = totem_bird}
+			14 = {add_character_flag = totem_fish}
+			14 = {add_character_flag = totem_dingo}
+			14 = {add_character_flag = totem_emu}
+			14 = {add_character_flag = totem_tree}
+			14 = {add_character_flag = totem_insect}
+		}
+	}
+}
+set_totem_trait = {
+	if = {
+		limit = { 
+			OR = {
+				culture = {
+					OR = {
+						has_cultural_pillar = heritage_koori
+						has_cultural_pillar = heritage_western_desert
+						has_cultural_pillar = heritage_arnhem
+						has_cultural_pillar = heritage_fitzmaurice
+						has_cultural_pillar = heritage_pama
+						has_cultural_pillar = heritage_murri
+						#has_cultural_pillar = heritage_nyungan
+					}
+				}
+			}
+			NOR = {
+				has_trait = trait_totem_kangaroo
+				has_trait = trait_totem_wallaby
+				has_trait = trait_totem_snake
+				has_trait = trait_totem_lizard
+				has_trait = trait_totem_bird
+				has_trait = trait_totem_fish
+				has_trait = trait_totem_dingo
+				has_trait = trait_totem_tree
+				has_trait = trait_totem_insect
+				has_trait = trait_totem_emu
+			}
+		}
+		if = {
+			limit = {
+				has_character_flag = totem_kangaroo
+			}
+			add_trait = trait_totem_kangaroo
+		}
+		else_if = {
+			limit = {
+				has_character_flag = totem_wallaby
+			}
+			add_trait = trait_totem_wallaby
+		}
+		else_if = {
+			limit = {
+				has_character_flag = totem_snake
+			}
+			add_trait = trait_totem_snake
+		}
+		else_if = {
+			limit = {
+				has_character_flag = totem_lizard
+			}
+			add_trait = trait_totem_lizard
+		}
+		else_if = {
+			limit = {
+				has_character_flag = totem_bird
+			}
+			add_trait = trait_totem_bird
+		}
+		else_if = {
+			limit = {
+				has_character_flag = totem_fish
+			}
+			add_trait = trait_totem_fish
+		}
+		else_if = {
+			limit = {
+				has_character_flag = totem_dingo
+			}
+			add_trait = trait_totem_dingo
+		}
+		else_if = {
+			limit = {
+				has_character_flag = totem_tree
+			}
+			add_trait = trait_totem_tree
+		}
+		else_if = {
+			limit = {
+				has_character_flag = totem_insect
+			}
+			add_trait = trait_totem_insect
+		}
+		else_if = {
+			limit = {
+				has_character_flag = totem_emu
+			}
+			add_trait = trait_totem_emu
+		}
+	}	
+}

@@ -418,7 +418,6 @@ are_holy_wars_disabled_by_struggle_conciliation_trigger = {
 
 # Checks if characters were both involved in struggle
 fp2_struggle_conciliation_recipient_actor_involved_trigger = {
-	always = no
 	#has_global_variable = fp2_struggle_conciliation_ending
 	# AND = {
 	# 	scope:actor.capital_province = { geographical_region = world_europe_west_iberia }
@@ -626,7 +625,7 @@ fp2_lyonese_monk_0002_papal_hof_trigger = {
 
 fp2_lyonese_monk_0002_valid_character_configuration_trigger = {
 	OR = {
-		has_trait = erudite
+		has_trait = scholar
 		has_trait = theologian
 		has_trait = lifestyle_mystic
 		AND = {

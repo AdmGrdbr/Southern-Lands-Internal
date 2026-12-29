@@ -71,7 +71,6 @@ make_lover_interaction = {
 	ignores_pending_interaction_block = yes
 
 	is_shown = {
-		always = no # superseded by set_relation_interaction
 		debug_only = yes
 		scope:recipient != scope:actor
 		NOT = {
@@ -79,6 +78,7 @@ make_lover_interaction = {
 				has_relation_lover = scope:recipient
 			}
 		}
+		always = no # superseded by set_relation_interaction
 	}
 
 	auto_accept = yes
@@ -97,15 +97,15 @@ make_soulmate_interaction = {
 	ignores_pending_interaction_block = yes
 
 	is_shown = {
-		always = no # superseded by set_relation_interaction
 		debug_only = yes
-		scope:recipient != scope:actor
+		NOT = { scope:recipient = scope:actor }
 		scope:actor = { has_relation_lover = scope:recipient }
 		NOT = {
 			scope:actor = {
 				has_relation_soulmate = scope:recipient
 			}
 		}
+		always = no # superseded by set_relation_interaction
 	}
 
 	auto_accept = yes
@@ -124,9 +124,8 @@ make_rival_interaction = {
 	ignores_pending_interaction_block = yes
 
 	is_shown = {
-		always = no # superseded by set_relation_interaction
 		debug_only = yes
-		scope:recipient != scope:actor
+		NOT = { scope:recipient = scope:actor }
 		NOT = {
 			scope:actor = {
 				any_relation = {
@@ -135,6 +134,7 @@ make_rival_interaction = {
 				}
 			}
 		}
+		always = no # superseded by set_relation_interaction
 	}
 
 	auto_accept = yes
@@ -156,15 +156,15 @@ make_nemesis_interaction = {
 	ignores_pending_interaction_block = yes
 
 	is_shown = {
-		always = no # superseded by set_relation_interaction
 		debug_only = yes
-		scope:recipient != scope:actor
+		NOT = { scope:recipient = scope:actor }
 		scope:actor = { has_relation_rival = scope:recipient }
 		NOT = {
 			scope:actor = {
 				has_relation_nemesis = scope:recipient
 			}
 		}
+		always = no # superseded by set_relation_interaction
 	}
 
 	auto_accept = yes
@@ -187,12 +187,12 @@ remove_rival_interaction = {
 	ignores_pending_interaction_block = yes
 
 	is_shown = {
-		always = no # superseded by set_relation_interaction
 		debug_only = yes
-		scope:recipient != scope:actor
+		NOT = { scope:recipient = scope:actor }
 		scope:actor = {
 			has_relation_rival = scope:recipient
 		}
+		always = no # superseded by set_relation_interaction
 	}
 
 	auto_accept = yes
@@ -211,9 +211,8 @@ make_friend_interaction = {
 	ignores_pending_interaction_block = yes
 
 	is_shown = {
-		always = no # superseded by set_relation_interaction
 		debug_only = yes
-		scope:recipient != scope:actor
+		NOT = { scope:recipient = scope:actor }
 		NOT = {
 			scope:actor = {
 				any_relation = {
@@ -222,6 +221,7 @@ make_friend_interaction = {
 				}
 			}
 		}
+		always = no # superseded by set_relation_interaction
 	}
 
 	auto_accept = yes
@@ -302,8 +302,8 @@ take_title_interaction = {
 
 	is_shown = {
 		debug_only = yes
-		scope:recipient = { is_landed_or_landless_administrative_or_theocratic = yes }
-		scope:recipient != scope:actor
+		scope:recipient = { is_landed_or_landless_administrative = yes }
+		NOT = { scope:recipient = scope:actor }
 	}
 
 	can_be_picked_title = {
@@ -376,10 +376,12 @@ take_domain_interaction = {
 	ignores_pending_interaction_block = yes
 
 	is_shown = {
-		always = no
 		debug_only = yes
-		scope:recipient = { is_landed_or_landless_administrative_or_theocratic = yes }
-		scope:recipient != scope:actor
+		scope:recipient = { is_landed_or_landless_administrative = yes }
+		NOT = {
+			scope:recipient = scope:actor
+		}
+		always = no
 	}
 
 	auto_accept = yes
@@ -415,8 +417,10 @@ take_realm_interaction = {
 
 	is_shown = {
 		debug_only = yes
-		scope:recipient = { is_landed_or_landless_administrative_or_theocratic = yes }
-		scope:recipient != scope:actor
+		scope:recipient = { is_landed_or_landless_administrative = yes }
+		NOT = {
+			scope:recipient = scope:actor
+		}
 	}
 
 	auto_accept = yes
@@ -432,7 +436,7 @@ take_realm_interaction = {
 	send_option = {
 		is_valid = {
 			scope:actor.highest_held_title_tier < scope:recipient.liege.highest_held_title_tier
-			scope:recipient = { top_liege != this }
+			scope:recipient = { is_independent_ruler = no }
 		}
 		flag = domain_as_vassal
 		localization = take_domain_as_vassal_interaction
@@ -440,7 +444,7 @@ take_realm_interaction = {
 	send_option = {
 		is_valid = {
 			scope:actor.highest_held_title_tier < scope:recipient.liege.highest_held_title_tier
-			scope:recipient = { top_liege != this }
+			scope:recipient = { is_independent_ruler = no }
 		}
 		flag = realm_as_vassal
 		localization = take_realm_as_vassal_interaction
@@ -569,32 +573,6 @@ take_vassal_interaction = {
 	}
 }
 
-take_tributary_interaction = {
-	category = interaction_debug_main
-	use_diplomatic_range = no
-	ignores_pending_interaction_block = yes
-
-	icon = demand_tributary_interaction
-
-	is_shown = {
-		debug_only = yes
-		scope:actor != scope:recipient
-		scope:recipient = {
-			highest_held_title_tier >= tier_county
-			is_independent_ruler = yes # target cannot be a vassal
-		}
-	}
-
-	auto_accept = yes
-
-	on_accept = {
-		start_tributary_interaction_effect = {
-			TRIBUTARY = scope:recipient
-			SUZERAIN = scope:actor
-		}
-	}
-}
-
 make_independent_interaction = {
 	category = interaction_debug_main
 	use_diplomatic_range = no
@@ -651,7 +629,7 @@ start_pregnancy_interaction = {
 	}
 
 	on_accept = {
-		scope:actor = { trigger_event = debug.0002 }
+		#scope:actor = { trigger_event = debug.0002 }
 	}
 
 	auto_accept = yes
@@ -668,7 +646,7 @@ get_claim_interaction = {
 
 	is_shown = {
 		debug_only = yes
-		scope:recipient = { is_landed_or_landless_administrative_or_theocratic = yes }
+		scope:recipient = { is_landed_or_landless_administrative = yes }
 		scope:recipient != scope:actor
 	}
 
@@ -716,7 +694,7 @@ claim_all_interaction = {
 
 	is_shown = {
 		debug_only = yes
-		scope:recipient = { is_landed_or_landless_administrative_or_theocratic = yes }
+		scope:recipient = { is_landed_or_landless_administrative = yes }
 		scope:recipient != scope:actor
 	}
 
@@ -792,9 +770,9 @@ test_dynasty_prestige_interaction = {
 	ignores_pending_interaction_block = yes
 
 	is_shown = {
-		always = no
 		debug_only = yes
 		scope:recipient = scope:actor
+		always = no
 	}
 
 	auto_accept = yes
@@ -819,20 +797,20 @@ debug_start_era_of_great_holy_wars_interaction = {
 		debug_only = yes
 	}
 
-	send_option = {
-		flag = crusade
-		localization = debug_start_era_of_crusades_interaction
-		is_valid = {
-			NOT = { exists = faith:catholic.religion.var:variable_ghw_unlocked }
-		}
-	}
-	send_option = {
-		flag = jihad
-		localization = debug_start_era_of_jihads_interaction
-		is_valid = {
-			NOT = { exists = faith:sunni.religion.var:variable_ghw_unlocked }
-		}
-	}
+	# send_option = {
+	# 	flag = crusade
+	# 	localization = debug_start_era_of_crusades_interaction
+	# 	is_valid = {
+	# 		NOT = { exists = faith:catholic.religion.var:variable_ghw_unlocked }
+	# 	}
+	# }
+	# send_option = {
+	# 	flag = jihad
+	# 	localization = debug_start_era_of_jihads_interaction
+	# 	is_valid = {
+	# 		NOT = { exists = faith:ashari.religion.var:variable_ghw_unlocked }
+	# 	}
+	# }
 
 	send_option = {
 		flag = ghw_natural
@@ -868,69 +846,69 @@ debug_start_era_of_great_holy_wars_interaction = {
 	auto_accept = yes
 
 	on_accept = {
-		hidden_effect = {
-			switch = {
-				trigger = yes
-				scope:crusade = {
-					faith:catholic = { save_scope_as = awakening_faith }
-				}
-				scope:jihad = {
-					faith:sunni = { save_scope_as = awakening_faith }
-				}
-				scope:ghw_natural = {
-					hidden_effect = {
-						scope:recipient.faith = {
-							change_fervor = {
-								value = 200
-								desc = test_interaction_fervor_gain
-							}
-							trigger_event = great_holy_war.0001
-						}
-					}
-				}
-				scope:ghw = {
-					scope:actor.faith = {
-						start_great_holy_war = {
-							target_character = scope:recipient
-							target_title = scope:recipient.primary_title
-							delay = 30
-						}
-					}
-				}
-			}
-			scope:awakening_faith ?= {
-				change_fervor = {
-					value = 200
-					desc = test_interaction_fervor_gain
-				}
-				if = {
-					limit = { exists = religious_head }
-					religious_head = { save_scope_as = ghw_first_sponsor }
-				}
-				else = {
-					random_theocratic_ruler = {
-						limit = { faith = root }
-						save_scope_as = ghw_first_sponsor
-					}
-				}
-				if = { # Fallback
-					limit = {
-						NOT = { exists = scope:ghw_first_sponsor }
-					}
-					random_ruler = {
-						limit = { faith = root }
-						save_scope_as = ghw_first_sponsor
-					}
-				}
-				religion = {
-					set_variable = {
-						name = variable_ghw_unlocked # Crusades
-						value = yes
-					}
-				}
-				every_player = { trigger_event = great_holy_war.0011 } # Flavor fluff for various Faiths.
-			}
-		}
+	# 	hidden_effect = {
+	# 		switch = {
+	# 			trigger = yes
+	# 			scope:crusade = {
+	# 				faith:catholic = { save_scope_as = awakening_faith }
+	# 			}
+	# 			scope:jihad = {
+	# 				faith:ashari = { save_scope_as = awakening_faith }
+	# 			}
+	# 			scope:ghw_natural = {
+	# 				hidden_effect = {
+	# 					scope:recipient.faith = {
+	# 						change_fervor = {
+	# 							value = 200
+	# 							desc = test_interaction_fervor_gain
+	# 						}
+	# 						trigger_event = great_holy_war.0001
+	# 					}
+	# 				}
+	# 			}
+	# 			scope:ghw = {
+	# 				scope:actor.faith = {
+	# 					start_great_holy_war = {
+	# 						target_character = scope:recipient
+	# 						target_title = scope:recipient.primary_title
+	# 						delay = 30
+	# 					}
+	# 				}
+	# 			}
+	# 		}
+	# 		scope:awakening_faith ?= {
+	# 			change_fervor = {
+	# 				value = 200
+	# 				desc = test_interaction_fervor_gain
+	# 			}
+	# 			if = {
+	# 				limit = { exists = religious_head }
+	# 				religious_head = { save_scope_as = ghw_first_sponsor }
+	# 			}
+	# 			else = {
+	# 				random_theocratic_ruler = {
+	# 					limit = { faith = root }
+	# 					save_scope_as = ghw_first_sponsor
+	# 				}
+	# 			}
+	# 			if = { # Fallback
+	# 				limit = {
+	# 					NOT = { exists = scope:ghw_first_sponsor }
+	# 				}
+	# 				random_ruler = {
+	# 					limit = { faith = root }
+	# 					save_scope_as = ghw_first_sponsor
+	# 				}
+	# 			}
+	# 			religion = {
+	# 				set_variable = {
+	# 					name = variable_ghw_unlocked # Crusades
+	# 					value = yes
+	# 				}
+	# 			}
+	# 			every_player = { trigger_event = great_holy_war.0011 } # Flavor fluff for various Faiths.
+	# 		}
+	# 	}
 	}
 }
 
@@ -949,9 +927,9 @@ debug_change_council_task_interaction = {
 	}
 
 	is_shown = {
-		always = no
-		exists = scope:actor.cp:councillor_spymaster.councillor_task_target
 		debug_only = yes
+		exists = scope:actor.cp:councillor_spymaster.councillor_task_target
+		always = no
 	}
 
 	auto_accept = yes
@@ -1006,14 +984,11 @@ debug_trigger_localization_testing_interaction = {
 create_betrothal_interaction = {
 	category = interaction_debug_main
 
-	is_available = {
-		is_married = no
-		is_betrothed = no
-	}
-
 	is_shown = {
 		debug_only = yes
 		scope:actor = {
+			is_married = no
+			is_betrothed = no
 			allowed_to_marry_character_gender_trigger = { CHARACTER = scope:recipient }
 			OR = {
 				is_adult = no
@@ -1050,13 +1025,13 @@ set_relation_interaction = {
 	ignores_pending_interaction_block = yes
 
 	is_shown = {
-		always = no # deprecated
 		debug_only = yes
 		scope:recipient != scope:actor
+		always = no # deprecated
 	}
 
 	on_accept = {
-		scope:actor = { trigger_event = debug.350 }
+		#scope:actor = { trigger_event = debug.350 }
 	}
 
 	auto_accept = yes
@@ -1129,8 +1104,8 @@ test_cooldown_category_10_days = {
 	category_cooldown = { days = 10 }
 
 	is_shown = {
-		always = no # Comment out this line to test
 		debug_only = yes
+		always = no # Comment out this line to test
 	}
 
 	auto_accept = yes
@@ -1147,8 +1122,8 @@ test_cooldown_category_against_30_days = {
 	category_cooldown_against_recipient = { days = 30 }
 
 	is_shown = {
-		always = no # Comment out this line to test
 		debug_only = yes
+		always = no # Comment out this line to test
 	}
 
 	auto_accept = yes

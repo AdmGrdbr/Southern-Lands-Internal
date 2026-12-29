@@ -1,0 +1,19 @@
+pdxmesh = {
+    name = "f_headgear_southern_lands_sunrise_crown_mesh"
+    file = "f_headgear_southern_lands_sunrise_crown.mesh"
+
+    meshsettings = {
+        name = "f_headgear_southern_lands_sunrise_crownShape"
+        index = 0
+        texture_diffuse = "f_headgear_southern_lands_sunrise_crown_diffuse.dds"
+        texture_normal = "f_headgear_southern_lands_sunrise_crown_normal.dds"
+        texture_specular = "f_headgear_southern_lands_sunrise_crown_properties.dds"
+        shader = "portrait_attachment"
+        shader_file = "gfx/FX/jomini/portrait.shader"
+    }
+}
+
+entity = {
+    name = "f_headgear_southern_lands_sunrise_crown_entity"
+    pdxmesh = "f_headgear_southern_lands_sunrise_crown_mesh"
+}

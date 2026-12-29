@@ -1,0 +1,113 @@
+﻿
+bm_2666_nz = {
+	start_date = 2666.4.25
+	is_playable = yes
+ 	group = bm_group_oceania
+ 	weight = { value = 100 }
+	
+	character = {	# Placed at the top so other characters are drawn *over* his subheading, which is incredibly long because it reads "Rangatira of Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu". Incidentally, "Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu" means "The hill where (the ancestor) Tamatea with the bony knees, who climbed mountains and travelled swiftly across the land, played his flute to his beloved"
+		name = "bookmark_nz_kahurangi"
+		dynasty = taua
+		dynasty_splendor_level = 1
+		type = male
+		birth = 2644.2.28
+		title = c_nz_atangata
+		government = feudal_government
+		culture = takitimu
+		religion = te_ao_maori
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		history_id = taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu_00
+	 	animation = boredom
+	 	position = { 1250 450 }
+	}
+	character = {
+		name = "bookmark_nz_gloria"
+		dynasty = braddock
+		dynasty_splendor_level = 2
+		type = female
+		birth = 2645.11.28
+		title = k_wellington
+		government = feudal_government
+		culture = wellingtonian
+		religion = carillon_bells
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		history_id = wellington_00
+	 	animation = fear
+	 	position = { 1000 650 }
+	}
+	character = {
+		name = "bookmark_nz_josiah"
+		dynasty = fidde
+		dynasty_splendor_level = 3
+		type = male
+		birth = 2650.2.1
+		title = k_auckland
+		government = feudal_government
+		culture = jaffa
+		religion = zealandic_governance
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		history_id = auckland_00
+	 	animation = personality_zealous
+	 	position = { 850 340 }
+	}
+	character = {
+		name = "bookmark_nz_sigmund"
+		dynasty = rumble
+		type = male
+		birth = 2617.7.27
+		title = k_canterbury
+		government = feudal_government
+		religion = english_church
+		culture = cantabrian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		history_id = canterbury_00
+		animation = grief
+		position = { 800 850 }
+	
+	}
+	character = {
+		name = "bookmark_nz_kauri"
+		dynasty = pewhairangi
+		dynasty_splendor_level = 1
+		type = male
+		birth = 2627.6.7
+		title = k_gisborne
+		government = feudal_government
+		culture = takitimu
+		religion = ringatu
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		history_id = gisborne_00
+	 	animation = personality_rational
+	 	position = { 1200 120 }
+	}
+	character = {
+		name = "bookmark_nz_brenda"
+		dynasty = wilburn
+		dynasty_splendor_level = 1
+		type = female
+		birth = 2634.8.30
+		title = d_invercargill
+		government = high_republic_government
+		culture = scorse
+		religion = presbyterian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		history_id = invercargill_00
+		animation = eyeroll
+		position = { 345 800 }
+	}
+	character = {
+		name = "bookmark_nz_huriata"
+		dynasty = mahuta
+		dynasty_splendor_level = 1
+		type = male
+		birth = 2625.5.7
+		title = d_whangarei
+		government = tribal_government
+		culture = ngapuhi
+		religion = te_ao_maori
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		history_id = whangarei_00
+		animation = disapproval
+		position = {  740 100  }
+	}
+}

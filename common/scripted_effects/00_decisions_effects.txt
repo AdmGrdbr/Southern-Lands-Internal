@@ -68,7 +68,7 @@ restore_the_danelaw_effect = {
 	# destroy_title = title:k_england
 }
 
-create_holy_order_accompanying_effect = {
+create_holy_order_effect = {
 	hidden_effect = {
 		if = { # set up currencies for the HO leader, has to be saved as scope:leader
 			limit = {
@@ -78,17 +78,6 @@ create_holy_order_accompanying_effect = {
 				add_gold = 100 #So that they have some money to lend out
 				add_piety_level = 2
 				add_gold = holy_order_starting_gold
-				#Get rid of non-martial gender courtiers before they get armored up
-				every_courtier = {
-					limit = {
-						NOT = {
-							can_be_combatant_based_on_gender_trigger = { ARMY_OWNER = scope:leader }
-						}
-					}
-					scope:leader = {
-						remove_courtier_or_guest = prev
-					}
-				}
 				every_courtier = {
 					add_trait = order_member
 				}
@@ -100,17 +89,6 @@ create_holy_order_accompanying_effect = {
 				desc = i_created_holy_order_message
 				left_icon = scope:leader
 				right_icon = scope:new_holy_order.title
-			}
-			if = {
-				limit = {
-					has_personal_tenet_flag = leasing_to_military_order_give_spiritual_fulfillment_personal
-					faith = scope:leader.faith
-				}
-				send_interface_toast = {
-					type = event_generic_good
-					title = leasing_to_military_order_give_spiritual_fulfillment_personal_toast
-					change_spiritual_fulfillment = medium_spiritual_fulfillment_value
-				}
 			}
 		}
 		# send messages to relevant characters that HO got created
@@ -174,7 +152,7 @@ create_holy_order_accompanying_effect = {
 	# and boost the fervor
 	faith = {
 		change_fervor = {
-			value = significant_fervor_gain
+			value = 10
 			desc = fervor_gain_holy_order_founded
 		}
 	}
@@ -1130,32 +1108,32 @@ become_saoshyant_decision_effect = {
 	if = {
 		limit = {
 			any_held_title = {
-title_				tier = county
-				faith != root.faith
+				tier = tier_county
+				NOT = { faith = root.faith }
 			}
 		}
 		every_held_title = {
 			custom = all_held_counties
-title_tier = county
 			limit = {
-				faith != root.faith
+				tier = tier_county
+				NOT = { faith = root.faith }
 			}
 			random = {
 				chance = 35
 				set_county_faith = root.faith
-set_county_rite = root.rite
 			}
 		}
 	}
 	faith = {
 		change_fervor = {
-			value = substantial_fervor_gain
+			value = 15
 			desc = fervor_gain_saoshyant
 		}
 	}
 }
 
 build_grand_church_decision_effect = {
+	#faith = { activate_holy_site = segrada_familia }
 	if = {
 		limit = {
 			prestige_level < 5
@@ -1257,31 +1235,29 @@ found_university_decision_event_effect = {
 found_university_decision_effect = {
 	found_university_decision_event_effect = yes
 
-	if = {
-		limit = {
-			NOT = { has_variable = university }
-		}
-		show_as_tooltip = {
-			every_held_title = {
-				custom = decision_found_university_custom
-				title_tier = barony
-				title_capital_county.title_province = {
-					add_special_building_slot = generic_university
-				}
-			}
-		}
-	}
+	# if = {
+	# 	limit = {
+	# 		NOT = { has_variable = university }
+	# 	}
+	# 	show_as_tooltip = {
+	# 		every_held_title = {
+	# 			custom = decision_found_university_custom
+	# 			title_tier = barony
+	# 			title_capital_county.title_province = {
+	# 				add_special_building_slot = generic_university
+	# 			}
+	# 		}
+	# 	}
+	# }
 }
 
 lunatic_building_decision_effect = {
-	scope:lunatic_province = {
+	capital_province = {
 		set_variable = { #To unlock the building
 			name = variable_greenhouse
 			value = yes
 		}
-hidden_effect = {
 		add_special_building_slot = special_greenhouse_01
-}
 		add_special_building = special_greenhouse_01
 		#add_province_modifier = extra_building_slot
 		#add_building = special_greenhouse_01
@@ -1512,6 +1488,7 @@ convert_whole_realm_to_feudalism_effect = {
 					NOT = { is_in_list = feudal_conversion }
 				}
 				add_to_list = feudal_conversion
+
 			}
 		}
 		every_in_list = {
@@ -1521,7 +1498,6 @@ convert_whole_realm_to_feudalism_effect = {
 				value = combined_building_level
 				days = 1
 			}
-			holding_pre_feudalize_effect = yes
 			set_holding_type = castle_holding
 			while = {
 				limit = {
@@ -1552,7 +1528,7 @@ convert_whole_realm_to_feudalism_effect = {
 			}
 			save_scope_as = new_head
 			house = {
-				set_house_name_from_dynasty = dynasty
+				set_house_name = japanese_dynasty_name
 				save_scope_as = new_house
 			}
 			create_noble_family_effect = { GOVERNMENT_GIVER = this }
@@ -1568,10 +1544,10 @@ convert_whole_realm_to_feudalism_effect = {
 			top_liege != this
 			OR = {
 				liege = { government_has_flag = government_is_clan }
-				AND = {
-					liege = { government_has_flag = government_is_tribal }
-					ep3_is_clan_inclined_trigger = yes
-				}
+				# AND = {
+				# 	liege = { government_has_flag = government_is_tribal }
+				# 	religion = religion:islam_religion
+				# }
 			}
 		}
 		change_government = clan_government
@@ -1582,39 +1558,38 @@ convert_whole_realm_to_feudalism_effect = {
 			top_liege != this
 			OR = {
 				liege = { government_has_flag = government_is_feudal }
-				AND = {
-					liege = { government_has_flag = government_is_tribal }
-					ep3_is_clan_inclined_trigger = no
-				}
+				# AND = {
+				# 	liege = { government_has_flag = government_is_tribal }
+				# 	NOT = { religion = religion:islam_religion }
+				# }
 			}
 		}
 		change_government = feudal_government
 	}
 	##You're an independent Japanese Heritage Character? Convert to Soryo!
-	else_if = {
-		limit = {
-			has_tgp_dlc_trigger = yes
-			top_liege = this
-			culture.culture_head ?= { government_is_japanese_trigger = yes }
-		}
-		add_character_flag = can_become_japanese_feudal # Used in the can_get_government of japan_feudal_government
-		change_government = japan_feudal_government
-		if = {
-			limit = {
-				is_house_head = yes
-			}
-			save_scope_as = new_head
-			house = {
-				set_house_name_from_dynasty = dynasty
-				save_scope_as = new_house
-			}
-			create_noble_family_effect = { GOVERNMENT_GIVER = this }
-			scope:new_title = {
-				#set_title_name_dynamic = japanese_noble_family_name
-				set_coa = scope:new_house
-			}
-		}
-	}
+	# else_if = {
+	# 	limit = {
+	# 		has_tgp_dlc_trigger = yes
+	# 		top_liege = this
+	# 		culture = { has_cultural_pillar = heritage_japonic }
+	# 	}
+	# 	change_government = japan_feudal_government
+	# 	if = {
+	# 		limit = {
+	# 			is_house_head = yes
+	# 		}
+	# 		save_scope_as = new_head
+	# 		house = {
+	# 			set_house_name = japanese_dynasty_name
+	# 			save_scope_as = new_house
+	# 		}
+	# 		create_noble_family_effect = { GOVERNMENT_GIVER = this }
+	# 		scope:new_title = {
+	# 			#set_title_name_dynamic = japanese_noble_family_name
+	# 			set_coa = scope:new_house
+	# 		}
+	# 	}
+	# }
 	##You're an independent Muslim? Convert to clan!
 	else_if = {
 		limit = {
@@ -1700,7 +1675,6 @@ convert_whole_realm_to_feudalism_effect = {
 			}
 			every_vassal_or_below = {
 				limit = { government_has_flag = government_is_tribal }
-add_character_flag = can_become_japanese_feudal # Used in the can_get_government of japan_feudal_government
 				change_government = japan_feudal_government
 				if = {
 					limit = {
@@ -1708,18 +1682,13 @@ add_character_flag = can_become_japanese_feudal # Used in the can_get_government
 					}
 					save_scope_as = new_head
 					house = {
-						set_house_name_from_dynasty = dynasty
+						set_house_name = japanese_dynasty_name
 						save_scope_as = new_house
-}
-					if = {
-						limit = {
-							highest_held_title_tier >= tier_county
 					}
 					create_noble_family_effect = { GOVERNMENT_GIVER = this }
 					scope:new_title = {
 						#set_title_name_dynamic = japanese_noble_family_name
 						set_coa = scope:new_house
-}
 					}
 				}
 				#Nuke tribal authorities.
@@ -1817,9 +1786,11 @@ add_character_flag = can_become_japanese_feudal # Used in the can_get_government
 # Add Special Succession Effects
 
 special_succession_witengamot_effect = {
-			every_held_title = {
-						limit = {
-tier = prev.highest_held_title_tier
+	if = {
+		limit = { highest_held_title_tier = tier_empire }
+		every_held_title = {
+			title_tier = empire
+			limit = {
 				NOR = {
 					has_title_law_flag = advanced_succession_law
 					has_title_law_flag = elective_succession_law
@@ -1837,11 +1808,35 @@ tier = prev.highest_held_title_tier
 			custom = major_decisions.3100.tt_opinion_witengamot
 		}
 	}
-	
-special_succession_thing_effect = {
+	else = {
 		every_held_title = {
-						limit = {
-tier = prev.highest_held_title_tier
+			title_tier = kingdom
+			limit = {
+				NOR = {
+					has_title_law_flag = advanced_succession_law
+					has_title_law_flag = elective_succession_law
+				}
+			}
+			add_title_law = saxon_elective_succession_law
+		}
+		every_vassal = {
+			limit = { special_succession_witengamot_trigger = yes }
+			add_opinion = {
+				modifier = implemented_traditional_succession_law_opinion
+				years = 20
+				target = root
+			}
+			custom = major_decisions.3100.tt_opinion_witengamot
+		}
+	}
+}
+
+special_succession_thing_effect = {
+	if = {
+		limit = { highest_held_title_tier = tier_empire }
+		every_held_title = {
+			title_tier = empire
+			limit = {
 				NOR = {
 					has_title_law_flag = advanced_succession_law
 					has_title_law_flag = elective_succession_law
@@ -1857,13 +1852,37 @@ tier = prev.highest_held_title_tier
 				target = root
 			}
 			custom = major_decisions.3100.tt_opinion_thing
+		}
+	}
+	else = {
+		every_held_title = {
+			title_tier = kingdom
+			limit = {
+				NOR = {
+					has_title_law_flag = advanced_succession_law
+					has_title_law_flag = elective_succession_law
+				}
+			}
+			add_title_law = scandinavian_elective_succession_law
+		}
+		every_vassal = {
+			limit = { special_succession_thing_trigger = yes }
+			add_opinion = {
+				modifier = implemented_traditional_succession_law_opinion
+				years = 20
+				target = root
+			}
+			custom = major_decisions.3100.tt_opinion_thing
+		}
 	}
 }
 
 special_succession_tanistry_effect = {
-			every_held_title = {
-						limit = {
-tier = prev.highest_held_title_tier
+	if = {
+		limit = { highest_held_title_tier = tier_empire }
+		every_held_title = {
+			title_tier = empire
+			limit = {
 				NOR = {
 					has_title_law_flag = advanced_succession_law
 					has_title_law_flag = elective_succession_law
@@ -1881,11 +1900,35 @@ tier = prev.highest_held_title_tier
 			custom = major_decisions.3100.tt_opinion_tanistry
 		}
 	}
-	
-special_succession_jirga_effect = {
+	else = {
 		every_held_title = {
-						limit = {
-tier = prev.highest_held_title_tier
+			title_tier = kingdom
+			limit = {
+				NOR = {
+					has_title_law_flag = advanced_succession_law
+					has_title_law_flag = elective_succession_law
+				}
+			}
+			add_title_law = gaelic_elective_succession_law
+		}
+		every_vassal = {
+			limit = { special_succession_tanistry_trigger = yes }
+			add_opinion = {
+				modifier = implemented_traditional_succession_law_opinion
+				years = 20
+				target = root
+			}
+			custom = major_decisions.3100.tt_opinion_tanistry
+		}
+	}
+}
+
+special_succession_jirga_effect = {
+	if = {
+		limit = { highest_held_title_tier = tier_empire }
+		every_held_title = {
+			title_tier = empire
+			limit = {
 				NOR = {
 					has_title_law_flag = advanced_succession_law
 					has_title_law_flag = elective_succession_law
@@ -1903,7 +1946,28 @@ tier = prev.highest_held_title_tier
 			custom = major_decisions.3100.tt_opinion_thing
 		}
 	}
-
+	else = {
+		every_held_title = {
+			title_tier = kingdom
+			limit = {
+				NOR = {
+					has_title_law_flag = advanced_succession_law
+					has_title_law_flag = elective_succession_law
+				}
+			}
+			add_title_law = tribal_elective_succession_law
+		}
+		every_vassal = {
+			limit = { special_succession_jirga_trigger = yes }
+			add_opinion = {
+				modifier = implemented_traditional_succession_law_opinion
+				years = 20
+				target = root
+			}
+			custom = major_decisions.3100.tt_opinion_jirga
+		}
+	}
+}
 
 ##################################################
 # Launch Hungarian Migration Effects
@@ -2861,131 +2925,154 @@ formalise_the_daneland_effect = {
 	# 	}
 	# }
 }
-save_best_location_for_house_name_effect = {
-	if = {
-		limit = { exists = domicile.domicile_location }
-		domicile.domicile_location = { save_scope_as = location }
-	}
-	else_if = {
-		limit = { exists = capital_province }
-		capital_province = { save_scope_as = location }
-	}
-	else = {
-		default_location = { save_scope_as = location }
-	}
-}
 
 ##################################################
-#Cultural variation for Cadet Branch Naming:
-create_cadet_house_with_name_effect = {
-	add_achievement_flag_effect = { FLAG = achievement_a_house_of_my_own_flag }
+# Found Cadet House Effects
+found_cadet_house_decision_effect = {
+	$CHARACTER$ = {
+		save_scope_as = new_head
+		save_scope_as = new_house_head # don't ask
+		hidden_effect = {
 			house.house_head = {
 				save_scope_as = former_house_head
 			}
 			house = {
 				save_scope_as = former_house
 			}
-	save_scope_as = new_head
-	save_scope_as = new_house_head # don't ask
-	save_best_location_for_house_name_effect = yes
+			add_achievement_flag_effect = { FLAG = achievement_a_house_of_my_own_flag }
 
-	if = { # Prefixed Primary Title - (PREFIX) (TITLE)
-		limit = {
-			is_landed = yes
-			highest_held_title_tier <= tier_duchy
-			OR = {
-				always = no #culture = { has_cultural_pillar = heritage_frankish }
-				# top_liege = {
-				# 	has_title = title:k_france
-				# 	culture = { has_cultural_pillar = heritage_frankish }
-				# }
-			}
-		}
-		create_cadet_branch = {
-			prefix = dynnp_de
-			name = cadet_name_style_primary_title
-			save_scope_as = new_house
-		}
-	}
-	else_if = { # Barony Dynasty - (BARONY) (DYNASTY)
-		limit = {
-			culture = {
-				OR = {
-					culture_uses_barony_dynasty_names_trigger = yes
-					culture_uses_barony_dynasty_names_only_branch_trigger = yes
-				}
-			}
-		}
-		create_cadet_branch = {
-			name = cadet_name_style_barony_dynasty
-			save_scope_as = new_house
-		}
-		scope:new_house ?= { generate_coa = yes } # Avoid western style cadet CoA
-	}
-	else_if = { # County Dynasty - (COUNTY) (DYNASTY)
-		limit = {
-			culture = { culture_uses_county_dynasty_names_only_branch_trigger = yes }
-		}
-		create_cadet_branch = {
-			name = cadet_name_style_county_dynasty
-			save_scope_as = new_house
-		}
-		scope:new_house ?= { generate_coa = yes } # Avoid western style cadet CoA
-	}
-	else_if = { # Japanese - (PLACE)
-		limit = {
-			always = no #culture = { culture_uses_japanese_dynasty_names_trigger = yes }
-		}
-		create_cadet_branch = {
-			name = {
-				first_valid = {
-					triggered_desc = {
-						trigger = { scope:new_head.var:new_japanese_house_name ?= flag:japanese_house_random_barony }
-						desc = japanese_house_random_barony
-					}
-					triggered_desc = {
-						trigger = { scope:new_head.var:new_japanese_house_name ?= flag:japanese_house_primary_county }
-						desc = japanese_house_primary_county
-					}
-					triggered_desc = {
-						trigger = { scope:new_head.var:new_japanese_house_name ?= flag:japanese_house_domicile_barony }
-						desc = japanese_house_domicile_barony
-					}
-					triggered_desc = {
-						trigger = { scope:new_head.var:new_japanese_house_name ?= flag:japanese_house_domicile_county }
-						desc = japanese_house_domicile_county
-					}
-					triggered_desc = {
-						trigger = { scope:new_head.var:new_japanese_house_name ?= flag:japanese_house_first_name }
-						desc = japanese_house_first_name
-					}
-					triggered_desc = {
-						trigger = { scope:new_head.var:new_japanese_house_name ?= flag:custom }
-						desc = japanese_house_name_custom
-					}
-					triggered_desc = {
-						trigger = { exists = scope:new_head.var:new_japanese_house_name }
-						desc = japanese_house_name_flag
-					}
-					desc = japanese_house_name_fallback
-				}
-			}
-			save_scope_as = new_house
-		}
-		scope:new_house ?= { generate_coa = yes } # Avoid western style cadet CoA
-	}
-	else = { #Standard Name Generation
+			#Cultural variation for Cadet Branch Naming:
+
+			# if = { # Prefixed Primary Title - (PREFIX) (TITLE)
+			# 	limit = {
+			# 		is_landed = yes
+			# 		highest_held_title_tier <= tier_duchy
+			# 		OR = {
+			# 			culture = { has_cultural_pillar = heritage_frankish }
+			# 			top_liege = {
+			# 				has_title = title:k_france
+			# 				culture = { has_cultural_pillar = heritage_frankish }
+			# 			}
+			# 		}
+			# 	}
+			# 	create_cadet_branch = {
+			# 		prefix = dynnp_de
+			# 		name = cadet_name_style_primary_title
+			# 		save_scope_as = new_house
+			# 	}
+			# }
+			# else_if = { # Barony Dynasty - (BARONY) (DYNASTY)
+			# 	limit = {
+			# 		is_landed = yes
+			# 		culture = {
+			# 			OR = {
+			# 				# India
+			# 				has_cultural_pillar = heritage_indo_aryan
+			# 				has_cultural_pillar = heritage_dravidian
+			# 				# Vietnam
+			# 				has_cultural_pillar = heritage_viet
+			# 				has_name_list = name_list_vietnamese
+			# 				# Khmer
+			# 				has_name_list = name_list_khmer
+			# 				# Mon
+			# 				has_name_list = name_list_mon
+			# 				# Cham
+			# 				has_name_list = name_list_cham
+			# 				# Tai
+			# 				has_name_list = name_list_tai
+			# 				# China
+			# 				has_cultural_pillar = heritage_chinese
+			# 				has_name_list = name_list_han
+			# 				# Korea
+			# 				has_cultural_pillar = heritage_korean
+			# 				has_name_list = name_list_korean
+			# 				# Buyeo
+			# 				has_cultural_pillar = heritage_buyeo
+			# 				has_name_list = name_list_balhae
+			# 			}
+			# 		}
+			# 		NOT = { faith.religion = religion:islam_religion }
+			# 	}
+			# 	create_cadet_branch = {
+			# 		name = cadet_name_style_barony_dynasty
+			# 		save_scope_as = new_house
+			# 	}
+			# 	scope:new_house = { generate_coa = yes } # Avoid western style cadet CoA
+			# }
+			# else_if = { # County Dynasty - (COUNTY) (DYNASTY)
+			# 	limit = {
+			# 		is_landed = yes
+			# 		culture = {
+			# 			OR = {
+			# 				# Malaysia
+			# 				has_name_list = name_list_malay
+			# 			}
+			# 		}
+			# 	}
+			# 	create_cadet_branch = {
+			# 		name = cadet_name_style_county_dynasty
+			# 		save_scope_as = new_house
+			# 	}
+			# 	scope:new_house = { generate_coa = yes } # Avoid western style cadet CoA
+			# }
+			# else_if = { # Japanese - (PLACE)
+			# 	limit = {
+			# 		exists = var:new_japanese_house_name
+			# 		culture = {
+			# 			# Japan
+			# 			OR = {
+			# 				has_cultural_pillar = heritage_japonic
+			# 				has_name_list = name_list_yamato
+			# 			}
+			# 		}
+			# 	}
+			# 	create_cadet_branch = {
+			# 		name = {
+			# 			first_valid = {
+			# 				triggered_desc = {
+			# 					trigger = { scope:new_head.var:new_japanese_house_name ?= flag:japanese_house_random_barony }
+			# 					desc = japanese_house_random_barony
+			# 				}
+			# 				triggered_desc = {
+			# 					trigger = { scope:new_head.var:new_japanese_house_name ?= flag:japanese_house_primary_county }
+			# 					desc = japanese_house_primary_county
+			# 				}
+			# 				triggered_desc = {
+			# 					trigger = { scope:new_head.var:new_japanese_house_name ?= flag:japanese_house_domicile_barony }
+			# 					desc = japanese_house_domicile_barony
+			# 				}
+			# 				triggered_desc = {
+			# 					trigger = { scope:new_head.var:new_japanese_house_name ?= flag:japanese_house_domicile_county }
+			# 					desc = japanese_house_domicile_county
+			# 				}
+			# 				triggered_desc = {
+			# 					trigger = { scope:new_head.var:new_japanese_house_name ?= flag:japanese_house_first_name }
+			# 					desc = japanese_house_first_name
+			# 				}
+			# 				triggered_desc = {
+			# 					trigger = { scope:new_head.var:new_japanese_house_name ?= flag:custom }
+			# 					desc = japanese_house_name_custom
+			# 				}
+			# 				triggered_desc = {
+			# 					trigger = { exists = scope:new_head.var:new_japanese_house_name }
+			# 					desc = japanese_house_name_flag
+			# 				}
+			# 				desc = japanese_house_name_fallback
+			# 			}
+			# 		}
+			# 		save_scope_as = new_house
+			# 	}
+			# 	scope:new_house = { generate_coa = yes } # Avoid western style cadet CoA
+			# }
+			# else = { #Standard Name Generation
 				create_cadet_branch = { save_scope_as = new_house }
-	}
-}
+			#}
+		}
 
-# Found Cadet House Effects
-found_cadet_house_decision_effect = {
-	$CHARACTER$ = {
-		save_scope_as = new_head
 		add_prestige = $PRESTIGE$
+		
 		hidden_effect_new_object = {
-			create_cadet_house_with_name_effect = yes
+			save_scope_as = new_head
 			every_player = {
 				limit = {
 					exists = house
@@ -3048,17 +3135,14 @@ found_cadet_house_decision_effect = {
 			}
 		}
 
-if = {
-			limit = { exists = scope:new_house }
 		every_child = {
 			limit = {
 				has_trait = bastard
 				is_lowborn = no
 				dynasty = scope:new_head.dynasty
-				house = scope:new_house
+				NOT =  { house = scope:new_house }
 			}
 			set_house = scope:new_house
-}
 		}
 		
 		# If eligible, create a cadet branch for admin type governments
@@ -3116,7 +3200,7 @@ linguist_bonus_culture_effect = {
 						has_same_culture_language = scope:$CULTURE$
 						has_same_culture_language = root.culture
 						AND = {
-							exists = scope:target_court_language
+							exists = scope:target_court_language.culture
 							has_same_culture_language = scope:target_court_language.culture
 						}
 						AND = {
@@ -3142,7 +3226,7 @@ linguist_bonus_culture_effect = {
 						has_same_culture_language = scope:$CULTURE$
 						has_same_culture_language = root.culture
 						AND = {
-							exists = scope:target_court_language
+							exists = scope:target_court_language.culture
 							has_same_culture_language = scope:target_court_language.culture
 						}
 						AND = {
@@ -3223,31 +3307,6 @@ linguist_random_realm_effect = {
 	}
 }
 
-isolate_single_character_effect = {
-	add_character_flag = {
-		flag = blocked_from_leaving
-		years = 5
-	}
-	add_character_modifier = {
-		modifier = isolating_modifier
-		years = 5
-	}
-	involved_activity ?= {
-		if = {
-			limit = {
-				OR = {
-					activity_host = prev
-					is_required_special_guest = prev
-				}
-			}
-			invalidate_activity = this
-		}
-		else = {
-			prev = { remove_from_activity = involved_activity }
-		}
-	}
-}
-
 isolate_family_decision_effect = {
 	show_as_tooltip = {
 		every_close_family_member = {
@@ -3264,21 +3323,8 @@ isolate_family_decision_effect = {
 			modifier = isolating_modifier
 			years = 5
 		}
-	if = {
-			limit = { exists = involved_activity }
-			if = {
-				limit = { involved_activity.activity_host = root }
-				invalidate_activity = involved_activity
-			}
-			else = {
-				remove_from_activity = involved_activity
-			}
-		}
 	}
-	if = {
-		limit = { NOT = { exists = current_travel_plan } }
 	custom_tooltip = travelling_will_break_isolation_tt
-}
 	hidden_effect = {
 		every_close_family_member = {
 			custom = every_close_family_member_at_court
@@ -3291,7 +3337,14 @@ isolate_family_decision_effect = {
 					target = prev
 				}
 			}
-			isolate_single_character_effect = yes
+			add_character_flag = {
+				flag = blocked_from_leaving
+				years = 5
+			}
+			add_character_modifier = {
+				modifier = isolating_modifier
+				years = 5
+			}
 		}
 		every_consort = {
 			limit = {
@@ -3303,9 +3356,19 @@ isolate_family_decision_effect = {
 					target = prev
 				}
 			}
-			isolate_single_character_effect = yes
+			add_character_flag = {
+				flag = blocked_from_leaving
+				years = 5
+			}
+			add_character_modifier = {
+				modifier = isolating_modifier
+				years = 5
+			}
 		}
-		isolate_single_character_effect = yes
+		add_character_modifier = {
+			modifier = isolating_modifier
+			years = 5
+		}
 		set_variable = {
 			name = isolating_cooldown_var
 			years = 1
@@ -3315,7 +3378,7 @@ isolate_family_decision_effect = {
 			years = 1
 		}
 	}
-	stress_and_fulfillment_impact = {
+	stress_impact = {
 		brave = minor_stress_impact_gain
 		gregarious = minor_stress_impact_gain
 	}
@@ -3341,7 +3404,7 @@ unisolate_family_decision_effect = {
 		clear_variable_list = isolating_relatives
 	}
 	remove_character_modifier = isolating_modifier
-	stress_and_fulfillment_impact = {
+	stress_impact = {
 		paranoid = minor_stress_impact_gain
 		shy = minor_stress_impact_gain
 	}
@@ -3354,27 +3417,19 @@ flagellation_decision_effect = {
 	if = {
 		limit = {
 			has_trait = flagellant
-			has_personal_tenet_flag = self_mutilation_active
+			faith = { has_doctrine_parameter = self_mutilation_active }
 		}
-		stress_and_fulfillment_impact = {
-			flagellant = major_stress_loss
-}
+		add_stress = major_stress_loss
 		add_piety = medium_piety_value
 	}
 	#Only Piety
 	else_if = {
 		limit = {
-			has_personal_tenet_flag = self_mutilation_active
+			faith = { has_doctrine_parameter = self_mutilation_active }
 		}
 		add_piety = medium_piety_value
 	}
 	#Only Stress-loss
-else_if = {
-		limit = { has_trait = flagellant }
-		stress_and_fulfillment_impact = {
-			flagellant = major_stress_loss
-		}
-	}
 	else = { add_stress = major_stress_loss }
 
 	#Be kind to the AI

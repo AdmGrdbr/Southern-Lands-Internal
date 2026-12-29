@@ -1,0 +1,75 @@
+﻿kalymnian_brotherhood_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_culture.dds"
+	}
+	desc = kalymnian_brotherhood_decision_desc
+
+	decision_group_type = minor
+	sort_order = 100
+	
+	selection_tooltip = kalymnian_brotherhood_decision_tooltip
+
+	is_shown = {
+		has_title = title:c_darwin
+	}
+
+	is_valid = {
+	}
+
+	is_valid_showing_failures_only = {
+		is_ruler = yes
+		is_available_adult = yes
+		is_imprisoned = no
+		is_in_army = no
+		is_travelling = no
+	}
+
+	effect = {
+		trigger_event = darwinsociety_event.0001
+	}
+	cost = {
+	}
+
+	cooldown = {
+		years = 5
+	}
+	ai_check_interval = 0
+}
+
+chungwah_society_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_culture.dds"
+	}
+	desc = chungwah_society_desc
+
+	decision_group_type = minor
+	sort_order = 100
+	
+	selection_tooltip = chungwah_society_tooltip
+
+	is_shown = {
+		has_title = title:c_darwin
+	}
+
+	is_valid = {
+	}
+
+	is_valid_showing_failures_only = {
+		is_ruler = yes
+		is_available_adult = yes
+		is_imprisoned = no
+		is_in_army = no
+		is_travelling = no
+	}
+
+	effect = {
+		trigger_event = darwinsociety_event.0002
+	}
+	cost = {
+	}
+
+	cooldown = {
+		years = 5
+	}
+	ai_check_interval = 0
+}

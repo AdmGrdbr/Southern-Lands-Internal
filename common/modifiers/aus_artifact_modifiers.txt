@@ -1,0 +1,34 @@
+﻿# artifact_befriend_scheme_05_modifier = { befriend_scheme_power_mult = 0.5 }
+# artifact_seduce_scheme_05_modifier = { seduce_scheme_power_mult = 0.5 }
+# artifact_courting_scheme_025_modifier = { courting_scheme_power_mult = 0.25 }
+artifact_enemy_hostile_scheme_success_chance_add_minus_10_modifier = { enemy_hostile_scheme_success_chance_add = -10 }
+artifact_owned_scheme_secrecy_add_2_negative_modifier = { owned_scheme_secrecy_add = -2 }
+
+
+artifact_max_murder_schemes_add_1_modifier = { max_murder_schemes_add = 1 }
+artifact_stress_gain_8_modifier = { stress_gain_mult = 0.2 }
+artifact_coastal_advantage_2_modifier = { coastal_advantage = 2 }
+
+# Charms of Power
+charm_of_power_healing_modifier = {
+		health = 0.05
+}
+
+charm_of_power_protection_modifier = {
+	stress_gain_mult = -0.02
+	stress_loss_mult = 0.02
+}
+
+charm_of_power_aligning_modifier = {
+	monthly_lifestyle_xp_gain_mult = 0.02
+	monthly_piety = 0.2
+}
+
+charm_of_power_balancing_modifier = {
+	same_faith_opinion = 2
+}
+
+charm_of_power_unassuming_modifier = {
+	clergy_opinion = 2
+}
+

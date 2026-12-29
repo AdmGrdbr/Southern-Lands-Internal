@@ -10,12 +10,6 @@ portrait_queensmen_clothing_trigger = {
 	}
 }
 
-portrait_maori_clothing_trigger = {
-	OR = {
-		culture = { has_clothing_gfx = maori_clothing_gfx }
-	}
-}
-
 
 portrait_floral_clothing_trigger = {
 	OR = {
@@ -23,127 +17,127 @@ portrait_floral_clothing_trigger = {
 	}
 }
 
-# portrait_football_helmet_clothing_trigger = {
-# 	OR = {
-# 		any_equipped_character_artifact = {
-# 			has_variable = nfl_helmet_var
-# 		}	
-# 		culture = { has_clothing_gfx = football_helmet_gfx }
-# 	}
-# }
+portrait_football_helmet_clothing_trigger = {
+	OR = {
+		any_equipped_character_artifact = {
+			has_variable = nfl_helmet_var
+		}	
+		culture = { has_clothing_gfx = football_helmet_gfx }
+	}
+}
 
-# portrait_baseball_helmet_clothing_trigger = {
-# 	OR = {
-# 		culture = { has_clothing_gfx = baseball_helmet_gfx }
-# 		AND = {
-# 			OR = {
-# 				culture = { has_name_list = name_list_okie }
-# 				culture = { has_name_list = name_list_yiddish }
-# 				culture = { has_name_list = name_list_atlantan }
-# 				culture = { has_name_list = name_list_texan }
-# 				culture = { has_name_list = name_list_tejano }
-# 				culture = { has_name_list = name_list_texaner }
-# 				culture = { has_name_list = name_list_upstater }
-# 				culture = { has_name_list = name_list_sunshiner }
-# 				culture = { has_name_list = name_list_hudsonian }
-# 				culture = { has_name_list = name_list_lobsterman }
-# 				culture = { has_name_list = name_list_chicagoan }
-# 				culture = { has_name_list = name_list_butternutter }
-# 				culture = { has_name_list = name_list_buckeye }
-# 				culture = { has_name_list = name_list_sixer }
-# 				culture = { has_name_list = name_list_angeleno }
-# 				culture = { has_name_list = name_list_istmeno }
-# 				culture = { has_name_list = name_list_boricua }
-# 				culture = { has_name_list = name_list_caraqueno }
-# 				culture = { has_name_list = name_list_guaro }
-# 				culture = { has_name_list = name_list_margariteno }
-# 				culture = { has_name_list = name_list_sofloano }
-# 			}
-# 			NOT = { 
-# 				faith = faith:anabaptist 
-# 			}
-# 		}
-# 	}
-# }
+portrait_baseball_helmet_clothing_trigger = {
+	OR = {
+		culture = { has_clothing_gfx = baseball_helmet_gfx }
+		AND = {
+			OR = {
+				culture = { has_name_list = name_list_okie }
+				culture = { has_name_list = name_list_yiddish }
+				culture = { has_name_list = name_list_atlantan }
+				culture = { has_name_list = name_list_texan }
+				culture = { has_name_list = name_list_tejano }
+				culture = { has_name_list = name_list_texaner }
+				culture = { has_name_list = name_list_upstater }
+				culture = { has_name_list = name_list_sunshiner }
+				culture = { has_name_list = name_list_hudsonian }
+				culture = { has_name_list = name_list_lobsterman }
+				culture = { has_name_list = name_list_chicagoan }
+				culture = { has_name_list = name_list_butternutter }
+				culture = { has_name_list = name_list_buckeye }
+				culture = { has_name_list = name_list_sixer }
+				culture = { has_name_list = name_list_angeleno }
+				culture = { has_name_list = name_list_istmeno }
+				culture = { has_name_list = name_list_boricua }
+				culture = { has_name_list = name_list_caraqueno }
+				culture = { has_name_list = name_list_guaro }
+				culture = { has_name_list = name_list_margariteno }
+				culture = { has_name_list = name_list_sofloano }
+			}
+			NOT = { 
+				faith = faith:anabaptist 
+			}
+		}
+	}
+}
 
-# portrait_amerindian_headband_clothing_trigger = {
-# 	OR = {
-# 		culture = { has_clothing_gfx = amerindian_headband_gfx }
-# 	}
-# }
+portrait_amerindian_headband_clothing_trigger = {
+	OR = {
+		culture = { has_clothing_gfx = amerindian_headband_gfx }
+	}
+}
 
-# portrait_colombian_clothing_trigger = {
-# 	OR = {
-# 		culture = { has_clothing_gfx = colombian_clothes_gfx }
-# 	}
-# }
+portrait_colombian_clothing_trigger = {
+	OR = {
+		culture = { has_clothing_gfx = colombian_clothes_gfx }
+	}
+}
 
-# portrait_llanero_clothing_trigger = {
-# 	OR = {
-# 		culture = { has_clothing_gfx = llanero_clothing_gfx }
-# 	}
-# }
+portrait_llanero_clothing_trigger = {
+	OR = {
+		culture = { has_clothing_gfx = llanero_clothing_gfx }
+	}
+}
 
-# portrait_canadian_war_helmet_clothing_trigger = {
-# 	OR = {
-# 		culture = { has_clothing_gfx = canadian_clothing_gfx }
-# 		culture = { has_clothing_gfx = francocanadian_clothing_gfx }
-# 		culture = { has_clothing_gfx = maritime_canadian_clothing_gfx }
-# 	}
-# }
+portrait_canadian_war_helmet_clothing_trigger = {
+	OR = {
+		culture = { has_clothing_gfx = canadian_clothing_gfx }
+		culture = { has_clothing_gfx = francocanadian_clothing_gfx }
+		culture = { has_clothing_gfx = maritime_canadian_clothing_gfx }
+	}
+}
 
-# #just an experiment to force western crowns
-# portrait_regular_crowns_clothing_trigger = { 
-# 	OR = {
-# 		portrait_caribbean_clothing_trigger = yes
-# 	}
-# }
+#just an experiment to force western crowns
+portrait_regular_crowns_clothing_trigger = { 
+	OR = {
+		portrait_caribbean_clothing_trigger = yes
+	}
+}
 
-# portrait_tie_dye_clothing_trigger = { 
-# 	OR = {
-# 		culture = { has_clothing_gfx = tie_dye_clothing_gfx }
-# 	}
-# }
+portrait_tie_dye_clothing_trigger = { 
+	OR = {
+		culture = { has_clothing_gfx = tie_dye_clothing_gfx }
+	}
+}
 
-# portrait_bomber_jacket_clothing_trigger = { 
-# 	OR = {
-# 		culture = { has_clothing_gfx = bomber_jacket_clothing_gfx }
-# 	}
-# }
+portrait_bomber_jacket_clothing_trigger = { 
+	OR = {
+		culture = { has_clothing_gfx = bomber_jacket_clothing_gfx }
+	}
+}
 
-# portrait_platinean_clothing_trigger = { 
-# 	OR = {
-# 		has_religion = religion:platinean_religion
-# 	}
-# }
+portrait_platinean_clothing_trigger = { 
+	OR = {
+		has_religion = religion:platinean_religion
+	}
+}
 
-# portrait_viking_clothing_trigger = { 
-# 	OR = {
-# 		faith = faith:viking
-# 	}
-# }
+portrait_viking_clothing_trigger = { 
+	OR = {
+		faith = faith:viking
+	}
+}
 
-# portrait_latina_clothing_trigger = {
-# 	OR = {
-# 		culture = { has_clothing_gfx = latina_clothes_gfx }
-# 		culture = { has_clothing_gfx = mexicano_group_gfx }
-# 		culture = { has_clothing_gfx = colombian_clothes_gfx }
-# 		culture = { has_clothing_gfx = caribeno_group_gfx }
-# 		culture = { has_clothing_gfx = mauricinho_clothing_gfx }
-# 	}
-# }
-# portrait_bahiana_clothing_trigger = {
-# 	OR = {
-# 		culture = { has_clothing_gfx = bahiana_clothes_gfx }
-# 		culture = { has_clothing_gfx = estino_group_gfx }
-# 	}
-# }
-# portrait_new_age_clothing_trigger = {
-# 	OR = {
-# 		culture = { has_clothing_gfx = new_age_clothes_gfx }
-# 		culture = { has_clothing_gfx = tie_dye_clothing_gfx }
-# 	}
-# }
+portrait_latina_clothing_trigger = {
+	OR = {
+		culture = { has_clothing_gfx = latina_clothes_gfx }
+		culture = { has_clothing_gfx = mexicano_group_gfx }
+		culture = { has_clothing_gfx = colombian_clothes_gfx }
+		culture = { has_clothing_gfx = caribeno_group_gfx }
+		culture = { has_clothing_gfx = mauricinho_clothing_gfx }
+	}
+}
+portrait_bahiana_clothing_trigger = {
+	OR = {
+		culture = { has_clothing_gfx = bahiana_clothes_gfx }
+		culture = { has_clothing_gfx = estino_group_gfx }
+	}
+}
+portrait_new_age_clothing_trigger = {
+	OR = {
+		culture = { has_clothing_gfx = new_age_clothes_gfx }
+		culture = { has_clothing_gfx = tie_dye_clothing_gfx }
+	}
+}
 
 portrait_always_has_beard_trigger = {
 	OR = {
@@ -158,19 +152,19 @@ portrait_sikh_headgear_trigger = {
 	}
 }
 
-# portrait_pirate_headgear_trigger = {
-# 	OR = {
-# 		faith = faith:brethren
-# 	}
-# }
+portrait_pirate_headgear_trigger = {
+	OR = {
+		faith = faith:brethren
+	}
+}
 
-# portrait_regular_hairs_trigger = {
-# 	OR = {
-# 		culture = { has_cultural_parameter = heritage_group_platine }
-# 		culture = { has_cultural_parameter = heritage_group_chacoan }
-# 		culture = { has_cultural_parameter = heritage_family_southern_cone }
-# 	}
-# }
+portrait_regular_hairs_trigger = {
+	OR = {
+		culture = { has_cultural_parameter = heritage_group_platine }
+		culture = { has_cultural_parameter = heritage_group_chacoan }
+		culture = { has_cultural_parameter = heritage_family_southern_cone }
+	}
+}
 
 portrait_regular_high_crowns_trigger = {
 	OR = {
@@ -383,14 +377,14 @@ has_tattoo_flag = {
 # 	}
 # }
 
-# faith_forbids_tattoos_trigger = {
-# 	OR = {
-# 		#Faith
-# 		faith = faith:mayflower
-# 		#Religion
-# 		religion = religion:catholic_religion
-# 	}
-# }
+faith_forbids_tattoos_trigger = {
+	OR = {
+		#Faith
+		faith = faith:mayflower
+		#Religion
+		religion = religion:catholic_religion
+	}
+}
 
 ate_use_scepter_trigger = {
 	highest_held_title_tier = tier_empire

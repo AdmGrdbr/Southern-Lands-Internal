@@ -1,11 +1,11 @@
-﻿##################################################
-# GREAT PROJECTS FOR AFTER THE END
-#
-# 
-# 
-# 
-# 
-##################################################
+﻿# ##################################################
+# # GREAT PROJECTS FOR AFTER THE END
+# #
+# # 
+# # 
+# # 
+# # 
+# ##################################################
 @msg_completion_effect_generic = "event:/DLC/EP4/SFX/Stingers/China/tgp_mx_sting_finishing_great_project_generic"
 
 @great_project_default_icon = "gfx/interface/icons/great_projects/_default.dds"
@@ -20,8 +20,6 @@
 @ate_project_navy_repair_icon = "gfx/interface/icons/heme_administration_types/icon_game_concept_naval_administration.dds"
 @ate_week_22_preparations_icon = "gfx/interface/icons/character_interactions/support_candidacy.dds"
 @ate_project_enforce_californication_icon = "gfx/interface/icons/artifact/artifact_paw.dds"
-
-
 @default_illustration = "gfx/interface/illustrations/great_projects/asia_great_project_default.dds"
 @ate_highway_illustration = "gfx/interface/illustrations/event_scenes/ep2_travel_bridge.dds"
 @ate_sanitation_illustration = "gfx/interface/illustrations/event_scenes/fp4_condemned_village.dds"
@@ -1079,7 +1077,7 @@ ate_project_highway = {
 
 	is_shown = {
 		has_tgp_dlc_trigger = yes
-		government_has_mechanic = administrative
+		government_allows = administrative
 		highest_held_title_tier >= tier_kingdom
 		any_realm_province = {
 			geographical_region = ate_highway_region
@@ -1521,7 +1519,7 @@ ate_project_sanitation = {
 
 	is_shown = {
 		has_tgp_dlc_trigger = yes
-		government_has_mechanic = administrative
+		government_allows = administrative
 		highest_held_title_tier >= tier_kingdom
 	}
 
@@ -1880,247 +1878,247 @@ ate_project_sanitation = {
 				hegemony = 3
 			}
 		}
-		# #Optional - each of these gives a "kickback" to the ruler taking them
-		# health_tax_assessors = {
-		# 	cost = {
-		# 		treasury_or_gold = {
-		# 			value = great_project_base_contribution_cost
-		# 			multiply = 0.3
-		# 		}
-		# 	}
-		# 	contributor_cooldown = 7
+		#Optional - each of these gives a "kickback" to the ruler taking them
+		health_tax_assessors = {
+			cost = {
+				treasury_or_gold = {
+					value = great_project_base_contribution_cost
+					multiply = 0.3
+				}
+			}
+			contributor_cooldown = 7
 			
-		# 	is_required = no
+			is_required = no
 
-		# 	is_shown = {
-		# 		government_has_flag = government_has_corruption
-		# 		is_independent_ruler = no #Top Liege should not be taking kickbacks
-		# 		OR = {
-        #             scope:great_project = {
-        #                 NOT  = {
-        #                     has_variable = kickback_health_tax_assessors
-        #                 }
-        #             }
-        #             scope:great_project.var:kickback_health_tax_assessors_funder ?= this
-        #         }
-		# 		NOT = {
-		# 			scope:province.kingdom.title_capital_county = {
-		# 				has_county_modifier = corruption_targeted
-		# 			}
-		# 		}
-		# 	}
+			is_shown = {
+				government_has_flag = government_has_corruption
+				is_independent_ruler = no #Top Liege should not be taking kickbacks
+				OR = {
+                    scope:great_project = {
+                        NOT  = {
+                            has_variable = kickback_health_tax_assessors
+                        }
+                    }
+                    scope:great_project.var:kickback_health_tax_assessors_funder ?= this
+                }
+				NOT = {
+					scope:province.kingdom.title_capital_county = {
+						has_county_modifier = corruption_targeted
+					}
+				}
+			}
 
-		# 	on_complete = {
+			on_complete = {
 				
-		# 	}
-		# 	on_contribution_funded = {
-		# 		scope:great_project = {
-		# 			set_variable = {
-		# 				name = kickback_health_tax_assessors
-		# 				value = flag:yes
-		# 			}
-		# 			set_variable = {
-		# 				name = kickback_health_tax_assessors_funder
-		# 				value = root
-		# 			}
-		# 		}
-		# 		change_influence = medium_influence_gain
-		# 		add_gold = {
-		# 			value = great_project_base_contribution_cost
-		# 			multiply = 0.2
-		# 		}
-		# 		ate_great_project_corruption_catalyst_effect = yes
-		# 		ate_corruption_trait_duel_progress_effect = yes
-		# 		hidden_effect = {
-		# 			scope:province ?= {
-		# 				duchy = {
-		# 					random_de_jure_county = {
-		# 						set_variable = {
-		# 							name = corruption_removal_block
-		# 							years = 5
-		# 						}
-		# 						add_county_modifier = {
-		# 							modifier = county_corruption_missing_taxes_modifier
-		# 							years = 10
-		# 						}
-		# 					}
-		# 				}
-		# 			}
-		# 		}
-		# 	}
-		# 	ai_will_do = {
-		# 		value = ate_great_projects_corruption_ai_will_do_base_value
-		# 	}
+			}
+			on_contribution_funded = {
+				scope:great_project = {
+					set_variable = {
+						name = kickback_health_tax_assessors
+						value = flag:yes
+					}
+					set_variable = {
+						name = kickback_health_tax_assessors_funder
+						value = root
+					}
+				}
+				change_influence = medium_influence_gain
+				add_gold = {
+					value = great_project_base_contribution_cost
+					multiply = 0.2
+				}
+				ate_great_project_corruption_catalyst_effect = yes
+				ate_corruption_trait_duel_progress_effect = yes
+				hidden_effect = {
+					scope:province ?= {
+						duchy = {
+							random_de_jure_county = {
+								set_variable = {
+									name = corruption_removal_block
+									years = 5
+								}
+								add_county_modifier = {
+									modifier = county_corruption_missing_taxes_modifier
+									years = 10
+								}
+							}
+						}
+					}
+				}
+			}
+			ai_will_do = {
+				value = ate_great_projects_corruption_ai_will_do_base_value
+			}
 			
-		# 	ai_check_interval_by_tier = {
-		# 		barony = 0
-		# 		county = 18
-		# 		duchy = 12
-		# 		kingdom = 6
-		# 		empire = 3
-		# 		hegemony = 3
-		# 	}
-		# }
-		# recycled_materials = {
-		# 	cost = {
-		# 		treasury_or_gold = {
-		# 			value = great_project_base_contribution_cost
-		# 			multiply = 0.3
-		# 		}
-		# 	}
-		# 	contributor_cooldown = 7
+			ai_check_interval_by_tier = {
+				barony = 0
+				county = 18
+				duchy = 12
+				kingdom = 6
+				empire = 3
+				hegemony = 3
+			}
+		}
+		recycled_materials = {
+			cost = {
+				treasury_or_gold = {
+					value = great_project_base_contribution_cost
+					multiply = 0.3
+				}
+			}
+			contributor_cooldown = 7
 			
-		# 	is_required = no
+			is_required = no
 
-		# 	is_shown = {
-		# 		government_has_flag = government_has_corruption
-		# 		is_independent_ruler = no #Top Liege should not be taking kickbacks
-		# 		OR = {
-        #             scope:great_project = {
-        #                 NOT  = {
-        #                     has_variable = kickback_recycled_materials
-        #                 }
-        #             }
-        #             scope:great_project.var:kickback_recycled_materials_funder ?= this
-        #         }
-		# 		NOT = {
-		# 			scope:province.kingdom.title_capital_county = {
-		# 				has_county_modifier = corruption_targeted
-		# 			}
-		# 		}
-		# 	}
+			is_shown = {
+				government_has_flag = government_has_corruption
+				is_independent_ruler = no #Top Liege should not be taking kickbacks
+				OR = {
+                    scope:great_project = {
+                        NOT  = {
+                            has_variable = kickback_recycled_materials
+                        }
+                    }
+                    scope:great_project.var:kickback_recycled_materials_funder ?= this
+                }
+				NOT = {
+					scope:province.kingdom.title_capital_county = {
+						has_county_modifier = corruption_targeted
+					}
+				}
+			}
 
-		# 	on_complete = {
+			on_complete = {
 				
-		# 	}
-		# 	on_contribution_funded = {
-		# 		scope:great_project = {
-		# 			set_variable = {
-		# 				name = kickback_recycled_materials
-		# 				value = flag:yes
-		# 			}
-		# 			set_variable = {
-		# 				name = kickback_recycled_materials_funder
-		# 				value = root
-		# 			}
-		# 		}
-		# 		change_influence = medium_influence_gain
-		# 		add_gold = {
-		# 			value = great_project_base_contribution_cost
-		# 			multiply = 0.2
-		# 		}
-		# 		ate_great_project_corruption_catalyst_effect = yes
-		# 		ate_corruption_trait_duel_progress_effect = yes
-		# 		hidden_effect = {
-		# 			scope:province ?= {
-		# 				duchy = {
-		# 					set_variable = {
-		# 						name = corruption_removal_block
-		# 						years = 5
-		# 					}
-		# 					random_de_jure_county = {
-		# 						add_county_modifier = {
-		# 							modifier = county_corruption_poor_materials_modifier
-		# 							years = 10
-		# 						}
-		# 					}
-		# 				}
-		# 			}
-		# 		}
-		# 	}
-		# 	ai_will_do = {
-		# 		value = ate_great_projects_corruption_ai_will_do_base_value
-		# 	}
+			}
+			on_contribution_funded = {
+				scope:great_project = {
+					set_variable = {
+						name = kickback_recycled_materials
+						value = flag:yes
+					}
+					set_variable = {
+						name = kickback_recycled_materials_funder
+						value = root
+					}
+				}
+				change_influence = medium_influence_gain
+				add_gold = {
+					value = great_project_base_contribution_cost
+					multiply = 0.2
+				}
+				ate_great_project_corruption_catalyst_effect = yes
+				ate_corruption_trait_duel_progress_effect = yes
+				hidden_effect = {
+					scope:province ?= {
+						duchy = {
+							set_variable = {
+								name = corruption_removal_block
+								years = 5
+							}
+							random_de_jure_county = {
+								add_county_modifier = {
+									modifier = county_corruption_poor_materials_modifier
+									years = 10
+								}
+							}
+						}
+					}
+				}
+			}
+			ai_will_do = {
+				value = ate_great_projects_corruption_ai_will_do_base_value
+			}
 			
-		# 	ai_check_interval_by_tier = {
-		# 		barony = 0
-		# 		county = 18
-		# 		duchy = 12
-		# 		kingdom = 6
-		# 		empire = 3
-		# 		hegemony = 3
-		# 	}
-		# }
-		# waste_management_specialists = {
-		# 	cost = {
-		# 		treasury_or_gold = {
-		# 			value = great_project_base_contribution_cost
-		# 			multiply = 0.3
-		# 		}
-		# 	}
-		# 	contributor_cooldown = 7
+			ai_check_interval_by_tier = {
+				barony = 0
+				county = 18
+				duchy = 12
+				kingdom = 6
+				empire = 3
+				hegemony = 3
+			}
+		}
+		waste_management_specialists = {
+			cost = {
+				treasury_or_gold = {
+					value = great_project_base_contribution_cost
+					multiply = 0.3
+				}
+			}
+			contributor_cooldown = 7
 			
-		# 	is_required = no
+			is_required = no
 
-		# 	is_shown = {
-		# 		government_has_flag = government_has_corruption
-		# 		is_independent_ruler = no #Top Liege should not be taking kickbacks
-		# 		OR = {
-        #             scope:great_project = {
-        #                 NOT  = {
-        #                     has_variable = kickback_waste_management_specialists
-        #                 }
-        #             }
-        #             scope:great_project.var:kickback_waste_management_specialists_funder ?= this
-        #         }
-		# 		NOT = {
-		# 			scope:province.kingdom.title_capital_county = {
-		# 				has_county_modifier = corruption_targeted
-		# 			}
-		# 		}
-		# 	}
+			is_shown = {
+				government_has_flag = government_has_corruption
+				is_independent_ruler = no #Top Liege should not be taking kickbacks
+				OR = {
+                    scope:great_project = {
+                        NOT  = {
+                            has_variable = kickback_waste_management_specialists
+                        }
+                    }
+                    scope:great_project.var:kickback_waste_management_specialists_funder ?= this
+                }
+				NOT = {
+					scope:province.kingdom.title_capital_county = {
+						has_county_modifier = corruption_targeted
+					}
+				}
+			}
 
-		# 	on_complete = {
+			on_complete = {
 				
-		# 	}
-		# 	on_contribution_funded = {
-		# 		scope:great_project = {
-		# 			set_variable = {
-		# 				name = kickback_waste_management_specialists
-		# 				value = flag:yes
-		# 			}
-		# 			set_variable = {
-		# 				name = kickback_waste_management_specialists_funder
-		# 				value = root
-		# 			}
-		# 		}
-		# 		change_influence = medium_influence_gain
-		# 		add_gold = {
-		# 			value = great_project_base_contribution_cost
-		# 			multiply = 0.2
-		# 		}
-		# 		ate_great_project_corruption_catalyst_effect = yes
-		# 		ate_corruption_trait_duel_progress_effect = yes
-		# 		hidden_effect = {
-		# 			scope:province ?= {
-		# 				duchy = {
-		# 					set_variable = {
-		# 						name = corruption_removal_block
-		# 						years = 5
-		# 					}
-		# 					random_de_jure_county = {
-		# 						add_county_modifier = {
-		# 							modifier = county_corruption_thieves_guild_modifier
-		# 							years = 10
-		# 						}
-		# 					}
-		# 				}
-		# 			}
-		# 		}
-		# 	}
-		# 	ai_will_do = {
-		# 		value = ate_great_projects_corruption_ai_will_do_base_value
-		# 	}
+			}
+			on_contribution_funded = {
+				scope:great_project = {
+					set_variable = {
+						name = kickback_waste_management_specialists
+						value = flag:yes
+					}
+					set_variable = {
+						name = kickback_waste_management_specialists_funder
+						value = root
+					}
+				}
+				change_influence = medium_influence_gain
+				add_gold = {
+					value = great_project_base_contribution_cost
+					multiply = 0.2
+				}
+				ate_great_project_corruption_catalyst_effect = yes
+				ate_corruption_trait_duel_progress_effect = yes
+				hidden_effect = {
+					scope:province ?= {
+						duchy = {
+							set_variable = {
+								name = corruption_removal_block
+								years = 5
+							}
+							random_de_jure_county = {
+								add_county_modifier = {
+									modifier = county_corruption_thieves_guild_modifier
+									years = 10
+								}
+							}
+						}
+					}
+				}
+			}
+			ai_will_do = {
+				value = ate_great_projects_corruption_ai_will_do_base_value
+			}
 			
-		# 	ai_check_interval_by_tier = {
-		# 		barony = 0
-		# 		county = 18
-		# 		duchy = 12
-		# 		kingdom = 6
-		# 		empire = 3
-		# 		hegemony = 3
-		# 	}
-		# }
+			ai_check_interval_by_tier = {
+				barony = 0
+				county = 18
+				duchy = 12
+				kingdom = 6
+				empire = 3
+				hegemony = 3
+			}
+		}
 	}
 
 	ai_will_do = { #To do - tweak how often the AI is doing this
@@ -2212,7 +2210,7 @@ ate_project_waterwork = {
 
 	is_shown = {
 		has_tgp_dlc_trigger = yes
-		government_has_mechanic = administrative
+		government_allows = administrative
 		highest_held_title_tier >= tier_kingdom
 		any_realm_province = {
 			geographical_region = ate_waterwork_region
@@ -2343,7 +2341,7 @@ ate_project_waterwork = {
 						}
 						if = {
 							limit = {
-								government_has_mechanic = administrative
+								government_allows = administrative
 							}
 							change_influence = {
 								value = monumental_influence_gain
@@ -2510,7 +2508,7 @@ ate_project_welfare = {
 
 	is_shown = {
 		has_tgp_dlc_trigger = yes
-		government_has_mechanic = administrative
+		government_allows = administrative
 		highest_held_title_tier >= tier_kingdom
 	}
 
@@ -2717,153 +2715,153 @@ ate_project_welfare = {
 				hegemony = 3
 			}
 		}
-		# #Corruption
-		# crooked_weights = {
-		# 	cost = {
-		# 		treasury_or_gold = {
-		# 			value = great_project_base_contribution_cost
-		# 			multiply = 0.3
-		# 		}
-		# 	}
-		# 	contributor_cooldown = 7
+		#Corruption
+		crooked_weights = {
+			cost = {
+				treasury_or_gold = {
+					value = great_project_base_contribution_cost
+					multiply = 0.3
+				}
+			}
+			contributor_cooldown = 7
 			
-		# 	is_required = no
+			is_required = no
 
-		# 	is_shown = {
-		# 		government_has_flag = government_has_corruption
-		# 		is_independent_ruler = no #Top Liege should not be taking kickbacks
-		# 		OR = {
-        #             scope:great_project = {
-        #                 NOT  = {
-        #                     has_variable = kickback_crooked_weights
-        #                 }
-        #             }
-        #             scope:great_project.var:kickback_crooked_weights_funder ?= this
-        #         }
-		# 		NOT = {
-		# 			scope:province.kingdom.title_capital_county = {
-		# 				has_county_modifier = corruption_targeted
-		# 			}
-		# 		}
-		# 	}
-		# 	on_complete = {
+			is_shown = {
+				government_has_flag = government_has_corruption
+				is_independent_ruler = no #Top Liege should not be taking kickbacks
+				OR = {
+                    scope:great_project = {
+                        NOT  = {
+                            has_variable = kickback_crooked_weights
+                        }
+                    }
+                    scope:great_project.var:kickback_crooked_weights_funder ?= this
+                }
+				NOT = {
+					scope:province.kingdom.title_capital_county = {
+						has_county_modifier = corruption_targeted
+					}
+				}
+			}
+			on_complete = {
 
-		# 	}
-		# 	on_contribution_funded = {
-		# 		scope:great_project = {
-		# 			set_variable = {
-		# 				name = kickback_crooked_weights
-		# 				value = flag:yes
-		# 			}
-		# 			set_variable = {
-		# 				name = kickback_crooked_weights_funder
-		# 				value = root
-		# 			}
-		# 		}
-		# 		change_influence = medium_influence_gain
-		# 		add_gold = {
-		# 			value = great_project_base_contribution_cost
-		# 			multiply = 0.2
-		# 		}
-		# 		ate_great_project_corruption_catalyst_effect = yes
-		# 		ate_corruption_trait_duel_progress_effect = yes
-		# 		hidden_effect = {
-		# 			scope:province ?= {
-		# 				duchy.title_capital_county = {
-		# 					set_variable = {
-		# 						name = corruption_removal_block
-		# 						years = 5
-		# 					}
-		# 					add_county_modifier = {
-		# 						modifier = county_corruption_thieves_guild_modifier
-		# 						years = 10
-		# 					}
-		# 				}
-		# 			}
-		# 		}
-		# 	}
-		# }
-		# sawdust = {
-		# 	cost = {
-		# 		treasury_or_gold = {
-		# 			value = great_project_base_contribution_cost
-		# 			multiply = 0.3
-		# 		}
-		# 	}
-		# 	contributor_cooldown = 7
+			}
+			on_contribution_funded = {
+				scope:great_project = {
+					set_variable = {
+						name = kickback_crooked_weights
+						value = flag:yes
+					}
+					set_variable = {
+						name = kickback_crooked_weights_funder
+						value = root
+					}
+				}
+				change_influence = medium_influence_gain
+				add_gold = {
+					value = great_project_base_contribution_cost
+					multiply = 0.2
+				}
+				ate_great_project_corruption_catalyst_effect = yes
+				ate_corruption_trait_duel_progress_effect = yes
+				hidden_effect = {
+					scope:province ?= {
+						duchy.title_capital_county = {
+							set_variable = {
+								name = corruption_removal_block
+								years = 5
+							}
+							add_county_modifier = {
+								modifier = county_corruption_thieves_guild_modifier
+								years = 10
+							}
+						}
+					}
+				}
+			}
+		}
+		sawdust = {
+			cost = {
+				treasury_or_gold = {
+					value = great_project_base_contribution_cost
+					multiply = 0.3
+				}
+			}
+			contributor_cooldown = 7
 			
-		# 	is_required = no
+			is_required = no
 
-		# 	is_shown = {
-		# 		government_has_flag = government_has_corruption
-		# 		is_independent_ruler = no #Top Liege should not be taking kickbacks
-		# 		OR = {
-        #             scope:great_project = {
-        #                 NOT  = {
-        #                     has_variable = kickback_sawdust
-        #                 }
-        #             }
-        #             scope:great_project.var:kickback_sawdust_funder ?= this
-        #         }
-		# 		NOT = {
-		# 			scope:province.kingdom.title_capital_county = {
-		# 				has_county_modifier = corruption_targeted
-		# 			}
-		# 		}
-		# 	}
+			is_shown = {
+				government_has_flag = government_has_corruption
+				is_independent_ruler = no #Top Liege should not be taking kickbacks
+				OR = {
+                    scope:great_project = {
+                        NOT  = {
+                            has_variable = kickback_sawdust
+                        }
+                    }
+                    scope:great_project.var:kickback_sawdust_funder ?= this
+                }
+				NOT = {
+					scope:province.kingdom.title_capital_county = {
+						has_county_modifier = corruption_targeted
+					}
+				}
+			}
 
-		# 	on_complete = {
+			on_complete = {
 				
-		# 	}
-		# 	on_contribution_funded = {
-		# 		scope:great_project = {
-		# 			set_variable = {
-		# 				name = kickback_sawdust
-		# 				value = flag:yes
-		# 			}
-		# 			set_variable = {
-		# 				name = kickback_sawdust_funder
-		# 				value = root
-		# 			}
-		# 		}
-		# 		change_influence = medium_influence_gain
-		# 		add_gold = {
-		# 			value = great_project_base_contribution_cost
-		# 			multiply = 0.2
-		# 		}
-		# 		ate_great_project_corruption_catalyst_effect = yes
-		# 		ate_corruption_trait_duel_progress_effect = yes
-		# 		hidden_effect = {
-		# 			scope:province ?= {
-		# 				duchy = {
-		# 					every_de_jure_county = {
-		# 						#Commenting this out as upset peasants isn't a corruption modifier
-		# 						#set_variable = {
-		# 						#	name = corruption_removal_block
-		# 						#	years = 5
-		# 						#}
-		# 						add_county_modifier = {
-		# 							modifier = upset_peasants_modifier
-		# 							years = 10
-		# 						}
-		# 					}
-		# 				}
-		# 			}
-		# 		}
-		# 	}
-		# 	ai_will_do = {
-		# 		value = ate_great_projects_corruption_ai_will_do_base_value
-		# 	}
+			}
+			on_contribution_funded = {
+				scope:great_project = {
+					set_variable = {
+						name = kickback_sawdust
+						value = flag:yes
+					}
+					set_variable = {
+						name = kickback_sawdust_funder
+						value = root
+					}
+				}
+				change_influence = medium_influence_gain
+				add_gold = {
+					value = great_project_base_contribution_cost
+					multiply = 0.2
+				}
+				ate_great_project_corruption_catalyst_effect = yes
+				ate_corruption_trait_duel_progress_effect = yes
+				hidden_effect = {
+					scope:province ?= {
+						duchy = {
+							every_de_jure_county = {
+								#Commenting this out as upset peasants isn't a corruption modifier
+								#set_variable = {
+								#	name = corruption_removal_block
+								#	years = 5
+								#}
+								add_county_modifier = {
+									modifier = upset_peasants_modifier
+									years = 10
+								}
+							}
+						}
+					}
+				}
+			}
+			ai_will_do = {
+				value = ate_great_projects_corruption_ai_will_do_base_value
+			}
 			
-		# 	ai_check_interval_by_tier = {
-		# 		barony = 0
-		# 		county = 18
-		# 		duchy = 12
-		# 		kingdom = 6
-		# 		empire = 3
-		# 		hegemony = 3
-		# 	}
-		# }
+			ai_check_interval_by_tier = {
+				barony = 0
+				county = 18
+				duchy = 12
+				kingdom = 6
+				empire = 3
+				hegemony = 3
+			}
+		}
 	}
 	
 	ai_will_do = { #To do - tweak how often the AI is doing this
@@ -2955,7 +2953,7 @@ ate_project_welfare = {
 
 # 	is_shown = {
 # 		has_tgp_dlc_trigger = yes
-# 		government_has_mechanic = administrative
+# 		government_allows = administrative
 # 		government_has_flag = government_has_corruption
 # 		highest_held_title_tier >= tier_kingdom
 # 	}
@@ -4314,7 +4312,7 @@ ate_project_welfare = {
 
 # 	is_shown = {
 # 		has_tgp_dlc_trigger = yes
-# 		government_has_mechanic = administrative
+# 		government_allows = administrative
 # 		government_has_flag = government_is_imperial
 # 		any_character_situation = {
 # 			situation_type = brazil_cycle
@@ -4776,7 +4774,7 @@ ate_project_welfare = {
 
 # 	is_shown = {
 # 		has_tgp_dlc_trigger = yes
-# 		government_has_mechanic = administrative
+# 		government_allows = administrative
 # 		government_has_flag = government_is_imperial
 # 		any_character_situation = {
 # 			situation_type = brazil_cycle
@@ -6032,7 +6030,7 @@ ate_project_welfare = {
 	
 # 	is_shown = {
 # 		has_tgp_dlc_trigger = yes
-# 		government_has_mechanic = administrative
+# 		government_allows = administrative
 # 		this = top_liege
 # 		highest_held_title_tier >= tier_kingdom
 # 		NOT = {
@@ -7150,7 +7148,7 @@ ate_project_welfare = {
 	
 # 	is_shown = {
 # 		has_tgp_dlc_trigger = yes
-# 		government_has_mechanic = administrative
+# 		government_allows = administrative
 # 		highest_held_title_tier >= tier_kingdom
 # 		trigger_if = { # The AI should not plan more of these projects than there are valid characters to start them
 # 			limit = {

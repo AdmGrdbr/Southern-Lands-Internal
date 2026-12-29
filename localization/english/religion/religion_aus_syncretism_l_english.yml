@@ -1,0 +1,134 @@
+﻿l_english:
+## ABRAHAMIC
+
+  # Universal
+ is_universal_faith_name:0 "is Universal faith"
+ special_doctrine_is_universal_faith_name:0 "Teachings of Infinity"
+ special_doctrine_is_universal_faith_desc:0 "All faiths and practices are part of a universal harmony, and those who realise this are truly righteous."
+ doctrine_parameter_hostility_override_tenet_universal_syncretism:3 "Non-Universal [faiths|E] with the $tenet_universal_syncretism_name$ tenet are considered [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+
+ tenet_universal_syncretism_name:0 "Universalism"
+ tenet_universal_syncretism_desc:0 "All faiths and practices are part of a universal harmony, and those who realise this are truly righteous."
+ doctrine_parameter_hostility_override_special_doctrine_is_universal_faith:2 "Considers Universal [faiths|E], and is considered by Universal $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ doctrine_parameter_universal_syncretic_actor_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with Universal [faiths|E]"
+ doctrine_parameter_universal_syncretic_recipient_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with [faiths|E] that have the $tenet_universal_syncretism_name$ [core_tenet|E]"
+
+## INDIGENOUS
+ 
+  # Dreamtime
+ is_dreamtime_faith_name:0 "is Dreamtime faith"
+ special_doctrine_is_dreamtime_faith_name:0 "Teachings of the Elders"
+ special_doctrine_is_dreamtime_faith_desc:0 "Teachings of the Elders"
+ doctrine_parameter_hostility_override_tenet_dreamtime_syncretism:3 "Non-Dreamtime [faiths|E] with the $tenet_dreamtime_syncretism_name$ tenet are considered [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ tenet_dreamtime_syncretism_name:0 "Dreamtime Syncretism"
+ tenet_dreamtime_syncretism_desc:0 "The rituals of the Aboriginals are as old as time itself - surely there is ancient wisdom in their ways."
+ doctrine_parameter_hostility_override_special_doctrine_is_dreamtime_faith:2 "Considers Dreamtime [faiths|E], and is considered by Dreamtime $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ doctrine_parameter_dreamtime_syncretic_actor_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with Dreamtime [faiths|E]"
+ doctrine_parameter_dreamtime_syncretic_recipient_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with [faiths|E] that have the $tenet_dreamtime_syncretism_name$ [core_tenet|E]"
+
+## FOLKLORIC
+ 
+  # Stockmen
+ is_stockmen_faith_name:0 "is Stockmen faith"
+ special_doctrine_is_stockmen_faith_name:0 "Teachings of the Roads"
+ special_doctrine_is_stockmen_faith_desc:0 "Teachings of the Roads"
+ doctrine_parameter_hostility_override_tenet_stockmen_syncretism:3 "Non-Stockmen [faiths|E] with the $tenet_stockmen_syncretism_name$ tenet are considered [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ tenet_stockmen_syncretism_name:0 "Stockmen Syncretism"
+ tenet_stockmen_syncretism_desc:0 "The Bush Ballads sung by the Stockmen have great wisdom for living upon this harsh but plentiful land."
+ doctrine_parameter_hostility_override_special_doctrine_is_stockmen_faith:2 "Considers Stockmen [faiths|E], and is considered by Stockmen $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ doctrine_parameter_stockmen_syncretic_actor_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with Stockmen [faiths|E]"
+ doctrine_parameter_stockmen_syncretic_recipient_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with [faiths|E] that have the $tenet_stockmen_syncretism_name$ [core_tenet|E]"
+
+  # Automotive
+ is_automotive_faith_name:0 "is Automotive faith"
+ special_doctrine_is_automotive_faith_name:0 "Teachings of the Drives"
+ special_doctrine_is_automotive_faith_desc:0 "Teachings of the Drives"
+ doctrine_parameter_hostility_override_tenet_automotive_syncretism:3 "Non-Automotive [faiths|E] with the $tenet_automotive_syncretism_name$ tenet are considered [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ tenet_automotive_syncretism_name:0 "Automotive Syncretism"
+ tenet_automotive_syncretism_desc:0 "Although we do not revere the great machines, it is hard to not respect their ancient power."
+ doctrine_parameter_hostility_override_special_doctrine_is_automotive_faith:2 "Considers Automotive [faiths|E], and is considered by Automotive $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ doctrine_parameter_automotive_syncretic_actor_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with Automotive [faiths|E]"
+ doctrine_parameter_automotive_syncretic_recipient_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with [faiths|E] that have the $tenet_automotive_syncretism_name$ [core_tenet|E]"
+
+  # Excavator
+ is_excavator_faith_name:0 "is Excavator faith"
+ special_doctrine_is_excavator_faith_name:0 "Teachings of the Mines"
+ special_doctrine_is_excavator_faith_desc:0 "Teachings of the Mines"
+ doctrine_parameter_hostility_override_tenet_excavator_syncretism:3 "Non-Excavator [faiths|E] with the $tenet_excavator_syncretism_name$ tenet are considered [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ tenet_excavator_syncretism_name:0 "Excavator Syncretism"
+ tenet_excavator_syncretism_desc:0 "The riches of the Earth are surely gifted to us by [ROOT.Faith.HighGodName], even if we do not worship them."
+ doctrine_parameter_hostility_override_special_doctrine_is_excavator_faith:2 "Considers Excavator [faiths|E], and is considered by Excavator $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ doctrine_parameter_excavator_syncretic_actor_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with Excavator [faiths|E]"
+ doctrine_parameter_excavator_syncretic_recipient_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with [faiths|E] that have the $tenet_excavator_syncretism_name$ [core_tenet|E]"
+
+  # Bushranger
+ is_bushranger_faith_name:0 "is Bushranger faith"
+ special_doctrine_is_bushranger_faith_name:0 "Teachings of the Bush"
+ special_doctrine_is_bushranger_faith_desc:0 "Teachings of the Bush"
+ doctrine_parameter_hostility_override_tenet_bushranger_syncretism:3 "Non-Bushranger [faiths|E] with the $tenet_bushranger_syncretism_name$ tenet are considered [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ tenet_bushranger_syncretism_name:0 "Bushranger Syncretism"
+ tenet_bushranger_syncretism_desc:0 "While the folklore of the rangers is not the centre of our faith, we too seek to emulate the deeds and ideals of the wild colonial boys."
+ doctrine_parameter_hostility_override_special_doctrine_is_bushranger_faith:2 "Considers Bushranger [faiths|E], and is considered by Bushranger $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ doctrine_parameter_bushranger_syncretic_actor_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with Bushranger [faiths|E]"
+ doctrine_parameter_bushranger_syncretic_recipient_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with [faiths|E] that have the $tenet_bushranger_syncretism_name$ [core_tenet|E]"
+
+  # Environmentalist
+ is_environmentalist_faith_name:0 "is Environmental faith"
+ special_doctrine_is_environmentalist_faith_name:0 "Teachings of Nature"
+ special_doctrine_is_environmentalist_faith_desc:0 "Teachings of Nature"
+ doctrine_parameter_hostility_override_tenet_environmentalist_syncretism:3 "Non-Environmentalist [faiths|E] with the $tenet_environmentalist_syncretism_name$ tenet are considered [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ tenet_environmentalist_syncretism_name:0 "Environmental Syncretism"
+ tenet_environmentalist_syncretism_desc:0 "Although we are not so focused on communing with nature, we understand that maintaining a balance of man, plant and beast is good and virtuous."
+ doctrine_parameter_hostility_override_special_doctrine_is_environmentalist_faith:2 "Considers Environmentalist [faiths|E], and is considered by Environmentalist $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ doctrine_parameter_environmentalist_syncretic_actor_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with Environmentalist [faiths|E]"
+ doctrine_parameter_environmentalist_syncretic_recipient_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with [faiths|E] that have the $tenet_environmentalist_syncretism_name$ [core_tenet|E]"
+
+  # Neodreaming
+ is_neodreaming_faith_name:0 "is Environmental faith"
+ special_doctrine_is_neodreaming_faith_name:0 "Teachings of Dreams"
+ special_doctrine_is_neodreaming_faith_desc:0 "Teachings of Dreams"
+ 
+## ANACHRONOUS
+  # Unionist
+ is_unionist_faith_name:0 "is Unionist faith"
+ special_doctrine_is_unionist_faith_name:0 "Teachings of the Trades"
+ special_doctrine_is_unionist_faith_desc:0 "Teachings of the Trades"
+ doctrine_parameter_hostility_override_tenet_unionist_syncretism:3 "Non-Unionist [faiths|E] with the $tenet_unionist_syncretism_name$ tenet are considered [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ tenet_unionist_syncretism_name:0 "Unionist Syncretism"
+ tenet_unionist_syncretism_desc:0 "While we may believe in an animating force greater than Labour, we respect the Unionist drive to build a better world."
+ doctrine_parameter_hostility_override_special_doctrine_is_unionist_faith:2 "Considers Unionist [faiths|E], and is considered by Unionist $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ doctrine_parameter_unionist_syncretic_actor_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with Unionist [faiths|E]"
+ doctrine_parameter_unionist_syncretic_recipient_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with [faiths|E] that have the $tenet_unionist_syncretism_name$ [core_tenet|E]"
+
+  # Commonwealth
+ is_commonwealth_faith_name:0 "is Commonwealth faith"
+ special_doctrine_is_commonwealth_faith_name:0 "Teachings of Brittania"
+ special_doctrine_is_commonwealth_faith_desc:0 "Teachings of Brittania"
+ doctrine_parameter_hostility_override_tenet_commonwealth_syncretism:3 "Non-Commonwealth [faiths|E] with the $tenet_commonwealth_syncretism_name$ tenet are considered [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ tenet_commonwealth_syncretism_name:0 "Commonwealth Syncretism"
+ tenet_commonwealth_syncretism_desc:0 "We admire those who strive to create a commonwealth of all people, whether it be under [ROOT.Faith.HighGodName] or the great nations of the earth."
+ doctrine_parameter_hostility_override_special_doctrine_is_commonwealth_faith:2 "Considers Commonwealth [faiths|E], and is considered by Commonwealth $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ doctrine_parameter_commonwealth_syncretic_actor_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with Commonwealth [faiths|E]"
+ doctrine_parameter_commonwealth_syncretic_recipient_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with [faiths|E] that have the $tenet_commonwealth_syncretism_name$ [core_tenet|E]"
+
+  # Memorialist
+ is_memorial_faith_name:0 "is Memorial faith"
+ special_doctrine_is_memorial_faith_name:0 "Teachings of the Veterans"
+ special_doctrine_is_memorial_faith_desc:0 "Teachings of the Veterans"
+ doctrine_parameter_hostility_override_tenet_memorial_syncretism:3 "Non-Memorial [faiths|E] with the $tenet_memorial_syncretism_name$ tenet are considered [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ tenet_memorial_syncretism_name:0 "Memorial Syncretism"
+ tenet_memorial_syncretism_desc:0 "While we believe there is more to faith than martyrdom, it is hard to fault the devotion the Memorialists give to the fallen."
+ doctrine_parameter_hostility_override_special_doctrine_is_memorial_faith:2 "Considers Memorialist [faiths|E], and is considered by Memorialist $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ doctrine_parameter_memorial_syncretic_actor_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with Memorialist [faiths|E]"
+ doctrine_parameter_memorial_syncretic_recipient_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with [faiths|E] that have the $tenet_memorial_syncretism_name$ [core_tenet|E]"
+
+  # Legislative
+ is_legislative_faith_name:0 "is Legislative faith"
+ special_doctrine_is_legislative_faith_name:0 "Teachings of the System"
+ special_doctrine_is_legislative_faith_desc:0 "National Spirits are formed by the will of the people, and upheld by the democratic system. Those who do not revere the spirit, but still uphold its values, they too deserve a seat at the legislature."
+ doctrine_parameter_hostility_override_tenet_legislative_syncretism:3 "Non-Legislative [faiths|E] with the $tenet_legislative_syncretism_name$ tenet are considered [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ tenet_legislative_syncretism_name:0 "Legislative Syncretism"
+ tenet_legislative_syncretism_desc:0 "Although we may not praise the very concept of democracy, the Legislators' zeal in upholding national values is exemplary."
+ doctrine_parameter_hostility_override_special_doctrine_is_legislative_faith:2 "Considers Legislative [faiths|E], and is considered by Legislative $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_evil_tooltippable$"
+ doctrine_parameter_legislative_syncretic_actor_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with Legislative [faiths|E]"
+ doctrine_parameter_legislative_syncretic_recipient_opinion_active:1 "Mutual [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] [opinion|E] bonus with [faiths|E] that have the $tenet_legislative_syncretism_name$ [core_tenet|E]"

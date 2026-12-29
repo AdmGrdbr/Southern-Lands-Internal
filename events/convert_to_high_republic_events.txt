@@ -1,0 +1,52 @@
+﻿namespace = convert_to_high_republic
+
+
+
+#convert_to_high_republic_decision
+convert_to_high_republic.0001 = {
+	type = character_event
+	title = convert_to_high_republic.0001.t
+	desc = convert_to_high_republic.0001.desc
+	theme = stewardship
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	option = {
+		name = convert_to_high_republic.0001.a
+		show_as_tooltip = {
+			convert_whole_realm_to_high_republic_effect = yes
+		}
+		hidden_effect = {
+			every_liege_or_above = {
+				limit = {
+					NOT = { is_independent_ruler = yes }
+				}
+				send_interface_message = {
+					type = event_stewardship_neutral_with_text
+					title = msg_vassal_feudalised
+					desc = msg_vassal_feudalised_desc
+					right_icon = root
+				}
+			}
+		}
+	}
+}
+
+convert_to_high_republic.0002 = {
+	type = letter_event
+	opening = convert_to_high_republic.0002.opening
+	desc = convert_to_high_republic.0002.desc
+	sender = {
+		character = scope:actor
+		animation = personality_rational
+	}
+
+	option = {
+		name = convert_to_high_republic.0002.a
+		show_as_tooltip = {
+			change_to_high_republic_effect = yes
+		}
+	}
+}

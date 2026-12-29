@@ -9,7 +9,7 @@
 
 activity_feast = {
 	is_shown = {
-		is_landed_or_landless_administrative_or_theocratic = yes
+		is_landed_or_landless_administrative = yes
 		highest_held_title_tier > tier_barony
 		trigger_if = {
 			limit = {
@@ -30,24 +30,46 @@ activity_feast = {
 			trigger_if = { # Throttle Counts
 				limit = {
 					highest_held_title_tier = tier_county
-					government_is_japanese_trigger = no
+					NOR = {
+						has_government = japan_administrative_government
+						has_government = japan_feudal_government
+					}
 				}
 				ai_sociability >= 100
 			}
 		}
-		ai_activity_coronation_check = yes
+		#Every other activity must be blocked until an uncrowned AI crowns themselves
+		trigger_if = {
+			limit = {
+				is_ai = yes
+			}
+			NOT = {
+				has_realm_law = uncrowned
+			}
+		}
 	}
 
 	can_start_showing_failures_only = {
 		NOT = { is_activity_type_on_cooldown = activity_feast }
-					is_available_adult = yes
+		trigger_if = {
+			limit = {
+				OR = {
+					is_ai = no
+					NOT = { has_character_flag = feast_ai_override }
+				}
 			}
+			is_available_adult = yes
+		}
+	}
 
 	is_valid = {
 		scope:host = {
-			is_physically_able_adult = yes
-						is_landed_or_landless_administrative_or_theocratic = yes
-					}
+			is_alive = yes
+			is_capable_adult = yes
+			is_imprisoned = no
+			is_landed_or_landless_administrative = yes
+			NOT = { is_incapable = yes }
+		}
 		# If no one shows up
 		trigger_if = {
 			limit = {
@@ -109,9 +131,9 @@ activity_feast = {
 				}
 				scope:activity.special_guest:honorary_guest = { is_alive = yes } #but they're alive
 				scope:host = { #and you didn't back down/fail
-											has_none_of_variables = {
-						name = murder_feast_murder_back_down
-						name = murder_feast_murder_failure_var
+					NOR = {
+						has_variable = murder_feast_murder_back_down
+						has_variable = murder_feast_murder_failure_var
 					}
 				}
 			}
@@ -144,7 +166,22 @@ activity_feast = {
 				trigger_event = feast.2011
 			}
 		}
-		else_if = { # No one shows up
+		if = {
+			limit = {
+				scope:host = { is_incapable = yes }
+			}
+			scope:activity = {
+				activity_type = { save_scope_as = activity_type }
+			}
+			scope:host = {
+				trigger_event = activity_system.0330
+			}
+			every_attending_character = {
+				limit = { this != scope:host }
+				trigger_event = activity_system.0331
+			}
+		}
+		if = { # No one shows up
 			limit = {
 				has_attending_activity_guests = no
 			}
@@ -153,11 +190,6 @@ activity_feast = {
 				activity_location = { save_scope_as = location }
 			}
 			scope:host = { trigger_event = feast.2003 }
-		}
-else = {
-			invalidation_unlanded_non_nf_effect = yes
-			invalidation_nobody_present_effect = yes
-			invalidation_host_isolated_effect = yes
 		}
 		# Accolade stuff
 		if = {
@@ -186,7 +218,21 @@ else = {
 				remove_character_modifier = accolade_charmer_party_high_modifier
 			}
 		}
+		# Host becomes unlanded
+		if = {
+			limit = {
+				scope:host = {
+					is_landed_or_landless_administrative = no
+				}
 			}
+			scope:activity = {
+				activity_type = { save_scope_as = activity_type }
+			}
+			every_attending_character = {
+				trigger_event = activity_system.0320
+			}
+		}
+	}
 
 	###################
 	# PARAMETERS
@@ -235,10 +281,6 @@ else = {
 			desc = activity_feast_province_desc_alhambra
 		}
 		# ++ / double plus good
-triggered_desc = {
-			trigger = { has_building_or_higher = farm_estates_01 }
-			desc = activity_feast_province_desc_farm_estates
-		}
 		triggered_desc = {
 			trigger = { has_building_or_higher = paddy_fields_01 }
 			desc = activity_feast_province_desc_paddy_fields
@@ -497,7 +539,7 @@ triggered_desc = {
 		}
 		if = {
 			limit = {
-				rite = { rite_has_tenet = tenet_ritual_celebrations }
+				faith = { has_doctrine = tenet_ritual_celebrations }
 			}
 			add = {
 				value = 35
@@ -506,7 +548,7 @@ triggered_desc = {
 		}
 		if = {
 			limit = {
-				rite = { rite_has_tenet = tenet_hedonistic }
+				faith = { has_doctrine = tenet_hedonistic }
 			}
 			add = {
 				value = 35
@@ -515,8 +557,8 @@ triggered_desc = {
 		}
 		if = {
 			limit = {
-				host.rite = {
-					rite_has_tenet = tenet_asceticism
+				host.faith = {
+					has_doctrine = tenet_asceticism
 				}
 			}
 			add = {
@@ -569,21 +611,21 @@ triggered_desc = {
 				}
 			}
 			# Escalating.
-			if = {
-			limit = { has_character_flag = agenda_towards_escalation }
-			add = {
-			value = -25
-			desc = debug_gui.activity_weight.struggle.wants_to_escalate
-			}
-}
+			# if = {
+			# 	limit = { has_character_flag = agenda_towards_escalation }
+			# 	add = {
+			# 		value = -25
+			# 		desc = debug_gui.activity_weight.struggle.wants_to_escalate
+			# 	}
+			# }
 			# Deescalating.
-			if = {
-			limit = { has_character_flag = agenda_towards_deescalation }
-			add = {
-			value = 50
-			desc = debug_gui.activity_weight.struggle.wants_to_deescalate
-			}
-}
+			# if = {
+			# 	limit = { has_character_flag = agenda_towards_deescalation }
+			# 	add = {
+			# 		value = 50
+			# 		desc = debug_gui.activity_weight.struggle.wants_to_deescalate
+			# 	}
+			# }
 		}
 		if = {
 			limit = {
@@ -614,7 +656,7 @@ triggered_desc = {
 			}
 			if = { # Unless...
 				limit = {
-					rite = { rite_has_tenet = tenet_ritual_celebrations }
+					faith = { has_doctrine = tenet_ritual_celebrations }
 				}
 				add = {
 					value = 100
@@ -688,9 +730,56 @@ triggered_desc = {
 				}
 			}
 		}
-		
-		add = activity_general_ai_will_do_value
-
+		# Plague
+		if = {
+        	limit = {
+        	    any_held_title = {
+					title_tier = county
+        	        has_province_with_epidemic = { intensity < apocalyptic }
+        	    }
+        	    would_follow_social_distancing_value >= -1
+        	}
+        	add = {
+        	    value = -60
+        	    desc = "Plague in Domain"
+        	}
+    	}
+    	else_if = {
+    	    limit = {
+    	        any_realm_county = {
+    	            has_province_with_epidemic = { intensity < apocalyptic }
+    	        }
+    	        would_follow_social_distancing_value >= -1
+    	    }
+    	    add = {
+    	        value = -20
+    	        desc = "Plague in Top Realm"
+    	    }
+    	}
+    	if = {
+    	    limit = {
+    	        any_held_title = {
+					title_tier = county
+    	            has_province_with_epidemic = { intensity = apocalyptic }
+    	        }
+    	    }
+    	    add = {
+    	        value = -200
+    	        desc = "Apocalyptic Plague in Domain"
+    	    }
+    	}
+    	else_if = {
+    	    limit = {
+    	        any_held_title = {
+					title_tier = county
+    	            has_province_with_epidemic = { intensity = apocalyptic }
+    	        }
+    	    }
+    	    add = {
+    	        value = -40
+    	        desc = "Apocalyptic Plague in Top Realm"
+    	    }
+    	}
 		if = {
 			limit = {
 				is_ai = yes
@@ -735,7 +824,6 @@ triggered_desc = {
 			1 = activity_invite_rule_confederates
 			1 = activity_invite_rule_vassals
 			2 = activity_invite_rule_fellow_vassals
-2 = activity_invite_rule_clergy
 			3 = activity_invite_rule_courtiers
 			4 = activity_invite_rule_guests
 			1 = activity_invite_spouses
@@ -750,12 +838,12 @@ triggered_desc = {
 	}
 
 	host_intents = {
-		intents = { reduce_stress_intent murder_attendee_intent woo_attendee_intent befriend_attendee_intent spread_legend_intent legitimacy_intent spread_personal_tenet_intent praise_the_gods_intent }
+		intents = { reduce_stress_intent murder_attendee_intent woo_attendee_intent befriend_attendee_intent spread_legend_intent legitimacy_intent }
 		default = reduce_stress_intent
 	}
 
 	guest_intents = {
-		intents = { reduce_stress_intent murder_attendee_intent woo_attendee_intent befriend_attendee_intent banquet_mischief_intent spread_legend_intent legitimacy_intent spread_personal_tenet_intent praise_the_gods_intent }
+		intents = { reduce_stress_intent murder_attendee_intent woo_attendee_intent befriend_attendee_intent banquet_mischief_intent spread_legend_intent legitimacy_intent }
 		default = reduce_stress_intent
 	}
 
@@ -766,8 +854,6 @@ triggered_desc = {
 		# Scripted Modifiers
 		activity_guest_shared_ai_accept_modifier = yes
 		activity_guest_feast_ai_accept_modifier = yes
-activity_guest_clergy_shared_ai_accept_modifier = yes
-		activity_guest_clergy_frivolous_ai_accept_modifier = yes
 
 		# If the Host has hosted a Murder Feast recently people are sus
 		modifier = {
@@ -786,7 +872,6 @@ activity_guest_clergy_shared_ai_accept_modifier = yes
 				}
    		   }
    		   add = accolade_feast_wedding_invite_acceptance_value
-desc = acclaimed_knight_feast_wedding_invite_acceptance_bonus_tt
    		}
 	}
 
@@ -911,25 +996,6 @@ desc = acclaimed_knight_feast_wedding_invite_acceptance_bonus_tt
 				}
 				multiply = 0.85
 			}	
-if = {
-				limit = {
-					has_personal_tenet_flag = tenet_transubstantiation_feast_discount
-				}
-				multiply = {
-					value = 0.8
-					desc = feast_cost_discount_transubstantiation
-				}
-			}
-			# By God Alone - Secular Faith & Rite: a promised free feast (0038) zeroes the cost.
-			if = {
-				limit = {
-					has_character_modifier = pam_sf_free_feast_modifier
-				}
-				multiply = {
-					value = 0
-					desc = pam_sf_free_feast_discount_desc
-				}
-			}
 		}
 		treasury = {
 			if = {
@@ -955,15 +1021,6 @@ if = {
 					}
 					multiply = 0.85
 				}
-if = {
-					limit = {
-						has_personal_tenet_flag = tenet_transubstantiation_feast_discount
-					}
-					multiply = {
-						value = 0.8
-						desc = feast_cost_discount_transubstantiation
-					}
-				}
 			}
 		}
 		piety = {
@@ -981,15 +1038,6 @@ if = {
 			}
 			else = {
 				add = base_feast_cost_value
-if = {
-					limit = {
-						has_personal_tenet_flag = tenet_transubstantiation_feast_discount
-					}
-					multiply = {
-						value = 0.8
-						desc = feast_cost_discount_transubstantiation
-					}
-				}
 			}
 		}
 		barter_goods = {
@@ -1001,15 +1049,6 @@ if = {
 			}
 			else = {
 				add = base_feast_cost_value
-if = {
-					limit = {
-						has_personal_tenet_flag = tenet_transubstantiation_feast_discount
-					}
-					multiply = {
-						value = 0.8
-						desc = feast_cost_discount_transubstantiation
-					}
-				}
 			}
 		}
 	}
@@ -1035,26 +1074,10 @@ if = {
 			}
 
 			if = {
-				limit = { has_personal_tenet_flag = tenet_transubstantiation_feast_discount }
-				multiply = {
-					value = 0.8
-					desc = feast_cost_discount_transubstantiation
-				}
-			}
-
-			if = {
 				limit = { has_variable = mpo_nerge_1060_free_feast }
 				multiply = {
 					value =  0 # Free
 					desc = mpo_nerge_1060_free_feast_desc
-				}
-			}
-# By God Alone - Secular Faith & Rite: a promised free feast (0038) zeroes the cost.
-			if = {
-				limit = { has_character_modifier = pam_sf_free_feast_modifier }
-				multiply = {
-					value = 0
-					desc = pam_sf_free_feast_discount_desc
 				}
 			}
 		}
@@ -1070,14 +1093,6 @@ if = {
 			}
 			else = {
 				value = base_feast_cost_value
-			}
-
-			if = {
-				limit = { has_personal_tenet_flag = tenet_transubstantiation_feast_discount }
-				multiply = {
-					value = 0.8
-					desc = feast_cost_discount_transubstantiation
-				}
 			}
 
 			if = {
@@ -1101,14 +1116,6 @@ if = {
 			}
 
 			if = {
-				limit = { has_personal_tenet_flag = tenet_transubstantiation_feast_discount }
-				multiply = {
-					value = 0.8
-					desc = feast_cost_discount_transubstantiation
-				}
-			}
-
-			if = {
 				limit = { has_variable = mpo_nerge_1060_free_feast }
 				multiply = {
 					value =  0 # Free
@@ -1126,14 +1133,6 @@ if = {
 			}
 			else = {
 				value = base_feast_ui_cost_value
-			}
-
-			if = {
-				limit = { has_personal_tenet_flag = tenet_transubstantiation_feast_discount }
-				multiply = {
-					value = 0.8
-					desc = feast_cost_discount_transubstantiation
-				}
 			}
 
 			if = {
@@ -1174,12 +1173,6 @@ if = {
 	}
 
 	map_entity = "building_western_feast_01_entity"
-
-	###################
-	# GRAPHICS
-	###################
-
-	header_background = "gfx/interface/illustrations/activity_header_backgrounds/activity_feast.dds"
 
 	# Travel
 	background = { # Bridge
@@ -1790,19 +1783,14 @@ if = {
 		environment = "environment_steppe_feast"
 		ambience = "event:/SFX/Events/Backgrounds/feasthall"
 	}
-	background = {	# EP3
-		trigger = {
-			activity_location.culture = {
-				OR = {
-					has_building_gfx = byzantine_building_gfx
-					has_building_gfx = caucasian_building_gfx
-				}
-			}
-		}
-		texture = "gfx/interface/illustrations/event_scenes/ep3_feast_byzantine.dds"
-		environment = "environment_ep3_byzantine_feast"
-		ambience = "event:/SFX/Events/Backgrounds/corner_of_tavern"
-	}
+	# background = {	# EP3
+	# 	trigger = {
+	# 		activity_location.culture = { has_building_gfx = byzantine_building_gfx }
+	# 	}
+	# 	texture = "gfx/interface/illustrations/event_scenes/ep3_feast_byzantine.dds"
+	# 	environment = "environment_ep3_byzantine_feast"
+	# 	ambience = "event:/SFX/Events/Backgrounds/corner_of_tavern"
+	# }
 	background = {	# FP1
 		trigger = {
 			activity_location.culture = { has_building_gfx = norse_building_gfx }
@@ -3032,13 +3020,6 @@ if = {
 						else = {
 							value = feast_type_murder_value
 							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
-							if = {
 								limit = { has_variable = mpo_nerge_1060_free_feast }
 								multiply = {
 									value =  0 # Free
@@ -3066,13 +3047,6 @@ if = {
 						else = {
 							value = feast_type_murder_value
 							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
-							if = {
 								limit = { has_variable = mpo_nerge_1060_free_feast }
 								multiply = {
 									value =  0 # Free
@@ -3095,7 +3069,7 @@ if = {
 					}
 				}
 
-				blocked_intents = { murder_attendee_intent befriend_attendee_intent woo_attendee_intent spread_personal_tenet_intent }  #you can only relax mate
+				blocked_intents = { murder_attendee_intent befriend_attendee_intent woo_attendee_intent }  #you can only relax mate
 
 				ai_will_do = {
 					value = 0
@@ -3307,9 +3281,6 @@ if = {
 		feast_option_food = {
 			feast_food_bad = {
 				is_shown = { has_dlc_feature = advanced_activities }
-				default = {
-					has_personal_tenet_flag = tenet_vows_of_poverty_humble_host
-				}
 
 				ai_will_do = {
 					value = 0
@@ -3320,18 +3291,7 @@ if = {
 				}
 			}
 			feast_food_normal = {
-				is_valid = {
-					trigger_if = {
-						limit = { has_dlc_feature = advanced_activities }
-						pam_vows_of_poverty_premium_activity_option_valid_trigger = yes
-					}
-				}
-				default = {
-					OR = {
-						NOT = { has_personal_tenet_flag = tenet_vows_of_poverty_humble_host }
-						NOT = { has_dlc_feature = advanced_activities }
-					}
-				}
+				default = yes
 				cost = {
 					gold = {
 						if = {
@@ -3353,13 +3313,6 @@ if = {
 						}
 						else = {
 							value = feast_food_normal_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}	
 					}
 					treasury = { # Make sure this matches the gold cost above
@@ -3380,13 +3333,6 @@ if = {
 						}
 						else = {
 							value = feast_food_normal_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}
 					}
 					piety = {
@@ -3404,13 +3350,6 @@ if = {
 						}
 						else = {
 							value = feast_food_normal_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}
 					}
 					barter_goods = {
@@ -3428,13 +3367,6 @@ if = {
 						}
 						else = {
 							value = feast_food_normal_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}
 					}
 				}
@@ -3453,9 +3385,6 @@ if = {
 			}
 			feast_food_good = {
 				is_shown = { has_dlc_feature = advanced_activities }
-				is_valid = {
-					pam_vows_of_poverty_premium_activity_option_valid_trigger = yes
-				}
 
 				cost = {
 					gold = {
@@ -3478,13 +3407,6 @@ if = {
 						}
 						else = {
 							value = feast_food_good_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}
 					}
 					treasury = {
@@ -3505,13 +3427,6 @@ if = {
 						}
 						else = {
 							value = feast_food_good_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}
 					}
 					piety = {
@@ -3529,13 +3444,6 @@ if = {
 						}
 						else = {
 							value = feast_food_good_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}
 					}
 					barter_goods = {
@@ -3553,13 +3461,6 @@ if = {
 						}
 						else = {
 							value = feast_food_good_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}
 					}
 				}
@@ -3578,9 +3479,6 @@ if = {
 		feast_option_courses = {
 			feast_courses_bad = {
 				is_shown = { has_dlc_feature = advanced_activities }
-				default = {
-					has_personal_tenet_flag = tenet_vows_of_poverty_humble_host
-				}
 
 				ai_will_do = {
 					value = 0
@@ -3591,18 +3489,7 @@ if = {
 				}
 			}
 			feast_courses_normal = {
-				is_valid = {
-					trigger_if = {
-						limit = { has_dlc_feature = advanced_activities }
-						pam_vows_of_poverty_premium_activity_option_valid_trigger = yes
-					}
-				}
-				default = {
-					OR = {
-						NOT = { has_personal_tenet_flag = tenet_vows_of_poverty_humble_host }
-						NOT = { has_dlc_feature = advanced_activities }
-					}
-				}
+				default = yes
 
 				cost = {
 					gold = {
@@ -3625,13 +3512,6 @@ if = {
 						}
 						else = {
 							value = feast_courses_normal_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}
 					}
 					treasury = { # Make sure this matches the gold cost above
@@ -3652,13 +3532,6 @@ if = {
 						}
 						else = {
 							value = feast_courses_normal_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}
 					}
 
@@ -3677,13 +3550,6 @@ if = {
 						}
 						else = {
 							value = feast_courses_normal_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 
 							if = {
 								limit = { has_variable = mpo_nerge_1060_free_feast }
@@ -3710,13 +3576,6 @@ if = {
 						}
 						else = {
 							value = feast_courses_normal_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 
 							if = {
 								limit = { has_variable = mpo_nerge_1060_free_feast }
@@ -3743,9 +3602,6 @@ if = {
 			}
 			feast_courses_good = {
 				is_shown = { has_dlc_feature = advanced_activities }
-				is_valid = {
-					pam_vows_of_poverty_premium_activity_option_valid_trigger = yes
-				}
 
 				cost = {
 					gold = {
@@ -3768,13 +3624,6 @@ if = {
 						}
 						else = {
 							value = feast_courses_good_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}
 					}
 					treasury = {
@@ -3795,13 +3644,6 @@ if = {
 						}
 						else = {
 							value = feast_courses_good_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}
 					}
 					piety = {
@@ -3819,13 +3661,6 @@ if = {
 						}
 						else = {
 							value = feast_courses_good_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}
 					}
 
@@ -3844,13 +3679,6 @@ if = {
 						}
 						else = {
 							value = feast_courses_good_value
-							if = {
-								limit = { has_character_modifier = pam_sf_free_feast_modifier }
-								multiply = {
-									value = 0
-									desc = pam_sf_free_feast_discount_desc
-								}
-							}
 						}
 					}
 				}
@@ -3899,9 +3727,6 @@ if = {
 							has_domicile_parameter = estate_unlock_feast_influence_option_3
 						}
 					}
-				}
-				is_valid = {
-					pam_vows_of_poverty_premium_activity_option_valid_trigger = yes
 				}
 
 				cost = {
@@ -4049,9 +3874,6 @@ if = {
 						}
 					}
 				}
-				is_valid = {
-					pam_vows_of_poverty_premium_activity_option_valid_trigger = yes
-				}
 
 				cost = {
 					gold = {
@@ -4192,9 +4014,6 @@ if = {
 				is_shown = {
 					has_dlc_feature = advanced_activities
 					domicile ?= { has_domicile_parameter = estate_unlock_feast_influence_option_3 }
-				}
-				is_valid = {
-					pam_vows_of_poverty_premium_activity_option_valid_trigger = yes
 				}
 
 				cost = {
@@ -4737,62 +4556,54 @@ if = {
 		}
 		## Special
 		### Doge's Palace
-		if = {
-			limit = { has_building_or_higher = doges_palace_01 }
-			add = {
-				value = @weight_up_ai_select_province_massive
-				desc = activity_feast_province_desc_doges_palace
-			}
-		}
-		### Ghana Palace
-		if = {
-			limit = { has_building_or_higher = ghana_palace_01 }
-			add = {
-				value = @weight_up_ai_select_province_massive
-				desc = activity_feast_province_desc_ghana_palace_01
-			}
-		}
-		### Palace of Aachen
-		if = {
-			limit = { has_building_or_higher = palace_of_aachen_01 }
-			add = {
-				value = @weight_up_ai_select_province_large
-				desc = activity_feast_province_desc_palace_of_aachen
-			}
-		}
-		### Royal Palace of Alhambra
-		if = {
-			limit = { has_building_or_higher = alhambra_01 }
-			add = {
-				value = @weight_up_ai_select_province_massive
-				desc = activity_feast_province_desc_alhambra
-			}
-		}
-		### Citadel of Aleppo
-		if = {
-			limit = { has_building_or_higher = citadel_of_aleppo_01 }
-			add = {
-				value = @weight_up_ai_select_province_massive
-				desc = activity_feast_province_desc_citadel_of_aleppo
-			}
-		}
-		### Theodosian Walls
-		#### Standing in for "Constantinople's guts" because otherwise we'd use the Hagia Sophia, and that would be weird.
-		if = {
-			limit = { has_building_or_higher = theodosian_walls_01 }
-			add = {
-				value = @weight_up_ai_select_province_massive
-				desc = activity_feast_province_desc_theodosian_walls
-			}
-		}
-		### Hall of Heroes
-		if = {
-			limit = { has_building_or_higher = hall_of_heroes_01 }
-			add = {
-				value = @weight_up_ai_select_province_medium
-				desc = activity_feast_province_desc_hall_of_heroes
-			}
-		}
+		# if = {
+		# 	limit = { has_building_or_higher = doges_palace_01 }
+		# 	add = {
+		# 		value = @weight_up_ai_select_province_massive
+		# 		desc = activity_feast_province_desc_doges_palace
+		# 	}
+		# }
+		# ### Palace of Aachen
+		# if = {
+		# 	limit = { has_building_or_higher = palace_of_aachen_01 }
+		# 	add = {
+		# 		value = @weight_up_ai_select_province_large
+		# 		desc = activity_feast_province_desc_palace_of_aachen
+		# 	}
+		# }
+		# ### Royal Palace of Alhambra
+		# if = {
+		# 	limit = { has_building_or_higher = alhambra_01 }
+		# 	add = {
+		# 		value = @weight_up_ai_select_province_massive
+		# 		desc = activity_feast_province_desc_alhambra
+		# 	}
+		# }
+		# ### Citadel of Aleppo
+		# if = {
+		# 	limit = { has_building_or_higher = citadel_of_aleppo_01 }
+		# 	add = {
+		# 		value = @weight_up_ai_select_province_massive
+		# 		desc = activity_feast_province_desc_citadel_of_aleppo
+		# 	}
+		# }
+		# ### Theodosian Walls
+		# #### Standing in for "Constantinople's guts" because otherwise we'd use the Hagia Sophia, and that would be weird.
+		# if = {
+		# 	limit = { has_building_or_higher = theodosian_walls_01 }
+		# 	add = {
+		# 		value = @weight_up_ai_select_province_massive
+		# 		desc = activity_feast_province_desc_theodosian_walls
+		# 	}
+		# }
+		# ### Hall of Heroes
+		# if = {
+		# 	limit = { has_building_or_higher = hall_of_heroes_01 }
+		# 	add = {
+		# 		value = @weight_up_ai_select_province_medium
+		# 		desc = activity_feast_province_desc_hall_of_heroes
+		# 	}
+		# }
 	}
 
 	###################
@@ -4808,8 +4619,6 @@ if = {
 			guest_chokes_on_bone guest_brawl spouse_insults_host ridiculed_food
 			host_gains_diplo_xp host_gains_steward_xp host_gains_intrigue_xp
 			leftover_food_giveaway virtuous_feast noble_privileges good_kitty good_puppy antiquarian_admires_artifact jester_entertained_guests apa_executioner
-			apa_passive_religious_learning_host apa_passive_religious_learning_guest
-			apa_pam_spread_tenet_host apa_pam_spread_tenet_guest apa_pam_mendicant_preachers_conversion
 		}
 		chance_of_no_event = 5
 	}
@@ -4848,27 +4657,6 @@ if = {
 			if = {
 				limit = { has_variable = mpo_nerge_1060_free_feast }
 				remove_variable = mpo_nerge_1060_free_feast
-			}
-			# By God Alone - Secular Faith & Rite: spend the promised free feast (0038) as it begins.
-			if = {
-				limit = { has_character_modifier = pam_sf_free_feast_modifier }
-				remove_character_modifier = pam_sf_free_feast_modifier
-			}
-			#The Christian Church catalyst
-			if = {
-				limit = {
-					is_clergy = yes
-					any_character_situation = { 
-						situation_type = the_christian_church
-						situation_top_has_catalyst = catalyst_clergy_hosted_feast
-					}
-				}
-				situation:the_christian_church = {
-					trigger_situation_catalyst = {
-						catalyst = catalyst_clergy_hosted_feast
-						character = scope:host 
-					}
-				}
 			}
 			#Mandala Serenity tracker
 			if = {
@@ -5128,8 +4916,6 @@ if = {
 				}
 				else = {
 					disburse_feast_reveler_rewards = yes
-					hedonistic_feast_gout_risk_effect = yes
-					hedonistic_obesity_modifier_sync_effect = yes
 					trigger_event = feast.7151
 				}
 			}
@@ -5164,34 +4950,7 @@ if = {
 			}
 		}
 
-		# The Christian Church catalyst: an Archbishop or Cardinal attended a secular ruler's feast
-		if = {
-			limit = {
-				this = scope:host
-				is_clergy = no
-				any_character_situation = {
-					situation_type = the_christian_church
-					situation_top_has_catalyst = catalyst_clergy_attended_feast
-				}
-				scope:activity = {
-					any_attending_character = {
-						this != scope:host
-						OR = {
-							any_held_title = { has_clerical_region = yes }
-							exists = clerical_elector_title
-						}
-					}
-				}
-			}
-			situation:the_christian_church = {
-				trigger_situation_catalyst = {
-					catalyst = catalyst_clergy_attended_feast
-					character = scope:host
-				}
-			}
-		}
-
 		# Struggle Catalysts
-		fp3_struggle_catalysts_for_activities_effect = yes
+ 		#fp3_struggle_catalysts_for_activities_effect = yes
 	}
 }

@@ -1,0 +1,1139 @@
+﻿# namespace = hike_intent
+
+# hike_intent.0110 = { # Dinner
+# 	type = activity_event
+# 	title = hike_intent.0110.t
+# 	desc = hike_intent.0110.desc
+	
+# 	theme = hunting
+	
+# 	override_background = bp1_bonfire
+	
+# 	trigger = {
+# 		has_activity_intent = reduce_stress_intent
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = drink
+# 	}
+	
+# 	right_portrait = {
+# 		character = scope:partner
+# 		animation = drink
+# 	}
+	
+# 	immediate = {
+# 		scope:activity = {
+# 			random_attending_character = {
+# 				limit = {not = {this = root}}
+# 				save_scope_as = partner
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = hike_intent.0110.overdrink
+# 		add_prestige = minor_prestige_loss
+# 		add_stress = medium_stress_loss
+# 	}
+# 	option = {
+# 		name = hike_intent.0110.overeat
+# 		add_stress = medium_stress_loss
+# 		scope:activity = {
+# 			every_attending_character = {
+# 				limit = {not = {this = root}}
+# 				custom = every_hike_participant
+# 				add_opinion = {
+# 					target = root
+# 					modifier = irritated_opinion
+# 					opinion = -10
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = hike_intent.0110.bicker
+# 		add_stress = medium_stress_loss
+# 		progress_towards_rival_effect = {
+# 			CHARACTER = scope:partner
+# 			REASON = rival_took_other_side_in_dispute
+# 			OPINION = 0
+# 		}
+# 	}
+# 	option = {
+# 		name = hike_intent.0110.shun_food
+# 		add_stress = medium_stress_loss
+# 		add_character_modifier = {
+# 			modifier = hike_shunning_food
+# 			years = 5
+# 		}
+# 	}
+# 	option = {
+# 		name = hike_intent.0110.relax
+# 		add_stress = minor_stress_loss
+# 	}
+# }
+
+# hike_intent.0120 = { # Under the Stars
+# 	type = activity_event
+# 	title = hike_intent.0120.t
+# 	desc = hike_intent.0120.desc
+	
+# 	theme = hunting
+	
+# 	override_background = bp1_bonfire
+	
+# 	trigger = {
+# 		has_activity_intent = reduce_stress_intent
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = admiration
+# 	}
+# 	right_portrait = {
+# 		character = scope:partner
+# 		animation = admiration
+# 	}
+# 	immediate = {
+# 		scope:activity = {
+# 			random_attending_character = {
+# 				limit = {not = {this = root}}
+# 				save_scope_as = partner
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = hike_intent.0120.speak_freely
+# 		add_stress = medium_stress_loss
+# 		trigger = {
+# 			any_known_secret = {
+# 				not = {is_known_by = scope:partner}
+# 			}
+# 		}
+# 		random_known_secret = {
+# 			limit = {not = {is_known_by = scope:partner}}
+# 			reveal_to = scope:partner
+# 		}
+# 	}
+# 	option = {
+# 		name = hike_intent.0120.proposition_partner
+# 		trigger = {
+# 			scope:partner = {is_ai = yes}
+# 			is_attracted_to_gender_of = scope:partner
+# 		}
+# 		duel = {
+# 			skill = intrigue
+# 			value = 7
+# 			10 = { #
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -0.5
+# 				}
+# 				scope:partner = {
+# 					add_opinion = {
+# 						target = root
+# 						modifier = disgusted_opinion
+# 						opinion = -20
+# 					}
+# 				}
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 0.5
+# 				}
+# 				add_stress = medium_stress_loss
+# 				had_sex_with_effect = {
+# 					CHARACTER = scope:partner
+# 					PREGNANCY_CHANCE = seduce_pregnancy_chance
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = hike_intent.0120.shun_company
+# 		add_stress = medium_stress_loss
+# 		scope:partner = {
+# 			add_opinion = {
+# 				target = root
+# 				modifier = irritated_opinion
+# 				opinion = -25
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = hike_intent.0120.relax
+# 		add_stress = minor_stress_loss
+# 	}
+# }
+
+# hike_intent.0130 = { # Wake up Early
+# 	type = activity_event
+# 	title = hike_intent.0130.t
+# 	desc = hike_intent.0130.desc
+	
+# 	theme = hunting
+	
+# 	override_background = bp1_bonfire
+	
+# 	trigger = {
+# 		has_activity_intent = reduce_stress_intent
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = admiration
+# 	}
+# 	right_portrait = {
+# 		character = scope:partner
+# 		animation = admiration
+# 	}
+# 	immediate = {
+# 		scope:activity = {
+# 			random_attending_character = {
+# 				limit = {not = {this = root}}
+# 				save_scope_as = partner
+# 			}
+# 		}
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0130.duel_partner
+# 		duel = {
+# 			skill = prowess
+# 			target = scope:partner
+# 			10 = { #
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -1
+# 				}
+# 				scope:partner = {add_stress = medium_stress_loss}
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 1
+# 				}
+# 				add_stress = medium_stress_loss
+# 			}
+# 		}
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0130.go_for_run
+# 		add_stress = medium_stress_loss
+# 		add_character_modifier = {
+# 			modifier = hike_sweaty_stench
+# 			years = 5
+# 		}
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0130.relax
+# 		add_stress = minor_stress_loss
+# 	}
+# }
+
+# hike_intent.0210 = { # They sprain their ankle, will you carry them?
+# 	type = activity_event
+# 	title = hike_intent.0210.t
+# 	desc = hike_intent.0210.desc
+	
+# 	theme = hunting
+		
+# 	trigger = {
+# 		has_activity_intent = woo_attendee_intent
+# 		exists = intent_target
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = flirtation
+# 	}
+# 	right_portrait = {
+# 		character = intent_target
+# 		animation = flirtation_left
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0210.make_brace
+# 		duel = {
+# 			skill = learning
+# 			value = 8
+# 			10 = { #
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -1
+# 				}
+# 				intent_target = {increase_wounds_effect = { REASON = fall }}
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 1
+# 				}
+# 				intent_target = {
+# 					add_opinion = {
+# 						target = root
+# 						modifier = friendliness_opinion
+# 						opinion = 25
+# 					}
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = hike_intent.0210.carry_them
+# 		duel = {
+# 			skills = {diplomacy prowess}
+# 			value = 8
+# 			10 = { #
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -1
+# 				}
+# 				intent_target = {increase_wounds_effect = { REASON = fall }}
+# 			}
+# 			10 = { # No effect
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -0.5
+# 				}
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 1
+# 				}
+# 				progress_towards_lover_effect = {
+# 					REASON = lover_impressed_by_talk
+# 					CHARACTER = intent_target
+# 					OPINION = 15
+# 				}
+# 			}
+# 		}
+# 	}
+# }
+
+# hike_intent.0220 = { # Carve initials into something
+# 	type = activity_event
+# 	title = hike_intent.0220.t
+# 	desc = hike_intent.0220.desc
+	
+# 	theme = hunting
+		
+# 	trigger = {
+# 		has_activity_intent = woo_attendee_intent
+# 		exists = intent_target
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = flirtation
+# 	}
+# 	right_portrait = {
+# 		character = intent_target
+# 		animation = flirtation_left
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0220.carve_initials
+# 		duel = {
+# 			skills = {diplomacy intrigue}
+# 			value = 8
+# 			10 = { #
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -1
+# 				}
+# 				intent_target = {
+# 					add_opinion = {
+# 						target = root
+# 						modifier = disgusted_opinion
+# 						opinion = -20
+# 					}
+# 				}
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 1
+# 				}
+# 				progress_towards_lover_effect = {
+# 					REASON = lover_carved_initials
+# 					CHARACTER = intent_target
+# 					OPINION = 15
+# 				}
+# 			}
+# 		}
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0220.ignore_opportunity
+# 		add_piety = minor_piety_value
+# 	}
+# }
+
+# hike_intent.0230 = { # Sleeping together or sleeping together
+# 	type = activity_event
+# 	title = hike_intent.0230.t
+# 	desc = hike_intent.0230.desc
+	
+# 	theme = hunting
+	
+# 	override_background = bp1_bonfire
+		
+# 	trigger = {
+# 		has_activity_intent = woo_attendee_intent
+# 		exists = intent_target
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = flirtation
+# 	}
+# 	right_portrait = {
+# 		character = intent_target
+# 		animation = flirtation_left
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0230.proposition_them
+# 		duel = {
+# 			skill = intrigue
+# 			value = 7
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -0.5
+# 				}
+# 				scope:partner = {
+# 					add_opinion = {
+# 						target = root
+# 						modifier = disgusted_opinion
+# 						opinion = -20
+# 					}
+# 				}
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 0.5
+# 				}
+# 				had_sex_with_effect = {
+# 					CHARACTER = intent_target
+# 					PREGNANCY_CHANCE = seduce_pregnancy_chance
+# 				}
+# 				progress_towards_lover_effect = {
+# 					REASON = lover_sex_in_tent
+# 					CHARACTER = intent_target
+# 					OPINION = 15
+# 				}
+# 			}
+# 		}
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0230.rest
+# 		add_stress = minor_stress_loss
+# 	}
+# }
+
+# hike_intent.0310 = {
+# 	type = activity_event
+# 	title = hike_intent.0310.t
+# 	desc = hike_intent.0310.desc
+	
+# 	theme = hunting
+			
+# 	trigger = {
+# 		has_activity_intent = murder_attendee_intent
+# 		exists = intent_target
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = paranoia
+# 	}
+# 	right_portrait = {
+# 		character = intent_target
+# 		animation = fear
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0310.push
+		
+# 		duel = {
+# 			skill = prowess
+# 			target = intent_target
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -1
+# 				}
+# 				increase_wounds_effect = {REASON = fall}
+# 			}
+# 			10 = {
+# 				intent_target = {
+# 					increase_wounds_effect = {REASON = fall}
+# 				}
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 1
+# 				}
+# 				intent_target = {
+# 					death = {
+# 						killer = root
+# 						death_reason = death_plotting
+# 					}
+# 				}
+# 			}
+# 		}
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0310.wait_for_better_opportunity
+# 	}
+# }
+
+# hike_intent.0320 = { # Poison their water
+# 	type = activity_event
+# 	title = hike_intent.0320.t
+# 	desc = hike_intent.0320.desc
+	
+# 	theme = hunting
+	
+# 	override_background = bp1_bonfire
+			
+# 	trigger = {
+# 		has_activity_intent = murder_attendee_intent
+# 		exists = intent_target
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = drink
+# 	}
+# 	right_portrait = {
+# 		character = intent_target
+# 		animation = drink
+# 	}
+	
+# 	option = {
+# 		option = hike_intent.0320.poison_them
+# 		intent_target = {
+# 			random_list = {
+# 				20 = {
+# 					contract_disease_effect = {
+# 						DISEASE = ill
+# 						TREATMENT_EVENT = no
+# 					}
+# 				}
+# 				10 = {
+# 					death = {
+# 						killer = root
+# 						death_reason = death_plotting
+# 					}
+# 				}
+# 			}
+# 		}
+# 	}
+	
+# 	option = {
+# 		option = hike_intent.0320.wait_for_better_opportunity
+# 	}
+# }
+
+# hike_intent.0330 = { # Sabotage their equipment
+# 	type = activity_event
+# 	title = hike_intent.0330.t
+# 	desc = hike_intent.0330.desc
+	
+# 	theme = hunting
+	
+# 	override_background = bp1_bonfire
+				
+# 	trigger = {
+# 		has_activity_intent = murder_attendee_intent
+# 		exists = intent_target
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = paranoia
+# 	}
+	
+# 	option = {
+# 		option = hike_intent.0330.sabotage_their_gear
+# 		duel = {
+# 			skills = {intrigue learning}
+# 			value = 11
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -1
+# 				}
+# 			}
+# 			10 = {
+# 				intent_target = {
+# 					increase_wounds_effect = {REASON = fall}
+# 				}
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 1
+# 				}
+# 				intent_target = {
+# 					death = {
+# 						killer = root
+# 						death_reason = death_plotting
+# 					}
+# 				}
+# 			}
+# 		}
+# 	}
+	
+# 	option = {
+# 		option = hike_intent.0330.wait_for_better_opportunity
+# 	}
+# }
+
+# hike_intent.0410 = { # Trauma Bonding
+# 	type = activity_event
+# 	title = hike_intent.0410.t
+# 	desc = hike_intent.0410.desc
+	
+# 	theme = hunting
+			
+# 	trigger = {
+# 		has_activity_intent = befriend_attendee_intent
+# 		exists = intent_target
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = fear
+# 	}
+# 	right_portrait = {
+# 		character = intent_target
+# 		animation = fear
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0410.run_away_together
+# 		duel = {
+# 			skill = prowess
+# 			value = 10
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -1
+# 				}
+# 				increase_wounds_effect = { REASON = maimed_by_wild_beast }
+# 				intent_target = {increase_wounds_effect = { REASON = maimed_by_wild_beast }}
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 1
+# 				}
+# 				progress_towards_friend_effect = {
+# 					CHARACTER = intent_target
+# 					REASON = friend_bonded_during_hunt
+# 					OPINION = default_friend_opinion
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = hike_intent.0410.faster_than_you
+# 		duel = {
+# 			skill = prowess
+# 			value = 10
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -1
+# 				}
+# 				increase_wounds_effect = { REASON = maimed_by_wild_beast }
+# 				intent_target = {increase_wounds_effect = { REASON = maimed_by_wild_beast }}
+# 			}
+# 			10 = {
+# 				intent_target = {increase_wounds_effect = { REASON = maimed_by_wild_beast }}
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 1
+# 				}
+# 			}
+# 		}
+# 	}
+# }
+
+# hike_intent.0420 = { # The Fire Starts Dying Down
+# 	type = activity_event
+# 	title = hike_intent.0420.t
+# 	desc = hike_intent.0420.desc
+	
+# 	theme = hunting
+	
+# 	override_background = bp1_bonfire
+			
+# 	trigger = {
+# 		has_activity_intent = befriend_attendee_intent
+# 		exists = intent_target
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = drink
+# 	}
+# 	right_portrait = {
+# 		character = intent_target
+# 		animation = drink
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0420.stay_up_together
+# 		duel = {
+# 			skill = diplomacy
+# 			value = 8
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -1
+# 				}
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 1
+# 				}
+# 				progress_towards_friend_effect = {
+# 					CHARACTER = intent_target
+# 					REASON = friend_bonded_during_hunt
+# 					OPINION = default_friend_opinion
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = hike_intent.0420.go_to_bed
+# 		add_stress = minor_stress_loss
+# 	}
+# }
+
+# hike_intent.0430 = { # Assigned to Cooking Duty Together
+# 	type = activity_event
+# 	title = hike_intent.0430.t
+# 	desc = hike_intent.0430.desc
+	
+# 	theme = hunting
+	
+# 	override_background = bp1_bonfire
+			
+# 	trigger = {
+# 		has_activity_intent = befriend_attendee_intent
+# 		exists = intent_target
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = diligent
+# 	}
+# 	right_portrait = {
+# 		character = intent_target
+# 		animation = diligent
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0430.focus_on_the_conversation
+# 		duel = {
+# 			skill = diplomacy
+# 			value = 8
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -1
+# 				}
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 1
+# 				}
+# 				progress_towards_friend_effect = {
+# 					CHARACTER = intent_target
+# 					REASON = friend_bonded_during_hunt
+# 					OPINION = default_friend_opinion
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = hike_intent.0430.focus_on_the_meal
+# 		every_attending_character = {
+# 			limit = { not = { this = root } }
+# 			custom = every_hike_participant
+# 			add_opinion = {
+# 				target = root
+# 				modifier = friendliness_opinion
+# 				opinion = 10
+# 			}
+# 		}
+# 	}
+# }
+
+# hike_intent.0510 = { # Replace bad trait with good trait
+# 	type = activity_event
+# 	title = hike_intent.0510.t
+# 	desc = hike_intent.0510.desc
+	
+# 	theme = hunting
+			
+# 	trigger = {
+# 		has_activity_intent = hike_reflection_intent
+# 		or = {
+# 			has_trait = greedy
+# 			has_trait = ambitious
+# 			has_trait = arrogant
+# 			has_trait = wrathful
+# 			has_trait = sadistic
+# 			has_trait = impatient
+# 		}
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = hunting_horn
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0510.replace_personality
+# 		random_list = {
+# 			1 = {
+# 				trigger = {	has_trait = greedy }
+# 				remove_trait = greedy
+# 				add_trait_force_tooltip = generous
+# 			}
+# 			1 = {
+# 				trigger = {	has_trait = ambitious }
+# 				remove_trait = ambitious
+# 				add_trait_force_tooltip = content
+# 			}
+# 			1 = {
+# 				trigger = {	has_trait = sadistic }
+# 				remove_trait = sadistic
+# 				add_trait_force_tooltip = compassionate
+# 			}
+# 			1 = {
+# 				trigger = {	has_trait = impatient }
+# 				remove_trait = impatient
+# 				add_trait_force_tooltip = patient
+# 			}
+# 			1 = {
+# 				trigger = {	has_trait = wrathful }
+# 				remove_trait = wrathful
+# 				add_trait_force_tooltip = calm
+# 			}
+# 			1 = {
+# 				trigger = {	has_trait = arrogant }
+# 				remove_trait = arrogant
+# 				add_trait_force_tooltip = humble
+# 			}
+# 		}
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0510.stay_as_you_are
+# 	}
+# }
+
+# hike_intent.0520 = { # Lose coping mechanism
+# 	type = activity_event
+# 	title = hike_intent.0520.t
+# 	desc = hike_intent.0520.desc
+	
+# 	theme = hunting
+			
+# 	trigger = {
+# 		has_activity_intent = hike_reflection_intent
+# 		or = {
+# 			has_trait = irritable
+# 			has_trait = drunkard
+# 			has_trait = hashishiyah
+# 			has_trait = rakish
+# 			has_trait = reclusive
+# 			has_trait = flagellant
+# 			has_trait = profligate
+# 			has_trait = improvident
+# 			has_trait = contrite
+# 			has_trait = comfort_eater
+# 			has_trait = inappetetic
+# 		}
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = hunting_horn
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0520.lose_coping_mechanism
+# 		random_list = {
+# 			1 = {
+# 				trigger = {has_trait = irritable}
+# 				remove_trait = irritable
+# 			}
+# 			1 = {
+# 				trigger = {has_trait = drunkard}
+# 				remove_trait = drunkard
+# 			}
+# 			1 = {
+# 				trigger = {has_trait = hashishiyah}
+# 				remove_trait = hashishiyah
+# 			}
+# 			1 = {
+# 				trigger = {has_trait = rakish}
+# 				remove_trait = rakish
+# 			}
+# 			1 = {
+# 				trigger = {has_trait = reclusive}
+# 				remove_trait = reclusive
+# 			}
+# 			1 = {
+# 				trigger = {has_trait = flagellant}
+# 				remove_trait = flagellant
+# 			}
+# 			1 = {
+# 				trigger = {has_trait = profligate}
+# 				remove_trait = profligate
+# 			}
+# 			1 = {
+# 				trigger = {has_trait = improvident}
+# 				remove_trait = improvident
+# 			}
+# 			1 = {
+# 				trigger = {has_trait = contrite}
+# 				remove_trait = contrite
+# 			}
+# 			1 = {
+# 				trigger = {has_trait = comfort_eater}
+# 				remove_trait = comfort_eater
+# 			}
+# 			1 = {
+# 				trigger = {has_trait = inappetetic}
+# 				remove_trait = inappetetic
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = hike_intent.0520.stay_as_you_are
+# 	}
+# }
+
+# hike_intent.0530 = { # Reflect on events of the past few days
+# 	type = activity_event
+# 	title = hike_intent.0530.t
+# 	desc = hike_intent.0530.desc
+	
+# 	theme = hunting
+			
+# 	trigger = {
+# 		has_activity_intent = hike_reflection_intent
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = hunting_horn
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0530.reflect_on_hiking
+# 		hike_gain_traveler_trait = yes
+# 	}
+# 	option = {
+# 		name = hike_intent.0530.crossapply_ideas
+# 		random_list = {
+# 			1 = {add_diplomacy_lifestyle_xp = major_lifestyle_xp}
+# 			1 = {add_stewardship_lifestyle_xp = major_lifestyle_xp}
+# 			1 = {add_learning_lifestyle_xp = major_lifestyle_xp}
+# 		}
+# 	}
+# }
+
+# hike_intent.0610 = {
+# 	type = activity_event
+# 	title = hike_intent.0610.t
+# 	desc = hike_intent.0610.desc
+	
+# 	theme = hunting
+		
+# 	trigger = {
+# 		has_activity_intent = hike_competitive_intent
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = hunting_horn
+# 	}
+	
+# 	right_portrait = {
+# 		character = scope:partner
+# 		animation = hunting_horn
+# 	}
+	
+# 	immediate = {
+# 		scope:activity = {
+# 			random_attending_character = {
+# 				limit = {
+# 					not = {this = root}
+# 					is_ai = yes
+# 				}
+# 				save_scope_as = partner
+# 			}
+# 		}
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0610.race_along_trail
+# 		duel = {
+# 			skill = prowess
+# 			target = scope:partner
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -1
+# 				}
+# 				scope:partner = {add_prestige = major_prestige_value}
+# 				add_stress = minor_stress_gain
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 1
+# 				}
+# 				add_prestige = major_prestige_value
+# 				scope:partner = {add_stress = minor_stress_gain}
+# 			}
+# 		}
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0610.ignore_opportunity
+# 	}
+# }
+
+
+# hike_intent.0620 = { # Risky Path
+# 	type = activity_event
+# 	title = hike_intent.0620.t
+# 	desc = hike_intent.0620.desc
+	
+# 	theme = hunting
+		
+# 	trigger = {
+# 		has_activity_intent = hike_competitive_intent
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = hunting_horn
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0620.risky_path
+# 		duel = {
+# 			skill = prowess
+# 			value = 7
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -1
+# 				}
+# 				increase_wounds_effect = { REASON = fall }
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 1
+# 				}
+# 				add_prestige = medium_prestige_value
+# 				hike_minor_progress = yes
+# 				add_character_modifier = {
+# 					modifier = hike_risk_taker
+# 					years = 10
+# 				}
+# 			}
+# 		}
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0620.safe_path
+# 	}
+# }
+
+# hike_intent.0630 = { # Shirtless Run
+# 	type = activity_event
+# 	title = hike_intent.0630.t
+# 	desc = hike_intent.0630.desc
+	
+# 	theme = hunting
+		
+# 	trigger = {
+# 		has_activity_intent = hike_competitive_intent
+# 	}
+	
+# 	left_portrait = {
+# 		character = root
+# 		animation = hunting_horn
+# 	}
+	
+# 	immediate = {
+# 		add_character_flag = single_combat_stripped_to_waist
+# 		add_character_flag = no_hat
+# 	}
+	
+# 	option = {
+# 		name = hike_intent.0630.show_off
+# 		duel = {
+# 			skill = prowess
+# 			value = 6
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = -1
+# 				}
+# 				add_character_modifier = {
+# 					modifier = hike_sweaty_stench
+# 					years = 10
+# 				}
+# 			}
+# 			10 = {
+# 				compare_modifier = {
+# 					value = scope:duel_value
+# 					multiplier = 1
+# 				}
+# 				add_prestige = medium_prestige_value
+# 				add_character_modifier = {
+# 					modifier = hike_show_off
+# 					years = 10
+# 				}
+# 			}
+# 		}
+# 	}
+# 	option = {
+# 		name = hike_intent.0630.ignore_opportunity
+# 	}
+	
+# 	after = {
+# 		remove_character_flag = single_combat_stripped_to_waist
+# 		remove_character_flag = no_hat
+# 	}
+# }

@@ -1,0 +1,291 @@
+﻿# Standard Values
+@pos_compat_high = 30
+@pos_compat_medium = 15
+@pos_compat_low = 5
+
+@neg_compat_high = -30
+@neg_compat_medium = -15
+@neg_compat_low = -5
+
+baptised = {
+    # AUS TODO
+}
+
+lifestyle_miner = {
+	icon = lifestyle_miner.dds
+	category = lifestyle
+	
+	ruler_designer_cost = 20
+	
+	#Modifiers
+	prowess = 1
+	same_opinion = 10
+	monthly_stewardship_lifestyle_xp_gain_mult = 0.1
+
+	culture_modifier = {
+		parameter = mining_traits_more_valued
+		monthly_prestige = 0.5
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_lifestyle_miner_desc
+			}
+			desc = trait_lifestyle_miner_character_desc
+		}
+	}
+
+	tracks = {
+		hewer = {
+			50 = {
+				prowess = 1
+				health = 0.15
+				glory_hound_opinion = 5
+				culture_modifier = {
+					parameter = mining_traits_more_valued
+					monthly_prestige = 0.5
+					glory_hound_same_culture_opinion = 5
+				}
+				faith_modifier = {
+					parameter = mining_traits_more_pious
+					monthly_piety = 0.15
+					glory_hound_same_faith_opinion = 5
+				}
+			}
+			100 = {
+				prowess = 2
+				health = 0.3
+				glory_hound_opinion = 10 
+				culture_modifier = {
+					parameter = mining_traits_more_valued
+					monthly_prestige = 0.5
+					glory_hound_same_culture_opinion = 5
+				}
+				faith_modifier = {
+					parameter = mining_traits_more_pious
+					monthly_piety = 0.3
+					glory_hound_same_faith_opinion = 5
+				}                          
+			}
+		}
+		prospector = {
+			50 = {
+				stewardship = 2
+				monthly_prestige = 0.25
+				parochial_opinion = 5
+				culture_modifier = {
+					parameter = mining_traits_more_valued
+					monthly_prestige = 0.5
+					parochial_same_culture_opinion = 5
+				}
+				faith_modifier = {
+					parameter = mining_traits_more_pious
+					monthly_piety = 0.15
+					parochial_same_faith_opinion = 5
+				}
+			}
+			100 = {
+				stewardship = 3
+				learning = 1
+				monthly_prestige = 0.5
+				parochial_opinion = 10
+				culture_modifier = {
+					parameter = mining_traits_more_valued
+					monthly_prestige = 0.5
+					parochial_same_culture_opinion = 5
+				}
+				faith_modifier = {
+					parameter = mining_traits_more_pious
+					monthly_piety = 0.3
+					parochial_same_faith_opinion = 5
+				}
+			}
+		}
+	}
+
+	compatibility = {
+		greedy = @pos_compat_high
+		lifestyle_miner = @pos_compat_medium
+		ambitious = @pos_compat_medium
+		diligent = @pos_compat_medium
+		patient = @pos_compat_low
+		brave = @pos_compat_low
+		impatient = @neg_compat_low
+		craven = @neg_compat_low
+		content = @neg_compat_low
+		lazy = @neg_compat_medium
+	}
+
+	ai_energy = 15
+	ai_greed = 15
+
+}
+
+
+lifestyle_freemason = {
+	category = lifestyle
+	icon = reveler.dds
+
+	# Loc
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { 
+					NOT = { exists = this } 
+				}
+				desc = trait_freemason
+			}
+			triggered_desc = { # Master Mason
+				trigger = {
+					has_trait_xp = {
+						trait = lifestyle_freemason
+						value >= 100
+					}
+				}
+				desc = trait_freemason_3
+			}
+			triggered_desc = { # Fellow Craft
+				trigger = {
+					has_trait_xp = {
+						trait = lifestyle_freemason
+						value >= 50
+					}
+				}
+				desc = trait_freemason_2
+			}
+			#Entered Apprentice
+			desc = trait_freemason_1
+		}
+	}
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { 
+					NOT = { exists = this } 
+				}
+				desc = trait_freemason_desc
+			}
+			triggered_desc = {
+				trigger = { 
+					has_trait_xp = {
+						trait = lifestyle_freemason
+						value >= 100
+					}
+				}
+				desc = trait_freemason_3_desc
+			}
+			triggered_desc = {
+				trigger = { 
+					has_trait_xp = {
+						trait = lifestyle_freemason
+						value >= 50
+					}
+				}
+				desc = trait_freemason_2_character_desc
+			}
+			desc = trait_freemason_1_character_desc
+		}
+	}
+
+	# Modifiers
+	same_faith_opinion = 3
+	stewardship = 1
+	intrigue = 1
+
+	track = {
+		50 = {
+			same_faith_opinion = 3
+			stewardship = 1
+			intrigue = 1
+			diplomacy = 1
+		}
+		100 = {
+			same_faith_opinion = 3
+			stewardship = 1
+			intrigue = 1
+			diplomacy = 1
+			learning = 1
+		}
+	}
+
+	ruler_designer_cost = 30
+
+	# AI Values
+	ai_greed = 25
+	ai_sociability = medium_positive_ai_value
+	ai_amenity_target_baseline = 0.2
+}
+
+
+flying_doctor = { 
+	category = fame
+	learning = 1
+	negate_health_penalty_add = 0.15
+	monthly_piety_gain_mult = 0.2
+	faith_conversion_piety_cost_mult = 0.2
+
+	ruler_designer_cost = 40
+	
+	ai_zeal = dominant_positive_ai_value
+	ai_compassion = low_positive_ai_value
+}
+
+taboo = {
+	icon = ritual_shunned.dds
+	category = fame
+	
+	shown_in_ruler_designer = no
+
+	same_faith_opinion = -15
+	health = -0.1
+	dread_baseline_add = 15
+	
+	incapacitating = no
+	disables_combat_leadership = yes
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_taboo_desc
+			}
+			desc = trait_taboo_character_desc
+		}
+	}
+}
+
+queen_of_queens = { 
+	category = fame
+
+	flag = conqueror_bonuses_modifier
+	monthly_prestige_gain_mult = 0.1
+	diplomacy = 1
+	stewardship = 1
+
+	shown_in_ruler_designer = no
+	
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { NOT = { exists = this } }
+				desc = trait_queen_of_queens
+			}
+			triggered_desc = {
+				trigger = { is_female = no }
+				desc = trait_king_of_queens
+			}
+			desc = trait_queen_of_queens
+		}
+	}
+	
+	ai_honor = 40
+	ai_zeal = 20
+	ai_energy = 30
+	ai_boldness = 30
+}

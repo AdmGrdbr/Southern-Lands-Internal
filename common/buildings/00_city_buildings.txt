@@ -36,7 +36,7 @@ city_01 = {
 			requires_dlc_flag = the_northern_lords
 			illustration = @holding_illustration_norse
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/nordic_city" soundparameter = { "Tier" = 0 } }
-			graphical_cultures = { norse_building_gfx }
+graphical_cultures = { norse_building_gfx }
 			graphical_regions = { graphical_mena }
 		}
 
@@ -44,7 +44,7 @@ city_01 = {
 			type = pdxmesh
 			names = {
 				"fp1_building_norse_city_01_mediterranean_mesh"
-			}
+				}
 			requires_dlc_flag = the_northern_lords
 			illustration = @holding_illustration_norse
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/nordic_city" soundparameter = { "Tier" = 0 } }
@@ -56,7 +56,7 @@ city_01 = {
 			type = pdxmesh
 			names = {
 				"fp1_building_norse_city_01_indian_mesh"
-			}
+				}
 			requires_dlc_flag = the_northern_lords
 			illustration = @holding_illustration_norse
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/nordic_city" soundparameter = { "Tier" = 0 } }
@@ -64,7 +64,7 @@ city_01 = {
 			graphical_regions = { graphical_india }
 		}
 
-		### FP2 Iberian ###
+### FP2 Iberian ###
 		asset = {
 			type = pdxmesh
 			name = "fp2_building_iberian_city_01_mesh"
@@ -83,7 +83,7 @@ city_01 = {
 			illustration = @holding_illustration_iranian
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = { iranian_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #4
+graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia } #4
 		}
 
 		asset = {
@@ -116,7 +116,7 @@ city_01 = {
 			graphical_cultures = { southeast_asian_building_gfx }
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
-		# TGP China
+# TGP China
 		asset = {
 			type = pdxmesh
 			name = "tgp_building_chinese_city_01_mesh"
@@ -125,16 +125,16 @@ city_01 = {
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/chinese_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = { chinese_building_gfx }
 			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia  }
-		}
+}
 		# TGP Japan
-		asset = {
-			type = pdxmesh
-			name = "tgp_building_japanese_city_01_mesh"
-			requires_dlc_flag = all_under_heaven
-			illustration = @holding_illustration_japan
-			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/japanese_city" soundparameter = { "Tier" = 0 } }
-			graphical_cultures = { japanese_building_gfx }
-			graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
+asset = {
+		type = pdxmesh
+		name = "tgp_building_japanese_city_01_mesh"
+		requires_dlc_flag = all_under_heaven
+illustration = @holding_illustration_japan
+soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/japanese_city" soundparameter = { "Tier" = 0 } }
+		graphical_cultures = { japanese_building_gfx }
+		graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 		}
 
 		#Steppe Graphical Culture is Special, it tries to keep local regional castles as far as possible
@@ -148,7 +148,7 @@ city_01 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = { steppe_building_gfx }
-			graphical_regions = { graphical_siberia graphical_steppe graphical_mena } #Use MENA in, MENA, Siberia and Steppe regions
+		graphical_regions = { graphical_siberia graphical_steppe graphical_mena } #Use MENA in, MENA, Siberia and Steppe regions
 		}
 		#Steppe - East Asia - East Asian Cities
 		asset = {
@@ -160,7 +160,7 @@ city_01 = {
 			graphical_cultures = { steppe_building_gfx }
 			graphical_regions = { graphical_east_asia } #Use East Asian in East Asia
 		}
-		#Steppe - South Asia, includes East Asia if you lack TGP
+#Steppe - South Asia, includes East Asia if you lack TGP
 		asset = {
 			type = pdxmesh
 			names = {
@@ -171,7 +171,7 @@ city_01 = {
 			graphical_cultures = { steppe_building_gfx }
 			graphical_regions = { graphical_india graphical_east_asia }
 		}
-		#Steppe - Mediterranean graphical_mediterranean
+#Steppe - Mediterranean graphical_mediterranean
 		asset = {
 			type = pdxmesh
 			names = {
@@ -194,7 +194,7 @@ city_01 = {
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = { steppe_building_gfx }
-			graphical_regions = { graphical_western }
+		graphical_regions = { graphical_western }
 		}
 
 		#Base Looks - Also acts as Fallbacks without DLC
@@ -212,8 +212,8 @@ city_01 = {
 			graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
-				norse_building_gfx east_slavic_building_gfx
-			}
+norse_building_gfx east_slavic_building_gfx
+}
 			graphical_regions = { graphical_western graphical_steppe graphical_east_asia graphical_siberia }
 		}
 		asset = {
@@ -228,8 +228,8 @@ city_01 = {
 			graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
-				norse_building_gfx east_slavic_building_gfx
-			}
+norse_building_gfx east_slavic_building_gfx
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -237,15 +237,15 @@ city_01 = {
 			names = {
 				"western_city_01_indian_a_mesh"
 				"western_city_01_indian_b_mesh"
-				"western_city_01_indian_c_mesh"
+			"western_city_01_indian_c_mesh"
 			}
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
-				norse_building_gfx east_slavic_building_gfx
-			}
+norse_building_gfx east_slavic_building_gfx
+}
 			graphical_regions = { graphical_india }
 		}
 		asset = {
@@ -253,7 +253,7 @@ city_01 = {
 			names = {
 				"western_city_01_mediterranean_a_mesh"
 				"western_city_01_mediterranean_b_mesh"
-				"western_city_01_mediterranean_c_mesh"
+			"western_city_01_mediterranean_c_mesh"
 			}
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 0 } }
@@ -261,7 +261,7 @@ city_01 = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
-			}
+}
 			graphical_regions = { graphical_mediterranean }
 		}
 
@@ -277,7 +277,7 @@ city_01 = {
 				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_western graphical_steppe graphical_east_asia graphical_siberia }
 		}
 		asset = {
@@ -291,7 +291,7 @@ city_01 = {
 				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -305,7 +305,7 @@ city_01 = {
 				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_india }
 		}
 		asset = {
@@ -348,7 +348,7 @@ city_01 = {
 				indian_building_gfx tibetan_building_gfx
 				#DLC Fallback:
 				southeast_asian_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -420,7 +420,7 @@ city_01 = {
 				mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_india }
 		}
 		asset = {
@@ -434,23 +434,23 @@ city_01 = {
 				mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_mediterranean }
+}
+		## Trosky ##
+		asset = {
+			type = pdxmesh
+			names = {
+				"western_city_01_a_mesh"
+				"western_city_01_b_mesh"
+				"western_city_01_c_mesh"
+			}
+			illustration = @holding_illustration_trosky
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 0 } }
+			provinces = { 4134 }
 		}
-		# ## Trosky ##
-		# asset = {
-		# 	type = pdxmesh
-		# 	names = {
-		# 		"western_city_01_a_mesh"
-		# 		"western_city_01_b_mesh"
-		# 		"western_city_01_c_mesh"
-		# 	}
-		# 	illustration = @holding_illustration_trosky
-		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 0 } }
-		# 	provinces = { 4134 }
-		# }
 
-	}
+		}
 
 	can_construct_potential = {
 		barony_cannot_construct_holding = no
@@ -523,7 +523,7 @@ city_01 = {
 		county_holder_dynasty_perk = fp2_urbanism_legacy_1 # check if the dynasty of the county holder has a specific perk
 		development_growth_factor = fp2_urbanism_legacy_1_bonus_value
 	}
-
+	
 	# AUS added
 	province_terrain_modifier = {
 		parameter = fluvial_rule_holdings
@@ -789,7 +789,7 @@ city_02 = {
 			}
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 0 } }
-			graphical_cultures = { steppe_building_gfx }
+graphical_cultures = { steppe_building_gfx }
 			graphical_regions = { graphical_western }
 		}
 
@@ -821,7 +821,7 @@ city_02 = {
 			}
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 0 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -837,7 +837,7 @@ city_02 = {
 			}
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 0 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -853,7 +853,7 @@ city_02 = {
 			}
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 0 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -861,7 +861,7 @@ city_02 = {
 			graphical_regions = { graphical_mediterranean }
 		}
 
-		### MENA ###
+### MENA ###
 		asset = {
 			type = pdxmesh
 			names = {
@@ -870,7 +870,7 @@ city_02 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
 			}
@@ -884,10 +884,10 @@ city_02 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -898,10 +898,10 @@ city_02 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_india }
 		}
 		asset = {
@@ -912,13 +912,13 @@ city_02 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 0 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mediterranean }
 		}
-		### INDIAN ###
+### INDIAN ###
 		asset = {
 			type = pdxmesh
 			names = {
@@ -944,7 +944,7 @@ city_02 = {
 				indian_building_gfx tibetan_building_gfx
 				#DLC Fallback:
 				southeast_asian_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -958,7 +958,7 @@ city_02 = {
 				indian_building_gfx tibetan_building_gfx
 				#DLC Fallback:
 				southeast_asian_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
-			}
+}
 			graphical_regions = { graphical_india graphical_east_asia }
 		}
 		asset = {
@@ -1002,7 +1002,7 @@ city_02 = {
 				mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -1016,7 +1016,7 @@ city_02 = {
 				mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_india }
 		}
 		asset = {
@@ -1030,23 +1030,23 @@ city_02 = {
 				mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_mediterranean }
 		}
-		# ## Trosky ##
-		# asset = {
-		# 	type = pdxmesh
-		# 	names = {
-		# 		"western_city_01_a_mesh"
-		# 		"western_city_01_b_mesh"
-		# 		"western_city_01_c_mesh"
-		# 	}
-		# 	illustration = @holding_illustration_trosky
-		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 0 } }
-		# 	provinces = { 4134 }
-		# }
+## Trosky ##
+		asset = {
+			type = pdxmesh
+			names = {
+				"western_city_01_a_mesh"
+				"western_city_01_b_mesh"
+				"western_city_01_c_mesh"
+			}
+illustration = @holding_illustration_trosky
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 0 } }
+		provinces = { 4134 }
+		}
 
-	}
+}
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -1359,7 +1359,7 @@ city_03 = {
 			}
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = { steppe_building_gfx }
+graphical_cultures = { steppe_building_gfx }
 			graphical_regions = { graphical_western }
 		}
 
@@ -1387,7 +1387,7 @@ city_03 = {
 			}
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -1401,7 +1401,7 @@ city_03 = {
 			}
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -1415,7 +1415,7 @@ city_03 = {
 			}
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -1423,7 +1423,7 @@ city_03 = {
 			graphical_regions = { graphical_mediterranean }
 		}
 
-		### MENA ###
+### MENA ###
 		asset = {
 			type = pdxmesh
 			names = {
@@ -1432,7 +1432,7 @@ city_03 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
 			}
@@ -1446,10 +1446,10 @@ city_03 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 20 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -1460,10 +1460,10 @@ city_03 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_india }
 		}
 		asset = {
@@ -1474,13 +1474,13 @@ city_03 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mediterranean }
 		}
-		### INDIAN ###
+### INDIAN ###
 		asset = {
 			type = pdxmesh
 			names = {
@@ -1506,7 +1506,7 @@ city_03 = {
 				indian_building_gfx tibetan_building_gfx
 				#DLC Fallback:
 				southeast_asian_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -1520,7 +1520,7 @@ city_03 = {
 				indian_building_gfx tibetan_building_gfx
 				#DLC Fallback:
 				southeast_asian_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
-			}
+}
 			graphical_regions = { graphical_india graphical_east_asia }
 		}
 		asset = {
@@ -1534,7 +1534,7 @@ city_03 = {
 				indian_building_gfx tibetan_building_gfx
 				#DLC Fallback:
 				southeast_asian_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mediterranean }
 		}
 
@@ -1564,7 +1564,7 @@ city_03 = {
 				mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -1578,7 +1578,7 @@ city_03 = {
 				mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_india }
 		}
 		asset = {
@@ -1592,21 +1592,21 @@ city_03 = {
 				mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_mediterranean }
 		}
-		# ## Trosky ##
-		# asset = {
-		# 	type = pdxmesh
-		# 	names = {
-		# 		"building_western_city_02_mesh"
-		# 	}
-		# 	illustration = @holding_illustration_trosky
-		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 2 } }
-		# 	provinces = { 4134 }
-		# }
+## Trosky ##
+		asset = {
+			type = pdxmesh
+			names = {
+				"building_western_city_02_mesh"
+			}
+illustration = @holding_illustration_trosky
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 2 } }
+		provinces = { 4134 }
+		}
 
-	}
+}
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -1943,7 +1943,7 @@ city_04 = {
 			}
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -1957,7 +1957,7 @@ city_04 = {
 			}
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -1971,7 +1971,7 @@ city_04 = {
 			}
 			illustration = @holding_illustration_western
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 2 } }
-			graphical_cultures = {
+graphical_cultures = {
 				western_building_gfx
 				#DLC Fallbacks:
 				norse_building_gfx east_slavic_building_gfx
@@ -1979,7 +1979,7 @@ city_04 = {
 			graphical_regions = { graphical_mediterranean }
 		}
 
-		### MENA ###
+### MENA ###
 		asset = {
 			type = pdxmesh
 			names = {
@@ -1988,7 +1988,7 @@ city_04 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
 			}
@@ -2002,10 +2002,10 @@ city_04 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 20 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -2016,10 +2016,10 @@ city_04 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_india }
 		}
 		asset = {
@@ -2030,13 +2030,13 @@ city_04 = {
 			illustration = @holding_illustration_mena
 			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/mena_city" soundparameter = { "Tier" = 2 } }
 			graphical_cultures = {
-				mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
+mena_building_gfx arabic_group_building_gfx berber_group_building_gfx african_building_gfx
 				#DLC Fallback:
 				iranian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mediterranean }
 		}
-		### INDIAN ###
+### INDIAN ###
 		asset = {
 			type = pdxmesh
 			names = {
@@ -2062,7 +2062,7 @@ city_04 = {
 				indian_building_gfx tibetan_building_gfx
 				#DLC Fallback:
 				southeast_asian_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -2076,7 +2076,7 @@ city_04 = {
 				indian_building_gfx tibetan_building_gfx
 				#DLC Fallback:
 				southeast_asian_building_gfx chinese_building_gfx japanese_building_gfx indian_building_gfx
-			}
+}
 			graphical_regions = { graphical_india graphical_east_asia }
 		}
 		asset = {
@@ -2120,7 +2120,7 @@ city_04 = {
 				mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_mena }
 		}
 		asset = {
@@ -2134,7 +2134,7 @@ city_04 = {
 				mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_india }
 		}
 		asset = {
@@ -2148,21 +2148,21 @@ city_04 = {
 				mediterranean_building_gfx
 				#DLC Fallbacks:
 				iberian_building_gfx byzantine_building_gfx caucasian_building_gfx 
-			}
+}
 			graphical_regions = { graphical_mediterranean }
 		}
-		# ## Trosky ##
-		# asset = {
-		# 	type = pdxmesh
-		# 	names = {
-		# 		"building_western_city_02_mesh"
-		# 	}
-		# 	illustration = @holding_illustration_trosky
-		# 	soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 2 } }
-		# 	provinces = { 4134 }
-		# }
+## Trosky ##
+		asset = {
+			type = pdxmesh
+			names = {
+				"building_western_city_02_mesh"
+			}
+illustration = @holding_illustration_trosky
+			soundeffect = { soundeffect = "event:/SFX/Ambience/3DMapEmitters/Holdings/City/western_city" soundparameter = { "Tier" = 2 } }
+		provinces = { 4134 }
+		}
 
-	}
+}
 
 	can_construct_potential = {
 		building_requirement_tribal = no

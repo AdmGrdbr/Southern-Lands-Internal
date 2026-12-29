@@ -57,10 +57,15 @@ innovation_yeast_extract = {
 
 	asset = { #Vegemite
     	trigger = {
-        	culture_has_any_australian_heritage_pillar_trigger
-		}
-		name = innovation_vegemite
-	}
+        	OR = {
+				this = culture:australian
+				any_parent_culture_or_above = {
+					this = culture:australian #Australian
+            }
+        }
+    }
+    name = innovation_vegemite
+}
 
 
  	potential = {

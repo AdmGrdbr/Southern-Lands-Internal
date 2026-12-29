@@ -1,0 +1,131 @@
+﻿ngarrindjeri = {
+    color = {  35 42 112  }
+    created = 10.1.1
+    history_loc_override = aboriginal_history_loc
+	    
+    ethos = ethos_spiritual
+    heritage = heritage_nunga
+    language = language_ngarinyeric
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+	
+	name_list = name_list_ngarrindjeri
+        
+    traditions = {
+		tradition_clan_estates
+		tradition_storytellers
+		tradition_tribe_unity
+		tradition_stand_and_fight
+		tradition_six_seasons
+	}
+        
+	coa_gfx = { #placeholder
+		aboriginal_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		aboriginal_clothing_gfx
+		african_clothing_gfx
+		western_clothing_gfx
+		mongol_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+		1 = caucasian
+        
+	}
+}
+
+wirangu = {
+    color = {  0 84 99  }
+        
+    ethos = ethos_communal
+    heritage = heritage_nunga
+    language = language_thura_yura
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_wirangu
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+	   
+    traditions = {
+		tradition_clan_estates
+		tradition_storytellers
+		tradition_tribe_unity
+		tradition_stand_and_fight
+		tradition_six_seasons
+	}
+        
+	coa_gfx = { #placeholder
+		aboriginal_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		aboriginal_clothing_gfx
+		african_clothing_gfx
+		western_clothing_gfx
+		mongol_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+		1 = caucasian
+        
+	}
+}
+
+yura = {
+    color = {  0 127 127  }
+    created = 10.1.1
+    history_loc_override = aboriginal_history_loc
+	    
+    ethos = ethos_spiritual
+    heritage = heritage_nunga
+    language = language_thura_yura
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_yura
+    name_list = name_list_aboriginal #Generic List, contains Placenames
+	    
+    traditions = {
+		tradition_corroboree
+		tradition_storytellers
+		tradition_tribe_unity
+		tradition_stand_and_fight
+		tradition_six_seasons
+	}
+        
+	coa_gfx = { #placeholder
+		aboriginal_coa_gfx
+	}
+	building_gfx = {
+		african_building_gfx
+	}
+	clothing_gfx = {
+		aboriginal_clothing_gfx
+		aboriginal_clothing_gfx
+		african_clothing_gfx
+		western_clothing_gfx
+		mongol_clothing_gfx
+	}
+	unit_gfx = {
+		sub_sahran_unit_gfx
+	}
+        
+	ethnicities = {
+		10 = papuan
+		1 = caucasian
+        
+	}
+}

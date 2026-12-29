@@ -22,7 +22,8 @@ diplomacy_oath_1_decision = {
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
+			NAND = {
+				exists = involved_activity
 				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
@@ -52,9 +53,7 @@ diplomacy_oath_1_decision = {
 	effect = {
 		coronation_oath_success_effect = { OATH = diplomacy_oath_1 }
 
-show_as_tooltip = {
 		add_character_modifier = oath_of_alliances
-}
 
 		every_ally = {
 			custom = custom_every_allied_ruler
@@ -109,15 +108,16 @@ diplomacy_oath_2_decision = {
 
 	is_shown = {
 		highest_held_title_tier >= tier_kingdom
-has_variable = diplomacy_oath_2_timer
 		has_variable = diplomacy_oath_2
-			}
+		has_variable = diplomacy_oath_2_timer
+	}
 
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -147,9 +147,7 @@ has_variable = diplomacy_oath_2_timer
 			dynasty = { add_dynasty_prestige = 30 }
 		}
 
-show_as_tooltip = {
 		add_character_modifier = oath_of_children
-}
 
 		hidden_effect = {
 			remove_variable = diplomacy_oath_2_timer
@@ -178,26 +176,40 @@ martial_oath_1_decision = {
 
 	is_shown = {
 		highest_held_title_tier >= tier_kingdom
-has_variable = martial_oath_1_timer
 		has_variable = martial_oath_1
-				var:oath_reconquest_title ?= { is_titular = no }
+		has_variable = martial_oath_1_timer
+		has_variable = oath_reconquest_title
+		var:oath_reconquest_title ?= { is_titular = no }
 	}
 
 	is_valid = {
-		completely_controls = var:oath_reconquest_title
+		root = { save_temporary_scope_as = root_scope }
+		custom_tooltip = {
+			text = oath_reconquest_tooltip
+			trigger_if = {
+				limit = {
+					var:oath_reconquest_title = {
+						any_de_jure_county = {
+							NOT = { target_is_de_facto_liege_or_above = root.var:oath_reconquest_title }	
+						}
+					}
+				}
+				always = no
+			}
+		}
 	}
 
 	is_valid_showing_failures_only = {
-		var:oath_reconquest_title.holder ?= root
-			}
+		var:oath_reconquest_title = {
+			exists = holder
+			holder = root
+		}
+	}
 
 	effect = {
 		coronation_oath_success_effect = { OATH = martial_oath_1 }
 
-show_as_tooltip = {
 		add_character_modifier = oath_of_reconquest
-}
-
 		var:oath_reconquest_title = {
 			every_de_jure_county = {
 				custom = oath_reconquest_custom_de_jure_county
@@ -225,7 +237,7 @@ martial_oath_2_decision = {
 
 	widget = {
 		controller = create_holy_order
-		title_valid = {
+		barony_valid = {
 			OR = {
 				this = scope:ruler.capital_barony
 				AND = {
@@ -279,16 +291,17 @@ martial_oath_2_decision = {
 
 	is_shown = {
 		highest_held_title_tier >= tier_kingdom
-has_variable = oath_conquest_size
-		has_variable = martial_oath_2_timer
 		has_variable = martial_oath_2
-			}
+		has_variable = martial_oath_2_timer
+		has_variable = oath_conquest_size
+	}
 
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -303,9 +316,7 @@ has_variable = oath_conquest_size
 	effect = {
 		coronation_oath_success_effect = { OATH = martial_oath_2 }
 
-show_as_tooltip = {
 		add_character_modifier = oath_of_conquest
-}
 
 		if = {
 			limit = {
@@ -336,7 +347,7 @@ show_as_tooltip = {
 		}
 		else_if = {
 			limit = {
-				highest_held_title_tier = tier_hegemony
+				highest_held_title_tier > tier_empire
 			}
 			scope:barony.empire = {
 				set_de_jure_liege_title = root.primary_title
@@ -378,8 +389,9 @@ stewardship_oath_1_decision = {
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -425,9 +437,7 @@ stewardship_oath_1_decision = {
 			}
 		}
 
-show_as_tooltip = {
 		add_character_modifier = oath_of_peace
-}
 
 		hidden_effect = {
 			remove_variable = stewardship_oath_1_timer
@@ -455,16 +465,17 @@ stewardship_oath_2_decision = {
 
 	is_shown = {
 		highest_held_title_tier >= tier_kingdom
-				has_variable = stewardship_oath_2_timer
+		has_variable = stewardship_oath_2
+		has_variable = stewardship_oath_2_timer
 		has_variable = stewardship_oath_2_buildings
-has_variable = stewardship_oath_2
 	}
 
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -512,10 +523,7 @@ has_variable = stewardship_oath_2
 				}
 			}
 		}
-
-		show_as_tooltip = {
 		add_character_modifier = oath_of_buildings
-}
 
 		hidden_effect = {
 			remove_variable = stewardship_oath_2_timer
@@ -537,24 +545,27 @@ learning_oath_1_decision = {
 
 	widget = {
 		controller = create_holy_order
-		title_valid = {
+		barony_valid = {
 			trigger_if = {
 				limit = {
 					scope:ruler = {
-						has_variable = learning_oath_1_university_exists
-							any_realm_province = { has_university_building_trigger = yes }
+						NOT = {
+							any_realm_county = {
+								title_province = { has_university_building_trigger = yes }
 							}
 						}
-title_province = { has_university_building_trigger = yes }
 					}
-				trigger_else = {
+				}
 				title_province = {
 					has_special_building_slot = no
 					is_county_capital = yes
 				}
 				holder = scope:ruler
 			}
-					}
+			trigger_else = {
+				title_province = { has_university_building_trigger = yes }
+			}
+		}
 	}
 
 	ai_check_interval_by_tier = {
@@ -588,15 +599,16 @@ title_province = { has_university_building_trigger = yes }
 
 	is_shown = {
 		highest_held_title_tier >= tier_kingdom
-has_variable = learning_oath_1_timer
 		has_variable = learning_oath_1
-			}
+		has_variable = learning_oath_1_timer
+	}
 
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -605,7 +617,15 @@ has_variable = learning_oath_1_timer
 	}
 
 	is_valid = {
-				OR = {
+		trigger_if = {
+			limit = {
+				 exists = scope:barony
+			}
+			scope:barony.county ?= {
+				development_level >= 30
+			}
+		}
+		OR = {
 			has_trait = education_diplomacy_5
 			has_trait = education_martial_5
 			has_trait = education_stewardship_5
@@ -624,8 +644,6 @@ has_variable = learning_oath_1_timer
 					}
 					cp:councillor_kurultai_1 = {
 						OR = {
-diplomacy >= 20
-							martial >= 20
 							stewardship >= 20
 							learning >= 20
 						}
@@ -637,8 +655,6 @@ diplomacy >= 20
 					}
 					cp:councillor_kurultai_2 = {
 						OR = {
-diplomacy >= 20
-							martial >= 20
 							stewardship >= 20
 							learning >= 20
 						}
@@ -650,8 +666,6 @@ diplomacy >= 20
 					}
 					cp:councillor_kurultai_3 = {
 						OR = {
-diplomacy >= 20
-							martial >= 20
 							stewardship >= 20
 							learning >= 20
 						}
@@ -663,8 +677,6 @@ diplomacy >= 20
 					}
 					cp:councillor_kurultai_4 = {
 						OR = {
-diplomacy >= 20
-							martial >= 20
 							stewardship >= 20
 							learning >= 20
 						}
@@ -749,8 +761,10 @@ diplomacy >= 20
 
 		if = {
 			limit = {
-									scope:barony.title_province ?= {
-						has_university_building_trigger = no		
+				NOT = {
+					scope:barony.title_province ?= {
+						has_building = generic_university
+					}		
 				}
 			}
 			scope:barony.title_province ?= {
@@ -789,16 +803,17 @@ purge_pretenders_oath_decision = {
 
 	is_shown = {
 		highest_held_title_tier >= tier_kingdom
-has_variable = purge_pretenders_target_title
-		has_variable = purge_pretenders_oath_timer
 		has_variable = purge_pretenders_oath
-			}
+		has_variable = purge_pretenders_oath_timer
+		has_variable = purge_pretenders_target_title
+	}
 
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -861,18 +876,14 @@ has_variable = purge_pretenders_target_title
 	effect = {
 		coronation_oath_success_effect = { OATH = purge_pretenders_oath }
 
-show_as_tooltip = {
 		add_character_modifier = oath_of_purge_pretenders
-}
 
 		if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_has_flag = government_is_administrative
 			}
-show_as_tooltip = {
 			house ?= {
 				add_house_modifier = oath_of_purge_pretenders_house
-}
 			}
 			add_character_flag = ach_purge_oath_administrative
 		}
@@ -963,12 +974,12 @@ show_as_tooltip = {
 
 ## End the Struggle
 end_the_struggle_oath_decision = {
-		picture = {
-		trigger = { var:end_the_struggle_oath_type_var = flag:persian_struggle }
-		reference = "gfx/interface/illustrations/decisions/fp3/fp3_decision_foundation.dds"
-	}
+	# picture = {
+	# 	trigger = { var:end_the_struggle_oath_type_var = flag:persian_struggle }
+	# 	reference = "gfx/interface/illustrations/decisions/fp3/fp3_decision_foundation.dds"
+	# }
 	picture = {
-trigger = { var:end_the_struggle_oath_type_var = flag:iberian_struggle }
+		#trigger = { var:end_the_struggle_oath_type_var = flag:iberian_struggle }
 		reference = "gfx/interface/illustrations/decisions/fp2_decision_struggle_compromise.dds"
 	}
 	decision_group_type = oaths
@@ -1054,7 +1065,8 @@ trigger = { var:end_the_struggle_oath_type_var = flag:iberian_struggle }
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
+			NAND = {
+				exists = involved_activity
 				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
@@ -1142,17 +1154,18 @@ greatest_hunter_oath_decision = {
 
 	is_shown = {
 		highest_held_title_tier >= tier_kingdom
-				has_variable = greatest_hunter_oath_r_counter
-		has_variable = greatest_hunter_oath_timer
-has_variable = greatest_hunter_oath_l_counter
 		has_variable = greatest_hunter_oath
+		has_variable = greatest_hunter_oath_l_counter
+		has_variable = greatest_hunter_oath_r_counter
+		has_variable = greatest_hunter_oath_timer
 	}
 
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -1176,9 +1189,7 @@ has_variable = greatest_hunter_oath_l_counter
 	effect = {
 		coronation_oath_success_effect = { OATH = greatest_hunter_oath }
 
-show_as_tooltip = {
 		add_character_modifier = oath_greatest_hunter
-}
 
 		if = {
 			limit = {
@@ -1246,15 +1257,16 @@ heir_preparation_oath_decision = {
 	is_shown = {
 		highest_held_title_tier >= tier_kingdom
 		has_variable = heir_preparation_oath
-exists = root.house
 		has_variable = heir_preparation_oath_timer
-			}
+		exists = root.house
+	}
 
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -1290,12 +1302,10 @@ exists = root.house
 	effect = {
 		coronation_oath_success_effect = { OATH = heir_preparation_oath }
 
-show_as_tooltip = {
 		add_character_modifier = oath_heir_preparation
 
 		primary_heir ?= {
 			add_character_modifier = oath_heir_preparation_heir
-}
 		}
 
 		hidden_effect = {
@@ -1324,16 +1334,17 @@ install_claimants_oath_decision = {
 
 	is_shown = {
 		highest_held_title_tier >= tier_kingdom
-has_variable = install_claimants_oath_counter
-		has_variable = install_claimants_oath_timer
 		has_variable = install_claimants_oath
-			}
+		has_variable = install_claimants_oath_timer
+		has_variable = install_claimants_oath_counter
+	}
 
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -1351,10 +1362,7 @@ has_variable = install_claimants_oath_counter
 	effect = {
 		coronation_oath_success_effect = { OATH = install_claimants_oath }
 
-show_as_tooltip = {
 		add_character_modifier = oath_install_claimants
-}
-
 		every_ruler = {
 			limit = {
 				root = {
@@ -1428,16 +1436,17 @@ mend_the_fracture_oath_decision = {
 
 	is_shown = {
 		highest_held_title_tier >= tier_kingdom
-has_variable = mend_the_fracture_oath_target_culture
-		has_variable = mend_the_fracture_oath_timer
 		has_variable = mend_the_fracture_oath
-			}
+		has_variable = mend_the_fracture_oath_timer
+		has_variable = mend_the_fracture_oath_target_culture
+	}
 
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -1463,7 +1472,6 @@ has_variable = mend_the_fracture_oath_target_culture
 	effect = {
 		coronation_oath_success_effect = { OATH = mend_the_fracture_oath }
 
-show_as_tooltip = {
 		add_character_modifier = oath_mend_the_fracture
 
 		culture = {
@@ -1471,7 +1479,6 @@ show_as_tooltip = {
 		}
 		var:mend_the_fracture_oath_target_culture = {
 			add_culture_tradition = oath_mend_the_fracture_tradition
-}
 		}
 
 		hidden_effect = {
@@ -1501,15 +1508,16 @@ provide_for_the_warriors_oath_decision = {
 
 	is_shown = {
 		highest_held_title_tier >= tier_kingdom
-has_variable = provide_for_the_warriors_oath_timer
 		has_variable = provide_for_the_warriors_oath
-			}
+		has_variable = provide_for_the_warriors_oath_timer
+	}
 
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -1527,9 +1535,7 @@ has_variable = provide_for_the_warriors_oath_timer
 	effect = {
 		coronation_oath_success_effect = { OATH = provide_for_the_warriors_oath }
 
-show_as_tooltip = {
 		add_character_modifier = oath_provide_for_the_warriors
-}
 		every_directly_owned_province = {
 			limit = {
 				has_building_or_higher = oath_warriors_building_02
@@ -1570,8 +1576,9 @@ provide_for_the_faithful_oath_decision = {
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -1589,9 +1596,7 @@ provide_for_the_faithful_oath_decision = {
 	effect = {
 		coronation_oath_success_effect = { OATH = provide_for_the_faithful_oath }
 
-show_as_tooltip = {
 		add_character_modifier = oath_provide_for_the_faithful
-}
 		every_directly_owned_province = {
 			limit = {
 				has_building_or_higher = oath_faithful_building_02
@@ -1632,8 +1637,9 @@ provide_for_the_poor_oath_decision = {
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -1651,15 +1657,27 @@ provide_for_the_poor_oath_decision = {
 	effect = {
 		coronation_oath_success_effect = { OATH = provide_for_the_poor_oath }
 
-show_as_tooltip = {
 		add_character_modifier = oath_provide_for_the_poor
-}
-
 		every_directly_owned_province = {
 			limit = {
 				has_building_or_higher = oath_poor_building_02
 			}
 			add_province_modifier = oath_provide_for_the_poor_province
+		}
+
+		culture ?= {
+			if = {
+				limit = {
+					NOT = { has_cultural_tradition = tradition_collective_lands }
+				}
+				add_culture_tradition = tradition_collective_lands
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_trait = peasant_leader }
+			}
+			add_trait = peasant_leader
 		}
 
 		hidden_effect = {
@@ -1688,15 +1706,16 @@ repent_oath_decision = {
 
 	is_shown = {
 		highest_held_title_tier >= tier_kingdom
-has_variable = repent_oath_timer
 		has_variable = repent_oath
-			}
+		has_variable = repent_oath_timer
+	}
 
 	is_valid_showing_failures_only = {
 		custom_tooltip = {
 			text = busy_in_coronation_tooltip
-			NOT = {
-								involved_activity ?= {
+			NAND = {
+				exists = involved_activity
+				involved_activity ?= {
 					activity_host = root
 					has_activity_type = activity_coronation
 				}
@@ -1733,89 +1752,39 @@ has_variable = repent_oath_timer
 	effect = {
 		coronation_oath_success_effect = { OATH = repent_oath }
 
-show_as_tooltip = {
 		add_character_modifier = oath_repent
-}
-
-		every_trait_in_category = {
-			category = personality
-			if = {
-				limit = {
-					root.rite = {
-						trait_is_virtue_rite = prev
-					}
-				}
-				add_to_list = number_of_viable_personality_virtue_traits
-			}
-		}
 
 		every_character_trait = {
-if = {
 			limit = {
-				root.rite = {
-					trait_is_sin_rite = prev
-}
-				}
-				if = {
-					limit = {
-						has_trait_category = personality
-					}
-					add_to_list = personality_traits_to_remove
-				}
-				if = {
-					limit = {
-						OR = {
-							has_trait_category = lifestyle
-							has_trait_category = fame
+				root.faith = {
+					trait_is_sin = prev
 				}
 			}
-			add_to_list = lifestyle_and_fame_traits_to_remove
-}
-			}
+			add_to_list = traits_to_remove
 		}
 		custom_tooltip = repent_oath_remove_traits_tooltip
 		hidden_effect = {
 			every_in_list = {
-				list = lifestyle_and_fame_traits_to_remove
-				save_temporary_scope_as = lifestyle_and_fame_temp_trait
+				list = traits_to_remove
+				save_temporary_scope_as = temp_trait
 				root = {
-					remove_trait = scope:lifestyle_and_fame_temp_trait
-				}
-			}
-			every_in_list = {
-				list = personality_traits_to_remove
-				if = {
-					limit = {
-						any_in_list = {
-							list = number_of_viable_personality_virtue_traits
-							root = {
-								NOT = {
-									has_trait = prev
-								}
-							}
-						}
-					}
-					save_temporary_scope_as = personality_temp_trait
-					root = {
-						remove_trait = scope:personality_temp_trait
+					remove_trait = scope:temp_trait
 				}
 				random_trait = {
 					limit = {
-						root.rite = {
-							trait_is_virtue_rite = prev
+						root.faith = {
+							trait_is_virtue = prev
 						}
 						NOT = {
 							root = {
 								has_trait = prev
 							}
 						}
-has_trait_category = personality
 					}
 					save_temporary_scope_as = temp_trait
 				}
 				root = {
 					add_trait = scope:temp_trait
-}
 				}
 			}
 		}

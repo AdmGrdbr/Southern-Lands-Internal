@@ -1,0 +1,41 @@
+﻿##########################################
+# Woods - Trees and Lumber
+# Determines where various trees grow and, as a result, where products made from them is likely to be found
+##########################################
+### AUS_TODO Regions
+artifact_feature_gumwood_trigger = {
+	exists = scope:wealth
+	artifact_value_trigger = { VALUE = scope:wealth MIN = 0 MAX = 50 }
+	artifact_region_trigger = { CHARACTER = scope:owner REGION = world_australia }
+}
+
+artifact_feature_eucalyptus_trigger = {
+	exists = scope:wealth
+	artifact_value_trigger = { VALUE = scope:wealth MIN = 0 MAX = 50 }
+	artifact_region_trigger = { CHARACTER = scope:owner REGION = world_australia }
+}
+
+artifact_feature_paperbark_trigger = {
+	exists = scope:wealth
+	artifact_value_trigger = { VALUE = scope:wealth MIN = 0 MAX = 50 }
+	artifact_region_trigger = { CHARACTER = scope:owner REGION = world_australia }
+}
+
+artifact_feature_banksia_trigger = {
+	exists = scope:wealth
+	artifact_value_trigger = { VALUE = scope:wealth MIN = 0 MAX = 50 }
+	artifact_region_trigger = { CHARACTER = scope:owner REGION = world_australia }
+}
+
+artifact_feature_bottletree_trigger = {
+	exists = scope:wealth
+	artifact_value_trigger = { VALUE = scope:wealth MIN = 0 MAX = 50 }
+	artifact_region_trigger = { CHARACTER = scope:owner REGION = world_australia }
+}
+
+artifact_feature_bloodwood_trigger = {
+	exists = scope:wealth
+	artifact_value_trigger = { VALUE = scope:wealth MIN = 0 MAX = 50 }
+	artifact_region_trigger = { CHARACTER = scope:owner REGION = world_australia }
+}
+

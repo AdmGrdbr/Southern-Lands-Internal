@@ -109,30 +109,30 @@ ep3_governor_yearly.3001 = {
 	theme = administrative
 	override_background = {
 		trigger = {
-			has_variable = {
-				name = domicile_new_built_garden
-				name = domicile_new_built_garden_leisure
-				name = domicile_new_built_garden_fruit
+			OR = {
+				has_character_flag = domicile_new_built_garden
+				has_character_flag = domicile_new_built_garden_leisure
+				has_character_flag = domicile_new_built_garden_fruit
 			}
 		}
 		reference = garden
 	}
 	override_background = {
 		trigger = {
-			has_variable = {
-				name = domicile_new_built_garden
-				name = domicile_new_built_garden_leisure
-				name = domicile_new_built_garden_fruit
+			OR = {
+				has_character_flag = domicile_new_built_garden
+				has_character_flag = domicile_new_built_garden_leisure
+				has_character_flag = domicile_new_built_garden_fruit
 			}
 		}
 		reference = garden
 	}
 	override_background = {
 		trigger = {
-			has_variable = {
-				name = domicile_new_built_grazing_land
-				name = domicile_new_built_horse_pasture
-				name = domicile_new_built_camel_pasture
+			OR = {
+				has_character_flag = domicile_new_built_grazing_land
+				has_character_flag = domicile_new_built_horse_pasture
+				has_character_flag = domicile_new_built_camel_pasture
 			}
 			scope:root_domicile_province = {
 				OR = {
@@ -148,10 +148,10 @@ ep3_governor_yearly.3001 = {
 	}
 	override_background = {
 		trigger = {
-			has_variable = {
-				name = domicile_new_built_grazing_land
-				name = domicile_new_built_horse_pasture
-				name = domicile_new_built_camel_pasture
+			OR = {
+				has_character_flag = domicile_new_built_grazing_land
+				has_character_flag = domicile_new_built_horse_pasture
+				has_character_flag = domicile_new_built_camel_pasture
 			}
 			scope:root_domicile_province = {
 				OR = {
@@ -166,10 +166,10 @@ ep3_governor_yearly.3001 = {
 	}
 	override_background = {
 		trigger = {
-			has_variable = {
-				name = domicile_new_built_grazing_land
-				name = domicile_new_built_horse_pasture
-				name = domicile_new_built_camel_pasture
+			OR = {
+				has_character_flag = domicile_new_built_grazing_land
+				has_character_flag = domicile_new_built_horse_pasture
+				has_character_flag = domicile_new_built_camel_pasture
 			}
 			scope:root_domicile_province = {
 				OR = {
@@ -185,13 +185,13 @@ ep3_governor_yearly.3001 = {
 	#Farm/orchard type ones
 	override_background = {
 		trigger = {
-			has_none_of_variables = {
-				name = domicile_new_built_grazing_land
-				name = domicile_new_built_horse_pasture
-				name = domicile_new_built_camel_pasture
-				name = domicile_new_built_garden
-				name = domicile_new_built_garden_leisure
-				name = domicile_new_built_garden_fruit
+			NOR = {
+				has_character_flag = domicile_new_built_grazing_land
+				has_character_flag = domicile_new_built_horse_pasture
+				has_character_flag = domicile_new_built_camel_pasture
+				has_character_flag = domicile_new_built_garden
+				has_character_flag = domicile_new_built_garden_leisure
+				has_character_flag = domicile_new_built_garden_fruit
 			}
 			scope:root_domicile_province = {
 				OR = {
@@ -207,13 +207,13 @@ ep3_governor_yearly.3001 = {
 	}
 	override_background = {
 		trigger = {
-			has_none_of_variables = {
-				name = domicile_new_built_grazing_land
-				name = domicile_new_built_horse_pasture
-				name = domicile_new_built_camel_pasture
-				name = domicile_new_built_garden
-				name = domicile_new_built_garden_leisure
-				name = domicile_new_built_garden_fruit
+			NOR = {
+				has_character_flag = domicile_new_built_grazing_land
+				has_character_flag = domicile_new_built_horse_pasture
+				has_character_flag = domicile_new_built_camel_pasture
+				has_character_flag = domicile_new_built_garden
+				has_character_flag = domicile_new_built_garden_leisure
+				has_character_flag = domicile_new_built_garden_fruit
 			}
 			scope:root_domicile_province = {
 				NOR = {
@@ -242,12 +242,12 @@ ep3_governor_yearly.3001 = {
 
 	trigger = {
 		has_ep3_dlc_trigger = yes
-		government_has_mechanic = administrative
+		government_has_flag = government_is_administrative
 		any_held_title = {
 			is_noble_family_title = yes
 		}
 		domicile.domicile_location.county.holder = {
-			government_has_mechanic = administrative
+			government_has_flag = government_is_administrative
 			governor_efficiency <= 0.75
 			NOR = {
 				this = root
@@ -371,7 +371,7 @@ ep3_governor_yearly.3001 = {
 			}
 		}
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = minor_stress_impact_loss
 			content = major_stress_impact_gain
 			humble = medium_stress_impact_gain
@@ -482,7 +482,7 @@ ep3_governor_yearly.3001 = {
 			}
 		}
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			content = medium_stress_impact_gain
 			humble = medium_stress_impact_gain
 			just = medium_stress_impact_gain
@@ -523,7 +523,7 @@ ep3_governor_yearly.3001 = {
 			opinion = 20
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = minor_stress_impact_gain
 			arbitrary = minor_stress_impact_gain
 			ambitious = minor_stress_impact_gain
@@ -828,7 +828,7 @@ ep3_governor_yearly.3002 = {
 		add_character_flag = governor_accuses_crime
 		
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			vengeful = minor_stress_impact_loss
 			just = medium_stress_impact_gain
 			honest = medium_stress_impact_gain
@@ -909,7 +909,7 @@ ep3_governor_yearly.3002 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			compassionate = medium_stress_impact_gain
 			content = minor_stress_impact_gain
 			generous = minor_stress_impact_gain
@@ -990,7 +990,7 @@ ep3_governor_yearly.3002 = {
 		}
 		add_character_flag = governor_scandalizes
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			forgiving = minor_stress_impact_gain
 			generous = miniscule_stress_impact_gain
 			arbitrary = miniscule_stress_impact_gain
@@ -1064,7 +1064,7 @@ ep3_governor_yearly.3002 = {
 		}
 		add_character_flag = governor_backs_down
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			vengeful = medium_stress_impact_gain
 			diligent = minor_stress_impact_gain
 			greedy = miniscule_stress_impact_gain
@@ -1152,11 +1152,11 @@ ep3_governor_yearly.3003 = {
 	
 	trigger = {
 		scope:governor = {
-			has_variable = {
-				name = governor_accuses_crime
-				name = governor_uses_force
-				name = governor_scandalizes
-				name = governor_backs_down
+			OR = {
+				has_character_flag = governor_accuses_crime
+				has_character_flag = governor_uses_force
+				has_character_flag = governor_scandalizes
+				has_character_flag = governor_backs_down
 			}
 			is_alive = yes
 		}
@@ -1724,7 +1724,7 @@ ep3_governor_yearly.3010 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			brave = miniscule_stress_impact_loss
 			diligent = minor_stress_impact_loss
 			craven = medium_stress_impact_gain
@@ -1907,7 +1907,7 @@ ep3_governor_yearly.3010 = {
 				opinion = -25
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			ambitious = miniscule_stress_impact_loss
 			forgiving = medium_stress_impact_gain
 			content = major_stress_impact_gain
@@ -1997,7 +1997,7 @@ ep3_governor_yearly.3010 = {
 			modifier = ep3_exploited_weak_master_modifier
 			years = 10
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = minor_stress_impact_loss
 			just = major_stress_impact_gain
 			diligent = major_stress_impact_gain
@@ -2026,7 +2026,7 @@ ep3_governor_yearly.3010 = {
 		name = ep3_governor_yearly.3010.d
 		add_piety = medium_piety_gain
 		remove_short_term_gold = minor_gold_value
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = minor_stress_impact_loss
 			greedy = minor_stress_impact_gain
 			ambitious = minor_stress_impact_gain
@@ -2075,7 +2075,7 @@ ep3_governor_yearly.3011 = {
 				ep3_governor_yearly_3010_war_aid_effect = yes
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			craven = miniscule_stress_impact_loss
 			trusting = miniscule_stress_impact_loss
 			stubborn = medium_stress_impact_gain
@@ -2088,7 +2088,7 @@ ep3_governor_yearly.3011 = {
 	option = {
 		name = ep3_governor_yearly.3011.b
 		scope:governor = { add_character_flag = governor_war_aid_deal_failed }
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			craven = medium_stress_impact_gain
 			trusting = minor_stress_impact_gain
 			generous = minor_stress_impact_gain
@@ -2227,7 +2227,7 @@ ep3_governor_yearly.3020 = {
 			valid_for_byz_emperor_content_trigger = yes
 			save_temporary_scope_as = emperor_temp
 			legitimacy_level < 5
-			government_has_mechanic = administrative
+			government_has_flag = government_is_administrative
 			top_liege = this
 			OR = {
 				#Emperor has criminal trait
@@ -2236,8 +2236,8 @@ ep3_governor_yearly.3020 = {
 					NOT = {
 						root = { is_incestuous_trigger = yes }
 					}
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:incestuous RITE = scope:emperor_temp.rite GENDER_CHARACTER = scope:emperor_temp }
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:incestuous RITE = root.rite GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:incestuous FAITH = scope:emperor_temp.faith GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:incestuous FAITH = root.faith GENDER_CHARACTER = scope:emperor_temp }
 				}
 				AND = {
 					has_trait = kinslayer
@@ -2250,8 +2250,8 @@ ep3_governor_yearly.3020 = {
 					NOT = {
 						root = { has_trait = adulterer }
 					}
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:adulterer RITE = scope:emperor_temp.rite GENDER_CHARACTER = scope:emperor_temp }
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:adulterer RITE = root.rite GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:adulterer FAITH = scope:emperor_temp.faith GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:adulterer FAITH = root.faith GENDER_CHARACTER = scope:emperor_temp }
 				}
 				AND = {
 					has_trait = fornicator
@@ -2263,24 +2263,24 @@ ep3_governor_yearly.3020 = {
 							}
 						}
 					}
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:fornicator RITE = scope:emperor_temp.rite GENDER_CHARACTER = scope:emperor_temp }
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:fornicator RITE = root.rite GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:fornicator FAITH = scope:emperor_temp.faith GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:fornicator FAITH = root.faith GENDER_CHARACTER = scope:emperor_temp }
 				}
 				AND = {
 					has_trait = deviant
 					NOT = {
 						root = { is_deviant_trigger = yes }
 					}
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:deviant RITE = scope:emperor_temp.rite GENDER_CHARACTER = scope:emperor_temp }
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:deviant RITE = root.rite GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:deviant FAITH = scope:emperor_temp.faith GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:deviant FAITH = root.faith GENDER_CHARACTER = scope:emperor_temp }
 				}
 				AND = {
 					has_trait = witch
 					NOT = {
 						root = { is_witch_trigger = yes }
 					}
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:witch RITE = scope:emperor_temp.rite GENDER_CHARACTER = scope:emperor_temp }
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:witch RITE = root.rite GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:witch FAITH = scope:emperor_temp.faith GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:witch FAITH = root.faith GENDER_CHARACTER = scope:emperor_temp }
 				}
 				AND = {
 					has_trait = sodomite
@@ -2292,23 +2292,24 @@ ep3_governor_yearly.3020 = {
 							}
 						}
 					}
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:sodomite RITE = scope:emperor_temp.rite GENDER_CHARACTER = scope:emperor_temp }
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:sodomite RITE = root.rite GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:sodomite FAITH = scope:emperor_temp.faith GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:sodomite FAITH = root.faith GENDER_CHARACTER = scope:emperor_temp }
 				}
 				AND = {
 					has_trait = cannibal
 					NOT = {
 						root = { is_cannibal_trigger = yes }
 					}
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:cannibal RITE = scope:emperor_temp.rite GENDER_CHARACTER = scope:emperor_temp }
-					trait_is_criminal_in_rite_trigger = { TRAIT = trait:cannibal RITE = root.rite GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:cannibal FAITH = scope:emperor_temp.faith GENDER_CHARACTER = scope:emperor_temp }
+					trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:cannibal FAITH = root.faith GENDER_CHARACTER = scope:emperor_temp }
 				}
 				AND = {
 					root.culture = {
 						has_cultural_parameter = physical_disfigurement_blocks_inheritance
 					}
 					OR = {
-						is_eunuch_trigger = yes
+						has_trait = eunuch_1
+						has_trait = beardless_eunuch
 						has_trait = blind
 						has_trait = maimed
 						has_trait = one_eyed
@@ -2345,8 +2346,8 @@ ep3_governor_yearly.3020 = {
 						NOT = {
 							root = { is_incestuous_trigger = yes }
 						}
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:incestuous RITE = scope:emperor.rite GENDER_CHARACTER = scope:emperor }
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:incestuous RITE = root.rite GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:incestuous FAITH = scope:emperor.faith GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:incestuous FAITH = root.faith GENDER_CHARACTER = scope:emperor }
 					}
 					random_character_trait = {
 						limit = {
@@ -2379,8 +2380,8 @@ ep3_governor_yearly.3020 = {
 						NOT = {
 							root = { has_trait = adulterer }
 						}
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:adulterer RITE = scope:emperor.rite GENDER_CHARACTER = scope:emperor }
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:adulterer RITE = root.rite GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:adulterer FAITH = scope:emperor.faith GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:trait:adulterer FAITH = root.faith GENDER_CHARACTER = scope:emperor }
 					}
 					random_character_trait = {
 						limit = {
@@ -2400,8 +2401,8 @@ ep3_governor_yearly.3020 = {
 								}
 							}
 						}
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:fornicator RITE = scope:emperor.rite GENDER_CHARACTER = scope:emperor }
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:fornicator RITE = root.rite GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:fornicator FAITH = scope:emperor.faith GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:fornicator FAITH = root.faith GENDER_CHARACTER = scope:emperor }
 					}
 					random_character_trait = {
 						limit = {
@@ -2416,8 +2417,8 @@ ep3_governor_yearly.3020 = {
 						NOT = {
 							root = { is_deviant_trigger = yes }
 						}
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:deviant RITE = scope:emperor.rite GENDER_CHARACTER = scope:emperor }
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:deviant RITE = root.rite GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:deviant FAITH = scope:emperor.faith GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:deviant FAITH = root.faith GENDER_CHARACTER = scope:emperor }
 					}
 					random_character_trait = {
 						limit = {
@@ -2432,8 +2433,8 @@ ep3_governor_yearly.3020 = {
 						NOT = {
 							root = { is_witch_trigger = yes }
 						}
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:witch RITE = scope:emperor.rite GENDER_CHARACTER = scope:emperor }
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:witch RITE = root.rite GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:witch FAITH = scope:emperor.faith GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:witch FAITH = root.faith GENDER_CHARACTER = scope:emperor }
 					}
 					random_character_trait = {
 						limit = {
@@ -2453,8 +2454,8 @@ ep3_governor_yearly.3020 = {
 								}
 							}
 						}
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:sodomite RITE = scope:emperor.rite GENDER_CHARACTER = scope:emperor }
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:sodomite RITE = root.rite GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:sodomite FAITH = scope:emperor.faith GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:sodomite FAITH = root.faith GENDER_CHARACTER = scope:emperor }
 					}
 					random_character_trait = {
 						limit = {
@@ -2469,8 +2470,8 @@ ep3_governor_yearly.3020 = {
 						NOT = {
 							root = { is_cannibal_trigger = yes }
 						}
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:cannibal RITE = scope:emperor.rite GENDER_CHARACTER = scope:emperor }
-						trait_is_criminal_in_rite_trigger = { TRAIT = trait:cannibal RITE = root.rite GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:cannibal FAITH = scope:emperor.faith GENDER_CHARACTER = scope:emperor }
+						trait_is_criminal_in_faith_trigger = { TRAIT = trait:cannibal FAITH = root.faith GENDER_CHARACTER = scope:emperor }
 					}
 					random_character_trait = {
 						limit = {
@@ -2588,7 +2589,7 @@ ep3_governor_yearly.3020 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			honest = medium_stress_impact_gain
 			trusting = minor_stress_impact_gain
 			compassionate = minor_stress_impact_gain
@@ -2697,7 +2698,7 @@ ep3_governor_yearly.3020 = {
 				days = 1
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = miniscule_stress_impact_loss
 			just = miniscule_stress_impact_loss
 			craven = medium_stress_impact_gain
@@ -2766,7 +2767,7 @@ ep3_governor_yearly.3020 = {
 		else = {
 			add_gold = tiny_gold_value
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			vengeful = minor_stress_impact_gain
 			paranoid = minor_stress_impact_gain
 			sadistic = minor_stress_impact_gain
@@ -2867,7 +2868,7 @@ ep3_governor_yearly.3021 = {
 		}
 		custom_tooltip = ep3_governor_yearly.3021.blocker
 		add_prestige = medium_prestige_loss
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = miniscule_stress_impact_loss
 			humble = miniscule_stress_impact_loss
 			arrogant = major_stress_impact_gain
@@ -2897,7 +2898,7 @@ ep3_governor_yearly.3021 = {
 	#Impertinence!
 	option = {
 		name = ep3_governor_yearly.3021.b
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			humble = miniscule_stress_impact_gain
 			zealous = miniscule_stress_impact_gain
 			trusting = miniscule_stress_impact_gain
@@ -2979,7 +2980,7 @@ ep3_governor_yearly.3030 = {
 	trigger = {
 		basic_is_valid_for_yearly_events_trigger = yes
 		is_landed = yes
-		government_has_mechanic = administrative
+		government_allows = administrative
 		top_liege != this
 		years_from_game_start >= 4
 		is_at_war = no
@@ -3106,7 +3107,7 @@ ep3_governor_yearly.3030 = {
 		else = {
 			add_martial_lifestyle_xp = medium_lifestyle_xp
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			lazy = major_stress_impact_gain
 			compassionate = medium_stress_impact_gain
 			content = major_stress_impact_gain
@@ -3152,7 +3153,7 @@ ep3_governor_yearly.3030 = {
 			modifier = ep3_peaceful_administrator_modifier
 			years = 10
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			lazy = minor_stress_impact_gain
 			paranoid = major_stress_impact_gain
 			wrathful = medium_stress_impact_gain
@@ -3229,7 +3230,7 @@ ep3_governor_yearly.3030 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			diligent = minor_stress_impact_gain
 			impatient = minor_stress_impact_gain
 			callous = medium_stress_impact_gain
@@ -3320,7 +3321,7 @@ ep3_governor_yearly.3040 = {
 		top_liege = {
 		 	is_imprisoned = no
 		 	legitimacy_level >= 4
-			government_has_flag = government_is_administrative
+			has_government = administrative_government
 		}
 		age >= 12
 	}
@@ -3506,7 +3507,7 @@ ep3_governor_yearly.3040 = {
 		
 		dynasty = { add_dynasty_prestige = 25 }
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			paranoid = minor_stress_impact_gain
 			shy = minor_stress_impact_gain
 			content = minor_stress_impact_gain
@@ -3581,7 +3582,7 @@ ep3_governor_yearly.3040 = {
 		}
 		change_influence = minor_influence_gain
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			impatient = medium_stress_impact_gain
 			just = minor_stress_impact_gain
 			honest = minor_stress_impact_gain
@@ -3947,7 +3948,7 @@ ep3_governor_yearly.3040 = {
 		}
 		remove_short_term_gold = minor_gold_value
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			trusting = medium_stress_impact_gain
 			humble = minor_stress_impact_gain
 			generous = minor_stress_impact_gain
@@ -4365,7 +4366,7 @@ ep3_governor_yearly.3040 = {
 				size = 2
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = minor_stress_impact_gain
 			arrogant = minor_stress_impact_gain
 		}
@@ -4408,22 +4409,6 @@ ep3_governor_yearly.3040 = {
 	}
 }
 
-scripted_trigger ep3_governor_yearly_3050_emperor_trigger = {
-	OR = {
-		has_trait = lunatic
-		has_trait = possessed
-		has_trait = eccentric
-		AND = {
-			has_trait = witch
-			NOT = {
-				root.rite = {
-					rite_has_parameter = witchcraft_accepted
-				}
-			}
-		}
-	}
-}
-
 #####################################
 # God Appointed... Him?				#
 # by Jason Cantalini				#
@@ -4435,18 +4420,7 @@ ep3_governor_yearly.3050 = {
 	type = character_event
 	title = ep3_governor_yearly.3050.t
 	desc = {
-		first_valid = {
-			triggered_desc = {
-				trigger = {
-					scope:emperor = {
-						ep3_governor_yearly_3050_emperor_trigger = yes
-					}
-				}
-				desc = ep3_governor_yearly.3050.desc_strange_intro
-			}
 		desc = ep3_governor_yearly.3050.desc
-		}
-		
 		first_valid = {
 			#Emperor is a mess
 			triggered_desc = {
@@ -4495,9 +4469,9 @@ ep3_governor_yearly.3050 = {
 					has_graphical_mediterranean_culture_group_trigger = yes 
 				}
 			}
-			has_none_of_variables = {
-				name = demon_emperor_cruel
-				name = demon_emperor_generic
+			NOR = {
+				has_character_flag = demon_emperor_cruel
+				has_character_flag = demon_emperor_generic
 			}
 		}
 		reference = ep3_byzantine_feast
@@ -4512,9 +4486,9 @@ ep3_governor_yearly.3050 = {
 					has_graphical_mediterranean_culture_group_trigger = yes 
 				}
 			}
-			has_none_of_variables = {
-				name = demon_emperor_cruel
-				name = demon_emperor_generic
+			NOR = {
+				has_character_flag = demon_emperor_cruel
+				has_character_flag = demon_emperor_generic
 			}
 		}
 		reference = corridor_night
@@ -4540,7 +4514,6 @@ ep3_governor_yearly.3050 = {
 				}
 			}
 			animation = aggressive_unarmed
-			camera = camera_event_table_left_forward
 		}
 		triggered_animation = {
 			trigger = {
@@ -4557,7 +4530,6 @@ ep3_governor_yearly.3050 = {
 				}
 			}
 			animation = paranoia
-			camera = camera_event_table_left_forward
 		}
 		triggered_animation = {
 			trigger = {
@@ -4566,7 +4538,6 @@ ep3_governor_yearly.3050 = {
 				}
 			}
 			animation = manic
-			camera = camera_event_table_left_forward
 		}
 		triggered_animation = {
 			trigger = {
@@ -4575,7 +4546,6 @@ ep3_governor_yearly.3050 = {
 				}
 			}
 			animation = eccentric
-			camera = camera_event_table_left_forward
 		}
 	}
 	lower_right_portrait = scope:faith_head
@@ -4589,16 +4559,8 @@ ep3_governor_yearly.3050 = {
 		}
 		is_at_war = no
 		top_liege = {
-is_imprisoned = no
 			has_legitimacy = yes
-#Either quite illegitimate for an emperor... or people do actually speak already of their strangeness
-			OR = {
 		 	legitimacy_level < 2
-AND = {
-					legitimacy_level < 5
-					ep3_governor_yearly_3050_emperor_trigger = yes 
-				}
-			}
 		 	age >= 8
 		}
 		age >= 12
@@ -4609,16 +4571,8 @@ AND = {
 		modifier = {
 			factor = 3
 			top_liege = {
-			 	has_legitimacy = yes
+			 	is_imprisoned = no
 			 	legitimacy_level < 1
-			}
-		}
-modifier = {
-			factor = 3
-			top_liege = {
-			 	has_legitimacy = yes
-			 	legitimacy_level < 3
-			 	ep3_governor_yearly_3050_emperor_trigger = yes
 			}
 		}
 	}
@@ -4729,9 +4683,6 @@ modifier = {
 						scope:emperor = {
 							is_adult = yes
 						}
-						root = {
-							is_ai = no
-						}
 					}
 					scope:emperor = { add_character_flag = is_naked }
 				}
@@ -4803,7 +4754,7 @@ modifier = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			paranoid = minor_stress_impact_loss
 			eccentric = minor_stress_impact_loss
 			cynical = major_stress_impact_gain
@@ -5036,7 +4987,7 @@ modifier = {
 		}
 		add_trait = disloyal
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			disloyal = minor_stress_impact_loss
 			loyal = medium_stress_impact_gain
 			just = major_stress_impact_gain
@@ -5045,7 +4996,7 @@ modifier = {
 			content = medium_stress_impact_gain
 		}
 		ai_chance = {
-			base = 100
+			base = 150
 			ai_value_modifier = {
 				ai_greed = 1
 				ai_boldness = 1
@@ -5114,7 +5065,7 @@ modifier = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			loyal = miniscule_stress_impact_loss
 			arbitrary = major_stress_impact_gain
 			paranoid = medium_stress_impact_gain
@@ -5122,7 +5073,7 @@ modifier = {
 			deceitful = minor_stress_impact_gain
 		}
 		ai_chance = {
-			base = 50
+			base = 100
 			ai_value_modifier = {
 				ai_honor = 2
 				ai_compassion = 0.5
@@ -5146,12 +5097,6 @@ modifier = {
 				opinion = {
 					target = scope:emperor
 					value > 70
-				}
-			}
-			modifier = {
-				add = -50
-				scope:emperor = {
-					ep3_governor_yearly_3050_emperor_trigger = yes
 				}
 			}
 			modifier = {
@@ -5203,7 +5148,7 @@ modifier = {
 			add_prestige = minor_prestige_loss
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			diligent = medium_stress_impact_gain
 			just = minor_stress_impact_gain
 			honest = minor_stress_impact_gain
@@ -5243,11 +5188,10 @@ modifier = {
 					has_trait = just
 					has_trait = honest
 					has_trait = humble
-					has_trait = diligent
+				}
 				opinion = {
 					target = scope:emperor
 					value >= 80
-					}
 				}
 			}
 		}
@@ -5271,6 +5215,7 @@ modifier = {
 # by Jason Cantalini				#
 # 3060	 							#
 #####################################
+
 #Admin Imperial Succession event
 ep3_governor_yearly.3060 = {
 	type = character_event
@@ -5509,6 +5454,15 @@ ep3_governor_yearly.3060 = {
 		camera = camera_event_right_forward
 	}
 	lower_right_portrait = scope:previous_holder
+	trigger = {
+		exists = scope:emperor
+		scope:emperor = {
+			is_alive = yes
+		}
+		top_liege ?= {
+			this = scope:emperor
+		}
+	}
 	immediate = {
 		play_sound_effect = "event:/DLC/EP3/SFX/Stingers/Byzantine_Flavor/ep3_mx_sting_byzantineflavor_become_emperor"
 		tgp_save_realm_ceremonial_liege_effect = yes
@@ -5584,13 +5538,7 @@ ep3_governor_yearly.3060 = {
 				}
 			}
 			add_gold = medium_gold_value
-if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = medium_influence_gain
-}
-			else = {
-				add_piety = medium_piety_gain
-			}
 			custom_tooltip = ep3_succession_high_legitimacy_tooltip
 		}
 		else_if = {
@@ -5600,13 +5548,7 @@ if = {
 				}
 			}
 			add_gold = medium_gold_value
-if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = minor_influence_gain
-}
-			else = {
-				add_piety = minor_piety_gain
-			}
 			custom_tooltip = ep3_succession_high_legitimacy_tooltip
 		}
 		else_if = {
@@ -5662,13 +5604,7 @@ if = {
 				}
 			}
 			add_gold = tiny_gold_value
-if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = miniscule_influence_loss
-}
-			else = {
-				add_piety = miniscule_piety_loss
-			}
 			custom_tooltip = ep3_succession_low_legitimacy_tooltip
 		}
 		hidden_effect = {
@@ -5684,13 +5620,13 @@ if = {
 					legitimacy_level <= 1
 				}
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = minor_stress_impact_loss
 				greedy = miniscule_stress_impact_loss
 			}
 		}
 		else = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = medium_stress_impact_loss
 				greedy = miniscule_stress_impact_loss
 			}
@@ -5848,13 +5784,7 @@ if = {
 					}
 				}
 			}
-			if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = major_influence_loss
-			}
-			else = {
-				add_piety = major_piety_loss
-			}
 			scope:emperor = {
 				add_opinion = {
 					modifier = opposition_opinion
@@ -5917,13 +5847,7 @@ if = {
 					}
 				}
 			}
-			if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = medium_influence_loss
-			}
-			else = {
-				add_piety = medium_piety_loss
-			}
 			scope:emperor = {
 				add_opinion = {
 					modifier = opposition_opinion
@@ -5984,13 +5908,7 @@ if = {
 				}
 			}
 			add_prestige = medium_prestige_gain
-			if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = miniscule_influence_gain
-			}
-			else = {
-				add_piety = miniscule_piety_gain
-			}
 			scope:emperor = {
 				add_opinion = {
 					modifier = opposition_opinion
@@ -6024,13 +5942,7 @@ if = {
 				}
 			}
 			add_prestige = minor_prestige_gain
-			if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = minor_influence_gain
-			}
-			else = {
-				add_piety = minor_piety_gain
-			}
 			scope:emperor = {
 				add_opinion = {
 					modifier = opposition_opinion
@@ -6064,13 +5976,7 @@ if = {
 				}
 			}
 			add_prestige = miniscule_prestige_gain
-			if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = medium_influence_gain
-			}
-			else = {
-				add_piety = medium_piety_gain
-			}
 			scope:emperor = {
 				add_opinion = {
 					modifier = opposition_opinion
@@ -6081,13 +5987,7 @@ if = {
 			custom_tooltip = ep3_succession_low_legitimacy_tooltip
 		}
 		else = {
-			if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = medium_influence_gain
-			}
-			else = {
-				add_piety = medium_piety_gain
-			}
 			scope:emperor = {
 				add_opinion = {
 					modifier = opposition_opinion
@@ -6111,7 +6011,7 @@ if = {
 					legitimacy_level >= 4
 				}
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				trusting = medium_stress_impact_gain
 				content = medium_stress_impact_gain
 				paranoid = medium_stress_impact_gain
@@ -6121,7 +6021,7 @@ if = {
 			}
 		}
 		else = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				loyal = medium_stress_impact_gain
 			}
 		}
@@ -6293,13 +6193,7 @@ if = {
 					legitimacy_level >= 5
 				}
 			}
-			if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = medium_influence_gain
-			}
-			else = {
-				add_piety = medium_piety_gain
-			}
 			custom_tooltip = ep3_succession_high_legitimacy_tooltip
 		}
 		else_if = {
@@ -6313,13 +6207,7 @@ if = {
 				target = scope:emperor
 				opinion = 10
 			}
-			if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = minor_influence_gain
-			}
-			else = {
-				add_piety = minor_piety_gain
-			}
 			custom_tooltip = ep3_succession_high_legitimacy_tooltip
 		}
 		else_if = {
@@ -6328,13 +6216,7 @@ if = {
 					legitimacy_level >= 3
 				}
 			}
-			if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = miniscule_influence_loss
-			}
-			else = {
-				add_piety = miniscule_piety_loss
-			}
 			reverse_add_opinion = {
 				modifier = support_opinion
 				target = scope:emperor
@@ -6347,13 +6229,7 @@ if = {
 					legitimacy_level >= 2
 				}
 			}
-			if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = minor_influence_loss
-			}
-			else = {
-				add_piety = minor_piety_loss
-			}
 			scope:emperor = {
 				add_opinion = {
 					modifier = support_opinion
@@ -6375,13 +6251,7 @@ if = {
 					opinion = 30
 				}
 			}
-			if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = medium_influence_loss
-			}
-			else = {
-				add_piety = medium_piety_loss
-			}
 			custom_tooltip = ep3_succession_low_legitimacy_tooltip
 		}
 		else = {
@@ -6392,13 +6262,7 @@ if = {
 					opinion = 50
 				}
 			}
-			if = {
-				limit = { government_has_flag = government_has_influence }
 			change_influence = major_influence_loss
-			}
-			else = {
-				add_piety = major_piety_loss
-			}
 			custom_tooltip = ep3_succession_low_legitimacy_tooltip
 		}
 		hidden_effect = {
@@ -6414,7 +6278,7 @@ if = {
 					legitimacy_level <= 1
 				}
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				arrogant = medium_stress_impact_gain
 				paranoid = medium_stress_impact_gain
 				craven = medium_stress_impact_gain
@@ -6424,7 +6288,7 @@ if = {
 			}
 		}
 		else = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				disloyal = medium_stress_impact_gain
 			}
 		}
@@ -6667,7 +6531,7 @@ ep3_governor_yearly.3070 = {
 	
 	trigger = {
 		top_liege != this
-		government_has_mechanic = administrative
+		government_allows = administrative
 		OR = {
 			AND = {
 				is_landed = yes
@@ -7020,6 +6884,7 @@ ep3_governor_yearly.3070 = {
 					limit = {
 						ep3_governor_yearly_3070_close_governor_trigger = yes
 						save_temporary_scope_as = temp_vassal
+						ep3_governor_yearly_3070_close_governor_trigger = yes
 						"scope:liege.capital_province.squared_distance(scope:temp_vassal.capital_province)" < 25000
 					}
 					save_scope_as = close_governor
@@ -7054,7 +6919,7 @@ ep3_governor_yearly.3070 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			fickle = minor_stress_impact_gain
 			ambitious = minor_stress_impact_gain
 			arrogant = minor_stress_impact_gain
@@ -7120,7 +6985,7 @@ ep3_governor_yearly.3070 = {
 			}
 		}
 		remove_short_term_gold = minor_gold_value
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			stubborn = minor_stress_impact_gain
 			lazy = medium_stress_impact_gain
 			content = medium_stress_impact_gain
@@ -7165,7 +7030,7 @@ ep3_governor_yearly.3070 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			humble = medium_stress_impact_gain
 			content = medium_stress_impact_gain
 			patient = medium_stress_impact_gain
@@ -7230,7 +7095,7 @@ ep3_governor_yearly.3070 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = minor_stress_impact_gain
 		}
 		ai_chance = {
@@ -7319,7 +7184,7 @@ ep3_governor_yearly.3070 = {
 					culture = scope:liege.culture
 				}
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = medium_stress_impact_loss
 				impatient = minor_stress_impact_gain
 				ambitious = medium_stress_impact_gain
@@ -7328,7 +7193,7 @@ ep3_governor_yearly.3070 = {
 			}
 		}
 		else = {
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				base = minor_stress_impact_loss
 				impatient = minor_stress_impact_gain
 				ambitious = medium_stress_impact_gain
@@ -7680,7 +7545,7 @@ ep3_governor_yearly.3080 = {
 			}
 		}
 		increase_governance_effect = { VALUE = 5 }
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			diligent = miniscule_stress_impact_loss
 			impatient = medium_stress_impact_gain
 			fickle = minor_stress_impact_gain
@@ -7711,7 +7576,7 @@ ep3_governor_yearly.3080 = {
 			desc = ep3_anxious_for_new_assignment_desc
 		}
 		custom_tooltip = ep3_anxious_for_new_assignment_tooltip
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			diligent = medium_stress_impact_gain
 			just = medium_stress_impact_gain
 			humble = minor_stress_impact_gain
@@ -7819,7 +7684,7 @@ ep3_governor_yearly.3080 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			craven = medium_stress_impact_gain
 			lazy = medium_stress_impact_gain
 		}
@@ -7920,7 +7785,7 @@ ep3_governor_yearly.3080 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			craven = minor_stress_impact_gain
 			lazy = medium_stress_impact_gain
 		}
@@ -7971,7 +7836,7 @@ ep3_governor_yearly.3080 = {
 	#Whaddaya gonna do *shrug*
 	option = {
 		name = ep3_governor_yearly.3080.e
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_loss
 			diligent = minor_stress_impact_gain
 			paranoid = minor_stress_impact_gain
@@ -8083,7 +7948,7 @@ ep3_governor_yearly.3090 = {
 	trigger = {
 		age >= 8
 		top_liege != this
-		government_has_mechanic = administrative
+		government_allows = administrative
 		exists = domicile
 		trigger_if = {
 			limit = {
@@ -8261,7 +8126,7 @@ ep3_governor_yearly.3090 = {
 		add_gold = major_gold_value
 		change_influence = miniscule_influence_loss
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			generous = medium_stress_impact_gain
 			humble = minor_stress_impact_gain
 			compassionate = minor_stress_impact_gain
@@ -8332,7 +8197,7 @@ ep3_governor_yearly.3090 = {
 		}
 		remove_short_term_gold = minor_gold_value
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			impatient = minor_stress_impact_gain
 			fickle = minor_stress_impact_gain
 		}
@@ -8471,7 +8336,7 @@ ep3_governor_yearly.3090 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			shy = minor_stress_impact_gain
 			temperate = minor_stress_impact_gain
 		}
@@ -8604,11 +8469,11 @@ ep3_governor_yearly.3100 = {
 	
 	trigger = {
 		NOT = {
-			government_has_flag = government_is_celestial
+			has_government = celestial_government
 		}
 		age >= 12
 		top_liege != this
-		government_has_mechanic = administrative
+		government_allows = administrative
 		OR = {
 			is_landed = yes
 			is_landless_administrative = yes
@@ -8625,7 +8490,7 @@ ep3_governor_yearly.3100 = {
 			#Governors of empire suck
 			liege = {
 				any_vassal = {
-					government_has_mechanic = administrative
+					government_allows = administrative
 					is_landed = yes
 					add_to_temporary_list = admin_vassals
 				}
@@ -8936,7 +8801,7 @@ ep3_governor_yearly.3100 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = major_stress_impact_gain
 			diligent = major_stress_impact_loss
 			just = minor_stress_impact_loss
@@ -9096,7 +8961,7 @@ ep3_governor_yearly.3100 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			stubborn = miniscule_stress_impact_loss
 			shy = miniscule_stress_impact_gain
 			craven = minor_stress_impact_gain
@@ -9149,7 +9014,7 @@ ep3_governor_yearly.3100 = {
 			add_gold = minor_gold_value
 			add_prestige = medium_prestige_loss
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = miniscule_stress_impact_loss
 			just = medium_stress_impact_gain
 			generous = medium_stress_impact_gain
@@ -9272,7 +9137,7 @@ ep3_governor_yearly.3100 = {
 				add_trait = depressed_1
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			lazy = miniscule_stress_impact_loss
 			content = miniscule_stress_impact_loss
 			depressed_1 = miniscule_stress_impact_loss

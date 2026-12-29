@@ -2,7 +2,7 @@
     name = "Enfield" 
 
     dynasty = vic_crown
-    rite = sunraised
+    religion = sunraised
     culture = grampian
 
 	father = crown3
@@ -26,7 +26,7 @@ crown2 = {
     name = "Lee" 
 
     dynasty = vic_crown
-    rite = sunraised
+    religion = sunraised
     culture = grampian
 	
 	father = crown3
@@ -53,7 +53,7 @@ crown3 = {
     name = "Webley" 
 
     dynasty = vic_crown
-    rite = sunraised
+    religion = sunraised
     culture = murrayan
 
     trait = generous
@@ -73,7 +73,7 @@ goolwa0 = {
     female = yes
     dynasty = finniss
 	culture = malleer
-    rite = uniting_church
+    religion = uniting_church
     2646.1.1 = {
         birth = yes
     }
@@ -83,7 +83,7 @@ ngarrindjeri0 = {
 	name = "Owen"
     dynasty = karloan
 	culture = ngarrindjeri
-    rite = ngurunderi
+    religion = ngurunderi
     2646.1.1 = {
         birth = yes
     }
@@ -93,7 +93,7 @@ waikerie0 = {
 	name = "Sebastian"
     dynasty = finniss
 	culture = malleer
-    rite = uniting_church
+    religion = uniting_church
     2646.1.1 = {
         birth = yes
     }
@@ -103,7 +103,7 @@ kingsrobe0 = {
 	name = "Charles"
     dynasty = boothby
 	culture = malleer
-    rite = uniting_church
+    religion = uniting_church
     2646.1.1 = {
         birth = yes
     }
@@ -112,7 +112,7 @@ kingsrobe0 = {
 hindmarsh0 = {
     name = "Tucker"
     dynasty = lowan
-    rite = sunraised
+    religion = sunraised
     culture = grampian
     2622.8.14 = { birth = yes }
 }
@@ -122,7 +122,7 @@ eaglehawk0 = {
 	female = yes
 
     dynasty = eaglehawk
-    rite = uniting_church
+    religion = uniting_church
     culture = portman
 
     trait = stubborn
@@ -144,7 +144,7 @@ kincraig0 = {
     name = "Joseph" 
 
     dynasty = kincraig
-    rite = uniting_church
+    religion = uniting_church
     culture = grampian
 
     trait = lustful

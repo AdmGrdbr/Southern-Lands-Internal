@@ -66,9 +66,6 @@
 	valid = {
 		is_incapable = no
 		NOT = {
-			has_character_modifier = partially_mute_modifier
-		}
-		NOT = {
 			knows_language_of_culture = scope:target.culture
 		}
 		scope:target = {
@@ -76,7 +73,6 @@
 				exists = location
 				in_diplomatic_range = scope:owner
 			}
-			is_imprisoned = no
 		}
 	}
 
@@ -120,16 +116,6 @@
 			desc = SCHEME_CHAPLAIN_HELP_LEARNING_MODIFIER
 			exists = scope:owner.cp:councillor_court_chaplain
 			scope:owner.cp:councillor_court_chaplain.learning > 0
-		}
-
-		# PAM - Communal Identity
-		modifier = {
-			add = 20
-			desc = LEARN_LANGUAGE_COMMUNAL_IDENTITY_MODIFIER
-			scope:owner = {
-				has_personal_tenet_flag = tenet_communal_identity_language_devotion
-				rite ?= scope:target.rite
-			}
 		}
 		
 		modifier = {
@@ -425,26 +411,6 @@
 				}
 			}
 		}
-		if = {
-			limit = {
-				scope:target = { is_imprisoned = yes }
-			}
-			scope:target.imprisoner = {
-				save_scope_as = other_imprisoner
-			}
-			scope:owner = {
-				send_interface_toast = {
-					title = learn_language_invalidated_title
-					left_icon = scope:target
-					right_icon = scope:other_imprisoner
-					custom_description_no_bullet = {
-						subject = scope:other_imprisoner
-						object = scope:target
-						text = scheme_target_imprisoned_by_other
-					}
-				}
-			}
-		}
 		
 		scope:owner = {
 			if = {
@@ -454,7 +420,6 @@
 						OR = {
 							is_alive = no
 							NOT = { in_diplomatic_range = scope:owner }
-							is_imprisoned = yes
 						}
 					}
 					NOR = {

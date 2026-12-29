@@ -1,0 +1,105 @@
+﻿l_english:
+
+ natural_disaster.5001.desc.bushfire: "The innocent run as embers rain from the sky, only to be swallowed by plumes of dark, suffocating smoke. Woodlands that have stood immovable for generations now lie in a charcoal heap, their burnt husks unrecognizable."
+ natural_disaster.5011.desc.bushfire: "The watchtowers and guardposts of [epicenter_county.GetNameNoTier] have fallen to the fire front,"
+ natural_disaster.5101.desc.bushfire: "The trees around this town set ablaze, a large tree, weakened by dry conditions, starts to falter at its base and begins to collapse."
+ natural_disaster.5101.desc.bushfire_end: "My [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('at_risk_character'))] [at_risk_character.GetTitledFirstNameNoTooltip] is a pace behind, eyes wide. There is space for only one to make it through the doorway before a tree comes down."
+ natural_disaster.5102.desc.bushfire: "is crushed by a burning structure.\n\nI miraculously dodge falling debris, and move out of the way to more stable ground. I gaze at the bodies crushed around me, and anguish clutches my heart."
+ natural_disaster.5102.desc_remote.bushfire: "The realm is abuzz with terror-filled rumors of the [situation.GetNameNoTooltip]. Halls and towers have fallen, roasting lords and their households. The death toll is grave, even among the nobility."
+ natural_disaster.5111.desc.bushfire: "The swirling vortex of fire causes many warriors to flee in panic. Others are trapped or crushed by falling debris.\n\n[knight.GetNamePossessive] poor horse is struck on the head by a falling branch, dying instantaneously. While [knight.GetNamePossessiveNoTooltip] life was mercifully spared, the same cannot be said for [knight.GetHerHis] comrades."
+ natural_disaster.5901.t.bushfire: "[situation.GetNameNoTooltip]: Nature's Furnace"
+ natural_disaster.5901.desc.bushfire: "The rushing winds in [epicenter_county.GetNameNoTier] have reached their apex, wreaking fire and brimstone on the land. Homes and other edifices hollowed out en masse, many who attempt to flee are scorched by rushing flames.\n\nThe destruction triggers a devastating chain of events, with fires and civil unrest breaking out. Brave souls attempt to save those in the path of the blaze, only to lose their own lives to the billowing smoke and searing flames across the [epicenter_county.GetTierAsNameNoTooltip]."
+ natural_disaster.5901.a.bushfire: "[epicenter_county.GetNameNoTierNoTooltip] will be scorched."
+ natural_disaster.6901.desc.bushfire: "The earth falls silent, and the ground in [epicenter_county.GetNameNoTier] no longer burns. What was once a thriving [epicenter_county.GetTierAsNameNoTooltip] now lies in ash, with only a handful of buildings left standing."
+ natural_disaster.8001.t.bushfire: "[epicenter_county.GetNameNoTierNoTooltip]: Harsh Drought"
+ natural_disaster.8001.desc.bushfire: "Word reaches me of a great disturbance in the [epicenter_county.GetName]. The earth beneath the region is bone dry, with trees and plantlife dying. Today is particularly warm.\n\nDenizens of the [epicenter_county.GetTierAsNameNoTooltip] rush to leave the forested townships, harming organizational efforts and crowding neighbouring provinces. In spite of their panic, I must endeavor to minimize the damage done, and prepare for the oncoming destruction."
+ natural_disaster.8001.a.tt.bushfire: "A [bushfire|E] will soon envelop [epicenter_county.GetNameNoTier]"
+
+ natural_disaster.8002.desc.bushfire: "[epicenter_county.GetName] is being ravaged by a vicious forest fire. It is likely that the [epicenter_county.GetTierAsNameNoTooltip] will be left in ruin, and its denizens displaced.\n\n"
+ natural_disaster.8002.a.tt.bushfire: "There is an ongoing [bushfire|E] in [epicenter_county.GetNameNoTier]."
+
+ natural_disaster.8003.desc.bushfire: "Fleeing citizens choking on embers, fallen trees blocking dirt paths, looting and banditry...\n\nOnly a few of the atrocities seen by the residents of [epicenter_county.GetNameNoTier] preceding its recent forest fire."
+ natural_disaster.8003.a.tt.bushfire: "There was an [bushfire|E] in [epicenter_county.GetNameNoTier]."
+
+ natural_disaster.7041.t: "[epicenter_county.GetNameNoTierNoTooltip]: Dry Thicket"
+ natural_disaster.7041.desc: "[epicenter_county.GetProvince.GetCounty.GetFaith.HouseOfWorshipPlural|U] and farms alike in [epicenter_county.GetNameNoTier] are nearly without any water as a dry spell brings residents to a state of desperation, the forest is a tinderbox of leaves and branches as dry as firewood."
+ natural_disaster.7041.a: "This disaster demands my #EMP undivided#! attention!"
+ natural_disaster.7041.a.tt: "You will enter a regency until the disaster reaches the Recovery $game_concept_situation_phase$."
+ natural_disaster.7041.a.tt.already_in_diarchy: "You are already [power_sharing|E] and don't need to make any changes to accommodate for the extra burden."
+ natural_disaster.7041.a.tt.discount: "Contributions to [disaster|E] recovery projects will cost you #v 10% less#! while you're [power_sharing|E]"
+ natural_disaster.7041.b: "We must see to our own!"
+ natural_disaster.7041.b.tt: "You can $isolate_family_decision$"
+ natural_disaster.7041.c: "May [ROOT.Char.GetFaith.HighGodName] help us!"
+ natural_disaster.7051.t: "[epicenter_county.GetNameNoTierNoTooltip]: Wildlife Search Elsewhere"
+ natural_disaster.7051.desc: "Animals in [epicenter_county.GetNameNoTier] have begun seeking river beds and ponds in other provinces, as little water remains. Birds have started an early migration, their flocks blotting out the light in the sky.\n\nSome people follow the animals' path, seeking water, but many locals are concerned that campfires may start a blaze"
+ natural_disaster.7051.d: "Thirst and heat drive all but man from these lands."
+
+
+# VOLCANO
+
+
+natural_disaster.5001.desc.volcanic_eruption: "The rumbling of the volcanic_eruption has been ongoing for days prior but now it finally erupts with vitriol, the massive plume of ash and smoke blots out the sky as lava rushes downhill onto the denizens below.\n\n"
+
+
+natural_disaster.5011.desc.volcanic_eruption: "Panicking soldiers believing the end of the world to be in progress have abandoned posts in [epicenter_county.GetNameNoTier]."
+natural_disaster.5101.desc.volcanic_eruption: "A hot cloud of ash lays to rest on our group, coughing and choking rips through us all as a rain of rocks and a burst of hot air hits."
+natural_disaster.5101.desc.volcanic_eruption_end: "My [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('at_risk_character'))] [at_risk_character.GetTitledFirstNameNoTooltip] finds themselves coughing and spluttering as a dangerous runaway herd of livestock encloses towards us in panic."
+natural_disaster.5102.desc.volcanic_eruption: "is gored by a panicking animal.\n\n I manage to dodge out of the way of the stampede, only to stand up and call out to others. None respond to my calls as I stand alone as the dark horizon expands overhead."
+natural_disaster.5102.desc_remote.volcanic_eruption: "The realm is abuzz with terror-filled rumors of the [situation.GetNameNoTooltip].The eruption is being seen by some as the end of days, many run in panic hoping to escape the ash clouds as those closest to the eruption are swallowed by fires and lava flows."
+natural_disaster.5111.desc.volcanic_eruption: "A fire caused by nearby lava flow disorients and routs our warriors.\n\n[knight.GetNamePossessive] own men are running only to be hit by a heated cloud of ash killing them instantly. While [knight.GetNamePossessiveNoTooltip] life was mercifully spared, the same cannot be said for [knight.GetHerHis] comrades."
+natural_disaster.5901.t.volcanic_eruption: "[situation.GetNameNoTooltip]: The End of Days"
+natural_disaster.5901.desc.volcanic_eruption: "The lava pours out of the mouth of the volcanic_eruption as the ash clouds plume and smoke from fires on the ground increases. The devastating eruptions in [epicenter_county.GetNameNoTier] have reached their apex, wreaking fire and brimstone on the land. Homes and other edifices hollowed, burnt and covered in ash, many who attempt to flee are scorched by super heated ash clouds resting below the mouth of the volcanic_eruption.\n\nThe plumes of smoke carry lightning and thunder as more rumbling erupts from the earth, the impacts of this devastation to be felt for many years in the [epicenter_county.GetTierAsNameNoTooltip]."
+
+
+natural_disaster.5901.a.volcanic_eruption: "[epicenter_county.GetNameNoTierNoTooltip] will be scorched."
+
+
+natural_disaster.6901.desc.volcanic_eruption: "The earth falls silent, and the ground in [epicenter_county.GetNameNoTier] is now an ashen burnt landscape. What was once a thriving [epicenter_county.GetTierAsNameNoTooltip] now holds burning fires, collapsed bodies and torched buildings."
+
+
+natural_disaster.8001.t.volcanic_eruption: "[epicenter_county.Custom('GetCountyVolcano')]: Tremors"
+
+
+natural_disaster.8001.desc.volcanic_eruption: "Word reaches me of a great disturbance in the [epicenter_county.GetName]. The earth shakes and the top of the mountain has been seen with thin wisps of smoke.\n\nDenizens of the [epicenter_county.GetTierAsNameNoTooltip] watch with trepidation and curiosity, the dumbstruck local authorities fail to act as a crisis of the century brews."
+
+
+natural_disaster.8001.a.tt.volcanic_eruption: "A [volcanic_eruption|E] will soon envelop [epicenter_county.GetNameNoTier]"
+
+
+natural_disaster.8002.desc.volcanic_eruption: "[epicenter_county.GetName] is being ravaged by the impacts of the eruption. It is likely that the [epicenter_county.GetTierAsNameNoTooltip] will be left in ruin, and its denizens displaced.\n\n"
+natural_disaster.8002.a.tt.volcanic_eruption: "There is an ongoing [volcanic_eruption|E] in [epicenter_county.GetNameNoTier]."
+
+
+natural_disaster.8003.desc.volcanic_eruption: "Fleeing citizens choking on embers, lava flows pouring from the mouth of the volcano, desperation and panicking animals...\n\nOnly a few of the ominous signs seen by the residents of [epicenter_county.GetNameNoTier] preceding its recent forest fire."
+natural_disaster.8003.a.tt.volcanic_eruption: "There was a [volcanic_eruption|E] in [epicenter_county.GetNameNoTier]."
+
+
+natural_disaster.7341.t: "[epicenter_county.GetNameNoTierNoTooltip]:Bubbling Tremors"
+natural_disaster.7341.desc: "[epicenter_county.GetProvince.GetCounty.GetFaith.HouseOfWorshipPlural|U] and town centres in [epicenter_county.GetNameNoTier] have begun to hold desperate denizens praying for safety as tremors have begun to slowly increase."
+
+
+
+
+
+
+natural_disaster.7351.t: "[epicenter_county.GetNameNoTierNoTooltip]:Panicked Scholars"
+natural_disaster.7351.desc: "Scholars in [epicenter_county.GetNameNoTier] have begun panicking trying to find accounts of similar tremors and wisps of smoke on the mountain. Some elders recount stories from their elders of destruction and chaos from these omens.\n\nStories are shared by the populace as some believe this to be the end of days"
+natural_disaster.7351.d: "Let us pray for these stories to not come to fruition."
+
+
+#Famine Events
+
+#Famine Events
+natural_disaster.5016.t: "[situation.GetNameNoTooltip]: The Great Famine"
+
+natural_disaster.5016.desc.flood: "The flood's impact in [epicenter_county.GetNameNoTier] has created a desperate circumstance for many, even when flood waters recede the damage to land and man alike lead to hunger and strife. Peasants seek out nobles foodstores and banditry runs rampant. Even hunting and fishing cannot keep up with the lost harvest."
+
+natural_disaster.5016.desc.earthquake: "The earth's shaking in [epicenter_county.GetNameNoTier] has collapsed granaries and shelters essential for food and worker alike. Workers who normally harvest the crops have been left dead or without shelter forcing them into dire circumstances some even finding themselves in roguish practices such as banditry or cattle theft."
+
+natural_disaster.5016.desc.bushfire: "The forests of [epicenter_county.GetNameNoTier] have been torched, game leaves as the safety declines for traders and hunters alike, little to no food is to be found as many provisions were taken by the fire. The crisis only grows as able bodies leave to greener pastures forcing those who stay into dire circumstances."
+
+natural_disaster.5016.desc.volcanic_eruption: "The sky, blotched in smoke, yields no sun nor rain, only a dark ashcloud overhead, the farms below unable to grow to harvest in [epicenter_county.GetNameNoTier] the volcanic eruption has caused an apocalyptic aftermath."
+
+natural_disaster.5016.desc: "\n\nThe desperate famine in [epicenter_county.GetNameNoTier] grips the populace, I can only watch as food dwindles for nobles, soldiers and peasantry alike. The lack of food has even brought word to me that some open fresh graves seeking the bodies of the deceased.\n\nAlthough one can never tell if such talk is simply rumors. What is certainly not rumored is the devastation on those who live in [epicenter_county.GetNameNoTier] it's impacts to be felt for years to come."
+
+natural_disaster.5016.a: "I pray for this famine's end."

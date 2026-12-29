@@ -12,20 +12,20 @@ tradition_byzantine_succession = {
 	}
 
 	is_shown = {
-		OR = {
-			has_cultural_pillar = heritage_southron
-			scope:character = {
-				is_roman_emperor_trigger = yes
-			}
-		}
+		# OR = {
+		# 	has_cultural_pillar = heritage_byzantine
+		# 	scope:character = {
+		# 		has_title = title:e_byzantium
+		# 	}
+		# }
 		#replaced by new Byzantine traditions
 		has_ep3_dlc_trigger = no
 	}
 	can_pick = {
-		has_cultural_pillar = heritage_southron
-		scope:character = {
-			is_roman_emperor_trigger = yes
-		}
+		# has_cultural_pillar = heritage_byzantine
+		# scope:character = {
+		# 	has_title = title:e_byzantium
+		# }
 		custom_tooltip = {
 			text = cannot_have_tradition_court_eunuchs
 			NOT = { culture_tradition:tradition_court_eunuchs = { is_in_list = traits } }
@@ -41,7 +41,7 @@ tradition_byzantine_succession = {
 		can_castrate_prisoners = yes
 		eunuch_trait_bonuses = yes
 		can_appoint_chief_eunuch = yes
-		physical_disfigurement_blocks_inheritance = yes # Blocks claimant factions, claim wars, and reduce score in elective and acclamation. Also includes infertility for tooltip reasons.
+		physical_disfigurement_blocks_inheritance = yes #Actually only blocks claimants and reduce score in elective. Also includes infertility for tooltip reasons.
 		children_can_be_born_in_the_purple = yes
 		disloyal_trait_more_common = yes
 		byzantine_faction_differences = yes
@@ -1152,10 +1152,12 @@ tradition_mountaineer_ruralism = {
 		custom_description = {
 			text = culture_in_mountains_desc
 			any_culture_county = {
-				county_has_province_with_terrain = {
+				any_county_province = {
+					OR = {
 						terrain = mountains
 						terrain = desert_mountains
-									}
+					}
+				}
 			}
 		}
 	}
@@ -1202,7 +1204,7 @@ tradition_mountaineer_ruralism = {
 					NOT = {
 						any_culture_county = {
 							percent >= 0.3
-							county_has_province_with_terrain = {
+							any_county_province = {
 								terrain = mountains
 							}
 						}
@@ -1236,10 +1238,12 @@ tradition_mountaineer_ruralism = {
 					scope:character = {
 						any_sub_realm_county = {
 							culture = scope:character.culture
-							county_has_province_with_terrain = {
+							any_county_province = {
+								OR = {
 									terrain = mountains
 									terrain = hills
-															}
+								}
+							}
 						}
 					}
 				}
@@ -1250,10 +1254,12 @@ tradition_mountaineer_ruralism = {
 			limit = {
 				any_culture_county = {
 					percent >= 0.6
-					county_has_province_with_terrain = {
+					any_county_province = {
+						OR = {
 							terrain = mountains
 							terrain = hills
-											}
+						}
+					}
 				}
 			}
 			multiply = 8
@@ -1298,8 +1304,8 @@ tradition_steppe_tolerance = {
 	}
 
 	character_modifier = { # easier to self-convert and create or reform faith
-		rite_creation_piety_cost_mult = -0.1
-		faith_conversion_piety_cost_mult = -0.3
+		faith_creation_piety_cost_mult = -0.2
+		faith_conversion_piety_cost_mult = -0.2
 		different_faith_opinion = 10
 		different_faith_county_opinion_mult = -0.25 # reduced penalty for different faiths (note this appears confusing in the UI right now)
 	}
@@ -1352,7 +1358,7 @@ tradition_steppe_tolerance = {
 			limit = {
 				any_culture_county = {
 					percent >= 0.6
-					county_has_province_with_terrain = {
+					any_county_province = {
 						terrain = steppe
 					}
 				}

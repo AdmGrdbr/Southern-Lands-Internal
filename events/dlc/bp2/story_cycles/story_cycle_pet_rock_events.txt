@@ -376,13 +376,6 @@ pet_rock.0002 = {
 				value = flag:custom
 			}
 		}
-		random_owned_story = {
-			limit = { story_type = story_cycle_pet_rock }
-			set_variable = {
-				name = story_cycle_rock_name
-				value = story_owner.var:story_cycle_rock_name
-			}
-		}
 	}
 }
 
@@ -451,7 +444,7 @@ pet_rock.0101 = {
 	option = {
 		name = pet_rock.0101.b
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = miniscule_stress_impact_gain
 			greedy = medium_stress_impact_loss
 			generous = medium_stress_impact_gain
@@ -499,7 +492,7 @@ pet_rock.0102 = {
 	option = {
 		name = pet_rock.0102.b
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = miniscule_stress_impact_gain
 			diligent = medium_stress_impact_loss
 			lazy = medium_stress_impact_gain
@@ -541,7 +534,7 @@ pet_rock.0103 = {
 			years = 10
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = miniscule_stress_impact_loss
 			diligent = medium_stress_impact_gain
 			ambitious = medium_stress_impact_gain
@@ -562,7 +555,7 @@ pet_rock.0103 = {
 	option = {
 		name = pet_rock.0103.b
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = miniscule_stress_impact_gain
 			diligent = medium_stress_impact_loss
 			ambitious = medium_stress_impact_loss
@@ -603,7 +596,7 @@ pet_rock.0104 = {
 			}
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_loss
 		}
 
@@ -651,7 +644,9 @@ pet_rock.0104 = {
 					}
 
 					random_owned_story = {
-						type = story_cycle_pet_rock
+						limit = {
+							story_type = story_cycle_pet_rock
+						}
 						end_story = yes
 					}
 				}
@@ -667,13 +662,15 @@ pet_rock.0104 = {
 		name = pet_rock.0104.c
 
 		random_owned_story = {
-			type = story_cycle_pet_rock
+			limit = {
+				story_type = story_cycle_pet_rock
+			}
 			end_story = yes
 		}
 
 		custom_tooltip = pet_rock.0104.c.tt
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_gain
 		}
 
@@ -741,7 +738,7 @@ pet_rock.0105 = {
 			OPINION = default_rival_opinion
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = minor_stress_impact_loss
 			callous = minor_stress_impact_loss
 			sadistic = minor_stress_impact_loss
@@ -767,7 +764,7 @@ pet_rock.0105 = {
 			OPINION = default_friend_opinion
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			callous = medium_stress_impact_gain
 			sadistic = medium_stress_impact_gain
 			gregarious = minor_stress_impact_loss
@@ -794,7 +791,7 @@ pet_rock.0105 = {
 			opinion = -10
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			gregarious = medium_stress_impact_gain
 			shy = medium_stress_impact_loss
 		}
@@ -879,7 +876,7 @@ pet_rock.0107 = {
 			years = 20
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = major_stress_impact_loss
 			lustful = medium_stress_impact_gain #You're cramping my style, Rocky!
 			lazy = miniscule_stress_impact_loss
@@ -949,7 +946,7 @@ pet_rock.0107 = {
 	option = {
 		name = pet_rock.0107.c
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			content = minor_stress_impact_loss
 			lazy = minor_stress_impact_loss
 			greedy = miniscule_stress_impact_loss
@@ -978,7 +975,7 @@ pet_rock.0108 = {
 		desc = pet_rock.0108.desc
 		first_valid = {
 			triggered_desc = {
-				trigger = { has_government = landless_adventurer_government }
+				trigger = { is_landless_adventurer = yes }
 				desc = pet_rock.0108.adventurer
 			}
 			desc = pet_rock.0108.landed
@@ -1014,7 +1011,7 @@ pet_rock.0108 = {
 		}
 		name = {
 			text = pet_rock.0108.a.adventurer
-			trigger = { has_government = landless_adventurer_government }
+			trigger = { is_landless_adventurer = yes }
 		}
 
 		custom_tooltip = pet_rock.0108.a.tt
@@ -1027,11 +1024,13 @@ pet_rock.0108 = {
 		}
 
 		random_owned_story = {
-			type = story_cycle_pet_rock
+			limit = {
+				story_type = story_cycle_pet_rock
+			}
 			end_story = yes
 		}
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			base = miniscule_stress_impact_gain #Sad to not have him with you at all times
 		}
 

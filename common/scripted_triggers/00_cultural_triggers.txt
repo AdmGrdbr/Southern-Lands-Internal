@@ -639,22 +639,3 @@ culture_tradition_reduction_trigger = {
 		}
 	}
 }
-
-culture_is_or_has_ancestor_trigger = {
-	OR = {
-		this = $CULTURE$
-		any_parent_culture_or_above = { this = $CULTURE$ }
-	}
-}
-## TODO AUS
-culture_is_historically_admin_trigger = {
-	OR = {
-		#culture_is_or_has_ancestor_trigger = { CULTURE = culture:greek }
-		# culture_is_or_has_ancestor_trigger = { CULTURE = culture:han }
-		# # no japanese, they got warlord instead.
-		# culture_is_or_has_ancestor_trigger = { CULTURE = culture:baekje }
-		# culture_is_or_has_ancestor_trigger = { CULTURE = culture:goguryeo }
-		# culture_is_or_has_ancestor_trigger = { CULTURE = culture:silla }
-		# culture_is_or_has_ancestor_trigger = { CULTURE = culture:viet }
-	}
-}

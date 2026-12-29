@@ -1847,9 +1847,9 @@ coronation_events.6011 = {
 				}
 				trigger_else_if = {
 					limit = {
-						has_trait = erudite
+						has_trait = scholar
 					}
-					has_trait = erudite
+					has_trait = scholar
 				}
 				trigger_else_if = {
 					limit = {
@@ -2902,7 +2902,7 @@ scripted_effect coronation_events_6020_declare_war_effect = {
 		}
 		if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 				NOT = {
 					has_variable = admin_permission_to_declare_war
 				}
@@ -3059,7 +3059,7 @@ coronation_events.6020 = {
 						}
 						OR = {
 							has_variable = admin_permission_to_declare_war
-							government_has_mechanic = administrative
+							government_allows = administrative
 						}
 					}
 					#Feudal war restriction and feudal workarounds available
@@ -3109,7 +3109,7 @@ coronation_events.6020 = {
 							}
 							OR = {
 								has_variable = admin_permission_to_declare_war
-								government_has_mechanic = administrative
+								government_allows = administrative
 							}
 						}
 						#Feudal war restriction and feudal workarounds available
@@ -8931,7 +8931,7 @@ coronation_events.6121 = {
 		scope:vassal_1 = {
 			if = {
 				limit = {
-					government_has_mechanic = administrative
+					government_allows = administrative
 				}
 				change_influence = medium_influence_loss
 			}
@@ -8942,7 +8942,7 @@ coronation_events.6121 = {
 		scope:vassal_2 = {
 			if = {
 				limit = {
-					government_has_mechanic = administrative
+					government_allows = administrative
 				}
 				change_influence = medium_influence_loss
 			}
@@ -9191,7 +9191,7 @@ coronation_events.6121 = {
 
 		if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 			}
 			change_influence = medium_influence_gain
 		}
@@ -9207,7 +9207,7 @@ coronation_events.6121 = {
 				}
 				if = {
 					limit = {
-						government_has_mechanic = administrative
+						government_allows = administrative
 						top_liege = involved_activity.activity_host
 					}
 					change_influence = minor_influence_gain
@@ -9236,7 +9236,7 @@ coronation_events.6121 = {
 	option = {
 		trigger = {
 			NOT = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 			}
 			trigger_if = {
 				limit = {
@@ -10511,7 +10511,7 @@ coronation_events.6123 = {
 						
 						if = {
 							limit = {
-								government_has_mechanic = administrative
+								government_allows = administrative
 							}
 							change_influence = minor_influence_gain
 						}
@@ -10540,7 +10540,7 @@ coronation_events.6123 = {
 						}
 						if = {
 							limit = {
-								government_has_mechanic = administrative
+								government_allows = administrative
 							}
 							change_influence = miniscule_influence_gain
 						}
@@ -10567,7 +10567,7 @@ coronation_events.6123 = {
 						}
 						if = {
 							limit = {
-								government_has_mechanic = administrative
+								government_allows = administrative
 							}
 							change_influence = {
 								value = miniscule_influence_gain
@@ -10889,7 +10889,7 @@ coronation_events.6123 = {
 								limit = {
 									exists = scope:major_supporter_1
 									root = {
-										government_has_mechanic = administrative
+										government_allows = administrative
 									}
 								}
 								change_influence = major_influence_gain
@@ -10906,7 +10906,7 @@ coronation_events.6123 = {
 						
 						if = {
 							limit = {
-								government_has_mechanic = administrative
+								government_allows = administrative
 							}
 							change_influence = minor_influence_loss
 						}
@@ -10935,7 +10935,7 @@ coronation_events.6123 = {
 						}
 						if = {
 							limit = {
-								government_has_mechanic = administrative
+								government_allows = administrative
 							}
 							change_influence = miniscule_influence_loss
 						}
@@ -10962,7 +10962,7 @@ coronation_events.6123 = {
 						}
 						if = {
 							limit = {
-								government_has_mechanic = administrative
+								government_allows = administrative
 							}
 							change_influence = {
 								value = miniscule_influence_loss
@@ -12797,7 +12797,7 @@ scripted_effect coronation_events_6140_spouse_effects = {
 	add_prestige = coronation_spouse_prestige_value
 	if = {
 		limit = {
-			government_has_mechanic = administrative
+			government_allows = administrative
 			top_liege.primary_title = scope:host.top_liege.primary_title
 		}
 		change_influence = coronation_spouse_influence_value

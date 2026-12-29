@@ -1,0 +1,164 @@
+﻿#Generic High Republic
+baron_high_republic_government = {
+    type = character
+	gender = male
+    special = holder
+    tier = barony
+    priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+	governments = { high_republic_government  republic_government }
+}
+baron_high_republic_government_female = {
+    type = character
+	gender = female
+    special = holder
+    tier = barony
+    priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+	governments = { high_republic_government  republic_government }
+}
+
+count_high_republic_government = {
+    type = character
+    gender = male
+    special = holder
+    tier = county
+    priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+    governments = { high_republic_government  republic_government }
+}
+
+count_high_republic_government_female = {
+    type = character
+    gender = female
+    special = holder
+    tier = county
+    priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+    governments = { high_republic_government  republic_government }
+}
+
+duke_high_republic_government = {
+    type = character
+    gender = male
+    special = holder
+    tier = duchy
+    priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+    governments = { high_republic_government  republic_government }
+}
+
+duke_high_republic_government_female = {
+    type = character
+    gender = female
+    special = holder
+    tier = duchy
+    priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+    governments = { high_republic_government  republic_government }
+}
+
+king_high_republic_government = {
+    type = character
+    gender = male
+    special = holder
+    tier = kingdom
+    priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+    governments = { high_republic_government  republic_government }
+}
+
+king_high_republic_government_female = {
+    type = character
+    gender = female
+    special = holder
+    tier = kingdom
+    priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+    governments = { high_republic_government  republic_government }
+}
+
+emperor_high_republic_government = {
+    type = character
+    gender = male
+    special = holder
+    tier = empire
+    priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+    governments = { high_republic_government  republic_government }
+}
+
+emperor_high_republic_government_female = {
+    type = character
+    gender = female
+    special = holder
+    tier = empire
+    priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+    governments = { high_republic_government  republic_government }
+}
+barony_high_republic_government = {
+	type = title
+	tier = barony
+	priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+    governments = { high_republic_government  republic_government }
+}
+county_high_republic_government = {
+	type = title
+	tier = county
+	priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+	governments = { high_republic_government  republic_government }
+}
+duchy_high_republic_government = {
+	type = title
+	tier = duchy
+	priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+	governments = { high_republic_government  republic_government }
+}
+kingdom_high_republic_government = {
+	type = title
+	tier = kingdom
+	priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+	governments = { high_republic_government  republic_government }
+}
+empire_high_republic_government = {
+	type = title
+	tier = empire
+	priority = 400
+    flavourization_rules = {
+	    top_liege = no
+	}
+    governments = { high_republic_government  republic_government }
+}

@@ -1,0 +1,257 @@
+﻿########################
+# Apocalyptic Disaeses #
+########################
+
+random_apocalyptic_disease_limit_effect = {
+	if = {
+		limit = {
+			has_game_rule = apoc_disease_random
+		}
+		if = {
+			limit = {
+				OR = {
+					has_game_rule = bd_frequency_once
+					has_game_rule = bd_frequency_unlimited
+				}
+			}
+			random_list = {
+				50 = {
+					debug_log = "Black Death enabled"
+				}
+				50 = {
+					debug_log = "Black Death disabled"
+					set_global_variable = rule_apoc_disease_no_bd
+				}
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					has_game_rule = pd_frequency_once
+					has_game_rule = pd_frequency_unlimited
+				}
+			}
+			random_list = {
+				50 = {
+					debug_log = "Purple Death enabled"
+				}
+				50 = {
+					debug_log = "Purple Death disabled"
+					set_global_variable = rule_apoc_disease_no_pd
+				}
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					has_game_rule = rd_frequency_once
+					has_game_rule = rd_frequency_unlimited
+				}
+			}
+			random_list = {
+				50 = {
+					debug_log = "Red Death enabled"
+				}
+				50 = {
+					debug_log = "Red Death disabled"
+					set_global_variable = rule_apoc_disease_no_rd
+				}
+			}
+		}
+		#if = {
+		#	limit = {
+		#		OR = {
+		#			has_game_rule = sp_frequency_once
+		#			has_game_rule = sp_frequency_unlimited
+		#		}
+		#	}
+		#	random_list = {
+		#		50 = {
+		#			debug_log = "Smallpox enabled"
+		#		}
+		#		50 = {
+		#			debug_log = "Smallpox disabled"
+		#			set_global_variable = rule_apoc_disease_no_sp
+		#		}
+		#	}
+		#}
+	}
+	#else_if = {
+	#	limit = {
+	#		has_game_rule = apoc_disease_random_singular
+	#	}
+	#	random_list = {
+	#		25 = {
+	#			if = {
+	#				limit =
+	#			}
+	#		}
+	#		25 = {
+	#	
+	#		}
+	#		25 = {
+	#
+	#		}
+	#		25 = {
+	#
+	#		}
+	#	}
+	#}
+}
+
+### GOV SELECT AUS ## AUS TODO
+# aus_game_rule_gov_select_effect = {
+# 	if = { ## CANBERRA
+# 		limit = { ## MERIT DEFAULT
+# 			NOT = { has_game_rule = gov_select_canberra_merit }
+# 			exists = title:k_capital_territory
+# 		}
+# 		if = { ## ADMIN
+# 			limit = { has_game_rule = gov_select_canberra_admin }
+# 			title:k_capital_territory.holder = {
+# 				convert_to_administrative_from_feudalism_effect = { GOVERNMENT_TO_ADOPT = flag:administrative }
+# 			}
+# 		}
+# 		else_if = { ## HIGH REPUBLIC
+# 			limit = { has_game_rule = gov_select_canberra_hr }
+# 			title:e_south_australia.holder = {
+# 				convert_to_administrative_from_feudalism_effect = { GOVERNMENT_TO_ADOPT = flag:high_republic }
+# 			}
+# 		}
+# 		else = { ## FEUDAL
+# 			title:k_capital_territory.holder = { convert_to_feudalism_from_administrative_effect = yes }
+# 		}
+# 	}
+# 	if = { ## SYDNEY
+# 		limit = { ## HR DEFAULT
+# 			NOT = { has_game_rule = gov_select_sydney_hr }
+# 			exists = title:k_sydney
+# 		}
+# 		if = { ## ADMIN
+# 			limit = { has_game_rule = gov_select_sydney_admin }
+# 			title:k_sydney.holder = {
+# 				convert_to_administrative_from_feudalism_effect = { GOVERNMENT_TO_ADOPT = flag:administrative }
+# 			}
+# 		}
+# 		else_if = { ## MERIT
+# 			limit = { has_game_rule = gov_select_sydney_merit }
+# 			title:k_sydney.holder = {
+# 				convert_to_administrative_from_feudalism_effect = { GOVERNMENT_TO_ADOPT = flag:meritocratic }
+# 			}
+# 		}
+# 		else = { ## FEUDAL
+# 			title:k_sydney.holder = { 
+# 				convert_to_feudalism_from_administrative_effect = yes
+# 				every_vassal = {
+# 					limit = { NOT = { government_has_flag = government_is_feudal }}
+# 					change_government = feudal_government
+# 				}
+# 			}
+# 		}
+# 	}
+# 	if = { ## MELBOURNE
+# 		limit = { ## HR DEFAULT
+# 			NOT = { has_game_rule = gov_select_melbourne_hr }
+# 			exists = title:k_melbourne
+# 		}
+# 		if = { ## ADMIN
+# 			limit = { has_game_rule = gov_select_melbourne_admin }
+# 			title:k_melbourne.holder = {
+# 				convert_to_administrative_from_feudalism_effect = { GOVERNMENT_TO_ADOPT = flag:administrative }
+# 			}
+# 		}
+# 		else_if = { ## MERIT
+# 			limit = { has_game_rule = gov_select_melbourne_merit }
+# 			title:k_melbourne.holder = {
+# 				convert_to_administrative_from_feudalism_effect = { GOVERNMENT_TO_ADOPT = flag:meritocratic }
+# 			}
+# 		}
+# 		else = { ## FEUDAL
+# 			title:k_melbourne.holder = { 
+# 				convert_to_feudalism_from_administrative_effect = yes
+# 				every_vassal = {
+# 					limit = { NOT = { government_has_flag = government_is_feudal }}
+# 					change_government = feudal_government
+# 				}
+# 			}
+
+# 		}
+# 	}
+# 	if = { ## BRISBANE
+# 		limit = { ## HR DEFAULT
+# 			NOT = { has_game_rule = gov_select_brisbane_hr }
+# 			exists = title:k_moreton_bay
+# 		}
+# 		if = { ## ADMIN
+# 			limit = { has_game_rule = gov_select_brisbane_admin }
+# 			title:k_moreton_bay.holder = {
+# 				convert_to_administrative_from_feudalism_effect = { GOVERNMENT_TO_ADOPT = flag:administrative }
+# 			}
+# 		}
+# 		else_if = { ## MERIT
+# 			limit = { has_game_rule = gov_select_brisbane_merit }
+# 			title:k_moreton_bay.holder = {
+# 				convert_to_administrative_from_feudalism_effect = { GOVERNMENT_TO_ADOPT = flag:meritocratic }
+# 			}
+# 		}
+# 		else = { ## FEUDAL
+# 			title:k_moreton_bay.holder = { 
+# 				convert_to_feudalism_from_administrative_effect = yes
+# 				every_vassal = {
+# 					limit = { NOT = { government_has_flag = government_is_feudal }}
+# 					change_government = feudal_government
+# 				}
+# 			}
+# 		}
+# 	}
+# 	if = { ## ADELAIDE
+# 		limit = { ## ADMIN DEFAULT
+# 			NOT = { has_game_rule = gov_select_adelaide_admin }
+# 			exists = title:e_south_australia
+# 		}
+# 		if = { ## MERIT
+# 			limit = { has_game_rule = gov_select_adelaide_merit }
+# 			title:e_south_australia.holder = {
+# 				convert_to_administrative_from_feudalism_effect = { GOVERNMENT_TO_ADOPT = flag:meritocratic }
+# 			}
+# 		}
+# 		else_if = { ## HIGH REPUBLIC
+# 			limit = { has_game_rule = gov_select_adelaide_hr }
+# 			title:e_south_australia.holder = {
+# 				convert_to_administrative_from_feudalism_effect = { GOVERNMENT_TO_ADOPT = flag:high_republic }
+# 			}
+# 		}
+# 		else = { ## FEUDAL
+# 			title:e_south_australia.holder = { 
+# 				convert_to_feudalism_from_administrative_effect = yes
+# 				every_vassal = {
+# 					limit = { NOT = { government_has_flag = government_is_feudal }}
+# 					change_government = feudal_government
+# 				}
+# 			}
+# 		}
+# 	}
+# 	if = { ## PERTH
+# 		limit = { ## FEUDAL DEFAULT
+# 			NOT = { has_game_rule = gov_select_perth_feudal }
+# 			exists = title:k_swan_river
+# 		}
+# 		if = { ## ADMIN
+# 			limit = { has_game_rule = gov_select_perth_admin }
+# 			title:k_swan_river.holder = {
+# 				convert_to_administrative_from_feudalism_effect = { GOVERNMENT_TO_ADOPT = flag:administrative }
+# 			}
+# 		}
+# 		else_if = { ## HIGH REPUBLIC
+# 			limit = { has_game_rule = gov_select_perth_hr }
+# 			title:k_swan_river.holder = {
+# 				convert_to_administrative_from_feudalism_effect = { GOVERNMENT_TO_ADOPT = flag:high_republic }
+# 			}
+# 		}
+# 		else = { ## MERIT
+# 			title:k_swan_river.holder = {
+# 				convert_to_administrative_from_feudalism_effect = { GOVERNMENT_TO_ADOPT = flag:meritocratic }
+# 			}
+# 		}
+# 	}
+# }

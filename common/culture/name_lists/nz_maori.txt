@@ -1,0 +1,423 @@
+﻿name_list_ngapuhi = {
+	cadet_dynasty_names = {
+		{ "dynnp_raki" "dynn_Ngāpuhi" } 
+		{ "dynnp_tonga" "dynn_Ngāpuhi" } 
+		{ "dynnp_uru" "dynn_Ngāpuhi" } 
+		{ "dynnp_waho" "dynn_Ngāpuhi" }	
+	}
+
+	dynasty_names = {
+	dynn_Kōhatutaka
+	dynn_Māhurehure
+	dynn_Uri_o_Puhatahi
+	dynn_Tāwake
+	dynn_Tāwake_ki_te_Moana
+	dynn_Tāwake_ki_te_Tuawhenua
+	dynn_Tāwake_ki_te_Waoku
+	dynn_Tū_Te_Auru
+	dynn_Ngare_Hauata
+	dynn_Hao
+	dynn_Hau
+	dynn_Hine
+	dynn_Hineira
+	dynn_Hinemutu
+	dynn_Horahia
+	dynn_Kahu_o_Torongare
+	dynn_Kairewa
+	dynn_Kawa
+	dynn_Kerewheti
+	dynn_Kiriahi
+	dynn_Kōpaki
+	dynn_Korohue
+	dynn_Korokoro
+	dynn_Kura
+	dynn_Kuta
+	dynn_Māhia
+	dynn_Manu
+	dynn_Mau
+	dynn_Miru
+	dynn_Moe
+	dynn_Moerewa
+	dynn_Moko
+	dynn_Ngāherehere
+	dynn_Pākau
+	dynn_Pare
+	dynn_Rāhiri
+	dynn_Rangi
+	dynn_Rauwawe
+	dynn_Rēhia
+	dynn_Ruamahue
+	dynn_Tautahi
+	dynn_Tawake_ki_te_Tuawhenua
+	dynn_Te_Ara
+	dynn_Te_Pou
+	dynn_Te_Rēinga
+	dynn_Te_Rino
+	dynn_Te_Tāwera
+	dynn_Toki
+	dynn_Torehina
+	dynn_Toro
+	dynn_Tuapango
+	dynn_Ueoneone
+	dynn_Wai
+	dynn_Whakaeke
+	dynn_Whakaminenga
+	dynn_Whārara
+	dynn_Patukeha
+	dynn_Takoto_Kē
+	dynn_Te_Hikutu
+	dynn_Te_Honihoni
+	dynn_Te_Kapotai
+	dynn_Te_Kau_i_Mua
+	dynn_Te_Kumutu
+	dynn_Te_Māhurehure
+	dynn_Te_Ngahengahe
+	dynn_Te_Orewai
+	dynn_Te_Parawhau
+	dynn_Te_Patuharakeke
+	dynn_Te_Popoto
+	dynn_Te_Poukā
+	dynn_Te_Rauwera
+	dynn_Te_Uri_Karaka
+	dynn_Te_Uri_Māhoe
+	dynn_Te_Uri_o_Hawato
+	dynn_Te_Uri_o_Hua
+	dynn_Te_Uri_Ongaonga
+	dynn_Te_Uri_Taniwha
+	dynn_Te_Uriroroi
+	dynn_Te_Whānau_Whero
+	dynn_Te_Whanauwhero
+	dynn_Uri_o_Te_Tangata
+	dynn_Whānautara
+	}
+	
+	male_names = {
+    	Anaru Ariki Aroha Ata
+		Hemi Hohepa Hone Huia
+		Kahurangi Kaitoa Kauri Kiwa Koa
+		Manaaki Manaia Manu Mikaere Moana
+		Nikora
+		Paora Patariki Petera Piripi
+		Rangi RA_wiri
+		Taine Tama Tamati TA_ne Teariki Terangi Timoti Tipene Toa
+		Wiremu
+	}
+	female_names = {
+		Māia Aroha Moana Anahera Atārangi Manaia Mārama Ātaahua Mei 
+		Māhina Rangimārie Rangi Tūī Kahurangi Aria Kaia
+		Aroha Ata Atarangi Atawhai
+		Hine Huhana Huia
+		Kataraina Kiri Kiritapu Kiwa Koa
+		Maata Mahina Marama Mere Miriama
+		Ngahuia Ngaio Ngaire Nikora
+		Roimata Ruiha Tui
+		Waimarie
+	}
+	
+	dynasty_of_location_prefix = "dynnp_nō" 
+	bastard_dynasty_prefix = "dynnp_noa" 
+	patronym_suffix_male = "dynnpat_suf_s" 
+	patronym_suffix_female = "dynnpat_suf_s"
+	
+	
+	pat_grf_name_chance = 40
+	mat_grf_name_chance = 20
+	father_name_chance = 10
+	
+	pat_grm_name_chance = 40
+	mat_grm_name_chance = 20
+	mother_name_chance = 10
+
+	mercenary_names = {
+		{ name = mercenary_company_green_host }
+		{ name = mercenary_company_brae_sons }
+		{ name = mercenary_company_storm_men }
+		{ name = mercenary_company_red_lances }
+		{ name = mercenary_company_company_of_iron_glen }
+		{ name = mercenary_company_writhe }
+		{ name = mercenary_company_meridians }
+		{ name = mercenary_company_broken_grid }
+	}
+}
+
+name_list_te_arawa = {
+	cadet_dynasty_names = {
+		{ "dynnp_raki" "dynn_te_arawa" } 
+		{ "dynnp_tonga" "dynn_te_arawa" } 
+		{ "dynnp_uru" "dynn_te_arawa" } 
+		{ "dynnp_waho" "dynn_te_arawa" }	
+	}
+
+	dynasty_names = {
+	dynn_Whakaue
+	dynn_Rangiteaorere
+	dynn_Pikiao
+	dynn_Mākino
+	dynn_Rangitihi
+	dynn_Rangiwewehi
+	dynn_Tapuika
+	dynn_Waitaha
+	dynn_Ngararanui
+	dynn_Rongomai
+	dynn_Tahu_Whaoa
+	dynn_Tarāwhai
+	dynn_Te_Roro_o_Te_Rangi
+	dynn_Kea
+	dynn_Tuara
+	dynn_Tura-Te_Ngakau
+	dynn_Uenukukōpako
+	dynn_Tūhourangi
+	dynn_Hei
+	dynn_Huarere
+	dynn_Wāhiao
+	}
+	
+	male_names = {
+    	Anaru Ariki Aroha Ata
+		Hemi Hohepa Hone Huia
+		Kahurangi Kaitoa Kauri Kiwa Koa
+		Manaaki Manaia Manu Mikaere Moana
+		Nikora
+		Paora Patariki Petera Piripi
+		Rangi RA_wiri
+		Taine Tama Tamati TA_ne Teariki Terangi Timoti Tipene Toa
+		Wiremu
+	}
+	female_names = {
+		Māia Aroha Moana Anahera Atārangi Manaia Mārama Ātaahua Mei 
+		Māhina Rangimārie Rangi Tūī Kahurangi Aria Kaia
+		Aroha Ata Atarangi Atawhai
+		Hine Huhana Huia
+		Kataraina Kiri Kiritapu Kiwa Koa
+		Maata Mahina Marama Mere Miriama
+		Ngahuia Ngaio Ngaire Nikora
+		Roimata Ruiha Tui
+		Waimarie
+	}
+	
+	dynasty_of_location_prefix = "dynnp_nō" 
+	bastard_dynasty_prefix = "dynnp_noa" 
+	patronym_suffix_male = "dynnpat_suf_s" 
+	patronym_suffix_female = "dynnpat_suf_s"
+	
+	
+	pat_grf_name_chance = 40
+	mat_grf_name_chance = 20
+	father_name_chance = 10
+	
+	pat_grm_name_chance = 40
+	mat_grm_name_chance = 20
+	mother_name_chance = 10
+
+	mercenary_names = {
+		{ name = mercenary_company_green_host }
+		{ name = mercenary_company_brae_sons }
+		{ name = mercenary_company_storm_men }
+		{ name = mercenary_company_red_lances }
+		{ name = mercenary_company_company_of_iron_glen }
+		{ name = mercenary_company_writhe }
+		{ name = mercenary_company_meridians }
+		{ name = mercenary_company_broken_grid }
+	}
+}
+
+name_list_takitimu = {
+	cadet_dynasty_names = {
+		{ "dynnp_raki" "dynn_takitimu" } 
+		{ "dynnp_tonga" "dynn_takitimu" } 
+		{ "dynnp_uru" "dynn_takitimu" } 
+		{ "dynnp_waho" "dynn_takitimu" }	
+	}
+
+	dynasty_names = {
+	dynn_Ruapani
+	dynn_Rongowhakaata
+	dynn_Te_Aitanga-a-Hauiti
+	dynn_Te_Aitanga-a-Māhaki
+	dynn_Ranginui
+	dynn_Kahungunu
+	dynn_Porou
+	}
+	
+	male_names = {
+    	Anaru Ariki Aroha Ata
+		Hemi Hohepa Hone Huia
+		Kahurangi Kaitoa Kauri Kiwa Koa
+		Manaaki Manaia Manu Mikaere Moana
+		Nikora
+		Paora Patariki Petera Piripi
+		Rangi RA_wiri
+		Taine Tama Tamati TA_ne Teariki Terangi Timoti Tipene Toa
+		Wiremu
+	}
+	female_names = {
+		Māia Aroha Moana Anahera Atārangi Manaia Mārama Ātaahua Mei 
+		Māhina Rangimārie Rangi Tūī Kahurangi Aria Kaia
+		Aroha Ata Atarangi Atawhai
+		Hine Huhana Huia
+		Kataraina Kiri Kiritapu Kiwa Koa
+		Maata Mahina Marama Mere Miriama
+		Ngahuia Ngaio Ngaire Nikora
+		Roimata Ruiha Tui
+		Waimarie
+	}
+	
+	dynasty_of_location_prefix = "dynnp_nō" 
+	bastard_dynasty_prefix = "dynnp_noa" 
+	patronym_suffix_male = "dynnpat_suf_s" 
+	patronym_suffix_female = "dynnpat_suf_s"
+	
+	
+	pat_grf_name_chance = 40
+	mat_grf_name_chance = 20
+	father_name_chance = 10
+	
+	pat_grm_name_chance = 40
+	mat_grm_name_chance = 20
+	mother_name_chance = 10
+
+	mercenary_names = {
+		{ name = mercenary_company_green_host }
+		{ name = mercenary_company_brae_sons }
+		{ name = mercenary_company_storm_men }
+		{ name = mercenary_company_red_lances }
+		{ name = mercenary_company_company_of_iron_glen }
+		{ name = mercenary_company_writhe }
+		{ name = mercenary_company_meridians }
+		{ name = mercenary_company_broken_grid }
+	}
+}
+
+name_list_tainui = {
+	cadet_dynasty_names = {
+		{ "dynnp_raki" "dynn_tainui" } 
+		{ "dynnp_tonga" "dynn_tainui" } 
+		{ "dynnp_uru" "dynn_tainui" } 
+		{ "dynnp_waho" "dynn_tainui" }	
+	}
+
+	dynasty_names = {
+	dynn_Hauraki
+	dynn_Maniapoto
+	dynn_Raukawa
+	dynn_Waikato
+	dynn_Ngāi_Tai
+	dynn_Raukawa_ki_Te_Tonga
+	dynn_Toa
+	dynn_Rārua
+	dynn_Koata
+	}
+	
+	male_names = {
+    	Anaru Ariki Aroha Ata
+		Hemi Hohepa Hone Huia
+		Kahurangi Kaitoa Kauri Kiwa Koa
+		Manaaki Manaia Manu Mikaere Moana
+		Nikora
+		Paora Patariki Petera Piripi
+		Rangi RA_wiri
+		Taine Tama Tamati TA_ne Teariki Terangi Timoti Tipene Toa
+		Wiremu
+	}
+	female_names = {
+		Māia Aroha Moana Anahera Atārangi Manaia Mārama Ātaahua Mei 
+		Māhina Rangimārie Rangi Tūī Kahurangi Aria Kaia
+		Aroha Ata Atarangi Atawhai
+		Hine Huhana Huia
+		Kataraina Kiri Kiritapu Kiwa Koa
+		Maata Mahina Marama Mere Miriama
+		Ngahuia Ngaio Ngaire Nikora
+		Roimata Ruiha Tui
+		Waimarie
+	}
+	
+	dynasty_of_location_prefix = "dynnp_nō" 
+	bastard_dynasty_prefix = "dynnp_noa" 
+	patronym_suffix_male = "dynnpat_suf_s" 
+	patronym_suffix_female = "dynnpat_suf_s"
+	
+	
+	pat_grf_name_chance = 40
+	mat_grf_name_chance = 20
+	father_name_chance = 10
+	
+	pat_grm_name_chance = 40
+	mat_grm_name_chance = 20
+	mother_name_chance = 10
+
+	mercenary_names = {
+		{ name = mercenary_company_green_host }
+		{ name = mercenary_company_brae_sons }
+		{ name = mercenary_company_storm_men }
+		{ name = mercenary_company_red_lances }
+		{ name = mercenary_company_company_of_iron_glen }
+		{ name = mercenary_company_writhe }
+		{ name = mercenary_company_meridians }
+		{ name = mercenary_company_broken_grid }
+	}
+}
+
+name_list_ngai_tahu = {
+	cadet_dynasty_names = {
+		{ "dynnp_raki" "dynn_ngai_tahu" } 
+		{ "dynnp_tonga" "dynn_ngai_tahu" } 
+		{ "dynnp_uru" "dynn_ngai_tahu" } 
+		{ "dynnp_waho" "dynn_ngai_tahu" }	
+	}
+
+	dynasty_names = {
+	dynn_Kurī
+	dynn_Irakehu
+	dynn_Kāti_Huirapa
+	dynn_Tūāhuriri
+	dynn_Te_Ruahikihiki
+	}
+	
+	male_names = {
+    	Anaru Ariki Aroha Ata
+		Hemi Hohepa Hone Huia
+		Kahurangi Kaitoa Kauri Kiwa Koa
+		Manaaki Manaia Manu Mikaere Moana
+		Nikora
+		Paora Patariki Petera Piripi
+		Rangi RA_wiri
+		Taine Tama Tamati TA_ne Teariki Terangi Timoti Tipene Toa
+		Wiremu
+	}
+	female_names = {
+		Māia Aroha Moana Anahera Atārangi Manaia Mārama Ātaahua Mei 
+		Māhina Rangimārie Rangi Tūī Kahurangi Aria Kaia
+		Aroha Ata Atarangi Atawhai
+		Hine Huhana Huia
+		Kataraina Kiri Kiritapu Kiwa Koa
+		Maata Mahina Marama Mere Miriama
+		Ngahuia Ngaio Ngaire Nikora
+		Roimata Ruiha Tui
+		Waimarie
+	}
+	
+	dynasty_of_location_prefix = "dynnp_nō" 
+	bastard_dynasty_prefix = "dynnp_noa" 
+	patronym_suffix_male = "dynnpat_suf_s" 
+	patronym_suffix_female = "dynnpat_suf_s"
+	
+	
+	pat_grf_name_chance = 40
+	mat_grf_name_chance = 20
+	father_name_chance = 10
+	
+	pat_grm_name_chance = 40
+	mat_grm_name_chance = 20
+	mother_name_chance = 10
+
+	mercenary_names = {
+		{ name = mercenary_company_green_host }
+		{ name = mercenary_company_brae_sons }
+		{ name = mercenary_company_storm_men }
+		{ name = mercenary_company_red_lances }
+		{ name = mercenary_company_company_of_iron_glen }
+		{ name = mercenary_company_writhe }
+		{ name = mercenary_company_meridians }
+		{ name = mercenary_company_broken_grid }
+	}
+}

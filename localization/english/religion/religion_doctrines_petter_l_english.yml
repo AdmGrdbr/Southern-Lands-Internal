@@ -1,0 +1,31 @@
+﻿l_english:
+ doctrine_muhammad_succession_name:0 "Muhammad's Succession"
+ doctrine_muhammad_succession_desc:0 "The question of who is Muhammad's rightful successor as the spiritual leader of the Muslim community is an essential one."
+ 
+ muhammad_succession_sunni_doctrine_name:0 "Sunni"
+ muhammad_succession_sunni_doctrine_desc:0 "Despite the ravages of the Event, we continue to maintain the tradition of the Sunnah, recognize the Khutub Al Sittah as holy and believe the first four Caliphs are the rightful successors of Muhammad."
+ doctrine_parameter_hostility_override_muhammad_succession_sunni_doctrine_1:1 "Considers other Sunni [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_muhammad_succession_sunni_doctrine: "Considers other Sunni [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+
+ muhammad_succession_shia_doctrine_name:0 "Shi'a"
+ muhammad_succession_shia_doctrine_desc:0 "Through many hardships and times of change, we still hold true that Ali was the rightfully named heir to Muhammad, and it is from his lineage that spiritual authority of the Ummah can be traced."
+ doctrine_parameter_hostility_override_muhammad_succession_shia_doctrine_1: "Considers other Shia [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_muhammad_succession_shia_doctrine: "Considers other Shia [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+
+ muhammad_succession_muhakkima_doctrine_name:0 "Muhakkima"
+ muhammad_succession_muhakkima_doctrine_desc:0 "Ali was Muhammad's rightful successor, and his acceptance of arbitration during the First Fitna therefore goes against the will of Allah! Only He can judge a suitable leader for us."
+ doctrine_parameter_hostility_override_muhammad_succession_muhakkima_doctrine_1: "Considers other Muhakkima [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_muhammad_succession_muhakkima_doctrine: "Considers other Muhakkima [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+
+ muhammad_succession_zandaqa_doctrine_name:0 "Zandaqa"
+ muhammad_succession_zandaqa_doctrine_desc:0 "Though we may trace the line of the Prophet correctly or not according to other Muslims, our beliefs mark us as outcasts regardless. Let the sinners call us Zandaqa: we know the truth!"
+
+ muhammad_succession_salaf_doctrine_name:0 "Salafi"
+ muhammad_succession_salaf_doctrine_desc:0 "We are tired of these divides over laws and doctrine; we must return to the path of our pious predeccessors. This desert land, far isolated from the bid'ah of the old world shall provide us the perfect chance."
+ doctrine_parameter_hostility_override_muhammad_succession_salaf_doctrine_1: "Considers other Salafi-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_muhammad_succession_salaf_doctrine: "Considers other Salafi-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+  
+ muhammad_succession_ustrali_doctrine_name:0 "Ustrali"
+ muhammad_succession_ustrali_doctrine_desc:0 "Our faith is defined by its genesis in the throes of the Event and the shaping of Oceania, rather than tracing its origin to far off lands. Our interpretation of Islam has made us heretics to other Muslims, but we will wear this label with pride."
+ doctrine_parameter_hostility_override_muhammad_succession_ustrali_doctrine_1: "Considers other Ustrali-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"
+ doctrine_parameter_hostility_override_muhammad_succession_ustrali_doctrine: "Considers other Ustrali-school [faiths|E] to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]"

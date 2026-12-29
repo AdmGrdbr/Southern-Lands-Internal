@@ -1,0 +1,407 @@
+﻿namespace = hike_minor
+
+hike_minor.0010 = { # Inspiring Vista
+	type = activity_event
+	title = hike_minor.0010.t
+	desc = hike_minor.0010.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+
+	option = {
+		name = hike_minor.0010.view_vista
+		add_piety = minor_piety_value
+		add_stress = minor_stress_loss
+	}
+	option = {
+		name = hike_minor.0010.plan_ahead
+		hike_minor_progress = yes
+	}
+}
+
+hike_minor.0020 = { # Trip on a root
+	type = activity_event
+	title = hike_minor.0020.t
+	desc = hike_minor.0020.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	option = {
+		name = hike_minor.0020.trip_on_root
+		add_stress = minor_stress_gain
+		duel = {
+			skill = prowess
+			value = 5
+			10 = { # Critical Failure
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -0.5
+				}
+				increase_wounds_effect = { REASON = fall }
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 0.5
+				}
+			}
+		}
+	}
+}
+
+hike_minor.0030 = { # Good Exercise
+	type = activity_event
+	title = hike_minor.0030.t
+	desc = hike_minor.0030.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+
+	right_portrait = {
+		character = scope:partner
+		animation = hunting_horn
+	}
+	
+	trigger = {
+		not = {has_trait = athletic}
+	}
+	
+	immediate = {
+		scope:activity = {
+			random_attending_character = {
+				limit = {
+					not = {this = root}
+					is_ai = yes
+				}
+				save_scope_as = partner
+			}
+		}
+	}
+	
+	option = {
+		name = hike_minor.0030.become_athlete
+		random_list = {
+			1 = {add_trait = athletic}
+			2 = {
+				add_character_modifier = {
+					modifier = hike_athletic
+					years = 10
+				}
+			}
+		}
+	}
+	option = {
+		name = hike_minor.0030.show_off
+		add_prestige = minor_prestige_value
+	}
+	option = {
+		name = hike_minor.0300.focus_on_walk
+		add_stress = minor_stress_loss
+	}
+	option = {
+		name = hike_minor.0300.strike_up_a_conversation
+		reverse_add_opinion = {
+			target = scope:partner
+			modifier = friendliness_opinion
+			opinion = 15
+		}
+	}
+}
+
+hike_minor.0040 = { # Herbal Medicine
+	type = activity_event
+	title = hike_minor.0040.t
+	desc = hike_minor.0040.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	trigger = {
+		not = {has_trait = lifestyle_herbalist}
+	}
+	
+	option = {
+		name = hike_minor.0040.become_herbalist
+		random_list = {
+			1 = {add_trait = lifestyle_herbalist}
+			2 = {
+				add_character_modifier = {
+					modifier = hike_herbalism
+					years = 10
+				}
+			}
+		}
+	}
+}
+
+hike_minor.0050 = { # Cool Plants
+	type = activity_event
+	title = hike_minor.0050.t
+	desc = hike_minor.0050.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	trigger = {
+		not = {has_trait = lifestyle_gardener}
+	}
+	
+	option = {
+		name = hike_minor.0050.keep_plants
+		random_list = {
+			1 = {add_trait = lifestyle_gardener}
+			2 = {
+				add_character_modifier = {
+					modifier = hike_gardener
+					years = 10
+				}
+			}
+		}
+	}
+	option = {
+		name = hike_minor.0050.sell_plants
+		add_gold = minor_gold_value
+	}
+	option = {
+		name = hike_minor.0050.leave_them_be
+		add_piety = minor_piety_value
+	}
+}
+
+hike_minor.0060 = { # Cairn
+	type = activity_event
+	title = hike_minor.0060.t
+	desc = hike_minor.0060.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	option = {
+		name = hike_minor.0060.add_to_cairn
+		add_prestige = minor_prestige_value
+	}
+	option = {
+		name = hike_minor.0060.ignore_cairn
+		add_piety = minor_piety_value
+	}
+	option = {
+		trigger = {has_trait = arrogant}
+		name = hike_minor.0060.topple_cairn
+		add_stress = minor_stress_loss
+		add_prestige = medium_prestige_value
+	}
+}
+
+hike_minor.0070 = { # Spotted Animal
+	type = activity_event
+	title = hike_minor.0070.t
+	desc = hike_minor.0070.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	option = {
+		name = hike_minor.0070.hunt_it_down
+		duel = {
+			skill = prowess
+			value = 10
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				add_stress = minor_stress_gain
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				add_prestige = medium_prestige_value
+			}
+		}
+	}
+	option = {
+		name = hike_minor.0070.leave_it_be
+		add_piety = minor_piety_value
+	}
+}
+
+hike_minor.0080 = { # Card Games
+	type = activity_event
+	title = hike_minor.0080.t
+	desc = hike_minor.0080.desc
+	
+	theme = hunting
+	
+	override_background = bp1_bonfire
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+
+	right_portrait = {
+		character = scope:friend_target
+	}
+
+	immediate = {
+		scope:activity ?= {
+			random_attending_character = {
+				limit = {not = {this = root}}
+				save_scope_as = friend_target
+			}
+		}
+	}
+	
+	option = {
+		name = hike_minor.0080.play_to_win
+		duel = {
+			skills = {stewardship intrigue}
+			value = 5
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				remove_short_term_gold = minor_gold_value
+			}
+			10 = {
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				add_gold = minor_gold_value
+			}
+		}
+	}
+	
+	option = {
+		name = hike_minor.0080.play_to_make_friends
+		
+		remove_short_term_gold = minor_gold_value
+		
+		scope:activity ?= {
+			every_attending_character = {
+				limit = {
+					not = {
+						this = root
+						this = scope:friend_target
+					}
+				}
+				custom = every_hike_participant
+				add_opinion = {
+					target = root
+					modifier = friendliness_opinion
+					opinion = 10
+				}
+			}
+		}
+		progress_towards_friend_effect = {
+			CHARACTER = scope:friend_target
+			REASON = friend_bonded_during_hunt
+			OPINION = default_friend_opinion
+		}
+	}
+}
+
+hike_minor.0090 = { # Cute Animal Wants Food
+	type = activity_event
+	title = hike_minor.0090.t
+	desc = hike_minor.0090.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	option = {
+		name = hike_minor.0090.hunt_it_down
+		duel = {
+			skill = prowess
+			value = 6
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+				}
+				add_stress = minor_stress_gain
+			}
+			10 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 1
+				}
+				add_prestige = minor_prestige_value
+			}
+		}
+	}
+	option = {
+		name = hike_minor.0090.leave_it_be
+		add_piety = minor_piety_value
+	}
+	option = {
+		name = hike_minor.0090.feed_it
+		add_stress = minor_stress_loss
+	}
+}
+
+hike_minor.0100 = { #Mushrooms
+	type = activity_event
+	title = hike_minor.0100.t
+	desc = hike_minor.0100.desc
+	
+	theme = hunting
+	
+	left_portrait = {
+		character = root
+		animation = hunting_horn
+	}
+	
+	option = {
+		name = hike_minor.0100.eat_mushrooms
+		random_list = {
+			50 = {add_trait = ill}
+			50 = {
+				add_piety = medium_piety_gain
+			}
+		}
+	}
+
+	option = {
+		name = hike_minor.0100.ignore_mushrooms
+	}
+}

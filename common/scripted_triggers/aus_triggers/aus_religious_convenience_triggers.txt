@@ -1,0 +1,80 @@
+﻿has_valid_cathedral_building = {
+	has_building_or_higher = holy_site_cathedral_01
+}
+
+has_valid_mosque_building = {
+	OR = {
+		has_building_or_higher = holy_site_mosque_01
+		has_building_or_higher = marree_mosque_01
+	}
+}
+
+has_valid_synagogue_building = {
+	has_building_or_higher = holy_site_synagogue_01
+}
+
+has_valid_fire_temple_building = {
+	has_building_or_higher = holy_site_fire_temple_01
+}
+
+has_valid_pagan_temple_building = {
+	has_building_or_higher = holy_site_pagan_grand_temple_01
+}
+
+has_valid_harmonic_temple_building = {
+	has_building_or_higher = holy_site_indian_grand_temple_01
+}
+
+has_valid_civic_temple_building = {
+	OR = {
+		has_building_or_higher = holy_site_civic_grand_temple_01
+		has_building_or_higher = parliament_house_old
+		has_building_or_higher = opera_house_01
+		has_building_or_higher = darwin_cenotaph
+	}
+}
+
+has_valid_other_temple_building = {
+	OR = {
+		has_building_or_higher = holy_site_other_grand_temple_01
+		has_building_or_higher = bahai_house
+	}
+}
+
+has_any_special_mine_trigger = {
+	OR = {
+		has_building_or_higher = mount_whaleback_mine_01
+		has_building_or_higher = cadia_valley_mine_01
+		has_building_or_higher = argyle_diamond_mine_01
+		has_building_or_higher = coober_pedy_mine_01
+	}	
+}
+
+has_any_natural_wonder_trigger = {
+	OR = {
+		has_building_or_higher = uluru
+		has_building_or_higher = twelve_apostles
+		has_building_or_higher = great_barrier_reef
+		has_building_or_higher = wa_pinnacles
+		has_building_or_higher = nt_kakadu
+		has_building_or_higher = three_sisters
+		has_building_or_higher = you_yangs
+		has_building_or_higher = natural_harbour
+	}
+}
+
+has_any_big_thing_trigger = {
+	OR = {
+		has_building_or_higher = big_banana
+		has_building_or_higher = big_guitar
+		has_building_or_higher = big_pineapple
+		has_building_or_higher = big_lobster
+		has_building_or_higher = big_merino
+		has_building_or_higher = big_orange
+		has_building_or_higher = big_anmatjere
+		has_building_or_higher = big_cigar
+		has_building_or_higher = big_koala
+		has_building_or_higher = big_potato
+		has_building_or_higher = big_bovine
+	}
+}

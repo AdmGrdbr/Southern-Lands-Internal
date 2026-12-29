@@ -1,0 +1,28 @@
+﻿# councillor_head_dryad = {
+# 	hidden = yes
+# }
+
+# selected_dryad_relation = {
+# 	hidden = yes
+# }
+ 
+# #squire = { #commented out since the squire stuff isn't finished
+# #	corresponding = knight
+# #	special_guest = yes
+# #	opinion = 10
+# #}
+
+# #knight = { #commented out since the squire stuff isn't finished
+# #	corresponding = squire
+# #	opinion = 10
+# #}
+
+importer = {
+	corresponding = exporter
+	opinion = 5
+}
+
+exporter = {
+	corresponding = importer
+	opinion = 5
+}

@@ -1,0 +1,395 @@
+﻿# AUS TODO
+stress_loss_coffee_decision_level_1 = { #by Haghog (who is drinking coffee while coding this)
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_misc.dds"
+	}
+	desc = stress_loss_coffee_decision_level_1_desc
+	selection_tooltip = stress_loss_coffee_decision_tooltip
+
+	ai_check_interval = 3
+
+	cooldown = { days = 1095 }
+
+	is_shown = {
+		OR = {
+			has_trait = coffee_drinker
+			culture = { has_cultural_parameter = can_drink_coffee }
+		}
+		NOR = {
+			has_character_modifier = stress_coffee_boost
+			has_character_modifier = stress_coffee_buzz
+			has_character_modifier = stress_coffee_high
+		}
+		OR = {
+			is_ai = no
+			AND = {
+				is_ai = yes
+				NOT = {
+					has_character_flag = coffee_cooldown
+				}
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_available = yes
+		short_term_gold >= medium_gold_value
+		NOT = {
+			has_character_modifier = coffee_cooldown
+		}
+	}
+
+	effect = {
+		show_as_tooltip = { #The effect is actually applied in the event itself
+			add_character_modifier = {
+				modifier = stress_coffee_boost
+				years = 3
+			}
+		}
+		show_as_tooltip = { #The effect is actually applied in the event itself
+			remove_short_term_gold = {
+				value = medium_gold_value
+				#multiply = root.coffee_plantations_held_discount_value
+				#min = 50
+			}
+		}
+		custom_tooltip = stress_loss_drunkard_decision_effect_tooltip
+		trigger_event = stress_trait_coping_decisions.8000
+	}
+
+	ai_potential = {
+		OR = {
+			has_trait = coffee_drinker
+			culture = { has_cultural_parameter = can_drink_coffee }
+		}
+	}
+
+	ai_will_do = {
+		base = 0
+
+		modifier = {
+			add = 100
+			stress >= 30
+		}
+
+		modifier = {
+			add = 100
+			has_character_modifier = stress_coffee_addict
+		}
+	}
+}
+
+stress_loss_coffee_decision_level_2 = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_misc.dds"
+	}
+	desc = stress_loss_coffee_decision_level_2_desc
+	selection_tooltip = stress_loss_coffee_decision_tooltip
+
+	ai_check_interval = 3
+
+	is_shown = {
+		OR = {
+			has_trait = coffee_drinker
+			culture = { has_cultural_parameter = can_drink_coffee }
+		}
+		has_character_modifier = stress_coffee_boost
+		NOR = {
+			has_character_modifier = stress_coffee_buzz
+			has_character_modifier = stress_coffee_high
+		}
+		OR = {
+			is_ai = no
+			AND = {
+				is_ai = yes
+				NOT = {
+					has_character_flag = coffee_cooldown
+				}
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_available = yes
+		short_term_gold >= major_gold_value
+		NOT = {
+			has_character_modifier = coffee_cooldown
+		}
+	}
+
+	effect = {
+		show_as_tooltip = { #The effect is actually applied in the event itself
+			add_character_modifier = {
+				modifier = stress_coffee_buzz
+				years = 2
+			}
+		}
+		show_as_tooltip = { #The effect is actually applied in the event itself
+			add_character_modifier = {
+				modifier = stress_coffee_addict
+				years = 3
+			}
+		}
+		show_as_tooltip = { #The effect is actually applied in the event itself
+		remove_short_term_gold = {
+			value = major_gold_value
+			#multiply = root.coffee_plantations_held_discount_value
+			#min = 50
+		}
+		}
+
+		custom_tooltip = stress_loss_drunkard_decision_effect_tooltip
+
+		trigger_event = stress_trait_coping_decisions.8100
+	}
+
+	ai_potential = {
+		OR = {
+			has_trait = coffee_drinker
+			culture = { has_cultural_parameter = can_drink_coffee }
+		}
+	}
+
+	ai_will_do = {
+		base = 0
+
+		modifier = {
+			add = 100
+			stress >= 60
+		}
+
+		modifier = {
+			add = 40
+			has_trait = diligent
+		}
+
+		modifier = {
+			add = 25
+			has_trait = ambitious
+		}
+
+		modifier = {
+			add = 30
+			has_trait = impatient
+		}
+
+		modifier = {
+			add = 25
+			has_trait = gluttonous
+		}
+	}
+
+}
+
+stress_loss_coffee_decision_level_3 = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_misc.dds"
+	}
+	desc = stress_loss_coffee_decision_level_3_desc
+	selection_tooltip = stress_loss_coffee_decision_tooltip
+
+	ai_check_interval = 3
+
+	is_shown = {
+		OR = {
+			has_trait = coffee_drinker
+			culture = { has_cultural_parameter = can_drink_coffee }
+		}
+		has_character_modifier = stress_coffee_buzz
+		NOT = {
+			has_character_modifier = stress_coffee_high
+		}
+		OR = {
+			is_ai = no
+			AND = {
+				is_ai = yes
+				NOT = {
+					has_character_flag = coffee_cooldown
+				}
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_available = yes
+		short_term_gold >= massive_gold_value
+		NOT = {
+			has_character_modifier = coffee_cooldown
+		}
+	}
+
+	effect = {
+		show_as_tooltip = { #The effect is actually applied in the event itself
+			add_character_modifier = {
+				modifier = stress_coffee_high
+				months = 15
+			}
+		}
+		show_as_tooltip = { #The effect is actually applied in the event itself
+			add_character_modifier = {
+				modifier = stress_coffee_addict
+				days = 730
+			}
+		}
+		show_as_tooltip = { #The effect is actually applied in the event itself
+		remove_short_term_gold = {
+			value = massive_gold_value
+			#multiply = root.coffee_plantations_held_discount_value
+			#min = 50
+		}
+		}
+
+		custom_tooltip = stress_loss_drunkard_decision_effect_tooltip
+
+		trigger_event = stress_trait_coping_decisions.8200
+	}
+
+	ai_potential = {
+		OR = {
+			has_trait = coffee_drinker
+			culture = { has_cultural_parameter = can_drink_coffee }
+		}
+	}
+
+	ai_will_do = {
+		base = 0
+
+		modifier = {
+			add = 100
+			stress >= 90
+		}
+
+		modifier = {
+			add = 20
+			has_trait = diligent
+		}
+
+		modifier = {
+			add = 25
+			has_trait = ambitious
+		}
+
+		modifier = {
+			add = 50
+			has_trait = impatient
+		}
+
+		modifier = {
+			add = 30
+			has_trait = gluttonous
+		}
+	}
+}
+
+stress_loss_coffee_decision_level_4 = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_misc.dds"
+	}
+	desc = stress_loss_coffee_decision_level_4_desc
+	selection_tooltip = stress_loss_coffee_decision_tooltip
+
+
+
+	ai_check_interval = 3
+
+	is_shown = {
+		OR = {
+			has_trait = coffee_drinker
+			culture = { has_cultural_parameter = can_drink_coffee }
+		}
+		has_character_modifier = stress_coffee_high
+		OR = {
+			is_ai = no
+			AND = {
+				is_ai = yes
+				NOT = {
+					has_character_flag = coffee_cooldown
+				}
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_available = yes
+		short_term_gold >= massive_gold_value
+		NOT = {
+			has_character_modifier = coffee_cooldown
+		}
+	}
+
+	effect = {
+		show_as_tooltip = { #The effect is actually applied in the event itself
+			add_character_modifier = {
+				modifier = stress_coffee_high
+				months = 15
+			}
+		}
+		show_as_tooltip = { #The effect is actually applied in the event itself
+			add_character_modifier = {
+				modifier = stress_coffee_jitters
+				months = 15
+			}
+		}
+		show_as_tooltip = { #The effect is actually applied in the event itself
+		remove_short_term_gold = {
+			value = massive_gold_value
+			#multiply = root.coffee_plantations_held_discount_value
+			#min = 50
+		}
+		}
+
+		custom_tooltip = stress_loss_drunkard_decision_effect_tooltip
+
+		if = {
+			limit = {
+				NOT = {
+					has_character_modifier = stress_coffee_jitters
+				}
+			}
+			trigger_event = stress_trait_coping_decisions.8300
+		}
+		else_if = {
+			limit = {
+				has_character_modifier = stress_coffee_jitters
+			}
+			trigger_event = stress_trait_coping_decisions.8350
+		}
+
+	}
+
+	ai_potential = {
+		OR = {
+			has_trait = coffee_drinker
+			culture = { has_cultural_parameter = can_drink_coffee }
+		}
+	}
+
+	ai_will_do = {
+		base = 0
+
+		modifier = {
+			add = 100
+			stress >= 90
+		}
+
+		modifier = {
+			add = 10
+			has_trait = diligent
+		}
+
+		modifier = {
+			add = 25
+			has_trait = ambitious
+		}
+
+		modifier = {
+			add = 50
+			has_trait = impatient
+		}
+
+		modifier = {
+			add = 40
+			has_trait = gluttonous
+		}
+	}
+}

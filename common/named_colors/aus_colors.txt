@@ -1,0 +1,43 @@
+colors = {
+	# Australian:
+	black		 		= rgb { 60  113 255 } #131619# ochre
+	white				= rgb { 214 213 212 } #D3D2D1# ochre
+	red					= rgb { 117  31  34 } #751F04# ochre
+	yellow_ochre 		= rgb { 218 150  75 } #DA964B# ochre
+	green_indigo 		= rgb {  35  72  63 } #23483F# australian indigo
+	green_light_indigo	= rgb {  56  98  84 } #386254# australian indigo
+	blue_indigo			= rgb {  40 130 170 } #2882AA# australian indigo, lighter blue
+	blue_light			= rgb {  37  89 128 } #255980# australian indigo, darker blue
+	blue				= rgb { 31  60  113 } #1F3C71# prussian blue
+	red_cochineal		= rgb { 150   9  32 } #960920# cochineal
+	brown_gum			= rgb { 129  82  42 } #81542A# eucalyptus
+	orange_gum			= rgb { 188 104  60 } #BC683C# eucalyptus
+	yellow_gum 			= rgb { 212 184 102 } #D4B866# eucalyptus
+	green_gum 			= rgb { 161 151  53 } #A19735# eucalyptus
+	grey_gum			= rgb {  85  88  99 } #555863# eucalyptus, darker grey
+	silver_gum			= rgb { 140 139 158 } #8D8B9E# eucalyptus, lighter grey
+	pink				= rgb { 183 106 142 } #B76A8D# windilk
+	purple_logwood		= rgb {  71  50  73 } #483249# logwood
+	purple_light		= rgb { 102  85 119 } #665577# logwood
+
+
+	# OLD:
+	# used by coat of arms
+	#red 		= hsv {		0.02 	0.8 	0.45 	}
+	#blue 		= hsv {		0.58 	0.8 	0.4 	}
+	yellow		= hsv {		0.1 	0.75 	0.75 	}
+	green		= hsv {		0.35 	0.6 	0.30 	}
+	#black		= hsv {		0.1 	0.25 	0.10 	}
+	#white		= hsv {		0.08 	0.02 	0.8 	}
+	purple 		= hsv {		0.9 	0.7 	0.35 	}
+	orange 		= hsv {		0.064 	1 	0.6 	}
+	
+	grey 		= hsv {		0.0 	0.0 	0.50 	}
+	brown 		= hsv360 {	021 	074 	045		}
+	
+	#blue_light	= hsv {		0.58 	0.70 	0.55 	}
+	green_light	= hsv {		0.35 	0.50 	0.40 	}
+	yellow_light= hsv {		0.1 	0.80 	1.0 	}
+}
+
+	

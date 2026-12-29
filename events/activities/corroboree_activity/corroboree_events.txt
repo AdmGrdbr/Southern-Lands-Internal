@@ -1,0 +1,581 @@
+﻿###############################################################################
+
+
+namespace = corroboree
+
+# by garfield
+corroboree.0001 = {
+	type = activity_event
+	title = corroboree.0001.t
+	override_background = { reference = bp1_bonfire }
+	theme = faith
+	left_portrait = scope:activity.activity_host
+	desc = {
+		desc = corroboree.0001.desc
+	}
+	immediate = {
+		scope:activity = { activity_location = { save_scope_as = location } }
+		scope:host = { save_scope_as = host }
+	}
+	
+	option = { # Ok
+		name = corroboree.0001.a
+		trigger = {
+			scope:activity = {
+				has_activity_option = { category = special_type option = corroboree_type_festivity }
+			}
+		}
+		trigger_event = corroboree.0002
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = { # Ok
+		name = corroboree.0001.a
+		trigger = {
+			scope:activity = {
+				has_activity_option = { category = special_type option = corroboree_type_spiritual }
+			}
+		}
+		trigger_event = corroboree.0003
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = { # Ok
+		name = corroboree.0001.a
+		trigger = {
+			scope:activity = {
+				has_activity_option = { category = special_type option = corroboree_type_warlike }
+			}
+		}
+		trigger_event = corroboree.0004
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+
+corroboree.0002 = {
+	type = activity_event
+	title = corroboree.0002.t
+	override_background = { reference = bp1_bonfire }
+	theme = faith
+	
+	left_portrait = {
+		character = root
+		animation = war_over_tie
+	}
+	
+	center_portrait = {
+		character = scope:center_portrait
+		animation = happiness
+	}
+	
+	right_portrait = {
+		trigger = { 
+			NOT = { root = scope:activity.activity_host }
+		}
+		character = scope:right_portrait
+		animation = laughing
+	}
+	
+	desc = {
+		desc = corroboree.0002.desc
+	}
+	 
+	immediate = {
+		scope:activity = {	
+			hidden_effect = { skip_activity_phase = yes }	
+		}
+		involved_activity = {
+			random_attending_character = {
+				limit = {
+					is_adult = yes
+					NOT = {
+						this = root
+					}
+					NOT = {
+						this = scope:host
+					}
+				}
+				save_scope_as = center_portrait
+			}
+			random_attending_character = {
+				limit = {
+					is_adult = yes
+					NOT = {
+						this = root
+					}
+					NOT = {
+						this = scope:host
+					}
+				}
+				save_scope_as = right_portrait
+			}
+		}
+	}
+	
+	option = { # Ok
+		name = corroboree.0002.a
+		add_character_modifier = {
+			modifier = corroboree_festive_modifier
+			years = 1
+		}
+		add_prestige = major_prestige_gain
+		add_piety = minor_piety_gain
+		add_stress = medium_stress_loss
+		dynasty ?= { add_dynasty_prestige = miniscule_dynasty_prestige_gain }
+		stress_impact = {
+			shy = miniscule_stress_impact_gain
+			cynical = miniscule_stress_impact_gain
+		}
+		scope:activity = {
+			every_attending_character = {
+				limit = { this != root }
+				add_opinion = {
+					target = root
+					modifier = friendliness_opinion
+					opinion = 20
+				}
+			}
+		}
+		add_character_flag = {
+			flag = flag_corroboree_last_ten_years
+			days = 3650
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+
+corroboree.0003 = {
+	type = activity_event
+	title = corroboree.0002.t
+	override_background = { reference = bp1_bonfire }
+	theme = faith
+	
+	left_portrait = {
+		character = root
+		animation = personality_zealous
+	}
+	
+	center_portrait = {
+		character = scope:center_portrait
+		animation = personality_compassionate
+	}
+	
+	right_portrait = {
+		character = scope:right_portrait
+		animation = happiness
+	}
+	
+	desc = {
+		desc = corroboree.0001.desc
+	}
+	immediate = {
+		scope:activity = { activity_location = { save_scope_as = location } }
+		scope:activity = {	
+			hidden_effect = { skip_activity_phase = yes }	
+		}
+		involved_activity = {
+			random_attending_character = {
+				limit = {
+					is_adult = yes
+					NOT = {
+						this = root
+					}
+					NOT = {
+						this = scope:host
+					}
+				}
+				save_scope_as = center_portrait
+			}
+			random_attending_character = {
+				limit = {
+					is_adult = yes
+					NOT = {
+						this = root
+					}
+					NOT = {
+						this = scope:host
+					}
+				}
+				save_scope_as = right_portrait
+			}
+		}
+	}
+	
+	option = { # Ok
+		name = corroboree.0003.a
+		add_character_modifier = {
+			modifier = corroboree_spiritual_modifier
+			years = 1
+		}
+		add_prestige = minor_prestige_gain
+		add_piety = major_piety_gain
+		add_stress = minor_stress_loss
+		stress_impact = {
+			shy = miniscule_stress_impact_gain
+			cynical = major_stress_impact_gain
+		}
+		add_character_flag = {
+			flag = flag_corroboree_last_ten_years
+			days = 3650
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+
+corroboree.0004 = {
+	type = activity_event
+	title = corroboree.0002.t
+	override_background = { reference = bp1_bonfire }
+	theme = faith
+	
+	left_portrait = {
+		character = root
+		animation = celebrate_spear
+	}
+	
+	center_portrait = {
+		character = scope:center_portrait
+		animation = marshal
+	}
+	
+	right_portrait = {
+		character = scope:right_portrait
+		animation = sword_coup_degrace
+	}
+	
+	
+	desc = {
+		desc = corroboree.0004.desc
+	}
+	immediate = {
+		scope:activity = { activity_location = { save_scope_as = location } }
+		scope:activity = {	
+			hidden_effect = { skip_activity_phase = yes }	
+		}
+		involved_activity = {
+			random_attending_character = {
+				limit = {
+					is_adult = yes
+					NOT = {
+						this = root
+					}
+					NOT = {
+						this = scope:host
+					}
+				}
+				save_scope_as = center_portrait
+			}
+			random_attending_character = {
+				limit = {
+					is_adult = yes
+					NOT = {
+						this = root
+					}
+					NOT = {
+						this = scope:host
+					}
+				}
+				save_scope_as = right_portrait
+			}
+		}
+		every_neighboring_and_across_water_top_liege_realm_owner = {
+			save_scope_as = neighbours
+		}
+	}
+	
+	option = { # Ok
+		name = corroboree.0004.a
+		add_character_modifier = {
+			modifier = corroboree_warlike_modifier
+			years = 2
+		}
+		add_prestige = medium_prestige_gain
+		stress_impact = {
+			forgiving = miniscule_stress_impact_gain
+		}
+		add_character_flag = {
+			flag = flag_corroboree_last_ten_years
+			days = 3650
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+
+corroboree.0005 = { #checking you've been doing your corroborees
+	type = character_event
+	title = corroboree.0005.t
+	override_background = { reference = bp1_bonfire }
+	theme = faith
+	
+	left_portrait = {
+		character = root
+		animation = begging
+	}
+	
+	trigger = {
+		culture = {
+			has_cultural_parameter = can_hold_corroboree
+		}
+		current_date >= 2668.1.1
+		is_capable_adult = yes
+		NOT = {
+			has_character_flag = flag_corroboree_last_ten_years
+		}
+		NOT = {
+			has_character_flag = flag_failed_to_corroboree
+		}
+	}
+	desc = {
+		desc = corroboree.0005.desc
+	}
+	# immediate = {
+	# 	scope:activity = { activity_location = { save_scope_as = location } }
+	# }
+	
+	option = { # Ok
+		name = corroboree.0005.a
+		flavor = corroboree.0005.flavor
+		ai_chance = {
+			base = 100
+		}
+		add_prestige = medium_prestige_loss
+		add_piety = minor_piety_loss
+		if = {
+			limit = { is_valid_for_legitimacy_change = yes }
+			add_legitimacy = minor_legitimacy_loss
+		}
+		add_character_flag = {
+			flag = flag_failed_to_corroboree
+			days = 1095
+		}
+	}
+}
+
+corroboree.0006 = { #event for attendants
+	type = activity_event
+	title = corroboree.0006.t
+	override_background = { reference = bp1_bonfire }
+	theme = faith
+	
+	left_portrait = {
+		character = root
+		animation = happiness
+	}
+	
+
+	desc = {
+		desc = corroboree.0006.desc
+	}
+	immediate = {
+		scope:activity = { activity_location = { save_scope_as = location } }
+
+		if = {
+			limit = { is_valid_for_legitimacy_change = yes }
+			add_legitimacy = medium_legitimacy_gain
+		}
+	}
+	
+
+
+	option = { # Ok
+		name = corroboree.0002.a
+		trigger = {
+			scope:activity = {
+				has_activity_option = { category = special_type option = corroboree_type_festivity }
+			}
+		}
+		add_character_modifier = {
+			modifier = corroboree_attend_festive_modifier
+			days = 100
+		}
+		add_character_flag = {
+			flag = flag_corroboree_last_ten_years
+			days = 3650
+		}
+		add_prestige = medium_prestige_gain
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = { # Ok
+		name = corroboree.0003.a
+		trigger = {
+			scope:activity = {
+				has_activity_option = { category = special_type option = corroboree_type_spiritual }
+			}
+		}
+		add_piety = medium_piety_gain
+		add_character_modifier = {
+			modifier = corroboree_attend_spiritual_modifier
+			days = 100
+		}
+		add_character_flag = {
+			flag = flag_corroboree_last_ten_years
+			days = 3650
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = { # Ok
+		name = corroboree.0004.a
+		trigger = {
+			scope:activity = {
+				has_activity_option = { category = special_type option = corroboree_type_warlike }
+			}
+		}
+		add_prestige = minor_prestige_gain
+		add_character_modifier = {
+			modifier = corroboree_attend_warlike_modifier
+			days = 100
+		}
+		add_character_flag = {
+			flag = flag_corroboree_last_ten_years
+			days = 3650
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+
+
+
+# by probpixel
+scripted_trigger corroboree_1001_valid_confed_trigger = {
+
+}
+corroboree.1001 = { # start a confederation
+	type = activity_event
+	theme = faith
+	title = corroboree.1001.t
+	desc = corroboree.1001.desc
+	trigger = {
+		scope:activity = {
+			any_attending_character = {
+				valid_confederation_member_trigger = { CHARACTER = root }
+				save_temporary_scope_as = recipient
+			}
+		}
+	}
+	immediate = {
+		save_scope_as = actor
+	}
+	left_portrait = {
+		character = root
+		animation = toast_goblet
+	}
+	right_portrait = {
+		character = scope:recipient
+		animation = admiration
+	}
+
+	option = { # no offer
+		name = corroboree.1001.a
+		save_scope_value_as = {
+			name = offer
+			value = flag:herd
+		}
+		scope:recipient = {
+			trigger_event = { id = corroboree.1002 }
+		}
+	}
+	option = { # offer of herd
+		name = corroboree.1001.b
+		custom_tooltip = TRADE_HERD_FOR_BETTER_AI_ACCEPTANCE_CONFEDERATION
+		trigger = {
+			scope:recipient = {
+				government_has_flag = government_is_nomadic
+				exists = domicile
+			}
+			scope:actor.domicile = { herd >= minor_herd_value }
+		}
+		save_scope_value_as = {
+			name = offer
+			value = flag:herd
+		}
+		scope:recipient = {
+			trigger_event = { id = corroboree.1002 }
+		}
+	}
+	option = { # offer of prestige
+		name = corroboree.1001.c
+		custom_tooltip = TRADE_PRESTIGE_FOR_BETTER_AI_ACCEPTANCE
+		trigger = {
+			scope:actor = { prestige >= minor_prestige_value }
+		}
+		save_scope_value_as = {
+			name = offer
+			value = flag:prestige
+		}
+		scope:recipient = {
+			trigger_event = { id = corroboree.1002 }
+		}
+	}
+	option = { # offer of hook
+		name = corroboree.1001.d
+		custom_tooltip = GENERIC_SPEND_A_HOOK
+		trigger = {
+			scope:actor = {
+				has_usable_hook = scope:recipient
+			}
+		}
+		save_scope_value_as = {
+			name = offer
+			value = flag:hook
+		}
+		scope:recipient = {
+			trigger_event = { id = corroboree.1002 }
+		}
+	}
+	option = { # nevermind
+		name = corroboree.1001.e
+	}
+
+}
+
+corroboree.1002 = { # Recieve Confederation suggestion
+	theme = faith
+	title = corroboree.1002.t
+	desc = {
+		desc = corroboree.1002.desc
+		first_valid = {
+			triggered_desc = {
+				trigger = { scope:offer = flag:herd }
+				desc = corroboree.1002.herd
+			}
+			triggered_desc = {
+				trigger = { scope:offer = flag:prestige }
+				desc = corroboree.1002.prestige
+			}
+			triggered_desc = {
+				trigger = { scope:offer = flag:hook }
+				desc = corroboree.1002.hook
+			}
+		}
+	}
+	option = {
+		name = corroboree.1002.yes
+		scope:actor = {
+			#Event distributor event
+			trigger_event = mpo_interactions_events.0001
+		}
+	}
+	option = {
+		name = corroboree.1002.no
+		scope:actor = {
+			#Event distributor event
+			trigger_event = mpo_interactions_events.0003
+		}
+	}
+}

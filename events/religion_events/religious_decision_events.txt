@@ -74,7 +74,7 @@ religious_decision.0001 = {
 			name = offering
 			value = flag:expensive
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = medium_stress_gain
 			cynical = medium_stress_gain
 		}
@@ -122,7 +122,7 @@ religious_decision.0001 = {
 			name = offering
 			value = flag:none
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			generous = medium_stress_gain
 			humble = medium_stress_gain
 		}
@@ -218,14 +218,23 @@ religious_decision.0002 = {
 			animation = ecstasy
 		}
 		triggered_animation = {
-			trigger = { scope:outcome = flag:possessed }
+			trigger = { 
+				OR = {
+					scope:outcome = flag:possessed 
+					scope:outcome = flag:impotent
+				}
+			}
 			animation = paranoia
 		}
 		triggered_animation = {
 			trigger = { scope:outcome = flag:ill }
 			animation = sick
 		}
-				animation = disbelief
+		triggered_animation = {
+			trigger = { scope:outcome = flag:infirm }
+			animation = personality_irrational
+		}
+		animation = disbelief
 	}
 	right_portrait = {
 		trigger = { exists = scope:realm_priest }
@@ -266,7 +275,7 @@ religious_decision.0002 = {
 			limit = { exists = scope:realm_priest }
 			random_list = {
 				# Positive Effect
-				40 = { # Maximum ~90% chance of a good effect (Expensive offering nullifies no outcome; 40 weight good vs. 10 weight bad)
+				40 = { # Maximum ~85% chance of a good effect (Expensive offering nullifies no outcome; 60 weight good vs. 10 weight bad)
 					compare_modifier = {
 						value = {
 							value = scope:realm_priest.learning
@@ -431,9 +440,9 @@ religious_decision.0002 = {
 					}
 				}
 				# Negative Effect
-				10 = {
+				20 = {
 					modifier = {
-						add = 10
+						add = 20
 						scope:offering = flag:none
 					}
 					compare_modifier = {
@@ -444,21 +453,39 @@ religious_decision.0002 = {
 						}
 					}
 					random_list = {
-						30 = {
+						25 = {
 							trigger = { NOT = { has_trait = possessed } }
-														save_scope_value_as = {
+							modifier = {
+								add = 100
+								scope:offering = flag:expensive
+							}
+							save_scope_value_as = {
 								name = outcome
 								value = flag:possessed
 							}
 						}
-						10 = {
+						25 = {
+							trigger = { NOT = { has_trait = impotent } }
+							save_scope_value_as = {
+								name = outcome
+								value = flag:impotent
+							}
+						}
+						25 = {
 							trigger = { can_contract_disease_trigger = { DISEASE = ill } }
 							save_scope_value_as = {
 								name = outcome
 								value = flag:ill
 							}
 						}
-											}
+						25 = {
+							trigger = { NOT = { has_trait = infirm } }
+							save_scope_value_as = {
+								name = outcome
+								value = flag:infirm
+							}
+						}
+					}
 				}
 			}
 		}
@@ -466,7 +493,7 @@ religious_decision.0002 = {
 		else = {
 			random_list = {
 				# Positive Effect
-				40 = { # Maximum ~90% chance of a good effect (Expensive offering nullifies no outcome; 40 weight good vs. 10 weight bad)
+				40 = { # Maximum ~85% chance of a good effect (Expensive offering nullifies no outcome; 60 weight good vs. 10 weight bad)
 					compare_modifier = {
 						value = {
 							value = learning
@@ -627,9 +654,9 @@ religious_decision.0002 = {
 					}
 				}
 				# Negative Effect
-				10 = {
+				20 = {
 					modifier = {
-						add = 10
+						add = 20
 						scope:offering = flag:none
 					}
 					compare_modifier = {
@@ -640,21 +667,39 @@ religious_decision.0002 = {
 						}
 					}
 					random_list = {
-						30 = {
+						25 = {
 							trigger = { NOT = { has_trait = possessed } }
-														save_scope_value_as = {
+							modifier = {
+								add = 100
+								scope:offering = flag:expensive
+							}
+							save_scope_value_as = {
 								name = outcome
 								value = flag:possessed
 							}
 						}
-						10 = {
+						25 = {
+							trigger = { NOT = { has_trait = impotent } }
+							save_scope_value_as = {
+								name = outcome
+								value = flag:impotent
+							}
+						}
+						25 = {
 							trigger = { can_contract_disease_trigger = { DISEASE = ill } }
 							save_scope_value_as = {
 								name = outcome
 								value = flag:ill
 							}
 						}
-											}
+						25 = {
+							trigger = { NOT = { has_trait = infirm } }
+							save_scope_value_as = {
+								name = outcome
+								value = flag:infirm
+							}
+						}
+					}
 				}
 			}
 		}
@@ -694,7 +739,13 @@ religious_decision.0002 = {
 			text = religious_decision.0002.good
 		}
 		name = {
-			trigger = { scope:outcome = flag:ill }
+			trigger = {
+				OR = {
+					scope:outcome = flag:ill
+					scope:outcome = flag:impotent
+					scope:outcome = flag:infirm
+				}
+			}
 			text = religious_decision.0002.bad
 		}
 		name = {
@@ -779,48 +830,16 @@ religious_decision.0002 = {
 			add_trait = possessed_1
 		}
 		else_if = {
+			limit = { scope:outcome = flag:impotent }
+			add_trait = impotent
+		}
+		else_if = {
 			limit = { scope:outcome = flag:ill }
 			contract_disease_effect = { DISEASE = ill TREATMENT_EVENT = yes }
 		}
 		else_if = {
-			limit = { scope:outcome = flag:no_effect }
-			add_stress = major_stress_loss
-			change_spiritual_fulfillment = miniscule_spiritual_fulfillment_value
-		}
-
-		if = {
-			limit = {
-				OR = {
-					scope:outcome = flag:shrewd
-					scope:outcome = flag:strong
-					scope:outcome = flag:wind_spirit
-					scope:outcome = flag:water_spirit
-					scope:outcome = flag:tree_spirit
-					scope:outcome = flag:bush_spirit
-					scope:outcome = flag:rock_spirit
-				}
-			}
-			custom_tooltip = religious_decision.0002.common_loot
-			hidden_effect = {
-				generate_trinket_effect = {
-					TRINKET_RECEIVER = root
-					TRINKET_GIVER = root
-					HISTORY_TYPE = discovered
-					GRAB_ALL_TRINKETS = yes
-				}
-				scope:new_trinket ?= {
-					set_artifact_rarity = common
-				}
-			}
-			if = {
-				limit = { exists = scope:new_trinket }
-				send_interface_toast = {
-					title = religious_decision.0002.common_loot
-					type = event_toast_effect_good
-					left_icon = root
-					right_icon = scope:new_trinket
-				}
-			}
+			limit = { scope:outcome = flag:infirm }
+			add_trait = infirm
 		}
 	}
 }
@@ -879,11 +898,10 @@ religious_decision.0101 = {
 				# vaishnavism includes this one
 				# faith = {
 				# 	OR = {
-				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:shaiva_faith }
+				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:shaivism }
 				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:smartism }
 				# 	}
 				# }
-				religion = religion:buddhism_religion
 				has_character_modifier = bhakti_hinduism_ganga
 			}
 		}
@@ -896,12 +914,11 @@ religious_decision.0101 = {
 			NOR = {
 				# faith = {
 				# 	OR = {
-				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:vaishnava_faith }
-				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:shaiva_faith }
+				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:vaishnavism }
+				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:shaivism }
 				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:smartism }
 				# 	}
 				# }
-				religion = religion:buddhism_religion
 				has_character_modifier = bhakti_hinduism_saraswati
 			}
 		}
@@ -914,12 +931,11 @@ religious_decision.0101 = {
 			NOR = {
 				# faith = {
 				# 	OR = {
-				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:vaishnava_faith }
-				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:shaiva_faith }
+				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:vaishnavism }
+				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:shaivism }
 				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:smartism }
 				# 	}
 				# }
-				religion = religion:buddhism_religion
 				has_character_modifier = bhakti_hinduism_kali
 			}
 		}
@@ -932,44 +948,15 @@ religious_decision.0101 = {
 			NOR = {
 				# faith = {
 				# 	OR = {
-				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:vaishnava_faith }
-				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:shaiva_faith }
+				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:vaishnavism }
+				# 		portrait_religious_faith_or_foundational_trigger = { FAITH = faith:shaivism }
 				# 	}
 				# }
-				religion = religion:buddhism_religion
 				# smartism includes this one
 				has_character_modifier = bhakti_hinduism_kubera
 			}
 		}
 		set_bhakti_effect = { BHAKTI = bhakti_hinduism_kubera }
-	}
-
-	# Pure Land Buddhism
-	option = {
-		name = religious_decision.0101.amitabha
-		trigger = {
-			religion = religion:buddhism_religion
-			NOT = { has_character_modifier = bhakti_buddhism_amitabha }
-		}
-		set_bhakti_effect = { BHAKTI = bhakti_buddhism_amitabha }
-	}
-
-	option = {
-		name = religious_decision.0101.avalokiteshvara
-		trigger = {
-			religion = religion:buddhism_religion
-			NOT = { has_character_modifier = bhakti_buddhism_avalokiteshvara }
-		}
-		set_bhakti_effect = { BHAKTI = bhakti_buddhism_avalokiteshvara }
-	}
-
-	option = {
-		name = religious_decision.0101.bhaisajyaguru
-		trigger = {
-			religion = religion:buddhism_religion
-			NOT = { has_character_modifier = bhakti_buddhism_bhaisajyaguru }
-		}
-		set_bhakti_effect = { BHAKTI = bhakti_buddhism_bhaisajyaguru }
 	}
 
 	# Vaishnavism
@@ -1745,7 +1732,17 @@ religious_decision.0211 = {
 					20 = {
 						trigger = {
 							scope:at_home = no
-							num_sinful_traits > 0
+							# Must have a negative trait to replace.
+							OR = {
+								has_trait = greedy
+								has_trait = lustful
+								has_trait = gluttonous
+								has_trait = deceitful
+								has_trait = ambitious
+								has_trait = impatient
+								has_trait = sadistic
+								has_trait = wrathful
+							}
 						}
 
 						# Greater chance when meditating in one of these terrains.
@@ -1946,33 +1943,33 @@ religious_decision.0211 = {
 	option = {
 		name = {
 			trigger = {
-				has_variable = {
-					name = meditation_epiphany
-					name = meditation_fugue
-					name = meditation_major_stress_loss
+				OR = {
+					has_character_flag = meditation_epiphany
+					has_character_flag = meditation_fugue
+					has_character_flag = meditation_major_stress_loss
 				}
 			}
 			text = religious_decision.0211.a.critical_success
 		}
 		name = {
 			trigger = {
-				has_variable = {
-					name = meditation_reflection
-					name = meditation_medium_stress_loss
-					name = meditation_minor_stress_loss
+				OR = {
+					has_character_flag = meditation_reflection
+					has_character_flag = meditation_medium_stress_loss
+					has_character_flag = meditation_minor_stress_loss
 				}
 			}
 			text = religious_decision.0211.a.success
 		}
 		name = {
 			trigger = {
-				has_variable = {
-					name = meditation_secret
-					name = meditation_impatient
-					name = meditation_hungry
-					name = meditation_thirsty
-					name = meditation_distraction
-					name = meditation_headache
+				OR = {
+					has_character_flag = meditation_secret
+					has_character_flag = meditation_impatient
+					has_character_flag = meditation_hungry
+					has_character_flag = meditation_thirsty
+					has_character_flag = meditation_distraction
+					has_character_flag = meditation_headache
 				}
 			}
 			text = religious_decision.0211.a.failure
@@ -1994,7 +1991,48 @@ religious_decision.0211 = {
 		}
 		else_if = {
 			limit = { has_character_flag = meditation_reflection }
-			replace_sinful_trait_effect = yes
+			random_list = {
+				1 = {
+					trigger = {	has_trait = gluttonous }
+					remove_trait = gluttonous
+					add_trait_force_tooltip = temperate
+				}
+				1 = {
+					trigger = {	has_trait = greedy }
+					remove_trait = greedy
+					add_trait_force_tooltip = generous
+				}
+				1 = {
+					trigger = {	has_trait = ambitious }
+					remove_trait = ambitious
+					add_trait_force_tooltip = content
+				}
+				1 = {
+					trigger = {	has_trait = lustful }
+					remove_trait = lustful
+					add_trait_force_tooltip = chaste
+				}
+				1 = {
+					trigger = {	has_trait = deceitful }
+					remove_trait = deceitful
+					add_trait_force_tooltip = honest
+				}
+				1 = {
+					trigger = {	has_trait = sadistic }
+					remove_trait = sadistic
+					add_trait_force_tooltip = compassionate
+				}
+				1 = {
+					trigger = {	has_trait = impatient }
+					remove_trait = impatient
+					add_trait_force_tooltip = patient
+				}
+				1 = {
+					trigger = {	has_trait = wrathful }
+					remove_trait = wrathful
+					add_trait_force_tooltip = calm
+				}
+			}
 			improve_meditation_skill = yes
 		}
 		else_if = {
@@ -2030,45 +2068,6 @@ religious_decision.0211 = {
 		else_if = {
 			limit = { has_character_flag = meditation_distraction }
 			add_stress = minor_stress_gain
-		}
-# Successful meditation is spiritually fulfilling when it is a practice of the faith (not when merely calm/Sufi/refreshed)
-		if = {
-			limit = {
-				rite = { rite_has_parameter = meditation_mechanics_active }
-				has_variable = {
-					name = meditation_minor_stress_loss
-					name = meditation_medium_stress_loss
-					name = meditation_major_stress_loss
-					name = meditation_reflection
-					name = meditation_fugue
-					name = meditation_epiphany
-				}
-			}
-			change_spiritual_fulfillment = medium_spiritual_fulfillment_value
-		}
-		if = {
-			limit = { has_personal_tenet_flag = tenet_inner_journey_meditation_bonus }
-			custom_tooltip = pam_inner_journey_meditation_toast
-			add_piety = medium_piety_gain
-			change_spiritual_fulfillment = minor_spiritual_fulfillment_value
-		}
-		if = {
-			limit = {
-				has_personal_tenet_flag = tenet_anachoresis_meditation_bonus
-				scope:at_home = no
-			}
-			custom_tooltip = pam_anachoresis_meditation_toast
-			add_piety = major_piety_gain
-			change_spiritual_fulfillment = medium_spiritual_fulfillment_value
-		}
-		if = {
-			limit = {
-				has_personal_tenet_flag = tenet_hesychasm_meditation_bonus
-				scope:at_home = yes
-			}
-			custom_tooltip = pam_hesychasm_meditation_toast
-			add_piety = major_piety_gain
-			change_spiritual_fulfillment = medium_spiritual_fulfillment_value
 		}
 	}
 
@@ -2121,8 +2120,8 @@ religious_decision.0301 = {
 	# Faiths with Sky Burial need to have this character saved as a variable on their successor.
 	trigger = {
 		exists = player_heir
-		rite = {
-rite_has_parameter = sky_burials_active
+		faith = {
+			has_doctrine_parameter = sky_burials_active
 		}
 	}
 
@@ -2196,19 +2195,18 @@ religious_decision.0302 = {
 
 	immediate = {
 		add_piety = major_piety_value
-		change_spiritual_fulfillment = medium_spiritual_fulfillment_value
 		if = {
 			limit = {
 				any_vassal = {
-					rite = {
-rite_has_parameter = sky_burials_active
+					faith = {
+						has_doctrine_parameter = sky_burials_active
 					}
 				}
 			}
 			every_vassal = {
 				limit = {
-					rite = {
-rite_has_parameter = sky_burials_active
+					faith = {
+						has_doctrine_parameter = sky_burials_active
 					}
 				}
 				custom = give_sky_burial_vassals
@@ -2367,10 +2365,6 @@ religious_decision.0401 = {
 				}
 			}
 			20 = {
-				modifier = {
-					has_personal_tenet_flag = tenet_astrology_divination_bonus
-					factor = 0
-				}
 				save_scope_value_as = {
 					name = divination_outcome
 					value = flag:betrayal
@@ -2394,7 +2388,7 @@ religious_decision.0401 = {
 			}
 			add_character_modifier = {
 				modifier = astrology_great_battle
-				years = pam_astrology_divination_duration_years
+				years = 10
 			}
 		}
 		else_if = {
@@ -2403,7 +2397,7 @@ religious_decision.0401 = {
 			}
 			add_character_modifier = {
 				modifier = astrology_new_friends
-				years = pam_astrology_divination_duration_years
+				years = 10
 			}
 		}
 		else_if = {
@@ -2412,7 +2406,7 @@ religious_decision.0401 = {
 			}
 			add_character_modifier = {
 				modifier = astrology_hard_work
-				years = pam_astrology_divination_duration_years
+				years = 10
 			}
 		}
 		else_if = {
@@ -2421,7 +2415,7 @@ religious_decision.0401 = {
 			}
 			add_character_modifier = {
 				modifier = astrology_betrayal
-				years = pam_astrology_divination_duration_years
+				years = 10
 			}
 		}
 		else_if = {
@@ -2430,20 +2424,8 @@ religious_decision.0401 = {
 			}
 			add_character_modifier = {
 				modifier = astrology_new_beginnings
-				years = pam_astrology_divination_duration_years
+				years = 10
 			}
-		}
-
-		if = {
-			limit = {
-				is_playable_character = yes	# Only playable characters have spiritual fulfillment
-				has_personal_tenet_flag = tenet_astrology_divination_bonus
-			}
-			change_spiritual_fulfillment = medium_spiritual_fulfillment_value
-		}
-		else_if = {
-			limit = { is_playable_character = yes }
-			change_spiritual_fulfillment = minor_spiritual_fulfillment_value
 		}
 
 		# Remove the blocking flag.
@@ -2909,7 +2891,6 @@ religious_decision.0602 = {
 			modifier = {
 				add = 100
 				NOT = { in_diplomatic_range = scope:old_caliph }
-				in_diplomatic_range = scope:founder
 			}
 		}
 	}
@@ -2958,7 +2939,6 @@ religious_decision.0602 = {
 			modifier = {
 				add = 100
 				in_diplomatic_range = scope:old_caliph
-				NOT = { in_diplomatic_range = scope:founder }
 			}
 			# Heirs to scope:founder won't voluntarily disinherit themselves unless they're zealous.
 			modifier = {

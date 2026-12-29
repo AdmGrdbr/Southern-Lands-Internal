@@ -1,0 +1,721 @@
+k_the_tablelands={ #by MinecraftMinun
+	pattern="pattern__solid_designer.dds"
+	color1=white
+	color2=red
+	color3=blue
+	colored_emblem={
+		color1=blue
+		texture="ce_triangle_mask.dds"
+		instance={
+			position={ 0.12 0.5 }
+			scale={ 0.48 1.0 }
+			depth=16.0
+			rotation=225
+		}
+	}
+	colored_emblem={
+		color1=red
+		texture="ce_ordinary_cross_thin.dds"
+		instance={
+			scale={ 0.7 0.7 }
+			depth=12.0
+		}
+	}
+	colored_emblem={
+		color1=yellow
+		texture="ce_new_england.dds"
+		instance={
+			scale={ 0.25 0.25 }
+			rotation=16
+		}
+	}
+	colored_emblem={
+		color1=white
+		texture="ce_star_07.dds"
+		instance={
+			position={ 0.8 0.5 }
+			scale={ 0.5 0.5 }
+			depth=9.0
+			rotation=90
+		}
+		instance={
+			position={ 0.5 0.2 }
+			scale={ 0.5 0.5 }
+			depth=10.0
+		}
+		instance={
+			position={ 0.5 0.8 }
+			scale={ 0.5 -0.5 }
+			depth=11.0
+		}
+	}
+	colored_emblem={
+		color1=red
+		texture="ce_star_07.dds"
+		instance={
+			position={ 0.8 0.5 }
+			scale={ 0.32 0.32 }
+			depth=2.0
+			rotation=90
+		}
+		instance={
+			position={ 0.5 0.2 }
+			scale={ 0.32 0.32 }
+			depth=3.0
+		}
+		instance={
+			position={ 0.5 0.8 }
+			scale={ 0.32 -0.32 }
+			depth=4.0
+		}
+	}
+	colored_emblem={
+		color1=red
+		texture="ce_block_04.dds"
+		instance={
+			position={ 0.16 0.62 }
+			scale={ 0.5 0.5 }
+			depth=7.0
+			rotation=45
+		}
+		instance={
+			position={ 0.16 0.38 }
+			scale={ 0.5 0.5 }
+			depth=8.0
+			rotation=135
+		}
+	}
+	colored_emblem={
+		color1=red
+		color2=white
+		texture="ce_chief.dds"
+		instance={
+			position={ 0.07 0.5 }
+			scale={ 0.2 1.0 }
+			depth=1.0
+			rotation=90
+		}
+	}
+	colored_emblem={
+		color1=white
+		texture="ce_block_03.dds"
+		instance={
+			position={ 0.345 0.215 }
+			scale={ 0.13 0.13 }
+			depth=5.0
+			rotation=65
+		}
+		instance={
+			position={ 0.345 0.785 }
+			scale={ 0.13 0.13 }
+			depth=6.0
+			rotation=115
+		}
+		instance={
+			position={ 0.25 0.3 }
+			scale={ 0.45 0.45 }
+			depth=13.0
+			rotation=135
+		}
+		instance={
+			position={ 0.25 0.695 }
+			scale={ 0.45 0.45 }
+			depth=14.0
+			rotation=45
+		}
+		instance={
+			scale={ 1.0 0.75 }
+			depth=15.0
+		}
+	}
+}
+
+
+d_tamworth={ #by MinecraftMinun
+	pattern="pattern_horizontal_split_02.dds"
+	color1=white
+	color2=blue
+	color3=red
+	colored_emblem={
+		color1=yellow
+		color2=red
+		texture="ce_grain.dds"
+		instance={
+			position={ 0.25 0.19 }
+			scale={ 0.35 0.3 }
+		}
+		instance={
+			position={ 0.75 0.19 }
+			scale={ 0.35 0.3 }
+		}
+	}
+	colored_emblem={
+		color1=yellow
+		color2=red
+		texture="ce_fleece.dds"
+		instance={
+			position={ 0.5 0.19 }
+			scale={ 0.4 0.3 }
+			depth=1.0
+		}
+	}
+	colored_emblem={
+		color1=yellow
+		texture="ce_fleur.dds"
+		instance={
+			position={ 0.5 0.65 }
+			scale={ 0.7 0.6 }
+			depth=2.0
+		}
+	}
+	colored_emblem={
+		color1=blue
+		color2=blue
+		texture="ce_waves_03.dds"
+		instance={
+			position={ 0.5 0.47 }
+			scale={ 1.0 0.6 }
+			depth=3.0
+			rotation=135
+		}
+		instance={
+			position={ 0.5 0.72 }
+			scale={ 1.0 0.6 }
+			depth=4.0
+			rotation=135
+		}
+		instance={
+			position={ 0.5 0.97 }
+			scale={ 1.0 0.6 }
+			depth=5.0
+			rotation=135
+		}
+	}
+}
+
+
+k_moree_plains ={
+	pattern="pattern__solid_designer.dds"
+	color1=white
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 76 172 22 }
+		texture="ce_mongol_flame.dds"
+		instance={
+			position={ 0.53 0.5 }
+			depth=3.0
+			rotation=12
+		}
+	}
+	colored_emblem={
+		color1=rgb { 14 71 89 }
+		texture="ce_mena_pale.dds"
+		instance={
+			position={ 0.13 0.5 }
+		}
+	}
+	colored_emblem={
+		color1=rgb { 52 156 177 }
+		texture="ce_mongol_flame.dds"
+		instance={
+			position={ 0.71 0.6 }
+			scale={ 0.88 0.88 }
+			depth=1.0
+			rotation=25
+		}
+	}
+	colored_emblem={
+		color1=rgb { 18 116 126 }
+		texture="ce_mongol_flame.dds"
+		instance={
+			position={ 0.64 0.55 }
+			depth=2.0
+			rotation=20
+		}
+	}
+}
+
+
+d_narrabri={ #by MinecraftMinun
+	pattern="pattern_tricolor_horizontal_01.dds"
+	color1=white
+	color2=blue_light
+	color3=green_light
+	colored_emblem={
+		color1=purple
+		color2=blue_light
+		texture="ce_circle_mask_half.dds"
+		instance={
+			position={ 0.5 0.41 }
+			scale={ 1.0 0.3 }
+			depth=2.0
+		}
+	}
+	colored_emblem={
+		color1=purple
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.5 0.45 }
+			scale={ 1.0 0.1 }
+			depth=1.0
+		}
+	}
+	colored_emblem={
+		color1=yellow
+		color2=yellow
+		texture="ce_aboriginal_sun_02.dds"
+		instance={
+			position={ 0.35 0.25 }
+			scale={ 0.5 0.5 }
+		}
+	}
+}
+
+
+c_bellata={ #by MinecraftMinun
+	pattern="pattern_shield_01.dds"
+	color1=yellow
+	color2=purple
+	color3=black
+	colored_emblem={
+		color1=purple
+		texture="ce_block_03.dds"
+		instance={
+			position={ 0.5 0.0 }
+			depth=2.0
+		}
+	}
+	colored_emblem={
+		color1=purple
+		texture="ce_escutcheon.dds"
+		instance={
+			position={ 0.5 0.54 }
+			depth=1.0
+		}
+	}
+	colored_emblem={
+		color1=white
+		texture="ce_book.dds"
+		instance={
+			position={ 0.5 0.45 }
+			scale={ 0.5 0.65 }
+		}
+	}
+}
+
+
+c_wee_waa={ #by MinecraftMinun
+	pattern="pattern_bend_02.dds"
+	color1=green
+	color2=yellow
+	color3=white
+	colored_emblem={
+		color1=white
+		color2=black
+		texture="ce_cotton.dds"
+		instance={
+			position={ 0.75 0.75 }
+			scale={ 0.4 0.4 }
+		}
+	}
+	colored_emblem={
+		color1=yellow
+		texture="ce_wheat_ear_02.dds"
+		instance={
+			position={ 0.3 0.25 }
+			scale={ 0.6 0.6 }
+			depth=1.0
+			rotation=45
+		}
+	}
+}
+
+
+k_the_macintyre={ #by MinecraftMinun
+	pattern="pattern_solid.dds"
+	color1=blue
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=white
+		color2=white
+		texture="ce_sword_simple.dds"
+		instance={
+			position={ 0.5 0.6 }
+			scale={ 1.0 -0.85 }
+			depth=1.0
+		}
+	}
+	colored_emblem={
+		color1=white
+		texture="ce_book.dds"
+		instance={
+			position={ 0.5 0.65 }
+			scale={ 0.45 0.45 }
+		}
+	}
+	colored_emblem={
+		color1=white
+		color2=white
+		color3=white
+		texture="ce_wings.dds"
+		instance={
+			position={ 0.5 0.2 }
+			scale={ 0.7 -0.35 }
+			depth=2.0
+		}
+	}
+}
+
+
+d_yallaroi={ #by MinecraftMinun
+	pattern="pattern_circle_03.dds"
+	color1=white
+	color2=yellow
+	color3=black
+	colored_emblem={
+		color1=yellow
+		texture="ce_circle_mask.dds"
+		instance={
+			position={ 0.51 0.42 }
+			scale={ 0.16 0.2 }
+			depth=2.0
+		}
+	}
+	colored_emblem={
+		color1=yellow
+		texture="ce_block_01.dds"
+		instance={
+			position={ 0.63 0.62 }
+			scale={ 0.15 0.3 }
+			depth=1.0
+			rotation=135
+		}
+		instance={
+			position={ 0.6 0.35 }
+			scale={ 0.25 0.25 }
+			depth=5.0
+			rotation=63
+		}
+		instance={
+			position={ 0.43 0.495 }
+			scale={ 0.33 0.5 }
+			depth=7.0
+			rotation=76
+		}
+	}
+	colored_emblem={
+		color1=black
+		texture="ce_letter_j.dds"
+		instance={
+			position={ 0.5 0.665 }
+			scale={ 0.7 0.75 }
+			depth=3.0
+			rotation=35
+		}
+		instance={
+			position={ 0.66 0.37 }
+			scale={ -0.54 0.75 }
+			depth=4.0
+			rotation=210
+		}
+	}
+	colored_emblem={
+		color1=black
+		texture="ce_letter_c.dds"
+		instance={
+			position={ 0.5 0.43 }
+			scale={ 0.4 0.8 }
+			depth=6.0
+			rotation=280
+		}
+		instance={
+			position={ 0.35 0.7 }
+			scale={ 0.5 0.75 }
+			depth=8.0
+			rotation=240
+		}
+	}
+	colored_emblem={
+		color1=white
+		texture="ce_block_01.dds"
+		instance={
+			position={ 0.67 0.11 }
+			scale={ 0.2 0.18 }
+			rotation=110
+		}
+	}
+}
+
+
+d_hastings={ #by MinecraftMinun
+	pattern="pattern_tricolor_horizontal_01.dds"
+	color1=white
+	color2=green_light
+	color3=blue
+	colored_emblem={
+		color1=blue
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.45 0.7 }
+			scale={ 0.45 0.2 }
+			depth=1.0
+			rotation=45
+		}
+	}
+	colored_emblem={
+		color1=white
+		color2=blue_light
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.45 0.65 }
+			scale={ 0.45 0.2 }
+			depth=6.0
+			rotation=135
+		}
+	}
+	colored_emblem={
+		color1=white
+		texture="ce_circle_mask.dds"
+		instance={
+			position={ 0.06 0.65 }
+			scale={ 0.3 0.1 }
+			depth=4.0
+		}
+		instance={
+			position={ 0.85 0.64 }
+			scale={ 0.38 0.1 }
+			depth=5.0
+		}
+	}
+	colored_emblem={
+		color1=green_light
+		texture="ce_circle_mask.dds"
+		instance={
+			position={ 0.07 0.585 }
+			scale={ 0.3 0.14 }
+			depth=2.0
+		}
+		instance={
+			position={ 0.85 0.58 }
+			scale={ 0.38 0.14 }
+			depth=3.0
+		}
+	}
+	colored_emblem={
+		color1=yellow
+		color2=yellow
+		texture="ce_aboriginal_sun_02.dds"
+		instance={
+			position={ 0.5 0.28 }
+			scale={ 0.5 0.5 }
+		}
+        mask = { 1 }
+	}
+}
+
+
+d_byron={ #by MinecraftMinun
+	custom=yes
+	pattern="pattern__solid_designer.dds"
+	color1=blue
+	color2=white
+	color3=blue
+	colored_emblem={
+		color1=yellow_light
+		texture="ce_triangle_mask.dds"
+		instance={
+			position={ 0.150000 0.500000 }
+			scale={ 0.500000 1.000000 }
+			depth=4.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=blue_light
+		color2=blue
+		texture="ce_african_pattern_undy.dds"
+		instance={
+			position={ 0.500000 0.970000 }
+			scale={ 1.000000 0.500000 }
+			depth=5.010000
+		}
+
+		instance={
+			position={ 0.500000 0.660000 }
+			scale={ 1.000000 0.500000 }
+			depth=6.010000
+		}
+
+		instance={
+			position={ 0.500000 0.250000 }
+			scale={ 1.000000 0.500000 }
+			depth=7.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=red
+		texture="ce_african_turtle.dds"
+		instance={
+			position={ 0.310000 0.250000 }
+			scale={ 0.210000 0.210000 }
+			depth=1.010000
+			rotation=327
+		}
+
+	}
+
+	colored_emblem={
+		color1=green_light
+		texture="ce_triangle_mask.dds"
+		instance={
+			position={ 0.020000 0.500000 }
+			scale={ 0.500000 1.000000 }
+			depth=2.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow_light
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 0.500000 }
+			scale={ 0.400000 1.000000 }
+			depth=3.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=red
+		texture="ce_circle.dds"
+		instance={
+			position={ 0.315000 0.260000 }
+			scale={ 0.150000 0.150000 }
+		}
+
+	}
+
+}
+
+
+c_coffs_harbour={ #by MinecraftMinun
+	pattern="pattern_chevron_01.dds"
+	color1=blue
+	color2=yellow
+	color3=blue
+	colored_emblem={
+		color1=grey
+		color2=brown
+		texture="ce_pickaxe.dds"
+		instance={
+			position={ 0.5 0.21 }
+			scale={ 0.45 0.35 }
+			depth=3.0
+		}
+	}
+	colored_emblem={
+		color1=yellow
+		texture="ce_chevron_in_chief.dds"
+		instance={
+			position={ 0.5 0.66 }
+			depth=4.0
+			rotation=360
+		}
+        mask = { 1 }
+	}
+	colored_emblem={
+		color1=yellow
+		color2=yellow
+		color3=yellow
+		texture="ce_ship_lymphad.dds"
+		instance={
+			position={ 0.49 0.72 }
+			scale={ 0.55 0.55 }
+			depth=2.0
+		}
+	}
+	colored_emblem={
+		color1=brown
+		color2=green
+		texture="ce_tree.dds"
+		instance={
+			position={ 0.75 0.3 }
+			scale={ 0.45 0.45 }
+		}
+		instance={
+			position={ 0.25 0.3 }
+			scale={ 0.45 0.45 }
+			depth=1.0
+		}
+	}
+}
+
+
+c_dorrigo={ #by MinecraftMinun
+	pattern="pattern_vertical_stripes_01.dds"
+	color1=green
+	color2=black
+	color3=green
+	colored_emblem={
+		color1=green
+		color2=black
+		texture="ce_vertical_stripes_01.dds"
+	}
+}
+
+
+d_stanthorpe={ #by MinecraftMinun
+	pattern="pattern_vertical_split_01.dds"
+	color1=green_light
+	color2=blue
+	color3=purple
+	colored_emblem={
+		color1=green_light
+		texture="ce_letter_g.dds"
+		instance={
+			position={ 0.52 0.56 }
+			scale={ 0.7 0.7 }
+			depth=1.0
+		}
+		mask = { 1 }
+	}
+	colored_emblem={
+		color1=blue
+		texture="ce_letter_g.dds"
+		instance={
+			position={ 0.52 0.56 }
+			scale={ 0.7 0.7 }
+		}
+		mask = { 2 }
+	}
+	colored_emblem={
+		color1=white
+		color2=green_light
+		color3=white
+		texture="ce_flower.dds"
+		instance={
+			scale={ 0.85 0.85 }
+			depth=2.0
+		}
+		mask = { 1 }
+	}
+	colored_emblem={
+		color1=white
+		color2=blue
+		color3=white
+		texture="ce_flower.dds"
+		instance={
+			scale={ 0.85 0.85 }
+			depth=3.0
+		}
+		mask = { 2 }
+	}
+}

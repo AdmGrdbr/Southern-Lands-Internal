@@ -1,0 +1,93 @@
+﻿
+attend_corroboree_intent = {
+	icon = attend_corroboree_intent
+
+	auto_complete = yes
+
+	is_shown = {
+		
+	}
+
+	on_invalidated = {
+		trigger_event = activity_system.0090
+	}
+
+	ai_will_do = {
+		value = 1
+	}
+
+	scripted_animation = {
+		animation = personality_zealous
+	}
+}
+
+# start_confederation_intent = {
+# 	icon = attend_corroboree_intent
+
+# 	auto_complete = yes
+
+# 	is_shown = {
+		 
+# 		is_adult = yes
+# 		scope:special_option ?= flag:corroboree_type_warlike
+# 		highest_held_title_tier <= tier_duchy
+# 		OR = {
+# 			government_has_flag = government_is_tribal
+# 			government_has_flag = government_is_nomadic
+# 		}
+# 		is_playable_character = yes
+# 		is_independent_ruler = yes
+# 		NOR = {
+# 			has_character_flag = forming_confederation
+# 			is_confederation_member = yes
+# 		}
+# 	}
+# 	is_valid = {
+
+
+# 		is_tributary = no
+# 		NOR = {
+# 			has_trait = conqueror
+# 			has_trait = greatest_of_khans
+# 		}
+# 		OR = {
+# 			has_trait = diplomat
+# 			has_trait = family_first
+# 			#confederation_foe_trigger = { CHARACTER = root }
+# 		}
+# 	}
+# 	on_invalidated = {
+# 		trigger_event = activity_system.0090
+# 	}
+
+
+# 	ai_targets = {
+# 		ai_recipients = neighboring_rulers_including_tributary_borders
+# 	}
+
+# 	ai_will_do = {
+# 		value = 50
+
+# 		if = {
+# 			limit = {
+# 				confederation_neighboring_foe_trigger = { CHARACTER = root }
+# 			}
+# 			add = 25
+# 		}
+# 	}
+# 	ai_target_score = {
+# 		value = 1
+# 		if = {
+# 			limit = {
+# 				confederation_neighboring_foe_trigger = { CHARACTER = scope:target }
+# 			}
+# 			add = 25
+# 		}
+# 	}
+
+# 	scripted_animation = {
+# 		animation = personality_zealous
+# 	}
+# }
+
+

@@ -41,20 +41,14 @@ coronation_reset_realm_law_effect = {
 coronation_reset_realm_law_variable_effect = {
 	if = {
 		limit = {
-			NOR = {
-				has_realm_law = crowned_emperor
-				has_variable = nomad_migration_preserve_coronation
-			}
+			NOT = { has_realm_law = crowned_emperor }
 			has_variable = crowned_emperor_var
 		}
 		remove_variable = crowned_emperor_var
 	}
 	else_if = {
 		limit = {
-			NOR = {
-				has_realm_law = crowned_king
-				has_variable = nomad_migration_preserve_coronation
-			}
+			NOT = { has_realm_law = crowned_king }
 			has_variable = crowned_king_var
 		}
 		remove_variable = crowned_king_var
@@ -904,7 +898,6 @@ coronation_oath_cleanup_effect = {
 		}
 		remove_variable = learning_oath_1_timer
 		remove_variable = learning_oath_cost
-		remove_variable = learning_oath_1_university_exists
 	}
 	# De Jure rights
 	if = {
@@ -1324,19 +1317,13 @@ coronation_ceremony_piety_effect = {
 	if = {
 		limit = {
 			OR = {
-				scope:activity.special_guest:coronation_hof_guest ?= {
+				scope:activity.special_guest:priest ?= {
 					opinion = {
 						target = scope:host
 						value >= 90
 					}
 				}
-				religious_head_or_challenger ?= {
-					opinion = {
-						target = scope:host
-						value >= 40
-					}
-				}
-				scope:activity.var:anointment_authority ?= {
+				faith.religious_head ?= {
 					opinion = {
 						target = scope:host
 						value >= 40
@@ -1349,19 +1336,13 @@ coronation_ceremony_piety_effect = {
 	if = {
 		limit = {
 			OR = {
-				scope:activity.special_guest:coronation_hof_guest ?= {
+				scope:activity.special_guest:priest ?= {
 					opinion = {
 						target = scope:host
 						value <= -90
 					}
 				}
-				religious_head_or_challenger ?= {
-					opinion = {
-						target = scope:host
-						value <= -40
-					}
-				}
-				scope:activity.var:anointment_authority ?= {
+				faith.religious_head ?= {
 					opinion = {
 						target = scope:host
 						value <= -40
@@ -1377,7 +1358,6 @@ coronation_ceremony_piety_effect = {
 				num_virtuous_traits >= 1
 				has_trait = zealous
 				has_trait = saint
-				has_trait = herald
 				has_trait = saoshyant_descendant
 				has_trait = sayyid
 				has_trait = divine_blood
@@ -1399,9 +1379,9 @@ coronation_ceremony_piety_effect = {
 				num_sinful_traits >= 1
 				has_trait = cynical
 				has_trait = excommunicated
-				has_any_shunned_or_criminal_trait_in_rite_trigger = {
+				has_any_shunned_or_criminal_trait_in_faith_trigger = {
 					CHARACTER = scope:host
-					RITE = scope:host.rite
+					FAITH = scope:host.faith
 				}
 				has_trait = despoiler_of_byzantium
 				has_trait = bastard
@@ -1955,10 +1935,6 @@ coronation_move_towards_supporter_effect = {
 				}
 			}
 		}
-		if = {
-			limit = {
-				is_participant_in_activity = scope:activity
-		}
 		#Are you a detractor? Stop that
 		if = {
 			limit = {
@@ -2063,7 +2039,6 @@ coronation_move_towards_supporter_effect = {
 				add_to_variable_list = {
 					name = major_supporter
 					target = $CHARACTER$
-					}
 				}
 			}
 		}
@@ -2088,10 +2063,6 @@ coronation_move_towards_detractor_effect = {
 			}
 		}
 		#re you a detractor? Stop that
-		if = {
-			limit = {
-				is_participant_in_activity = scope:activity
-			}
 		if = {
 			limit = {
 				is_in_guest_subset = {
@@ -2194,7 +2165,6 @@ coronation_move_towards_detractor_effect = {
 				add_to_variable_list = {
 					name = major_detractor
 					target = $CHARACTER$
-					}
 				}
 			}
 		}
@@ -2380,20 +2350,6 @@ coronation_impress_attendees_opinion_effect = {
 		}
 	}
 }
-coronation_save_anointment_authority_effect = {
-	if = {
-		limit = { exists = religious_head_or_challenger }
-		religious_head_or_challenger = { save_scope_as = $SCOPE$ }
-	}
-	else_if = {
-		limit = {
-			exists = rite.head_of_rite
-			rite.head_of_rite = { pam_is_clergy_ruler_trigger = yes }
-		}
-		rite.head_of_rite = { save_scope_as = $SCOPE$ }
-	}
-}
-
 coronation_save_anointer_effect = {
 	scope:host = {
 		if = {
@@ -2421,37 +2377,19 @@ coronation_save_anointer_effect = {
 					}
 				}
 				scope:activity = {
-has_variable = anointment_authority
 					any_attending_character = {
-						scope:activity.var:anointment_authority ?= this
-							this != scope:host
-												is_alive = yes	
-is_imprisoned = no
+						this = faith.religious_head
+						NOT = {
+							this = scope:host
+						}
+						faith = scope:host.faith
+						is_alive = yes	
 					}
 				}
 			}
-			scope:activity.var:anointment_authority ?= {
+			faith.religious_head = {
 				save_scope_as = anointer
 			}
-		}
-if = {
-			limit = {
-				OR = {
-					NOT = { exists = scope:anointer }
-					scope:anointer = { is_alive = no }
-					scope:anointer = { is_imprisoned = yes }
-				}
-				NOT = { scope:activity = { has_variable = anointment_authority } }
-				scope:activity = {
-					any_attending_character = {
-						this = scope:host.religious_head_or_challenger
-						NOT = { this = scope:host }
-						faith = scope:host.faith
-						is_alive = yes
-					}
-				}
-			}
-			scope:host.religious_head_or_challenger = { save_scope_as = anointer }
 		}
 		if = {
 			limit = {
@@ -2514,7 +2452,6 @@ if = {
 				location = scope:host.location
 				culture = scope:host.location.culture
 				faith = scope:host.faith
-				rite = scope:host.rite
 				save_scope_as = anointer
 			}
 			scope:anointer = {
@@ -2793,7 +2730,6 @@ coronation_disburse_rewards_effect = {
 					limit = {
 						house ?= scope:host.house
 						is_ai = yes
-						this != scope:host
 					}
 					switch = {
 						trigger = scope:coronation_reward_mult
@@ -2877,8 +2813,6 @@ coronation_disburse_rewards_effect = {
 		}
 	}
 
-	if = {
-		limit = { has_legitimacy = yes }
 	add_legitimacy = {
 		value = 25
 		multiply = {
@@ -2888,26 +2822,12 @@ coronation_disburse_rewards_effect = {
 		multiply = scope:coronation_reward_mult
 		min = 25
 		max = 1000
-		}
 	}
 	
 	# Renown if you have the Exalt the Crown Intent
 	if = {
 		limit = { has_activity_intent = coronation_exalt_crown }
 		dynasty = { add_dynasty_prestige = minor_dynasty_prestige_gain }
-	}
-
-	if = {
-		limit = {
-			primary_title ?= {
-				has_title_law = confederation_elective_succession_law
-			}
-			NOR = {
-				has_character_modifier = coronated_confed_modifier
-				has_character_modifier = confederate_king_modifier
-			}
-		}
-		add_character_modifier = coronated_confed_modifier
 	}
 }
 
@@ -3004,7 +2924,6 @@ coronation_completed_log_entry_effect = {
 			}
 		}
 	}
-	pam_vows_of_poverty_host_completion_piety_effect = yes
 }
 
 
@@ -3107,21 +3026,6 @@ coronation_create_artifact_game_start_effect = {
 				always = yes
 			}
 			save_scope_as = title_founder
-			# For title-specific localization usage
-			save_scope_as = title_holder_reference
-		}
-
-		# Fix 'title_holder_reference' if the founder cannot be a good reference for the title (rank / name / etc) by falling back to the current owner.
-		if = {
-			limit = {
-				scope:title_holder_reference ?= {
-					is_alive = yes
-					is_ruler = no
-				}
-			}
-			scope:owner = {
-				save_scope_as = title_holder_reference
-			}
 		}
 	}
 
@@ -5863,8 +5767,10 @@ ach_host_development_boost_host_reward_effect = {
 				multiply = -1
 			}
 			limit = {
-				holder = { is_ai = yes }
+				holder = {
+					is_ai = yes
 					this != scope:first_reward_target
+				}
 			}
 			save_scope_as = second_reward_target
 			add_to_list = county_rewards
@@ -5882,9 +5788,11 @@ ach_host_development_boost_host_reward_effect = {
 				multiply = -1
 			}
 			limit = {
-				holder = { is_ai = yes }
+				holder = {
+					is_ai = yes
 					this != scope:second_reward_target
 					this != scope:first_reward_target
+				}
 			}
 			save_scope_as = third_reward_target
 			add_to_list = county_rewards
@@ -5902,10 +5810,12 @@ ach_host_development_boost_host_reward_effect = {
 				multiply = -1
 			}
 			limit = {
-				holder = { is_ai = yes }
+				holder = {
+					is_ai = yes
 					this != scope:second_reward_target
 					this != scope:first_reward_target
 					this != scope:third_reward_target
+				}
 			}
 			save_scope_as = fourth_reward_target
 			add_to_list = county_rewards
@@ -5923,11 +5833,13 @@ ach_host_development_boost_host_reward_effect = {
 				multiply = -1
 			}
 			limit = {
-				holder = { is_ai = yes }
+				holder = {
+					is_ai = yes
 					this != scope:second_reward_target
 					this != scope:first_reward_target
 					this != scope:third_reward_target
 					this != scope:fourth_reward_target
+				}
 			}
 			save_scope_as = fifth_reward_target
 			add_to_list = county_rewards
@@ -6129,8 +6041,10 @@ ach_host_defense_boost_host_reward_effect = {
 				multiply = -1
 			}
 			limit = {
-				holder = { is_ai = yes }
+				holder = {
+					is_ai = yes
 					this != scope:first_reward_target
+				}
 			}
 			save_scope_as = second_reward_target
 			add_to_list = county_rewards
@@ -6148,9 +6062,11 @@ ach_host_defense_boost_host_reward_effect = {
 				multiply = -1
 			}
 			limit = {
-				holder = { is_ai = yes }
+				holder = {
+					is_ai = yes
 					this != scope:second_reward_target
 					this != scope:first_reward_target
+				}
 			}
 			save_scope_as = third_reward_target
 			add_to_list = county_rewards
@@ -6168,11 +6084,13 @@ ach_host_defense_boost_host_reward_effect = {
 				multiply = -1
 			}
 			limit = {
-				holder = { is_ai = yes }
+				holder = {
+					is_ai = yes
 					this != scope:second_reward_target
 					this != scope:first_reward_target
 					this != scope:third_reward_target
-							}
+				}
+			}
 			save_scope_as = fourth_reward_target
 			add_to_list = county_rewards
 		}
@@ -6189,11 +6107,13 @@ ach_host_defense_boost_host_reward_effect = {
 				multiply = -1
 			}
 			limit = {
-				holder = { is_ai = yes }
+				holder = {
+					is_ai = yes
 					this != scope:second_reward_target
 					this != scope:first_reward_target
 					this != scope:third_reward_target
 					this != scope:fourth_reward_target
+				}
 			}
 			save_scope_as = fifth_reward_target
 			add_to_list = county_rewards
@@ -7010,7 +6930,6 @@ ach_remove_oaths_on_king_minus_effect = {
 		remove_variable = learning_oath_1
 		remove_variable = learning_oath_1_timer
 		remove_variable = learning_oath_cost
-		remove_variable = learning_oath_1_university_exists
 	}
 	# De Jure rights
 	if = {

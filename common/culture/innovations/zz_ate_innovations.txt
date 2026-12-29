@@ -1,0 +1,49 @@
+﻿innovation_med_triad = {
+	group = culture_group_regional
+	culture_era = culture_era_tribal
+	region = commodity_region_wine_all
+	icon = @majesty_02
+
+	custom = unlocks_vineyard
+	custom = unlocks_olive_grove
+
+	flag = global_regional
+	flag = tribal_era_regional
+
+	ai_weight_for_fascination = {
+		value = 100
+	}
+}
+
+innovation_tenant_plantations = {
+	group = culture_group_regional
+	culture_era = culture_era_tribal
+	region = commodity_region_old_south
+	icon = @fortifications
+
+	custom = unlocks_plantation_coffee
+	#custom = unlocks_plantation_cocoa
+	custom = unlocks_plantation_sugar
+	#custom = unlocks_plantation_tobacco
+	#custom = unlocks_plantation_mate
+
+	flag = global_regional
+	flag = early_medieval_era_regional
+	
+	ai_weight_for_fascination = {
+		value = 100
+	}
+}
+
+# #River navigation for all!
+# innovation_river_boats = {
+# 	group = culture_group_military
+# 	culture_era = culture_era_tribal
+# 	icon = @longboats
+
+# 	custom = unlocks_sailable_major_rivers
+# 	custom = unlocks_adventure_intent
+
+# 	flag = global_regional
+# 	flag = tribal_era_regional
+# }

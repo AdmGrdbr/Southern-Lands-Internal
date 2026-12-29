@@ -22,7 +22,7 @@ tgp_is_japanese_governor_trigger = {
 
 can_have_kampaku_acclamation_succession_law_trigger = {
 	has_tgp_dlc_trigger = yes
-	government_has_mechanic = administrative
+	government_allows = administrative
 	is_independent_ruler = yes
 }
 
@@ -683,7 +683,7 @@ tgp_japan_cadet_creates_dynasty_trigger = {
 		this = dynasty.dynast
 		this = house.house_head
 	}
-	dynasty.dynast ?= { government_has_mechanic = administrative }
+	dynasty.dynast ?= { government_allows = administrative }
 }
 
 tgp_soryo_or_bushido_trigger = {

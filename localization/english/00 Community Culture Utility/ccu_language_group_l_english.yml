@@ -1,0 +1,47 @@
+﻿l_english:
+
+language_family_bonus: "#P +[EmptyScope.ScriptValue('same_language_family_cultural_acceptance')|0]#! [cultural_acceptance_baseline|E] with Cultures sharing the same Family"
+
+language_group_bonus: "#P +[EmptyScope.ScriptValue('same_language_group_cultural_acceptance')|0]#! [cultural_acceptance_baseline|E] with Cultures sharing the same Group"
+
+## Language Families
+culture_parameter_language_family_pama_nyungan:0 "Pama-Nyungan [language_family|E]: $language_family_bonus$"
+culture_parameter_language_family_arnhemland:0 "Arnhemland [language_family|E]: $language_family_bonus$"
+culture_parameter_language_family_aenglish:0 "Ænglish [language_family|E]: $language_family_bonus$"
+culture_parameter_language_family_primary:0 "Primary [language_family|E]: No extra bonuses"
+culture_parameter_language_family_europic:0 "Europic [language_family|E]: No extra bonuses"
+
+## Language Groups
+culture_parameter_language_group_pama_maric:0 "Pama-Maric [language_group|E]: $language_group_bonus$"
+culture_parameter_language_group_southeastern:0 "Southeastern [language_group|E]: $language_group_bonus$"
+culture_parameter_language_group_arandic_yura:0 "Arandic-Yuran [language_group|E]: $language_group_bonus$"
+culture_parameter_language_group_desert_nyungic:0 "Desert Nyungic [language_group|E]: $language_group_bonus$"
+culture_parameter_language_group_nyungic:0 "Nyungic [language_group|E]: $language_group_bonus$"
+#culture_parameter_language_group_yuin-kuric:0 "Yuin-Kuric [language_group|E]: $language_group_bonus$"
+#culture_parameter_language_group_kulinic:0 "Kulinic [language_group|E]"
+#culture_parameter_language_group_yarli_baagandji:0 "Yarli-Baagandji [language_group|E]"
+#culture_parameter_language_group_ngarinyeric:0 "Ngarinyeric [language_group|E]"
+#culture_parameter_language_group_yolnu_ngarna:0 "Yolnu-Ngarna [language_group|E]"
+#culture_parameter_language_group_bandjalangic:0 "Bandjalangic [language_group|E]"
+# culture_parameter_language_group_muruwari:0 "Muruwari [language_group|E]"
+# culture_parameter_language_group_gunaikurnai:0 "Gunaikurnai [language_group|E]"
+# culture_parameter_language_group_marran:0 "Marran [language_group|E]"
+# culture_parameter_language_group_garawan:0 "Garawan [language_group|E]"
+# culture_parameter_language_group_tangkic:0 "Tangkic [language_group|E]"
+# culture_parameter_language_group_iwaidjan:0 "Iwaidjan [language_group|E]"
+# culture_parameter_language_group_isolate:0 "Isolate [language_group|E]"
+# culture_parameter_language_group_mirndi:0 "Mirndi [language_group|E]"
+# culture_parameter_language_group_worroran:0 "Worroran [language_group|E]"
+# culture_parameter_language_group_nyulnyulan:0 "Nyulnyulan [language_group|E]"
+# culture_parameter_language_group_jarrakan:0 "Jarrakan [language_group|E]"
+# culture_parameter_language_group_lutruwitan:0 "Lutruwitan [language_group|E]"
+
+culture_parameter_language_group_strayan:0 "Strayan [language_group|E]: $language_group_bonus$"
+culture_parameter_language_group_aussie:0 "Aussie [language_group|E]: $language_group_bonus$"
+culture_parameter_language_group_pommie:0 "Pommie [language_group|E]: $language_group_bonus$"
+culture_parameter_language_group_anglo_kreol:0 "Anglo-Kreol [language_group|E]: $language_group_bonus$"
+culture_parameter_language_group_daly_river:0 "Daly River [language_group|E]: $language_group_bonus$"
+culture_parameter_language_group_roper_river:0 "Roper River [language_group|E]: $language_group_bonus$"
+culture_parameter_language_group_necromance:0 "Necromance [language_group|E]"
+culture_parameter_language_group_brittonic:0 "Brittonic [language_group|E]"
+culture_parameter_language_group_germanic:0 "Germanic"

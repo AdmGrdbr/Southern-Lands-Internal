@@ -194,10 +194,7 @@ offer_assistance_interaction_gold_value = {
 		limit = { exists = scope:contract_assistance_helper }
 		add = scope:contract_assistance_helper.max_military_strength
 	}
-	divide = {
-		value = scope:recipient.max_military_strength
-		min = 1
-	}
+	divide = scope:recipient.max_military_strength
 	if = {
 		limit = {
 			exists = scope:contract_assistance_helper
@@ -330,7 +327,9 @@ saved_contribution_value = {
 	min = 100
 	if = {
 		limit = {
-			exists = scope:laamp_temp.var:joined_as_mercenary
+			scope:laamp_temp ?= {
+				has_character_flag = joined_as_mercenary
+			}
 		}
 		value = 1
 	}
@@ -347,16 +346,11 @@ appoint_a_righteous_caliph_decision_own_max_sins = 2
 
 appoint_a_righteous_caliph_decision_hof_min_sins = 2
 
+mozarabic_fate_county_count = 12
+
 favour_the_countryside_basques_decision_basque_pagan_virtues_tally_value = 2
 
 favour_the_countryside_basques_decision_counties_to_control_value = 9
-favour_the_countryside_basques_decision_counties_to_control_current_value = {
-	every_county_in_region = {
-		region = dlc_fp2_old_vasconia
-		limit = { root = { completely_controls = prev } }
-		add = 1
-	}
-}
 
 council_of_toledo_decision_decision_cooldown_value = 25
 
@@ -676,7 +670,7 @@ fp2_struggle_hostility_culture_acceptance_large_value = -75
 fp2_struggle_hostility_county_total_value = {
 	value = 0
 	capital_county.kingdom = {
-		add = list_size:de_jure_county
+		every_de_jure_county = { add = 1 }
 	}
 }
 
@@ -693,7 +687,7 @@ fp2_struggle_hostility_county_counter_value = {
 		every_de_jure_county = {
 			limit = {
 				culture = root.culture
-				rite = root.rite
+				faith = root.faith
 			}
 			add = 1
 		}

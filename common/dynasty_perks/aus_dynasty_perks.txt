@@ -1,0 +1,77 @@
+﻿
+# first_nation_legacy_1 = { # Our Country
+# 	legacy = first_nation_legacy_track
+
+# 	character_modifier = {
+# 		name = first_nation_legacy_1_name
+# 		character_travel_speed_mult = 0.2
+# 		character_travel_safety_mult = 0.2
+# 		advantage = 2
+# 	}
+	
+# 	ai_chance = {
+# 		value = 11
+# 		if = {
+# 			limit = {
+# 				can_start_new_legacy_track_trigger = no
+# 			}
+# 			multiply = 0
+# 		}
+# 	}
+# }
+
+# first_nation_legacy_2 = { # Generational Belligerence
+# 	legacy = first_nation_legacy_track
+
+# 	character_modifier = {
+# 		pursue_efficiency = 0.15
+# 		retreat_losses = -0.15
+# 	}
+
+# 	#effect = {
+# 	#	custom_description_no_bullet = {
+# 	#		text = first_nation_legacy_2_effect
+# 	#	}
+# 	#}
+# }
+
+# first_nation_legacy_3 = { # Squire Traditions
+# 	legacy = first_nation_legacy_track
+
+# 	#effect = {
+# 	#	custom_description_no_bullet = {
+# 	#		text = first_nation_legacy_3_effect
+# 	#	}
+# 	#}
+
+# 	character_modifier = {
+# 		monthly_martial_lifestyle_xp_gain_mult = 0.1
+# 	}
+# }
+
+# first_nation_legacy_4 = { # Inherited Tactics
+# 	legacy = first_nation_legacy_track
+
+# 	character_modifier = {
+# 		counter_efficiency = 0.15
+# 		advantage = 5
+# 	}
+# }
+
+# first_nation_legacy_5 = { # Private Army
+# 	legacy = first_nation_legacy_track
+
+# 	character_modifier = {
+# 		men_at_arms_cap = 1
+# 	}
+# 	#effect = {
+# 	#	custom_description_no_bullet = {
+# 	#		text = first_nation_legacy_5_unlock_effect
+# 	#	}
+# 	#	custom_description_no_bullet = {
+# 	#		text = first_nation_legacy_5_effect
+# 	#	}
+# 	#}
+# }
+
+# # 

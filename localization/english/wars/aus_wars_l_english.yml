@@ -1,0 +1,20 @@
+﻿l_english:
+ search_for_paradise_conquest:0 "Search for Paradise"
+ PARADISE_SEARCH_WAR_NAME:1 "Search for Paradise in [TITLE.GetBaseName]"
+ PARADISE_SEARCH_WAR_NAME_BASE:1 "[ATTACKER.GetPrimaryTitle.GetAdjective][DEFENDER.GetPrimaryTitle.GetName]"
+ PARADISE_SEARCH_WAR_CB_NAME:1 "Seek Paradise in [county|E]"
+
+
+ msg_ride_eternal_war_invalidated_message:1 "The [war.GetName] has ended: [defender.GetShortUIName] no longer [Select_CString( defender.IsLocalPlayer, 'control', 'controls' )] any land in the target region."
+
+ ride_eternal_war:0 "Ride Eternal"
+ ride_eternal_realm_war:0 "Automotive Realm Invasion"
+ RIDE_ETERNAL_CB_TITLE:3 "You will seize and subjugate all territory within [defender.GetShortUINamePossessive] [realm|E] that is part of the [THIS.GetLandedTitle.GetBaseName]"
+ CB_RIDE_ETERNALS_COST:0 "Rides Eternal"
+ RIDE_ETERNAL_WAR_NAME:0 "Ride Eternal into [TITLE.GetNameNoTier]"
+ RIDE_ETERNAL_KINGDOM_CB_NAME:0 "Ride Eternal over [kingdom|E]"
+ RIDE_ETERNAL_EMPIRE_CB_NAME:0 "Ride Eternal over [empire|E]"
+ ride_eternal_war_victory_desc_attacker:0 "You seize all titles within [defender.GetShortUINamePossessive] realm belonging [de_jure|E] to the target title."
+ ride_eternal_war_victory_desc:0 "[attacker.GetShortUIName|U] seizes all titles within [defender.GetShortUINamePossessive] realm belonging [de_jure|E] to the target title."
+
+ liege_lost_ride_eternal_war:0 "Failed Invasion"

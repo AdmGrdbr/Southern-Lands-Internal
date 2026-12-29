@@ -1,0 +1,320 @@
+﻿# Standard Values
+@pos_compat_high = 30
+@pos_compat_medium = 15
+@pos_compat_low = 5
+
+@neg_compat_high = -30
+@neg_compat_medium = -15
+@neg_compat_low = -5
+
+miraculously_cured = {
+	#index = 1004
+	category = fame
+	same_faith_opinion = 10
+	
+	shown_in_ruler_designer = no
+	
+	ai_zeal = 50
+}
+
+
+coffee_drinker = { #Drinks coffee to manage stress (Sort of healthy! But can also be not healthy)
+	category = fame
+	stewardship = 1
+	health = 0.1
+	stress_loss_mult = 0.2
+	general_opinion = 5
+
+	ruler_designer_cost = 40
+	
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_coffee_drinker_desc
+			}
+			desc = trait_coffee_drinker_character_desc
+		}
+	}
+
+	ai_energy = 50
+	ai_sociability = 20
+
+}
+
+smoker = { # Substance Abuse (Tobacco)
+	category = fame
+	intrigue = 2 #You learn all sorts of information heading out for a smoke
+	health = -0.5 #It's really not good for your health
+	stress_loss_mult = 0.2 #Technically you kind of get more stressed from smoking, but since EVERY stress loss trait has this, smoking will also get this
+	
+	same_opinion = 15
+	attraction_opinion = -10
+
+	ruler_designer_cost = -10
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_smoker_desc
+			}
+			desc = trait_smoker_character_desc
+		}
+	}
+
+	ai_energy = -10
+	ai_sociability = 15
+	ai_vengefulness = 10
+
+	compatibility = {
+		temperate = @neg_compat_low
+	}
+}
+
+merchant = {
+	category = fame
+	icon = merchant.dds
+
+	# Modifiers
+	track = {
+		25 = {
+			monthly_influence = 0.5
+			
+			stewardship = 1
+			high_republic_government_opinion = 5
+		}
+		50 = {
+			monthly_influence = 0.5
+			
+			different_culture_opinion = 5
+			opinion_of_different_culture = 5
+			
+		}
+		75 = {
+			monthly_influence = 0.5
+			
+			travel_danger = -5
+			character_travel_speed = 5
+		}
+		100 = {
+			monthly_influence = 0.5
+			
+			character_travel_speed_mult = 0.2
+		}
+	}
+	
+	#monthly_track_xp_degradation = { change = 0.4 }
+	
+	ruler_designer_cost = 40
+	
+	# AI Values
+	ai_rationality = 10
+
+	# Loc
+	#name = merchant
+
+	desc = {
+		first_valid = {
+			#The trait can never go higher than the first level if it's not assigned to a character
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_merchant_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait_xp = {
+						trait = merchant
+						value >= 75
+					}
+				}
+				desc = trait_merchant_3_character_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait_xp = {
+						trait = merchant
+						value >= 25
+					}
+				}
+				desc = trait_merchant_2_character_desc
+			}
+			desc = trait_merchant_1_character_desc
+		}
+	}
+}
+
+# red_death = { # Red Death
+# 	index = 1001
+# 	diplomacy = -3
+# 	martial = -2
+# 	stewardship = -2
+# 	intrigue = -2
+# 	learning = -2
+# 	prowess = -10
+# 	health = -9
+# 	fertility = -0.50
+
+# 	category = health
+
+# 	dread_baseline_add = -10
+# 	dread_loss_mult = 1
+
+# 	attraction_opinion = -50
+	
+# 	ruler_designer_cost = 0
+
+# 	flag = illness
+# 	flag = debilitating_illness
+# 	flag = blocks_getting_non_epidemic_disease
+	
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					NOT = { exists = this }
+# 				}
+# 				desc = trait_red_death_desc
+# 			}
+# 			desc = trait_red_death_character_desc
+# 		}
+# 	}
+
+# 	ai_energy = -50
+# }
+
+marsh_fever = {
+	index = 1002
+	diplomacy = -2
+	martial = -2
+	stewardship = -2
+	intrigue = -2
+	learning = -2
+	prowess = -8
+	health = -4
+	fertility = -0.50
+
+	category = health
+
+	dread_baseline_add = -20
+	dread_loss_mult = 1
+
+	attraction_opinion = -25
+	
+	ruler_designer_cost = 0
+
+	flag = illness
+	flag = debilitating_illness
+	flag = blocks_getting_non_epidemic_disease
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_marsh_fever_desc
+			}
+			desc = trait_marsh_fever_character_desc
+		}
+	}
+	
+	ai_energy = -40
+}
+
+influenza = {
+
+	diplomacy = -1
+	stewardship = -1
+	martial = -1
+	intrigue = -1
+	learning = -2
+	health = -1.5
+	adult_health = -1.5
+	elderly_health = -1
+	prowess = -5
+	fertility = -0.25
+
+	category = health
+
+	dread_baseline_add = -15
+	dread_loss_mult = 1
+
+	attraction_opinion = -10
+	
+	ruler_designer_cost = 0
+
+	flag = illness
+	flag = debilitating_illness
+	flag = blocks_getting_non_epidemic_disease
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_influenza_desc
+			}
+			desc = trait_influenza_character_desc
+		}
+	}
+
+	ai_energy = -50
+}
+
+
+#Custodian of the Holy Place
+# holy_place_custodian = {
+# 	category = fame
+# 	shown_in_ruler_designer = no
+# 	name = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = { NOT = { exists = this } }
+# 				desc = trait_holy_place_custodian
+# 			}
+# 			# triggered_desc = {
+# 			# 	trigger = { faith = { has_variable = mandatory_pilgrimage_site } }
+# 			# 	desc = trait_holy_place_custodian_defined
+# 			# }
+# 			desc = trait_holy_place_custodian
+# 		}
+# 	}
+# 	desc = {
+# 		first_valid = {
+# 			triggered_desc = {
+# 				trigger = {
+# 					NOT = { exists = this }
+# 				}
+# 				desc = trait_holy_place_custodian_desc
+# 			}
+# 			desc = trait_holy_place_custodian_character_desc
+# 		}
+# 	}
+
+# 	culture_modifier = {
+# 		parameter = prowess_from_religious_traits
+# 		prowess = 2
+# 	}
+	
+# 	same_faith_opinion = 5
+# 	character_travel_speed = 5
+# 	character_travel_safety = 5
+
+# 	faith_modifier = {
+# 		parameter = mandatory_pilgrimage
+# 		monthly_piety_gain_mult = 0.35 #offset the -0.25 and add 0.1
+# 		same_faith_opinion = 5
+# 		zealot_opinion = 5
+# 		clergy_opinion = 5
+# 	}
+	
+# 	ai_zeal = 10
+# }

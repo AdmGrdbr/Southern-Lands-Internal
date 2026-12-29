@@ -121,9 +121,7 @@ through_x_mind_y = { # Through a Courageous Mind, Enlightenment
 		value = 1500
 	}
 	trigger = {
-		faith = {
-			religion = { is_in_family = rf_eastern }
-		}
+		always = no
 	}
 }
 
@@ -135,7 +133,7 @@ the_x_mind_knows_y = { # The Calm Mind Knows Peace
 	}
 	trigger = {
 		faith = {
-			religion = { is_in_family = rf_eastern }
+			religion = { is_in_family = rf_harmonic }
 		}
 	}
 }
@@ -368,13 +366,6 @@ single_noun = {
 x_as_y = { # Cunning as the Fox, Strong as the Bear
 	insert = adjective_immaterial
 	insert = the_creature
-	trigger = {
-		NOT = {
-			faith = {
-				religion_tag = islam_religion
-			}
-		}
-	}
 	weight = {
 		value = 300
 		if = {

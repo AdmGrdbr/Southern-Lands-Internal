@@ -1,0 +1,1135 @@
+﻿handle_high_republic_succession_effect = {
+	story_owner = { save_scope_as = story_char }
+	story_owner.primary_title = { save_scope_as = story_primary_title }
+	story_owner.primary_title.current_heir = { save_scope_as = story_heir }
+   
+    scope:story_char = {
+        every_held_title = {
+            limit = {
+                has_variable = title_to_change
+            }
+            remove_variable = title_to_change  # Clean up the flag
+        }
+    }
+    
+   create_title_and_vassal_change = {
+        type = revoked
+        save_scope_as = change_zero
+        add_claim_on_loss = yes
+    }
+
+    scope:story_char = {
+        every_held_title = {
+            limit = {
+                this.tier = scope:story_char.primary_title.tier
+                NOT = { this = scope:story_char.primary_title }
+                NOT = { this.current_heir.house = scope:story_char.house}
+            }
+                
+            
+            this = { set_variable = title_to_change } 
+            this = { save_scope_as = actual_title}
+            if = {
+                limit = {
+                    this.title_capital_county = {
+         
+                        exists = holder
+                        holder.top_liege = scope:story_char
+                    }
+                }
+                this.title_capital_county = {
+                    change_title_holder = {
+                        holder = scope:actual_title.current_heir
+                        change = scope:change_zero
+                    }
+                }
+            }
+            else_if = {
+                random_in_de_jure_hierarchy = {
+                    limit = {
+                        tier = tier_county
+                        exists = holder
+                        holder.top_liege = scope:story_char
+                    }
+                    change_title_holder = {
+                        holder = scope:actual_title.current_heir
+                        change = scope:change_zero
+                    }
+                }
+            }
+            
+           
+           
+            this.current_heir = {
+                if = {
+                    limit = {
+                        NOT = {
+                                any_owned_story = {
+                                            story_type = high_republic_manager
+                                        }
+                            }
+                    }
+                    
+                    create_story = high_republic_manager
+                }
+                set_variable = {
+                    name = last_election_date_year
+                    value = current_year
+                }
+                set_variable = {
+                    name = election_date_year
+                    value = var:last_election_date_year
+                }
+                
+                set_variable = {
+                    name = election_date_month
+                    value = current_month
+                }
+                set_variable = {
+                    name = election_date_day
+                    value = current_day
+                }
+                if = {
+                    limit = { 
+                        has_realm_law_flag = has_election_span_0 
+                        NOT = {has_realm_law_flag = has_election_span_1}
+                        NOT = {has_realm_law_flag = has_election_span_2}
+                    }
+                    change_variable = {
+                        name = election_date_year
+                        add = 5
+                    }
+                }
+                else_if = {
+                    limit = { 
+                        has_realm_law_flag = has_election_span_1 
+                        NOT = {has_realm_law_flag = has_election_span_0}
+                        NOT = {has_realm_law_flag = has_election_span_2}
+                    }
+                    change_variable = {
+                        name = election_date_year
+                        add = 10
+                    }
+                }
+                else_if = {
+                    limit = { 
+                        has_realm_law_flag = has_election_span_2 
+                        NOT = {has_realm_law_flag = has_election_span_1}
+                        NOT = {has_realm_law_flag = has_election_span_0}
+                    }
+                    change_variable = {
+                        name = election_date_year
+                        add = 20
+                    }
+                }
+            }
+        }
+
+    }
+    
+
+    resolve_title_and_vassal_change = scope:change_zero
+
+
+    create_title_and_vassal_change = {
+        type = revoked
+        save_scope_as = change_zero_one
+        add_claim_on_loss = yes
+    }
+
+    scope:story_char = {
+        every_held_title = {
+            limit = {
+               has_variable = title_to_change
+            }
+    
+            
+            change_title_holder = {
+                holder = this.current_heir
+                change = scope:change_zero_one
+            }
+          
+        }
+
+    }
+    
+
+    resolve_title_and_vassal_change = scope:change_zero_one
+
+
+
+    # SECOND SCRIPT - Separate the vassal reassignment
+    create_title_and_vassal_change = {
+        type = revoked
+        save_scope_as = change_zero_two
+        add_claim_on_loss = yes
+    }
+
+    scope:story_char = {
+        every_vassal = {
+            limit = {
+                OR = {
+                    this.capital_county.de_jure_liege = { has_variable = title_to_change }
+                    this.primary_title.de_jure_liege = { has_variable = title_to_change }
+                }
+            }
+            if = {
+                limit = { 
+                    this.capital_county.de_jure_liege = {
+                        exists = yes 
+                    }
+                }
+                change_liege = {
+                    liege = this.capital_county.de_jure_liege.holder
+                    change = scope:change_zero_two
+                }
+            }
+           
+        }
+    }
+
+    resolve_title_and_vassal_change = scope:change_zero_two
+
+
+      if = {
+            limit = {
+                NOT = { scope:story_char.house = scope:story_heir.house}
+            }
+    create_title_and_vassal_change = {
+        type = revoked
+        save_scope_as = change
+        add_claim_on_loss = yes
+    }
+    scope:story_char = {
+        
+        every_held_title = {
+            limit = {
+        
+                OR = {
+                    scope:story_char.primary_title.title_capital_county = this
+                    AND = {
+                        tier = tier_duchy
+                        duchy.title_capital_county = scope:story_char.primary_title.title_capital_county
+                    }
+                    scope:story_char.primary_title = this
+                }
+            }
+        
+            change_title_holder = {
+                holder = scope:story_heir
+                change = scope:change
+            }
+        }
+           
+        change_liege = {
+            liege = scope:story_heir
+            change = scope:change
+        }
+           
+    }
+        resolve_title_and_vassal_change = scope:change
+     
+        create_title_and_vassal_change = {
+            type = revoked
+            save_scope_as = change_two
+            add_claim_on_loss= yes
+        }
+        scope:story_char = {
+             every_vassal_or_below = {
+                limit = {
+						primary_title = {
+                            de_jure_liege = {
+                                exists = holder
+                                holder = scope:story_heir
+                            }
+                        }
+					}
+                change_liege = {
+					liege = scope:story_heir
+					change = scope:change_two
+				}
+            }
+        }
+        resolve_title_and_vassal_change = scope:change_two
+
+        scope:story_heir = {
+            set_variable = {
+                name = last_election_date_year
+                value = current_year
+            }
+            set_variable = {
+                name = election_date_year
+                value = var:last_election_date_year
+            }
+            
+            set_variable = {
+                name = election_date_month
+                value = current_month
+            }
+            set_variable = {
+                name = election_date_day
+                value = current_day
+            }
+            if = {
+                limit = { 
+                    has_realm_law_flag = has_election_span_0 
+                    NOT = {has_realm_law_flag = has_election_span_1}
+                    NOT = {has_realm_law_flag = has_election_span_2}
+                }
+                change_variable = {
+                    name = election_date_year
+                    add = 5
+                }
+            }
+            else_if = {
+                limit = { has_realm_law_flag = has_election_span_1 
+                    NOT = {has_realm_law_flag = has_election_span_0}
+                    NOT = {has_realm_law_flag = has_election_span_2}}
+                    change_variable = {
+                    name = election_date_year
+                    add = 10
+                }
+            }
+            else_if = {
+                limit = { has_realm_law_flag = has_election_span_2 
+                    NOT = {has_realm_law_flag = has_election_span_1}
+                    NOT = {has_realm_law_flag = has_election_span_0}}
+                    change_variable = {
+                    name = election_date_year
+                    add = 20
+                }
+            }
+        }
+       
+    }
+	else = {
+        scope:story_char = {
+            trigger_event = {
+                    id = high_republic_event.0020
+                    days = 1
+                }
+            every_vassal_or_below = {
+						limit = {
+							is_playable_character = yes
+							
+							government_allows = administrative
+							OR = {
+								highest_held_title_tier >= tier_duchy
+								liege = scope:story_char
+							}
+						}
+						trigger_event = {
+							id = high_republic_event.0020
+							days = 1
+						}
+					}
+            
+        
+            set_variable = {
+                name = last_election_date_year
+                value = current_year
+            }
+            set_variable = {
+                name = election_date_year
+                value = var:last_election_date_year
+            }
+            
+            set_variable = {
+                name = election_date_month
+                value = current_month
+            }
+            set_variable = {
+                name = election_date_day
+                value = current_day
+            }
+            if = {
+                limit = { 
+                    has_realm_law_flag = has_election_span_0 
+                    NOT = {has_realm_law_flag = has_election_span_1}
+                    NOT = {has_realm_law_flag = has_election_span_2}
+                }
+                change_variable = {
+                    name = election_date_year
+                    add = 5
+                }
+            }
+            else_if = {
+                limit = { has_realm_law_flag = has_election_span_1 
+                    NOT = {has_realm_law_flag = has_election_span_0}
+                    NOT = {has_realm_law_flag = has_election_span_2}}
+                    change_variable = {
+                    name = election_date_year
+                    add = 10
+                }
+            }
+            else_if = {
+                limit = { has_realm_law_flag = has_election_span_2 
+                    NOT = {has_realm_law_flag = has_election_span_1}
+                    NOT = {has_realm_law_flag = has_election_span_0}}
+                    change_variable = {
+                    name = election_date_year
+                    add = 20
+                }
+            }
+        }
+    }
+
+}
+
+handle_high_republic_death_succession_effect = {
+    story_owner = { save_scope_as = story_char }
+	story_owner.primary_title = { save_scope_as = story_primary_title }
+	story_owner.primary_title.current_heir = { save_scope_as = story_heir }
+   
+     scope:story_char = {
+        every_held_title = {
+            limit = {
+                has_variable = title_to_change
+            }
+            remove_variable = title_to_change  # Clean up the flag
+        }
+    }
+    
+    create_title_and_vassal_change = {
+        type = revoked
+        save_scope_as = change_zero
+        add_claim_on_loss = yes
+    }
+
+    scope:story_char = {
+        every_held_title = {
+            limit = {
+                this.tier = scope:story_char.primary_title.tier
+                NOT = { this = scope:story_char.primary_title }
+                NOT = { this.current_heir.house = scope:story_char.house}
+            }
+                
+            
+            this = { set_variable = title_to_change } 
+            this = { save_scope_as = actual_title}
+            if = {
+                limit = {
+                    this.title_capital_county = {
+         
+                        exists = holder
+                        holder.top_liege = scope:story_char
+                    }
+                }
+                this.title_capital_county = {
+                    change_title_holder = {
+                        holder = scope:actual_title.current_heir
+                        change = scope:change_zero
+                    }
+                }
+            }
+            else_if = {
+                random_in_de_jure_hierarchy = {
+                    limit = {
+                        tier = tier_county
+                        exists = holder
+                        holder.top_liege = scope:story_char
+                    }
+                    change_title_holder = {
+                        holder = scope:actual_title.current_heir
+                        change = scope:change_zero
+                    }
+                }
+            }
+            
+           
+           
+            this.current_heir = {
+                if = {
+                    limit = {
+                        NOT = {
+                                any_owned_story = {
+                                            story_type = high_republic_manager
+                                        }
+                            }
+                    }
+                    
+                    create_story = high_republic_manager
+                }
+                set_variable = {
+                    name = last_election_date_year
+                    value = current_year
+                }
+                set_variable = {
+                    name = election_date_year
+                    value = var:last_election_date_year
+                }
+                
+                set_variable = {
+                    name = election_date_month
+                    value = current_month
+                }
+                set_variable = {
+                    name = election_date_day
+                    value = current_day
+                }
+                if = {
+                    limit = { 
+                        has_realm_law_flag = has_election_span_0 
+                        NOT = {has_realm_law_flag = has_election_span_1}
+                        NOT = {has_realm_law_flag = has_election_span_2}
+                    }
+                    change_variable = {
+                        name = election_date_year
+                        add = 5
+                    }
+                }
+                else_if = {
+                    limit = { 
+                        has_realm_law_flag = has_election_span_1 
+                        NOT = {has_realm_law_flag = has_election_span_0}
+                        NOT = {has_realm_law_flag = has_election_span_2}
+                    }
+                    change_variable = {
+                        name = election_date_year
+                        add = 10
+                    }
+                }
+                else_if = {
+                    limit = { 
+                        has_realm_law_flag = has_election_span_2 
+                        NOT = {has_realm_law_flag = has_election_span_1}
+                        NOT = {has_realm_law_flag = has_election_span_0}
+                    }
+                    change_variable = {
+                        name = election_date_year
+                        add = 20
+                    }
+                }
+            }
+        }
+
+    }
+    
+
+    resolve_title_and_vassal_change = scope:change_zero
+
+ # SECOND SCRIPT - Separate the vassal reassignment
+    create_title_and_vassal_change = {
+        type = revoked
+        save_scope_as = change_zero_two
+        add_claim_on_loss = yes
+    }
+
+    scope:story_char = {
+        every_vassal = {
+            limit = {
+                OR = {
+                    this.capital_county.de_jure_liege = { has_variable = title_to_change }
+                    this.primary_title.de_jure_liege = { has_variable = title_to_change }
+                }
+            }
+            if = {
+                limit = { 
+                    this.capital_county.de_jure_liege = {
+                        exists = yes 
+                    }
+                }
+                change_liege = {
+                    liege = this.capital_county.de_jure_liege.holder
+                    change = scope:change_zero_two
+                }
+            }
+           
+        }
+    }
+
+    resolve_title_and_vassal_change = scope:change_zero_two
+  
+   
+
+
+
+	story_owner.primary_title.current_heir = { 
+        if = {
+            limit = {
+                NOT = {
+                        any_owned_story = {
+                                    story_type = high_republic_manager
+                                }
+                    }
+            }
+            
+            create_story = high_republic_manager
+        }
+        }
+	story_owner.primary_title.current_heir = {
+            set_variable = {
+            name = last_election_date_year
+            value = current_year
+            }
+            set_variable = {
+                name = election_date_year
+                value = var:last_election_date_year
+            }
+            
+            set_variable = {
+                name = election_date_month
+                value = current_month
+            }
+            set_variable = {
+                name = election_date_day
+                value = current_day
+            }
+            if = {
+                limit = { 
+                    has_realm_law_flag = has_election_span_0 
+                    NOT = {has_realm_law_flag = has_election_span_1}
+                    NOT = {has_realm_law_flag = has_election_span_2}
+                }
+                change_variable = {
+                    name = election_date_year
+                    add = 5
+                }
+            }
+            else_if = {
+                limit = { has_realm_law_flag = has_election_span_1 
+                    NOT = {has_realm_law_flag = has_election_span_0}
+                    NOT = {has_realm_law_flag = has_election_span_2}}
+                    change_variable = {
+                    name = election_date_year
+                    add = 10
+                }
+            }
+            else_if = {
+                limit = { has_realm_law_flag = has_election_span_2 
+                    NOT = {has_realm_law_flag = has_election_span_1}
+                    NOT = {has_realm_law_flag = has_election_span_0}}
+                    change_variable = {
+                    name = election_date_year
+                    add = 20
+                }
+            }
+        }
+
+	
+}
+
+
+convert_whole_realm_to_high_republic_effect = {
+	#TOOLTIP INFO
+	#PLAYER EFFECTS
+	##Liege has high_republic? Convert to high_republic!
+	##You're an independent anything else? Convert to high_republic!
+	change_to_high_republic_effect = yes
+
+	##General
+	custom_tooltip = all_holding_will_change
+	#Liege has high_republic? Convert to high_republic!
+	if = {
+		limit = {
+			is_independent_ruler = no
+			liege = { government_has_flag = government_is_high_republic }
+		}
+		custom_tooltip = high_republic_liege_vassals_will_convert
+	}
+	##If I am not one of those cultures, we will become high_republic.
+	else_if = {
+		limit = { 
+			is_independent_ruler = yes 
+			NOT = {
+			any_owned_story = {
+				story_type = high_republic_manager
+			}
+		}
+			}
+		
+		create_story = high_republic_manager
+		custom_tooltip = other_vassals_will_convert
+	}
+	
+	hidden_post_tribal_effect = yes
+	
+	#Start off crown authorities.
+	if = {
+		limit = {
+			NOR = {
+				has_realm_law = executive_authority_0
+				has_realm_law = executive_authority_1
+				has_realm_law = executive_authority_2
+				has_realm_law = executive_authority_3
+				has_realm_law = executive_authority_4
+			}
+		}
+		add_realm_law_skip_effects = executive_authority_0
+	}
+	
+	every_vassal_or_below = {
+		limit = {
+			NOT = {
+				government_has_flag = government_is_high_republic
+			}
+			highest_held_title_tier > tier_barony
+		}
+		change_to_high_republic_effect = yes
+		
+		if = {
+			limit = {
+				NOR = {
+					has_realm_law = executive_authority_0
+					has_realm_law = executive_authority_1
+					has_realm_law = executive_authority_2
+					has_realm_law = executive_authority_3
+					has_realm_law = executive_authority_4
+				}
+			}
+			add_realm_law_skip_effects = executive_authority_0
+		}
+	}
+}
+
+
+change_to_high_republic_effect = {
+	save_scope_as = governor
+	
+	if = {
+		limit = {
+			has_dlc_feature = admin_gov
+		}
+		
+		if = {
+			limit = {
+				NOT = { government_has_flag = government_is_high_republic }
+			}
+			change_government = high_republic_government
+			save_scope_as = new_admin
+			
+		}
+		if = {
+			limit = {
+				primary_title.tier >= tier_duchy
+				liege = {
+					is_independent_ruler = yes
+					government_allows = administrative
+				}
+				house.house_head = {
+					NOT = {
+						any_held_title = { is_noble_family_title = yes }
+					}
+				}
+			}
+			#create_noble_family_effect_high_republic = yes
+			
+		}
+ 
+		hidden_effect = {
+			if = {
+				limit = {
+					is_governor = yes
+					NOT = { has_trait = governor }
+				}
+				add_trait = governor
+			}
+		}
+		#TODO in the future, add their proper domicile here
+		if = {
+			limit = { exists = scope:new_admin }
+			domicile ?= {
+				set_up_domicile_estate_effect = yes
+			}
+		}
+		#TODO should we give them a republican succession as well?
+	}
+	else = {
+		change_government = feudal_government
+		save_scope_as = new_admin
+	}
+	if = {
+		limit = {
+			NOT = {
+				any_owned_story = {
+					story_type = high_republic_manager
+				}
+			}
+		}
+		create_story = high_republic_manager
+	}
+}
+
+
+hidden_post_tribal_effect = {
+	##Sort out new laws.
+	hidden_effect = {
+		#Nuke tribal authorities.
+		if = {
+			limit = { has_realm_law = tribal_authority_0 }
+			remove_realm_law = tribal_authority_0
+		}
+		if = {
+			limit = { has_realm_law = tribal_authority_1 }
+			remove_realm_law = tribal_authority_1
+		}
+		if = {
+			limit = { has_realm_law = tribal_authority_2 }
+			remove_realm_law = tribal_authority_2
+		}
+		if = {
+			limit = { has_realm_law = tribal_authority_3 }
+			remove_realm_law = tribal_authority_3
+		}
+		
+
+		#VASSAL EFFECTS
+		#Also convert every vassal.
+		#Liege is not clan, become feudal.
+		every_vassal_or_below = {
+			limit = { government_has_flag = government_is_tribal }
+			change_government = feudal_government
+			#Nuke tribal authorities.
+			if = {
+				limit = { has_realm_law = tribal_authority_0 }
+				remove_realm_law = tribal_authority_0
+			}
+			if = {
+				limit = { has_realm_law = tribal_authority_1 }
+				remove_realm_law = tribal_authority_1
+			}
+			if = {
+				limit = { has_realm_law = tribal_authority_2 }
+				remove_realm_law = tribal_authority_2
+			}
+			if = {
+				limit = { has_realm_law = tribal_authority_3 }
+				remove_realm_law = tribal_authority_3
+			}
+		}
+
+		## Spawn holdings in tribal counties
+		
+		every_sub_realm_county = { # Spawn temples in your holy sites
+			limit = {
+				any_county_province = {
+					has_holding_type = tribal_holding
+				}
+				NOT = {
+					any_county_province = {
+						has_holding_type = church_holding
+					}
+				}
+				any_county_province = {
+					has_holding = no
+					barony = {
+						is_holy_site_of = root.faith
+					}
+				}
+			}
+			random_county_province = {
+				limit = {
+					has_holding = no
+					barony = {
+						is_holy_site_of = root.faith
+					}
+				}
+				set_holding_type = church_holding
+			}
+		}
+		
+		every_sub_realm_county = { # Spawn a City
+			limit = {
+				any_county_province = {
+					has_holding_type = tribal_holding
+				}
+				any_county_province = {
+					has_holding = no
+				}
+				NOT = {
+					any_county_province = {
+						has_holding_type = city_holding
+					}
+				}
+			}
+			random_county_province = {
+				limit = {
+					has_holding = no
+					OR = {
+						terrain = floodplains
+						terrain = oasis
+						terrain = farmlands
+					}
+					is_coastal = yes
+					has_special_building_slot = no
+				}
+				alternative_limit = {
+					has_holding = no
+					OR = {
+						terrain = floodplains
+						terrain = oasis
+						terrain = farmlands
+					}
+					has_special_building_slot = no
+				}
+				alternative_limit = {
+					has_holding = no
+					OR = {
+						terrain = floodplains
+						terrain = oasis
+						terrain = farmlands
+					}
+				}
+				alternative_limit = {
+					has_holding = no
+				}
+				random = {
+					chance = 60
+					modifier = {
+						add = county.development_level
+					}
+					modifier = {
+						add = 50
+						this.county = root.capital_county
+					}
+					modifier = {
+						add = 20
+						OR = {
+							terrain = floodplains
+							terrain = oasis
+							terrain = farmlands
+						}
+					}
+					set_holding_type = city_holding
+				}
+			}
+		}
+		
+		every_sub_realm_county = { # Spawn a Temple
+			limit = {
+				any_county_province = {
+					has_holding_type = tribal_holding
+				}
+				any_county_province = {
+					has_holding = no
+				}
+				NOT = {
+					any_county_province = {
+						has_holding_type = church_holding
+					}
+				}
+			}
+			random_county_province = {
+				limit = {
+					has_holding = no
+					OR = {
+						terrain = floodplains
+						terrain = oasis
+						terrain = farmlands
+					}
+					is_coastal = yes
+					has_special_building_slot = no
+				}
+				alternative_limit = {
+					has_holding = no
+					OR = {
+						terrain = floodplains
+						terrain = oasis
+						terrain = farmlands
+					}
+					has_special_building_slot = no
+				}
+				alternative_limit = {
+					has_holding = no
+					OR = {
+						terrain = floodplains
+						terrain = oasis
+						terrain = farmlands
+					}
+				}
+				alternative_limit = {
+					has_holding = no
+				}
+				random = {
+					chance = 50
+					modifier = {
+						add = county.development_level
+					}
+					modifier = {
+						add = 50
+						this.county = root.capital_county
+					}
+					modifier = {
+						add = 20
+						OR = {
+							terrain = floodplains	
+							terrain = oasis
+							terrain = farmlands
+						}
+					}
+					set_holding_type = church_holding
+				}
+			}
+		}
+
+		##Sort out new buildings for liege and all vassals
+		every_realm_province = {
+			limit = {
+				has_holding_type = tribal_holding
+				NOT = { is_in_list = feudal_conversion }
+			}
+			add_to_list = feudal_conversion
+
+		}
+		every_vassal_or_below = {
+			every_realm_province = {
+				limit = {
+					has_holding_type = tribal_holding
+					NOT = { is_in_list = feudal_conversion }
+				}
+				add_to_list = feudal_conversion
+
+			}
+		}
+		every_in_list = {
+			list = feudal_conversion
+			set_variable = {
+				name = tribal_to_feudal_building_level
+				value = combined_building_level
+				days = 1
+			}
+			set_holding_type = castle_holding
+			while = {
+				limit = {
+					var:tribal_to_feudal_building_level > 1
+				}
+				generate_building = yes
+				change_variable = {
+					name = tribal_to_feudal_building_level
+					subtract = 1
+				}
+			}
+			remove_variable = tribal_to_feudal_building_level
+			remove_from_list = feudal_conversion
+		}
+	}
+}
+
+
+
+# create_noble_family_effect_high_republic = {
+# 	debug_log = create_noble_family_title
+
+# 	save_scope_as = new_noble_family_holder
+# 	hidden_effect = { # NF can only be held by house heads
+# 		if = { # Start by checking that we are not the house head already
+# 			limit = {
+# 				house ?= {
+# 					house_head != scope:new_noble_family_holder
+# 				}
+# 			}
+# 			if = { # If not, let's see if it would be reasonable to become house head...
+# 				limit = {
+# 					house ?= {
+# 						house_head ?= {
+# 							top_liege = scope:new_noble_family_holder.top_liege
+# 							OR = {
+# 								is_ruler = no
+# 								primary_title = {
+# 									tier <= tier_county
+# 								}
+# 							}
+# 							is_ai = yes #  Don't steal house head from a player
+# 						}
+# 					}
+# 				}
+# 				house = { set_house_head = scope:new_noble_family_holder }
+# 			}
+# 			else = { # ... Otherwise, we create a cadet branch
+# 				create_cadet_branch = yes
+# 			}
+# 		}
+# 	}
+# 	give_noble_family_title = {
+# 		name = noble_family_name
+# 		article = DEFAULT_TITLE_NAME_ARTICLE
+# 		government = high_republic_government
+# 		save_scope_as = new_title
+# 	}
+# 	scope:new_title = {
+#         set_coa = scope:new_noble_family_holder.house
+#     }
+# 	custom_description = {
+# 		text = create_noble_family_tt
+# 	}
+
+# 	#Notifications
+# 	top_liege ?= {
+# 		every_vassal = {
+# 			limit = {
+# 				is_ai = no
+# 				NOT = { this = scope:new_noble_family_holder }
+# 			}
+# 			trigger_event = {
+# 				id = ep3_emperor_yearly.2410
+# 				days = 1
+# 			}
+# 		}
+# 	}
+
+# 	debug_log_scopes = yes
+# }
+
+
+# create_noble_family_effect_high_republic = {
+# 	debug_log = create_noble_family_title
+
+# 	save_scope_as = new_noble_family_holder
+# 	hidden_effect = { # NF can only be held by house heads
+# 		if = { # Start by checking that we are not the house head already
+# 			limit = {
+# 				house ?= {
+# 					house_head != scope:new_noble_family_holder
+# 				}
+# 			}
+# 			if = { # If not, let's see if it would be reasonable to become house head...
+# 				limit = {
+# 					house ?= {
+# 						house_head ?= {
+# 							top_liege = scope:new_noble_family_holder.top_liege
+# 							OR = {
+# 								is_ruler = no
+# 								primary_title = {
+# 									tier <= tier_county
+# 								}
+# 							}
+# 							is_ai = yes #  Don't steal house head from a player
+# 						}
+# 					}
+# 				}
+# 				house = { set_house_head = scope:new_noble_family_holder }
+# 			}
+# 			else = { # ... Otherwise, we create a cadet branch
+# 				create_cadet_branch = yes
+# 			}
+# 		}
+# 	}
+# 	give_noble_family_title = {
+# 		name = noble_family_name
+# 		article = DEFAULT_TITLE_NAME_ARTICLE
+# 		government = high_republic_government
+# 		save_scope_as = new_title
+# 	}
+# 	scope:new_title = {
+#         set_coa = scope:new_noble_family_holder.house
+#     }
+# 	custom_description = {
+# 		text = create_noble_family_tt
+# 	}
+
+# 	#Notifications
+# 	top_liege ?= {
+# 		every_vassal = {
+# 			limit = {
+# 				is_ai = no
+# 				NOT = { this = scope:new_noble_family_holder }
+# 			}
+# 			trigger_event = {
+# 				id = ep3_emperor_yearly.2410
+# 				days = 1
+# 			}
+# 		}
+# 	}
+
+# 	debug_log_scopes = yes
+# }

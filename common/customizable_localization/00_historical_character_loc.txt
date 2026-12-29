@@ -799,7 +799,7 @@ HistoricalCharacterJobDesc = {
 		trigger = {
 			OR = {
 				has_education_learning_trigger = yes
-				has_trait = erudite
+				has_trait = scholar
 			}
 			NOR = {
 				has_trait = devoted

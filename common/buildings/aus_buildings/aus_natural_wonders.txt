@@ -1,0 +1,823 @@
+﻿###################
+# Natural Wonders #
+###################
+
+## AUSTRALIA
+# Uluru
+# Twelve Apostles
+# Great Barrier Reef
+# The Pinnacles
+# Kakadu Rainforest
+# The Three Sisters
+# Mt Kosciuszko
+# Hanging Rock
+## ZEALANDIA
+# Mount Ruapehu
+# Mount Taranaki / Te Papa-Kura-o-Taranaki
+# Aoraki / Mount Cook
+# Milford Sound / Piopiotahi
+## OTHER
+# Natural Harbour
+
+## AUSTRALIA
+  ## NT
+
+    uluru = {
+
+        construction_time = very_slow_construction_time
+
+        type_icon = "icon_structure_uluru.dds"
+
+        can_construct_potential = {
+            building_requirement_tribal = no
+        }
+
+        cost_gold = 3000
+
+        character_modifier = {
+            learning = 1
+            monthly_piety = 1.5
+            learning_per_prestige_level = 1
+            same_faith_opinion = 5
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+        }
+        
+        province_modifier = {
+            defender_holding_advantage = 5
+            travel_danger = -20
+            tax_mult = 0.15
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature
+    }
+
+    nt_kakadu = {
+
+        construction_time = very_slow_construction_time
+
+        type_icon = "icon_structure_iguazu_falls.dds"
+
+        can_construct_potential = {
+        }
+
+        cost_gold = 3000
+
+        character_modifier = {
+            learning = 1
+            monthly_piety = 1.5
+            learning_per_prestige_level = 1
+            same_faith_opinion = 5
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+        }
+        
+        province_modifier = {
+            defender_holding_advantage = 5
+            travel_danger = -20
+            monthly_income = 4
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature
+    }
+
+  ## VIC
+    twelve_apostles = {
+
+        construction_time = very_slow_construction_time
+
+        type_icon = "twelve_apostles.dds"
+
+        can_construct_potential = {
+            always = no
+        }
+
+        cost_gold = 3000
+
+        character_modifier = {
+            learning = 1
+            monthly_piety = 1.5
+            learning_per_prestige_level = 1
+            same_faith_opinion = 5
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+        }
+        
+        province_modifier = {
+            defender_holding_advantage = 5
+            travel_danger = -20
+            monthly_income = 4
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature
+    }
+
+    you_yangs = {
+
+        construction_time = very_slow_construction_time
+
+        type_icon = "icon_structure_ala_daghlar_mountains.dds" # AUS TODO
+
+        can_construct_potential = {
+            always = no
+        }
+
+        cost_gold = 3000
+
+        character_modifier = {
+            lifestyle_hunter_xp_gain_mult = 0.1
+            monthly_piety = 0.5
+            monthly_prestige = 0.5
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+        }
+        
+        province_modifier = {
+            travel_danger = -20
+            fort_level = 1
+            defender_holding_advantage = 5
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature
+    }
+
+    hanging_rock = {
+
+        construction_time = very_slow_construction_time
+
+        type_icon = "icon_structure_burkhan_khaldun.dds"
+
+        can_construct_potential = {
+        }
+
+        cost_gold = 3000
+
+        character_modifier = {
+            monthly_piety = 1.5
+        }
+        county_holder_character_modifier = {
+            stress_loss_mult = 0.1
+        }
+        county_modifier = {
+            development_growth_factor = 0.1
+            development_growth = 0.1
+            travel_danger = 10
+        }
+        province_modifier = {
+            defender_holding_advantage = 5
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature
+    }
+
+    vic_great_otway_np = { #TODO
+
+        construction_time = very_slow_construction_time
+
+        type_icon = "icon_structure_national_park.dds"
+
+        can_construct_potential = {
+        }
+
+        cost_gold = 3000
+
+        character_modifier = {
+            learning = 1
+            monthly_piety = 1.5
+            learning_per_prestige_level = 1
+            same_faith_opinion = 5
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+        }
+        
+        province_modifier = {
+            defender_holding_advantage = 5
+            travel_danger = -20
+            monthly_income = 4
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature
+    }
+
+  ## QLD
+    great_barrier_reef = {
+
+        construction_time = very_slow_construction_time
+
+        type_icon = "great_barrier_reef.dds"
+
+        can_construct_potential = {
+            always = no
+        }
+
+        cost_gold = 3000
+
+        character_modifier = {
+            learning = 1
+            monthly_piety = 1.5
+            learning_per_prestige_level = 1
+            same_faith_opinion = 5
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+            monthly_county_control_growth_add = 0.1
+            tax_mult = 0.15
+        }
+        
+        province_modifier = {
+            defender_holding_advantage = 5
+            travel_danger = 5
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature
+    }
+
+    qld_daintree_rainforest = { #TODO
+
+        construction_time = very_slow_construction_time
+
+        type_icon = "icon_structure_national_park.dds"
+
+        can_construct_potential = {
+        }
+
+        cost_gold = 3000
+
+        character_modifier = {
+            learning = 1
+            monthly_piety = 1.5
+            learning_per_prestige_level = 1
+            same_faith_opinion = 5
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+        }
+        
+        province_modifier = {
+            defender_holding_advantage = 5
+            travel_danger = -20
+            monthly_income = 4
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature
+    }
+
+  ## WA
+    wa_pinnacles = {
+
+        construction_time = very_slow_construction_time
+
+        type_icon = "icon_structure_fairy_chimneys.dds" ## AUS TODO
+
+        can_construct_potential = {
+            always = no
+        }
+
+        cost_gold = 3000
+
+        character_modifier = {
+            learning = 1
+            monthly_piety = 1.5
+            learning_per_prestige_level = 1
+            same_faith_opinion = 5
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+        }
+        
+        province_modifier = {
+            defender_holding_advantage = 5
+            travel_danger = -20
+            monthly_income = 4
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature
+    }
+
+  ## NSW
+    three_sisters = {
+        asset = {
+            type = pdxmesh
+            name = ep3_fairy_chimneys_01_a_mesh
+        }
+
+        construction_time = very_slow_construction_time
+
+        type_icon = "icon_structure_fairy_chimneys.dds" # AUS TODO
+
+        can_construct_potential = {
+            always = no
+        }
+
+        cost_gold = 3000
+
+        character_modifier = {
+            learning = 1
+            monthly_piety = 1.5
+            learning_per_prestige_level = 1
+            same_faith_opinion = 5
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+        }
+        
+        province_modifier = {
+            defender_holding_advantage = 5
+            travel_danger = -20
+            monthly_income = 4
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature
+    }
+
+    mt_kosciuszko = {
+        # asset = {
+        #     type = pdxmesh
+        #     name = "mpo_building_special_burkhan_khaldun_mesh" 
+        # }
+
+        effect_desc = hunting_grounds_desc
+
+        construction_time = very_slow_construction_time
+        
+        type_icon = "icon_structure_ala_daghlar_mountains.dds" 
+        
+        can_construct_potential = {
+            always = no
+        }
+
+        cost_gold = 3000
+
+        character_modifier = {
+            monthly_dynasty_prestige_mult = 0.05
+            stress_loss_mult = 0.1
+            mountains_travel_danger = -10
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+            tax_mult = 0.1
+        }
+        
+        province_modifier = {
+            mountains_levy_size = 0.5
+            travel_danger = -20
+            defender_holding_advantage = 5
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature # mountain
+    }
+
+    hermits_cave_01 = {
+
+        construction_time = very_slow_construction_time
+
+        type_icon = "icon_structure_mines.dds"
+
+        can_construct_potential = {
+            building_requirement_tribal = no
+        }
+
+        character_modifier = {
+            stewardship = 1
+            monthly_stewardship_lifestyle_xp_gain_mult = 0.05
+        }
+        
+        county_modifier = {
+            development_growth_factor = 0.05
+        }
+        
+        province_modifier = {
+            defender_holding_advantage = 6
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_wonder
+    }
+
+  ## TAS
+    
+    tas_evercreech_reserve = { #TODO
+
+        construction_time = very_slow_construction_time
+
+        type_icon = "icon_structure_national_park.dds"
+
+        can_construct_potential = {
+        }
+
+        cost_gold = 3000
+
+        character_modifier = {
+            learning = 1
+            monthly_piety = 1.5
+            learning_per_prestige_level = 1
+            same_faith_opinion = 5
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+        }
+        
+        province_modifier = {
+            defender_holding_advantage = 5
+            travel_danger = -20
+            monthly_income = 4
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature
+    }
+
+
+## ZEALANDIA
+
+    nz_mt_taranaki = {
+        asset = {
+            type = pdxmesh
+            name = "tgp_building_special_mt_fuji_mesh"
+        }
+        construction_time = very_slow_construction_time
+        
+        
+        type_icon = "icon_structure_ala_daghlar_mountains.dds" 
+        
+        effect_desc = hunting_grounds_desc      
+        
+        can_construct_potential = {
+            always = no
+        }
+        
+	    show_disabled = yes
+        cost_gold = 3000
+
+        character_modifier = {
+            monthly_dynasty_prestige_mult = 0.05
+            stress_loss_mult = 0.1
+            mountains_travel_danger = -10
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+            tax_mult = 0.1
+        }
+        
+        province_modifier = {
+            mountains_levy_size = 0.5
+            travel_danger = -20
+            defender_holding_advantage = 5
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature # mountain
+    }
+
+    nz_mt_ruapehu = {
+
+
+        
+        construction_time = very_slow_construction_time
+        
+       type_icon = "icon_structure_mount_damavand.dds" 
+        
+        can_construct_potential = {
+            always = no
+        }
+
+        effect_desc = hunting_grounds_desc
+
+        cost_gold = 3000
+
+        character_modifier = {
+            monthly_dynasty_prestige_mult = 0.05
+            stress_loss_mult = 0.1
+            mountains_travel_danger = -10
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+            tax_mult = 0.1
+        }
+        
+        province_modifier = {
+            mountains_levy_size = 0.5
+            travel_danger = -20
+            defender_holding_advantage = 5
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature # mountain
+    }
+
+    nz_mt_aoraki = {
+        # asset = {
+        #     type = pdxmesh
+        #     name = "tgp_building_special_mt_fuji_mesh"
+        # }
+        
+        construction_time = very_slow_construction_time
+        
+        type_icon = "icon_structure_ala_daghlar_mountains.dds" 
+        
+        can_construct_potential = {
+            always = no
+        }
+        
+        effect_desc = hunting_grounds_desc
+
+        cost_gold = 3000
+
+        character_modifier = {
+            monthly_dynasty_prestige_mult = 0.05
+            stress_loss_mult = 0.1
+            mountains_travel_danger = -10
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+            tax_mult = 0.1
+        }
+        
+        province_modifier = {
+            mountains_levy_size = 0.5
+            travel_danger = -20
+            defender_holding_advantage = 5
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature # mountain
+    }
+
+    nz_piopiotahi = {
+        effect_desc = hunting_grounds_desc
+
+        construction_time = very_slow_construction_time
+        
+        type_icon = "icon_structure_ala_daghlar_mountains.dds" 
+        
+        can_construct_potential = {
+            always = no
+        }
+
+        cost_gold = 3000
+
+        character_modifier = {
+            monthly_dynasty_prestige_mult = 0.05
+            stress_loss_mult = 0.1
+            mountains_travel_danger = -10
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+            tax_mult = 0.1
+        }
+        
+        province_modifier = {
+            mountains_levy_size = 0.5
+            travel_danger = -20
+            defender_holding_advantage = 5
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature # mountain
+    }
+
+## OCEANIA
+
+    balls_pyramid = { #TODO
+        # asset = {
+        #     type = pdxmesh
+        #     name = "tgp_building_special_mt_fuji_mesh"
+        # }
+        
+        construction_time = very_slow_construction_time
+        
+        type_icon = "balls_pyramid.dds" 
+        
+        can_construct_potential = {
+            always = no
+        }
+        
+        effect_desc = hunting_grounds_desc
+
+        cost_gold = 3000
+
+        character_modifier = {
+            monthly_dynasty_prestige_mult = 0.05
+            stress_loss_mult = 0.1
+            mountains_travel_danger = -10
+        }
+        
+        county_modifier = {
+            county_opinion_add = 10
+            tax_mult = 0.1
+        }
+        
+        province_modifier = {
+            mountains_levy_size = 0.5
+            travel_danger = -20
+            defender_holding_advantage = 5
+        }
+
+        ai_value = {
+            base = 100
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_natural_feature # mountain
+    }
+
+## GENERIC
+
+    natural_harbour = { #
+        construction_time = very_slow_construction_time
+        #effect_desc = feast_cost_discount_max_desc
+
+        type_icon = "cow_icon_building_tradeport.dds"
+
+        can_construct_potential = {
+            building_requirement_tribal = no
+        }
+
+
+
+        cost_gold = 1000
+
+        county_modifier = {
+            development_growth_factor = 0.1
+            hostile_raid_time = 0.2
+            build_gold_cost = -0.1
+            monthly_county_control_growth_factor = -0.2
+        }
+
+        province_modifier = {
+
+            monthly_income = 1
+            defender_holding_advantage = 3
+            travel_danger = -20
+            monthly_county_control_growth_factor = -0.2
+        }
+
+        ai_value = {
+            base = 100
+            modifier = { # Fill all building slots before going for special buildings
+                factor = 0
+                free_building_slots > 0
+            }
+        }
+
+        type = special
+
+        flag = travel_point_of_interest_stewardship
+    }
+
+    wonder_pink_lake = {
+
+        # asset = {
+        #     type = pdxmesh
+        #     name = "fp3_building_special_maharloo_lake_01_a_mesh"
+        # }
+
+        construction_time = very_slow_construction_time
+        
+        type_icon = "icon_structure_pink_lake.dds" 
+        
+        can_construct_potential = {
+        }
+        
+        cost_gold = 300
+        
+        character_modifier = {
+            learning = 1 
+            stress_loss_mult = 0.1
+        }
+
+        county_modifier = {
+            county_opinion_add = 5
+            development_growth = 0.1
+            development_growth_factor = 0.6
+        }
+        
+        ai_value = {
+            base = 100
+            modifier = { # Fill all building slots before going for special buildings
+                factor = 0
+                free_building_slots > 0
+            }
+        }
+        
+        type = special
+
+        flag = travel_point_of_interest_natural_feature # lake
+    }

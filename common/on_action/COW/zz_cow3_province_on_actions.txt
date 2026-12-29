@@ -1,0 +1,35 @@
+﻿# root: The province in which the building was completed
+# on_building_completed = {
+# 	on_actions = {
+# 		slots_check_on_actions
+# 	}
+# }
+
+## AUS TODO DEBUG
+# on_game_start = {
+# 	on_actions = {
+# 		set_provinces_on_actions
+# 	}
+# }
+
+# set_provinces_on_actions = {
+# 	effect = { 
+# 		#Include Modifiers
+# 		if = {
+# 			limit = { 
+# 				NOT = { 
+# 					is_target_in_global_variable_list = {
+# 						name = unavailable_unique_decisions
+# 						target = flag:populated_provinces
+# 					}
+# 				}				
+# 				#has_game_rule = do_populate
+# 			}
+# 			set_ate_starting_metros_effect = yes						
+# 			add_to_global_variable_list = {
+# 				name = unavailable_unique_decisions
+# 				target = flag:populated_provinces
+# 			}
+# 		}
+# 	}
+# }

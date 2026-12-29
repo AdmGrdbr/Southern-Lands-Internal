@@ -1,0 +1,93 @@
+﻿ate_commodity_provinces_map = {
+	effect = {
+		if = {
+			limit = { NOT = { global_var:custom_map_mode ?= flag:ate_commodity_provinces_map } }
+			set_global_variable = {
+				name = custom_map_mode_changing
+				value = 1
+			}
+			set_global_variable = {
+				name = custom_map_mode
+				value = flag:ate_commodity_provinces_map
+			}
+			every_barony = {
+				if = {
+					limit = {
+						title_province = {  
+							building_plantation_coffee_requirement_terrain = yes
+						}
+					}
+					set_color_from_title = title:d_map_color_coffee
+				}
+				else_if = {
+					limit = {
+						title_province = {  
+							building_plantation_sugar_cane_requirement_terrain = yes
+						}
+					}
+					set_color_from_title = title:d_map_color_sugar_cane
+				}
+				else_if = {
+					limit = {
+						title_province = {  
+							building_plantation_olive_requirement_terrain = yes
+						}
+					}
+					set_color_from_title = title:d_map_color_olive
+				}
+				else_if = {
+					limit = {
+						title_province = {  
+							building_plantation_wine_requirement_terrain = yes
+						}
+					}
+					set_color_from_title = title:d_map_color_wine
+				}
+				else_if = {
+					limit = {
+						title_province = {  
+							building_pearl_requirement_terrain = yes
+						}
+					}
+					set_color_from_title = title:d_map_color_pearl
+				}
+				else_if = {
+					limit = {
+						title_province = {  
+							building_lobster_requirement_terrain = yes
+						}
+					}
+					set_color_from_title = title:d_map_color_lobster
+				}
+				else_if = {
+					limit = {
+						title_province = {  
+							building_wagyu_requirement_terrain = yes
+						}
+					}
+					set_color_from_title = title:d_map_color_wagyu
+				}
+				else_if = {
+					limit = {
+						title_province = {  
+							terrain = farmlands
+						}
+					}
+					set_color_from_title = title:d_map_color_farmland
+				}
+				else = {
+					set_color_from_title = title:d_map_base_color
+				}
+			}
+			remove_global_variable = custom_map_mode_changing
+		}
+		remove_global_variable = custom_map_mode_changing
+	}
+	is_shown = {
+		exists = global_var:custom_map_mode
+		global_var:custom_map_mode = flag:ate_commodity_provinces_map
+	}
+	is_valid = {
+		NOT = { exists = global_var:custom_map_mode_changing }
+	}
+}

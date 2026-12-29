@@ -1,0 +1,25 @@
+﻿######################
+# WEDDING STUFF
+######################
+
+wedding_activity_cost_discount_max = {
+	value = 0.5
+}
+wedding_activity_cost_discount_max_value = {
+	value = feast_activity_cost_discount_max
+	subtract = 1
+}
+wedding_activity_cost_discount_medium = {
+	value = 0.7
+}
+wedding_activity_cost_discount_medium_value = {
+	value = feast_activity_cost_discount_medium
+	subtract = 1
+}
+wedding_activity_cost_discount_min = {
+	value = 0.9
+}
+wedding_activity_cost_discount_min_value = {
+	value = feast_activity_cost_discount_min
+	subtract = 1
+}

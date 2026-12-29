@@ -5140,7 +5140,7 @@ intrigue_scheme_ongoing.5026 = {
 			add = 0.25
 			OR = {
 				has_trait = gregarious
-				has_trait = erudite
+				has_trait = scholar
 			}
 		}
 	}
@@ -5308,7 +5308,7 @@ intrigue_scheme_ongoing.5026 = {
 		}
 		name = intrigue_scheme_ongoing.5026.b
 		trigger = {
-			NOT = { has_trait = erudite }
+			NOT = { has_trait = scholar }
 		}
 		duel = {
 			skill = learning
@@ -5396,9 +5396,9 @@ intrigue_scheme_ongoing.5026 = {
 	option = { #If you're cool you only get the good stuff
 		name = intrigue_scheme_ongoing.5026.b_scholar
 		trigger = {
-			has_trait = erudite
+			has_trait = scholar
 		}
-		trait = erudite
+		trait = scholar
 		flavor = intrigue_scheme_ongoing.5026.b_scholar_tt
 
 		scope:scheme = {

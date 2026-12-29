@@ -1,0 +1,194 @@
+﻿# Used in definition order
+# AUS TODO 
+# East -> WA : Tothersiders
+
+nomadic_house_name_hybrid = {
+	trigger = {
+		government_has_flag = government_is_nomadic
+	}
+	hybrid = yes
+}
+
+# tothersider = {
+# 	trigger = {
+# 		OR = {
+# 			scope:culture = { has_cultural_pillar = heritage_waler }
+# 			scope:culture = { has_cultural_pillar = heritage_moreton }
+# 			scope:culture = { has_cultural_pillar = heritage_metropol }
+# 		}
+# 		OR = {
+# 			scope:other_culture = { has_cultural_pillar = heritage_sandgroper }
+# 			scope:other_culture = { has_cultural_pillar = heritage_jarrah }
+# 		}
+# 	}
+# }
+# # NT <-> WA : Northwesters
+# northwester = {
+# 	trigger = {
+# 		OR = {
+# 			AND = {
+# 				scope:culture = { has_cultural_pillar = heritage_top_end }
+# 				scope:other_culture = { has_cultural_pillar = heritage_sandgroper }
+# 			}
+# 			AND = {
+# 				scope:culture = { has_cultural_pillar = heritage_sandgroper }
+# 				scope:other_culture = { has_cultural_pillar = heritage_top_end }
+# 			}
+# 		}
+# 	}
+# 	hybrid = yes
+# }
+# # SA <-> WA : Southwesters
+# southwester = {
+# 	trigger = {
+# 		OR = {
+# 			AND = {
+# 				scope:culture = { has_cultural_pillar = heritage_southron }
+# 				scope:other_culture = { has_cultural_pillar = heritage_sandgroper }
+# 			}
+# 			AND = {
+# 				scope:culture = { has_cultural_pillar = heritage_sandgroper }
+# 				scope:other_culture = { has_cultural_pillar = heritage_southron }
+# 			}
+# 		}
+# 	}
+# 	hybrid = yes
+# }
+# # SA <-> NT : Overlanders
+# overlander = {
+# 	trigger = {
+# 		OR = {
+# 			AND = {
+# 				scope:culture = { has_cultural_pillar = heritage_southron }
+# 				scope:other_culture = { has_cultural_pillar = heritage_top_end }
+# 			}
+# 			AND = {
+# 				scope:culture = { has_cultural_pillar = heritage_top_end }
+# 				scope:other_culture = { has_cultural_pillar = heritage_southron }
+# 			}
+# 		}
+# 	}
+# 	hybrid = yes
+# }
+# # NSW -> VIC : Convics
+# convic = {
+# 	trigger = {
+# 		scope:culture = { has_cultural_pillar = heritage_waler }
+# 		OR = {
+# 			scope:other_culture = { has_cultural_pillar = heritage_ranger }
+# 			scope:other_culture = { has_cultural_pillar = heritage_metropol }
+# 			scope:other_culture = { has_cultural_pillar = heritage_grampian }
+# 		}
+# 	}
+# }
+# # VIC -> NSW : Mexicanos
+# mexicano = {
+# 	trigger = {
+# 		OR = {
+# 			scope:culture = { has_cultural_pillar = heritage_ranger }
+# 			scope:culture = { has_cultural_pillar = heritage_metropol }
+# 			scope:culture = { has_cultural_pillar = heritage_grampian }
+# 		}
+# 		scope:other_culture = { has_cultural_pillar = heritage_waler }
+# 	}
+# }
+# # QLD -> NSW : Rhinellan
+# rhinellan = {
+# 	trigger = {
+# 		scope:culture = { has_cultural_pillar = heritage_moreton }
+# 		scope:other_culture = { has_cultural_pillar = heritage_waler }
+# 	}
+# }
+# # NSW -> QLD : Blattarians
+# blattarian = {
+# 	trigger = {
+# 		scope:culture = { has_cultural_pillar = heritage_waler }
+# 		scope:other_culture = { has_cultural_pillar = heritage_moreton }
+# 	}
+# }
+# # TAS -> Any : Mainlanders
+# mainlander = {
+# 	trigger = {
+# 		NOT = { scope:culture = { has_cultural_pillar = heritage_tasmanian } }
+# 		scope:other_culture = { has_cultural_pillar = heritage_tasmanian }
+# 	}
+# }
+
+# # 1N -> Euro : Blackfellas
+# blackfella = {
+# 	trigger = {
+# 		scope:culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 		scope:other_culture = { culture_has_european_heritage_pillar_trigger = yes }
+# 	}
+# }
+# # Euro -> 1N : Whitefellas
+# whitefella = {
+# 	trigger = {
+# 		scope:culture = { culture_has_european_heritage_pillar_trigger = yes }
+# 		scope:other_culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 	}
+# }
+# # Euro -> 1N(Kriol) : Waitbalas
+# waitbala = {
+# 	trigger = {
+# 		scope:culture = { culture_has_european_heritage_pillar_trigger = yes }
+# 		scope:other_culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 		scope:other_culture = { has_cultural_pillar = language_kriol }
+# 	}
+# }
+# # Euro -> Yolgnu+ : Balandas
+# balanda = {
+# 	trigger = {
+# 		scope:culture = { culture_has_european_heritage_pillar_trigger = yes }
+# 		scope:other_culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 		OR = {
+# 			scope:other_culture = { has_cultural_pillar = language_yolngu_matha }
+# 			scope:other_culture = { has_cultural_pillar = heritage_arnhem }
+# 		}
+# 	}
+# }
+# # Euro -> Noongar+ : Wetjalas
+# wetjala = {
+# 	trigger = {
+# 		scope:culture = { culture_has_european_heritage_pillar_trigger = yes }
+# 		scope:other_culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 		OR = {
+# 			scope:other_culture = { has_cultural_pillar = heritage_nyungan }
+# 			scope:other_culture = { has_cultural_pillar = heritage_yamatji }
+# 		}
+# 	}
+# }
+# # ACT > 1N : Gubbahs
+# gubbah = {
+# 	trigger = {
+# 		scope:culture = { has_cultural_pillar = heritage_actarian }
+# 		scope:other_culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 	}
+# }
+# # QLD > 1N : Migaloo
+# migaloo = {
+# 	trigger = {
+# 		scope:culture = { has_cultural_pillar = heritage_coraline }
+# 		scope:other_culture = { culture_has_aboriginal_heritage_pillar_trigger = yes }
+# 	}
+# }
+
+# # Paman & Nyungar'n Language
+# ## Very unlikely to happen, but woah if it does
+# pamanyungan = { 
+# 	trigger = {
+# 		OR = {
+# 			AND = {
+# 				scope:culture = { has_cultural_pillar = language_paman }
+# 				scope:other_culture = { has_cultural_pillar = language_nyungar }
+# 			}
+# 			AND = {
+# 				scope:other_culture = { has_cultural_pillar = language_paman }
+# 				scope:culture = { has_cultural_pillar = language_nyungar }
+# 			}
+# 		}
+# 	}
+# }
+# AUS TODO ?
+# Rural -> Coast : Seachangers
+# Coast -> Rural : Treechangers

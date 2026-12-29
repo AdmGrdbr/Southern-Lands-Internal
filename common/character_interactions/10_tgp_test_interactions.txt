@@ -69,7 +69,7 @@ debug_impact_house_relation_interaction = {
 			custom_tooltip = {
 				text = action_in_debt_click
 				NOT = {
-					scope:actor = { house_has_feud_relation_with_trigger = { TARGET = scope:recipient } }
+					house_has_feud_relation_with_trigger = { TARGET = scope:recipient }
 				}
 			}
 		}
@@ -354,7 +354,6 @@ debug_spawn_natural_disaster = {
 		}
 	}
 }
-
 
 debug_change_bloc_cohesion = {
 	category = interaction_debug_tgp

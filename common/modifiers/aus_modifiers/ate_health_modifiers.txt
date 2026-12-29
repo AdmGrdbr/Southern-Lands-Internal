@@ -1,0 +1,37 @@
+﻿weak_influenza = {
+	icon = health_positive
+	negate_health_penalty_add = minor_health_bonus
+}
+
+strong_influenza = {
+	icon = health_negative
+	adult_health = -1
+	elderly_health = -1
+}
+
+knights_fever = {
+	icon = health_negative
+	adult_health = -3
+}
+
+knights_fever_lingering = {
+	icon = health_negative
+	adult_health = -0.5
+}
+
+mineral_spring_healing_minor = {
+	icon = health_positive
+	negate_health_penalty_add = miniscule_health_bonus
+}
+mineral_spring_healing_medium = {
+	icon = health_positive
+	negate_health_penalty_add = minor_health_bonus
+	adult_health = miniscule_health_bonus
+	elderly_health = miniscule_health_bonus
+}
+mineral_spring_healing_major = {
+	icon = health_positive
+	negate_health_penalty_add = medium_health_bonus
+	adult_health = minor_health_bonus
+	elderly_health = minor_health_bonus
+}

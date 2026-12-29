@@ -599,9 +599,9 @@ zealot = {
 		if = {
 			limit = {
 				num_sinful_traits <= 0
-				rite = { rite_has_parameter = more_often_zealots }
+				faith = { has_doctrine_parameter = more_often_zealots }
 			}
-			add = 150
+			add = 400
 		}
 		if = {
 			limit = {
@@ -785,23 +785,50 @@ minority = {
 								value > faith_astray_level
 							}
 						}
-						NOT = { rite = { rite_is_syncretic_with = { RITE = scope:liege.rite } } }
+						NOR = {
+							AND = {
+								scope:liege.faith.religion = religion:islam_religion
+								faith = {
+									has_doctrine = tenet_islamic_syncretism
+								}
 							}
 							AND = {
-culture != scope:liege.culture
+								scope:liege.faith.religion = religion:judaism_religion
+								faith = {
+									has_doctrine = tenet_jewish_syncretism
+								}
+							}
+							AND = {
+								scope:liege.faith.religion = religion:christianity_religion
+								faith = {
+									has_doctrine = tenet_christian_syncretism
+								}
+							}
+							AND = {
+								scope:liege.faith = {
+									has_doctrine_parameter = unreformed
+								}
+								faith = {
+									has_doctrine = tenet_unreformed_syncretism
+								}
+							}
+						}
+					}
+					AND = {
+						culture != scope:liege.culture
 						OR = {
 							culture = {
-									cultural_acceptance = { target = scope:liege.culture value < 30 }
+								cultural_acceptance = { target = scope:liege.culture value < 30 }
 							}
-							AND = {
-								any_character_struggle = {
-									involvement = involved
-									has_struggle_phase_parameter = struggle_different_culture_more_likely_to_use_minority_stance
-								}
-								culture = {
-									cultural_acceptance = { target = scope:liege.culture value < 70 }
-								}
-							}
+							# AND = {
+							# 	any_character_struggle = {
+							# 		involvement = involved
+							# 		has_struggle_phase_parameter = struggle_different_culture_more_likely_to_use_minority_stance
+							# 	}
+							# 	culture = {
+							# 		cultural_acceptance = { target = scope:liege.culture value < 70 }
+							# 	}
+							# }
 						}
 					}
 				}
@@ -866,13 +893,41 @@ culture != scope:liege.culture
 		OR = {
 			AND = {
 				faith != scope:liege.faith
+				faith != scope:liege.faith
 				faith = {
 					faith_hostility_level = {
 						target = scope:liege.faith
 						value > faith_astray_level
 					}
 				}
-				NOT = { rite = { rite_is_syncretic_with = { RITE = scope:liege.rite } } }
+				NOR = {
+					AND = {
+						scope:liege.faith.religion = religion:islam_religion
+						faith = {
+							has_doctrine = tenet_islamic_syncretism
+						}
+					}
+					AND = {
+						scope:liege.faith.religion = religion:judaism_religion
+						faith = {
+							has_doctrine = tenet_jewish_syncretism
+						}
+					}
+					AND = {
+						scope:liege.faith.religion = religion:christianity_religion
+						faith = {
+							has_doctrine = tenet_christian_syncretism
+						}
+					}
+					AND = {
+						scope:liege.faith = {
+							has_doctrine_parameter = unreformed
+						}
+						faith = {
+							has_doctrine = tenet_unreformed_syncretism
+						}
+					}
+				}
 			}
 			AND = {
 				scope:liege = {

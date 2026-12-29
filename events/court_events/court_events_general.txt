@@ -781,7 +781,7 @@ court.0109 = {
 		base = 1
 		modifier = {
 			add = 0.5
-			court_position:executioner_court_position = { has_trait = erudite }
+			court_position:executioner_court_position = { has_trait = scholar }
 		}
 		modifier = {
 			add = 0.5
@@ -943,7 +943,7 @@ court.0109 = {
 		name = court.0109.c
 		trigger = {
 			OR = {
-				has_trait = erudite
+				has_trait = scholar
 				has_trait = education_learning
 				has_lifestyle = learning_lifestyle
 			}
@@ -4815,7 +4815,7 @@ court.5075 = {
 		change_current_court_grandeur = medium_court_grandeur_gain
 		if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 			}
 			change_influence = minor_influence_gain
 		}
@@ -5526,7 +5526,7 @@ court.6011 = {
 		}
 		if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 			}
 			change_influence = medium_influence_gain
 		}
@@ -6065,7 +6065,7 @@ court.6050 = {
 				add = -25
 			}
 			modifier = {
-				has_trait = erudite
+				has_trait = scholar
 				add = -50
 			}
 			modifier = {
@@ -6620,7 +6620,7 @@ court.6070 = {
 				}
 				modifier = {
 					factor = 3
-					scope:tutor_6070 = { has_trait = erudite }
+					scope:tutor_6070 = { has_trait = scholar }
 				}
 				modifier = {
 					factor = 2
@@ -7149,7 +7149,7 @@ court.6080 = {
 		change_current_court_grandeur = medium_court_grandeur_gain
 		if = {
 			limit = {
-				government_has_mechanic = administrative
+				government_allows = administrative
 			}
 			change_influence = medium_influence_gain
 		}
@@ -13070,7 +13070,7 @@ court.9005 = {
 		if = {
 			limit = {
 				scope:flirty_knight = {
-					government_has_mechanic = administrative
+					government_allows = administrative
 				}
 			}
 			scope:flirty_knight = {
@@ -13532,7 +13532,7 @@ court.9300 = {
 					add_prestige = medium_prestige_gain
 					if = {
 						limit = {
-							government_has_mechanic = administrative
+							government_allows = administrative
 						}
 						change_influence = medium_influence_gain
 					}

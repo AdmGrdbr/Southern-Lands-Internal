@@ -1,0 +1,10 @@
+﻿l_english: 
+ the_great_steppe_sub_region_steppe_west: "Western Outback"
+ the_great_steppe_sub_region_steppe_west_desc: "$SITUATION_SUB_REGION_TOOLTIP_DESC$"
+ the_great_steppe_sub_region_steppe_central: "Central Outback"
+ the_great_steppe_sub_region_steppe_central_desc: "$SITUATION_SUB_REGION_TOOLTIP_DESC$"
+ the_great_steppe_sub_region_steppe_east: "Eastern Outback"
+ the_great_steppe_sub_region_steppe_east_desc: "$SITUATION_SUB_REGION_TOOLTIP_DESC$"
+
+ # TODO_MPO: Flesh out loc for sub region tooltips
+ SITUATION_SUB_REGION_TOOLTIP_DESC: "This [situation_sub_region|E] belongs to [SituationSubRegion.GetSituation.GetName]\n\nCurrent Phase: [SituationSubRegion.GetCurrentPhase.GetName|V]"

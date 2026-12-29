@@ -174,8 +174,8 @@ knight_berserker_attack = {
 				knight_increase_prowess_chance_effect = yes
 				berserker_kill_version_randomization_effect = yes
 				scope:enemy_knight = {
-					accolade ?= { add_glory = minimal_glory_gain }
-				}
+											accolade = { add_glory = minimal_glory_gain }
+									}
 			}
 		}
 	}
@@ -185,8 +185,8 @@ knight_become_berserker = {
 	type = knight
 
 	is_valid = {
-		rite = {
-			rite_has_tenet = tenet_warmonger
+		faith = {
+			has_doctrine = tenet_warmonger
 		}
 		# OR = {
 		# 	culture = { has_cultural_pillar = heritage_north_germanic }
@@ -316,7 +316,7 @@ knight_become_berserker = {
 					limit = {
 						this.prowess <= scope:knight.prowess_for_combat_event_opponent
 					}
-					weight = {
+weight = {
 						base = 100
 						modifier = {
 							factor = 0.75
@@ -377,9 +377,9 @@ knight_become_berserker = {
 				add_trait = berserker
 			}
 		}
-		accolade ?= {
-			add_glory = minimal_glory_gain
-		}
+					accolade ?= {
+				add_glory = minimal_glory_gain
+					}
 	}
 }
 
@@ -408,7 +408,7 @@ knight_shieldmaiden_attack = {
 			has_perk = stalwart_leader_perk
 			is_ai = yes
 		}
-		modifier = {
+modifier = {
 			factor = 1.25
 			is_acclaimed = yes
 		}
@@ -475,7 +475,7 @@ knight_shieldmaiden_attack = {
 						is_alive = yes
 						this.prowess <= scope:knight.prowess_for_combat_event_opponent
 					}
-					weight = {
+weight = {
 						base = 100
 						modifier = {
 							factor = 0.75
@@ -504,9 +504,9 @@ knight_shieldmaiden_attack = {
 				knight_increase_prowess_chance_effect = yes
 				shieldmaiden_kill_version_randomisation_effect = yes
 				scope:enemy_knight = {
-					# Shieldmaidens are especially good at earning glory.
-					accolade ?= { add_glory = minor_glory_gain }
-				}
+											# Shieldmaidens are especially good at earning glory.
+						accolade ?= { add_glory = minor_glory_gain }
+									}
 			}
 		}
 	}
@@ -588,8 +588,8 @@ knight_wounded = {
 		}
 		modifier = {
 			factor = 1.1
-			rite = {
-				rite_has_parameter = death_is_glory
+			faith = {
+				has_doctrine_parameter = death_is_glory
 			}
 		}
 		modifier = {
@@ -615,13 +615,13 @@ knight_wounded = {
 				OR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_low
+														has_accolade_parameter = accolade_defends_family_low
 							
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_low
+														has_accolade_parameter = accolade_defends_family_low
 						}
 					}
 				}
@@ -629,7 +629,7 @@ knight_wounded = {
 				NOR = {
 					any_side_knight = {
 						accolade ?= {
-							OR = {
+														OR = {
 								has_accolade_parameter = accolade_defends_family_medium
 								has_accolade_parameter = accolade_defends_family_high
 							}
@@ -637,7 +637,7 @@ knight_wounded = {
 					}
 					any_side_commander = {
 						accolade ?= {
-							OR = {
+														OR = {
 								has_accolade_parameter = accolade_defends_family_medium
 								has_accolade_parameter = accolade_defends_family_high
 							}
@@ -656,12 +656,12 @@ knight_wounded = {
 				OR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_medium
+														has_accolade_parameter = accolade_defends_family_medium
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_medium
+														has_accolade_parameter = accolade_defends_family_medium
 						}
 					}
 				}
@@ -669,12 +669,12 @@ knight_wounded = {
 				NOR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_high
+														has_accolade_parameter = accolade_defends_family_high
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_high
+														has_accolade_parameter = accolade_defends_family_high
 						}
 					}
 				}
@@ -690,12 +690,12 @@ knight_wounded = {
 				OR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_high
+														has_accolade_parameter = accolade_defends_family_high
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_high
+														has_accolade_parameter = accolade_defends_family_high
 						}
 					}
 				}
@@ -804,8 +804,8 @@ knight_maimed = {
 		}
 		modifier = {
 			factor = 1.1
-			rite = {
-				rite_has_parameter = death_is_glory
+			faith = {
+				has_doctrine_parameter = death_is_glory
 			}
 		}
 		modifier = {
@@ -831,12 +831,12 @@ knight_maimed = {
 				OR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_low
+														has_accolade_parameter = accolade_defends_family_low
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_low
+														has_accolade_parameter = accolade_defends_family_low
 						}
 					}
 				}
@@ -844,7 +844,7 @@ knight_maimed = {
 				NOR = {
 					any_side_knight = {
 						accolade ?= {
-							OR = {
+														OR = {
 								has_accolade_parameter = accolade_defends_family_medium
 								has_accolade_parameter = accolade_defends_family_high
 							}
@@ -852,7 +852,7 @@ knight_maimed = {
 					}
 					any_side_commander = {
 						accolade ?= {
-							OR = {
+														OR = {
 								has_accolade_parameter = accolade_defends_family_medium
 								has_accolade_parameter = accolade_defends_family_high
 							}
@@ -871,12 +871,12 @@ knight_maimed = {
 				OR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_medium
+														has_accolade_parameter = accolade_defends_family_medium
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_medium
+														has_accolade_parameter = accolade_defends_family_medium
 						}
 					}
 				}
@@ -884,12 +884,12 @@ knight_maimed = {
 				NOR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_high
+														has_accolade_parameter = accolade_defends_family_high
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_high
+														has_accolade_parameter = accolade_defends_family_high
 						}
 					}
 				}
@@ -905,12 +905,12 @@ knight_maimed = {
 				OR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_high
+														has_accolade_parameter = accolade_defends_family_high
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_high
+														has_accolade_parameter = accolade_defends_family_high
 						}
 					}
 				}
@@ -950,7 +950,7 @@ knight_maimed = {
 			# Scope:enemy_knight gets some glory.
 			scope:enemy_knight = {
 				accolade ?= { add_glory = minimal_glory_gain }
-			}
+							}
 		}
 		else = {
 			scope:combat_side = {
@@ -1005,8 +1005,8 @@ knight_killed = {
 		}
 		modifier = {
 			factor = 1.1
-			rite = {
-				rite_has_parameter = death_is_glory
+			faith = {
+				has_doctrine_parameter = death_is_glory
 			}
 		}
 		modifier = {
@@ -1036,12 +1036,12 @@ knight_killed = {
 				OR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_increase_hostile_knight_death_low
+														has_accolade_parameter = accolade_increase_hostile_knight_death_low
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_increase_hostile_knight_death_low
+														has_accolade_parameter = accolade_increase_hostile_knight_death_low
 						}
 					}
 				}
@@ -1049,7 +1049,7 @@ knight_killed = {
 				NOR = {
 					any_side_knight = {
 						accolade ?= {
-							OR = {
+														OR = {
 								has_accolade_parameter = accolade_increase_hostile_knight_death_medium
 								has_accolade_parameter = accolade_increase_hostile_knight_death_high
 							}
@@ -1057,7 +1057,7 @@ knight_killed = {
 					}
 					any_side_commander = {
 						accolade ?= {
-							OR = {
+														OR = {
 								has_accolade_parameter = accolade_increase_hostile_knight_death_medium
 								has_accolade_parameter = accolade_increase_hostile_knight_death_high
 							}
@@ -1073,12 +1073,12 @@ knight_killed = {
 				OR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_increase_hostile_knight_death_medium
+														has_accolade_parameter = accolade_increase_hostile_knight_death_medium
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_increase_hostile_knight_death_medium
+														has_accolade_parameter = accolade_increase_hostile_knight_death_medium
 						}
 					}
 				}
@@ -1086,12 +1086,12 @@ knight_killed = {
 				NOR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_increase_hostile_knight_death_high
+														has_accolade_parameter = accolade_increase_hostile_knight_death_high
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_increase_hostile_knight_death_high
+														has_accolade_parameter = accolade_increase_hostile_knight_death_high
 						}
 					}
 				}
@@ -1104,12 +1104,12 @@ knight_killed = {
 				OR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_increase_hostile_knight_death_high
+														has_accolade_parameter = accolade_increase_hostile_knight_death_high
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_increase_hostile_knight_death_high
+														has_accolade_parameter = accolade_increase_hostile_knight_death_high
 						}
 					}
 				}
@@ -1126,12 +1126,12 @@ knight_killed = {
 				OR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_low
+														has_accolade_parameter = accolade_defends_family_low
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_low
+														has_accolade_parameter = accolade_defends_family_low
 						}
 					}
 				}
@@ -1139,7 +1139,7 @@ knight_killed = {
 				NOR = {
 					any_side_knight = {
 						accolade ?= {
-							OR = {
+														OR = {
 								has_accolade_parameter = accolade_defends_family_medium
 								has_accolade_parameter = accolade_defends_family_high
 							}
@@ -1147,7 +1147,7 @@ knight_killed = {
 					}
 					any_side_commander = {
 						accolade ?= {
-							OR = {
+														OR = {
 								has_accolade_parameter = accolade_defends_family_medium
 								has_accolade_parameter = accolade_defends_family_high
 							}
@@ -1166,12 +1166,12 @@ knight_killed = {
 				OR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_medium
+														has_accolade_parameter = accolade_defends_family_medium
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_medium
+														has_accolade_parameter = accolade_defends_family_medium
 						}
 					}
 				}
@@ -1179,12 +1179,12 @@ knight_killed = {
 				NOR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_high
+														has_accolade_parameter = accolade_defends_family_high
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_high
+														has_accolade_parameter = accolade_defends_family_high
 						}
 					}
 				}
@@ -1200,12 +1200,12 @@ knight_killed = {
 				OR = {
 					any_side_knight = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_high
+														has_accolade_parameter = accolade_defends_family_high
 						}
 					}
 					any_side_commander = {
 						accolade ?= {
-							has_accolade_parameter = accolade_defends_family_high
+														has_accolade_parameter = accolade_defends_family_high
 						}
 					}
 				}
@@ -1286,26 +1286,28 @@ knight_killed = {
 						target = scope:knight
 					}
 				}
-				if = {
+if = {
 					limit ={
 						exists = house
 						exists = scope:enemy_knight.house
 					}
-					house = {
-						change_house_relation_effect = {
-							HOUSE = scope:enemy_knight.house
-							VALUE = house_relation_damage_medium_value
-							REASON = killed
-							CHAR = scope:enemy_knight
-							TARGET_CHAR = scope:knight
-							TITLE = scope:dummy_gender
-						}
+				house = {
+					change_house_relation_effect = {
+						HOUSE = scope:enemy_knight.house
+						VALUE = house_relation_damage_medium_value
+						REASON = killed
+						CHAR = scope:enemy_knight
+						TARGET_CHAR = scope:knight
+						TITLE = scope:dummy_gender
+}
 					}
 				}
 				if = {
 					limit = {
 						scope:enemy_knight = {
-							tgp_cranial_trophies_collection_trigger = yes
+							faith = {
+								has_doctrine = tenet_cranial_trophies
+							}
 						}
 					}
 					tgp_cranial_trophies_beheading_effect = {
@@ -1357,9 +1359,9 @@ knight_killed = {
 					has_relation_blood_brother = liege
 				}
 				liege = {
-					has_none_of_variables = {
-						name = beheaded_warrior
-						name = beheaded_warrior_cooldown
+					NOR = {
+						has_variable = beheaded_warrior
+						has_character_flag = beheaded_warrior_cooldown
 					}
 					# OR = {
 					# 	faith.religion = faith:tengri_pagan.religion

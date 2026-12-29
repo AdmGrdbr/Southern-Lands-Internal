@@ -30,7 +30,9 @@ scripted_trigger ep3_decisions_event_valid_prisoner_trigger = {
 	exists = scope:triumph_enemy_defeated
 	OR = {
 		# they are vassals or knights of the defeated
-		any_liege_or_above = { this = scope:triumph_enemy_defeated }
+		liege = scope:triumph_enemy_defeated
+		liege.liege = scope:triumph_enemy_defeated
+		liege.liege.liege = scope:triumph_enemy_defeated
 		# they are the defeated (e.g. pretender or previous liege)
 		this = scope:triumph_enemy_defeated
 		# they participated recently in a rebellion war vs you
@@ -84,7 +86,6 @@ scripted_trigger ep3_decisions_event_valid_hostage_trigger = {
 ep3_decisions_event.0001 = {
 	type = character_event
 	window = fullscreen_event
-	queue_icon = "gfx/interface/icons/splash_icons/splash_byzantine.dds"
 	title = ep3_decisions_event.0001.t
 	desc = {
 		desc = ep3_decisions_event.0001.intro
@@ -365,7 +366,7 @@ ep3_decisions_event.0002 = {
 		change_influence = major_influence_gain
 		add_legitimacy = minor_legitimacy_gain
 		trigger_event = ep3_decisions_event.0007
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = major_stress_impact_gain
 			generous = medium_stress_impact_loss
 		}
@@ -419,7 +420,7 @@ ep3_decisions_event.0002 = {
 			}
 		}
 		trigger_event = ep3_decisions_event.0007
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = minor_stress_impact_gain
 			generous = medium_stress_impact_loss
 			zealous = medium_stress_impact_loss
@@ -447,7 +448,7 @@ ep3_decisions_event.0002 = {
 		change_influence = major_influence_gain
 		add_legitimacy = minor_legitimacy_gain
 		trigger_event = ep3_decisions_event.0007
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			greedy = major_stress_impact_gain
 			generous = medium_stress_impact_loss
 			gregarious = medium_stress_impact_loss
@@ -634,7 +635,7 @@ ep3_decisions_event.0003 = {
 		}
 		faith = {
 			change_fervor = {
-				value = trivial_fervor_gain
+				value = 1
 				desc = fervor_gain_triumph_of_god
 			}
 		}
@@ -863,7 +864,7 @@ ep3_decisions_event.0004 = {
 				}
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			callous = medium_stress_impact_gain
 			sadistic = medium_stress_impact_gain
 			vengeful = major_stress_impact_gain
@@ -1000,6 +1001,7 @@ ep3_decisions_event.0005 = {
 			ai_value_modifier = {
 				ai_boldness = 0.5
 				ai_energy = 0.5
+				ai_boldness = 0.5
 			}
 		}
 	}
@@ -1172,10 +1174,10 @@ ep3_decisions_event.0006 = {
 	}
 
 	trigger = {
-		has_variable = {
-			name = triumph_promised_prosperity
-			name = triumph_promised_victories
-			name = triumph_promised_stability
+		OR = {
+			has_character_flag = triumph_promised_prosperity
+			has_character_flag = triumph_promised_victories
+			has_character_flag = triumph_promised_stability
 		}
 	}
 
@@ -1280,7 +1282,6 @@ ep3_decisions_event.0006 = {
 ep3_decisions_event.0007 = {
 	type = character_event
 	window = fullscreen_event
-queue_icon = "gfx/interface/icons/splash_icons/splash_byzantine.dds"
 	title = ep3_decisions_event.0007.t
 	desc = {
 		desc = ep3_decisions_event.0007.desc
@@ -1379,7 +1380,6 @@ ep3_decisions_event.1000 = {
 				age = { 16 30 }
 				culture = root.location.culture
 				faith = root.location.faith
-rite = root.location.rite
 				random_traits_list = {
 					count = 1
 					education_martial_1 = {}
@@ -1428,7 +1428,6 @@ rite = root.location.rite
 				age = { 16 30 }
 				culture = root.location.culture
 				faith = root.location.faith
-rite = root.location.rite
 				random_traits_list = {
 					count = 1
 					education_martial_1 = {}
@@ -1686,7 +1685,6 @@ ep3_decisions_event.1010 = {
 				age = { 16 30 }
 				culture = root.location.culture
 				faith = root.location.faith
-rite = root.location.rite
 				random_traits_list = {
 					count = 1
 					education_stewardship_1 = {}
@@ -1723,7 +1721,6 @@ rite = root.location.rite
 				age = { 16 30 }
 				culture = root.location.culture
 				faith = root.location.faith
-rite = root.location.rite
 				random_traits_list = {
 					count = 1
 					education_stewardship_1 = {}
@@ -1875,13 +1872,13 @@ ep3_decisions_event.2001 = {
 			limit = {
 				NOT = { has_relation_rival = scope:confirmation_vassal }
 			}
-			stress_and_fulfillment_impact = {
+			stress_impact = {
 				arrogant = medium_stress_impact_gain
 				just = medium_stress_impact_gain
 			}
 		}
 		else = {
-			stress_and_fulfillment_impact = { base = medium_stress_impact_loss }
+			stress_impact = { base = medium_stress_impact_loss }
 		}
 		ai_chance = {
 			base = -4
@@ -2059,9 +2056,9 @@ ep3_decisions_event.2010 = {
 			#State faith, but not emperor's faith
 			triggered_desc = {
 				trigger = {
-					rite != scope:confirmation_vassal.capital_county.rite
-					primary_title.state_rite = {
-						this = scope:confirmation_vassal.capital_county.rite
+					faith != scope:confirmation_vassal.capital_county.faith
+					primary_title.state_faith = {
+						this = scope:confirmation_vassal.capital_county.faith
 					}
 				}
 				desc = ep3_decisions_event.2010.desc_state_faith
@@ -2244,10 +2241,10 @@ ep3_decisions_event.2011 = {
 			triggered_desc = {
 				trigger = {
 					scope:confirmation_liege = {
-						rite = {
+						faith = {
 							NOR = {
-								this = scope:confirmation_liege.primary_title.state_rite
-								this = scope:confirmation_liege.capital_county.rite
+								this = scope:confirmation_liege.primary_title.state_faith
+								this = scope:confirmation_liege.capital_county.faith
 							}
 						}
 					}
@@ -2509,7 +2506,7 @@ ep3_decisions_event.2080 = {
 			triggered_desc = {
 				trigger = {
 					OR = {
-						NOT = { government_has_mechanic = administrative }
+						NOT = { government_allows = administrative }
 						primary_title.tier = scope:confirmation_liege.primary_title.tier
 					}
 				}
@@ -2558,8 +2555,8 @@ ep3_decisions_event.2080 = {
 					liege = scope:confirmation_liege
 				}
 				AND = { # Of the Emperor
-					top_liege ?= { highest_held_title_tier >= tier_empire }
-					government_has_mechanic = administrative
+					top_liege ?= { highest_held_title_tier = tier_empire }
+					government_allows = administrative
 					liege ?= top_liege
 				}
 			}
@@ -2798,6 +2795,8 @@ ep3_decisions_event.3001 = {
 
 		# Create the tooltip showing that all the modifiers have been removed
 		show_as_tooltip = {
+			custom_tooltip = {
+				text = every_county_in_greece_tt
 				every_county_in_region = {
 					region = greek_backwater_modifier_region
 					limit = {
@@ -2811,6 +2810,7 @@ ep3_decisions_event.3001 = {
 						}
 					}
 					remove_county_modifier = backwater_county_modifier
+				}
 			}
 		}
 	}
@@ -2925,7 +2925,7 @@ ep3_decisions_event.3001 = {
 # 		custom_tooltip = defensive_fire_dromons_buildings_desc
 # 		change_influence = major_influence_loss
 		
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			compassionate = medium_stress_impact_gain
 # 			calm = miniscule_stress_impact_gain
 # 			content = miniscule_stress_impact_gain
@@ -2972,7 +2972,7 @@ ep3_decisions_event.3001 = {
 # 		custom_tooltip = defensive_fire_dromons_buildings_desc
 # 		remove_treasury_or_gold = major_gold_value_static_max
 		
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			compassionate = medium_stress_impact_gain
 # 			paranoid = minor_stress_impact_gain
 # 			calm = miniscule_stress_impact_gain
@@ -2999,7 +2999,7 @@ ep3_decisions_event.3001 = {
 # 	option = { #Actually... never mind
 # 		name = ep3_decisions_event.3100.c
 # 		remove_decision_cooldown = prepare_greek_fire_dromons_decision
-# 		stress_and_fulfillment_impact = {
+# 		stress_impact = {
 # 			sadistic = minor_stress_impact_gain
 # 			callous = miniscule_stress_impact_gain
 # 			ambitious = miniscule_stress_impact_gain
@@ -4290,7 +4290,7 @@ ep3_decisions_event.4020 = {
 			}
 			random_list = {
 				25 = {
-					trigger = { NOT = { root.rite = { rite_has_parameter = clergy_must_be_female } } }
+					trigger = { NOT = { root.faith = { has_doctrine_parameter = clergy_must_be_female } } }
 					create_character = {
 						location = root.location
 						name = "Kyrillos"
@@ -4300,7 +4300,7 @@ ep3_decisions_event.4020 = {
 					}
 				}
 				25 = {
-					trigger = { NOT = { root.rite = { rite_has_parameter = clergy_must_be_female } } }
+					trigger = { NOT = { root.faith = { has_doctrine_parameter = clergy_must_be_female } } }
 					create_character = {
 						location = root.location
 						name = "Methodios"
@@ -4310,7 +4310,7 @@ ep3_decisions_event.4020 = {
 					}
 				}
 				25 = {
-					trigger = { NOT = { root.rite = { rite_has_parameter = clergy_must_be_female } } }
+					trigger = { NOT = { root.faith = { has_doctrine_parameter = clergy_must_be_female } } }
 					create_character = {
 						location = root.location
 						name = "Konstantinos"
@@ -4320,7 +4320,7 @@ ep3_decisions_event.4020 = {
 					}
 				}
 				25 = {
-					trigger = { NOT = { root.rite = { rite_has_parameter = clergy_must_be_female } } }
+					trigger = { NOT = { root.faith = { has_doctrine_parameter = clergy_must_be_female } } }
 					create_character = {
 						location = root.location
 						name = "Michael"
@@ -4330,7 +4330,7 @@ ep3_decisions_event.4020 = {
 					}
 				}
 				25 = {
-					trigger = { NOT = { root.rite = { rite_has_parameter = clergy_must_be_male } } }
+					trigger = { NOT = { root.faith = { has_doctrine_parameter = clergy_must_be_male } } }
 					create_character = {
 						location = root.location
 						template = ep3_evangelizer_template
@@ -4428,12 +4428,7 @@ ep3_decisions_event.4022 = {
 			type = was_evangelized_memory
 			participants = { missionary = scope:evangelizer sender = scope:sender }
 		}
-		set_character_faith = scope:evangelizer.faith
-		set_character_rite = scope:evangelizer.rite
-		capital_county ?= {
-			set_county_faith = scope:evangelizer.faith
-set_county_rite = scope:evangelizer.rite
-		}
+		set_character_faith_with_conversion = scope:evangelizer.faith
 		if = {
 			limit = { 
 				scope:evangelizer.faith = { has_doctrine = doctrine_monotheist }
@@ -4464,7 +4459,7 @@ set_county_rite = scope:evangelizer.rite
 				participants = { missionary = scope:evangelizer pagan = scope:pagan }
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			zealous = major_stress_impact_gain
 			content = major_stress_impact_gain
 			craven = medium_stress_impact_gain
@@ -4495,7 +4490,7 @@ set_county_rite = scope:evangelizer.rite
 		scope:title_to_convert = {
 			set_variable = do_not_disturb_preachers
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			compassionate = major_stress_impact_gain
 			calm = major_stress_impact_gain
 			gregarious = medium_stress_impact_gain
@@ -4593,12 +4588,7 @@ ep3_decisions_event.4023 = {
 						add = 10
 					}
 					scope:pagan = {
-						set_character_faith = scope:evangelizer.faith
-						set_character_rite = scope:evangelizer.rite
-						capital_county ?= {
-							set_county_faith = scope:evangelizer.faith
-set_county_rite = scope:evangelizer.rite
-						}
+						set_character_faith_with_conversion = scope:evangelizer.faith
 						create_character_memory = {
 							type = was_evangelized_memory
 							participants = { missionary = scope:evangelizer sender = scope:sender }
@@ -4821,12 +4811,7 @@ ep3_decisions_event.4025 = {
 			}
 			show_as_tooltip = {
 				scope:pagan = {
-					set_character_faith = scope:evangelizer.faith
-					set_character_rite = scope:evangelizer.rite
-					capital_county ?= {
-						set_county_faith = scope:evangelizer.faith
-set_county_rite = scope:evangelizer.rite
-					}
+					set_character_faith_with_conversion = scope:evangelizer.faith
 				}
 			}
 			custom_tooltip = ep3_decisions_event.4025.a.tt
@@ -5173,10 +5158,17 @@ ep3_decisions_event.4060 = {
 
 	immediate = {
 		show_as_tooltip = {
-			change_government = government_type
+			switch = {
+				trigger = has_government
+			 	japan_administrative_government = { change_government = japan_administrative_government }
+			 	celestial_government = { change_government = celestial_government }
+			 	meritocratic_government = { change_government = meritocratic_government }
+			 	steppe_admin_government = { change_government = steppe_admin_government }
+			 	fallback = { change_government = administrative_government }
+			}
 			if = {
 				limit = {
-					NOT = { has_character_flag = latin_emp_force_admin_flag }
+					#NOT = { has_character_flag = latin_emp_force_admin_flag }
 					top_liege = this
 				}
 				add_character_modifier = { modifier = first_admin_emperor }
@@ -5189,7 +5181,15 @@ ep3_decisions_event.4060 = {
 			# Adopting vassal tooltip
 			every_powerful_vassal = {
 				limit = { has_same_government = root }
-				change_government = government_type
+				switch = {
+					trigger = has_government
+				 	japan_administrative_government = { change_government = japan_administrative_government }
+				 	celestial_government = { change_government = celestial_government }
+				 	meritocratic_government = { change_government = meritocratic_government }
+				 	steppe_admin_government = { change_government = steppe_admin_government }
+					high_republic_government = { change_government = high_republic_government }
+				 	fallback = { change_government = administrative_government }
+				}
 			}
 		}
 		hidden_effect = {
@@ -5200,7 +5200,7 @@ ep3_decisions_event.4060 = {
 						government_has_flag = government_is_republic
 						government_has_flag = government_is_landless_adventurer
 						government_has_flag = government_is_tribal
-						government_has_mechanic = administrative
+						government_has_flag = government_is_administrative
 					}
 					primary_title = {
 						target_is_de_jure_liege_or_above = scope:administrative_liege.primary_title #We only auto convert de jure vassals
@@ -5216,12 +5216,12 @@ ep3_decisions_event.4060 = {
 						government_has_flag = government_is_republic
 						government_has_flag = government_is_landless_adventurer
 						government_has_flag = government_is_tribal
-						government_has_mechanic = administrative
+						government_has_flag = government_is_administrative
 						primary_title = {
 							target_is_de_jure_liege_or_above = scope:administrative_liege.primary_title #We only auto convert de jure vassals
 						}
 					}
-					rite = scope:administrative_liege.rite #The future state rite
+					faith = scope:administrative_liege.faith #The future state faith
 				}
 				order_by = sub_realm_size
 				position = 0
@@ -5234,11 +5234,11 @@ ep3_decisions_event.4060 = {
 						government_has_flag = government_is_republic
 						government_has_flag = government_is_landless_adventurer
 						government_has_flag = government_is_tribal
-						government_has_mechanic = administrative
+						government_has_flag = government_is_administrative
 						primary_title = {
 							target_is_de_jure_liege_or_above = scope:administrative_liege.primary_title #We only auto convert de jure vassals
 						}
-						rite = scope:administrative_liege.rite #The future state rite
+						faith = scope:administrative_liege.faith #The future state faith
 					}
 				}
 				order_by = sub_realm_size
@@ -5406,7 +5406,11 @@ ep3_decisions_event.4070 = {
 	}
 	immediate = {
 		show_as_tooltip = { 
-			assign_feudal_governments_effect = yes
+			if = {
+				limit = { ep3_is_clan_inclined_trigger = yes }
+				change_government = clan_government 
+			}
+			else = { change_government = feudal_government }
 		}
 	}
 	option = {
@@ -5425,7 +5429,11 @@ ep3_decisions_event.4075 = {
 	}
 	immediate = {
 		show_as_tooltip = { 
-			assign_feudal_governments_effect = yes
+			if = {
+				limit = { ep3_is_clan_inclined_trigger = yes }
+				change_government = clan_government 
+			}
+			else = { change_government = feudal_government }
 		}
 	}
 	#You are now a king! ... or duke. Or count?
@@ -6295,7 +6303,6 @@ ep3_decisions_event.5001 = {
 				template = ep3_common_fan_character
 				gender_female_chance = root_faith_dominant_gender_adjusted_female_chance
 				faith = root.capital_county.faith
-				rite = root.capital_county.rite
 				culture = root.capital_county.culture
 				save_scope_as = adoring_fan
 			}
@@ -6308,7 +6315,7 @@ ep3_decisions_event.5001 = {
 			modifier = ep3_valiant_knight_modifier
 		}
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			seducer = major_stress_impact_gain
 			rakish = major_stress_impact_gain
 			lustful = medium_stress_impact_gain
@@ -6335,7 +6342,7 @@ ep3_decisions_event.5001 = {
 			modifier = ep3_courteous_knight_modifier
 		}
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			celibate = major_stress_impact_gain
 			chaste = medium_stress_impact_gain
 			just = medium_stress_impact_gain
@@ -6463,7 +6470,7 @@ ep3_decisions_event.5002 = {
 				opinion = 15
 			}
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			arrogant = major_stress_impact_gain
 			wrathful = major_stress_impact_gain
 		}
@@ -6493,7 +6500,7 @@ ep3_decisions_event.5002 = {
 			modifier = ep3_black_sheep
 			years = 10
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			arrogant = major_stress_impact_loss
 			wrathful = major_stress_impact_loss
 			calm = medium_stress_impact_gain
@@ -6627,7 +6634,6 @@ ep3_decisions_event.5010 = {
 				age = { 16 65 }
 				culture = root.location.culture
 				faith = root.location.faith
-rite = root.location.rite
 				random_traits_list = {
 					count = 1
 					education_diplomacy_1 = {}
@@ -6674,7 +6680,6 @@ rite = root.location.rite
 				age = { 16 65 }
 				culture = root.culture
 				faith = root.faith
-rite = root.rite
 				random_traits_list = {
 					count = 1
 					education_diplomacy_3 = {}
@@ -6751,15 +6756,15 @@ ep3_decisions_event.5020 = {
 			every_realm_county = {
 				limit = {
 					OR = {
-						rite = {
-							rite_is_interesting_heresy_to_state_rite_trigger = yes
+						faith = {
+							faith_is_interesting_heresy_to_state_faith_trigger = yes
 						}
 						any_neighboring_county = {
 							holder.top_liege ?= {
 								this != root.top_liege
 							}
-							rite = {
-								rite_is_interesting_heresy_to_state_rite_trigger = yes
+							faith = {
+								faith_is_interesting_heresy_to_state_faith_trigger = yes
 							}
 						}
 					}
@@ -6769,21 +6774,21 @@ ep3_decisions_event.5020 = {
 						holder.top_liege ?= {
 							this != root.top_liege
 						}
-						rite = {
-							rite_is_interesting_heresy_to_state_rite_trigger = yes
+						faith = {
+							faith_is_interesting_heresy_to_state_faith_trigger = yes
 						}
 					}
-					rite = {
+					faith = {
 						add_to_list = available_heresies
 					}
 				}
 				if = {
 					limit = {
-						rite = {
-							rite_is_interesting_heresy_to_state_rite_trigger = yes
+						faith = {
+							faith_is_interesting_heresy_to_state_faith_trigger = yes
 						}
 					}
-					rite = {
+					faith = {
 						add_to_list = available_heresies
 					}
 				}
@@ -6791,14 +6796,14 @@ ep3_decisions_event.5020 = {
 		}
 		ordered_in_list = {
 			list = available_heresies
-			order_by = num_rite_county_followers
+			order_by = num_county_followers
 			position = 0
 			save_scope_as = heresy_1
 		}
 		ordered_in_list = {
 			list = available_heresies
 			limit = { this != scope:heresy_1 }
-			order_by = num_rite_county_followers
+			order_by = num_county_followers
 			position = 0
 			save_scope_as = heresy_2
 		}
@@ -6808,7 +6813,7 @@ ep3_decisions_event.5020 = {
 				this != scope:heresy_1
 				this != scope:heresy_2
 			}
-			order_by = num_rite_county_followers
+			order_by = num_county_followers
 			position = 0
 			save_scope_as = heresy_3
 		}
@@ -6816,32 +6821,22 @@ ep3_decisions_event.5020 = {
 
 	option = { 
 		name = ep3_decisions_event.5020.a
-		set_character_rite_with_conversion = scope:heresy_1
+		set_character_faith_with_conversion = scope:heresy_1
 		if = {
 			limit = { 
-				scope:heresy_1 = { rite_has_doctrine = doctrine_monotheist }
+				scope:heresy_1 = { has_doctrine = doctrine_monotheist }
 			}
 			custom_description_no_bullet = { text = mandala_monotheist_warning_tt }
 		}
 		add_heresiarch_trait_effect = yes
 		# Otherwise the conversion event will remove the trait
-		add_character_flag = {
-flag = converted_by_heresy_decision
-years = 10
-		}
-		# TIT-56457: block the Adopt State Faith decision for a while so embracing cannot be undone for free
-		hidden_effect = {
-			add_character_flag = {
-				flag = embraced_heresy_recently
-				years = 10
-			}
-		}
+		add_character_flag = converted_by_heresy_decision
 		scope:heresy_1 = { save_scope_as = heresy }
 		custom_tooltip = unlocks_demand_state_faith_decision
 		top_liege ?= {
 			every_vassal = {
 				limit = {
-					rite = scope:heresy_1
+					faith = scope:heresy_1
 				}
 				root = {
 					if = {
@@ -6871,32 +6866,22 @@ years = 10
 		trigger = {
 			exists = scope:heresy_2
 		}
-		set_character_rite_with_conversion = scope:heresy_2
+		set_character_faith_with_conversion = scope:heresy_2
 		if = {
 			limit = { 
-				scope:heresy_2 = { rite_has_doctrine = doctrine_monotheist }
+				scope:heresy_2 = { has_doctrine = doctrine_monotheist }
 			}
 			custom_description_no_bullet = { text = mandala_monotheist_warning_tt }
 		}
 		add_heresiarch_trait_effect = yes
 		# Otherwise the conversion event will remove the trait
-		add_character_flag = {
-flag = converted_by_heresy_decision
-years = 10
-		}
-		# TIT-56457: block the Adopt State Faith decision for a while so embracing cannot be undone for free
-		hidden_effect = {
-			add_character_flag = {
-				flag = embraced_heresy_recently
-				years = 10
-			}
-		}
+		add_character_flag = converted_by_heresy_decision
 		scope:heresy_2 = { save_scope_as = heresy }
 		custom_tooltip = unlocks_demand_state_faith_decision
 		top_liege ?= {
 			every_vassal = {
 				limit = {
-					rite = scope:heresy_2
+					faith = scope:heresy_2
 				}
 				root = {
 					if = {
@@ -6926,32 +6911,22 @@ years = 10
 		trigger = {
 			exists = scope:heresy_3
 		}
-		set_character_rite_with_conversion = scope:heresy_3
+		set_character_faith_with_conversion = scope:heresy_3
 		if = {
 			limit = { 
-				scope:heresy_3 = { rite_has_doctrine = doctrine_monotheist }
+				scope:heresy_3 = { has_doctrine = doctrine_monotheist }
 			}
 			custom_description_no_bullet = { text = mandala_monotheist_warning_tt }
 		}
 		add_heresiarch_trait_effect = yes
 		# Otherwise the conversion event will remove the trait
-		add_character_flag = {
-flag = converted_by_heresy_decision
-years = 10
-		}
-		# TIT-56457: block the Adopt State Faith decision for a while so embracing cannot be undone for free
-		hidden_effect = {
-			add_character_flag = {
-				flag = embraced_heresy_recently
-				years = 10
-			}
-		}
+		add_character_flag = converted_by_heresy_decision
 		scope:heresy_3 = { save_scope_as = heresy }
 		custom_tooltip = unlocks_demand_state_faith_decision
 		top_liege ?= {
 			every_vassal = {
 				limit = {
-					rite = scope:heresy_3
+					faith = scope:heresy_3
 				}
 				root = {
 					if = {
@@ -7018,10 +6993,7 @@ ep3_decisions_event.5021 = {
 				title = ep3_decisions_event.5021.a.tt
 				left_icon = root
 				root = {
-					primary_title = {
-set_state_rite = scope:heresy
-						pam_tenet_popularity_boost_rite_effect = { RITE = state_rite }
-}
+					primary_title = { set_state_faith = scope:heresy }
 					add_opinion = {
 						target = scope:heretic
 						modifier = forced_state_heresy_opinion
@@ -7053,7 +7025,7 @@ set_state_rite = scope:heresy
 				scope:heretic = {
 					domicile ?= {
 						has_domicile_parameter = more_successful_heresies
-domicile_location.county.rite = scope:heretic.rite
+						location.county.faith = scope:heretic.faith
 					}
 				}
 				add = 25
@@ -7070,14 +7042,11 @@ domicile_location.county.rite = scope:heretic.rite
 				title = ep3_decisions_event.5021.a.tt
 				left_icon = root
 				root = {
-					primary_title = {
-set_state_rite = scope:heresy
-						pam_tenet_popularity_boost_rite_effect = { RITE = state_rite }
-}
-					set_character_rite_with_conversion = scope:heresy
+					primary_title = { set_state_faith = scope:heresy }
+					set_character_faith_with_conversion = scope:heresy
 					if = {
 						limit = { 
-							scope:heresy = { rite_has_doctrine = doctrine_monotheist }
+							scope:heresy = { has_doctrine = doctrine_monotheist }
 						}
 						custom_description_no_bullet = { text = mandala_monotheist_warning_tt }
 					}
@@ -7116,7 +7085,7 @@ set_state_rite = scope:heresy
 				scope:heretic = {
 					domicile ?= {
 						has_domicile_parameter = more_successful_heresies
-domicile_location.county.rite = scope:heretic.rite
+						location.county.faith = scope:heretic.faith
 					}
 				}
 				add = 15
@@ -7351,7 +7320,7 @@ ep3_decisions_event.6001 = {
 			claimant = root
 			target_title = location.duchy
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			calm = major_stress_impact_gain
 			craven = major_stress_impact_gain
 		}
@@ -7389,7 +7358,7 @@ ep3_decisions_event.6001 = {
 		add_gold = major_gold_value
 		add_pressed_claim = location.duchy
 		
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			celibate = major_stress_impact_gain
 			chaste = medium_stress_impact_gain
 			just = medium_stress_impact_gain
@@ -7462,22 +7431,9 @@ ep3_decisions_event.6001 = {
 			}
 		}
 		scope:liege = { save_scope_as = new_liege }
-		location.duchy.holder ?= {
-			if = {
-				limit = {
-					this != scope:new_liege
-					can_set_relation_rival_trigger = { CHARACTER = root }
-				}
-				set_relation_rival = {
-					target = root
-					reason = seized_my_realm_crime
-				}
-			}
-		}
 		set_variable = separatist_uprising_decision_var
 		set_variable = became_landed_through_separatist_uprising_var
 		location.duchy = {
-save_scope_as = target
 			add_to_list = transfer_titles
 			# All De Jure Counties held by the liege will be moved over
 			every_de_jure_county = {
@@ -7602,10 +7558,7 @@ save_scope_as = target
 				add_trait = adventurer_follower
 			}
 		}
-if = {
-			limit = { exists = scope:kingdom_title }
 		add_pressed_claim = scope:kingdom_title
-}
 		# Messages for nearby players
 		create_landed_ruler_message_effect = {
 			LANDED = root
@@ -7613,7 +7566,7 @@ if = {
 			FLAVOR_TITLE = scope:new_primary_title
 			REASON = flag:culture_champion
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			celibate = major_stress_impact_gain
 			chaste = medium_stress_impact_gain
 			just = medium_stress_impact_gain
@@ -7639,14 +7592,7 @@ if = {
 	
 	option = { # Let me think about it
 		name = ep3_decisions_event.6001.d
-		hidden_effect = {
-			send_interface_toast = {
-				title = champion_culture_costs_refunded
-				left_icon = root
-				add_prestige_no_experience = 2000
-				add_short_term_gold = 500
-			}
-		}
+		
 		ai_chance = {
 			base = 0
 		}
@@ -7691,7 +7637,7 @@ ep3_decisions_event.6002 = {
 			limit = { has_character_modifier = ep3_master_todor_modifier }
 			remove_character_modifier = ep3_master_todor_modifier
 		}
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			brave = medium_stress_impact_loss
 			ambitious = medium_stress_impact_loss
 		}
@@ -7771,7 +7717,7 @@ ep3_decisions_event.9001 = {
 	option = { # Fish alone
 		name = ep3_decisions_event.9001.a
 
-		stress_and_fulfillment_impact = {
+		stress_impact = {
 			reclusive = minor_stress_impact_loss
 		}
 
@@ -7892,7 +7838,7 @@ ep3_decisions_event.9010 = { # Fish Alone
 					type = event_toast_effect_good
 					title = ep3_decisions_event.9030.a.fish
 					left_icon = root
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = miniscule_stress_impact_loss
 						ambitious = medium_stress_impact_loss
 					}
@@ -7921,7 +7867,7 @@ ep3_decisions_event.9010 = { # Fish Alone
 					type = event_toast_effect_neutral
 					title = ep3_decisions_event.9010.b.nothing
 					left_icon = root
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = medium_stress_impact_loss
 						calm = medium_stress_impact_loss
 					}
@@ -7933,7 +7879,7 @@ ep3_decisions_event.9010 = { # Fish Alone
 					title = ep3_decisions_event.9010.b.trait
 					left_icon = root
 					add_trait = calm 
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = medium_stress_impact_loss
 						calm = medium_stress_impact_loss
 					}	
@@ -7978,7 +7924,7 @@ ep3_decisions_event.9020 = { # Fish With Your potential_friend
 
 		progress_towards_friend_effect = {
 			CHARACTER = scope:potential_friend
-			OPINION = default_friend_opinion
+			OPINION = yes
 			REASON = friend_fishing_trip
 		}
 
@@ -7998,7 +7944,7 @@ ep3_decisions_event.9020 = { # Fish With Your potential_friend
 					title = ep3_decisions_event.9030.a.fish
 					left_icon = root
 					right_icon = scope:potential_friend
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = miniscule_stress_impact_loss
 						ambitious = major_stress_impact_loss
 					}
@@ -8045,7 +7991,7 @@ ep3_decisions_event.9020 = { # Fish With Your potential_friend
 					title = ep3_decisions_event.9030.a.fish
 					left_icon = root
 					right_icon = scope:potential_friend
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = miniscule_stress_impact_loss
 						ambitious = major_stress_impact_loss
 					}
@@ -8128,7 +8074,7 @@ ep3_decisions_event.9030 = { # Fish On A Boat, your potential friend will join y
 					title = ep3_decisions_event.9030.a.fish
 					left_icon = root
 					right_icon = scope:potential_friend
-					stress_and_fulfillment_impact = {
+					stress_impact = {
 						base = minor_stress_impact_loss
 						ambitious = major_stress_impact_loss
 					}
@@ -8152,7 +8098,7 @@ ep3_decisions_event.9030 = { # Fish On A Boat, your potential friend will join y
 		
 		progress_towards_friend_effect = {
 			CHARACTER = scope:potential_friend
-			OPINION = default_friend_opinion
+			OPINION = yes
 			REASON = friend_fishing_trip
 		}
 

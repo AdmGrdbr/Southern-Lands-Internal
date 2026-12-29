@@ -1,0 +1,357 @@
+﻿avonian = {
+    color = {  162 173 0 }
+        
+        
+    ethos = ethos_communal
+    heritage = heritage_jarrah
+    language = language_swanspeak
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_sandgroper
+	name_list = name_list_australian
+        
+    traditions = {
+		tradition_agrarian
+		tradition_sheep_stations
+		tradition_hill_dwellers
+		tradition_pastoralists
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		80 = caucasian
+		20 = african
+	}
+}
+
+coralline = {
+    color = {  169 76 76 }
+        
+        
+    ethos = ethos_communal
+    heritage = heritage_jarrah
+    language = language_swanspeak
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_sandgroper
+	name_list = name_list_australian
+        
+    traditions = {
+		tradition_fishermen
+		tradition_sheep_stations
+		tradition_monastic_communities
+		tradition_pastoralists
+		tradition_pearl_diving
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		80 = caucasian
+		20 = african
+	}
+}
+
+esperant = {
+    color = {  146 88 48 }
+        
+        
+    ethos = ethos_egalitarian
+    heritage = heritage_jarrah
+    language = language_sandmouth
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_sandgroper
+	name_list = name_list_australian
+        
+    traditions = {
+		tradition_dryland_dwellers
+		tradition_warriors_of_the_dry
+		tradition_desert_nomads
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		80 = caucasian
+		20 = african
+	}
+}
+
+nullaborn = {
+    color = {  86 68 68 }
+        
+        
+    ethos = ethos_spiritual
+    heritage = heritage_sandgroper
+    language = language_sandmouth
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_herd
+    #name_list = name_list_sandgroper
+	name_list = name_list_australian
+        
+    traditions = {
+		tradition_dryland_dwellers
+		tradition_warriors_of_the_dry
+		tradition_desert_nomads
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		80 = caucasian
+		20 = african
+	}
+}
+
+perthling = {
+    color = {  104 190 0 }
+    created = 1829.8.12
+	history_loc_override = exactdate_history_loc
+        
+    ethos = ethos_egalitarian
+    heritage = heritage_jarrah
+    language = language_swanspeak
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_sandgroper
+	name_list = name_list_sandgroper
+        
+    traditions = {
+		tradition_seafaring
+		tradition_city_keepers
+		tradition_isolationist
+		tradition_chivalry
+		tradition_fluvial_rule
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		70 = caucasian
+		20 = mediterranean
+		10 = african
+	}
+}
+
+saltlaker = {
+    color = {  154 154 209 }
+        
+        
+    ethos = ethos_communal
+    heritage = heritage_sandgroper
+    language = language_sandmouth
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_herd
+    name_list = name_list_sandgroper
+        
+    traditions = {
+		tradition_dryland_dwellers
+		tradition_ancient_miners
+		tradition_pastoralists
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		80 = caucasian
+		20 = african
+	}
+}
+
+sandgroper = {
+    color = {  186 136 36 }
+        
+        
+    ethos = ethos_bellicose
+    heritage = heritage_sandgroper
+    language = language_sandmouth
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_herd
+    name_list = name_list_sandgroper
+
+    traditions = {
+		tradition_dryland_dwellers
+		tradition_metal_craftsmanship
+		tradition_ancient_miners
+		tradition_pearl_diving
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		80 = caucasian
+		20 = african
+	}
+}
+
+scarper = {
+    color = {  84 84 50 }
+        
+        
+    ethos = ethos_stoic
+    heritage = heritage_jarrah
+    language = language_swanspeak
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    #name_list = name_list_sandgroper
+	name_list = name_list_sandgroper
+        
+    traditions = {
+		tradition_hill_dwellers
+		tradition_isolationist
+		tradition_chivalry
+		tradition_highland_warriors
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		80 = caucasian
+		20 = african
+	}
+}
+
+warrenine = {
+    color = {  147 155 0 }
+        
+        
+    ethos = ethos_egalitarian
+    heritage = heritage_jarrah
+    language = language_swanspeak
+    martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+    name_list = name_list_sandgroper
+
+    traditions = {
+		tradition_RICE_whalers
+		tradition_RICE_expert_apiculture
+		tradition_forest_folk
+		tradition_pastoralists
+	}
+        
+	coa_gfx = {
+		interior_coa_gfx 
+	}
+	building_gfx = {
+		mena_building_gfx
+	}
+	clothing_gfx = {
+		outback_clothing_gfx
+		western_clothing_gfx
+		mena_clothing_gfx
+	}
+	unit_gfx = {
+		mena_unit_gfx
+	}
+        
+	ethnicities = {
+		80 = caucasian
+		20 = african
+	}
+}

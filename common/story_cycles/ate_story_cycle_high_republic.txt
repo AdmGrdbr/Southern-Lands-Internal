@@ -1,0 +1,73 @@
+﻿#### high_republic_manager: The manager behind the mechanics in a High Republic ###
+
+high_republic_manager = {
+
+	on_owner_death = {
+		handle_high_republic_death_succession_effect = yes
+        end_story = yes 
+	}
+
+	effect_group = { 
+		years = 5
+		triggered_effect = {
+			trigger = { 
+				story_owner = { 
+					government_has_flag = government_is_high_republic  
+					is_independent_ruler = yes
+                    has_realm_law = election_span_0 
+				} 
+			
+			}
+			effect = { 
+				handle_high_republic_succession_effect = yes 
+				make_story_owner = story_owner.top_liege
+			}
+		}
+	}
+    effect_group = { 
+		years = 10
+		triggered_effect = {
+			trigger = { 
+				story_owner = { 
+					government_has_flag = government_is_high_republic  
+					is_independent_ruler = yes
+                    has_realm_law = election_span_1 
+				} 
+			
+			}
+			effect = {
+				handle_high_republic_succession_effect = yes 
+				make_story_owner = story_owner.top_liege
+			}
+		}
+	}
+    effect_group = { 
+		years = 20
+		triggered_effect = {
+			trigger = { 
+				story_owner = { 
+					government_has_flag = government_is_high_republic  
+					is_independent_ruler = yes
+                    has_realm_law = election_span_2 
+				} 
+			}
+			effect = { 
+				handle_high_republic_succession_effect = yes 
+				make_story_owner = story_owner.top_liege
+			}
+		}
+	}
+
+	#This has been firing errors - now dealt with as an on_action for on_title_lost
+	#effect_group = { 
+	#	months = 1
+	#	triggered_effect = {
+	#		trigger = { 
+    #            story_owner = { 
+    #                NOT = { government_has_flag = government_is_high_republic } 
+    #            } 
+    #        }
+	#		effect = { end_story = yes }
+	#	}
+	#}	
+}

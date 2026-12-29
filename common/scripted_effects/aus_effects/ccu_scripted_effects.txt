@@ -1,0 +1,79 @@
+﻿#############################################
+# CCU Patcher
+# by Vertimnus
+# This file was compiled by a machine.
+# It should never be manually edited.
+#############################################
+
+ccu_initialize_culture = {
+	ccu_initialize_heritage_group = yes
+	ccu_initialize_heritage_family = yes
+	ccu_initialize_language_group = yes
+	ccu_initialize_language_family = yes
+	#ccu_initialize_language_union = yes
+}
+
+ccu_initialize_heritage_group = {
+	if = { limit = { has_cultural_parameter = heritage_group_santralian } set_variable = { name = heritage_group value = flag:santralian }}
+	else_if = { limit = { has_cultural_parameter = heritage_group_westralian } set_variable = { name = heritage_group value = flag:westralian }}
+	else_if = { limit = { has_cultural_parameter = heritage_group_eastralian } set_variable = { name = heritage_group value = flag:eastralian }}
+	else = { set_variable = { name = heritage_group value = flag:none } }
+}
+
+
+
+ccu_initialize_heritage_family = {
+	if = { limit = { has_cultural_parameter = heritage_family_australian } set_variable = { name = heritage_family value = flag:australian }}
+	else_if = { limit = { has_cultural_parameter = heritage_family_aboriginal } set_variable = { name = heritage_family value = flag:aboriginal }}
+	else = { set_variable = { name = heritage_family value = flag:none } }
+}
+
+
+
+ccu_initialize_language_group = {
+	if = { limit = { has_cultural_parameter = language_group_pama_maric } set_variable = { name = language_group value = flag:pama_maric }}
+	else_if = { limit = { has_cultural_parameter = language_group_southeastern } set_variable = { name = language_group value = flag:southeastern }}
+	else_if = { limit = { has_cultural_parameter = language_group_arandic_yura } set_variable = { name = language_group value = flag:arandic_yura }}
+	else_if = { limit = { has_cultural_parameter = language_group_desert_nyungic } set_variable = { name = language_group value = flag:desert_nyungic }}
+	else_if = { limit = { has_cultural_parameter = language_group_nyungic } set_variable = { name = language_group value = flag:nyungic }}
+
+	else_if = { limit = { has_cultural_parameter = language_group_strayan } set_variable = { name = language_group value = flag:strayan }}
+	else_if = { limit = { has_cultural_parameter = language_group_aussie } set_variable = { name = language_group value = flag:aussie }}
+	else_if = { limit = { has_cultural_parameter = language_group_pommie } set_variable = { name = language_group value = flag:pommie }}
+	else_if = { limit = { has_cultural_parameter = language_group_daly_river } set_variable = { name = language_group value = flag:daly_river }}
+	else_if = { limit = { has_cultural_parameter = language_group_roper_river } set_variable = { name = language_group value = flag:roper_river }}	
+	else = { set_variable = { name = language_group value = flag:none } }
+}
+
+
+
+ccu_initialize_language_family = {
+	if = { limit = { has_cultural_parameter = language_family_pama_nyungan } set_variable = { name = language_family value = flag:pama_nyungan }}
+	else_if = { limit = { has_cultural_parameter = language_family_arnhemland } set_variable = { name = language_family value = flag:arnhemland }}
+	else_if = { limit = { has_cultural_parameter = language_family_aenglish } set_variable = { name = language_family value = flag:aenglish }}
+	else_if = { limit = { has_cultural_parameter = language_family_primary } set_variable = { name = language_family value = flag:primary }}
+	else_if = { limit = { has_cultural_parameter = language_family_europic } set_variable = { name = language_family value = flag:europic }}
+	else = { set_variable = { name = language_family value = flag:none } }
+}
+
+
+
+ccu_initialize_language_union = {
+# 	if = { limit = { has_cultural_parameter = language_union_amazon } set_variable = { name = language_union value = flag:amazon } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_andean } set_variable = { name = language_union value = flag:andean } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_gulf } set_variable = { name = language_union value = flag:gulf } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_inglanol } set_variable = { name = language_union value = flag:inglanol } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_jargon } set_variable = { name = language_union value = flag:jargon } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_louisianan } set_variable = { name = language_union value = flag:louisianan } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_maritime } set_variable = { name = language_union value = flag:maritime } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_mesoamerican } set_variable = { name = language_union value = flag:mesoamerican } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_northwest } set_variable = { name = language_union value = flag:northwest } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_orinoco_amazon } set_variable = { name = language_union value = flag:orinoco_amazon } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_plains } set_variable = { name = language_union value = flag:plains } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_plateau } set_variable = { name = language_union value = flag:plateau } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_portunol } set_variable = { name = language_union value = flag:portunol } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_pueblo } set_variable = { name = language_union value = flag:pueblo } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_sequoyan } set_variable = { name = language_union value = flag:sequoyan } }
+# 	else_if = { limit = { has_cultural_parameter = language_union_southern_cone } set_variable = { name = language_union value = flag:southern_cone } }
+# 	else = { set_variable = { name = language_union value = flag:none } }
+}

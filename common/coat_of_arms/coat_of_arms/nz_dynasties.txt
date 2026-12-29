@@ -1,0 +1,1117 @@
+# PAKEHA HERITAGE
+
+braddock = {
+	pattern="pattern__solid_designer.dds"
+	color1=blue_light
+	color2=white
+	color3=green
+	colored_emblem={
+		color1=green
+		texture="ce_grape_tree.dds"
+		instance={
+			position={ 0.500000 0.510000 }
+			scale={ 0.920000 0.920000 }
+			depth=1.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow
+		texture="ce_crown.dds"
+		instance={
+			position={ 0.520000 0.370000 }
+			scale={ 0.780000 0.590000 }
+			rotation=8
+		}
+
+	}
+
+	colored_emblem={
+		color1=green
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.500000 0.930000 }
+			scale={ 1.000000 0.370000 }
+			depth=2.010000
+		}
+
+	}
+
+}
+fidde ={
+	pattern="pattern_solid.dds"
+	color1=blue
+	color2=white
+	color3=orange
+	colored_emblem={
+		color1=white
+		color2=blue
+		texture="ce_gironny_12.dds"
+		instance={
+			depth=2.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow
+		color2=green
+		texture="ce_crown.dds"
+		instance={
+			position={ 0.500000 0.450000 }
+			scale={ 0.750000 0.750000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=green_light
+		texture="ce_seal_frame_full.dds"
+		instance={
+			position={ 0.500000 1.000000 }
+			scale={ 1.000000 0.700000 }
+			depth=1.010000
+		}
+
+	}
+
+}
+rumble = {
+	pattern="pattern_solid.dds"
+	color1=black
+	color2=white
+	color3=orange
+	colored_emblem={
+		color1=white
+		texture="ce__empty_designer.dds"
+		instance={
+			position={ 0.570000 0.420000 }
+			scale={ 0.290000 0.290000 }
+			rotation=40
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		texture="ce_kamon_triangle.dds"
+		instance={
+			position={ 0.570000 0.790000 }
+			scale={ 0.900000 1.000000 }
+			depth=6.010000
+		}
+
+		instance={
+			position={ 0.040000 0.440000 }
+			depth=7.010000
+			rotation=198
+		}
+
+	}
+
+	colored_emblem={
+		color1=grey
+		texture="ce_kamon_square.dds"
+		instance={
+			position={ 0.100000 0.890000 }
+			scale={ 0.500000 0.320000 }
+			depth=3.010000
+			rotation=50
+		}
+
+	}
+
+	colored_emblem={
+		color1=grey
+		texture="ce_kamon_circle.dds"
+		instance={
+			position={ 0.290000 0.800000 }
+			scale={ 0.190000 0.300000 }
+			depth=1.010000
+			rotation=360
+		}
+
+		instance={
+			position={ 0.270000 0.780000 }
+			scale={ 0.480000 0.390000 }
+			depth=4.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		color2=grey
+		texture="ce_sabre.dds"
+		instance={
+			scale={ -1.000000 -1.000000 }
+			depth=2.010000
+			rotation=126
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		color2=black
+		texture="ce_gironny_08_rotated.dds"
+		instance={
+			position={ 0.560000 0.420000 }
+			depth=5.010000
+		}
+
+	}
+
+}
+wilburn = {
+	pattern="pattern_solid.dds"
+	color1=red
+	color2=yellow
+	color3=green
+	colored_emblem={
+		color1=white
+		texture="ce_gankyil_chakra.dds"
+		instance={
+			position={ 0.510000 0.530000 }
+			scale={ 0.110000 0.110000 }
+			depth=1.010000
+			rotation=244
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow
+		color2=yellow
+		texture="ce_crescent_random.dds"
+		instance={
+			position={ 0.480000 0.730000 }
+			scale={ 0.390000 0.390000 }
+			depth=4.010000
+			rotation=29
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow
+		texture="ce_crescent_mask_02.dds"
+		instance={
+			position={ 0.570000 0.750000 }
+			scale={ 0.230000 0.230000 }
+			depth=3.010000
+			rotation=60
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow
+		color2=white
+		texture="ce_fire.dds"
+		instance={
+			scale={ 0.880000 0.880000 }
+			depth=6.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		texture="ce_column.dds"
+		instance={
+			position={ 0.500000 0.470000 }
+			scale={ 0.190000 0.140000 }
+			depth=2.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow_light
+		color2=white
+		texture="ce_fire.dds"
+		instance={
+			position={ 0.500000 0.370000 }
+			scale={ 0.070000 0.070000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=red
+		texture="ce_heart.dds"
+		instance={
+			position={ 0.500000 0.690000 }
+			scale={ 0.520000 0.520000 }
+			depth=5.010000
+		}
+
+	}
+
+}
+
+
+
+# MAORI HERITAGE
+
+pewhairangi = {
+	pattern="temp_pattern_bendy_special.dds"
+	color1=blue
+	color2=grey
+	color3=black
+	colored_emblem={
+		color1=grey
+		texture="ce_bends_05.dds"
+		instance={
+			scale={ 1.000000 -1.000000 }
+			depth=1.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow
+		color2=green
+		texture="ce_crown_head.dds"
+		instance={
+			scale={ 0.810000 0.810000 }
+		}
+
+	}
+
+}
+
+taua ={
+	pattern="pattern_tricolor_horizontal_01.dds"
+	color1=green
+	color2=green
+	color3=red
+	colored_emblem={
+		color1=red
+		texture="ce_rune_futhark_tyr.dds"
+		instance={
+			position={ 0.400000 0.370000 }
+			scale={ 0.620000 0.620000 }
+			depth=1.010000
+			rotation=324
+		}
+
+	}
+
+	colored_emblem={
+		color1=red
+		texture="ce__empty_designer.dds"
+		instance={
+			position={ 0.350000 0.240000 }
+			scale={ 0.170000 0.180000 }
+			depth=2.010000
+			rotation=144
+		}
+
+	}
+
+	colored_emblem={
+		color1=red
+		texture="ce_kamon_sixth_gentian.dds"
+		instance={
+			position={ 0.320000 0.360000 }
+			scale={ 0.320000 -0.180000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		color2=white
+		texture="ce_sword_simple.dds"
+		instance={
+			position={ 0.540000 0.500000 }
+			depth=3.010000
+			rotation=324
+		}
+
+	}
+
+}
+mahuta = {
+	pattern="pattern_solid.dds"
+	color1=blue
+	color2=white
+	color3=black
+	colored_emblem={
+		color1=blue
+		texture="ce_seal_frame_full.dds"
+		instance={
+			position={ 0.600000 0.020000 }
+			scale={ 1.000000 0.250000 }
+			depth=2.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=grey
+		texture="ce_seal_frame_full.dds"
+		instance={
+			position={ 0.540000 0.000000 }
+			scale={ 0.020000 0.390000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		texture="ce_tamgha_mongol_kaidu.dds"
+		instance={
+			position={ 0.550000 0.200000 }
+			scale={ 1.000000 -1.000000 }
+			depth=3.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=green_light
+		texture="ce_seal_frame_full.dds"
+		instance={
+			position={ 0.500000 0.960000 }
+			scale={ 1.000000 0.400000 }
+			depth=6.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=green_light
+		texture="ce_kamon_triangle.dds"
+		instance={
+			position={ 0.410000 0.430000 }
+			scale={ 0.330000 0.330000 }
+			depth=1.010000
+		}
+
+		instance={
+			position={ 0.750000 0.680000 }
+			scale={ 1.000000 0.570000 }
+			depth=4.010000
+		}
+
+		instance={
+			position={ 0.430000 0.580000 }
+			depth=5.010000
+		}
+
+	}
+
+}
+pratt={
+	pattern="pattern_circle_01.dds"
+	color1=blue
+	color2=white
+	color3=blue
+	colored_emblem={
+		color1=blue
+		texture="ce_seal_pictorial_frame_circle_full.dds"
+		instance={
+			scale={ 0.700000 0.700000 }
+			depth=4.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=grey
+		texture="ce_axe.dds"
+		instance={
+			position={ 0.660000 0.510000 }
+			scale={ -0.570000 -0.570000 }
+			depth=2.010000
+			rotation=158
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 76 18 10 }
+		texture="ce_kamon_stem.dds"
+		instance={
+			position={ 0.810000 0.670000 }
+			scale={ 0.790000 0.790000 }
+			depth=1.010000
+			rotation=157
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		texture="ce_seal_pictorial_frame_circle_full.dds"
+		instance={
+			scale={ 0.520000 0.520000 }
+			depth=3.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		texture="ce_bend_thin.dds"
+		instance={
+			position={ 0.480000 0.520000 }
+			scale={ 0.300000 0.300000 }
+			rotation=14
+		}
+
+	}
+
+}
+seawolf={
+	pattern="pattern_horizontal_split_01.dds"
+	color1=grey
+	color2=blue_dark
+	color3=black
+	colored_emblem={
+		color1=white
+		texture="ce_billet.dds"
+		instance={
+			position={ 0.500000 0.370000 }
+			scale={ 0.220563 0.433782 }
+			depth=4.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 86 86 86 }
+		texture="ce_crescent_mask.dds"
+		instance={
+			position={ 0.900000 0.070000 }
+			scale={ 0.310000 0.220000 }
+			depth=8.010000
+		}
+
+		instance={
+			position={ 0.700000 0.070000 }
+			scale={ 0.310000 0.220000 }
+			depth=9.010000
+		}
+
+		instance={
+			position={ 0.500000 0.070000 }
+			scale={ 0.310000 0.220000 }
+			depth=10.010000
+		}
+
+		instance={
+			position={ 0.300000 0.070000 }
+			scale={ 0.310000 0.220000 }
+			depth=11.010000
+		}
+
+		instance={
+			position={ 0.100000 0.070000 }
+			scale={ 0.310000 0.220000 }
+			depth=12.010000
+		}
+
+		instance={
+			position={ 0.900000 0.220000 }
+			scale={ 0.310000 0.220000 }
+			depth=13.010000
+		}
+
+		instance={
+			position={ 0.700000 0.220000 }
+			scale={ 0.310000 0.220000 }
+			depth=14.010000
+		}
+
+		instance={
+			position={ 0.500000 0.220000 }
+			scale={ 0.310000 0.220000 }
+			depth=15.010000
+		}
+
+		instance={
+			position={ 0.300000 0.220000 }
+			scale={ 0.310000 0.220000 }
+			depth=16.010000
+		}
+
+		instance={
+			position={ 0.100000 0.220000 }
+			scale={ 0.310000 0.220000 }
+			depth=17.010000
+		}
+
+		instance={
+			position={ 0.900000 0.360000 }
+			scale={ 0.310000 0.220000 }
+			depth=18.010000
+		}
+
+		instance={
+			position={ 0.700000 0.360000 }
+			scale={ 0.310000 0.220000 }
+			depth=19.010000
+		}
+
+		instance={
+			position={ 0.500000 0.360000 }
+			scale={ 0.310000 0.220000 }
+			depth=20.010000
+		}
+
+		instance={
+			position={ 0.300000 0.360000 }
+			scale={ 0.310000 0.220000 }
+			depth=21.010000
+		}
+
+		instance={
+			position={ 0.100000 0.360000 }
+			scale={ 0.310000 0.220000 }
+			depth=22.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow_light
+		texture="ce_billet.dds"
+		instance={
+			position={ 0.500000 0.202500 }
+			scale={ 0.166238 0.129822 }
+			depth=5.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=black
+		color2=red
+		color3=white
+		texture="ce_wolf_head.dds"
+		instance={
+			position={ 0.500000 0.700000 }
+			scale={ 0.700000 0.700000 }
+			depth=1.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=blue
+		texture="ce_pales_undy_04.dds"
+		instance={
+			position={ 0.500000 0.780000 }
+			depth=2.010000
+			rotation=90
+		}
+
+	}
+
+	colored_emblem={
+		color1=black
+		texture="ce_kamon_circle.dds"
+		instance={
+			position={ 0.478500 0.526000 }
+			scale={ 0.040000 0.050000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		texture="ce_border_banner.dds"
+		instance={
+			position={ 0.500000 0.130000 }
+			scale={ 0.115714 -0.065781 }
+			depth=3.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow_light
+		texture="ce_pile_mask_thin.dds"
+		instance={
+			position={ 0.832500 0.187500 }
+			scale={ 0.700000 -0.700000 }
+			depth=6.010000
+			rotation=90
+		}
+
+		instance={
+			position={ 0.172500 0.187500 }
+			scale={ 0.700000 0.700000 }
+			depth=7.010000
+			rotation=90
+		}
+
+	}
+
+}
+whaea={
+	pattern="pattern_tricolor_horizontal_01.dds"
+	color1=green_light
+	color2=green_light
+	color3=red
+	colored_emblem={
+		color1=yellow_light
+		color2=yellow
+		texture="ce_axe_long.dds"
+		instance={
+			position={ 0.390000 0.550000 }
+			scale={ -0.870000 -0.870000 }
+			depth=3.010000
+			rotation=154
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow_light
+		color2=yellow
+		color3=orange
+		texture="ce_pickaxe.dds"
+		instance={
+			position={ 0.590000 0.580000 }
+			scale={ 0.850000 0.850000 }
+			depth=2.010000
+			rotation=34
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow
+		color2=yellow_light
+		texture="ce_sword_simple.dds"
+		instance={
+			depth=1.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow
+		texture="ce__empty_designer.dds"
+	}
+
+}
+dynn_ratana = {
+	pattern = "pattern_solid.dds"
+	color1 = white
+	color2 = yellow
+	color3 = black
+	colored_emblem = {
+		
+		texture = "ce_crescent_mask.dds"
+		color1 = black
+			instance = {
+				position = { 0.5025 0.525 }
+				scale = { 0.8403407328533451 0.8556139026625295 }
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_crescent_mask.dds"
+		color1 = white
+			instance = {
+				position = { 0.5045833333333332 0.45666666666666667 }
+				scale = { 0.741632946661553 0.8933608501579713 }
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_crescent_mask.dds"
+		color1 = black
+			instance = {
+				position = { 0.5025 0.5975 }
+				scale = { 0.8934010152284264 1.0 }
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_crescent_mask.dds"
+		color1 = white
+			instance = {
+				position = { 0.5025 0.71 }
+				scale = { 1.0 1.0 }
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_crescent_mask.dds"
+		color1 = blue_light
+			instance = {
+				position = { 0.5025 0.575 }
+				scale = { 0.8656873681891915 0.9355457109295038 }
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_01.dds"
+		color1 = black
+			instance = {
+				position = { 0.5002916011796926 0.374936884045368 }
+				scale = { 0.10628697701741628 0.10628697701741628 }
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_inverted.dds"
+		color1 = black
+			instance = {
+				position = { 0.5002916011796926 0.21865666752953933 }
+				scale = { 0.20928196052465964 0.20928196052465964 }
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_01.dds"
+		color1 = blue_light
+			instance = {
+				position = { 0.5002916011796926 0.3641295224469352 }
+				scale = { 0.08929353044246595 0.08929353044246598 }
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_inverted.dds"
+		color1 = blue_light
+			instance = {
+				position = { 0.5002916011796926 0.23283580554383165 }
+				scale = { 0.1758214001147619 0.17582140011476197 }
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_01.dds"
+		color1 = black
+			instance = {
+				position = { 0.5166465075592561 0.38765736678502843 }
+				scale = { 0.10628697701741628 0.10628697701741628 }
+				rotation = 72.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_inverted.dds"
+		color1 = black
+			instance = {
+				position = { 0.6656578767952788 0.33859264764633806 }
+				scale = { 0.20928196052465964 0.20928196052465964 }
+				rotation = 72.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_01.dds"
+		color1 = red
+			instance = {
+				position = { 0.5232839876263509 0.385192925994728 }
+				scale = { 0.08911768333935259 0.08911768333935258 }
+				rotation = 72.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_inverted.dds"
+		color1 = red
+			instance = {
+				position = { 0.6482244873017081 0.3440539809796713 }
+				scale = { 0.17547515236621494 0.17547515236621491 }
+				rotation = 72.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_01.dds"
+		color1 = black
+			instance = {
+				position = { 0.5111948720994016 0.40764669680449495 }
+				scale = { -0.10358107373723527 0.10358107373723527 }
+				rotation = 144.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_inverted.dds"
+		color1 = black
+			instance = {
+				position = { 0.6020554630969764 0.5321257064711724 }
+				scale = { -0.20716214747447054 0.20716214747447054 }
+				rotation = 144.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_01.dds"
+		color1 = yellow
+			instance = {
+				position = { 0.5148011330239903 0.4094743568004832 }
+				scale = { -0.09140423621617685 0.09140423621617685 }
+				rotation = 144.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_inverted.dds"
+		color1 = yellow
+			instance = {
+				position = { 0.594980287599584 0.5193197985690466 }
+				scale = { -0.1828084724323537 0.1828084724323537 }
+				rotation = 144.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_01.dds"
+		color1 = black
+			instance = {
+				position = { 0.49120554207993516 0.40764669680449495 }
+				scale = { -0.10358107373723527 0.10358107373723527 }
+				rotation = 216.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_inverted.dds"
+		color1 = black
+			instance = {
+				position = { 0.40125355699233606 0.5321257064711724 }
+				scale = { -0.20716214747447054 0.20716214747447054 }
+				rotation = 216.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_01.dds"
+		color1 = rgb { 102 43 96 }
+			instance = {
+				position = { 0.4863025245539094 0.41234369723215947 }
+				scale = { -0.08843317632740272 0.08843317632740269 }
+				rotation = 216.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_inverted.dds"
+		color1 = rgb { 102 43 96 }
+			instance = {
+				position = { 0.40950529248011225 0.5186186547484242 }
+				scale = { -0.17686635265480544 0.17686635265480538 }
+				rotation = 216.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_01.dds"
+		color1 = black
+			instance = {
+				position = { 0.4848453007101049 0.3885659726950042 }
+				scale = { -0.10358107373723527 0.10358107373723527 }
+				rotation = 288.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_inverted.dds"
+		color1 = black
+			instance = {
+				position = { 0.33855974920400944 0.33859264764633806 }
+				scale = { -0.20716214747447054 0.20716214747447054 }
+				rotation = 288.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_01.dds"
+		color1 = white
+			instance = {
+				position = { 0.4811117008596268 0.385623599681766 }
+				scale = { -0.09182240967343244 0.09182240967343246 }
+				rotation = 288.0
+			}
+	}
+	colored_emblem = {
+		
+		texture = "ce_ordinary_pile_inverted.dds"
+		color1 = white
+			instance = {
+				position = { 0.3514326836892529 0.3413233143130047 }
+				scale = { -0.18364481934686488 0.1836448193468649 }
+				rotation = 288.0
+			}
+	}
+}
+te_turuki={
+	pattern="pattern_solid.dds"
+	color1=black
+	color2=yellow
+	color3=black
+	colored_emblem={
+		color1=brown
+		color2=grey
+		color3=rgb { 182 152 170 }
+		texture="ce_ringatu_raised_hand.dds"
+		instance={
+			position={ 0.770000 0.540000 }
+			scale={ -0.550000 0.550000 }
+			depth=10.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=grey
+		texture="ce_seal_frame.dds"
+		instance={
+			position={ 0.495777 0.788000 }
+			scale={ 0.061948 0.057524 }
+			depth=3.010000
+		}
+
+		instance={
+			position={ 0.494777 0.788000 }
+			scale={ 0.060374 0.058198 }
+			depth=4.010000
+		}
+
+		instance={
+			position={ 0.495777 0.788000 }
+			scale={ 0.055095 0.052539 }
+			depth=5.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=green
+		color2=green_light
+		texture="ce_african_pattern_dancetty_02.dds"
+		instance={
+			position={ 0.500000 0.590000 }
+			scale={ 0.463637 0.463637 }
+			depth=13.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 81 42 20 }
+		texture="ce_circle_mask.dds"
+		instance={
+			position={ 0.565000 0.777500 }
+			scale={ 0.017174 0.017174 }
+			depth=6.010000
+		}
+
+		instance={
+			position={ 0.435000 0.777500 }
+			scale={ 0.017174 0.017174 }
+			depth=7.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 76 38 20 }
+		color2=yellow_light
+		color3=blue
+		texture="ce_eagle_iberia.dds"
+		instance={
+			position={ 0.502500 0.265000 }
+			scale={ -0.300000 0.300000 }
+			depth=8.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=grey
+		texture="ce_billet.dds"
+		instance={
+			position={ 0.474770 0.788000 }
+			scale={ 0.029164 0.013720 }
+			depth=1.010000
+			rotation=90
+		}
+
+		instance={
+			position={ 0.485273 0.788000 }
+			scale={ 0.010504 0.073528 }
+			depth=2.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		color2=rgb { 75 38 18 }
+		texture="ce_ringatu_book.dds"
+		instance={
+			position={ 0.510000 0.590000 }
+			scale={ 0.310000 0.310000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=brown
+		texture="ce_religion_bogomilist.dds"
+		instance={
+			position={ 0.500000 0.590000 }
+			scale={ 0.553037 0.553037 }
+			depth=9.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=black
+		texture="ce_african_frame_bg_10.dds"
+		instance={
+			position={ 0.500000 0.600000 }
+			scale={ 0.700000 0.700000 }
+			depth=12.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=brown
+		color2=grey
+		color3=rgb { 182 152 170 }
+		texture="ce_ringatu_raised_hand.dds"
+		instance={
+			position={ 0.230000 0.530000 }
+			scale={ 0.550000 0.550000 }
+			depth=11.010000
+		}
+
+	}
+
+}
+
+soady = {
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_axe_long.dds"
+		color1="red"
+		color2="red"
+		instance = { position = { 0.5 0.5 } scale = { -0.8 0.8 }  rotation = 35 }
+	}
+	colored_emblem = {
+		texture = "ce_crown.dds"
+		color1="red"
+		color2="red"
+		instance = { position = { 0.55 0.23 } scale = { 0.2 0.2 }  rotation = -49 }
+	}
+}

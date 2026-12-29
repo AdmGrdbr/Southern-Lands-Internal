@@ -1,0 +1,10 @@
+﻿aus_single_heir_succession_override_trigger = {
+	save_temporary_scope_as = holder_temp
+	OR = {
+		title:d_governor_general_aus.holder ?= scope:holder_temp
+		# AND = {
+		# 	has_global_variable = tenno_restored
+		# 	title:e_japan.holder ?= scope:holder_temp
+		# }
+	}
+}

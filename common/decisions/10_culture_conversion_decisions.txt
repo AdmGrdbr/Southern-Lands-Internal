@@ -1,5 +1,4 @@
-﻿### Convert to Local Culture ###
-convert_to_local_culture_decision = {
+﻿convert_to_local_culture_decision = {
 	picture = {
 		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
 	}
@@ -8,15 +7,15 @@ convert_to_local_culture_decision = {
 
 	is_shown = {
 		is_playable_character = yes
-				culture != capital_province.culture
+		primary_title.tier > tier_barony
+		culture != capital_province.culture
 		NAND = {
 			is_ai = yes
-			has_variable = {
-				name = converted_culture_this_lifetime
-				name = converted_culture_this_lifetime_ai
+			OR = {
+				has_character_flag = converted_culture_this_lifetime
+				has_character_flag = converted_culture_this_lifetime_ai
 			}
 		}
-primary_title.tier > tier_barony
 	}
 
 	is_valid_showing_failures_only = {
@@ -176,7 +175,6 @@ primary_title.tier > tier_barony
 		is_playable_character = yes
 		culture != capital_province.culture
 		is_landless_adventurer = no
-		is_governor = no
 	}
 
 	ai_will_do = {
@@ -481,8 +479,10 @@ primary_title.tier > tier_barony
 # 		reference = "gfx/interface/illustrations/decisions/fp1_decision_raise_runestone.dds"
 # 	}
 # 	sort_order = 75
+
 # 	desc = assimilate_local_traditions_decision_desc
 # 	selection_tooltip = assimilate_local_traditions_decision_tooltip
+
 # 	is_shown = {
 # 		culture = culture:norse
 # 		is_landed = yes
@@ -511,6 +511,7 @@ primary_title.tier > tier_barony
 # 			}
 # 		}
 # 	}
+
 # 	cost = {
 # 		prestige = {
 # 			value = 300
@@ -528,10 +529,12 @@ primary_title.tier > tier_barony
 # 				limit = { is_struggle_parameter_active_cheaper_to_convert_to_struggle_culture_trigger = yes }
 # 				multiply = 0.25
 # 			}
+
 # 			# Make sure it's never dumb numbers.
 # 			min = 25
 # 		}
 # 	}
+
 # 	effect = {
 # 		norse_assimilate_local_traditions_effect = {
 # 			CONVERTER = root
@@ -549,8 +552,10 @@ primary_title.tier > tier_barony
 # 		is_playable_character = yes
 # 		NOT = { culture = capital_province.culture }
 # 	}
+
 # 	ai_will_do = {
 # 		base = 100
+		
 # 		# Don't do it too early
 # 		modifier = {
 # 			factor = 0
@@ -558,6 +563,7 @@ primary_title.tier > tier_barony
 # 				primary_title.title_held_years > 30
 # 			}
 # 		}
+		
 # 		# Don't do it if you're zealous
 # 		modifier = {
 # 			factor = 0
@@ -565,7 +571,8 @@ primary_title.tier > tier_barony
 # 			NOT = {
 # 				capital_province.faith = root.faith
 # 			}
-# 		}	
+# 		}
+		
 # 		# Historical Exceptions
 # 		# modifier = {
 # 		# 	add = 100

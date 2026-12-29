@@ -1,0 +1,14 @@
+﻿l_english:
+## Heritage Families
+heritage_family_bonus: "#P +[EmptyScope.ScriptValue('same_heritage_family_cultural_acceptance')|0]#! [cultural_acceptance_baseline|E] with Cultures sharing the"
+heritage_group_bonus: "#P +[EmptyScope.ScriptValue('same_heritage_group_cultural_acceptance')|0]#! [cultural_acceptance_baseline|E] with Cultures sharing the"
+
+culture_parameter_heritage_family_australian: "$heritage_family_bonus$ Australian [heritage_family|E]"
+culture_parameter_heritage_family_aboriginal: "$heritage_family_bonus$ Aboriginal [heritage_family|E]"
+
+## Heritage Group
+#culture_parameter_heritage_group_amazonian:0 "#P +[EmptyScope.ScriptValue('same_heritage_group_cultural_acceptance')|0]#! [cultural_acceptance_baseline|E] with Cultures sharing the Amazonian [heritage_group|E]"
+culture_parameter_heritage_group_santralian: "$heritage_group_bonus$ Santralian [heritage_group|E]"
+culture_parameter_heritage_group_westralian: "$heritage_group_bonus$ Westralian [heritage_group|E]"
+culture_parameter_heritage_group_eastralian: "$heritage_group_bonus$ Eastralian [heritage_group|E]"
+#culture_parameter_heritage_group_eastralian:0 "Zealandian"

@@ -322,7 +322,7 @@ SteleCommemoratesAncestors = {
 	text = {
 		localization_key = SteleCommemoratesAncestors_Scholar
 		trigger = {
-			var:ancestor_to_bury = { has_trait = erudite }
+			var:ancestor_to_bury = { has_trait = scholar }
 		}
 		weight_multiplier = {
 			base = 0

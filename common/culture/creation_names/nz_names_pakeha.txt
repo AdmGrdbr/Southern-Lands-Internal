@@ -59,8 +59,8 @@ mooloon = {
     trigger = {
         scope:culture = { has_cultural_pillar = heritage_pakeha }
         OR = {
-            has_primary_title = title:k_waikato
-            capital_county.kingdom = title:k_waikato
+            has_primary_title = title:k_waitako
+            capital_county.kingdom = title:k_waitako
         }
 	}
 }
@@ -88,8 +88,8 @@ coasters = {
     trigger = {
         scope:culture = { has_cultural_pillar = heritage_pakeha }
         OR = {
-            has_primary_title = title:k_westland
-            capital_county.kingdom = title:k_westland
+            has_primary_title = title:k_west_coast
+            capital_county.kingdom = title:k_west_coast
         }
 	}
 }

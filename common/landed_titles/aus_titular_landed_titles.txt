@@ -1,0 +1,120 @@
+﻿@correct_culture_primary_score = 100
+@better_than_the_alternatives_score = 50
+@always_primary_score = 1000
+@never_primary_score = -1000
+
+h_australia = {
+    color = { 1 33 105 }
+	capital = c_north_canberra
+}
+
+e_new_south_wales = {
+    color = { 1 33 105 }
+	
+	capital = c_sydney
+}
+
+e_new_holland = {
+    color = { 1 33 105 }
+	
+	capital = c_perth
+}
+
+e_territoria = {
+    color = { 1 33 105 }
+	
+	capital = c_darwin
+}
+
+e_murray_darling = {
+    color = { 1 33 105 }
+}
+# e_darling_river_basin = {
+#     color = { 1 33 105 }
+# }
+# e_murray_river_basin = {
+#     color = { 1 33 105 }
+# }
+
+k_rom_watangu = {
+	color = { 130 36 22 }
+	
+	capital = c_nhulunbuy
+	
+	definite_form = yes
+}
+
+k_murrawarri_republic = { 
+	color = { 181 230 246 }
+	
+
+	definite_form = yes
+	capital = c_brewarrina
+	
+	ai_primary_priority = {
+		add = @always_primary_score
+	}
+}
+
+k_gold_east = {
+	color = { 255 215 0 }
+}
+k_albury_wodonga = {
+	color = { 99 55 132 }
+}
+k_auralia = {
+    color = { 174 114 12 }
+	capital = c_esperance
+}
+
+k_arnhem_land = {
+	color = { 0.761 0.431 0.027 }
+	capital = c_nhulunbuy
+}
+
+d_sovereign_yidinji = {
+	color = { 130 36 22 }
+	capital = c_cooktown	
+}
+
+k_kelly_revolt = {
+	color = { 79 79 79 }
+	capital = c_jerilderie	
+	
+	definite_form = yes
+	no_automatic_claims = yes
+}
+
+d_laamp_duffy = { 
+	color = { 255 255 255 }
+	capital = c_alice_springs
+
+	definite_form = yes
+	landless = yes
+	require_landless = yes
+	ruler_uses_title_name = no
+	no_automatic_claims = yes
+	destroy_if_invalid_heir = yes
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+d_laamp_ngahuia = {
+	color = { 230 230 120 }
+	capital = c_nz_te_ipu_wai
+	
+	definite_form = yes
+	landless = yes
+	require_landless = yes
+	no_automatic_claims = yes
+	destroy_if_invalid_heir = yes
+}
+d_laamp_billy_boys = {
+	color = { 230 230 120 }
+	capital = c_nz_dunedin
+	
+	definite_form = yes
+	landless = yes
+	require_landless = yes
+	no_automatic_claims = yes
+	destroy_if_invalid_heir = yes
+}

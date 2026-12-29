@@ -1,0 +1,43 @@
+﻿# Here are the titles the baronies get their color from. Uses RGB 245.
+# Gave them all capitals so the error log would stop complaining. If someone wants to just give them solid color coat of arms that'd work too lol - Meri
+# Colors have been tweaked due to restrictions - should still function but will look slightly different
+d_map_base_color = {
+	color = { 84 78 60 }
+	can_create = { always = no }
+	capital = c_north_canberra
+}
+d_map_color_red = {
+	color = { 245 10 10 }
+	can_create = { always = no }
+	capital = c_north_canberra
+}
+d_map_color_green = {
+	color = { 10 245 10 }
+	can_create = { always = no }
+	capital = c_north_canberra
+}
+d_map_color_blue = {
+	color = { 10 10 245 }
+	can_create = { always = no }
+	capital = c_north_canberra
+}
+d_map_color_cyan = {
+	color = { 10 245 245 }
+	can_create = { always = no }
+	capital = c_north_canberra
+}
+d_map_color_yellow = {
+	color = { 245 245 10 }
+	can_create = { always = no }
+	capital = c_north_canberra
+}
+d_map_color_orange = {
+	color = { 245 128 10 }
+	can_create = { always = no }
+	capital = c_north_canberra
+}
+d_map_color_pink = {
+	color = { 245 10 245 }
+	can_create = { always = no }
+	capital = c_north_canberra
+}

@@ -1,0 +1,1029 @@
+﻿namespace = ate_religious_decision
+
+##### Interfaith Services Tenet Events ###
+
+#Service starting event for Liege
+ate_religious_decision.134 = {
+	type = character_event
+	title = ate_religious_decision.134.t
+	desc = ate_religious_decision.134.desc
+	theme = faith
+
+	immediate = {
+		root = {
+			save_scope_as = interfaith_service_holder
+		}
+		
+		
+		random_vassal = { #Get one random vassal, save as attendee_1
+			save_scope_as = service_attendee_1
+		}
+		random_vassal = { #Get another random vassal of different religion to attendee_1, save as attendee_2
+			limit = {
+				NOT = {
+					faith = scope:service_attendee_1.faith
+				}
+			}
+			save_scope_as = service_attendee_2
+		}
+	}
+	
+	left_portrait = {
+		character = scope:service_attendee_1
+	}
+	
+	right_portrait = {
+		character = scope:service_attendee_2
+	}
+	
+	trigger = {
+		
+	}
+
+	option = {
+		name = ate_religious_decision.134.a
+		
+		#Sends service starting event for vassals to both selected vassals
+		scope:service_attendee_1 = {
+			trigger_event = {
+				id = ate_religious_decision.135
+				days = 1
+			}
+		}
+		
+		scope:service_attendee_2 = {
+			trigger_event = {
+				id = ate_religious_decision.135
+				days = 1
+			}
+		}
+		
+		#Sends ending event for liege to liege a day later
+		
+		#trigger_event = {
+		#	id = ate_religious_decision.136
+		#	days = 2
+		#}
+		
+		#Sends = ending event for vassals to vassals a day later
+		
+		scope:service_attendee_1 = {
+		#	trigger_event = {
+		#		id = ate_religious_decision.137
+		#		days = 2
+		#	}
+		}
+		
+		scope:service_attendee_2 = {
+		#	trigger_event = {
+		#		id = ate_religious_decision.137
+		#		days = 2
+		#	}
+		}
+	}
+
+}
+
+#Service starting event for Vassals
+ate_religious_decision.135 = {
+	type = character_event
+	title = ate_religious_decision.135.t
+	theme = faith
+	
+	desc = { #Different descriptions for UC and non-UC vassals
+		first_valid = {
+			
+			#For first attendee, localization refers to second attendee
+			#Attendee's religion DOES NOT have interfaith services tenet
+			triggered_desc = {
+				trigger = {
+					root = scope:service_attendee_1
+					NOT = {
+						faith = { has_doctrine_parameter = inter_faith_services_active }
+					}
+				}
+				desc = ate_religious_decision.135.attendee_1_no_tenet
+			}
+			#Attendee's religion has interfaith services tenet
+			triggered_desc = {
+				trigger = {
+					root = scope:service_attendee_1
+					faith = { has_doctrine_parameter = inter_faith_services_active }
+				}
+				desc = ate_religious_decision.135.attendee_1_yes_tenet
+			}
+			
+			#For second attendee, localization refers to first attendee
+			#Attendee's religion DOES NOT have interfaith services tenet
+			triggered_desc = {
+				trigger = {
+					root = scope:service_attendee_2
+					NOT = {
+						faith = { has_doctrine_parameter = inter_faith_services_active }
+					}
+				}
+				desc = ate_religious_decision.135.attendee_2_no_tenet  
+			}
+			#Attendee's religion has interfaith services tenet
+			triggered_desc = {
+				trigger = {
+					root = scope:service_attendee_2
+					faith = { has_doctrine_parameter = inter_faith_services_active }
+				}
+				desc = ate_religious_decision.135.attendee_2_yes_tenet
+			}
+		}
+	}
+	
+	left_portrait = {
+		character = scope:service_attendee_1
+	}
+	
+	right_portrait = {
+		character = scope:service_attendee_2
+	}
+	
+	trigger = {
+		#Triggered by ate_religious_decision.1
+	}
+
+	option = { #Option if attendee's faith has the interfaith services tenet
+		trigger = {
+			faith = { has_doctrine_parameter = inter_faith_services_active }
+		}
+		name = ate_religious_decision.135.a
+		
+		
+	}
+	
+	option = { #Option if attendee's faith does not have the interfaith services tenet
+		trigger = {
+			NOT = {faith = { has_doctrine_parameter = inter_faith_services_active }}
+		}
+		name = ate_religious_decision.135.b
+		
+		
+	}
+
+}
+
+#Ending event for liege 
+ate_religious_decision.136 = {
+	type = character_event
+	title = ate_religious_decision.136.t
+	desc = ate_religious_decision.136.desc
+	theme = faith
+	
+	left_portrait = {
+		character = scope:service_attendee_1
+	}
+	
+	right_portrait = {
+		character = scope:service_attendee_2
+	}
+	
+	trigger = {
+		#Triggered by ate_religious_decision.1
+	}
+
+	option = {
+		name = ate_religious_decision.136.a
+		
+		add_piety = 50
+		
+		#Service attendee 1 gains opinion of service attendee 2
+
+		scope:service_attendee_1 = {
+		#	add_opinion = {
+		#		#modifier = improved_interfaith_relations
+		#		target = scope:service_attendee_2
+		#	}
+		#	add_opinion = {
+		#		#modifier = improved_interfaith_relations
+		#		target = scope:interfaith_service_holder
+		#	}
+		}
+		
+		#Service attendee 2 gains opinion of service attendee 1
+		scope:service_attendee_2 = {
+		#	add_opinion = {
+		#		#modifier = improved_interfaith_relations
+		#		target = scope:service_attendee_1
+		#	}
+		#	add_opinion = {
+		#		#modifier = improved_interfaith_relations
+		#		target = scope:interfaith_service_holder
+		#	}
+		}
+
+	 
+	}
+
+}
+
+#Ending event for vassals 
+ate_religious_decision.137 = {
+	type = character_event
+	title = ate_religious_decision.137.t
+	theme = faith
+	
+	
+	desc = { #Different descriptions for UC and non-UC vassals
+		first_valid = {
+			
+			#For first attendee, localization refers to second attendee
+			triggered_desc = {
+				trigger = {
+					root = scope:service_attendee_1
+				}
+				desc = ate_religious_decision.137.attendee_1
+			}
+	
+			#For second attendee, localization refers to first attendee
+			
+			triggered_desc = {
+				trigger = {
+					root = scope:service_attendee_2
+				}
+				desc = ate_religious_decision.137.attendee_2 
+			}
+		}
+	}
+	
+	left_portrait = {
+		character = scope:service_attendee_1
+	}
+	
+	right_portrait = {
+		character = scope:service_attendee_2
+	}
+	
+	trigger = {
+		#Triggered by ate_religious_decision.1
+	}
+	
+	#For Attendee 1 
+	option = {
+		name = ate_religious_decision.137.a
+		
+		trigger = { 
+			root = scope:service_attendee_1
+		}
+		
+		show_as_tooltip = {
+			
+			scope:interfaith_service_holder = {
+				add_piety = 50
+			}
+		
+			#Service attendee 1 gains opinion of service attendee 2
+
+			scope:service_attendee_1 = {
+			#	add_opinion = {
+			#		#modifier = improved_interfaith_relations
+			#		modifier = 0
+			#		target = scope:service_attendee_2
+			#	}
+			#	add_opinion = {
+			#		#modifier = improved_interfaith_relations
+			#		modifier = 0
+			#		target = scope:interfaith_service_holder
+			#	}
+			}
+			
+			#Service attendee 2 gains opinion of service attendee 1
+			scope:service_attendee_2 = {
+			#	add_opinion = {
+			#		#modifier = improved_interfaith_relations
+			#		modifier = 0
+			#		target = scope:service_attendee_1
+			#	}
+			#	add_opinion = {
+			#		#modifier = improved_interfaith_relations
+			#		modifier = 0
+			#		target = scope:interfaith_service_holder
+			#	}
+			}
+		
+		}
+	}
+	
+	#For Attendee 2 
+	option = {
+		name = ate_religious_decision.137.b
+		
+		trigger = { 
+			root = scope:service_attendee_2
+		}
+		
+		show_as_tooltip = {
+			
+			scope:interfaith_service_holder = {
+				add_piety = 50
+			}
+		
+			#Service attendee 1 gains opinion of service attendee 2
+
+			scope:service_attendee_1 = {
+			#	add_opinion = {
+			#		#modifier = improved_interfaith_relations
+			#		modifier = 0
+			#		target = scope:service_attendee_2
+			#	}
+			#	add_opinion = {
+			#		#modifier = improved_interfaith_relations
+			#		target = scope:interfaith_service_holder
+			#	}
+			}
+			
+			#Service attendee 2 gains opinion of service attendee 1
+			scope:service_attendee_2 = {
+			#	add_opinion = {
+			#		#modifier = improved_interfaith_relations
+			#		modifier = 0
+			#		target = scope:service_attendee_1
+			#	}
+			#	add_opinion = {
+			#		#modifier = improved_interfaith_relations
+			#		modifier = 0
+			#		target = scope:interfaith_service_holder
+			#	}
+			}
+		
+		}
+	}
+}
+
+### Use Sacramental herbs
+ate_religious_decision.150 = {
+	type = character_event
+	title = ate_religious_decision.150.t
+	desc = ate_religious_decision.150.desc
+	theme = witchcraft
+	override_background = {
+		reference = temple
+	}
+	left_portrait = root
+	option = {
+		name = ate_religious_decision.150.a
+
+		hidden_effect = {
+			random_list = {
+				1 = { trigger_event = ate_religious_decision.151 }
+				1 = { trigger_event = ate_religious_decision.152 }
+				1 = { trigger_event = ate_religious_decision.153 }
+				1 = { trigger_event = ate_religious_decision.154 }
+				1 = { trigger_event = ate_religious_decision.155 }
+			}
+		}
+	}
+}
+
+ate_religious_decision.151 = {
+	type = character_event
+	title = ate_religious_decision.151.t
+	desc = ate_religious_decision.151.desc
+	theme = witchcraft
+	override_background = {
+		reference = dungeon
+	}
+	left_portrait = {
+		character = root
+		animation = worry
+	}
+	option = {
+		name =  ate_religious_decision.151.a
+		add_character_modifier = ate_herbs_we_once_forged_men
+		stress_impact = {
+			ambitious = medium_stress_impact_loss
+			content = medium_stress_impact_gain
+		}
+	}
+	option = {
+		name =  ate_religious_decision.151.b
+		add_character_modifier = ate_herbs_we_once_forged_abominations
+		stress_impact = {
+			ambitious = medium_stress_impact_gain
+			content = medium_stress_impact_loss
+		}
+	}
+}
+
+ate_religious_decision.152 = {
+	type = character_event
+	title = ate_religious_decision.152.t
+	desc = ate_religious_decision.152.desc
+	theme = witchcraft
+	override_background = {
+		reference = burning_building
+	}
+	left_portrait = {
+		character = root
+		animation = worry
+	}
+	option = {
+		name =  ate_religious_decision.152.a
+		add_character_modifier = ate_herbs_i_am_become_death
+		stress_impact = {
+			zealous = medium_stress_impact_gain
+			craven = medium_stress_impact_loss
+		}
+	}
+	option = {
+		name =  ate_religious_decision.152.b
+		add_character_modifier = ate_herbs_sticks_and_stones
+		stress_impact = {
+			craven = medium_stress_impact_gain
+			zealous = medium_stress_impact_loss
+		}
+	}
+}
+
+ate_religious_decision.153 = {
+	type = character_event
+	title = ate_religious_decision.153.t
+	desc = ate_religious_decision.153.desc
+	theme = witchcraft
+	override_background = {
+		reference = wilderness
+	}
+	left_portrait = {
+		character = root
+		animation = worry
+	}
+	option = {
+		name =  ate_religious_decision.153.a
+		add_character_modifier = ate_herbs_fault_in_our_stars
+		stress_impact = {
+			humble = medium_stress_impact_gain
+			arrogant = medium_stress_impact_loss
+		}
+	}
+	option = {
+		name =  ate_religious_decision.153.b
+		add_character_modifier = ate_herbs_game_was_rigged
+		stress_impact = {
+			arrogant = medium_stress_impact_gain
+			humble = medium_stress_impact_loss
+		}
+	}
+}
+
+ate_religious_decision.154 = {
+	type = character_event
+	title = ate_religious_decision.154.t
+	desc = ate_religious_decision.154.desc
+	theme = witchcraft
+	override_background = {
+		reference = wilderness
+	}
+	left_portrait = {
+		character = root
+		animation = worry
+	}
+	option = {
+		name =  ate_religious_decision.154.a
+		add_character_modifier = ate_herbs_only_one_planet
+		stress_impact = {
+			arbitrary = medium_stress_impact_gain
+			just = medium_stress_impact_loss
+		}
+	}
+	option = {
+		name =  ate_religious_decision.154.b
+		add_character_modifier = ate_herbs_job_creator
+		stress_impact = {
+			just = medium_stress_impact_gain
+			arbitrary = medium_stress_impact_loss
+		}
+	}
+}
+
+ate_religious_decision.155 = {
+	type = character_event
+	title = ate_religious_decision.155.t
+	desc = ate_religious_decision.155.desc
+	theme = witchcraft
+	override_background = {
+		reference = alley_night
+	}
+	left_portrait = {
+		character = root
+		animation = worry
+	}
+	option = {
+		name =  ate_religious_decision.155.a
+		add_character_modifier = ate_herbs_divine_cleanliness
+		stress_impact = {
+			trusting = medium_stress_impact_gain
+			paranoid = medium_stress_impact_loss
+		}
+	}
+	option = {
+		name =  ate_religious_decision.155.b
+		add_character_modifier = ate_herbs_not_afraid_of_being_dirty
+		stress_impact = {
+			paranoid = medium_stress_impact_gain
+			trusting = medium_stress_impact_loss
+		}
+	}
+}
+
+##Water Burials
+
+ate_religious_decision.184 = {
+	hidden = yes
+
+	# Faiths with tenet_shoreline_reverence need to have this character saved as a variable on their successor.
+	trigger = {
+		exists = player_heir
+		faith = { has_doctrine_parameter = water_burials_active }
+		}
+
+	immediate = {
+		player_heir = {
+			if = {
+				limit = {
+				faith = root.faith
+				OR = {
+					is_child_of = root
+					is_grandchild_of = root
+					is_great_grandchild_of = root
+					}
+					}
+				set_variable = {
+					name = ancestor_to_bury
+					value = root
+					years = 5
+		}
+		}
+		}
+		}
+		}
+
+ate_religious_decision.185 = {
+	type = character_event
+	title = ate_religious_decision.185.t
+
+	desc = ate_religious_decision.185.desc
+
+	theme = faith
+	override_background = {
+		trigger = { has_dlc_feature = the_northern_lords }
+		reference = fp1_ocean
+	}
+
+	override_background = {
+		trigger = { NOT = { has_dlc_feature = the_northern_lords } }
+		reference = wilderness
+	}
+
+	left_portrait = {
+		character = ROOT
+		animation = sadness
+	}
+
+	right_portrait = {
+		character = var:ancestor_to_bury
+		animation = chaplain
+	}
+
+	immediate = {
+		add_piety = major_piety_value
+		if = {
+			limit = {
+				any_vassal = {
+					faith = { has_doctrine_parameter = water_burials_active }
+				}
+			}
+			every_vassal = {
+				limit = {
+					faith = { has_doctrine_parameter = water_burials_active }
+				}
+				custom = give_water_burial_vassals
+				add_opinion = {
+					modifier = pleased_opinion
+					target = root
+					opinion = 20
+				}
+			}
+		}
+	}
+
+	option = { name = ate_religious_decision.185.a }
+	after = { remove_variable = ancestor_to_bury }
+}
+
+ate_religious_decision.222 = { # Initial Charm event
+	title = ate_religious_decision.222.t
+	desc = ate_religious_decision.222.desc
+
+	theme = faith
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	right_portrait = {
+		character = scope:charm_vendor
+		animation = scheme
+	}
+
+	override_background = {
+		reference = market
+	}
+
+	immediate = {
+		create_character = {
+			template = default_mystic_character
+			location = root.location
+			culture = root.location.county.culture
+			faith = root.faith
+			save_scope_as = charm_vendor
+		}
+	}
+
+	option = { # basic purchase run
+		name = ate_religious_decision.222.a
+		random_list = {
+			60 = {
+				remove_short_term_gold = minor_gold_value
+				custom_tooltip = ate_religious_decision.223.random_charm
+				trigger_event = ate_religious_decision.223
+			}
+			40 = {
+				if = {
+					limit = {
+						is_ai = no
+					}
+					custom_tooltip = ate_religious_decision.223.unassuming_charm
+					trigger_event = ate_religious_decision.225
+				}
+			}
+		}
+
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				short_term_gold < minor_gold_value
+			}
+			modifier = {
+				factor = 0
+				OR = {
+					has_trait = lifestyle_physician
+					has_trait = lifestyle_mystic
+				}
+			}
+		}
+	}
+
+	option = { # challenge against the vendor
+		name = ate_religious_decision.222.b
+		duel = {
+			skills = { intrigue learning }
+			target = scope:charm_vendor
+			50 = { # you get a bargain
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 3.5
+					min = -49
+				}
+				desc = ate_religious_decision.222.b.success
+				custom_tooltip = ate_religious_decision.223.choice_of_charm
+
+				send_interface_toast = {
+					title = ate_religious_decision.222.b.success
+					left_icon = root
+					right_icon = scope:charm_vendor
+				}
+				remove_short_term_gold = tiny_gold_value
+				trigger_event = ate_religious_decision.224
+			}
+			50 = { # they upsell you
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -3.5
+					min = -49
+				}
+				desc = ate_religious_decision.222.b.failure
+				custom_tooltip = ate_religious_decision.223.unassuming_charm
+
+				send_interface_toast = {
+					title = ate_religious_decision.222.b.failure
+					left_icon = root
+					right_icon = scope:charm_vendor
+				}
+				remove_short_term_gold = medium_gold_value
+				if = {
+					limit = {
+						is_ai = no
+					}
+					trigger_event = ate_religious_decision.225
+				}
+				min = 10
+			}
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				short_term_gold < medium_gold_value
+			}
+			modifier = {
+				factor = 0
+				OR = {
+					has_trait = lifestyle_physician
+					has_trait = lifestyle_mystic
+				}
+			}
+		}
+	}
+
+	option = { # mystic and physician's choice
+		name = ate_religious_decision.222.c
+		trigger = {
+			OR = {
+				has_trait = lifestyle_physician
+				has_trait = lifestyle_mystic
+			}
+		}
+		remove_short_term_gold = tiny_gold_value
+		custom_tooltip = ate_religious_decision.223.choice_of_charm
+		trigger_event = ate_religious_decision.224
+	}
+
+	option = { # on second thought, nah. 2 year cooldown
+		name = ate_religious_decision.222.d
+		flavor = ate_religious_decision.222.flavor
+	}
+}
+
+ate_religious_decision.223 = { # Random Charm
+	title = ate_religious_decision.223.t
+	desc = {
+		desc = ate_religious_decision.223.desc_start
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					scope:charm_type = 1
+				}
+				desc = ate_religious_decision.223.desc.healing
+			}
+			triggered_desc = {
+				trigger = {
+					scope:charm_type = 2
+				}
+				desc = ate_religious_decision.223.desc.protection
+			}
+			triggered_desc = {
+				trigger = {
+					scope:charm_type = 3
+				}
+				desc = ate_religious_decision.223.desc.aligning
+			}
+			triggered_desc = {
+				trigger = {
+					scope:charm_type = 4
+				}
+				desc = ate_religious_decision.223.desc.balancing
+			}
+			desc = ate_religious_decision.223.you_shouldnt_see_this
+		}
+		desc = ate_religious_decision.223.desc_end
+	}
+
+	theme = faith
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	right_portrait = {
+		character = scope:charm_vendor
+		animation = personality_content
+	}
+
+	override_background = {
+		reference = market
+	}
+
+	immediate = {
+		random_list = {
+			10 = {
+				save_scope_value_as = {
+					name = charm_type
+					value = 1
+				}
+			}
+			10 = {
+				save_scope_value_as = {
+					name = charm_type
+					value = 2
+				}
+			}
+			10 = {
+				save_scope_value_as = {
+					name = charm_type
+					value = 3
+				}
+			}
+			10 = {
+				save_scope_value_as = {
+					name = charm_type
+					value = 4
+				}
+			}
+		}
+		create_artifact_charm_of_power_effect = {
+			OWNER = root
+			RELIGION = root.faith.religion
+			CHARM_TYPE = scope:charm_type
+		}
+	}
+
+	option = {
+		name = ate_religious_decision.223.a
+	}
+
+	#Get rid of the vendor if they have not been recruited or killed
+	after = {
+		if = {
+			limit = {
+				NOT = {
+					scope:charm_vendor = { is_courtier_of = root }
+				}
+				scope:charm_vendor = { is_alive = yes }
+			}
+			scope:charm_vendor = {
+				if = {
+					limit = {
+						root = { is_ai = yes }
+					}
+					silent_disappearance_effect = yes
+				}
+			}
+		}
+	}
+}
+
+ate_religious_decision.224 = { # Choice of Charm
+	title = ate_religious_decision.224.t
+	desc = ate_religious_decision.224.desc
+
+	theme = faith
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	right_portrait = {
+		character = scope:charm_vendor
+		animation = chaplain
+	}
+
+	override_background = {
+		reference = physicians_study
+	}
+
+	option = {
+		name = ate_religious_decision.224.a
+		save_scope_value_as = {
+			name = charm_type
+			value = 1
+		}
+		create_artifact_charm_of_power_effect = {
+			OWNER = root
+			RELIGION = root.faith.religion
+			CHARM_TYPE = scope:charm_type
+		}
+	}
+
+	option = {
+		name = ate_religious_decision.224.b
+		save_scope_value_as = {
+			name = charm_type
+			value = 2
+		}
+		create_artifact_charm_of_power_effect = {
+			OWNER = root
+			RELIGION = root.faith.religion
+			CHARM_TYPE = scope:charm_type
+		}
+	}
+
+	option = {
+		name = ate_religious_decision.224.c
+		save_scope_value_as = {
+			name = charm_type
+			value = 3
+		}
+		create_artifact_charm_of_power_effect = {
+			OWNER = root
+			RELIGION = root.faith.religion
+			CHARM_TYPE = scope:charm_type
+		}
+	}
+
+	option = {
+		name = ate_religious_decision.224.d
+		save_scope_value_as = {
+			name = charm_type
+			value = 4
+		}
+		create_artifact_charm_of_power_effect = {
+			OWNER = root
+			RELIGION = root.faith.religion
+			CHARM_TYPE = scope:charm_type
+		}
+	}
+
+	option = {
+		name = ate_religious_decision.224.unassuming
+		save_scope_value_as = {
+			name = charm_type
+			value = 99
+		}
+		create_artifact_charm_of_power_effect = {
+			OWNER = root
+			RELIGION = root.faith.religion
+			CHARM_TYPE = scope:charm_type
+		}
+	}
+
+	#Get rid of the vendor if they have not been recruited or killed
+	after = {
+		if = {
+			limit = {
+				NOT = {
+					scope:charm_vendor = { is_courtier_of = root }
+				}
+				scope:charm_vendor = { is_alive = yes }
+			}
+			scope:charm_vendor = {
+				if = {
+					limit = {
+						root = { is_ai = yes }
+					}
+					silent_disappearance_effect = yes
+				}
+			}
+		}
+	}
+}
+
+ate_religious_decision.225 = { # Unassuming Charm
+	title = ate_religious_decision.225.t
+	desc = ate_religious_decision.225.desc
+
+	theme = faith
+	left_portrait = {
+		character = root
+		animation = disbelief
+	}
+
+	right_portrait = {
+		character = scope:charm_vendor
+		animation = personality_greedy
+	}
+
+	override_background = {
+		reference = market
+	}
+
+	immediate = {
+		save_scope_value_as = { # this is unassuming
+			name = charm_type
+			value = 99
+		}
+		create_artifact_charm_of_power_effect = {
+			OWNER = root
+			RELIGION = root.faith.religion
+			CHARM_TYPE = scope:charm_type
+		}
+	}
+
+	option = {
+		name = ate_religious_decision.225.a
+	}
+
+	#Get rid of the vendor if they have not been recruited or killed
+	after = {
+		if = {
+			limit = {
+				NOT = {
+					scope:charm_vendor = { is_courtier_of = root }
+				}
+				scope:charm_vendor = { is_alive = yes }
+			}
+			scope:charm_vendor = {
+				if = {
+					limit = {
+						root = { is_ai = yes }
+					}
+					silent_disappearance_effect = yes
+				}
+			}
+		}
+	}
+}

@@ -30,7 +30,7 @@ can_export_commodity_sugar_cane = {
 		produces_commodity_sugar_cane = yes
 		AND = {
 			imports_commodity_sugar_cane = yes
-			government_has_mechanic = administrative
+			government_allows = administrative
 			#highest_held_title_tier >= tier_duchy
 			
 			#let's see what happens if hops are limited to 5

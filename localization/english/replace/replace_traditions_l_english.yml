@@ -1,0 +1,23 @@
+﻿l_english: 
+ tradition_byzantine_succession_name:1 "Old World Traditions"
+ tradition_byzantine_succession_desc:1 "This culture is closely associated with the imperial traditions of the ancient Old World nations and their legacy in the form of a complex and intricate code of courtly conduct."
+
+ tradition_things_name: "Town Council" # aus reloced
+ tradition_things_desc: "Local government in this [culture|E] is organized around boisterous meetings in which the community comes together to make decisions, an assembly of peers presided over by a lawspeaker."
+
+ tradition_roman_legacy_name:1 "Old World Military"
+ tradition_roman_legacy_desc:1 "The military organization of the Europan Nations is still in living memory within this culture. A professional army is favored over levied troops."
+
+ tradition_ep3_roman_ceremonies_name: "Old World Ceremonies"
+ tradition_ep3_roman_ceremonies_desc: "The nations of the past have bestowed this culture with lingering grandeur, spectacular rites, an awe for the imperial office... and a private life rich with unrest."
+
+
+ tradition_nubian_warrior_queens_name: "Warrior Queens"
+ tradition_nubian_warrior_queens_desc:0 "Those who live in the Queen's Land remember the legacy of the Country Mother's association who once stood against invaders and forged kingdoms in the bush. Our neighbors may insist on the superiority of males, but we track our bloodlines through our mothers, and the warcry of powerful women send these foreigners running home."
+ tradition_nubian_warrior_kings_name: "Warrior Kings"
+ tradition_nubian_warrior_kings_desc:0 "Those who live in the Darling Downs well remember the legacy of the Bush Brotherhood who once stood against invaders and forged kingdoms in the bush. Our neighbors may insist on the superiority of females, but we track our bloodlines through our fathers, and the warcry of powerful Darling men send these foreign "women" running home."
+
+ tradition_mpo_wolves_of_the_deep_steppe_name: "Outback Bandits"
+ tradition_mpo_wolves_of_the_deep_steppe_desc: "Far from the touch of 'civilized' comforts, men live by what they can take, and dream of death on their horse's back. Weaker peoples are driven before these warriors."
+ culture_parameter_unlock_maa_mangudai: "Can recruit [GetMaA('mangudai').GetName] as [men_at_arms|E]"
+ 

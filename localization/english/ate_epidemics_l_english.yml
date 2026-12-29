@@ -1,0 +1,132 @@
+﻿l_english:
+
+ #AtE Custom Loc Epidemic
+ epidemic_disco_fever:0 "Disco Fever"
+ epidemic_moctezumas_revenge:0 "Moctezuma's Revenge"
+
+ epidemic_simakoray:0 "Simakoray"
+ epidemic_koltsovo:0 "Koltsovo"
+ epidemic_tennento:0 "Tennento"
+ epidemic_cheon_yeondu:0 "Cheon-Yeondu"
+
+ epidemic_marsh_fever:0 "Marsh Fever"
+ epidemic_marsh_fever_global_notification:0 "haunts the lands"
+ trait_marsh_fever:0 "Marsh Fever"
+ trait_marsh_fever_desc:0 "This character is wracked with terrible fevers and shaking chills, their muscles and head aching and painful."
+ trait_marsh_fever_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] is wracked with terrible fevers and shaking chills, their muscles and head aching and painful."
+ contracted_marsh_fever:0 "Contracted Marsh Fever"
+ contracted_marsh_fever_desc:0 "my soul was challenged by [owner.GetFaith.DeathDeityName|U] as I became weak with [GetTrait('marsh_fever').GetNameNoTooltip( GetNullCharacter )]"
+ contracted_marsh_fever_desc_second_perspective:0 "you were afflicted with [GetTrait('marsh_fever').GetNameNoTooltip( GetNullCharacter )]"
+ contracted_marsh_fever_desc_third_perspective:0 "[owner.GetTitledFirstName] became afflicted with [GetTrait('marsh_fever').GetNameNoTooltip( GetNullCharacter )]"
+ rich_presence_epidemic_marsh_fever:0 "Wracked by shaking chills as"
+ disease_desc_short_marsh_fever:0 "wracked by shaking chills"
+
+ epidemic_yellow_sign:0 "Yellow Sign"
+ epidemic_malaria:0 "Malaria"
+ epidemic_yellow_fever:0 "Yellow Fever"
+ epidemic_zika:0 "Zika"
+ epidemic_west_nile:0 "West Nile Fever"
+ epidemic_dengue_fever:0 "Dengue Fever"
+ epidemic_chikungunya:0 "Chikungunya"
+ epidemic_break_bone_fever:0 "Break-Bone Fever"
+ epidemic_ruler_fever:0 "$epidemic_ruler_possessive_loc$ Fever"
+ epidemic_culture_fever:0 "$epidemic_culture_loc$ Fever"
+ epidemic_location_fever:0 "$epidemic_province_loc$ Fever"
+ epidemic_evil_god_fever:0 "$epidemic_devils_loc$ Fever"
+
+ epidemic_ross_river_fever: "Ross River Fever"
+ epidemic_barmah_forest_fever: "Barmah Forest Fever"
+ epidemic_scarlet_fever: "Scarlet Fever"
+ epidemic_barcoo_fever: "Barcoo Fever"
+
+ epidemic_influenza:0 "Influenza"
+ epidemic_influenza_global_notification:0 "haunts the lands"
+ trait_influenza:0 "Influenza"
+ trait_influenza_desc:0 "This character has a hacking cough and terrible aches and pains, leaving their body exhausted and feeble."
+ trait_influenza_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] has a hacking cough and terrible aches and pains, leaving their body exhausted and feeble."
+ rich_presence_epidemic_influenza:0 "Struck down with influenza as"
+ disease_desc_short_influenza:0 "left exhausted and feeble"
+ epidemic_animal_flu:0 "[ROOT.Epidemic.GetStartingOutbreakProvince.GetCounty.GetTitle.GetHolder.Custom('RegionalPoxAnimal')|U] Flu"
+ epidemic_culture_flu:0 "$epidemic_culture_loc$ Flu"
+ epidemic_location_flu:0 "$epidemic_province_loc$ Flu"
+ epidemic_la_grippe:0 "La Grippe"
+ epidemic_soldado_de_napoles:0 "Soldado de Nápoles"
+ epidemic_purple_death:0 "Purple Death"
+ epidemic_a_gripe_alves:0 "A Gripe Alves"
+
+ epidemic_boonah_crisis: "Boonah Crisis"
+
+ epidemic_red_death:0 "Red Death"
+ epidemic_red_death_global_notification:0 "haunts the lands"
+ trait_red_death:0 "Red Death"
+ trait_red_death_desc:0 "This character is tormented by unrelenting bleeding, especially from their eyes; they are not long for this world."
+ trait_red_death_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] is tormented by unrelenting bleeding, especially from their eyes; [ROOT.GetCharacter.GetSheHe] is not long for this world."
+ contracted_red_death:0 "Contracted the Red Death"
+ contracted_red_death_desc:0 "my soul was challenged by [owner.GetFaith.DeathDeityName|U] as I became weak with [GetTrait('red_death').GetNameNoTooltip( GetNullCharacter )]"
+ contracted_red_death_desc_second_perspective:0 "you were afflicted with [GetTrait('red_death').GetNameNoTooltip( GetNullCharacter )]"
+ contracted_red_death_desc_third_perspective:0 "[owner.GetTitledFirstName] became afflicted with [GetTrait('red_death').GetNameNoTooltip( GetNullCharacter )]"
+ rich_presence_epidemic_red_death:0 "Bleeding from the eyes as"
+ disease_desc_short_red_death:0 "tormented by bleeding eyes"
+
+ disease_red_death:0 "red death"
+ disease_marsh_fever:0 "marsh fever"
+ disease_influenza:0 "influenza"
+
+
+
+ #Red Death Contraction Event
+ ate_health.1011.t:0 "[SCOPE.Custom('EventTitleDisease')]: The Horror of Blood"
+ ate_health.1011.desc:0 "I can scarcely begin to comprehend the horrifying vision confronting me, as I examine my visage in the mirror in front of me.\n\nWhat was a headache and mere pinpricks of blood from my eyes has turned to rivulets streaming down my horrified face.\n\n #italic The Red Death#!"
+ ate_health.1011.court_physician.desc:0 "\n\nMy physician [physician.GetFirstName] watches me from a corner of the room, already twisting a sachet of preserving herbs in their hands.\n\n"My [ROOT.Char.GetLadyLord]...I will try my best but...this may be the end, my friend...""
+ ate_health.1011.a:0 "The horror! The horror!"
+
+ #Marsh Fever Contraction Event
+ ate_health.1012.t:0 "[SCOPE.Custom('EventTitleDisease')]: Achy Breakey Bones"
+ ate_health.1012.desc:0 "I had hoped the maddening itch from the mosquito I recieved some time back would be the only price to pay, but alas, I awake to find my very bones aching like they are broken and my head covered in sweat."
+ ate_health.1012.court_physician.desc:0 "\n\nMy physician [physician.GetFirstName] looms above me, a look of concern on their face. 'I am sorry my [ROOT.Char.GetLadyLord], but I believe you have contracted Marsh Fever. Trust me, I will do what I must to return you to health.' "
+ ate_health.1012.a:0 "Oh, that rotten little beast!"
+
+ #Influenza Contraction Event
+ ate_health.1013.t:0 "[SCOPE.Custom('EventTitleDisease')]: A Little Flu?"
+ ate_health.1013.desc:0 "I had brushed off my headache the night before as nothing, a mild illness at worst. On waking this morning, my throat sore and nose running, it has become clear that this is no little flu that afflicts me."
+ ate_health.1013.court_physician.desc:0 "It appears you have caught Influenza, [ROOT.Char.GetLadyLord]. Hopefully with my help and a little rest, you'll be feeling better soon."
+ ate_health.1013.court_physician.desc_weak:0 "It appears you have caught Influenza, [ROOT.Char.GetLadyLord], though fortunately it seems to be a mild case. I'm sure that with my help and a little rest, you'll be feeling better soon."
+ ate_health.1013.court_physician.desc_strong:0 "It appears you have caught Influenza, [ROOT.Char.GetLadyLord], but I am worried this may be a particularly serious case. I will do everything I can to help you, but it should not be taken lightly."
+ #ate_health.1013.court_physician.desc_knights_fever
+ ate_health.1013.a:0 "Oh, I hope this passes soon!"
+
+ #Red Death Recovery Event
+ ate_health.1111.t:0 "[SCOPE.Custom('EventTitleDisease')]: Against All Odds"
+ ate_health.1111.desc:0 "In the trials of my bloody torment, [ROOT.Char.GetFaith.DeathDeityName] must have stood close to me with all [ROOT.Char.GetFaith.DeathDeityHerHis] assembly of lost phantasms around me. But no more.\n\nWiping a sanguine crust from my body, it becomes clear that though the Red Death has long reigned in dominion over all the lands, I shall not be claimed among its many victims."
+ ate_health.1111.a:0 "Not today, Death! Not today!"
+ ate_health.1111.a.tt:0 "I am now immune to [GetTrait('red_death').GetName( GetNullCharacter )]"
+
+ #Marsh Fever Recovery Event
+ ate_health.1112.t:0 "[SCOPE.Custom('EventTitleDisease')]: Against All Odds"
+ ate_health.1112.desc:0 "After what felt like endless aeons in my fevered state, my horrid fever finally broke sometime before dawn. Although some aches remain in my body, I am positive that the worst of my symptoms are behind me."
+ ate_health.1112.a:0 "Finally, back to my old self!"
+ ate_health.1112.a.tt:0 "I am now immune to [GetTrait('marsh_fever').GetName( GetNullCharacter )]"
+
+ #Influenza Recovery Event
+ ate_health.1113.t:0 "[SCOPE.Custom('EventTitleDisease')]: My Strength Returning"
+ ate_health.1113.desc:0 "Although my chest was heavy with mucous and my head swimming in a burning fever, today I can feel a small sense of relief as my worse symptoms drift away, my bout with flu finally ending."
+ ate_health.1113.desc_weak:0 "Although it will take some time for me to recover to full strength, I am glad my illness was relatively mild."
+ ate_health.1113.desc_strong:0 "With how terrible my bout of flu was, I must admit, I did worry for my life at one point. Full of thankfulness, I draw a deep breath, readying myself for the day to come."
+ ate_health.1113.desc_knights_fever:0 "Having struggled with the dreaded Knight's Fever, my body has yet to fully recover, and I know I will need to be careful for some time in my now weakened state."
+ ate_health.1113.a:0 "Time to conquer the world!"
+ ate_health.1113.b:0 "Time to conquer the world!..after a lie down, I think"
+
+ 
+ ate_health.1201.red_death_outbreak.desc:0 "The scarlet stains upon the body and especially upon the face of the first victim confirmed that most feared of conclusions. \n\n Now is acknowledged the presence of the Red Death, come like a thief in the night."
+ ate_health.1201.red_death_spreads.desc:0 "One by one courtiers fall ill in the blood-bedewed halls of the court."
+
+ ate_health.1203.influenza_outbreak.desc:0 "Hacking coughs ring around the court. Influenza stalks through the corridors, claiming its first victim."
+ ate_health.1203.influenza_spreads.desc:0 "More unfortunate souls find themselves in the grip of influenza."
+
+ epidemic_events.1100.desc.mid.red_death:0 "The infected cough so violently that blood begins to ooze from their eyes and mouth, terrifying all who surround them."
+ epidemic_events.1100.desc.mid.marsh_fever:0 "The infected are wracked by fever and aching pains that make them feel as if their very bones are broken."
+ epidemic_events.1100.desc.mid.influenza:0 "Everywhere one goes, one cannot escape the ceaseless noise of hacking and coughing from the infected, with some of the worst affected left choking and blue in the face."
+
+ health.2102.red_death.desc:0 "Red Death"
+ health.2102.influenza.desc:0 "influenza"
+

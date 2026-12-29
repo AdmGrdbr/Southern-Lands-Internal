@@ -1,0 +1,83 @@
+#max_provinces = 1466
+definitions = "definition.csv"
+provinces = "provinces.png"
+#positions = "positions.txt"
+rivers = "rivers.png"
+#terrain_definition = "terrain.txt"
+topology = "heightmap.heightmap"
+#tree_definition = "trees.bmp"
+continent = "continent.txt"
+adjacencies = "adjacencies.csv"
+#climate = "climate.txt"
+island_region = "island_region.txt"
+seasons = "seasons.txt"
+
+#############
+# SEA ZONES
+#############
+
+sea_zones = LIST { 6 5 4 2809 12 13 } #bays of aus
+sea_zones = LIST { 2818 2819 } #bays of nz
+sea_zones = RANGE { 2623 2808 } #sea zones
+sea_zones = RANGE { 2810 2817 } #sea zones
+sea_zones = RANGE { 2820 2880 } #sea zones
+sea_zones = LIST { 2 562 564 565 567 570 571 577 578 579 581 582 583 587 589 593 595 596 597 599 603 606 607 609 610 613 614 615 616 618 620 622 623 625 627 629 630 633 637 638 644 645 648 650 651 652 654 657 658 659 660 817 818 821 822 823 825 827 828 829 831 835 836 838 840 845 850 851 853 856 859 860 861 863 867 868 869 870 871 874 875 877 879 880 883 897 919 920 922 923 927 929 930 931 1011 1012 1018 1036 1037 1041 1054 1059 1069 1075 1083 1429 1647 1660 1662 1663 1664 1665 2610 2611 2612 4006 4011 4049 4149 4408 4411 4893 4894 5242 }
+sea_zones = RANGE { 5440 5462 }
+
+###############
+# MAJOR RIVERS
+###############
+
+river_provinces = LIST { 18 19 20 21 } #victoria rivers
+river_provinces = LIST { 3515 3516 3517 } #murray river
+river_provinces = LIST {10 } #tas rivers
+river_provinces = LIST {11 } #wa rivers
+
+########
+# LAKES
+########
+
+lakes = LIST { 1501 1502 15 17 3446 } #central aus lakes
+lakes = LIST {9 7 14 } #nsw lakes
+lakes = LIST { 1503 } #victorian lakes
+lakes = LIST { 16 } #tasmania lakes
+lakes = LIST { 3145 } #qld lakes
+lakes = LIST { 5054 } #wa lakes
+lakes = LIST { 5859 5860 } #nz lakes
+
+#####################
+# IMPASSABLE TERRAIN
+#####################
+# Can be colored by whoever owns the most of the province's neighbours.
+# Blocks unit movement.
+
+impassable_mountains = RANGE { 5417 5432 } #mountains
+impassable_mountains = LIST { 896 } #mountains
+impassable_mountains = LIST { 5433 5434 } #simpson desert
+impassable_mountains = LIST { 5436 } #great victoria desert
+impassable_mountains = LIST { 5437 } #great sandy desert
+impassable_mountains = LIST { 5467 } #tanami desert
+impassable_mountains = LIST { 3509 } #strzelecki desert
+impassable_mountains = LIST { 3972 } #sturt stony desert
+
+impassable_mountains = RANGE { 5861 5866 } ## NZ NI Mountains
+impassable_mountains = RANGE { 6070 6102 } ## NZ SI Mountains
+
+
+impassable_mountains = LIST { 6103 } #unfilled
+
+impassable_mountains = LIST { 3960 3561 3563  3518 3519 3520 } #unfilled
+impassable_mountains = LIST { 3962 3961 3963 4207 4557 4558 } #unfilled
+
+############
+# WASTELAND
+############
+# These are actually supposed to be Wasteland:
+# Cannot be colored. Blocks unit movement, used for things like Sahara desert. 
+
+# IMPASSABLE SEA ZONES
+# These sea provinces cannot be crossed/sailed
+
+# UNUSED PROVINCES
+# These provinces cause issues because they are passable land, but not part of any title.
+# They are probably not visible anywhere on the map, so feel free to reuse them (after double checking that they are actually missing).

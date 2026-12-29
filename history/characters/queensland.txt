@@ -10,7 +10,7 @@ irwin_steve = {
     name = "Steve"
     dynasty = irwin
     culture = melburnian
-    rite = intertidal
+    religion = intertidal
 
     1962.2.22 = { birth = yes }
     2006.9.4 = { death = yes }
@@ -19,7 +19,7 @@ irwin_robert = {
     name = "Robert"
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     father = irwin_steve
     2003.12.1 = { birth = yes }
@@ -30,7 +30,7 @@ irwin_bindi = {
     female = yes
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     father = irwin_steve
     1998.7.24 = { birth = yes }
@@ -41,7 +41,7 @@ irwin_grace = {
     female = yes
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     mother = irwin_bindi
     2021.3.25 = { birth = yes }
@@ -51,7 +51,7 @@ irwin0 = {
     name = "Robert"
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     mother = irwin_grace
     2055.1.1 = { birth = yes }
@@ -61,7 +61,7 @@ irwin01 = {
     name = "Chandler"
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     father = irwin0
     2090.1.1 = { birth = yes }
@@ -71,7 +71,7 @@ irwin02 = {
     name = "Steve"
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     father = irwin01
     2125.1.1 = { birth = yes }
@@ -81,7 +81,7 @@ irwin03 = {
     name = "Chandler"
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     father = irwin02
     2160.1.1 = { birth = yes }
@@ -92,7 +92,7 @@ irwin04 = {
     female = yes
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     father = irwin03
     2195.1.1 = { birth = yes }
@@ -102,7 +102,7 @@ irwin05 = {
     name = "Bob"
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     mother = irwin04
     2230.1.1 = { birth = yes }
@@ -113,7 +113,7 @@ irwin06 = {
     female = yes
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     father = irwin05
     2265.1.1 = { birth = yes }
@@ -124,7 +124,7 @@ irwin07 = {
     female = yes
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     mother = irwin06
     2300.1.1 = { birth = yes }
@@ -135,7 +135,7 @@ irwin08 = {
     female = yes
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     mother = irwin07
     2335.1.1 = { birth = yes }
@@ -145,7 +145,7 @@ irwin09 = {
     name = "Chandler"
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     mother = irwin08
     2360.1.1 = { birth = yes }
@@ -156,7 +156,7 @@ irwin10 = {
     female = yes
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     father = irwin09
     2395.1.1 = { birth = yes }
@@ -166,7 +166,7 @@ irwin01A = {
     name = "Steve"
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     mother = irwin10
     2430.1.1 = { birth = yes }
@@ -177,7 +177,7 @@ irwin011 = {
     female = yes
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     father = irwin01A
     2465.1.1 = { birth = yes }
@@ -188,7 +188,7 @@ irwin012 = {
     female = yes
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     mother = irwin011
     2500.1.1 = { birth = yes }
@@ -199,7 +199,7 @@ irwin013 = {
     female = yes
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     mother = irwin012
     2535.1.1 = { birth = yes }
@@ -209,7 +209,7 @@ irwin014 = {
     name = "Clarence"
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     mother = irwin013
     2560.1.1 = { birth = yes }
@@ -219,7 +219,7 @@ irwin1 = {
     name = "Robert"
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     father = irwin014
     2595.1.1 = { birth = yes }
@@ -229,7 +229,7 @@ irwin2A = {
     female = yes
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     father = irwin1
     2625.1.1 = { birth = yes }
@@ -238,7 +238,7 @@ irwin2B = {
     name = "Clarence"
     dynasty = irwin
     culture = sunnie
-    rite = intertidal
+    religion = intertidal
 
     father = irwin1
     2630.1.1 = { birth = yes }
@@ -247,7 +247,7 @@ irwin2B = {
 gigarbora0 = {
     name = "Alinta"
     dynasty = gigarbora
-    rite = intertidal
+    religion = intertidal
     culture = gubbi_gubbi
     2650.1.1 = { birth = yes }
 }
@@ -255,13 +255,13 @@ sunshine0 = {
 
 	name = "Willow"
     female = yes
-	rite = intertidal
+	religion = intertidal
     culture = sunnie
     2650.1.1 = { birth = yes }
 }
 kgari0 = {
     name = "Olga"
-    rite = intertidal
+    religion = intertidal
     culture = sunnie
     2630.1.1 = { birth = yes }
 }
@@ -273,14 +273,14 @@ kgari0 = {
 bridger_000 = {
     name = "William"
     dynasty = bridger
-    rite = masonic
+    religion = masonic
     culture = brissie
     2538.10.16 = { birth = yes }
 }
 bridger_001 = {
     name = "Brisbane"
     dynasty = bridger
-    rite = masonic
+    religion = masonic
     culture = brissie
     father = bridger_000
     2557.8.22 = { birth = yes }
@@ -289,7 +289,7 @@ bridger_002 = {
     name = "Victoria"
     female = yes
     dynasty = bridger
-    rite = masonic
+    religion = masonic
     culture = brissie
     father = bridger_001
     2574.6.15 = { birth = yes }
@@ -298,7 +298,7 @@ bridger_010 = {
     name = "Victoria"
     female = yes
     dynasty = bridger
-    rite = masonic
+    religion = masonic
     culture = brissie
     mother = bridger_002
     2597.6.15 = { birth = yes }
@@ -307,7 +307,7 @@ bridger_010 = {
 bridger0 = {
     name = "Fortitude"
     dynasty = bridger
-    rite = masonic
+    religion = masonic
     culture = brissie
     mother = bridger_010
     #dna = dna_fortitude_bridger
@@ -332,7 +332,7 @@ bridger0 = {
 bridger1 = {
     name = "William"
     dynasty = bridger
-    rite = masonic
+    religion = masonic
     culture = brissie
     mother = bridger_010
 
@@ -344,7 +344,7 @@ bridger2 = {
     name = "Victoria"
     female = yes
     dynasty = bridger
-    rite = masonic
+    religion = masonic
     culture = brissie
     father = bridger0
 
@@ -356,7 +356,7 @@ bridger2 = {
 vegas0 = {
     name = "Patrick"
     dynasty = vegas
-    rite = salvationist
+    religion = salvationist
     culture = brissie
     2628.6.8 = { birth = yes }
 }
@@ -365,7 +365,7 @@ vegas0 = {
 longman0 = {
     name = "Artemsia"
     dynasty = longman
-    rite = intertidal
+    religion = intertidal
     culture = brissie
     2624.4.2 = { birth = yes }
 }
@@ -373,7 +373,7 @@ longman0 = {
 toowong0 = {
     name = "Jiang"
     #dynasty = toowong0
-    rite = xinyang
+    religion = xinyang
     culture = brissie
     2639.7.7 = { birth = yes }
 }
@@ -381,7 +381,7 @@ toowong0 = {
 quandamooka0 = {
     name = "Kabul"
     dynasty = noonuccal
-    rite = indigenous
+    religion = indigenous
     culture = bundjalung
     2642.1.3 = { birth = yes }
 }
@@ -390,7 +390,7 @@ quandamooka0 = {
 limestone0 = {
     name = "Amberley"
     dynasty = limestone
-    rite = salvationist
+    religion = salvationist
     culture = brissie
     2624.4.2 = { birth = yes }
 }
@@ -401,7 +401,7 @@ dorado0 = {
     name = "Mitchell"
     dynasty = dorado
     
-    rite = salvationist
+    religion = salvationist
     culture = goldie
     2638.1.1 = { birth = yes }
 }
@@ -409,7 +409,7 @@ dorado1 = {
     name = "Mitchell"
     dynasty = dorado
     
-    rite = salvationist
+    religion = salvationist
     culture = goldie
     2615.1.1 = { birth = yes }
     2666.1.1 = {
@@ -425,7 +425,7 @@ goldie0 = {
 	name = "Georgia"
     female = yes
     dynasty = blumburg
-	rite = salvationist
+	religion = salvationist
     culture = goldie
     2650.1.1 = { birth = yes }
 }
@@ -434,7 +434,7 @@ goldie0 = {
 somerset0 = {
     name = "Robert"
     dynasty = hudson
-    rite = salvationist
+    religion = salvationist
     culture = brissie
     2650.1.1 = { birth = yes }
 }
@@ -442,7 +442,7 @@ lockyer0 = {
     name = "Laura"
     dynasty = desrosiers
     female = yes
-    rite = salvationist
+    religion = salvationist
     culture = brissie
     2650.1.1 = { birth = yes }
 }
@@ -455,7 +455,7 @@ lockyer0 = {
 lungfish0 = {
     name = "Charlie"
     dynasty = lungfish
-    rite = intertidal
+    religion = intertidal
     culture = bundie
 	
 	female = yes
@@ -466,14 +466,14 @@ lungfish1 = {
     name = "Sarah"
     female = yes
     dynasty = lungfish
-    rite = elizabethan
+    religion = elizabethan
     culture = bundie
     2640.1.1 = { birth = yes }
 }
 cherbourg0 = {
     name = "Jones"
     dynasty = kulibora
-    rite = intertidal
+    religion = intertidal
     culture = gubbi_gubbi
     2640.1.1 = { birth = yes }
 }
@@ -481,7 +481,7 @@ burnett0 = {
 	name = "Quinn"
     female = yes
     dynasty = callide
-	rite = elizabethan
+	religion = elizabethan
     culture = bundie
     2650.1.1 = { birth = yes }
 }
@@ -491,7 +491,7 @@ burnett0 = {
 brewer0 = {
     name = "Harry"
     dynasty = brewer
-    rite = intertidal
+    religion = intertidal
     culture = bundie
     2650.1.1 = { birth = yes }
 }
@@ -499,7 +499,7 @@ bundaburg0 = {
 	name = "Delilah"
     female = yes
     dynasty = hinkler
-	rite = intertidal
+	religion = intertidal
     culture = bundie
     2650.1.1 = { birth = yes }
 }
@@ -507,7 +507,7 @@ bundaburg0 = {
 gladstone0 = {
     name = "Stewart"
     dynasty_house = cutter
-    rite = elizabethan
+    religion = elizabethan
     culture = rockie
     2650.1.1 = { birth = yes }
 }

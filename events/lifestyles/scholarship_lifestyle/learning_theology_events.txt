@@ -3178,7 +3178,7 @@ learning_theology_special.1001 = {
 			}
 		}
 		OR = {
-			has_trait = erudite
+			has_trait = scholar
 			learning >= very_high_skill_rating
 		}
 	}
@@ -3657,7 +3657,7 @@ learning_theology_special.1101 = {
 				template = scholar_character
 				faith = faith:roim
 				culture = culture:hippie
-				trait = erudite
+				trait = scholar
 				trait = diligent
 				name = "Shlomo Yitzchaki"
 				gender = male

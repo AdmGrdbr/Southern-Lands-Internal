@@ -2,7 +2,7 @@
     name = "Freddie" 
 
     dynasty = Kooper
-    rite = thangkurayma
+    religion = thangkurayma
     culture = muruwari
 
     trait = ambitious
@@ -26,7 +26,7 @@ dubbo1 = {
     name = "Chips" 
 
     dynasty = dubbo
-    rite = marcher
+    religion = marcher
     culture = oranan
 
     trait = brave
@@ -54,7 +54,7 @@ wayley1 = {
 	female = yes
 
     dynasty = wayley
-    rite = tombed
+    religion = tombed
     culture = oranan
 
     trait = vengeful
@@ -73,7 +73,7 @@ wayley2 = {
     name = "Breen" 
 
     dynasty = wayley
-    rite = tombed
+    religion = tombed
     culture = oranan
 
     trait = education_martial_2
@@ -86,27 +86,27 @@ wayley2 = {
 castle1 = {
 	name = "Simpson"
     dynasty = stewart
-	rite = baiamist
+	religion = baiamist
     culture = darling
     2640.1.1 = { birth = yes }
 }
 warrum1 = {
 	name = "Richard"
-	rite = marcher
+	religion = marcher
     culture = oranan
     2640.1.1 = { birth = yes }
 }
 narromime1 = {
 	name = "Georgia"
     female = yes
-	rite = marcher
+	religion = marcher
     culture = oranan
     2640.1.1 = { birth = yes }
 }
 bogan1 = {
 	name = "Greggo"
     dynasty = bigglad
-	rite = marcher
+	religion = marcher
     culture = oranan
     2640.1.1 = { birth = yes }
 }
@@ -114,14 +114,14 @@ yanda1 = {
 	name = "Lynn"
     dynasty = barkinji
     female = yes
-	rite = songliner
+	religion = songliner
     culture = paakantyi
     2640.1.1 = { birth = yes }
 }
 
 cobar0 = {
 	name = "Hartman"
-	rite = drover
+	religion = drover
     culture = oranan
 	
 	dynasty = wellsinker
@@ -136,7 +136,7 @@ cobar0 = {
 
 cobar1 = {
 	name = "Marcellus"
-	rite = drover
+	religion = drover
     culture = oranan
 	
 	dynasty = wellsinker
@@ -158,7 +158,7 @@ turramulan1 = {
 	female = yes
 
     dynasty = turramulan
-    rite = baiamist
+    religion = baiamist
     culture = kamilaroi
 
     trait = ambitious
@@ -182,7 +182,7 @@ turramulan2 = {
 	female = no
 
     dynasty = turramulan
-    rite = baiamist
+    religion = baiamist
     culture = kamilaroi
 	
 	
@@ -201,7 +201,7 @@ turramulan3 = {
 	female = no
 
     dynasty = turramulan
-    rite = baiamist
+    religion = baiamist
     culture = kamilaroi
 	
 	father = turramulan2
@@ -221,7 +221,7 @@ turramulan4 = {
 	female = yes
 
     dynasty = turramulan
-    rite = baiamist
+    religion = baiamist
     culture = kamilaroi
 	
 	father = turramulan2
@@ -241,7 +241,7 @@ sky1 = {
 	female = no
 
     dynasty = sky
-    rite = baiamist
+    religion = baiamist
     culture = kamilaroi
 
     trait = content
@@ -262,7 +262,7 @@ chancer0 = {
 	female = no
 
     dynasty = chancer
-    rite = tombed
+    religion = tombed
     culture = darling
 
     trait = education_martial_2
@@ -275,7 +275,7 @@ chancer0 = {
 gilgandra0 = {
     name = "Ambrose"
     dynasty = windmill
-    rite = marcher
+    religion = marcher
     culture = oranan
     2640.1.1 = { birth = yes }
 }

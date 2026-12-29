@@ -1,0 +1,112 @@
+﻿bandit_captain = {
+	age = { 20 40 }
+	random_traits_list = {
+		count = 1
+		education_martial_2 = { weight = { base = 50 } }
+		education_martial_3 = { weight = { base = 20 } }
+		education_martial_4 = { weight = { base = 5 } }
+	}
+	random_traits_list = {
+		count = 3
+		ambitious = {}
+		gregarious = {}
+		impatient = {}
+		wrathful = {}
+		callous = {}
+		stubborn = {}
+		vengeful = {}
+		greedy = {}
+		zealous = {}
+		lazy = {}
+		deceitful = {}
+		arrogant = {}
+	}
+	random_traits_list = {
+		count = {1 3}
+		intellect_good_1 = { weight = { base = 5 } }
+		intellect_good_2 = { weight = { base = 5 } }
+		physique_good_1 = { weight = { base = 10 } }
+		physique_good_2 = { weight = { base = 10 } }
+		strong = { weight = { base = 5 } }
+		giant = { weight = { base = 5 } }
+		reckless = { weight = { base = 20 } }
+		rough_terrain_expert = { weight = { base = 20 } }
+		unyielding_defender = { weight = { base = 10 } }
+		flexible_leader = { weight = { base = 10 } }
+		forder = { weight = { base = 10 } }
+		tourney_participant = { weight = { base = 20 } }
+		lifestyle_hunter = {weight = {base = 20}}
+	}
+	gender_female_chance = root_soldier_female_chance
+	martial = {
+		min_template_high_skill
+		max_template_high_skill
+	}
+	prowess = {
+		min_template_decent_skill
+		max_template_decent_skill
+	}
+}
+
+hike_witch = {
+	age = { 18 35 }
+	trait = witch
+	random_traits_list = {
+		count = 1
+		education_learning_2 = { weight = { base = 50 } }
+		education_learning_3 = { weight = { base = 20 } }
+		education_learning_4 = { weight = { base = 5 } }
+	}
+	random_traits_list = {
+		count = {0 2}
+		intellect_good_1 = { weight = { base = 5 } }
+		intellect_good_2 = { weight = { base = 5 } }
+		beauty_good_1 = { weight = { base = 5 } }
+		beauty_good_2 = { weight = { base = 5 } }
+		lifestyle_herbalist = { weight = { base = 10 } }
+		lifestyle_gardener = { weight = { base = 10 } }
+	}
+	gender_female_chance = 100
+	learning = {
+		min_template_high_skill
+		max_template_high_skill
+	}
+	intrigue = {
+		min_template_decent_skill
+		max_template_decent_skill
+	}
+}
+
+hike_refugee_leader = {
+	age = { 30 60 }
+	trait = peasant_leader
+	random_traits_list = {
+		count = 1
+		education_diplomacy_3 = { weight = { base = 20 } }
+		education_diplomacy_4 = { weight = { base = 5 } }
+		education_stewardship_3 = { weight = { base = 20 } }
+		education_stewardship_4 = { weight = { base = 5 } }
+		education_learning_3 = { weight = { base = 20 } }
+		education_learning_4 = { weight = { base = 5 } }
+	}
+	random_traits_list = {
+		count = {0 2}
+		intellect_good_1 = { weight = { base = 5 } }
+		intellect_good_2 = { weight = { base = 5 } }
+		lifestyle_herbalist = { weight = { base = 10 } }
+		lifestyle_gardener = { weight = { base = 10 } }
+	}
+	gender_female_chance = 50
+	learning = {
+		min_template_decent_skill
+		max_template_high_skill
+	}
+	diplomacy = {
+		min_template_decent_skill
+		max_template_high_skill
+	}
+	stewardship = {
+		min_template_decent_skill
+		max_template_high_skill
+	}
+}

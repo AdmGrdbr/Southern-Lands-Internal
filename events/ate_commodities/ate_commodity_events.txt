@@ -1,0 +1,479 @@
+﻿namespace = ate_commodity
+
+#Swap your private plantation for one that is correct to the terrain your plantation is for
+ate_commodity.10 = {
+	type = character_event
+	title = ate_commodity.10.t
+	desc = ate_commodity.10.desc #Could go more in-depth but this should be much more straightforward
+
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+	theme = administrative
+
+	#Replace the building
+	option = { 
+		name = ate_commodity.10.a
+		custom_tooltip = ate_commodity.10.a.tooltip
+		hidden_effect = {
+			domicile_private_plantation_replacement_effect = yes
+		}
+		remove_short_term_gold = {
+			value = minor_gold_value
+		}
+		remove_character_flag = swapping_personal_plantation
+		ai_chance = {
+			base = 100
+		}
+	}
+
+	#Decide not to do it
+	option = {
+		name = ate_commodity.10.b
+		custom_tooltip = ate_commodity.10.b.tooltip
+		remove_character_flag = swapping_personal_plantation
+		ai_chance = {
+			base = 0
+		}
+	}
+	
+}
+
+# #Swap your private grove for one that is correct to the terrain your grove is for
+# ate_commodity.15 = {
+# 	type = character_event
+# 	title = ate_commodity.15.t
+# 	desc = ate_commodity.15.desc #Could go more in-depth but this should be much more straightforward
+
+# 	left_portrait = {
+# 		character = root
+# 		animation = personality_rational
+# 	}
+# 	theme = administrative
+
+# 	#Replace the building
+# 	option = { 
+# 		name = ate_commodity.15.a
+# 		custom_tooltip = ate_commodity.15.a.tooltip
+# 		hidden_effect = {
+# 			domicile_private_grove_replacement_effect = yes
+# 		}
+# 		remove_short_term_gold = {
+# 			value = minor_gold_value
+# 		}
+# 		remove_character_flag = swapping_personal_grove
+# 		ai_chance = {
+# 			base = 100
+# 		}
+# 	}
+
+# 	#Decide not to do it
+# 	option = {
+# 		name = ate_commodity.15.b
+# 		custom_tooltip = ate_commodity.15.b.tooltip
+# 		remove_character_flag = swapping_personal_grove
+# 		ai_chance = {
+# 			base = 0
+# 		}
+# 	}
+	
+# }
+
+# #Swap your Insectarium for another type
+# ate_commodity.20 = {
+# 	type = character_event
+# 	title = ate_commodity.15.t
+# 	desc = ate_commodity.15.desc #Could go more in-depth but this should be much more straightforward
+
+# 	left_portrait = {
+# 		character = root
+# 		animation = personality_rational
+# 	}
+# 	theme = administrative
+
+# 	#Swap for Silk
+# 	option = {
+# 		name = ate_commodity.20.a
+# 		trigger = {
+# 			has_domicile_building_or_higher = silk_02
+# 		} 
+# 		custom_tooltip = ate_commodity.20.a.tooltip
+# 		hidden_effect = {
+# 			domicile_silk_replacement_effect = yes
+# 		}
+# 		remove_short_term_gold = {
+# 			value = minor_gold_value
+# 		}
+# 		remove_character_flag = swapping_personal_insectarium
+# 		ai_chance = {
+# 			base = 100
+# 		}
+# 	}
+
+# 	#Swap for an Apiary
+# 	option = {
+# 		name = ate_commodity.20.c
+# 		trigger = {
+# 			has_domicile_building_or_higher = beehive_02
+# 		}
+# 		custom_tooltip = ate_commodity.20.c.tooltip
+# 		hidden_effect = {
+# 			domicile_beehive_replacement_effect = yes
+# 		}
+# 		remove_short_term_gold = {
+# 			value = minor_gold_value
+# 		}
+# 		remove_character_flag = swapping_personal_insectarium
+# 		ai_chance = {
+# 			base = 100
+# 		}
+# 	}
+
+# 	#Swap for a 'Terrorarium'
+# 	option = {
+# 		name = ate_commodity.20.d
+# 		trigger = {
+# 			has_domicile_building_or_higher = venom_02
+# 		} 
+# 		custom_tooltip = ate_commodity.20.d.tooltip
+# 		hidden_effect = {
+# 			domicile_venom_replacement_effect = yes
+# 		}
+# 		remove_short_term_gold = {
+# 			value = minor_gold_value
+# 		}
+# 		remove_character_flag = swapping_personal_insectarium
+# 		ai_chance = {
+# 			base = 100
+# 		}
+# 	}
+
+# 	#Decide not to do it
+# 	option = {
+# 		name = ate_commodity.20.e
+# 		custom_tooltip = ate_commodity.20.b.tooltip
+# 		remove_character_flag = swapping_personal_insectarium
+# 		ai_chance = {
+# 			base = 0
+# 		}
+# 	}
+# }
+
+######Port events
+##Minor loss
+ate_commodity.1020 = {
+	type = character_event
+	title = ate_commodity.1020.title
+	desc = ate_commodity.1020.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	right_portrait = {
+		character = scope:trader
+		animation = disbelief
+	}
+	
+	option = { 
+		name = ate_commodity.1020.a
+		
+		scope:trader = {
+			add_merchant_xp_effect = { VALUE = -5 }
+			
+			remove_short_term_gold = {
+				value = minor_gold_value
+				multiply = {
+					value = 1
+					if = {
+						limit = {
+							scope:target = {
+								highest_held_title_tier >= tier_kingdom
+							}
+						}
+						add = 0.25
+					}
+					if = {
+						limit = {
+							scope:target = {
+								highest_held_title_tier >= tier_empire
+							}
+						}
+						add = 0.25
+					}
+				}
+			}
+		}
+		
+		ai_chance = {
+			base = 100 
+		}
+		
+	}
+
+}
+##Medium gains
+ate_commodity.1021 = {
+	type = character_event
+	title = ate_commodity.1021.title
+	desc = ate_commodity.1021.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	right_portrait = {
+		character = scope:trader
+		animation = steward
+	}
+	
+	option = { 
+		name = ate_commodity.1021.a
+		
+		scope:trader = {
+			add_merchant_xp_effect = { VALUE = 2 }
+			add_gold = {
+				value = medium_gold_value
+				multiply = {
+					value = 1
+					if = {
+						limit = {
+							scope:target = {
+								highest_held_title_tier >= tier_kingdom
+							}
+						}
+						add = 0.25
+					}
+					if = {
+						limit = {
+							scope:target = {
+								highest_held_title_tier >= tier_empire
+							}
+						}
+						add = 0.25
+					}
+				}
+			}
+		}
+		
+		ai_chance = {
+			base = 100 
+		}
+		
+	}
+
+}
+##Major gains
+ate_commodity.1022 = {
+	type = character_event
+	title = ate_commodity.1022.title
+	desc = ate_commodity.1022.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	right_portrait = {
+		character = scope:trader
+		animation = happiness
+	}
+	
+	option = { 
+		name = ate_commodity.1022.a
+		
+		scope:trader = {
+			add_merchant_xp_effect = { VALUE = 4 }
+			add_gold = {
+				value = major_gold_value
+				multiply = {
+					value = 1
+					if = {
+						limit = {
+							scope:target = {
+								highest_held_title_tier >= tier_kingdom
+							}
+						}
+						add = 0.25
+					}
+					if = {
+						limit = {
+							scope:target = {
+								highest_held_title_tier >= tier_empire
+							}
+						}
+						add = 0.25
+					}
+				}
+			}
+		}
+		
+		ai_chance = {
+			base = 100 
+		}
+		
+	}
+
+}
+##Massive gains
+ate_commodity.1023 = {
+	type = character_event
+	title = ate_commodity.1023.title
+	desc = ate_commodity.1023.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	right_portrait = {
+		character = scope:trader
+		animation = ecstasy
+	}
+	
+	option = { 
+		name = ate_commodity.1023.a
+		
+		scope:trader = {
+			add_merchant_xp_effect = { VALUE = 4 }
+			add_gold = {
+				value = massive_gold_value
+				multiply = {
+					value = 1
+					if = {
+						limit = {
+							scope:target = {
+								highest_held_title_tier >= tier_kingdom
+							}
+						}
+						add = 0.25
+					}
+					if = {
+						limit = {
+							scope:target = {
+								highest_held_title_tier >= tier_empire
+							}
+						}
+						add = 0.25
+					}
+				}
+			}
+		}
+		
+		ai_chance = {
+			base = 100 
+		}
+		
+	}
+
+}
+
+##Leisure - fail
+ate_commodity.1030 = {
+	type = character_event
+	title = ate_commodity.1030.title
+	desc = ate_commodity.1030.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	right_portrait = {
+		character = scope:trader
+		animation = disappointed
+	}
+	
+	option = { 
+		name = ate_commodity.1030.a
+		
+		scope:trader = {
+			add_stress = medium_stress_gain
+		}
+		
+		ai_chance = {
+			base = 100 
+		}
+		
+	}
+
+}
+ate_commodity.1031 = {
+	type = character_event
+	title = ate_commodity.1031.title
+	desc = ate_commodity.1031.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	right_portrait = {
+		character = scope:trader
+		animation = interested
+	}
+	
+	option = { 
+		name = ate_commodity.1031.a
+		add_merchant_xp_effect = { VALUE = 2 }
+		
+		scope:trader = {
+			add_stress = minor_stress_loss
+		}
+		
+		ai_chance = {
+			base = 100 
+		}
+		
+	}
+
+}
+
+ate_commodity.1032 = {
+	type = character_event
+	title = ate_commodity.1032.title
+	desc = ate_commodity.1032.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	right_portrait = {
+		character = scope:trader
+		animation = toast_goblet
+	}
+	
+	option = { 
+		name = ate_commodity.1032.a
+		
+		scope:trader = {
+			add_merchant_xp_effect = { VALUE = 2 }
+			add_stress = medium_stress_loss
+		}
+		
+		ai_chance = {
+			base = 100 
+		}
+		
+	}
+
+}
+
+ate_commodity.1033 = {
+	type = character_event
+	title = ate_commodity.1033.title
+	desc = ate_commodity.1033.desc
+	theme = stewardship_wealth_focus
+	override_background = {
+		reference = market
+	}
+	right_portrait = {
+		character = scope:trader
+		animation = dancing
+	}
+	
+	option = { 
+		name = ate_commodity.1033.a
+		
+		scope:trader = {
+			add_merchant_xp_effect = { VALUE = 2 }
+			add_stress = major_stress_loss
+		}
+		
+		ai_chance = {
+			base = 100 
+		}
+		
+	}
+
+}
